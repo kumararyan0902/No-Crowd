@@ -65,6 +65,7 @@ test('TIME_MULTIPLIERS and computeTimeScore clamp [0, 100] and map Busy/Moderate
   assert.equal(computeTimeScore(85, 'temple', 19), 85);
   assert.equal(computeTimeScore(85, 'temple', 1), 9);
   assert.equal(computeTimeScore(85, 'sight', 19), 72);
+  assert.equal(computeTimeScore(40, 'transit', 19), 38);
   assert.equal(computeTimeScore(40, 'transit', 1), 10);
   assert.equal(computeTimeScore(120, 'temple', 19), 100);
 

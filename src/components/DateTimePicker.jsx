@@ -13,14 +13,26 @@ import {
 } from '../utils/dateTimeHelpers';
 
 const WEEKDAYS = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
-const DRAG_STEP_PX = 22;
+const ROW_HEIGHT = 32;
+const VISIBLE_SLOTS = [0, 1, 2, 3, 4];
+
+function indexToHour12(idx) {
+  return ((idx % 12) + 12) % 12 + 1;
+}
+
+function prefersReducedMotion() {
+  return (
+    typeof window !== 'undefined' &&
+    Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches)
+  );
+}
 
 export default function DateTimePicker({
   selectedDate,
   selectedTime,
   holidays,
   districtName,
-  triggerRef,
+  triggerRefs = [],
   onApply,
   onClose,
 }) {
@@ -44,30 +56,118 @@ export default function DateTimePicker({
   const [draftDate, setDraftDate] = useState(initialParts.date);
   const [viewYear, setViewYear] = useState(initialParts.viewYear);
   const [viewMonth, setViewMonth] = useState(initialParts.viewMonth);
-  const [draftHour, setDraftHour] = useState(initialParts.hour12);
+  const [settledHour, setSettledHour] = useState(initialParts.hour12);
   const [draftPeriod, setDraftPeriod] = useState(initialParts.period);
 
   const popoverRef = useRef(null);
   const hourDrumRef = useRef(null);
-  const wheelAccumRef = useRef(0);
+  const slotRefs = useRef([]);
+  const triggerRefsRef = useRef(triggerRefs);
+  triggerRefsRef.current = triggerRefs;
 
-  const stepHour = useCallback((delta) => {
-    setDraftHour((prev) => ((prev - 1 + delta + 120) % 12) + 1);
+  const initialIndex = initialParts.hour12 - 1;
+  const posRef = useRef(initialIndex);
+  const targetRef = useRef(initialIndex);
+  const rafIdRef = useRef(null);
+  const lastFrameTimeRef = useRef(0);
+  const wheelSnapTimerRef = useRef(null);
+  const isDraggingRef = useRef(false);
+
+  const renderDrum = useCallback((pos) => {
+    const centerIdx = Math.round(pos);
+    for (let slot = 0; slot < 5; slot++) {
+      const i = centerIdx - 2 + slot;
+      const el = slotRefs.current[slot];
+      if (!el) continue;
+
+      const offsetRows = i - pos;
+      const dist = Math.abs(offsetRows);
+      const val = indexToHour12(i);
+      const label = String(val).padStart(2, '0');
+
+      const t = Math.min(1, dist);
+      const fontSize = 28 - 8 * t;
+      const opacity =
+        dist <= 1
+          ? 1 - 0.55 * dist
+          : Math.max(0, 0.45 * (1 - (dist - 1)));
+
+      el.textContent = label;
+      el.style.transform = `translate3d(0, ${offsetRows * ROW_HEIGHT}px, 0)`;
+      el.style.fontSize = `${fontSize.toFixed(2)}px`;
+      el.style.opacity = `${opacity.toFixed(3)}`;
+    }
   }, []);
 
+  const commitSettled = useCallback((targetIdx) => {
+    const nextHour = indexToHour12(Math.round(targetIdx));
+    setSettledHour(nextHour);
+  }, []);
+
+  const ensureAnimating = useCallback(() => {
+    if (prefersReducedMotion()) {
+      if (rafIdRef.current) {
+        window.cancelAnimationFrame(rafIdRef.current);
+        rafIdRef.current = null;
+      }
+      posRef.current = targetRef.current;
+      renderDrum(posRef.current);
+      commitSettled(targetRef.current);
+      return;
+    }
+
+    if (rafIdRef.current) return;
+
+    lastFrameTimeRef.current = performance.now();
+    const tick = (now) => {
+      const dt = Math.min(64, Math.max(1, now - lastFrameTimeRef.current));
+      lastFrameTimeRef.current = now;
+      const diff = targetRef.current - posRef.current;
+
+      if (Math.abs(diff) < 0.001) {
+        posRef.current = targetRef.current;
+        renderDrum(posRef.current);
+        rafIdRef.current = null;
+        commitSettled(targetRef.current);
+        return;
+      }
+
+      posRef.current += diff * (1 - 0.82 ** (dt / 16.67));
+      renderDrum(posRef.current);
+      rafIdRef.current = window.requestAnimationFrame(tick);
+    };
+
+    rafIdRef.current = window.requestAnimationFrame(tick);
+  }, [commitSettled, renderDrum]);
+
+  // Initial drum render + cleanup on unmount
+  useEffect(() => {
+    renderDrum(posRef.current);
+    return () => {
+      if (rafIdRef.current) {
+        window.cancelAnimationFrame(rafIdRef.current);
+        rafIdRef.current = null;
+      }
+      if (wheelSnapTimerRef.current) {
+        clearTimeout(wheelSnapTimerRef.current);
+        wheelSnapTimerRef.current = null;
+      }
+    };
+  }, [renderDrum]);
+
   const commitAndClose = useCallback(() => {
-    const nextTime24 = formatTime12To24(draftHour, draftPeriod);
+    const finalHour12 = indexToHour12(Math.round(targetRef.current));
+    const nextTime24 = formatTime12To24(finalHour12, draftPeriod);
     onApply(draftDate, nextTime24);
     onClose();
-  }, [draftDate, draftHour, draftPeriod, onApply, onClose]);
+  }, [draftDate, draftPeriod, onApply, onClose]);
 
   // Outside click and capture-phase Escape dismissal
   useEffect(() => {
     const handlePointerDownOutside = (e) => {
-      if (
-        popoverRef.current?.contains(e.target) ||
-        triggerRef?.current?.contains(e.target)
-      ) {
+      if (popoverRef.current?.contains(e.target)) return;
+      const refs = triggerRefsRef.current;
+      if (Array.isArray(refs) && refs.some((ref) => ref?.current?.contains(e.target))) {
         return;
       }
       onClose();
@@ -86,7 +186,7 @@ export default function DateTimePicker({
       document.removeEventListener('pointerdown', handlePointerDownOutside);
       window.removeEventListener('keydown', handleEscapeCapture, { capture: true });
     };
-  }, [onClose, triggerRef]);
+  }, [onClose]);
 
   // Non-passive wheel listener on hour drum so map never zooms underneath
   useEffect(() => {
@@ -96,65 +196,153 @@ export default function DateTimePicker({
     const handleWheel = (e) => {
       e.preventDefault();
       e.stopPropagation();
-      const dy = e.deltaY;
-      if (!dy) return;
+      if (isDraggingRef.current) return;
 
-      if (Math.abs(dy) >= 50) {
-        wheelAccumRef.current = 0;
-        stepHour(dy > 0 ? 1 : -1);
-        return;
+      let dy = e.deltaY;
+      if (e.deltaMode === 1) {
+        dy *= 32;
       }
+      const clamped = Math.max(-32, Math.min(32, dy));
+      if (clamped === 0) return;
 
-      wheelAccumRef.current += dy;
-      if (Math.abs(wheelAccumRef.current) >= 30) {
-        stepHour(wheelAccumRef.current > 0 ? 1 : -1);
-        wheelAccumRef.current = 0;
+      targetRef.current += clamped / 32;
+
+      if (wheelSnapTimerRef.current) {
+        clearTimeout(wheelSnapTimerRef.current);
       }
+      wheelSnapTimerRef.current = setTimeout(() => {
+        wheelSnapTimerRef.current = null;
+        targetRef.current = Math.round(targetRef.current);
+        ensureAnimating();
+      }, 120);
+
+      ensureAnimating();
     };
 
     drumEl.addEventListener('wheel', handleWheel, { passive: false });
     return () => {
       drumEl.removeEventListener('wheel', handleWheel);
     };
-  }, [stepHour]);
+  }, [ensureAnimating]);
 
   const handleDrumPointerDown = (e) => {
     if (e.button !== 0 && e.pointerType === 'mouse') return;
+    const drumEl = hourDrumRef.current;
+    if (!drumEl) return;
 
-    let anchorY = e.clientY;
-    let dragging = false;
+    e.preventDefault();
+    drumEl.focus({ preventScroll: true });
+
+    if (rafIdRef.current) {
+      window.cancelAnimationFrame(rafIdRef.current);
+      rafIdRef.current = null;
+    }
+    if (wheelSnapTimerRef.current) {
+      clearTimeout(wheelSnapTimerRef.current);
+      wheelSnapTimerRef.current = null;
+    }
+
+    try {
+      drumEl.setPointerCapture(e.pointerId);
+    } catch {
+      // Ignore synthetic events without active pointerId
+    }
+
+    const startY = e.clientY;
+    const startPos = posRef.current;
+    let hasDragged = false;
+    const samples = [{ t: performance.now(), y: e.clientY }];
 
     const handleMove = (moveEvent) => {
-      const dy = moveEvent.clientY - anchorY;
-      if (!dragging && Math.abs(dy) < 6) return;
-      dragging = true;
+      const dy = moveEvent.clientY - startY;
+      const now = performance.now();
+      samples.push({ t: now, y: moveEvent.clientY });
+      while (samples.length > 2 && now - samples[0].t > 80) {
+        samples.shift();
+      }
 
-      const steps = Math.trunc(dy / DRAG_STEP_PX);
-      if (steps !== 0) {
-        // Dragging upward (dy < 0) advances downward item (+1)
-        stepHour(-steps);
-        anchorY += steps * DRAG_STEP_PX;
+      if (!hasDragged && Math.abs(dy) >= 4) {
+        hasDragged = true;
+        isDraggingRef.current = true;
+      }
+
+      if (hasDragged) {
+        const nextPos = startPos - dy / ROW_HEIGHT;
+        posRef.current = nextPos;
+        targetRef.current = nextPos;
+        renderDrum(nextPos);
       }
     };
 
-    const handleUp = () => {
+    const cleanup = () => {
       window.removeEventListener('pointermove', handleMove);
       window.removeEventListener('pointerup', handleUp);
-      window.removeEventListener('pointercancel', handleUp);
+      window.removeEventListener('pointercancel', handleCancel);
+      isDraggingRef.current = false;
+      try {
+        if (drumEl.hasPointerCapture?.(e.pointerId)) {
+          drumEl.releasePointerCapture(e.pointerId);
+        }
+      } catch {
+        // Ignore
+      }
+    };
+
+    const handleUp = (upEvent) => {
+      cleanup();
+
+      if (!hasDragged) {
+        const rect = drumEl.getBoundingClientRect();
+        const offsetFromCenter = upEvent.clientY - (rect.top + rect.height / 2);
+        const baseIdx = Math.round(targetRef.current);
+        if (offsetFromCenter < -(ROW_HEIGHT / 2)) {
+          targetRef.current = baseIdx - 1;
+        } else if (offsetFromCenter > ROW_HEIGHT / 2) {
+          targetRef.current = baseIdx + 1;
+        } else {
+          targetRef.current = baseIdx;
+        }
+        ensureAnimating();
+        return;
+      }
+
+      const now = performance.now();
+      const recent = samples.filter((s) => now - s.t <= 80);
+      let momentumRows = 0;
+      if (recent.length >= 2) {
+        const oldest = recent[0];
+        const newest = recent[recent.length - 1];
+        const dt = newest.t - oldest.t;
+        if (dt >= 8) {
+          const rowsPerMs = -(newest.y - oldest.y) / ROW_HEIGHT / dt;
+          momentumRows = Math.max(-4, Math.min(4, rowsPerMs * 160));
+        }
+      }
+
+      targetRef.current = Math.round(posRef.current + momentumRows);
+      ensureAnimating();
+    };
+
+    const handleCancel = () => {
+      cleanup();
+      targetRef.current = Math.round(posRef.current);
+      ensureAnimating();
     };
 
     window.addEventListener('pointermove', handleMove);
     window.addEventListener('pointerup', handleUp);
-    window.addEventListener('pointercancel', handleUp);
+    window.addEventListener('pointercancel', handleCancel);
   };
 
   const handleDrumKeyDown = (e) => {
     if (e.key === 'ArrowUp') {
       e.preventDefault();
-      stepHour(-1);
+      targetRef.current = Math.round(targetRef.current) - 1;
+      ensureAnimating();
     } else if (e.key === 'ArrowDown') {
       e.preventDefault();
-      stepHour(1);
+      targetRef.current = Math.round(targetRef.current) + 1;
+      ensureAnimating();
     } else if (e.key === 'Enter') {
       e.preventDefault();
       e.stopPropagation();
@@ -169,8 +357,10 @@ export default function DateTimePicker({
     }
   };
 
-  const isPrevMonthDisabled = viewYear < MIN_VIEW_YEAR || (viewYear === MIN_VIEW_YEAR && viewMonth <= 0);
-  const isNextMonthDisabled = viewYear > MAX_VIEW_YEAR || (viewYear === MAX_VIEW_YEAR && viewMonth >= 11);
+  const isPrevMonthDisabled =
+    viewYear < MIN_VIEW_YEAR || (viewYear === MIN_VIEW_YEAR && viewMonth <= 0);
+  const isNextMonthDisabled =
+    viewYear > MAX_VIEW_YEAR || (viewYear === MAX_VIEW_YEAR && viewMonth >= 11);
 
   const handlePrevMonth = () => {
     if (isPrevMonthDisabled) return;
@@ -202,9 +392,6 @@ export default function DateTimePicker({
     [holidays, districtName]
   );
 
-  const prevHour = draftHour === 1 ? 12 : draftHour - 1;
-  const nextHour = draftHour === 12 ? 1 : draftHour + 1;
-
   return (
     <div
       ref={popoverRef}
@@ -220,11 +407,11 @@ export default function DateTimePicker({
         top: 'calc(100% + 10px)',
         right: 0,
         zIndex: 50,
-        width: 'min(296px, calc(100vw - 24px))',
+        width: 'min(460px, calc(100vw - 24px))',
         maxHeight: 'calc(100dvh - 90px)',
         overflowY: 'auto',
         overscrollBehavior: 'contain',
-        padding: '16px 16px 14px 16px',
+        padding: '20px',
         borderRadius: '22px',
         userSelect: 'none',
         fontFamily: "'Plus Jakarta Sans', sans-serif",
@@ -237,425 +424,391 @@ export default function DateTimePicker({
           'inset 0 1px 0 0 rgba(255, 255, 255, 0.16), inset 0 -1px 0 0 rgba(255, 255, 255, 0.04), 0 24px 56px rgba(0, 0, 0, 0.78)',
       }}
     >
-      {/* Calendar Header */}
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          marginBottom: '14px',
-        }}
-      >
-        <button
-          type="button"
-          onClick={handlePrevMonth}
-          disabled={isPrevMonthDisabled}
-          aria-label="Previous month"
-          className="dtp-nav-btn"
-          style={{
-            width: '30px',
-            height: '30px',
-            borderRadius: '9999px',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            cursor: isPrevMonthDisabled ? 'not-allowed' : 'pointer',
-          }}
-        >
-          <ChevronLeft size={15} strokeWidth={1.8} aria-hidden="true" />
-        </button>
-
-        <span
-          style={{
-            fontSize: '15px',
-            fontWeight: 600,
-            lineHeight: 1.2,
-            letterSpacing: '-0.01em',
-            color: '#F4F4F5',
-          }}
-        >
-          {FULL_MONTHS[viewMonth]} {viewYear}
-        </span>
-
-        <button
-          type="button"
-          onClick={handleNextMonth}
-          disabled={isNextMonthDisabled}
-          aria-label="Next month"
-          className="dtp-nav-btn"
-          style={{
-            width: '30px',
-            height: '30px',
-            borderRadius: '9999px',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            cursor: isNextMonthDisabled ? 'not-allowed' : 'pointer',
-          }}
-        >
-          <ChevronRight size={15} strokeWidth={1.8} aria-hidden="true" />
-        </button>
-      </div>
-
-      {/* Weekday Row */}
+      {/* Two-Column Body: 264px Calendar | 1px Divider | Time Column */}
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(7, 1fr)',
-          textAlign: 'center',
-          marginBottom: '8px',
+          gridTemplateColumns: '264px 1px 1fr',
+          columnGap: '20px',
+          alignItems: 'stretch',
         }}
       >
-        {WEEKDAYS.map((dayLabel) => (
-          <span
-            key={dayLabel}
+        {/* Left Column: Calendar (264px) */}
+        <div style={{ width: '264px' }}>
+          <div
             style={{
-              fontSize: '11.5px',
-              fontWeight: 500,
-              lineHeight: 1,
-              letterSpacing: '0.01em',
-              color: '#8A8A93',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              marginBottom: '14px',
             }}
           >
-            {dayLabel}
-          </span>
-        ))}
-      </div>
-
-      {/* 7-Column Calendar Day Grid */}
-      <div
-        style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(7, 1fr)',
-          rowGap: '4px',
-          columnGap: '2px',
-        }}
-      >
-        {calendarCells.map((cell) => {
-          const isSelected = cell.dateStr === draftDate;
-          const isToday = cell.dateStr === todayStr;
-          const holidayBoost =
-            !isSelected && cell.isCurrentMonth && !cell.isDisabled
-              ? holidayMap.get(cell.dateStr)
-              : undefined;
-
-          let dayStyle = {
-            width: '34px',
-            height: '34px',
-            borderRadius: '9999px',
-            margin: '0 auto',
-            position: 'relative',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            fontVariantNumeric: 'tabular-nums',
-            fontSize: '13px',
-            lineHeight: 1,
-            cursor: cell.isDisabled ? 'not-allowed' : 'pointer',
-            padding: 0,
-            background: 'transparent',
-            border: '1px solid transparent',
-            color: cell.isCurrentMonth ? '#E4E4E7' : '#52525B',
-            fontWeight: cell.isCurrentMonth ? 500 : 400,
-          };
-
-          if (isSelected) {
-            dayStyle = {
-              ...dayStyle,
-              background: '#F4F4F5',
-              border: '1px solid #FFFFFF',
-              color: '#0E0E10',
-              fontWeight: 700,
-              boxShadow:
-                '0 2px 10px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.10)',
-            };
-          } else if (isToday) {
-            dayStyle = {
-              ...dayStyle,
-              border: '1px solid rgba(255, 255, 255, 0.28)',
-            };
-          }
-
-          const stateClass = isSelected
-            ? ''
-            : cell.isCurrentMonth
-            ? 'dtp-day-btn--current'
-            : 'dtp-day-btn--outside';
-
-          return (
             <button
-              key={cell.dateStr}
               type="button"
-              disabled={cell.isDisabled}
-              aria-label={cell.dateStr}
-              aria-pressed={isSelected}
-              onClick={() => {
-                if (cell.isDisabled) return;
-                setDraftDate(cell.dateStr);
-                if (!cell.isCurrentMonth) {
-                  const clamped = clampViewYearMonth(cell.year, cell.month);
-                  setViewYear(clamped.year);
-                  setViewMonth(clamped.month);
-                }
+              onClick={handlePrevMonth}
+              disabled={isPrevMonthDisabled}
+              aria-label="Previous month"
+              className="dtp-nav-btn"
+              style={{
+                width: '30px',
+                height: '30px',
+                borderRadius: '9999px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                cursor: isPrevMonthDisabled ? 'not-allowed' : 'pointer',
               }}
-              className={`dtp-day-btn ${stateClass}`}
-              style={dayStyle}
             >
-              <span>{cell.day}</span>
-
-              {isSelected && (
-                <span
-                  aria-hidden="true"
-                  style={{
-                    width: '3px',
-                    height: '3px',
-                    background: '#18181B',
-                    position: 'absolute',
-                    bottom: '3.5px',
-                    left: '50%',
-                    transform: 'translateX(-50%)',
-                    borderRadius: '9999px',
-                    pointerEvents: 'none',
-                  }}
-                />
-              )}
-
-              {holidayBoost !== undefined && (
-                <span
-                  aria-hidden="true"
-                  style={{
-                    width: '3px',
-                    height: '3px',
-                    background: holidayBoost >= 40 ? '#E4E4E7' : '#71717A',
-                    position: 'absolute',
-                    bottom: '2.5px',
-                    left: '50%',
-                    transform: 'translateX(-50%)',
-                    borderRadius: '9999px',
-                    pointerEvents: 'none',
-                  }}
-                />
-              )}
+              <ChevronLeft size={15} strokeWidth={1.8} aria-hidden="true" />
             </button>
-          );
-        })}
-      </div>
 
-      {/* Neutral Hairline Divider */}
-      <div
-        aria-hidden="true"
-        style={{
-          height: '1px',
-          width: '100%',
-          margin: '12px 0 11px 0',
-          background:
-            'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.11) 14%, rgba(255, 255, 255, 0.11) 86%, transparent 100%)',
-        }}
-      />
+            <span
+              style={{
+                fontSize: '15px',
+                fontWeight: 600,
+                lineHeight: 1.2,
+                letterSpacing: '-0.01em',
+                color: '#F4F4F5',
+              }}
+            >
+              {FULL_MONTHS[viewMonth]} {viewYear}
+            </span>
 
-      {/* Time Selector Header */}
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          gap: '6px',
-          marginBottom: '10px',
-        }}
-      >
-        <Clock size={13} strokeWidth={1.8} color="#8A8A93" aria-hidden="true" />
-        <span
-          style={{
-            fontSize: '12.5px',
-            fontWeight: 500,
-            lineHeight: 1,
-            color: '#A1A1AA',
-          }}
-        >
-          Select Time
-        </span>
-      </div>
+            <button
+              type="button"
+              onClick={handleNextMonth}
+              disabled={isNextMonthDisabled}
+              aria-label="Next month"
+              className="dtp-nav-btn"
+              style={{
+                width: '30px',
+                height: '30px',
+                borderRadius: '9999px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                cursor: isNextMonthDisabled ? 'not-allowed' : 'pointer',
+              }}
+            >
+              <ChevronRight size={15} strokeWidth={1.8} aria-hidden="true" />
+            </button>
+          </div>
 
-      {/* Hour Drum + AM/PM Control Row */}
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          gap: '16px',
-        }}
-      >
-        {/* Matte-Black Cylindrical Hour Drum */}
-        <div
-          ref={hourDrumRef}
-          tabIndex={0}
-          role="spinbutton"
-          aria-label="Hour"
-          aria-valuemin={1}
-          aria-valuemax={12}
-          aria-valuenow={draftHour}
-          onPointerDown={handleDrumPointerDown}
-          onKeyDown={handleDrumKeyDown}
-          className="dtp-drum"
-          style={{
-            width: '82px',
-            height: '96px',
-            borderRadius: '14px',
-            position: 'relative',
-            overflow: 'hidden',
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            justifyContent: 'center',
-            outline: 'none',
-            touchAction: 'none',
-            cursor: 'ns-resize',
-            background:
-              'linear-gradient(180deg, rgba(10, 10, 12, 0.92) 0%, rgba(30, 30, 34, 0.85) 50%, rgba(10, 10, 12, 0.92) 100%)',
-            boxShadow:
-              'inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(255, 255, 255, 0.05), inset 0 18px 20px -8px rgba(0, 0, 0, 0.78), inset 0 -18px 20px -8px rgba(0, 0, 0, 0.78)',
-          }}
-        >
-          <button
-            type="button"
-            tabIndex={-1}
-            aria-label="Previous hour"
-            onClick={() => stepHour(-1)}
-            style={{
-              position: 'absolute',
-              top: '-6px',
-              cursor: 'pointer',
-              fontSize: '24px',
-              fontWeight: 500,
-              lineHeight: 1,
-              letterSpacing: '-0.02em',
-              color: 'rgba(161, 161, 170, 0.45)',
-              fontVariantNumeric: 'tabular-nums',
-              background: 'transparent',
-              border: 'none',
-              padding: 0,
-              zIndex: 1,
-            }}
-          >
-            {String(prevHour).padStart(2, '0')}
-          </button>
-
-          <span
-            style={{
-              fontSize: '32px',
-              fontWeight: 600,
-              lineHeight: 1,
-              letterSpacing: '-0.02em',
-              color: '#FFFFFF',
-              fontVariantNumeric: 'tabular-nums',
-              pointerEvents: 'none',
-            }}
-          >
-            {String(draftHour).padStart(2, '0')}
-          </span>
-
-          <button
-            type="button"
-            tabIndex={-1}
-            aria-label="Next hour"
-            onClick={() => stepHour(1)}
-            style={{
-              position: 'absolute',
-              bottom: '-6px',
-              cursor: 'pointer',
-              fontSize: '24px',
-              fontWeight: 500,
-              lineHeight: 1,
-              letterSpacing: '-0.02em',
-              color: 'rgba(161, 161, 170, 0.45)',
-              fontVariantNumeric: 'tabular-nums',
-              background: 'transparent',
-              border: 'none',
-              padding: 0,
-              zIndex: 1,
-            }}
-          >
-            {String(nextHour).padStart(2, '0')}
-          </button>
-
-          {/* Top & Bottom Vignette Fades */}
           <div
-            aria-hidden="true"
             style={{
-              position: 'absolute',
-              top: 0,
-              left: 0,
-              right: 0,
-              height: '22px',
-              background:
-                'linear-gradient(180deg, rgba(12, 12, 14, 0.72) 0%, transparent 100%)',
-              pointerEvents: 'none',
-              zIndex: 2,
+              display: 'grid',
+              gridTemplateColumns: 'repeat(7, 1fr)',
+              textAlign: 'center',
+              marginBottom: '8px',
             }}
-          />
-          <div
-            aria-hidden="true"
-            style={{
-              position: 'absolute',
-              bottom: 0,
-              left: 0,
-              right: 0,
-              height: '22px',
-              background:
-                'linear-gradient(0deg, rgba(12, 12, 14, 0.72) 0%, transparent 100%)',
-              pointerEvents: 'none',
-              zIndex: 2,
-            }}
-          />
-        </div>
-
-        {/* AM / PM Toggle Stack */}
-        <div
-          style={{
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: '10px',
-            width: '42px',
-            height: '96px',
-          }}
-        >
-          {['AM', 'PM'].map((period) => {
-            const isActive = draftPeriod === period;
-            return (
-              <button
-                key={period}
-                type="button"
-                aria-pressed={isActive}
-                onClick={() => setDraftPeriod(period)}
-                className={
-                  isActive ? 'dtp-period-btn--active' : 'dtp-period-btn--inactive'
-                }
+          >
+            {WEEKDAYS.map((dayLabel) => (
+              <span
+                key={dayLabel}
                 style={{
-                  width: '42px',
-                  height: '30px',
-                  borderRadius: '9px',
-                  cursor: 'pointer',
-                  transition: 'all 140ms ease',
                   fontSize: '11.5px',
-                  fontWeight: 600,
-                  letterSpacing: '0.03em',
+                  fontWeight: 500,
+                  lineHeight: 1,
+                  letterSpacing: '0.01em',
+                  color: '#8A8A93',
                 }}
               >
-                {period}
-              </button>
-            );
-          })}
+                {dayLabel}
+              </span>
+            ))}
+          </div>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(7, 1fr)',
+              rowGap: '4px',
+              columnGap: '2px',
+            }}
+          >
+            {calendarCells.map((cell) => {
+              const isSelected = cell.dateStr === draftDate;
+              const isToday = cell.dateStr === todayStr;
+              const holidayBoost =
+                !isSelected && cell.isCurrentMonth && !cell.isDisabled
+                  ? holidayMap.get(cell.dateStr)
+                  : undefined;
+
+              let dayStyle = {
+                width: '34px',
+                height: '34px',
+                borderRadius: '9999px',
+                margin: '0 auto',
+                position: 'relative',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                fontVariantNumeric: 'tabular-nums',
+                fontSize: '13px',
+                lineHeight: 1,
+                cursor: cell.isDisabled ? 'not-allowed' : 'pointer',
+                padding: 0,
+                background: 'transparent',
+                border: '1px solid transparent',
+                color: cell.isCurrentMonth ? '#E4E4E7' : '#52525B',
+                fontWeight: cell.isCurrentMonth ? 500 : 400,
+              };
+
+              if (isSelected) {
+                dayStyle = {
+                  ...dayStyle,
+                  background: '#F4F4F5',
+                  border: '1px solid #FFFFFF',
+                  color: '#0E0E10',
+                  fontWeight: 700,
+                  boxShadow:
+                    '0 2px 10px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.10)',
+                };
+              } else if (isToday) {
+                dayStyle = {
+                  ...dayStyle,
+                  border: '1px solid rgba(255, 255, 255, 0.28)',
+                };
+              }
+
+              const stateClass = isSelected
+                ? ''
+                : cell.isCurrentMonth
+                ? 'dtp-day-btn--current'
+                : 'dtp-day-btn--outside';
+
+              return (
+                <button
+                  key={cell.dateStr}
+                  type="button"
+                  disabled={cell.isDisabled}
+                  aria-label={cell.dateStr}
+                  aria-pressed={isSelected}
+                  onClick={() => {
+                    if (cell.isDisabled) return;
+                    setDraftDate(cell.dateStr);
+                    if (!cell.isCurrentMonth) {
+                      const clamped = clampViewYearMonth(cell.year, cell.month);
+                      setViewYear(clamped.year);
+                      setViewMonth(clamped.month);
+                    }
+                  }}
+                  className={`dtp-day-btn ${stateClass}`}
+                  style={dayStyle}
+                >
+                  <span>{cell.day}</span>
+
+                  {isSelected && (
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        width: '3px',
+                        height: '3px',
+                        background: '#18181B',
+                        position: 'absolute',
+                        bottom: '3.5px',
+                        left: '50%',
+                        transform: 'translateX(-50%)',
+                        borderRadius: '9999px',
+                        pointerEvents: 'none',
+                      }}
+                    />
+                  )}
+
+                  {holidayBoost !== undefined && (
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        width: '3px',
+                        height: '3px',
+                        background: holidayBoost >= 40 ? '#E4E4E7' : '#71717A',
+                        position: 'absolute',
+                        bottom: '2.5px',
+                        left: '50%',
+                        transform: 'translateX(-50%)',
+                        borderRadius: '9999px',
+                        pointerEvents: 'none',
+                      }}
+                    />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* 1px Vertical Divider */}
+        <div
+          aria-hidden="true"
+          style={{
+            width: '1px',
+            background:
+              'linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.12) 15%, rgba(255, 255, 255, 0.12) 85%, transparent 100%)',
+          }}
+        />
+
+        {/* Right Column: "Select time", Hour Drum, Stacked AM / PM */}
+        <div
+          style={{
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '6px',
+              marginBottom: '12px',
+            }}
+          >
+            <Clock size={13} strokeWidth={1.8} color="#8A8A93" aria-hidden="true" />
+            <span
+              style={{
+                fontSize: '12.5px',
+                fontWeight: 500,
+                lineHeight: 1,
+                color: '#A1A1AA',
+              }}
+            >
+              Select time
+            </span>
+          </div>
+
+          {/* 96px-tall Smooth Physics Hour Drum (32px rows) */}
+          <div
+            ref={hourDrumRef}
+            tabIndex={0}
+            role="spinbutton"
+            aria-label="Hour"
+            aria-valuemin={1}
+            aria-valuemax={12}
+            aria-valuenow={settledHour}
+            onPointerDown={handleDrumPointerDown}
+            onKeyDown={handleDrumKeyDown}
+            className="dtp-drum"
+            style={{
+              width: '88px',
+              height: '96px',
+              borderRadius: '14px',
+              position: 'relative',
+              overflow: 'hidden',
+              outline: 'none',
+              touchAction: 'none',
+              cursor: 'ns-resize',
+              background:
+                'linear-gradient(180deg, rgba(10, 10, 12, 0.92) 0%, rgba(30, 30, 34, 0.85) 50%, rgba(10, 10, 12, 0.92) 100%)',
+              boxShadow:
+                'inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(255, 255, 255, 0.05), inset 0 18px 20px -8px rgba(0, 0, 0, 0.78), inset 0 -18px 20px -8px rgba(0, 0, 0, 0.78)',
+            }}
+          >
+            {VISIBLE_SLOTS.map((slotIdx) => (
+              <div
+                key={slotIdx}
+                ref={(el) => {
+                  slotRefs.current[slotIdx] = el;
+                }}
+                style={{
+                  position: 'absolute',
+                  top: '50%',
+                  left: 0,
+                  right: 0,
+                  height: `${ROW_HEIGHT}px`,
+                  marginTop: `-${ROW_HEIGHT / 2}px`,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: '#FFFFFF',
+                  fontWeight: 600,
+                  lineHeight: 1,
+                  letterSpacing: '-0.02em',
+                  fontVariantNumeric: 'tabular-nums',
+                  pointerEvents: 'none',
+                  willChange: 'transform, opacity, font-size',
+                }}
+              />
+            ))}
+
+            {/* Top & Bottom Vignette Fades */}
+            <div
+              aria-hidden="true"
+              style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '20px',
+                background:
+                  'linear-gradient(180deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
+                pointerEvents: 'none',
+                zIndex: 2,
+              }}
+            />
+            <div
+              aria-hidden="true"
+              style={{
+                position: 'absolute',
+                bottom: 0,
+                left: 0,
+                right: 0,
+                height: '20px',
+                background:
+                  'linear-gradient(0deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
+                pointerEvents: 'none',
+                zIndex: 2,
+              }}
+            />
+          </div>
+
+          {/* Stacked AM / PM Buttons Below Drum */}
+          <div
+            style={{
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '8px',
+              marginTop: '12px',
+              width: '88px',
+            }}
+          >
+            {['AM', 'PM'].map((period) => {
+              const isActive = draftPeriod === period;
+              return (
+                <button
+                  key={period}
+                  type="button"
+                  aria-pressed={isActive}
+                  onClick={() => setDraftPeriod(period)}
+                  className={
+                    isActive ? 'dtp-period-btn--active' : 'dtp-period-btn--inactive'
+                  }
+                  style={{
+                    width: '100%',
+                    height: '30px',
+                    borderRadius: '9px',
+                    cursor: 'pointer',
+                    transition: 'all 140ms ease',
+                    fontSize: '11.5px',
+                    fontWeight: 600,
+                    letterSpacing: '0.03em',
+                  }}
+                >
+                  {period}
+                </button>
+              );
+            })}
+          </div>
         </div>
       </div>
 
-      {/* Full-Width Matte Apply Pill */}
+      {/* Full-Width Matte Apply Pill Spanning Both Columns */}
       <button
         type="button"
         onClick={commitAndClose}
         className="dtp-apply-btn"
         style={{
-          marginTop: '14px',
+          marginTop: '16px',
           width: '100%',
           height: '40px',
           borderRadius: '9999px',

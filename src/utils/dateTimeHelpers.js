@@ -92,6 +92,27 @@ export function formatIsoDate(year, monthIndex, day) {
   return `${year}-${String(monthIndex + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
 }
 
+const WEEKDAYS_SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+/**
+ * Top-bar date button readout: "{Ddd}, {D} {Mon}" for current year, or "{Ddd}, {D} {Mon} {YYYY}" otherwise.
+ */
+export function formatTopBarDate(dateStr, currentYear = new Date().getFullYear()) {
+  const { year, month, day } = parseDateParts(dateStr);
+  const dt = new Date(year, month, day);
+  const ddd = WEEKDAYS_SHORT[dt.getDay()];
+  const mon = SHORT_MONTHS[month] || SHORT_MONTHS[0];
+  return year === currentYear ? `${ddd}, ${day} ${mon}` : `${ddd}, ${day} ${mon} ${year}`;
+}
+
+/**
+ * Top-bar time button readout: "{h} {AM/PM}" (e.g. "7 PM").
+ */
+export function formatTopBarTime(time24) {
+  const { hour12, period } = parseTime24To12(time24);
+  return `${hour12} ${period}`;
+}
+
 /**
  * Desktop pill readout: "{DD} {Mon} {YYYY} • {hh}:{mm} {AM/PM}" (e.g. "12 Dec 2026 • 07:00 PM").
  */

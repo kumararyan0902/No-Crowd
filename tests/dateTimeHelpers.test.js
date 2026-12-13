@@ -5,6 +5,8 @@ import {
   getCurrentHourTimeString,
   parseTime24To12,
   formatTime12To24,
+  formatTopBarDate,
+  formatTopBarTime,
   formatCommandPillDateTime,
   formatCommandPillDateTimeShort,
   buildCalendarCells,
@@ -34,6 +36,13 @@ test('parseTime24To12 and formatTime12To24 convert 12-hour and 24-hour edges acc
 });
 
 test('command pill date-time formatters output exact desktop and <480px short strings', () => {
+  assert.equal(formatTopBarDate('2026-12-12', 2026), 'Sat, 12 Dec');
+  assert.equal(formatTopBarDate('2026-12-13', 2026), 'Sun, 13 Dec');
+  assert.equal(formatTopBarDate('2027-01-05', 2026), 'Tue, 5 Jan 2027');
+  assert.equal(formatTopBarTime('19:00'), '7 PM');
+  assert.equal(formatTopBarTime('00:00'), '12 AM');
+  assert.equal(formatTopBarTime('12:00'), '12 PM');
+
   assert.equal(formatCommandPillDateTime('2026-12-12', '19:00'), '12 Dec 2026 • 07:00 PM');
   assert.equal(formatCommandPillDateTime('2026-01-05', '00:00'), '05 Jan 2026 • 12:00 AM');
 

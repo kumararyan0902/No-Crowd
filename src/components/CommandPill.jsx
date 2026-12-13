@@ -4,12 +4,13 @@ import {
   CornerDownLeft,
   ArrowLeft,
   Calendar,
+  Clock,
   ChevronDown,
 } from 'lucide-react';
 import DateTimePicker from './DateTimePicker';
 import {
-  formatCommandPillDateTime,
-  formatCommandPillDateTimeShort,
+  formatTopBarDate,
+  formatTopBarTime,
 } from '../utils/dateTimeHelpers';
 
 const POPULAR_DISTRICTS = ['Puri', 'Khordha', 'Panjim', 'Margao'];
@@ -31,7 +32,8 @@ export default function CommandPill({
   errorMessage,
 }) {
   const [isPickerOpen, setIsPickerOpen] = useState(false);
-  const triggerRef = useRef(null);
+  const dateTriggerRef = useRef(null);
+  const timeTriggerRef = useRef(null);
 
   useEffect(() => {
     if (!isDistrictView) {
@@ -132,14 +134,14 @@ export default function CommandPill({
   }
 
   return (
-    <div className="fixed top-[20px] left-[12px] max-w-[calc(100vw-24px)] sm:left-[20px] sm:max-w-[calc(100vw-40px)] z-20 flex flex-col items-start pointer-events-none">
+    <div className="fixed top-[20px] left-[12px] max-w-[calc(100vw-24px)] lg:left-[20px] lg:max-w-[calc(100vw-40px)] z-20 flex flex-col items-start pointer-events-none">
       <div
         style={{
           position: 'relative',
           display: 'flex',
           alignItems: 'center',
           height: '44px',
-          padding: '0 14px',
+          padding: '0 4px 0 14px',
           borderRadius: '9999px',
           background:
             'linear-gradient(180deg, rgba(28, 28, 31, 0.92) 0%, rgba(18, 18, 20, 0.95) 100%)',
@@ -150,7 +152,7 @@ export default function CommandPill({
             'inset 0 1px 0 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 0 rgba(255, 255, 255, 0.03), 0 10px 28px rgba(0, 0, 0, 0.65)',
           fontFamily: "'Plus Jakarta Sans', sans-serif",
         }}
-        className="pointer-events-auto max-w-full min-w-[min(296px,calc(100vw-24px))]"
+        className="pointer-events-auto max-w-full"
       >
         <form
           onSubmit={handleFormSubmit}
@@ -165,6 +167,16 @@ export default function CommandPill({
           >
             <ArrowLeft size={16} aria-hidden="true" />
           </button>
+
+          <div
+            style={{
+              width: '1px',
+              height: '18px',
+              backgroundColor: 'rgba(255, 255, 255, 0.12)',
+              flexShrink: 0,
+            }}
+            aria-hidden="true"
+          />
 
           <button
             type="button"
@@ -192,7 +204,7 @@ export default function CommandPill({
               letterSpacing: '-0.01em',
               color: '#F4F4F5',
             }}
-            className="flex-1 min-w-[72px] sm:flex-none sm:w-[170px] bg-transparent border-none placeholder:text-[#71717A] focus:outline-none truncate"
+            className="flex-1 min-w-[72px] lg:flex-none lg:w-[164px] bg-transparent border-none placeholder:text-[#71717A] focus:outline-none truncate pr-2"
           />
         </form>
 
@@ -201,29 +213,29 @@ export default function CommandPill({
             width: '1px',
             height: '18px',
             backgroundColor: 'rgba(255, 255, 255, 0.12)',
-            margin: '0 12px',
             flexShrink: 0,
           }}
           aria-hidden="true"
         />
 
         <button
-          ref={triggerRef}
+          ref={dateTriggerRef}
           type="button"
           data-open={isPickerOpen ? 'true' : 'false'}
           aria-expanded={isPickerOpen}
           aria-haspopup="dialog"
-          aria-label="Select prediction date and time"
+          aria-label="Select prediction date"
           onClick={() => setIsPickerOpen((prev) => !prev)}
           className="cmd-dt-trigger shrink-0"
           style={{
             position: 'relative',
             display: 'inline-flex',
             alignItems: 'center',
-            gap: '8px',
+            gap: '7px',
+            height: '100%',
             background: 'transparent',
             border: 'none',
-            padding: '4px 2px',
+            padding: '0 12px',
             cursor: 'pointer',
             whiteSpace: 'nowrap',
             fontFamily: "'Plus Jakarta Sans', sans-serif",
@@ -246,12 +258,76 @@ export default function CommandPill({
               color: '#F4F4F5',
             }}
           >
-            <span className="hidden min-[480px]:inline">
-              {formatCommandPillDateTime(selectedDate, selectedTime)}
-            </span>
-            <span className="inline min-[480px]:hidden">
-              {formatCommandPillDateTimeShort(selectedDate, selectedTime)}
-            </span>
+            {formatTopBarDate(selectedDate)}
+          </span>
+          <span
+            aria-hidden="true"
+            className="cmd-dt-rim"
+            style={{
+              position: 'absolute',
+              bottom: '1px',
+              left: '12px',
+              right: '12px',
+              height: '1px',
+              background:
+                'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%)',
+              pointerEvents: 'none',
+              transition: 'opacity 150ms ease',
+            }}
+          />
+        </button>
+
+        <div
+          style={{
+            width: '1px',
+            height: '18px',
+            backgroundColor: 'rgba(255, 255, 255, 0.12)',
+            flexShrink: 0,
+          }}
+          aria-hidden="true"
+        />
+
+        <button
+          ref={timeTriggerRef}
+          type="button"
+          data-open={isPickerOpen ? 'true' : 'false'}
+          aria-expanded={isPickerOpen}
+          aria-haspopup="dialog"
+          aria-label="Select prediction hour"
+          onClick={() => setIsPickerOpen((prev) => !prev)}
+          className="cmd-dt-trigger shrink-0"
+          style={{
+            position: 'relative',
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '7px',
+            height: '100%',
+            background: 'transparent',
+            border: 'none',
+            padding: '0 12px',
+            cursor: 'pointer',
+            whiteSpace: 'nowrap',
+            fontFamily: "'Plus Jakarta Sans', sans-serif",
+          }}
+        >
+          <Clock
+            size={15}
+            strokeWidth={1.75}
+            color={isPickerOpen ? '#FFFFFF' : '#A1A1AA'}
+            aria-hidden="true"
+          />
+          <span
+            className="tabular-nums"
+            style={{
+              fontFamily: "'Plus Jakarta Sans', sans-serif",
+              fontSize: '13.5px',
+              fontWeight: 500,
+              lineHeight: 1.2,
+              letterSpacing: '-0.01em',
+              color: '#F4F4F5',
+            }}
+          >
+            {formatTopBarTime(selectedTime)}
           </span>
           <ChevronDown
             size={14}
@@ -268,9 +344,9 @@ export default function CommandPill({
             className="cmd-dt-rim"
             style={{
               position: 'absolute',
-              bottom: '-1px',
-              left: '10%',
-              right: '10%',
+              bottom: '1px',
+              left: '12px',
+              right: '12px',
               height: '1px',
               background:
                 'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%)',
@@ -286,7 +362,7 @@ export default function CommandPill({
             selectedTime={selectedTime}
             holidays={holidays}
             districtName={districtName}
-            triggerRef={triggerRef}
+            triggerRefs={[dateTriggerRef, timeTriggerRef]}
             onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
             onClose={() => setIsPickerOpen(false)}
           />
