@@ -1,0 +1,4202 @@
+[
+  {
+    "lat": 19.9908662,
+    "lng": 85.8063348,
+    "type": "station",
+    "name": "Birpurusottampur",
+    "name_en": null
+  },
+  {
+    "lat": 19.6691882,
+    "lng": 85.4436346,
+    "type": "attraction",
+    "name": "Satpada",
+    "name_en": null
+  },
+  {
+    "lat": 19.6654644,
+    "lng": 85.2140531,
+    "type": "attraction",
+    "name": "Kalijai Island",
+    "name_en": null
+  },
+  {
+    "lat": 19.6799667,
+    "lng": 85.4984258,
+    "type": "attraction",
+    "name": "Sipakuda",
+    "name_en": null
+  },
+  {
+    "lat": 19.7948645,
+    "lng": 85.8184055,
+    "type": "museum",
+    "name": "Swami Parvananda Museum",
+    "name_en": null
+  },
+  {
+    "lat": 19.7970994,
+    "lng": 85.8258784,
+    "type": "police",
+    "name": "Sea Beach Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8064603,
+    "lng": 85.8234404,
+    "type": "hotel",
+    "name": "Marchikote Inn",
+    "name_en": null
+  },
+  {
+    "lat": 19.7963267,
+    "lng": 85.8238403,
+    "type": "hotel",
+    "name": "Hotel Sitara",
+    "name_en": null
+  },
+  {
+    "lat": 19.8128992,
+    "lng": 85.8303881,
+    "type": "fuel",
+    "name": "Grand Motor Service Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8069349,
+    "lng": 85.821671,
+    "type": "atm",
+    "name": "Central Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.7949439,
+    "lng": 85.8237921,
+    "type": "atm",
+    "name": "IDBI",
+    "name_en": null
+  },
+  {
+    "lat": 19.8074733,
+    "lng": 85.8215882,
+    "type": "hotel",
+    "name": "Hotel Samraj",
+    "name_en": null
+  },
+  {
+    "lat": 19.8091899,
+    "lng": 85.823366,
+    "type": "hotel",
+    "name": "Hotel Subhadra",
+    "name_en": null
+  },
+  {
+    "lat": 19.8087658,
+    "lng": 85.8228135,
+    "type": "police",
+    "name": "Puri Town Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.7954426,
+    "lng": 85.8188693,
+    "type": "atm",
+    "name": "SBI",
+    "name_en": null
+  },
+  {
+    "lat": 19.7934661,
+    "lng": 85.8183787,
+    "type": "alcohol",
+    "name": "Pyassa",
+    "name_en": null
+  },
+  {
+    "lat": 19.8244931,
+    "lng": 85.8575498,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.8129287,
+    "lng": 85.8306484,
+    "type": "atm",
+    "name": "SBI",
+    "name_en": null
+  },
+  {
+    "lat": 19.8129117,
+    "lng": 85.8307508,
+    "type": "hotel",
+    "name": "Hotel Sriram",
+    "name_en": null
+  },
+  {
+    "lat": 19.7955288,
+    "lng": 85.8237006,
+    "type": "hotel",
+    "name": "Hotel Basu",
+    "name_en": null
+  },
+  {
+    "lat": 19.8142651,
+    "lng": 85.8327587,
+    "type": "bank",
+    "name": "Axis Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.8076325,
+    "lng": 85.8379077,
+    "type": "restaurant",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8147662,
+    "lng": 85.8391133,
+    "type": "bus_station",
+    "name": "Puri Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8157012,
+    "lng": 85.8379388,
+    "type": "bus_station",
+    "name": "Puri Local Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 19.8086613,
+    "lng": 85.8226432,
+    "type": "bank",
+    "name": "Indian Bank",
+    "name_en": "Indian Bank"
+  },
+  {
+    "lat": 19.8099937,
+    "lng": 85.8244292,
+    "type": "atm",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.7983114,
+    "lng": 85.6464797,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7939425,
+    "lng": 85.8202923,
+    "type": "atm",
+    "name": "UCO",
+    "name_en": null
+  },
+  {
+    "lat": 19.7975529,
+    "lng": 85.6864005,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7897257,
+    "lng": 85.6205831,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8097474,
+    "lng": 85.7374095,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7565157,
+    "lng": 85.5902204,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7984083,
+    "lng": 85.6738183,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7988411,
+    "lng": 85.691011,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7968512,
+    "lng": 85.6397819,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7978684,
+    "lng": 85.6511189,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.793697,
+    "lng": 85.8196105,
+    "type": "hotel",
+    "name": "Hotel Sonali",
+    "name_en": null
+  },
+  {
+    "lat": 19.7369382,
+    "lng": 85.5606072,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8073233,
+    "lng": 85.7235197,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7272041,
+    "lng": 85.5393718,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8015088,
+    "lng": 85.6974445,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8111908,
+    "lng": 85.7478391,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7696846,
+    "lng": 85.5993801,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8064245,
+    "lng": 85.716724,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7419185,
+    "lng": 85.5694405,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7993435,
+    "lng": 85.6665363,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7023213,
+    "lng": 85.5045052,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7064069,
+    "lng": 85.5074568,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7941603,
+    "lng": 85.8211088,
+    "type": "bakery",
+    "name": "Monginis",
+    "name_en": null
+  },
+  {
+    "lat": 19.7218256,
+    "lng": 85.5285684,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8025806,
+    "lng": 85.8271855,
+    "type": "place_of_worship",
+    "name": "Catholic Centre",
+    "name_en": null
+  },
+  {
+    "lat": 19.792712,
+    "lng": 85.6308386,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8023366,
+    "lng": 85.7037634,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7392107,
+    "lng": 85.564448,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7987922,
+    "lng": 85.6563601,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7837646,
+    "lng": 85.6074661,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.6905026,
+    "lng": 85.473234,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7193121,
+    "lng": 85.524428,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7871188,
+    "lng": 85.6131084,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7793003,
+    "lng": 85.6036514,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.6671656,
+    "lng": 85.4397927,
+    "type": "hotel",
+    "name": "OTDC Panthanivas - Satapada",
+    "name_en": null
+  },
+  {
+    "lat": 19.6671519,
+    "lng": 85.439523,
+    "type": "restaurant",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8897971,
+    "lng": 85.8174491,
+    "type": "police",
+    "name": "Chandanpur Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8956313,
+    "lng": 85.8112731,
+    "type": "bus_stop",
+    "name": "Narsinghpur Sidi",
+    "name_en": null
+  },
+  {
+    "lat": 19.8079337,
+    "lng": 85.8377905,
+    "type": "station",
+    "name": "Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8905744,
+    "lng": 86.0976297,
+    "type": "hospital",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 20.1228416,
+    "lng": 85.8377424,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.890396,
+    "lng": 86.0986208,
+    "type": "post_office",
+    "name": "Konark Post Office",
+    "name_en": null
+  },
+  {
+    "lat": 19.8886104,
+    "lng": 86.0956784,
+    "type": "place_of_worship",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8888365,
+    "lng": 86.0921955,
+    "type": "police",
+    "name": "Konark Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8873635,
+    "lng": 86.0981045,
+    "type": "hotel",
+    "name": "Panthanivas",
+    "name_en": null
+  },
+  {
+    "lat": 20.0379856,
+    "lng": 85.767105,
+    "type": "station",
+    "name": "Delang",
+    "name_en": null
+  },
+  {
+    "lat": 19.6655376,
+    "lng": 85.2130879,
+    "type": "place_of_worship",
+    "name": "Sovan's & Manoj's place",
+    "name_en": null
+  },
+  {
+    "lat": 19.6525978,
+    "lng": 85.4257572,
+    "type": "place_of_worship",
+    "name": "budhi maa temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.7984753,
+    "lng": 85.6654354,
+    "type": "place_of_worship",
+    "name": "Alaranth Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.6387073,
+    "lng": 85.3170123,
+    "type": "place_of_worship",
+    "name": "Kalijai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.7985817,
+    "lng": 85.6634904,
+    "type": "fuel",
+    "name": "Omm Jageswari Pump Kisan Seva Kendra",
+    "name_en": null
+  },
+  {
+    "lat": 19.7992511,
+    "lng": 85.666893,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.9427763,
+    "lng": 85.8160362,
+    "type": "station",
+    "name": "Sakhigopal",
+    "name_en": null
+  },
+  {
+    "lat": 20.1938602,
+    "lng": 85.8600636,
+    "type": "fuel",
+    "name": "Jay Auto Center",
+    "name_en": null
+  },
+  {
+    "lat": 20.16353,
+    "lng": 85.8547393,
+    "type": "place_of_worship",
+    "name": "Sai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8037406,
+    "lng": 85.8436311,
+    "type": "hotel",
+    "name": "Swadhin Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.8047829,
+    "lng": 85.8382765,
+    "type": "confectionery",
+    "name": "Behera",
+    "name_en": null
+  },
+  {
+    "lat": 19.8676681,
+    "lng": 86.1107147,
+    "type": "restaurant",
+    "name": "Wooden Restaurant",
+    "name_en": null
+  },
+  {
+    "lat": 19.8880862,
+    "lng": 86.0980448,
+    "type": "restaurant",
+    "name": "Gitanjali restaurant",
+    "name_en": null
+  },
+  {
+    "lat": 19.8904844,
+    "lng": 86.1002445,
+    "type": "hotel",
+    "name": "Hotel Sun Village",
+    "name_en": null
+  },
+  {
+    "lat": 19.8893975,
+    "lng": 86.100556,
+    "type": "hotel",
+    "name": "Hotel Deluxe",
+    "name_en": null
+  },
+  {
+    "lat": 19.8031552,
+    "lng": 85.8430449,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8890347,
+    "lng": 86.1004002,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8658261,
+    "lng": 86.1113774,
+    "type": "bus_stop",
+    "name": "Chandrabhaga beach",
+    "name_en": null
+  },
+  {
+    "lat": 19.8057903,
+    "lng": 85.8429615,
+    "type": "bakery",
+    "name": "Orissa Bakery",
+    "name_en": null
+  },
+  {
+    "lat": 19.8042285,
+    "lng": 85.8435745,
+    "type": "hotel",
+    "name": "Emanuil Lodge",
+    "name_en": null
+  },
+  {
+    "lat": 19.80613,
+    "lng": 85.8372958,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8886129,
+    "lng": 86.0956062,
+    "type": "place_of_worship",
+    "name": "Navagraha temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8886152,
+    "lng": 86.0978847,
+    "type": "hotel",
+    "name": "Konark Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.8891105,
+    "lng": 86.0978388,
+    "type": "hotel",
+    "name": "Santi Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.8898258,
+    "lng": 86.100456,
+    "type": "hotel",
+    "name": "Royal Lodge",
+    "name_en": null
+  },
+  {
+    "lat": 19.8896405,
+    "lng": 86.100512,
+    "type": "hotel",
+    "name": "New Santi Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.805331,
+    "lng": 85.8432892,
+    "type": "school",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8054996,
+    "lng": 85.850899,
+    "type": "bus_stop",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8024474,
+    "lng": 85.8408392,
+    "type": "travel_agency",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.803487,
+    "lng": 85.8436374,
+    "type": "hotel",
+    "name": "Sidharth Inn",
+    "name_en": null
+  },
+  {
+    "lat": 19.8883447,
+    "lng": 86.0983457,
+    "type": "place_of_worship",
+    "name": "Maa Mangala temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8032106,
+    "lng": 85.8464605,
+    "type": "hotel",
+    "name": "Hotel Sweet Home",
+    "name_en": null
+  },
+  {
+    "lat": 19.8058731,
+    "lng": 85.8370866,
+    "type": "travel_agency",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.806166,
+    "lng": 85.842995,
+    "type": "bakery",
+    "name": "Oven Fresh",
+    "name_en": null
+  },
+  {
+    "lat": 19.8884904,
+    "lng": 86.0978901,
+    "type": "hotel",
+    "name": "Santoshi Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.8890708,
+    "lng": 86.097846,
+    "type": "hotel",
+    "name": "Sunrise Lodge",
+    "name_en": null
+  },
+  {
+    "lat": 19.8899454,
+    "lng": 86.0977507,
+    "type": "confectionery",
+    "name": "Baba",
+    "name_en": null
+  },
+  {
+    "lat": 19.8901731,
+    "lng": 86.097757,
+    "type": "travel_agency",
+    "name": "Sidi travels and cyber cafe",
+    "name_en": null
+  },
+  {
+    "lat": 19.8910401,
+    "lng": 86.09906,
+    "type": "hotel",
+    "name": "Brianchi hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.8019751,
+    "lng": 85.8368915,
+    "type": "guest_house",
+    "name": "Krishna Palace",
+    "name_en": null
+  },
+  {
+    "lat": 19.8019311,
+    "lng": 85.8316884,
+    "type": "restaurant",
+    "name": "WildGrass",
+    "name_en": null
+  },
+  {
+    "lat": 19.7923232,
+    "lng": 85.8152741,
+    "type": "hotel",
+    "name": "Hotel New Sea Hawk",
+    "name_en": null
+  },
+  {
+    "lat": 19.7936808,
+    "lng": 85.8196609,
+    "type": "hotel",
+    "name": "Hotel Pulin Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8042839,
+    "lng": 85.8490023,
+    "type": "guest_house",
+    "name": "Santana Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.797359,
+    "lng": 85.812873,
+    "type": "place_of_worship",
+    "name": "Tota Gopinatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8911414,
+    "lng": 86.0944779,
+    "type": "museum",
+    "name": "Archeological Museum, Konark",
+    "name_en": null
+  },
+  {
+    "lat": 19.7401157,
+    "lng": 85.567288,
+    "type": "school",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7529659,
+    "lng": 85.578415,
+    "type": "bus_station",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8053345,
+    "lng": 85.8516598,
+    "type": "hotel",
+    "name": "Santana",
+    "name_en": "Santana"
+  },
+  {
+    "lat": 19.7956431,
+    "lng": 85.8237325,
+    "type": "hotel",
+    "name": "Hotel Shakuntala Palace",
+    "name_en": "Hotel Shakuntala Palace"
+  },
+  {
+    "lat": 19.7936691,
+    "lng": 85.8195925,
+    "type": "restaurant",
+    "name": "Ruchira",
+    "name_en": "Ruchira"
+  },
+  {
+    "lat": 19.7955038,
+    "lng": 85.8238434,
+    "type": "restaurant",
+    "name": "Ruchira annex",
+    "name_en": "Ruchira annex"
+  },
+  {
+    "lat": 19.795287,
+    "lng": 85.8238672,
+    "type": "restaurant",
+    "name": "Bhojohori Manna",
+    "name_en": "Bhojohori Manna"
+  },
+  {
+    "lat": 19.8069848,
+    "lng": 85.8210928,
+    "type": "hotel",
+    "name": "Shree Vishnu Darshan Holiday Home",
+    "name_en": "Shree Vishnu Darshan Holiday Home"
+  },
+  {
+    "lat": 19.9035673,
+    "lng": 86.190527,
+    "type": "restaurant",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.9072397,
+    "lng": 86.1899672,
+    "type": "beverages",
+    "name": "Tea Shop",
+    "name_en": "Tea Shop"
+  },
+  {
+    "lat": 19.9003169,
+    "lng": 86.197932,
+    "type": "bank",
+    "name": "Bank of Baroda",
+    "name_en": "Bank of Baroda"
+  },
+  {
+    "lat": 19.7992557,
+    "lng": 85.6667067,
+    "type": "fuel",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.802533,
+    "lng": 85.8461476,
+    "type": "hotel",
+    "name": "Divine Beach Homestay",
+    "name_en": null
+  },
+  {
+    "lat": 19.8845258,
+    "lng": 86.0982948,
+    "type": "restaurant",
+    "name": "Okaasan",
+    "name_en": null
+  },
+  {
+    "lat": 19.7934916,
+    "lng": 85.8160756,
+    "type": "hotel",
+    "name": "HOTEL KONARK",
+    "name_en": null
+  },
+  {
+    "lat": 19.7933758,
+    "lng": 85.8153435,
+    "type": "place_of_worship",
+    "name": "ISKCON TEMPLE PURI",
+    "name_en": null
+  },
+  {
+    "lat": 19.8895763,
+    "lng": 85.8171569,
+    "type": "bus_stop",
+    "name": "Chandanpur Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.8947436,
+    "lng": 85.8015607,
+    "type": "school",
+    "name": "Bhargabi High School",
+    "name_en": null
+  },
+  {
+    "lat": 19.8958153,
+    "lng": 85.7957102,
+    "type": "place_of_worship",
+    "name": "Nilakantha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8924125,
+    "lng": 85.8072847,
+    "type": "place_of_worship",
+    "name": "Jagulai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8954907,
+    "lng": 85.8066136,
+    "type": "bank",
+    "name": "UCO Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.8932102,
+    "lng": 85.8136825,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.8879258,
+    "lng": 85.8182042,
+    "type": "restaurant",
+    "name": "Padmalaya Veg Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 20.0182016,
+    "lng": 85.7863296,
+    "type": "station",
+    "name": "Jenapur Road",
+    "name_en": null
+  },
+  {
+    "lat": 19.8894616,
+    "lng": 85.8191164,
+    "type": "halt",
+    "name": "Janakadeipur",
+    "name_en": null
+  },
+  {
+    "lat": 19.7967142,
+    "lng": 85.8258767,
+    "type": "fast_food",
+    "name": "Domino's",
+    "name_en": null
+  },
+  {
+    "lat": 19.8127102,
+    "lng": 85.825993,
+    "type": "place_of_worship",
+    "name": "Shani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8401133,
+    "lng": 85.836835,
+    "type": "place_of_worship",
+    "name": "Batamangala Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.838651,
+    "lng": 85.8367135,
+    "type": "fuel",
+    "name": "Bata Mangala Petrol Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8503637,
+    "lng": 85.8364431,
+    "type": "atm",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8536712,
+    "lng": 85.8369985,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.8657782,
+    "lng": 85.8314557,
+    "type": "station",
+    "name": "Malatipatpur",
+    "name_en": null
+  },
+  {
+    "lat": 19.7948981,
+    "lng": 85.8161266,
+    "type": "hotel",
+    "name": "Smile Holiday",
+    "name_en": "Smile holiday"
+  },
+  {
+    "lat": 19.8028303,
+    "lng": 85.8461614,
+    "type": "place_of_worship",
+    "name": "Sri Gopinath Gaudiya Math",
+    "name_en": null
+  },
+  {
+    "lat": 19.7976185,
+    "lng": 85.8343827,
+    "type": "attraction",
+    "name": "Model Beach",
+    "name_en": null
+  },
+  {
+    "lat": 19.8021386,
+    "lng": 85.840398,
+    "type": "hotel",
+    "name": "Hotel Krishna Resorts and Restaurant (pure veg)",
+    "name_en": null
+  },
+  {
+    "lat": 19.8095749,
+    "lng": 85.8240412,
+    "type": "place_of_worship",
+    "name": "Jagannath Ballav Mutt (Srikshetra Heritage site)",
+    "name_en": null
+  },
+  {
+    "lat": 19.8083931,
+    "lng": 85.82211,
+    "type": "place_of_worship",
+    "name": "Shree Chaitanya Gaudiya Math",
+    "name_en": "Shree Chaitanya Gaudiya Math"
+  },
+  {
+    "lat": 19.8568307,
+    "lng": 85.9450452,
+    "type": "restaurant",
+    "name": "Greenland",
+    "name_en": null
+  },
+  {
+    "lat": 19.8316966,
+    "lng": 85.9420268,
+    "type": "place_of_worship",
+    "name": "Shree Shree Baleswar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8902122,
+    "lng": 86.0978694,
+    "type": "bus_stop",
+    "name": "Bus to Bhubaneswar",
+    "name_en": null
+  },
+  {
+    "lat": 19.7933187,
+    "lng": 85.8186734,
+    "type": "bus_station",
+    "name": "Bus to Puri station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8872192,
+    "lng": 86.0972608,
+    "type": "ticket",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8103127,
+    "lng": 85.8150163,
+    "type": "place_of_worship",
+    "name": "Markandeya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8030777,
+    "lng": 85.8018655,
+    "type": "place_of_worship",
+    "name": "Lokanatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.1033707,
+    "lng": 85.8342063,
+    "type": "restaurant",
+    "name": "Restaurant",
+    "name_en": null
+  },
+  {
+    "lat": 19.6663099,
+    "lng": 85.4378682,
+    "type": "bus_station",
+    "name": "Satapada Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.1374041,
+    "lng": 85.7056912,
+    "type": "halt",
+    "name": "Haripurgram",
+    "name_en": null
+  },
+  {
+    "lat": 20.0900529,
+    "lng": 85.7291176,
+    "type": "station",
+    "name": "Motari",
+    "name_en": null
+  },
+  {
+    "lat": 20.0622569,
+    "lng": 85.7433142,
+    "type": "halt",
+    "name": "Kanas Road",
+    "name_en": null
+  },
+  {
+    "lat": 19.8017351,
+    "lng": 85.8325204,
+    "type": "hospital",
+    "name": "Swapu Care",
+    "name_en": null
+  },
+  {
+    "lat": 19.8146852,
+    "lng": 85.8403464,
+    "type": "hospital",
+    "name": "Sanjeevani Hospital (Puri)",
+    "name_en": null
+  },
+  {
+    "lat": 20.1178472,
+    "lng": 85.8441706,
+    "type": "clinic",
+    "name": "Usha Memorial Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.8142712,
+    "lng": 85.8299503,
+    "type": "hospital",
+    "name": "District Headquarter Hospital ,Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8112056,
+    "lng": 85.8352343,
+    "type": "hospital",
+    "name": "I.D.H, Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8144032,
+    "lng": 85.8295966,
+    "type": "hospital",
+    "name": "Government Hospital, Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8050434,
+    "lng": 85.8359869,
+    "type": "hospital",
+    "name": "K.D.M.M , Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8076253,
+    "lng": 85.8330401,
+    "type": "clinic",
+    "name": "Nilachal Nursing Home",
+    "name_en": null
+  },
+  {
+    "lat": 20.0010502,
+    "lng": 86.1982286,
+    "type": "hospital",
+    "name": "Maa Mangala Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.9958876,
+    "lng": 86.2022254,
+    "type": "hospital",
+    "name": "Agadhu Kamala Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.9885317,
+    "lng": 86.012633,
+    "type": "clinic",
+    "name": "Seva Nursing Home, Puri",
+    "name_en": null
+  },
+  {
+    "lat": 20.0338086,
+    "lng": 85.6961244,
+    "type": "hospital",
+    "name": "Government Hospital, Kalyanpur",
+    "name_en": null
+  },
+  {
+    "lat": 20.0015257,
+    "lng": 86.1979512,
+    "type": "hospital",
+    "name": "Govt Hospital, Kakatpur",
+    "name_en": null
+  },
+  {
+    "lat": 19.8003005,
+    "lng": 85.8185743,
+    "type": "clinic",
+    "name": "UPHC, Swargadwar",
+    "name_en": null
+  },
+  {
+    "lat": 19.8111378,
+    "lng": 85.8304216,
+    "type": "clinic",
+    "name": "Arogyadham Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.9296622,
+    "lng": 85.70785,
+    "type": "hospital",
+    "name": "Government Hospital, Sukal",
+    "name_en": null
+  },
+  {
+    "lat": 19.8878382,
+    "lng": 85.8501385,
+    "type": "hospital",
+    "name": "Government Hospital, Chalisbatia",
+    "name_en": null
+  },
+  {
+    "lat": 19.8003863,
+    "lng": 85.8331548,
+    "type": "hospital",
+    "name": "Chandan Hazuri Paediatric Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 20.108828,
+    "lng": 85.8343748,
+    "type": "hospital",
+    "name": "Government Hospital, Pipli",
+    "name_en": null
+  },
+  {
+    "lat": 20.1482602,
+    "lng": 85.7398669,
+    "type": "hospital",
+    "name": "Government Hospital, Harirajpur",
+    "name_en": null
+  },
+  {
+    "lat": 20.036074,
+    "lng": 85.8802047,
+    "type": "hospital",
+    "name": "Govt.Hospital,Balanga",
+    "name_en": null
+  },
+  {
+    "lat": 20.0183174,
+    "lng": 85.7525758,
+    "type": "hospital",
+    "name": "Government Hospital, Gualipada",
+    "name_en": null
+  },
+  {
+    "lat": 19.6322048,
+    "lng": 85.2623418,
+    "type": "hospital",
+    "name": "Government hospital, Krushna Prasad",
+    "name_en": null
+  },
+  {
+    "lat": 19.9846936,
+    "lng": 85.7239533,
+    "type": "hospital",
+    "name": "Government Hospital, Indipur",
+    "name_en": null
+  },
+  {
+    "lat": 20.0564483,
+    "lng": 86.002713,
+    "type": "clinic",
+    "name": "JJS Physiotherapy Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.810904,
+    "lng": 85.825702,
+    "type": "hospital",
+    "name": "Patanjali Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.8113176,
+    "lng": 85.8256128,
+    "type": "clinic",
+    "name": "Sharada Nursing Home",
+    "name_en": null
+  },
+  {
+    "lat": 19.8124944,
+    "lng": 85.834597,
+    "type": "hospital",
+    "name": "Kalara Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 20.1182804,
+    "lng": 85.8440193,
+    "type": "clinic",
+    "name": "Usha Memorial Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.811861,
+    "lng": 85.8347967,
+    "type": "clinic",
+    "name": "Girish Chandra Behra Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 20.0013158,
+    "lng": 86.2051932,
+    "type": "hospital",
+    "name": "Agadhu Kamala Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.8120735,
+    "lng": 85.8312458,
+    "type": "clinic",
+    "name": "Maa Harijana Seka Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.8016875,
+    "lng": 85.8241345,
+    "type": "hospital",
+    "name": "E-24 Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.8247793,
+    "lng": 85.8527662,
+    "type": "hospital",
+    "name": "Ramamani Multi Speciality Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.8158082,
+    "lng": 85.7416477,
+    "type": "hospital",
+    "name": "Samuka Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 20.0634345,
+    "lng": 85.9997049,
+    "type": "clinic",
+    "name": "Sanjeevini Homeopathy Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.8315158,
+    "lng": 85.862003,
+    "type": "hospital",
+    "name": "Mental Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.8171894,
+    "lng": 85.8405834,
+    "type": "clinic",
+    "name": "Gupta Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.9278299,
+    "lng": 86.1071828,
+    "type": "clinic",
+    "name": "Dr. Manoranjan Maharana Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 20.1111184,
+    "lng": 85.8326456,
+    "type": "hospital",
+    "name": "Central Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.8205404,
+    "lng": 85.8390402,
+    "type": "clinic",
+    "name": "Sri Krishna Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.9506189,
+    "lng": 86.1851444,
+    "type": "clinic",
+    "name": "Maa Managala Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.8131671,
+    "lng": 85.8319784,
+    "type": "clinic",
+    "name": "Sarala Pantholab",
+    "name_en": null
+  },
+  {
+    "lat": 19.8161689,
+    "lng": 85.8413723,
+    "type": "clinic",
+    "name": "Sahoo Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 20.0612904,
+    "lng": 86.0008478,
+    "type": "clinic",
+    "name": "Anand Nursing Home",
+    "name_en": null
+  },
+  {
+    "lat": 19.9398528,
+    "lng": 86.2248943,
+    "type": "hospital",
+    "name": "Ratnapur Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.9135656,
+    "lng": 86.153337,
+    "type": "clinic",
+    "name": "Dr. B.C Panda Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.8587345,
+    "lng": 85.9558946,
+    "type": "clinic",
+    "name": "Healthcare Centre",
+    "name_en": null
+  },
+  {
+    "lat": 19.8176939,
+    "lng": 85.8405863,
+    "type": "hospital",
+    "name": "Sri Krishna Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 20.0581321,
+    "lng": 86.0098897,
+    "type": "clinic",
+    "name": "Homeo Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 20.0558124,
+    "lng": 86.0039806,
+    "type": "clinic",
+    "name": "Ayurvedic Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.9615858,
+    "lng": 86.0351581,
+    "type": "clinic",
+    "name": "Kanakalata Seva Sadan Ayush Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 20.1061939,
+    "lng": 85.8336932,
+    "type": "clinic",
+    "name": "Dr. Reyajat Ali Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 19.8121172,
+    "lng": 85.8307868,
+    "type": "hospital",
+    "name": "Apollo Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.812752,
+    "lng": 85.842205,
+    "type": "clinic",
+    "name": "Nandalaya Arogya Ashrama Clinic and Surgic Centre",
+    "name_en": null
+  },
+  {
+    "lat": 19.817323,
+    "lng": 85.840601,
+    "type": "clinic",
+    "name": "Sai Saudamini Nursing Home",
+    "name_en": null
+  },
+  {
+    "lat": 19.823713,
+    "lng": 85.828647,
+    "type": "hospital",
+    "name": "Keya Fertility and Test Tube Baby centre",
+    "name_en": null
+  },
+  {
+    "lat": 19.811252,
+    "lng": 85.829929,
+    "type": "hospital",
+    "name": "Om Sai Eye Care Hospitals",
+    "name_en": null
+  },
+  {
+    "lat": 19.8005148,
+    "lng": 85.8449576,
+    "type": "hotel",
+    "name": "New Shankar International",
+    "name_en": null
+  },
+  {
+    "lat": 19.8890494,
+    "lng": 86.1006315,
+    "type": "bus_station",
+    "name": null,
+    "name_en": "Bus to Puri"
+  },
+  {
+    "lat": 19.8012729,
+    "lng": 85.8374899,
+    "type": "restaurant",
+    "name": "Vbrance The Food Court",
+    "name_en": null
+  },
+  {
+    "lat": 20.0131398,
+    "lng": 86.1175375,
+    "type": "school",
+    "name": "Kolar Primary School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0120334,
+    "lng": 86.1201643,
+    "type": "place_of_worship",
+    "name": "Maa Nilakantheswari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.7937544,
+    "lng": 85.8183334,
+    "type": "restaurant",
+    "name": "Ganguram Sweets",
+    "name_en": null
+  },
+  {
+    "lat": 19.7936698,
+    "lng": 85.8193526,
+    "type": "hotel",
+    "name": "Hotel Sonali",
+    "name_en": null
+  },
+  {
+    "lat": 19.8872313,
+    "lng": 86.0980671,
+    "type": "museum",
+    "name": "Arka Kshetra",
+    "name_en": null
+  },
+  {
+    "lat": 20.0650676,
+    "lng": 85.9964385,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 20.0668733,
+    "lng": 85.990804,
+    "type": "bus_station",
+    "name": "Nimapara Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.0649676,
+    "lng": 85.997832,
+    "type": "fuel",
+    "name": "Bharat Petrol Pump",
+    "name_en": null
+  },
+  {
+    "lat": 20.0681318,
+    "lng": 85.9868465,
+    "type": "fuel",
+    "name": "Reliance Petrol Pump",
+    "name_en": null
+  },
+  {
+    "lat": 20.0578856,
+    "lng": 86.0944806,
+    "type": "digital_service",
+    "name": "Jana Sewa Kendra Tulasipur",
+    "name_en": null
+  },
+  {
+    "lat": 20.0589232,
+    "lng": 86.0847902,
+    "type": "hospital",
+    "name": "Charichhaka CHC",
+    "name_en": null
+  },
+  {
+    "lat": 20.0597013,
+    "lng": 86.0850004,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0330953,
+    "lng": 86.1332121,
+    "type": "fuel",
+    "name": "Sri Bisheshwar Fuels",
+    "name_en": null
+  },
+  {
+    "lat": 20.058762,
+    "lng": 86.0857064,
+    "type": "police",
+    "name": "Charichhaka Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.0403111,
+    "lng": 86.1190678,
+    "type": "fuel",
+    "name": "Maa Baidei Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.032939,
+    "lng": 86.1337353,
+    "type": "fuel",
+    "name": "Nayahat Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.0318435,
+    "lng": 86.1351164,
+    "type": "place_of_worship",
+    "name": "Basudev Temple Nayahat",
+    "name_en": null
+  },
+  {
+    "lat": 20.0340768,
+    "lng": 86.1289637,
+    "type": "cinema",
+    "name": "Apsara Cinema Hall",
+    "name_en": null
+  },
+  {
+    "lat": 20.0343293,
+    "lng": 86.1354382,
+    "type": "place_of_worship",
+    "name": "Aakhadalamani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.0355858,
+    "lng": 86.1274484,
+    "type": "place_of_worship",
+    "name": "Jogeswar Madir",
+    "name_en": null
+  },
+  {
+    "lat": 20.029246,
+    "lng": 86.1425566,
+    "type": "school",
+    "name": "Nayahat High School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0297226,
+    "lng": 86.1418069,
+    "type": "post_office",
+    "name": "Nayahat Post Office",
+    "name_en": null
+  },
+  {
+    "lat": 20.0318696,
+    "lng": 86.1368944,
+    "type": "school",
+    "name": "Singhapania Primary School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0309383,
+    "lng": 86.1393598,
+    "type": "police",
+    "name": "Nayahat Police Outpost",
+    "name_en": null
+  },
+  {
+    "lat": 20.02887,
+    "lng": 86.1438624,
+    "type": "atm",
+    "name": "Axis Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0306298,
+    "lng": 86.138744,
+    "type": "atm",
+    "name": "HDFC Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0549314,
+    "lng": 86.1040485,
+    "type": "school",
+    "name": "Venkateswar Public School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0277765,
+    "lng": 86.1448704,
+    "type": "hospital",
+    "name": "Nayahat CHC",
+    "name_en": null
+  },
+  {
+    "lat": 20.0280766,
+    "lng": 86.145442,
+    "type": "atm",
+    "name": "Hitachi ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0183725,
+    "lng": 86.1639043,
+    "type": "fuel",
+    "name": "Marine Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.0499369,
+    "lng": 86.1124971,
+    "type": "place_of_worship",
+    "name": "Amareswar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.0124924,
+    "lng": 86.1752707,
+    "type": "fuel",
+    "name": "Babaji Sahoo Kisan Seva Kendra",
+    "name_en": null
+  },
+  {
+    "lat": 20.0351799,
+    "lng": 86.1277689,
+    "type": "atm",
+    "name": "State Bank of India ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0118685,
+    "lng": 86.1777638,
+    "type": "fuel",
+    "name": "Mangala Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.0091834,
+    "lng": 86.1833393,
+    "type": "fuel",
+    "name": "Bharat Petroleum Petrol Pump",
+    "name_en": null
+  },
+  {
+    "lat": 20.0352594,
+    "lng": 86.1270941,
+    "type": "atm",
+    "name": "Axis Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0508677,
+    "lng": 86.1132957,
+    "type": "school",
+    "name": "Amareswar High School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0690767,
+    "lng": 85.9839943,
+    "type": "restaurant",
+    "name": "Bombay Dhaba",
+    "name_en": null
+  },
+  {
+    "lat": 20.0653877,
+    "lng": 85.9938157,
+    "type": "atm",
+    "name": "State Bank Of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0671903,
+    "lng": 85.9882027,
+    "type": "restaurant",
+    "name": "Hotel Samuka",
+    "name_en": null
+  },
+  {
+    "lat": 20.0653174,
+    "lng": 85.9938045,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0656419,
+    "lng": 85.9927758,
+    "type": "atm",
+    "name": "Axis Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0652747,
+    "lng": 85.9980207,
+    "type": "bank",
+    "name": "IndusInd Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0651031,
+    "lng": 85.9969372,
+    "type": "bank",
+    "name": "Canara Bank",
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 20.0651575,
+    "lng": 85.9967542,
+    "type": "bank",
+    "name": "Punjab National Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0655701,
+    "lng": 85.99301,
+    "type": "bank",
+    "name": "ICICI Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0608861,
+    "lng": 86.0022243,
+    "type": "bank",
+    "name": "UCO Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0658584,
+    "lng": 85.9989193,
+    "type": "bank",
+    "name": "Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.065207,
+    "lng": 85.996272,
+    "type": "bank",
+    "name": "Central Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0600738,
+    "lng": 86.0827086,
+    "type": "atm",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 20.0554398,
+    "lng": 86.0037929,
+    "type": "police",
+    "name": "Police Station Nimapada",
+    "name_en": null
+  },
+  {
+    "lat": 20.0608396,
+    "lng": 86.0038565,
+    "type": "bank",
+    "name": "Axis Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0566214,
+    "lng": 86.0043668,
+    "type": "bank",
+    "name": "HDFC Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0548441,
+    "lng": 86.0037844,
+    "type": "post_office",
+    "name": "Nimapada Post Office",
+    "name_en": null
+  },
+  {
+    "lat": 20.0622283,
+    "lng": 86.0818008,
+    "type": "post_office",
+    "name": "Brahamkundi Post Office",
+    "name_en": null
+  },
+  {
+    "lat": 20.062016,
+    "lng": 86.0817765,
+    "type": "atm",
+    "name": "State Bank Of India ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0610116,
+    "lng": 86.0045902,
+    "type": "electronics",
+    "name": "Balaji Electronics",
+    "name_en": null
+  },
+  {
+    "lat": 20.0598972,
+    "lng": 86.0047165,
+    "type": "clothes",
+    "name": "Sardar Cloth Store",
+    "name_en": null
+  },
+  {
+    "lat": 20.0610186,
+    "lng": 86.0047849,
+    "type": "electronics",
+    "name": "Gupta Distributors",
+    "name_en": null
+  },
+  {
+    "lat": 20.0610973,
+    "lng": 86.0050018,
+    "type": "clothes",
+    "name": "V2",
+    "name_en": null
+  },
+  {
+    "lat": 20.0635456,
+    "lng": 86.0766637,
+    "type": "college",
+    "name": "Nigamananda Women's College",
+    "name_en": null
+  },
+  {
+    "lat": 20.0650032,
+    "lng": 86.0701072,
+    "type": "place_of_worship",
+    "name": "Bata Mahavir Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.0581959,
+    "lng": 86.0956538,
+    "type": "school",
+    "name": "Prachi Girls High School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0573626,
+    "lng": 86.0813473,
+    "type": "school",
+    "name": "AB'S Oxford International School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0579672,
+    "lng": 86.0922678,
+    "type": "gas",
+    "name": "M/s Basanti Agency Godown",
+    "name_en": null
+  },
+  {
+    "lat": 20.0585507,
+    "lng": 86.0934712,
+    "type": "school",
+    "name": "Tulasipur High School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0445786,
+    "lng": 86.1166359,
+    "type": "school",
+    "name": "Gada Amaraprashad Primary School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0485752,
+    "lng": 86.1121567,
+    "type": "gas",
+    "name": "Neelachal Hp Gas Gramin Vitrak",
+    "name_en": null
+  },
+  {
+    "lat": 20.0478167,
+    "lng": 86.1132236,
+    "type": "garden_centre",
+    "name": "Baba Amareswar Nursery",
+    "name_en": null
+  },
+  {
+    "lat": 20.0571412,
+    "lng": 86.0986895,
+    "type": "school",
+    "name": "Government Primary School Tulsipur",
+    "name_en": null
+  },
+  {
+    "lat": 20.0305011,
+    "lng": 86.1387962,
+    "type": "bank",
+    "name": "Canara Bank",
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 20.0304767,
+    "lng": 86.1387974,
+    "type": "atm",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 20.037115,
+    "lng": 86.1273769,
+    "type": "school",
+    "name": "Young Phoenix Public School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0285172,
+    "lng": 86.1448791,
+    "type": "bank",
+    "name": "Bandhan Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0305304,
+    "lng": 86.138825,
+    "type": "atm",
+    "name": null,
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 20.0221641,
+    "lng": 86.145256,
+    "type": "college",
+    "name": "Nayahat College",
+    "name_en": null
+  },
+  {
+    "lat": 20.0298584,
+    "lng": 86.1404359,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0350731,
+    "lng": 86.127992,
+    "type": "school",
+    "name": "Jogeswarpur Primary School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0331447,
+    "lng": 86.1298912,
+    "type": "school",
+    "name": "Saraswati Sisu Vidya Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 20.0386259,
+    "lng": 86.1205293,
+    "type": "place_of_worship",
+    "name": "Sai Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.0390129,
+    "lng": 86.1209907,
+    "type": "place_of_worship",
+    "name": "Anant Basudev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.0354857,
+    "lng": 86.1269069,
+    "type": "place_of_worship",
+    "name": "Maa Tarini Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.0066486,
+    "lng": 86.1878812,
+    "type": "bus_station",
+    "name": "Kakatpur New Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.0072892,
+    "lng": 86.1861549,
+    "type": "mall",
+    "name": "Reliance Smart Point",
+    "name_en": null
+  },
+  {
+    "lat": 19.8031962,
+    "lng": 85.8446033,
+    "type": "guest_house",
+    "name": "Travellers Inn",
+    "name_en": null
+  },
+  {
+    "lat": 20.0085195,
+    "lng": 86.1851757,
+    "type": "restaurant",
+    "name": "Hotel Rukuma",
+    "name_en": null
+  },
+  {
+    "lat": 20.0050037,
+    "lng": 86.1897751,
+    "type": "bank",
+    "name": "Bank of Baroda",
+    "name_en": null
+  },
+  {
+    "lat": 20.0052306,
+    "lng": 86.1899403,
+    "type": "restaurant",
+    "name": "Mahaveer Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 20.006039,
+    "lng": 86.187754,
+    "type": "restaurant",
+    "name": "Jeje Dhaba",
+    "name_en": null
+  },
+  {
+    "lat": 20.0068311,
+    "lng": 86.1874483,
+    "type": "restaurant",
+    "name": "Biswajeet Dhaba and Fastfood",
+    "name_en": null
+  },
+  {
+    "lat": 20.0032499,
+    "lng": 86.1878637,
+    "type": "college",
+    "name": "Mangala Mahavidhyalaya",
+    "name_en": null
+  },
+  {
+    "lat": 19.9998702,
+    "lng": 86.194795,
+    "type": "place_of_worship",
+    "name": "Maa Mangala Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.0033108,
+    "lng": 86.1937625,
+    "type": "police",
+    "name": "Kakatpur Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.0029564,
+    "lng": 86.1942973,
+    "type": "school",
+    "name": "Govt Nodal High School Kakatpur",
+    "name_en": null
+  },
+  {
+    "lat": 20.0038005,
+    "lng": 86.1918538,
+    "type": "restaurant",
+    "name": "Babaji Sahoo Sweet",
+    "name_en": null
+  },
+  {
+    "lat": 20.0051926,
+    "lng": 86.1900557,
+    "type": "atm",
+    "name": "State Bank Of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0049997,
+    "lng": 86.1897953,
+    "type": "atm",
+    "name": "Bank Of Baroda ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0051932,
+    "lng": 86.1900741,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0039596,
+    "lng": 86.1915908,
+    "type": "atm",
+    "name": "State Bank Of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.003237,
+    "lng": 86.1921885,
+    "type": "atm",
+    "name": "IDBI Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0032231,
+    "lng": 86.1922107,
+    "type": "bank",
+    "name": "IDBI Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0037326,
+    "lng": 86.1919149,
+    "type": "atm",
+    "name": "Odisha Gramya Bank",
+    "name_en": "Odisha Gramya Bank"
+  },
+  {
+    "lat": 20.0029752,
+    "lng": 86.1932077,
+    "type": "post_office",
+    "name": "Indian Post",
+    "name_en": null
+  },
+  {
+    "lat": 20.0021569,
+    "lng": 86.1959637,
+    "type": "bank",
+    "name": "UCO Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0015273,
+    "lng": 86.1961902,
+    "type": "hospital",
+    "name": "Shree Sai Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 20.0023597,
+    "lng": 86.1948118,
+    "type": "atm",
+    "name": "State Bank Of India",
+    "name_en": null
+  },
+  {
+    "lat": 20.0021657,
+    "lng": 86.1959114,
+    "type": "atm",
+    "name": "UCO Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0023587,
+    "lng": 86.1948922,
+    "type": "atm",
+    "name": "HDFC Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 20.0004495,
+    "lng": 86.200225,
+    "type": "bank",
+    "name": "HDFC Bank",
+    "name_en": null
+  },
+  {
+    "lat": 20.0006794,
+    "lng": 86.1947116,
+    "type": "motorcycle",
+    "name": "Jagabalia Automobiles",
+    "name_en": null
+  },
+  {
+    "lat": 20.0012568,
+    "lng": 86.1983104,
+    "type": "motorcycle",
+    "name": "Shree Ganesh Honda",
+    "name_en": null
+  },
+  {
+    "lat": 20.0007779,
+    "lng": 86.1996492,
+    "type": "motorcycle",
+    "name": "Bilkis Automobiles",
+    "name_en": null
+  },
+  {
+    "lat": 20.0006696,
+    "lng": 86.2001274,
+    "type": "bank",
+    "name": "Axis Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.9995669,
+    "lng": 86.2070252,
+    "type": "place_of_worship",
+    "name": "Sameswar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9996479,
+    "lng": 86.2044889,
+    "type": "motorcycle",
+    "name": "Shree Automobile",
+    "name_en": null
+  },
+  {
+    "lat": 19.9983093,
+    "lng": 86.2129227,
+    "type": "fuel",
+    "name": "Maa Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.9970321,
+    "lng": 86.2180135,
+    "type": "school",
+    "name": "Dahikhia Primary School",
+    "name_en": null
+  },
+  {
+    "lat": 19.9808004,
+    "lng": 86.254849,
+    "type": "cinema",
+    "name": "Astaranga Cinema Hall",
+    "name_en": null
+  },
+  {
+    "lat": 19.9815062,
+    "lng": 86.2543095,
+    "type": "school",
+    "name": "Kuhudi Govt U.G.U.P School",
+    "name_en": null
+  },
+  {
+    "lat": 19.9810228,
+    "lng": 86.255798,
+    "type": "fuel",
+    "name": "Mahavir Kisak Seva Kendra",
+    "name_en": null
+  },
+  {
+    "lat": 19.9804135,
+    "lng": 86.2567962,
+    "type": "fuel",
+    "name": "Sibani Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.9799948,
+    "lng": 86.2584005,
+    "type": "atm",
+    "name": "UCO Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.9800089,
+    "lng": 86.2583706,
+    "type": "bank",
+    "name": "UCO Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.9800405,
+    "lng": 86.2583146,
+    "type": "atm",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.9798025,
+    "lng": 86.2605695,
+    "type": "atm",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.9715999,
+    "lng": 86.255899,
+    "type": "college",
+    "name": "Astaranga College",
+    "name_en": null
+  },
+  {
+    "lat": 19.9798007,
+    "lng": 86.2605359,
+    "type": "bank",
+    "name": "Union Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.9791646,
+    "lng": 86.2619256,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.9792375,
+    "lng": 86.2616816,
+    "type": "post_office",
+    "name": "india post",
+    "name_en": null
+  },
+  {
+    "lat": 19.979153,
+    "lng": 86.2619614,
+    "type": "atm",
+    "name": "State Bank Of india ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.9793603,
+    "lng": 86.2626749,
+    "type": "motorcycle",
+    "name": "Jagannath Automobiles",
+    "name_en": null
+  },
+  {
+    "lat": 19.9786895,
+    "lng": 86.2646303,
+    "type": "place_of_worship",
+    "name": "Maa Tarani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9783341,
+    "lng": 86.2650244,
+    "type": "atm",
+    "name": "Axis Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.9784725,
+    "lng": 86.2653146,
+    "type": "motorcycle",
+    "name": "Rinku Honda",
+    "name_en": null
+  },
+  {
+    "lat": 19.978406,
+    "lng": 86.2655298,
+    "type": "bank",
+    "name": "Canara Bank",
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 19.9784033,
+    "lng": 86.2655511,
+    "type": "atm",
+    "name": "Canara Bank ATM",
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 19.9781598,
+    "lng": 86.2661131,
+    "type": "bank",
+    "name": "Indian Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.9763049,
+    "lng": 86.2666683,
+    "type": "police",
+    "name": "Astaranga Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.9769743,
+    "lng": 86.2662961,
+    "type": "school",
+    "name": "Astaranga Govt High School",
+    "name_en": null
+  },
+  {
+    "lat": 20.0075686,
+    "lng": 86.175015,
+    "type": "school",
+    "name": "Aadarsh Urnata Higher Secondary School Othaka",
+    "name_en": null
+  },
+  {
+    "lat": 20.0076265,
+    "lng": 86.1745701,
+    "type": "bank",
+    "name": "Union Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.9136042,
+    "lng": 86.1532521,
+    "type": "atm",
+    "name": "Bank of Baroda ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.9136148,
+    "lng": 86.1532309,
+    "type": "bank",
+    "name": "Bank of Baroda",
+    "name_en": null
+  },
+  {
+    "lat": 19.9124713,
+    "lng": 86.1523342,
+    "type": "school",
+    "name": "Bateswar High School Balidokan",
+    "name_en": null
+  },
+  {
+    "lat": 19.9111672,
+    "lng": 86.1519656,
+    "type": "fuel",
+    "name": "Shree Bateswar Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.9103717,
+    "lng": 86.1508082,
+    "type": "school",
+    "name": "Saraswati Sishu Mandir Balidokan",
+    "name_en": null
+  },
+  {
+    "lat": 19.9092172,
+    "lng": 86.1496604,
+    "type": "place_of_worship",
+    "name": "Baba Bateswar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8977992,
+    "lng": 86.1137769,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8958258,
+    "lng": 86.1236518,
+    "type": "school",
+    "name": "Odisha Adarsha Vidhyalaya",
+    "name_en": null
+  },
+  {
+    "lat": 19.8979684,
+    "lng": 86.1162689,
+    "type": "school",
+    "name": "Kunja Primary School",
+    "name_en": null
+  },
+  {
+    "lat": 19.8976346,
+    "lng": 86.1134417,
+    "type": "place_of_worship",
+    "name": "Gundicha Temple Konark",
+    "name_en": null
+  },
+  {
+    "lat": 19.8925971,
+    "lng": 86.1035051,
+    "type": "school",
+    "name": "Govt High School Konark",
+    "name_en": null
+  },
+  {
+    "lat": 19.891183,
+    "lng": 86.1021442,
+    "type": "bus_station",
+    "name": "Konark Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 19.8883082,
+    "lng": 86.0979845,
+    "type": "atm",
+    "name": "State Bank Of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.8887397,
+    "lng": 86.0979544,
+    "type": "atm",
+    "name": "HDFC Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.8899857,
+    "lng": 86.0917076,
+    "type": "motorcycle",
+    "name": "Konark Honda",
+    "name_en": null
+  },
+  {
+    "lat": 19.8906249,
+    "lng": 86.0903375,
+    "type": "atm",
+    "name": "Canara Bank ATM",
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 19.8908842,
+    "lng": 86.0900181,
+    "type": "atm",
+    "name": "Odisha Gramya Bank ATM",
+    "name_en": "Odisha Gramya Bank"
+  },
+  {
+    "lat": 19.8906451,
+    "lng": 86.0902796,
+    "type": "bank",
+    "name": "Canara Bank",
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 19.8915449,
+    "lng": 86.0894445,
+    "type": "bank",
+    "name": "Odisha Gramya Bank",
+    "name_en": "Odisha Gramya Bank"
+  },
+  {
+    "lat": 19.8915431,
+    "lng": 86.0893941,
+    "type": "bank",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.8907793,
+    "lng": 86.0901619,
+    "type": "atm",
+    "name": "Axis Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.8915993,
+    "lng": 86.089353,
+    "type": "atm",
+    "name": "State Bank of India",
+    "name_en": null
+  },
+  {
+    "lat": 19.89211,
+    "lng": 86.0882733,
+    "type": "atm",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8929242,
+    "lng": 86.0870293,
+    "type": "motorcycle",
+    "name": "Hindustan Motors",
+    "name_en": null
+  },
+  {
+    "lat": 19.889945,
+    "lng": 86.0810359,
+    "type": "place_of_worship",
+    "name": "Maa Bhagabati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9036992,
+    "lng": 86.078654,
+    "type": "atm",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8958613,
+    "lng": 86.0859387,
+    "type": "college",
+    "name": "Konark Bhagabati Mahavidhyalaya",
+    "name_en": null
+  },
+  {
+    "lat": 19.913157,
+    "lng": 86.0744258,
+    "type": "fuel",
+    "name": "HP Petrol Pump",
+    "name_en": null
+  },
+  {
+    "lat": 19.9009628,
+    "lng": 85.8103703,
+    "type": "bus_stop",
+    "name": "Birapratappur",
+    "name_en": null
+  },
+  {
+    "lat": 19.8953252,
+    "lng": 85.8065064,
+    "type": "bank",
+    "name": "AU Small Finance Bank",
+    "name_en": null
+  },
+  {
+    "lat": 19.8958183,
+    "lng": 85.8041809,
+    "type": "fast_food",
+    "name": "Shankara Fast Food",
+    "name_en": null
+  },
+  {
+    "lat": 19.8968026,
+    "lng": 85.8089251,
+    "type": "school",
+    "name": "Girl's High School",
+    "name_en": null
+  },
+  {
+    "lat": 19.8763411,
+    "lng": 85.8146738,
+    "type": "restaurant",
+    "name": "Krishna Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.6653853,
+    "lng": 85.4373984,
+    "type": "ticket",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.6663565,
+    "lng": 85.4421805,
+    "type": "hotel",
+    "name": "Om Leisure Resort (Chilika) - Satapada",
+    "name_en": null
+  },
+  {
+    "lat": 19.6975711,
+    "lng": 85.5066245,
+    "type": "attraction",
+    "name": "Gadishwar Dev Motor Boat Association",
+    "name_en": null
+  },
+  {
+    "lat": 19.8027969,
+    "lng": 85.8425177,
+    "type": "restaurant",
+    "name": "Honey Bee Bakery & Pizza",
+    "name_en": null
+  },
+  {
+    "lat": 19.8036363,
+    "lng": 85.844563,
+    "type": "place_of_worship",
+    "name": "Bedi Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8576545,
+    "lng": 86.0748288,
+    "type": "hotel",
+    "name": "Lotus Eco Resort",
+    "name_en": null
+  },
+  {
+    "lat": 19.9144544,
+    "lng": 85.8171212,
+    "type": "fuel",
+    "name": "G D Power Fuels",
+    "name_en": null
+  },
+  {
+    "lat": 19.9142165,
+    "lng": 85.8180291,
+    "type": "fuel",
+    "name": "HP",
+    "name_en": null
+  },
+  {
+    "lat": 19.6639028,
+    "lng": 85.5082092,
+    "type": "restaurant",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7979799,
+    "lng": 85.8355354,
+    "type": "beach",
+    "name": "Niladri Beach",
+    "name_en": null
+  },
+  {
+    "lat": 19.7968883,
+    "lng": 85.8134305,
+    "type": "place_of_worship",
+    "name": "Chataka parvata",
+    "name_en": null
+  },
+  {
+    "lat": 19.8018423,
+    "lng": 85.8183772,
+    "type": "place_of_worship",
+    "name": "Shveta-Ganga",
+    "name_en": null
+  },
+  {
+    "lat": 19.8003686,
+    "lng": 85.8188706,
+    "type": "place_of_worship",
+    "name": "Radha-Kantha math, Sri Gambhira",
+    "name_en": null
+  },
+  {
+    "lat": 19.7999117,
+    "lng": 85.8202443,
+    "type": "place_of_worship",
+    "name": "Siddha-bakula",
+    "name_en": null
+  },
+  {
+    "lat": 19.8136758,
+    "lng": 85.82508,
+    "type": "place_of_worship",
+    "name": "Narendra-sarovara",
+    "name_en": null
+  },
+  {
+    "lat": 19.8206871,
+    "lng": 85.8425173,
+    "type": "place_of_worship",
+    "name": "Indradyumna-sarovara",
+    "name_en": null
+  },
+  {
+    "lat": 19.8194348,
+    "lng": 85.8320436,
+    "type": "place_of_worship",
+    "name": "Atharanala bridge",
+    "name_en": null
+  },
+  {
+    "lat": 19.7957979,
+    "lng": 85.8137138,
+    "type": "fast_food",
+    "name": "Radha mani roti supplier",
+    "name_en": null
+  },
+  {
+    "lat": 19.7957679,
+    "lng": 85.8136691,
+    "type": "pharmacy",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7939835,
+    "lng": 85.8119208,
+    "type": "hotel",
+    "name": "Hotel Rohit Rohini",
+    "name_en": null
+  },
+  {
+    "lat": 19.7940252,
+    "lng": 85.8119392,
+    "type": "restaurant",
+    "name": "Rohini restaurant",
+    "name_en": null
+  },
+  {
+    "lat": 19.7957921,
+    "lng": 85.8136885,
+    "type": "guest_house",
+    "name": "Adritra Guest House",
+    "name_en": null
+  },
+  {
+    "lat": 19.7966066,
+    "lng": 85.8136243,
+    "type": "place_of_worship",
+    "name": "Sri Sri Gaura Gadadhara Vinode Madhava Jiu",
+    "name_en": null
+  },
+  {
+    "lat": 19.7951529,
+    "lng": 85.8157565,
+    "type": "place_of_worship",
+    "name": "Sri Saraswata Gaudia asan",
+    "name_en": null
+  },
+  {
+    "lat": 19.8009702,
+    "lng": 85.818341,
+    "type": "place_of_worship",
+    "name": "Sarvabhauma Bhatacharya's House",
+    "name_en": null
+  },
+  {
+    "lat": 19.8049098,
+    "lng": 85.8177274,
+    "type": "place_of_worship",
+    "name": "Shree Jagannath Mandir Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8045123,
+    "lng": 85.8174046,
+    "type": "place_of_worship",
+    "name": "Shei Vimla Devi Shaktipeeth Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.8050873,
+    "lng": 85.8174384,
+    "type": "place_of_worship",
+    "name": "Shei Laxmi Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.8046898,
+    "lng": 85.8190341,
+    "type": "place_of_worship",
+    "name": "Sinh Dwar",
+    "name_en": null
+  },
+  {
+    "lat": 19.8047155,
+    "lng": 85.8189932,
+    "type": "place_of_worship",
+    "name": "Patit Paavan Jagannath",
+    "name_en": null
+  },
+  {
+    "lat": 19.8039264,
+    "lng": 85.8179786,
+    "type": "place_of_worship",
+    "name": "Ashwa Dwar",
+    "name_en": null
+  },
+  {
+    "lat": 19.8048903,
+    "lng": 85.81712,
+    "type": "place_of_worship",
+    "name": "Gaj Dwar",
+    "name_en": null
+  },
+  {
+    "lat": 19.805621,
+    "lng": 85.8183018,
+    "type": "place_of_worship",
+    "name": "Bagh Dwar",
+    "name_en": null
+  },
+  {
+    "lat": 19.8054172,
+    "lng": 85.8175917,
+    "type": "place_of_worship",
+    "name": "Koili Vaikuntha",
+    "name_en": null
+  },
+  {
+    "lat": 19.8052123,
+    "lng": 85.8189536,
+    "type": "place_of_worship",
+    "name": "Snan Vedi",
+    "name_en": null
+  },
+  {
+    "lat": 19.8045987,
+    "lng": 85.8193774,
+    "type": "place_of_worship",
+    "name": "Arun Stambh",
+    "name_en": null
+  },
+  {
+    "lat": 19.8038222,
+    "lng": 85.8181275,
+    "type": "place_of_worship",
+    "name": "Shei Bedi (Kanpata) Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.8166026,
+    "lng": 85.8396513,
+    "type": "place_of_worship",
+    "name": "Shri Gundicha Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.8166731,
+    "lng": 85.8400463,
+    "type": "place_of_worship",
+    "name": "Adap Mandap",
+    "name_en": null
+  },
+  {
+    "lat": 19.81683,
+    "lng": 85.8390197,
+    "type": "place_of_worship",
+    "name": "Sinh Dwar Gundicha Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.8175294,
+    "lng": 85.8401411,
+    "type": "place_of_worship",
+    "name": "Shei Narsimha Mandir Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8085041,
+    "lng": 85.8219131,
+    "type": "guest_house",
+    "name": "Guest house of SCGM",
+    "name_en": null
+  },
+  {
+    "lat": 19.8065012,
+    "lng": 85.8141711,
+    "type": "place_of_worship",
+    "name": "Bali math",
+    "name_en": null
+  },
+  {
+    "lat": 19.7927858,
+    "lng": 85.8148618,
+    "type": "place_of_worship",
+    "name": "Sri Nilacala Gaudiya matj",
+    "name_en": null
+  },
+  {
+    "lat": 19.8084095,
+    "lng": 85.8220768,
+    "type": "place_of_worship",
+    "name": "Birthplace of  Srila Bhaktisiddhanta Sarasvati Thakura",
+    "name_en": null
+  },
+  {
+    "lat": 19.809911,
+    "lng": 85.8251689,
+    "type": "atm",
+    "name": "Canara Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.8079317,
+    "lng": 85.8219976,
+    "type": "atm",
+    "name": "HDFC Bank ATM",
+    "name_en": null
+  },
+  {
+    "lat": 19.7933803,
+    "lng": 85.8152456,
+    "type": "restaurant",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7918359,
+    "lng": 85.802801,
+    "type": "guest_house",
+    "name": "Gour Govinda Swami ashram guesthouse",
+    "name_en": null
+  },
+  {
+    "lat": 19.7940897,
+    "lng": 85.8117092,
+    "type": "place_of_worship",
+    "name": "Sri Srirup Siddhanti Gaudiya Sevashram",
+    "name_en": "Sri Srirup Siddhanti Gaudiya Sevashram"
+  },
+  {
+    "lat": 19.7981743,
+    "lng": 85.8132169,
+    "type": "place_of_worship",
+    "name": "Nrisinha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8029141,
+    "lng": 85.8145835,
+    "type": "place_of_worship",
+    "name": "Naga Math",
+    "name_en": null
+  },
+  {
+    "lat": 19.7983727,
+    "lng": 85.8134796,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.7953885,
+    "lng": 85.6503202,
+    "type": "place_of_worship",
+    "name": "Room of Sri Bhaktisiddhanta Saraswati",
+    "name_en": null
+  },
+  {
+    "lat": 19.7915516,
+    "lng": 85.6501296,
+    "type": "place_of_worship",
+    "name": "Bhaktisiddhanta's bhava sthali",
+    "name_en": null
+  },
+  {
+    "lat": 19.7948729,
+    "lng": 85.6502543,
+    "type": "place_of_worship",
+    "name": "Alarnath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.7990499,
+    "lng": 85.8204364,
+    "type": "place_of_worship",
+    "name": "Kunja Math",
+    "name_en": null
+  },
+  {
+    "lat": 19.7968555,
+    "lng": 85.8186723,
+    "type": "place_of_worship",
+    "name": "Ramanuja kota math",
+    "name_en": null
+  },
+  {
+    "lat": 19.7941346,
+    "lng": 85.8155204,
+    "type": "place_of_worship",
+    "name": "Raghunatha Das House",
+    "name_en": null
+  },
+  {
+    "lat": 19.7938906,
+    "lng": 85.8152727,
+    "type": "place_of_worship",
+    "name": "Swarupa Damodara House",
+    "name_en": null
+  },
+  {
+    "lat": 19.7937609,
+    "lng": 85.8153254,
+    "type": "place_of_worship",
+    "name": "Jagadananda's House",
+    "name_en": null
+  },
+  {
+    "lat": 19.7931412,
+    "lng": 85.8145656,
+    "type": "place_of_worship",
+    "name": "Sri Sri Haridas Meyh",
+    "name_en": null
+  },
+  {
+    "lat": 19.887043,
+    "lng": 85.8220469,
+    "type": "place_of_worship",
+    "name": "Kapateshvara Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8906705,
+    "lng": 85.8222934,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8907748,
+    "lng": 85.8223237,
+    "type": "place_of_worship",
+    "name": "Danda Bhanga",
+    "name_en": null
+  },
+  {
+    "lat": 20.0617213,
+    "lng": 86.0100087,
+    "type": "fuel",
+    "name": "Parija Fuels",
+    "name_en": null
+  },
+  {
+    "lat": 20.0848861,
+    "lng": 85.9310435,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 20.0939721,
+    "lng": 85.913151,
+    "type": "fuel",
+    "name": "Sethy & Sethy Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.1004675,
+    "lng": 85.8896411,
+    "type": "fuel",
+    "name": "Maa Santoshi Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.111715,
+    "lng": 85.8705783,
+    "type": "school",
+    "name": "Haripur Adarsha High School",
+    "name_en": null
+  },
+  {
+    "lat": 20.1124201,
+    "lng": 85.8698012,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 20.1159373,
+    "lng": 85.8649748,
+    "type": "school",
+    "name": "Government UP School",
+    "name_en": null
+  },
+  {
+    "lat": 19.9815219,
+    "lng": 86.0871607,
+    "type": "fuel",
+    "name": "Maa Shakti Kisan Seva Kendra",
+    "name_en": null
+  },
+  {
+    "lat": 20.0004338,
+    "lng": 86.0326491,
+    "type": "fuel",
+    "name": "Sai Subhankar Kisan Seva Kendra",
+    "name_en": null
+  },
+  {
+    "lat": 19.9828494,
+    "lng": 86.0185446,
+    "type": "school",
+    "name": "Nigamananda Govt High School",
+    "name_en": null
+  },
+  {
+    "lat": 19.983277,
+    "lng": 86.0192313,
+    "type": "school",
+    "name": "Govt Girls High School",
+    "name_en": null
+  },
+  {
+    "lat": 19.9822162,
+    "lng": 86.018491,
+    "type": "police",
+    "name": "Gop Police Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.9688057,
+    "lng": 86.0294119,
+    "type": "college",
+    "name": "Gop Collage",
+    "name_en": null
+  },
+  {
+    "lat": 19.9897241,
+    "lng": 86.0122458,
+    "type": "fuel",
+    "name": "Shahroz Trader",
+    "name_en": null
+  },
+  {
+    "lat": 19.9157429,
+    "lng": 86.0724127,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.9260539,
+    "lng": 86.161344,
+    "type": "fuel",
+    "name": "Maa Rudrani Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.9299614,
+    "lng": 86.1651205,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.9620902,
+    "lng": 86.1926649,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.9649762,
+    "lng": 86.1934407,
+    "type": "fuel",
+    "name": "Hindustan Petroleum",
+    "name_en": null
+  },
+  {
+    "lat": 19.9762465,
+    "lng": 86.0149005,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.9244419,
+    "lng": 85.9890974,
+    "type": "fuel",
+    "name": "Shree Darubrahma Kisan Seva Kendra",
+    "name_en": null
+  },
+  {
+    "lat": 19.875899,
+    "lng": 85.9466162,
+    "type": "fuel",
+    "name": "Bharat Petroleum",
+    "name_en": null
+  },
+  {
+    "lat": 19.8259819,
+    "lng": 85.8630024,
+    "type": "fuel",
+    "name": "Balukhanda Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.825874,
+    "lng": 85.8607356,
+    "type": "fuel",
+    "name": "Puja Panda Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8246312,
+    "lng": 85.8538984,
+    "type": "fuel",
+    "name": "Hindustan Gasoline",
+    "name_en": null
+  },
+  {
+    "lat": 19.8155407,
+    "lng": 85.8406142,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.8870878,
+    "lng": 85.8033927,
+    "type": "fuel",
+    "name": "Gulu Gugu Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.960234,
+    "lng": 85.825302,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 20.0090289,
+    "lng": 85.8139832,
+    "type": "fuel",
+    "name": "Pelican Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8099482,
+    "lng": 85.8267807,
+    "type": "hotel",
+    "name": "Hotel Sukadev Homes",
+    "name_en": null
+  },
+  {
+    "lat": 19.8040053,
+    "lng": 85.8167155,
+    "type": "hotel",
+    "name": "Hotel Bishnu Bhaban",
+    "name_en": null
+  },
+  {
+    "lat": 20.0853081,
+    "lng": 85.8373477,
+    "type": "fuel",
+    "name": "Laxmi Nursingha Energy Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.1112144,
+    "lng": 85.846848,
+    "type": "fuel",
+    "name": "Nayara",
+    "name_en": null
+  },
+  {
+    "lat": 20.1574378,
+    "lng": 85.8451495,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 20.1607633,
+    "lng": 85.8494123,
+    "type": "fuel",
+    "name": "Nayara",
+    "name_en": null
+  },
+  {
+    "lat": 20.1172877,
+    "lng": 85.8212949,
+    "type": "fuel",
+    "name": "Maa Mangala Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.1231299,
+    "lng": 85.8046442,
+    "type": "fuel",
+    "name": "Chakadola Fuel",
+    "name_en": null
+  },
+  {
+    "lat": 20.1305581,
+    "lng": 85.784515,
+    "type": "fuel",
+    "name": "Maa Mangala Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.7929555,
+    "lng": 85.6308757,
+    "type": "fuel",
+    "name": "Aalarnath Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.715438,
+    "lng": 85.5156596,
+    "type": "fuel",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 19.9389094,
+    "lng": 86.2311071,
+    "type": "place_of_worship",
+    "name": "Lokanath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9055237,
+    "lng": 86.2273784,
+    "type": "place_of_worship",
+    "name": "Maa keluni Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9468815,
+    "lng": 86.244128,
+    "type": "place_of_worship",
+    "name": "Swopneswar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9389037,
+    "lng": 86.2297881,
+    "type": "school",
+    "name": "Janata High School",
+    "name_en": null
+  },
+  {
+    "lat": 19.7944469,
+    "lng": 85.8217163,
+    "type": "hotel",
+    "name": "Golden Tree",
+    "name_en": null
+  },
+  {
+    "lat": 19.7916813,
+    "lng": 85.8131104,
+    "type": "hotel",
+    "name": "Camellia Hotel & Resort's Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.7934666,
+    "lng": 85.8161621,
+    "type": "restaurant",
+    "name": "Kakatua Mistanna Bhandar",
+    "name_en": null
+  },
+  {
+    "lat": 19.8088531,
+    "lng": 85.8321762,
+    "type": "restaurant",
+    "name": "Dalma",
+    "name_en": null
+  },
+  {
+    "lat": 19.8079043,
+    "lng": 85.8156636,
+    "type": "place_of_worship",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8016407,
+    "lng": 85.8268771,
+    "type": "college",
+    "name": "Sanskrit College",
+    "name_en": null
+  },
+  {
+    "lat": 19.804765,
+    "lng": 85.8180771,
+    "type": "place_of_worship",
+    "name": "Jagannath Temple",
+    "name_en": "Jagannath Temple"
+  },
+  {
+    "lat": 19.887564,
+    "lng": 86.0944894,
+    "type": "attraction",
+    "name": "Konark Sun Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8894444,
+    "lng": 86.0965087,
+    "type": "park",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.6651123,
+    "lng": 85.2165703,
+    "type": "place_of_worship",
+    "name": "Kalijai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8862485,
+    "lng": 86.0988348,
+    "type": "attraction",
+    "name": "Urban Hata",
+    "name_en": null
+  },
+  {
+    "lat": 19.8955717,
+    "lng": 85.8080181,
+    "type": "hospital",
+    "name": "CHC, Chandanpur",
+    "name_en": null
+  },
+  {
+    "lat": 19.8653376,
+    "lng": 86.112197,
+    "type": "beach",
+    "name": "Chandrabhaga Beach",
+    "name_en": null
+  },
+  {
+    "lat": 19.9482939,
+    "lng": 85.8088422,
+    "type": "place_of_worship",
+    "name": "Sakhigopal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8165575,
+    "lng": 85.8397471,
+    "type": "place_of_worship",
+    "name": "Gundicha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8911575,
+    "lng": 86.0930199,
+    "type": "cinema",
+    "name": "Konark Cinema Hall",
+    "name_en": null
+  },
+  {
+    "lat": 19.8902639,
+    "lng": 86.0889677,
+    "type": "school",
+    "name": "Konark High School",
+    "name_en": null
+  },
+  {
+    "lat": 19.8909253,
+    "lng": 86.0909517,
+    "type": "school",
+    "name": "Sevashram School",
+    "name_en": null
+  },
+  {
+    "lat": 19.8926705,
+    "lng": 86.0871638,
+    "type": "school",
+    "name": "Vinoba Bhabe Vidyamandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.8921297,
+    "lng": 86.0886926,
+    "type": "college",
+    "name": "Xavier College",
+    "name_en": null
+  },
+  {
+    "lat": 19.8671547,
+    "lng": 86.1099931,
+    "type": "park",
+    "name": "Jaidev Park",
+    "name_en": null
+  },
+  {
+    "lat": 19.7865826,
+    "lng": 85.7957959,
+    "type": "place_of_worship",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8044302,
+    "lng": 85.829599,
+    "type": "college",
+    "name": "S C S Collage",
+    "name_en": null
+  },
+  {
+    "lat": 19.8090535,
+    "lng": 85.8229328,
+    "type": "mall",
+    "name": "Reliance Smart Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 19.8099671,
+    "lng": 85.8793426,
+    "type": "beach",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8660288,
+    "lng": 85.8293929,
+    "type": "bus_station",
+    "name": "Malatipatpur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 19.6659891,
+    "lng": 85.4379313,
+    "type": "park",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7962293,
+    "lng": 85.8272968,
+    "type": "park",
+    "name": "Mahatma Gandhi Park",
+    "name_en": null
+  },
+  {
+    "lat": 20.1785939,
+    "lng": 85.8579319,
+    "type": "fuel",
+    "name": "HP",
+    "name_en": null
+  },
+  {
+    "lat": 20.1733739,
+    "lng": 85.8587793,
+    "type": "car",
+    "name": "Aditya Hyundai",
+    "name_en": null
+  },
+  {
+    "lat": 19.8029143,
+    "lng": 85.8450582,
+    "type": "hotel",
+    "name": "Z Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.7991014,
+    "lng": 85.8360468,
+    "type": "hotel",
+    "name": "Samudra Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.8020497,
+    "lng": 85.8381935,
+    "type": "hotel",
+    "name": "Chanakya BNR Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.7982017,
+    "lng": 85.8320559,
+    "type": "hotel",
+    "name": "Panthanivas",
+    "name_en": null
+  },
+  {
+    "lat": 19.797756,
+    "lng": 85.8324285,
+    "type": "restaurant",
+    "name": "Nimantran",
+    "name_en": null
+  },
+  {
+    "lat": 19.7986952,
+    "lng": 85.8344407,
+    "type": "hotel",
+    "name": "Mayfair Waves",
+    "name_en": null
+  },
+  {
+    "lat": 19.7989216,
+    "lng": 85.8351387,
+    "type": "hotel",
+    "name": "Hotel Vijoya International",
+    "name_en": null
+  },
+  {
+    "lat": 19.7975352,
+    "lng": 85.8313823,
+    "type": "hotel",
+    "name": "Hotel Golden Palace",
+    "name_en": null
+  },
+  {
+    "lat": 19.7885524,
+    "lng": 85.8029305,
+    "type": "cafe",
+    "name": "Cafe Cookies",
+    "name_en": null
+  },
+  {
+    "lat": 19.7877284,
+    "lng": 85.7993633,
+    "type": "hotel",
+    "name": "NRS Royal Palace",
+    "name_en": null
+  },
+  {
+    "lat": 19.7864303,
+    "lng": 85.7937243,
+    "type": "hotel",
+    "name": "Swosti Premium",
+    "name_en": null
+  },
+  {
+    "lat": 19.7828046,
+    "lng": 85.7820003,
+    "type": "hotel",
+    "name": "Sterling Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.7899993,
+    "lng": 85.8069699,
+    "type": "hotel",
+    "name": "Hotel Prabhupada",
+    "name_en": null
+  },
+  {
+    "lat": 19.7901156,
+    "lng": 85.8073714,
+    "type": "hotel",
+    "name": "Hotel Shreehari",
+    "name_en": null
+  },
+  {
+    "lat": 19.7897465,
+    "lng": 85.8050626,
+    "type": "hotel",
+    "name": "Hans Coco Palms",
+    "name_en": null
+  },
+  {
+    "lat": 19.7889261,
+    "lng": 85.8043114,
+    "type": "hotel",
+    "name": "Hotel Sonar Bangla, Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.7866667,
+    "lng": 85.794804,
+    "type": "hotel",
+    "name": "Jeevan Sandhya",
+    "name_en": null
+  },
+  {
+    "lat": 19.7892825,
+    "lng": 85.7991607,
+    "type": "hotel",
+    "name": "Treebo Siddharth International",
+    "name_en": null
+  },
+  {
+    "lat": 19.7889168,
+    "lng": 85.7991439,
+    "type": "hotel",
+    "name": "Yashasvi Inn",
+    "name_en": null
+  },
+  {
+    "lat": 20.1596255,
+    "lng": 85.8485639,
+    "type": "hotel",
+    "name": "Adventure Resort",
+    "name_en": null
+  },
+  {
+    "lat": 20.0447339,
+    "lng": 85.8276468,
+    "type": "restaurant",
+    "name": "7ON",
+    "name_en": null
+  },
+  {
+    "lat": 20.0445623,
+    "lng": 85.8276212,
+    "type": "fuel",
+    "name": "Shree Mahalaxmi Filling Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.8719649,
+    "lng": 85.819675,
+    "type": "car",
+    "name": "Tata",
+    "name_en": null
+  },
+  {
+    "lat": 19.7848137,
+    "lng": 85.7850299,
+    "type": "hotel",
+    "name": "The Chariot",
+    "name_en": null
+  },
+  {
+    "lat": 19.784453,
+    "lng": 85.7861575,
+    "type": "hotel",
+    "name": "Taj Puri",
+    "name_en": null
+  },
+  {
+    "lat": 19.7868984,
+    "lng": 85.7970653,
+    "type": "hotel",
+    "name": "Regenta Cental",
+    "name_en": null
+  },
+  {
+    "lat": 19.7872111,
+    "lng": 85.7978667,
+    "type": "place_of_worship",
+    "name": "Bipad Tarini Chandi Bari",
+    "name_en": null
+  },
+  {
+    "lat": 19.7875813,
+    "lng": 85.7985845,
+    "type": "hotel",
+    "name": "The Bay Suites",
+    "name_en": null
+  },
+  {
+    "lat": 19.7876326,
+    "lng": 85.7986799,
+    "type": "hotel",
+    "name": "Golden Dust",
+    "name_en": null
+  },
+  {
+    "lat": 19.7875411,
+    "lng": 85.7988578,
+    "type": "hotel",
+    "name": "Niladri Premium",
+    "name_en": null
+  },
+  {
+    "lat": 19.7875638,
+    "lng": 85.7991009,
+    "type": "hotel",
+    "name": "Shakti Horizon",
+    "name_en": null
+  },
+  {
+    "lat": 19.7887119,
+    "lng": 85.803517,
+    "type": "hotel",
+    "name": "Dreamland",
+    "name_en": null
+  },
+  {
+    "lat": 19.788702,
+    "lng": 85.8027192,
+    "type": "hotel",
+    "name": "Rivera",
+    "name_en": null
+  },
+  {
+    "lat": 19.7883071,
+    "lng": 85.8014158,
+    "type": "hotel",
+    "name": "Lucky India",
+    "name_en": null
+  },
+  {
+    "lat": 19.8294012,
+    "lng": 85.9041494,
+    "type": "restaurant",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8294426,
+    "lng": 85.9039279,
+    "type": "hotel",
+    "name": "Nuanai Nature Camp",
+    "name_en": null
+  },
+  {
+    "lat": 19.803743,
+    "lng": 85.8052708,
+    "type": "hospital",
+    "name": "Fahther Marian Lepra Centre",
+    "name_en": null
+  },
+  {
+    "lat": 19.796594,
+    "lng": 85.8136458,
+    "type": "place_of_worship",
+    "name": "Sri Purusottam Math",
+    "name_en": null
+  },
+  {
+    "lat": 19.7969051,
+    "lng": 85.813451,
+    "type": "place_of_worship",
+    "name": "Bhajan Kutir of Bhakti Siddhanta Saraswati Goswami",
+    "name_en": null
+  },
+  {
+    "lat": 19.8082718,
+    "lng": 85.8269474,
+    "type": "place_of_worship",
+    "name": "Ahulya Math",
+    "name_en": null
+  },
+  {
+    "lat": 19.8098302,
+    "lng": 85.8252647,
+    "type": "bank",
+    "name": "Canara Bank",
+    "name_en": "Canara Bank"
+  },
+  {
+    "lat": 19.7934018,
+    "lng": 85.8153262,
+    "type": "place_of_worship",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8082951,
+    "lng": 85.8222286,
+    "type": "place_of_worship",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8084218,
+    "lng": 85.8221025,
+    "type": "place_of_worship",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.8083536,
+    "lng": 85.8218193,
+    "type": "guest_house",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.808556,
+    "lng": 85.8219553,
+    "type": "guest_house",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7953996,
+    "lng": 85.6505327,
+    "type": "place_of_worship",
+    "name": "Shri Brahma Gaudiya Math",
+    "name_en": null
+  },
+  {
+    "lat": 19.7948671,
+    "lng": 85.6502255,
+    "type": "place_of_worship",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7861526,
+    "lng": 85.7942695,
+    "type": "hotel",
+    "name": "White Sands",
+    "name_en": null
+  },
+  {
+    "lat": 19.7879629,
+    "lng": 85.8009369,
+    "type": "hotel",
+    "name": "The Eastern Dham",
+    "name_en": null
+  },
+  {
+    "lat": 19.9054801,
+    "lng": 86.2287957,
+    "type": "beach",
+    "name": "Keluni Beach Picnic Spot",
+    "name_en": null
+  },
+  {
+    "lat": 19.9382432,
+    "lng": 86.2300696,
+    "type": "school",
+    "name": null,
+    "name_en": null
+  },
+  {
+    "lat": 19.7985087,
+    "lng": 85.8337628,
+    "type": "hotel",
+    "name": "Mayfair Heritage",
+    "name_en": null
+  },
+  {
+    "lat": 19.7867107,
+    "lng": 85.795226,
+    "type": "hotel",
+    "name": "Empires Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 19.78843,
+    "lng": 85.7956998,
+    "type": "hotel",
+    "name": "Blue Lily",
+    "name_en": null
+  },
+  {
+    "lat": 19.8395893,
+    "lng": 85.8918558,
+    "type": "hotel",
+    "name": "Toshali Sands",
+    "name_en": null
+  },
+  {
+    "lat": 19.8911345,
+    "lng": 86.0958934,
+    "type": "hotel",
+    "name": "Hotel Yatrinivas",
+    "name_en": null
+  },
+  {
+    "lat": 19.7866784,
+    "lng": 85.7965809,
+    "type": "hotel",
+    "name": "Fortune Beachfront Puri",
+    "name_en": null
+  }
+]

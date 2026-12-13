@@ -1,0 +1,15 @@
+[
+  { "name": "Jagannath Temple", "type": "place_of_worship", "popularity": 3 },
+  { "name": "Puri Beach", "type": "beach", "lat": 19.800287489705532, "lng": 85.84375434054706, "popularity": 3 },
+  { "name": "Konark Sun Temple", "type": "attraction", "popularity": 3 },
+  { "name": "Swargadwar Market", "type": "market", "lat": 19.79478022846069, "lng": 85.8147254819937, "popularity": 2 },
+  { "name": "Grand Road", "type": "market", "lat": 19.81269653157584, "lng": 85.82921468043332, "popularity": 2 },
+  { "name": "Sakhigopal Temple", "type": "place_of_worship", "popularity": 2 },
+  { "name": "Lokanatha Temple", "type": "place_of_worship", "label": "Loknath Temple", "popularity": 2 },
+  { "name": "Satpada", "type": "attraction", "popularity": 2 },
+  { "name": "Puri", "type": "station", "label": "Puri Railway Station", "popularity": 2 },
+  { "name": "Puri Bus Station", "type": "bus_station", "label": "Puri Bus Stand", "popularity": 2 },
+  { "name": "Gundicha Temple", "type": "place_of_worship", "popularity": 1 },
+  { "name": "Chandrabhaga Beach", "type": "beach", "popularity": 1 },
+  { "name": "Model Beach", "type": "attraction", "popularity": 1 }
+]
