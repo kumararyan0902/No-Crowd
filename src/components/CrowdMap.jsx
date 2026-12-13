@@ -3,6 +3,7 @@ import * as maplibregl from 'maplibre-gl';
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { buildInvertedMask, getBoundingBox, haversineKm } from '../utils/geoHelpers';
+import { computeHeatmapIntensityScale } from '../utils/timeProfiles';
 import {
   generateDistrictViridisHeatmap,
   getViridisStyleForScore,
@@ -94,6 +95,7 @@ export default function CrowdMap({
   hasRichPlaces = false,
   scoredHotspots,
   activeHotspot,
+  flyToTarget,
   onSelectHotspot,
   onMapBackgroundClick,
   onScreenPointChange,
@@ -102,6 +104,7 @@ export default function CrowdMap({
   const mapRef = useRef(null);
   const layerGroupsRef = useRef({
     backgroundLayerIds: [],
+    inlandWaterLayerIds: [],
     waterwayLayerIds: [],
     roadLayerIds: [],
     waterFillLayerIds: [],
@@ -134,6 +137,7 @@ export default function CrowdMap({
     if (!map) return;
     const {
       backgroundLayerIds,
+      inlandWaterLayerIds,
       waterwayLayerIds,
       roadLayerIds,
       waterFillLayerIds,
@@ -147,16 +151,18 @@ export default function CrowdMap({
     const orderedLayerIds = usePointHeatmap
       ? [
           ...backgroundLayerIds,
+          ...inlandWaterLayerIds,
+          ...waterwayLayerIds,
           ...roadLayerIds,
           'point-base-tint',
           'point-soft-glow-heatmap',
           'point-hotspot-heatmap',
           'district-mask-fill',
           'district-viridis-heatmap-layer',
-          ...waterwayLayerIds,
           ...waterFillLayerIds,
           ...bridgeLineLayerIds,
           'district-border-line',
+          'hotspots-faint-dots',
           ...placeLabelLayerIds,
           'hotspots-selected-ring',
           'hotspots-hit-area',
@@ -164,6 +170,7 @@ export default function CrowdMap({
         ]
       : [
           ...backgroundLayerIds,
+          ...inlandWaterLayerIds,
           ...waterwayLayerIds,
           ...roadLayerIds,
           'point-base-tint',
@@ -174,6 +181,7 @@ export default function CrowdMap({
           ...waterFillLayerIds,
           ...bridgeLineLayerIds,
           'district-border-line',
+          'hotspots-faint-dots',
           ...placeLabelLayerIds,
           'hotspots-selected-ring',
           'hotspots-hit-area',
@@ -229,12 +237,19 @@ export default function CrowdMap({
       const style = map.getStyle();
       const layers = style?.layers || [];
       const backgroundLayerIds = [];
+      const inlandWaterLayerIds = [];
       const waterwayLayerIds = [];
       const roadLayerIds = [];
       const waterFillLayerIds = [];
       const bridgeLineLayerIds = [];
 
       for (const layer of layers) {
+        const src = String(layer['source-layer'] || '').toLowerCase();
+        const id = String(layer.id || '').toLowerCase();
+        if (src === 'building' || id.includes('building') || layer.type === 'fill-extrusion') {
+          map.setLayoutProperty(layer.id, 'visibility', 'none');
+          continue;
+        }
         if (layer.type === 'symbol') {
           if (PLACE_LABEL_IDS.includes(layer.id)) {
             placeLabelDefaultsRef.current[layer.id] = {
@@ -251,26 +266,46 @@ export default function CrowdMap({
           backgroundLayerIds.push(layer.id);
           map.setPaintProperty(layer.id, 'background-color', '#0E0E10');
         } else if (layer.type === 'fill') {
-          const src = layer['source-layer'] || '';
-          const id = layer.id.toLowerCase();
           if (src === 'water' || id.includes('water')) {
-            waterFillLayerIds.push(layer.id);
+            const baseFilter = layer.filter ?? null;
+            const oceanFilter = baseFilter
+              ? ['all', baseFilter, ['==', ['get', 'class'], 'ocean']]
+              : ['==', ['get', 'class'], 'ocean'];
+            const inlandFilter = baseFilter
+              ? ['all', baseFilter, ['!=', ['get', 'class'], 'ocean']]
+              : ['!=', ['get', 'class'], 'ocean'];
+
+            // Above-heatmap stack: keep ocean (#0A0A0C) only so inland water tanks/ponds
+            // never draw dark shapes on top of the glowing heatmap.
+            map.setFilter(layer.id, oceanFilter);
             map.setLayoutProperty(layer.id, 'visibility', 'visible');
-            map.setPaintProperty(layer.id, 'fill-color', [
-              'case',
-              ['==', ['get', 'class'], 'ocean'],
-              '#0A0A0C',
-              '#1F1F23',
-            ]);
+            map.setPaintProperty(layer.id, 'fill-color', '#0A0A0C');
             map.setPaintProperty(layer.id, 'fill-opacity', 1);
+            waterFillLayerIds.push(layer.id);
+
+            // Render inland water (#1F1F23, e.g. Chilika Lake) cleanly underneath the heatmap stack.
+            const inlandLayerId = `${layer.id}-inland-underlay`;
+            if (!map.getLayer(inlandLayerId) && layer.source) {
+              map.addLayer({
+                id: inlandLayerId,
+                type: 'fill',
+                source: layer.source,
+                ...(layer['source-layer'] ? { 'source-layer': layer['source-layer'] } : {}),
+                ...(layer.minzoom !== undefined ? { minzoom: layer.minzoom } : {}),
+                ...(layer.maxzoom !== undefined ? { maxzoom: layer.maxzoom } : {}),
+                filter: inlandFilter,
+                paint: {
+                  'fill-color': '#1F1F23',
+                  'fill-opacity': 1,
+                  'fill-antialias': false,
+                },
+              });
+              inlandWaterLayerIds.push(inlandLayerId);
+            }
           } else {
             map.setLayoutProperty(layer.id, 'visibility', 'none');
           }
-        } else if (layer.type === 'fill-extrusion') {
-          map.setLayoutProperty(layer.id, 'visibility', 'none');
         } else if (layer.type === 'line') {
-          const src = layer['source-layer'] || '';
-          const id = layer.id.toLowerCase();
           if (src === 'waterway') {
             waterwayLayerIds.push(layer.id);
             map.setPaintProperty(layer.id, 'line-color', '#19191C');
@@ -341,6 +376,8 @@ export default function CrowdMap({
           } else {
             map.setLayoutProperty(layer.id, 'visibility', 'none');
           }
+        } else {
+          map.setLayoutProperty(layer.id, 'visibility', 'none');
         }
       }
 
@@ -350,6 +387,7 @@ export default function CrowdMap({
 
       layerGroupsRef.current = {
         backgroundLayerIds,
+        inlandWaterLayerIds,
         waterwayLayerIds,
         roadLayerIds,
         waterFillLayerIds,
@@ -524,10 +562,20 @@ export default function CrowdMap({
         },
       });
 
-      // 2. Hotspot click targets + selected-only focus ring + point place click targets
+      // 2. Hotspot click targets + faint 3px spot dots + selected-only focus ring
       map.addSource('hotspots-source', {
         type: 'geojson',
         data: EMPTY_FEATURE_COLLECTION,
+      });
+      map.addLayer({
+        id: 'hotspots-faint-dots',
+        type: 'circle',
+        source: 'hotspots-source',
+        paint: {
+          'circle-radius': 4,
+          'circle-color': 'rgba(255, 255, 255, 0.55)',
+          'circle-stroke-width': 0,
+        },
       });
       map.addLayer({
         id: 'hotspots-selected-ring',
@@ -561,7 +609,7 @@ export default function CrowdMap({
         paint: {
           'circle-opacity': 0,
           'circle-stroke-opacity': 0,
-          'circle-radius': 14,
+          'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 14, 12, 18, 15, 24],
         },
       });
 
@@ -844,6 +892,30 @@ export default function CrowdMap({
         },
       }));
 
+    const intensityScale = computeHeatmapIntensityScale(scoredHotspots);
+    if (map.getLayer('point-soft-glow-heatmap')) {
+      map.setPaintProperty('point-soft-glow-heatmap', 'heatmap-intensity', [
+        'interpolate',
+        ['linear'],
+        ['zoom'],
+        9,
+        0.35 * intensityScale,
+        13,
+        0.7 * intensityScale,
+      ]);
+    }
+    if (map.getLayer('point-hotspot-heatmap')) {
+      map.setPaintProperty('point-hotspot-heatmap', 'heatmap-intensity', [
+        'interpolate',
+        ['linear'],
+        ['zoom'],
+        9,
+        0.6 * intensityScale,
+        13,
+        1.2 * intensityScale,
+      ]);
+    }
+
     pointSource?.setData({
       type: 'FeatureCollection',
       features,
@@ -929,6 +1001,22 @@ export default function CrowdMap({
     const pt = map.project([Number(activeHotspot.lng), Number(activeHotspot.lat)]);
     onScreenPointChange?.({ x: pt.x, y: pt.y });
   }, [isStyleReady, activeHotspot, onScreenPointChange]);
+
+  // Fly to a place selected from the side panel (zoom at least 12)
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady || !flyToTarget) return;
+    const reduced = Boolean(
+      typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
+    );
+    map.flyTo({
+      center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
+      zoom: Math.max(map.getZoom(), Number(flyToTarget.minZoom) || 12),
+      duration: reduced ? 0 : 750,
+      essential: true,
+    });
+  }, [isStyleReady, flyToTarget]);
 
   return (
     <div

@@ -1,6 +1,9 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import CrowdMap from './components/CrowdMap';
 import CommandPill from './components/CommandPill';
+import CategoryChips from './components/CategoryChips';
+import PlacesPanel from './components/PlacesPanel';
+import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
 import HotspotCard from './components/HotspotCard';
@@ -59,7 +62,8 @@ export default function App() {
   const [popularityEntries, setPopularityEntries] = useState(null);
   const [holidays, setHolidays] = useState([]);
   const [liveAlerts, setLiveAlerts] = useState(null);
-  const [activeChip] = useState('Sights');
+  const [activeChip, setActiveChip] = useState('Sights');
+  const [flyToTarget, setFlyToTarget] = useState(null);
 
   const [activeHotspot, setActiveHotspot] = useState(null);
   const [hotspotScreenPoint, setHotspotScreenPoint] = useState(null);
@@ -72,7 +76,7 @@ export default function App() {
   const sourcePlaces = hasRichPlaces ? richPlaces : rawHotspots;
 
   // Step 1-2: Popularity override -> day scoring -> time multiplier -> chip filter
-  const { places: preparedPlaces } = useMemo(
+  const { places: preparedPlaces, hasPopularityData } = useMemo(
     () => prepareDistrictPlaces(sourcePlaces, popularityEntries),
     [sourcePlaces, popularityEntries]
   );
@@ -126,6 +130,7 @@ export default function App() {
         : resolvedDistrict.district_name
     );
     setActiveHotspot(null);
+    setFlyToTarget(null);
     setViewMode('district');
 
     const [spots, stateHolidays, alerts, staticData] = await Promise.all([
@@ -220,28 +225,33 @@ export default function App() {
     setRawHotspots([]);
     setRichPlaces(null);
     setPopularityEntries(null);
+    setActiveChip('Sights');
+    setFlyToTarget(null);
     setActiveHotspot(null);
     setErrorMessage('');
     setQuery('');
   };
 
-  const handleSelectHotspot = useCallback((spot) => {
-    setActiveHotspot((prev) => {
-      if (!prev) return spot;
-      if (prev.isPuriPlace || spot.isPuriPlace) {
-        const isSamePuri =
-          Boolean(prev.isPuriPlace) === Boolean(spot.isPuriPlace) &&
-          prev.id != null &&
-          prev.id === spot.id;
-        return isSamePuri ? null : spot;
-      }
-      const isSame =
-        (prev.id && spot.id === prev.id) || prev.place_name === spot.place_name;
-      if (isSame) {
-        return null;
-      }
-      return spot;
+  const handleSelectChip = useCallback((nextChip) => {
+    setActiveChip(nextChip);
+    setActiveHotspot(null);
+  }, []);
+
+  const handlePanelSelectPlace = useCallback((spot) => {
+    if (!spot) return;
+    const withScore = { ...spot, crowd_score: spot.timeScore };
+    setActiveHotspot(withScore);
+    setFlyToTarget({
+      lat: Number(spot.lat),
+      lng: Number(spot.lng),
+      minZoom: 12,
+      nonce: Date.now(),
     });
+  }, []);
+
+  const handleSelectHotspot = useCallback((spot) => {
+    if (!spot) return;
+    setActiveHotspot(spot);
   }, []);
 
   const handleMapBackgroundClick = useCallback(() => {
@@ -288,6 +298,7 @@ export default function App() {
           hasRichPlaces={hasRichPlaces}
           scoredHotspots={scoredHotspots}
           activeHotspot={activeScoredHotspot}
+          flyToTarget={flyToTarget}
           onSelectHotspot={handleSelectHotspot}
           onMapBackgroundClick={handleMapBackgroundClick}
           onScreenPointChange={setHotspotScreenPoint}
@@ -319,6 +330,19 @@ export default function App() {
       {/* Screen 2 District Overlays */}
       {viewMode === 'district' && (
         <>
+          <CategoryChips activeChip={activeChip} onSelectChip={handleSelectChip} />
+
+          <PlacesPanel
+            timeScoredHotspots={timeScoredHotspots}
+            activeChip={activeChip}
+            hasPopularityData={hasPopularityData}
+            selectedDate={selectedDate}
+            selectedTime={selectedTime}
+            onSelectPlace={handlePanelSelectPlace}
+          />
+
+          <CrowdLegend />
+
           {isLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
               <div
@@ -342,7 +366,11 @@ export default function App() {
           <HotspotCard
             hotspot={activeScoredHotspot}
             screenPoint={hotspotScreenPoint}
-            onClose={handleCloseHotspotCard}
+            timeScoredHotspots={timeScoredHotspots}
+            hasPopularityData={hasPopularityData}
+            selectedDate={selectedDate}
+            selectedTime={selectedTime}
+            todayStr={todayStr}
           />
         </>
       )}

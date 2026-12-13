@@ -1,141 +1,207 @@
-import { getViridisStyleForScore } from '../utils/viridisHeatmap';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import {
+  computeBestTime,
+  findCalmerOption,
+  formatHour12,
+  formatWeekdayShort,
+  getCrowdLevel,
+  parseHour24,
+} from '../utils/timeProfiles';
+import {
+  computePlaceCardLayout,
+  DEFAULT_PLACE_CARD_HEIGHT,
+  PLACE_CARD_WIDTH,
+} from '../utils/placeCardLayout';
 
-const PURI_AREA_STYLES = {
-  'Busy area': {
-    dotHex: '#E879F9',
-    textHex: '#F0ABFC',
-    badgeBg: 'rgba(232, 121, 249, 0.16)',
-    badgeBorder: 'rgba(232, 121, 249, 0.45)',
-  },
-  'Moderately busy area': {
-    dotHex: '#38BDF8',
-    textHex: '#38BDF8',
-    badgeBg: 'rgba(56, 189, 248, 0.16)',
-    badgeBorder: 'rgba(56, 189, 248, 0.45)',
-  },
-  'Quiet area': {
-    dotHex: '#86EFAC',
-    textHex: '#86EFAC',
-    badgeBg: 'rgba(134, 239, 172, 0.16)',
-    badgeBorder: 'rgba(134, 239, 172, 0.45)',
-  },
-};
+function getViewportSize() {
+  if (typeof window === 'undefined') {
+    return { width: 1280, height: 720 };
+  }
+  return { width: window.innerWidth, height: window.innerHeight };
+}
 
-export default function HotspotCard({ hotspot, screenPoint, onClose }) {
-  if (!hotspot) return null;
+function measureSidePanelRect() {
+  if (typeof document === 'undefined') return null;
+  const el = document.querySelector('[aria-label="District places summary"]');
+  if (!el) return null;
+  const r = el.getBoundingClientRect();
+  return {
+    left: r.left,
+    top: r.top,
+    right: r.right,
+    bottom: r.bottom,
+  };
+}
 
-  const isPuriPlace = Boolean(hotspot.isPuriPlace);
-  const score = isPuriPlace ? null : Number(hotspot.crowd_score);
-  const viridis = isPuriPlace ? null : getViridisStyleForScore(score);
-  const puriStyle = isPuriPlace
-    ? PURI_AREA_STYLES[hotspot.nearby_area_label] || PURI_AREA_STYLES['Quiet area']
+export default function HotspotCard({
+  hotspot,
+  screenPoint,
+  timeScoredHotspots,
+  hasPopularityData,
+  selectedDate,
+  selectedTime,
+  todayStr,
+}) {
+  const cardRef = useRef(null);
+  const [cardHeight, setCardHeight] = useState(DEFAULT_PLACE_CARD_HEIGHT);
+  const [viewport, setViewport] = useState(getViewportSize);
+  const [panelRect, setPanelRect] = useState(null);
+
+  useLayoutEffect(() => {
+    const updateMetrics = () => {
+      setViewport(getViewportSize());
+      setPanelRect(measureSidePanelRect());
+      if (cardRef.current) {
+        const measured = Math.round(cardRef.current.getBoundingClientRect().height);
+        if (measured > 0) {
+          setCardHeight((prev) => (prev === measured ? prev : measured));
+        }
+      }
+    };
+
+    updateMetrics();
+    window.addEventListener('resize', updateMetrics);
+    return () => window.removeEventListener('resize', updateMetrics);
+  }, [hotspot, timeScoredHotspots]);
+
+  const cardCopy = useMemo(() => {
+    if (!hotspot) return null;
+
+    const hour24 = parseHour24(selectedTime);
+    const weekday = formatWeekdayShort(selectedDate);
+    const hourLabel = formatHour12(hour24);
+    const score = Number(hotspot.timeScore ?? hotspot.crowd_score ?? 0);
+    const level = hotspot.level || getCrowdLevel(score);
+    const dayScore = Number(hotspot.dayScore ?? hotspot.crowd_score ?? hotspot.base_crowd_score ?? 40);
+
+    const statusLine = `${weekday}, ${hourLabel} · ${level}`;
+    const bestTimeLine = computeBestTime({
+      dayScore,
+      category: hotspot.category || hotspot.profileType,
+      selectedDate,
+      todayStr,
+    });
+    const calmerOptionLine = findCalmerOption(
+      {
+        ...hotspot,
+        timeScore: score,
+        level,
+      },
+      timeScoredHotspots,
+      Boolean(hasPopularityData)
+    );
+
+    const lat = Number(hotspot.lat);
+    const lng = Number(hotspot.lng);
+    const directionsUrl =
+      Number.isFinite(lat) && Number.isFinite(lng)
+        ? `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`
+        : '#';
+
+    return {
+      statusLine,
+      bestTimeLine,
+      calmerOptionLine,
+      directionsUrl,
+    };
+  }, [hotspot, selectedDate, selectedTime, todayStr, timeScoredHotspots, hasPopularityData]);
+
+  if (!hotspot || !cardCopy) return null;
+
+  const isDesktop = viewport.width >= 640 && Boolean(screenPoint);
+  const layout = isDesktop
+    ? computePlaceCardLayout({
+        spotPoint: screenPoint,
+        viewport,
+        cardHeight,
+        cardWidth: PLACE_CARD_WIDTH,
+        panelRect,
+      })
     : null;
 
-  const getDesktopPosition = () => {
-    if (typeof window === 'undefined' || !screenPoint) {
-      return { left: '50%', top: '50%' };
-    }
-    const cardWidth = 280;
-    const cardHeight = 116;
-    const pad = 16;
-
-    let left = screenPoint.x + 18;
-    left = Math.max(pad, Math.min(window.innerWidth - cardWidth - pad, left));
-
-    let top = screenPoint.y - 24;
-    top = Math.max(76, Math.min(window.innerHeight - cardHeight - pad, top));
-
-    return { left: `${left}px`, top: `${top}px` };
-  };
-
-  const isDesktop = typeof window !== 'undefined' && window.innerWidth >= 640;
-  const desktopStyle = getDesktopPosition();
-
   return (
-    <div
-      style={{
-        background: 'rgba(18, 19, 24, 0.88)',
-        backdropFilter: 'blur(12px)',
-        WebkitBackdropFilter: 'blur(12px)',
-        border: '1px solid rgba(255, 255, 255, 0.12)',
-        borderRadius: '12px',
-        padding: '14px 16px',
-        boxShadow: '0 12px 32px rgba(0, 0, 0, 0.55)',
-        ...(isDesktop ? { left: desktopStyle.left, top: desktopStyle.top } : {}),
-      }}
-      className="fixed z-30 bottom-[68px] left-[16px] right-[16px] sm:right-auto sm:bottom-auto sm:w-[280px] pointer-events-auto"
-    >
-      <button
-        type="button"
-        onClick={onClose}
-        aria-label="Close hotspot card"
-        className="absolute top-2.5 right-3 text-[16px] leading-none text-[#A1A1AA] hover:text-[#F4F4F5] cursor-pointer bg-transparent border-none p-1"
-      >
-        ×
-      </button>
-
-      <h3 className="text-[15px] font-semibold text-[#F4F4F5] pr-6 leading-snug">
-        {hotspot.place_name}
-      </h3>
-
-      {isPuriPlace ? (
-        <>
-          <p className="mt-0.5 text-[12px] text-[#A1A1AA] capitalize">
-            {hotspot.place_type}
-          </p>
-
-          <p className="mt-2 text-[12px] text-[#A1A1AA] leading-snug">
-            Expected, based on places nearby:
-          </p>
-
-          <div className="mt-1 flex items-center gap-2">
-            <span
-              style={{
-                background: puriStyle.badgeBg,
-                border: `1px solid ${puriStyle.badgeBorder}`,
-              }}
-              className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[12px] font-medium leading-tight"
-            >
-              <span
-                aria-hidden="true"
-                style={{ backgroundColor: puriStyle.dotHex }}
-                className="w-2 h-2 rounded-full shrink-0"
-              />
-              <span style={{ color: puriStyle.textHex }}>{hotspot.nearby_area_label}</span>
-            </span>
-          </div>
-        </>
-      ) : (
-        <>
-          <div className="mt-1.5 flex items-center gap-2 flex-wrap">
-            <span
-              className="text-[13px] font-semibold tabular-nums"
-              style={{ color: viridis.textHex }}
-            >
-              {score}/100
-            </span>
-
-            <span
-              style={{
-                background: viridis.badgeBg,
-                border: `1px solid ${viridis.badgeBorder}`,
-              }}
-              className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[12px] font-medium leading-tight"
-            >
-              <span
-                aria-hidden="true"
-                style={{ backgroundColor: viridis.dotHex }}
-                className="w-2 h-2 rounded-full shrink-0"
-              />
-              <span style={{ color: viridis.textHex }}>{viridis.label}</span>
-            </span>
-          </div>
-
-          <p className="mt-[6px] text-[12.5px] text-[#A1A1AA] leading-snug line-clamp-2">
-            {hotspot.reason}
-          </p>
-        </>
+    <>
+      {isDesktop && layout && (
+        <svg
+          aria-hidden="true"
+          className="fixed inset-0 w-screen h-screen pointer-events-none z-30"
+          width={viewport.width}
+          height={viewport.height}
+          viewBox={`0 0 ${viewport.width} ${viewport.height}`}
+        >
+          <polyline
+            points={`${layout.dotX},${layout.dotY} ${layout.elbowX},${layout.attachY} ${layout.attachX},${layout.attachY}`}
+            fill="none"
+            stroke="rgba(255, 255, 255, 0.38)"
+            strokeWidth="1"
+          />
+          <circle cx={layout.dotX} cy={layout.dotY} r="4" fill="#A1A1AA" />
+        </svg>
       )}
-    </div>
+
+      <div
+        ref={cardRef}
+        role="region"
+        aria-label={hotspot.place_name}
+        style={{
+          background: 'rgba(25, 25, 29, 0.96)',
+          backdropFilter: 'blur(14px)',
+          WebkitBackdropFilter: 'blur(14px)',
+          border: '1px solid rgba(255, 255, 255, 0.16)',
+          borderRadius: '14px',
+          padding: '16px',
+          boxShadow: '0 18px 44px rgba(0, 0, 0, 0.58)',
+          fontFamily: "'Plus Jakarta Sans', sans-serif",
+          ...(isDesktop && layout
+            ? {
+                left: `${layout.cardLeft}px`,
+                top: `${layout.cardTop}px`,
+                width: `${PLACE_CARD_WIDTH}px`,
+              }
+            : {}),
+        }}
+        className="fixed z-30 bottom-[68px] left-[12px] right-[12px] sm:right-auto sm:bottom-auto pointer-events-auto"
+      >
+        <h3
+          className="text-[17px] font-semibold text-[#F4F4F5] m-0 line-clamp-2"
+          style={{ lineHeight: 1.28 }}
+        >
+          {hotspot.place_name}
+        </h3>
+
+        <p
+          className="text-[13.5px] text-[#A1A1AA] m-0"
+          style={{ marginTop: '3px', lineHeight: 1.35 }}
+        >
+          {cardCopy.statusLine}
+        </p>
+
+        <div
+          className="text-[13.5px] text-[#A1A1AA]"
+          style={{ marginTop: '14px', lineHeight: 1.4 }}
+        >
+          <p className="m-0">{cardCopy.bestTimeLine}</p>
+          <p className="m-0" style={{ marginTop: '2px' }}>
+            {cardCopy.calmerOptionLine}
+          </p>
+        </div>
+
+        <div style={{ marginTop: '14px' }}>
+          <a
+            href={cardCopy.directionsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center no-underline bg-[#F4F4F5] hover:bg-white text-[#0E0E10] text-[13.5px] font-semibold transition-colors cursor-pointer"
+            style={{
+              borderRadius: '8px',
+              padding: '8px 14px',
+              lineHeight: 1.2,
+            }}
+          >
+            Directions
+          </a>
+        </div>
+      </div>
+    </>
   );
 }

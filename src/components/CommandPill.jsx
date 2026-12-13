@@ -134,7 +134,7 @@ export default function CommandPill({
   }
 
   return (
-    <div className="fixed top-[20px] left-[12px] max-w-[calc(100vw-24px)] lg:left-[20px] lg:max-w-[calc(100vw-40px)] z-20 flex flex-col items-start pointer-events-none">
+    <div className="fixed top-[20px] left-[12px] max-w-[calc(100vw-24px)] lg:left-[20px] lg:max-w-[calc(100vw-40px)] z-40 flex flex-col items-start pointer-events-none">
       <div
         style={{
           position: 'relative',

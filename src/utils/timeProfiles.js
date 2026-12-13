@@ -482,3 +482,113 @@ export function findCalmerOption(targetSpot, allTimeScoredPlaces = [], hasPopula
 
   return `Calmer option: ${candidates[0].spot.place_name}`;
 }
+
+/**
+ * Builds panel sections (Busiest top 3 + Calm top 2) from time-scored hotspots.
+ */
+export function buildPanelSections({
+  timeScoredHotspots = [],
+  activeChip,
+  hasPopularityData,
+  selectedDate,
+  selectedTime,
+  todayStr,
+  currentHour = new Date().getHours(),
+}) {
+  if (!hasPopularityData) {
+    return {
+      mode: 'no_popularity',
+      busiestHeading: '',
+      calmHeading: '',
+      busiestRows: [],
+      calmRows: [],
+      calmEmptyText: '',
+    };
+  }
+
+  const selectedHour = parseHour24(selectedTime);
+  const isNow = Boolean(todayStr && selectedDate === todayStr && selectedHour === currentHour);
+  const suffix = isNow ? 'now' : `at ${formatHour12(selectedHour)}`;
+  const busiestHeading = `Busiest ${suffix}`;
+  const calmHeading = `Calm ${suffix}`;
+
+  const groupListedNamed = (timeScoredHotspots || []).filter(
+    (spot) =>
+      spot.chipGroup === activeChip &&
+      Boolean(spot.isListed) &&
+      Boolean(spot.isNamed)
+  );
+
+  if (groupListedNamed.length === 0) {
+    return {
+      mode: 'empty_group',
+      busiestHeading,
+      calmHeading,
+      busiestRows: [],
+      calmRows: [],
+      calmEmptyText: '',
+    };
+  }
+
+  const busiestRows = [...groupListedNamed]
+    .filter((spot) => spot.level === 'Busy' || spot.level === 'Moderate')
+    .sort((a, b) => {
+      if (b.timeScore !== a.timeScore) return b.timeScore - a.timeScore;
+      return String(a.place_name).localeCompare(String(b.place_name));
+    })
+    .slice(0, 3);
+
+  const busiestEmptyText =
+    busiestRows.length === 0
+      ? isNow
+        ? 'Nothing busy right now'
+        : `Nothing busy at ${formatHour12(selectedHour)}`
+      : '';
+
+  const isLateNight = selectedHour >= 22 || selectedHour <= 4;
+  if (isLateNight) {
+    return {
+      mode: 'ready',
+      busiestHeading,
+      calmHeading,
+      busiestRows,
+      busiestEmptyText,
+      calmRows: [],
+      calmEmptyText: 'Most places are closed or quiet now',
+    };
+  }
+
+  const busiestIds = new Set(busiestRows.map((s) => s.id));
+  const calmRows = groupListedNamed
+    .filter((spot) => spot.level === 'Calm' && !busiestIds.has(spot.id))
+    .sort((a, b) => {
+      const popDiff = Number(b.popularity || 0) - Number(a.popularity || 0);
+      if (popDiff !== 0) return popDiff;
+      return String(a.place_name).localeCompare(String(b.place_name));
+    })
+    .slice(0, 2);
+
+  return {
+    mode: 'ready',
+    busiestHeading,
+    calmHeading,
+    busiestRows,
+    busiestEmptyText,
+    calmRows,
+    calmEmptyText: calmRows.length === 0 ? 'Nothing calm at this hour' : '',
+  };
+}
+
+/**
+ * Scales point-heatmap intensity by clamp(maxListedTimeScore / 85, 0.1, 1), or 1 if none listed.
+ */
+export function computeHeatmapIntensityScale(spots = []) {
+  const listed = (spots || []).filter((spot) => Boolean(spot?.isListed));
+  if (listed.length === 0) return 1;
+  let maxScore = 0;
+  for (const spot of listed) {
+    const score = Number(spot.timeScore ?? spot.crowd_score ?? 0);
+    if (score > maxScore) maxScore = score;
+  }
+  return Math.max(0.1, Math.min(1, maxScore / 85));
+}

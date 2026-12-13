@@ -15,6 +15,8 @@ import {
   getCrowdLevel,
   computeBestTime,
   findCalmerOption,
+  buildPanelSections,
+  computeHeatmapIntensityScale,
 } from '../src/utils/timeProfiles.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -363,4 +365,132 @@ test('findCalmerOption enforces same type, 15-pt drop, non-Busy, 40km limit, and
     findCalmerOption(target, [target], true),
     'Calmer option: none nearby'
   );
+});
+
+test('buildPanelSections handles now/at headings, late-night message, no-popularity, ties, and calm ordering', () => {
+  const sample = [
+    { id: '1', place_name: 'Puri Beach', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 3, timeScore: 85, level: 'Busy' },
+    { id: '2', place_name: 'Jagannath Temple', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 3, timeScore: 85, level: 'Busy' },
+    { id: '3', place_name: 'Konark Sun Temple', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 3, timeScore: 72, level: 'Busy' },
+    { id: '4', place_name: 'Model Beach', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 1, timeScore: 33, level: 'Calm' },
+    { id: '5', place_name: 'Chandrabhaga Beach', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 1, timeScore: 33, level: 'Calm' },
+    { id: '6', place_name: 'Grand Road', chipGroup: 'Markets', isListed: true, isNamed: true, popularity: 2, timeScore: 55, level: 'Moderate' },
+    { id: '7', place_name: 'Swargadwar Market', chipGroup: 'Markets', isListed: true, isNamed: true, popularity: 2, timeScore: 55, level: 'Moderate' },
+  ];
+
+  // No popularity file -> only no_popularity mode
+  const noPop = buildPanelSections({
+    timeScoredHotspots: sample,
+    activeChip: 'Sights',
+    hasPopularityData: false,
+    selectedDate: '2026-12-13',
+    selectedTime: '23:00',
+    todayStr: '2026-12-13',
+    currentHour: 23,
+  });
+  assert.equal(noPop.mode, 'no_popularity');
+
+  // Same date and hour with only Calm spots -> "Nothing busy right now" + late-night calm replacement
+  const calmOnly = sample.filter((s) => s.level === 'Calm');
+  const lateNowCalmOnly = buildPanelSections({
+    timeScoredHotspots: calmOnly,
+    activeChip: 'Sights',
+    hasPopularityData: true,
+    selectedDate: '2026-12-13',
+    selectedTime: '23:00',
+    todayStr: '2026-12-13',
+    currentHour: 23,
+  });
+  assert.equal(lateNowCalmOnly.busiestHeading, 'Busiest now');
+  assert.equal(lateNowCalmOnly.busiestRows.length, 0);
+  assert.equal(lateNowCalmOnly.busiestEmptyText, 'Nothing busy right now');
+  assert.equal(lateNowCalmOnly.calmHeading, 'Calm now');
+  assert.equal(lateNowCalmOnly.calmRows.length, 0);
+  assert.equal(lateNowCalmOnly.calmEmptyText, 'Most places are closed or quiet now');
+
+  // Another hour with only Calm spots -> "Nothing busy at 1 AM"
+  const otherHourCalmOnly = buildPanelSections({
+    timeScoredHotspots: calmOnly,
+    activeChip: 'Sights',
+    hasPopularityData: true,
+    selectedDate: '2026-12-13',
+    selectedTime: '01:00',
+    todayStr: '2026-12-13',
+    currentHour: 23,
+  });
+  assert.equal(otherHourCalmOnly.busiestRows.length, 0);
+  assert.equal(otherHourCalmOnly.busiestEmptyText, 'Nothing busy at 1 AM');
+
+  // Same date and hour with Busy spots -> "Busiest now" + "Calm now"
+  const lateNow = buildPanelSections({
+    timeScoredHotspots: sample,
+    activeChip: 'Sights',
+    hasPopularityData: true,
+    selectedDate: '2026-12-13',
+    selectedTime: '23:00',
+    todayStr: '2026-12-13',
+    currentHour: 23,
+  });
+  assert.equal(lateNow.busiestHeading, 'Busiest now');
+  assert.equal(lateNow.busiestRows.length, 3);
+  assert.equal(lateNow.calmHeading, 'Calm now');
+  assert.equal(lateNow.calmRows.length, 0);
+  assert.equal(lateNow.calmEmptyText, 'Most places are closed or quiet now');
+
+  // Future Saturday 7 PM -> "at 7 PM", tie break A-Z (Jagannath Temple before Puri Beach), Calm sorted A-Z
+  const sat7pm = buildPanelSections({
+    timeScoredHotspots: sample,
+    activeChip: 'Sights',
+    hasPopularityData: true,
+    selectedDate: '2026-12-19',
+    selectedTime: '19:00',
+    todayStr: '2026-12-13',
+    currentHour: 23,
+  });
+  assert.equal(sat7pm.busiestHeading, 'Busiest at 7 PM');
+  assert.equal(sat7pm.calmHeading, 'Calm at 7 PM');
+  assert.deepEqual(sat7pm.busiestRows.map((r) => r.place_name), [
+    'Jagannath Temple',
+    'Puri Beach',
+    'Konark Sun Temple',
+  ]);
+  assert.deepEqual(sat7pm.calmRows.map((r) => r.place_name), [
+    'Chandrabhaga Beach',
+    'Model Beach',
+  ]);
+
+  // Markets at Sat 7 PM -> 2 busiest rows, no calm places -> "Nothing calm at this hour"
+  const markets = buildPanelSections({
+    timeScoredHotspots: sample,
+    activeChip: 'Markets',
+    hasPopularityData: true,
+    selectedDate: '2026-12-19',
+    selectedTime: '19:00',
+    todayStr: '2026-12-13',
+    currentHour: 23,
+  });
+  assert.equal(markets.busiestRows.length, 2);
+  assert.equal(markets.calmRows.length, 0);
+  assert.equal(markets.calmEmptyText, 'Nothing calm at this hour');
+
+  // Empty group -> empty_group mode
+  const empty = buildPanelSections({
+    timeScoredHotspots: sample,
+    activeChip: 'Travel',
+    hasPopularityData: true,
+    selectedDate: '2026-12-19',
+    selectedTime: '19:00',
+    todayStr: '2026-12-13',
+    currentHour: 23,
+  });
+  assert.equal(empty.mode, 'empty_group');
+});
+
+test('computeHeatmapIntensityScale clamps max listed timeScore / 85 into [0.1, 1] and defaults to 1', () => {
+  assert.equal(computeHeatmapIntensityScale([]), 1);
+  assert.equal(computeHeatmapIntensityScale([{ isListed: false, timeScore: 10 }]), 1);
+  assert.equal(computeHeatmapIntensityScale([{ isListed: true, timeScore: 85 }]), 1);
+  assert.equal(computeHeatmapIntensityScale([{ isListed: true, timeScore: 100 }]), 1);
+  assert.equal(computeHeatmapIntensityScale([{ isListed: true, timeScore: 7 }]), 0.1);
+  assert.ok(Math.abs(computeHeatmapIntensityScale([{ isListed: true, timeScore: 42.5 }]) - 0.5) < 1e-9);
 });
