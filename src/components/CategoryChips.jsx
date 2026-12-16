@@ -5,8 +5,12 @@ export default function CategoryChips({ activeChip, onSelectChip }) {
     <div
       role="tablist"
       aria-label="Place categories"
-      className="fixed top-[78px] left-[12px] lg:left-[20px] z-20 flex items-center gap-[8px] pointer-events-auto"
-      style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
+      className="mobile-chips-row fixed left-0 right-0 px-[12px] overflow-x-auto no-scrollbar lg:overflow-visible lg:right-auto lg:left-[20px] lg:px-0 top-[calc(111px+env(safe-area-inset-top,0px))] lg:top-[78px] z-20 flex items-center gap-[8px] flex-nowrap pointer-events-auto"
+      style={{
+        fontFamily: "'Plus Jakarta Sans', sans-serif",
+        paddingLeft: 'max(12px, env(safe-area-inset-left, 0px))',
+        paddingRight: 'max(12px, env(safe-area-inset-right, 0px))',
+      }}
     >
       {CHIP_GROUPS.map((group) => {
         const isSelected = activeChip === group;
@@ -17,15 +21,8 @@ export default function CategoryChips({ activeChip, onSelectChip }) {
             role="tab"
             aria-selected={isSelected}
             onClick={() => onSelectChip(group)}
+            className="h-[44px] min-w-[44px] px-[18px] text-[14px] lg:h-[34px] lg:min-w-0 lg:px-[15px] lg:text-[13px] shrink-0 rounded-full font-medium leading-none cursor-pointer transition-all"
             style={{
-              height: '34px',
-              padding: '0 15px',
-              borderRadius: '9999px',
-              fontSize: '13px',
-              fontWeight: 500,
-              lineHeight: 1,
-              cursor: 'pointer',
-              transition: 'all 140ms ease',
               background: isSelected ? '#F4F4F5' : '#19191D',
               color: isSelected ? '#0E0E10' : '#E4E4E7',
               border: isSelected

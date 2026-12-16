@@ -2,7 +2,7 @@ export default function CrowdLegend() {
   return (
     <div
       aria-label="Crowd level legend"
-      className="fixed bottom-[16px] left-[16px] z-20 inline-flex items-center gap-[8px] pointer-events-none select-none"
+      className="mobile-legend-pill fixed lg:bottom-[16px] lg:left-[16px] z-20 inline-flex items-center gap-[8px] pointer-events-none select-none text-[14px] lg:text-[12px]"
       style={{
         background: 'rgba(25, 25, 29, 0.92)',
         border: '1px solid rgba(255, 255, 255, 0.14)',
@@ -12,7 +12,6 @@ export default function CrowdLegend() {
         WebkitBackdropFilter: 'blur(12px)',
         boxShadow: '0 6px 18px rgba(0, 0, 0, 0.45)',
         fontFamily: "'Plus Jakarta Sans', sans-serif",
-        fontSize: '12px',
         fontWeight: 500,
         color: '#D4D4D8',
       }}

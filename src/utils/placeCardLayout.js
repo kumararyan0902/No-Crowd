@@ -130,3 +130,132 @@ export function computePlaceCardLayout({
     attachY,
   };
 }
+
+export const MOBILE_CARD_MAX_WIDTH = 260;
+export const MOBILE_CARD_EDGE_GAP = 12;
+export const MOBILE_CARD_SPOT_OFFSET = 36;
+export const MOBILE_CHIPS_CLEARANCE = 8;
+
+/**
+ * Computes mobile/tablet (< 1024px) compact card position, direct 1px leader line
+ * to the nearest point on the card's near edge, and minimal map pan offset when
+ * neither below nor above fits cleanly.
+ */
+export function computeMobileCardPlacement({
+  spotPoint,
+  viewport,
+  cardHeight = 78,
+  chipsBottom = 155,
+  safeInsets = { top: 0, right: 0, bottom: 0, left: 0 },
+  obstacleRects = [],
+}) {
+  const vw = Number(viewport?.width) || 360;
+  const vh = Number(viewport?.height) || 640;
+  const x = Number(spotPoint?.x ?? vw / 2);
+  const y = Number(spotPoint?.y ?? vh * 0.4);
+  const h = Math.max(44, Number(cardHeight) || 78);
+
+  const safeLeft = Math.max(0, Number(safeInsets?.left || 0));
+  const safeRight = Math.max(0, Number(safeInsets?.right || 0));
+  const safeBottom = Math.max(0, Number(safeInsets?.bottom || 0));
+
+  const cardWidth = Math.min(MOBILE_CARD_MAX_WIDTH, Math.max(120, vw - MOBILE_CARD_EDGE_GAP * 2));
+  const minLeft = MOBILE_CARD_EDGE_GAP + safeLeft;
+  const maxLeft = Math.max(minLeft, vw - cardWidth - MOBILE_CARD_EDGE_GAP - safeRight);
+  const cardLeft = clamp(x - cardWidth / 2, minLeft, maxLeft);
+  const cardRight = cardLeft + cardWidth;
+
+  const minTop = Math.max(12, Number(chipsBottom) + MOBILE_CHIPS_CLEARANCE);
+  let maxBottom = vh - MOBILE_CARD_EDGE_GAP - safeBottom;
+
+  for (const obs of obstacleRects || []) {
+    if (!obs) continue;
+    const overlapsHoriz = obs.left < cardRight && obs.right > cardLeft;
+    if (overlapsHoriz && obs.top > minTop + 40) {
+      maxBottom = Math.min(maxBottom, obs.top - 8);
+    }
+  }
+
+  const belowTop = y + MOBILE_CARD_SPOT_OFFSET;
+  const belowBottom = belowTop + h;
+  const aboveBottom = y - MOBILE_CARD_SPOT_OFFSET;
+  const aboveTop = aboveBottom - h;
+
+  const fitsBelow = belowTop >= minTop && belowBottom <= maxBottom;
+  const fitsAbove = aboveTop >= minTop && aboveBottom <= maxBottom;
+
+  let placement = 'below';
+  let cardTop = belowTop;
+  let panScreenOffsetY = 0;
+
+  if (fitsBelow) {
+    placement = 'below';
+    cardTop = belowTop;
+  } else if (fitsAbove) {
+    placement = 'above';
+    cardTop = aboveTop;
+  } else {
+    const belowYMin = minTop - MOBILE_CARD_SPOT_OFFSET;
+    const belowYMax = maxBottom - h - MOBILE_CARD_SPOT_OFFSET;
+    const canPanBelow = belowYMin <= belowYMax;
+
+    const aboveYMin = minTop + h + MOBILE_CARD_SPOT_OFFSET;
+    const aboveYMax = vh - MOBILE_CARD_EDGE_GAP - safeBottom - 4;
+    const canPanAbove = aboveYMin <= aboveYMax;
+
+    let dotDeltaBelow = null;
+    if (canPanBelow) {
+      const targetY = clamp(y, belowYMin, belowYMax);
+      dotDeltaBelow = targetY - y;
+    }
+
+    let dotDeltaAbove = null;
+    if (canPanAbove) {
+      const targetY = clamp(y, aboveYMin, aboveYMax);
+      dotDeltaAbove = targetY - y;
+    }
+
+    if (dotDeltaBelow !== null && dotDeltaAbove !== null) {
+      if (Math.abs(dotDeltaBelow) <= Math.abs(dotDeltaAbove)) {
+        placement = 'below';
+        panScreenOffsetY = Math.round(-dotDeltaBelow);
+        cardTop = Math.max(minTop, belowTop);
+      } else {
+        placement = 'above';
+        panScreenOffsetY = Math.round(-dotDeltaAbove);
+        cardTop = Math.min(maxBottom - h, aboveTop);
+      }
+    } else if (dotDeltaBelow !== null) {
+      placement = 'below';
+      panScreenOffsetY = Math.round(-dotDeltaBelow);
+      cardTop = Math.max(minTop, belowTop);
+    } else if (dotDeltaAbove !== null) {
+      placement = 'above';
+      panScreenOffsetY = Math.round(-dotDeltaAbove);
+      cardTop = Math.min(maxBottom - h, aboveTop);
+    } else {
+      placement = y <= vh / 2 ? 'below' : 'above';
+      cardTop =
+        placement === 'below'
+          ? Math.max(minTop, belowTop)
+          : Math.min(maxBottom - h, aboveTop);
+    }
+  }
+
+  const nearEdgeY = placement === 'below' ? cardTop : cardTop + h;
+  const nearEdgeX = clamp(x, cardLeft + 12, cardLeft + cardWidth - 12);
+
+  return {
+    cardLeft,
+    cardTop,
+    cardWidth,
+    cardHeight: h,
+    placement,
+    dotX: x,
+    dotY: y,
+    attachX: nearEdgeX,
+    attachY: nearEdgeY,
+    panScreenOffsetY,
+    fitsWithoutPan: fitsBelow || fitsAbove,
+  };
+}

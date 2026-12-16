@@ -5,6 +5,14 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import { buildInvertedMask, getBoundingBox, haversineKm } from '../utils/geoHelpers';
 import { computeHeatmapIntensityScale } from '../utils/timeProfiles';
 import {
+  HIT_RADIUS,
+  LEAVE_CLOSE_DELAY,
+  OPEN_DELAY,
+  SWITCH_REST_DELAY,
+  TAP_RADIUS,
+  pickHoverTarget,
+} from '../utils/hoverTarget';
+import {
   generateDistrictViridisHeatmap,
   getViridisStyleForScore,
 } from '../utils/viridisHeatmap';
@@ -95,9 +103,14 @@ export default function CrowdMap({
   hasRichPlaces = false,
   scoredHotspots,
   activeHotspot,
+  isHotspotPinned = false,
   flyToTarget,
+  panRequest,
   onSelectHotspot,
+  onHoverHotspot,
   onMapBackgroundClick,
+  onCardSpotOffscreen,
+  onFlyToArrived,
   onScreenPointChange,
 }) {
   const containerRef = useRef(null);
@@ -114,24 +127,50 @@ export default function CrowdMap({
   const placeLabelDefaultsRef = useRef({});
   const hasRichPlacesRef = useRef(false);
   hasRichPlacesRef.current = viewMode === 'district' && Boolean(hasRichPlaces);
+  const viewModeRef = useRef(viewMode);
+  viewModeRef.current = viewMode;
   const [isStyleReady, setIsStyleReady] = useState(false);
+  const isStyleReadyRef = useRef(false);
+  isStyleReadyRef.current = isStyleReady;
 
   const callbacksRef = useRef({
     onSelectHotspot,
+    onHoverHotspot,
     onMapBackgroundClick,
+    onCardSpotOffscreen,
+    onFlyToArrived,
     onScreenPointChange,
   });
   callbacksRef.current = {
     onSelectHotspot,
+    onHoverHotspot,
     onMapBackgroundClick,
+    onCardSpotOffscreen,
+    onFlyToArrived,
     onScreenPointChange,
   };
 
   const activeHotspotRef = useRef(activeHotspot);
   activeHotspotRef.current = activeHotspot;
 
+  const isHotspotPinnedRef = useRef(isHotspotPinned);
+  isHotspotPinnedRef.current = isHotspotPinned;
+
   const scoredHotspotsRef = useRef(scoredHotspots);
   scoredHotspotsRef.current = scoredHotspots;
+
+  // Step 6 PC-only hover card state refs (no magnet)
+  const desktopHoverEnabledRef = useRef(false);
+  const projectedPointsRef = useRef([]);
+  const projectedDirtyRef = useRef(true);
+  const hoverCandidateIdRef = useRef(null);
+  const lastRestPointerRef = useRef(null);
+  const isDraggingRef = useRef(false);
+  const isMapMovingRef = useRef(false);
+  const hoverTimerRef = useRef(null);
+  const closeTimerRef = useRef(null);
+  const ringAnimFrameRef = useRef(null);
+  const prevRingTargetIdRef = useRef(null);
 
   const enforceLayerOrder = (map) => {
     if (!map) return;
@@ -163,8 +202,9 @@ export default function CrowdMap({
           ...bridgeLineLayerIds,
           'district-border-line',
           'hotspots-faint-dots',
+          'hotspots-selection-glow',
+          'hotspots-selection-ring',
           ...placeLabelLayerIds,
-          'hotspots-selected-ring',
           'hotspots-hit-area',
           'point-places-hit-area',
         ]
@@ -182,8 +222,9 @@ export default function CrowdMap({
           ...bridgeLineLayerIds,
           'district-border-line',
           'hotspots-faint-dots',
+          'hotspots-selection-glow',
+          'hotspots-selection-ring',
           ...placeLabelLayerIds,
-          'hotspots-selected-ring',
           'hotspots-hit-area',
           'point-places-hit-area',
         ];
@@ -225,10 +266,18 @@ export default function CrowdMap({
 
     const syncActivePoint = () => {
       const current = activeHotspotRef.current;
-      if (current && mapRef.current) {
-        const pt = mapRef.current.project([Number(current.lng), Number(current.lat)]);
-        callbacksRef.current.onScreenPointChange?.({ x: pt.x, y: pt.y });
+      if (!current || !mapRef.current) return;
+      const pt = mapRef.current.project([Number(current.lng), Number(current.lat)]);
+      if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+        const rect = mapRef.current.getCanvas()?.getBoundingClientRect();
+        const vw = rect?.width || window.innerWidth;
+        const vh = rect?.height || window.innerHeight;
+        if (pt.x < 0 || pt.x > vw || pt.y < 0 || pt.y > vh) {
+          callbacksRef.current.onCardSpotOffscreen?.();
+          return;
+        }
       }
+      callbacksRef.current.onScreenPointChange?.({ x: pt.x, y: pt.y });
     };
 
     map.on('style.load', () => {
@@ -562,7 +611,7 @@ export default function CrowdMap({
         },
       });
 
-      // 2. Hotspot click targets + faint 3px spot dots + selected-only focus ring
+      // 2. Hotspot click targets + faint 4px spot dots + open-card selection ring
       map.addSource('hotspots-source', {
         type: 'geojson',
         data: EMPTY_FEATURE_COLLECTION,
@@ -577,16 +626,34 @@ export default function CrowdMap({
           'circle-stroke-width': 0,
         },
       });
+      const emptyRingFilter = ['==', ['to-string', ['get', 'id']], '__none__'];
       map.addLayer({
-        id: 'hotspots-selected-ring',
+        id: 'hotspots-selection-glow',
         type: 'circle',
         source: 'hotspots-source',
-        filter: ['==', ['get', 'id'], ''],
+        filter: emptyRingFilter,
         paint: {
-          'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 7, 12, 10, 15, 13],
-          'circle-color': 'rgba(255, 255, 255, 0.14)',
-          'circle-stroke-color': 'rgba(255, 255, 255, 0.85)',
-          'circle-stroke-width': 1.5,
+          'circle-radius': 8,
+          'circle-color': 'rgba(0, 0, 0, 0)',
+          'circle-opacity': 0,
+          'circle-stroke-color': '#FFFFFF',
+          'circle-stroke-width': 7,
+          'circle-stroke-opacity': 0,
+          'circle-blur': 0.65,
+        },
+      });
+      map.addLayer({
+        id: 'hotspots-selection-ring',
+        type: 'circle',
+        source: 'hotspots-source',
+        filter: emptyRingFilter,
+        paint: {
+          'circle-radius': 10,
+          'circle-color': 'rgba(0, 0, 0, 0)',
+          'circle-opacity': 0,
+          'circle-stroke-color': '#FFFFFF',
+          'circle-stroke-width': 2,
+          'circle-stroke-opacity': 0,
         },
       });
       map.addLayer({
@@ -641,6 +708,69 @@ export default function CrowdMap({
       );
     };
 
+    const clearHoverTimer = () => {
+      if (hoverTimerRef.current) {
+        clearTimeout(hoverTimerRef.current);
+        hoverTimerRef.current = null;
+      }
+    };
+
+    const clearCloseTimer = () => {
+      if (closeTimerRef.current) {
+        clearTimeout(closeTimerRef.current);
+        closeTimerRef.current = null;
+      }
+    };
+
+    const resetHoverState = () => {
+      clearHoverTimer();
+      hoverCandidateIdRef.current = null;
+      lastRestPointerRef.current = null;
+      map.getCanvas().style.cursor = '';
+    };
+
+    const getProjectedPoints = () => {
+      if (!isStyleReadyRef.current || viewModeRef.current !== 'district') {
+        return [];
+      }
+      if (!projectedDirtyRef.current && projectedPointsRef.current.length > 0) {
+        return projectedPointsRef.current;
+      }
+      const rect = containerRef.current?.getBoundingClientRect();
+      const vw = rect?.width || window.innerWidth;
+      const vh = rect?.height || window.innerHeight;
+      const list = [];
+      for (const spot of scoredHotspotsRef.current || []) {
+        const lat = Number(spot.lat);
+        const lng = Number(spot.lng);
+        if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
+        const pt = map.project([lng, lat]);
+        if (pt.x < -40 || pt.x > vw + 40 || pt.y < -40 || pt.y > vh + 40) continue;
+        list.push({
+          id: spot.id ?? spot.place_name,
+          x: pt.x,
+          y: pt.y,
+          isListed: Boolean(spot.isListed),
+          popularity: Number(spot.popularity || 0),
+          spot,
+        });
+      }
+      projectedPointsRef.current = list;
+      projectedDirtyRef.current = false;
+      return list;
+    };
+
+    const scheduleHoverClose = () => {
+      if (isHotspotPinnedRef.current || !activeHotspotRef.current) return;
+      if (closeTimerRef.current) return;
+      closeTimerRef.current = setTimeout(() => {
+        closeTimerRef.current = null;
+        if (!isHotspotPinnedRef.current) {
+          callbacksRef.current.onHoverHotspot?.(null);
+        }
+      }, LEAVE_CLOSE_DELAY);
+    };
+
     const selectExistingHotspot = (spot) => {
       if (!spot) return;
       const pt = map.project([Number(spot.lng), Number(spot.lat)]);
@@ -648,55 +778,230 @@ export default function CrowdMap({
       callbacksRef.current.onSelectHotspot?.(spot);
     };
 
-    map.on('mousemove', (e) => {
-      const queryLayers = hasRichPlacesRef.current
-        ? ['point-places-hit-area', 'hotspots-hit-area']
-        : ['hotspots-hit-area'];
-      const activeLayers = queryLayers.filter((id) => map.getLayer(id));
-      const hits =
-        activeLayers.length > 0
-          ? map.queryRenderedFeatures(e.point, { layers: activeLayers })
-          : [];
-      map.getCanvas().style.cursor = hits.length > 0 ? 'pointer' : '';
+    const openHoverHotspot = (spot, pt) => {
+      if (!spot) return;
+      const proj = pt || map.project([Number(spot.lng), Number(spot.lat)]);
+      callbacksRef.current.onScreenPointChange?.({ x: proj.x, y: proj.y });
+      callbacksRef.current.onHoverHotspot?.(spot);
+    };
+
+    const scheduleHoverTarget = (target, delayMs) => {
+      clearHoverTimer();
+      const chosen = target;
+      const chosenId = String(chosen.id);
+      hoverCandidateIdRef.current = chosenId;
+      hoverTimerRef.current = setTimeout(() => {
+        hoverTimerRef.current = null;
+        if (
+          !desktopHoverEnabledRef.current ||
+          isDraggingRef.current ||
+          isMapMovingRef.current
+        ) {
+          return;
+        }
+        if (hoverCandidateIdRef.current !== chosenId) return;
+        clearCloseTimer();
+        openHoverHotspot(chosen.spot, { x: chosen.x, y: chosen.y });
+      }, delayMs);
+    };
+
+    const evaluatePointer = (pointer) => {
+      if (
+        !pointer ||
+        !desktopHoverEnabledRef.current ||
+        !isStyleReadyRef.current ||
+        viewModeRef.current !== 'district' ||
+        isDraggingRef.current ||
+        isMapMovingRef.current
+      ) {
+        resetHoverState();
+        return;
+      }
+
+      const target = pickHoverTarget(pointer, getProjectedPoints());
+      if (!target) {
+        resetHoverState();
+        scheduleHoverClose();
+        return;
+      }
+
+      map.getCanvas().style.cursor = 'pointer';
+
+      const currentActive = activeHotspotRef.current;
+      const activeId = currentActive
+        ? String(currentActive.id ?? currentActive.place_name)
+        : null;
+      const targetId = String(target.id);
+
+      // Already showing this dot's card: keep open cleanly and cancel pending leave-close.
+      if (activeId === targetId) {
+        clearCloseTimer();
+        clearHoverTimer();
+        hoverCandidateIdRef.current = targetId;
+        lastRestPointerRef.current = null;
+        return;
+      }
+
+      if (!activeId) {
+        // No card open: open after 90ms on target.
+        if (hoverCandidateIdRef.current !== targetId) {
+          lastRestPointerRef.current = pointer;
+          scheduleHoverTarget(target, OPEN_DELAY);
+        }
+        return;
+      }
+
+      // Different target while a card is already open: switch only after resting 150ms.
+      clearCloseTimer();
+      if (hoverCandidateIdRef.current !== targetId) {
+        lastRestPointerRef.current = pointer;
+        scheduleHoverTarget(target, SWITCH_REST_DELAY);
+      } else {
+        const prevPt = lastRestPointerRef.current;
+        const movedPx = prevPt ? Math.hypot(pointer.x - prevPt.x, pointer.y - prevPt.y) : 0;
+        if (movedPx > 2 || !hoverTimerRef.current) {
+          lastRestPointerRef.current = pointer;
+          scheduleHoverTarget(target, SWITCH_REST_DELAY);
+        }
+      }
+    };
+
+    const hoverMedia = window.matchMedia?.('(hover: hover) and (pointer: fine)');
+    const updateCapabilities = () => {
+      const hoverOk = Boolean(hoverMedia ? hoverMedia.matches : false);
+      const desktopOk = window.innerWidth >= 1024;
+      desktopHoverEnabledRef.current = hoverOk && desktopOk;
+      projectedDirtyRef.current = true;
+      if (!desktopHoverEnabledRef.current) {
+        resetHoverState();
+        clearCloseTimer();
+      }
+    };
+    updateCapabilities();
+
+    const handleWindowPointerMove = (e) => {
+      if (!desktopHoverEnabledRef.current || viewModeRef.current !== 'district') return;
+
+      const canvas = map.getCanvas();
+      const canvasRect = canvas?.getBoundingClientRect();
+      if (!canvas || !canvasRect) return;
+
+      const pointer = {
+        x: e.clientX - canvasRect.left,
+        y: e.clientY - canvasRect.top,
+      };
+
+      const hitEl =
+        document.elementFromPoint(e.clientX, e.clientY) ||
+        (e.target instanceof Element ? e.target : null);
+      const isOverCard = Boolean(hitEl?.closest?.('[data-place-card="true"]'));
+      const isOnMapCanvas = Boolean(hitEl === canvas || canvas.contains(hitEl));
+
+      if (isOverCard) {
+        clearHoverTimer();
+        clearCloseTimer();
+        hoverCandidateIdRef.current = null;
+        lastRestPointerRef.current = null;
+        canvas.style.cursor = '';
+        return;
+      }
+
+      if (!isOnMapCanvas) {
+        resetHoverState();
+        scheduleHoverClose();
+        return;
+      }
+
+      evaluatePointer(pointer);
+    };
+
+    const handleWindowBlur = () => {
+      resetHoverState();
+      clearCloseTimer();
+    };
+
+    window.addEventListener('pointermove', handleWindowPointerMove, { passive: true });
+    window.addEventListener('resize', updateCapabilities);
+    window.addEventListener('blur', handleWindowBlur);
+    hoverMedia?.addEventListener?.('change', updateCapabilities);
+
+    map.on('dragstart', () => {
+      isDraggingRef.current = true;
+      resetHoverState();
+    });
+    map.on('dragend', () => {
+      isDraggingRef.current = false;
+      projectedDirtyRef.current = true;
+    });
+    map.on('movestart', () => {
+      isMapMovingRef.current = true;
+      resetHoverState();
+    });
+    map.on('zoomstart', () => {
+      isMapMovingRef.current = true;
+      resetHoverState();
+    });
+    map.on('moveend', () => {
+      isMapMovingRef.current = false;
+      projectedDirtyRef.current = true;
+    });
+    map.on('zoomend', () => {
+      isMapMovingRef.current = false;
+      projectedDirtyRef.current = true;
     });
 
     map.on('click', (e) => {
-      const pointHits =
-        hasRichPlacesRef.current && map.getLayer('point-places-hit-area')
-          ? map.queryRenderedFeatures(e.point, { layers: ['point-places-hit-area'] })
-          : [];
-      const hotspotHits = map.getLayer('hotspots-hit-area')
-        ? map.queryRenderedFeatures(e.point, { layers: ['hotspots-hit-area'] })
-        : [];
+      clearHoverTimer();
+      clearCloseTimer();
+      hoverCandidateIdRef.current = null;
+      lastRestPointerRef.current = null;
 
-      if (pointHits.length > 0) {
-        const nearestPointFeature = findNearestFeature(pointHits, e.lngLat);
-        const matchedSpot = matchHotspotFromFeature(nearestPointFeature);
-        if (matchedSpot) {
-          selectExistingHotspot(matchedSpot);
-          return;
+      const points = getProjectedPoints();
+      const tapRadius = desktopHoverEnabledRef.current ? HIT_RADIUS : TAP_RADIUS;
+      let matchedSpot = pickHoverTarget(e.point, points, tapRadius)?.spot || null;
+
+      if (!matchedSpot && !desktopHoverEnabledRef.current && points.length === 0) {
+        const pointHits =
+          hasRichPlacesRef.current && map.getLayer('point-places-hit-area')
+            ? map.queryRenderedFeatures(e.point, { layers: ['point-places-hit-area'] })
+            : [];
+        const hotspotHits = map.getLayer('hotspots-hit-area')
+          ? map.queryRenderedFeatures(e.point, { layers: ['hotspots-hit-area'] })
+          : [];
+
+        if (pointHits.length > 0) {
+          const nearestPointFeature = findNearestFeature(pointHits, e.lngLat);
+          matchedSpot = matchHotspotFromFeature(nearestPointFeature);
+        } else if (hotspotHits.length > 0) {
+          const nearestHotspotFeature = findNearestFeature(hotspotHits, e.lngLat);
+          matchedSpot = matchHotspotFromFeature(nearestHotspotFeature);
         }
       }
 
-      if (hotspotHits.length > 0) {
-        const nearestHotspotFeature = findNearestFeature(hotspotHits, e.lngLat);
-        const matchedHotspot = matchHotspotFromFeature(nearestHotspotFeature);
-        if (matchedHotspot) {
-          selectExistingHotspot(matchedHotspot);
-          return;
-        }
+      if (matchedSpot) {
+        selectExistingHotspot(matchedSpot);
+        return;
       }
 
       callbacksRef.current.onMapBackgroundClick?.();
     });
 
-    map.on('move', syncActivePoint);
+    map.on('move', () => {
+      projectedDirtyRef.current = true;
+      syncActivePoint();
+    });
 
     mapRef.current = map;
 
     return () => {
       isMounted = false;
       setIsStyleReady(false);
+      clearHoverTimer();
+      clearCloseTimer();
+      window.removeEventListener('pointermove', handleWindowPointerMove);
+      window.removeEventListener('resize', updateCapabilities);
+      window.removeEventListener('blur', handleWindowBlur);
+      hoverMedia?.removeEventListener?.('change', updateCapabilities);
       map.remove();
       mapRef.current = null;
     };
@@ -975,23 +1280,123 @@ export default function CrowdMap({
       type: 'FeatureCollection',
       features,
     });
+    projectedDirtyRef.current = true;
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+      hoverTimerRef.current = null;
+    }
+    hoverCandidateIdRef.current = null;
+    lastRestPointerRef.current = null;
   }, [isStyleReady, viewMode, scoredHotspots]);
 
-  // Show subtle focus ring only when a hotspot is actively selected
+  // Selection ring around whichever dot has an open place card (pan/zoom synced via MapLibre layer)
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !isStyleReady || !map.getLayer('hotspots-selected-ring')) return;
+    if (!map || !isStyleReady) return;
+    if (!map.getLayer('hotspots-selection-ring') || !map.getLayer('hotspots-selection-glow')) {
+      return;
+    }
 
-    const selectedHotspotId =
-      viewMode === 'district' && activeHotspot && !activeHotspot.isPuriPlace
-        ? activeHotspot.id ?? activeHotspot.place_name
-        : null;
+    if (ringAnimFrameRef.current != null) {
+      cancelAnimationFrame(ringAnimFrameRef.current);
+      ringAnimFrameRef.current = null;
+    }
 
-    map.setFilter('hotspots-selected-ring', [
-      '==',
-      ['get', 'id'],
-      selectedHotspotId ?? '',
-    ]);
+    const emptyFilter = ['==', ['to-string', ['get', 'id']], '__none__'];
+
+    if (!activeHotspot || viewMode !== 'district') {
+      prevRingTargetIdRef.current = null;
+      map.setFilter('hotspots-selection-ring', emptyFilter);
+      map.setFilter('hotspots-selection-glow', emptyFilter);
+      map.setPaintProperty('hotspots-selection-ring', 'circle-stroke-opacity', 0);
+      map.setPaintProperty('hotspots-selection-glow', 'circle-stroke-opacity', 0);
+      map.setPaintProperty('hotspots-selection-ring', 'circle-radius', 10);
+      map.setPaintProperty('hotspots-selection-glow', 'circle-radius', 8);
+      return;
+    }
+
+    const selectedId = String(activeHotspot.id ?? activeHotspot.place_name ?? '');
+    if (!selectedId) {
+      prevRingTargetIdRef.current = null;
+      map.setFilter('hotspots-selection-ring', emptyFilter);
+      map.setFilter('hotspots-selection-glow', emptyFilter);
+      return;
+    }
+
+    const spotFilter = ['==', ['to-string', ['get', 'id']], selectedId];
+    map.setFilter('hotspots-selection-ring', spotFilter);
+    map.setFilter('hotspots-selection-glow', spotFilter);
+
+    const getTargetRadius = () =>
+      typeof window !== 'undefined' && window.innerWidth < 1024 ? 18 : 16;
+
+    const applyRingState = (radius, opacityProgress) => {
+      if (!map.getLayer('hotspots-selection-ring') || !map.getLayer('hotspots-selection-glow')) {
+        return;
+      }
+      const clampedOpacity = Math.max(0, Math.min(1, opacityProgress));
+      const clampedRadius = Math.max(1, radius);
+      map.setPaintProperty('hotspots-selection-ring', 'circle-radius', clampedRadius);
+      map.setPaintProperty(
+        'hotspots-selection-ring',
+        'circle-stroke-opacity',
+        0.9 * clampedOpacity
+      );
+      map.setPaintProperty(
+        'hotspots-selection-glow',
+        'circle-radius',
+        Math.max(1, clampedRadius - 2)
+      );
+      map.setPaintProperty(
+        'hotspots-selection-glow',
+        'circle-stroke-opacity',
+        0.32 * clampedOpacity
+      );
+    };
+
+    const reduced = Boolean(
+      typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
+    );
+    const isSameSpot = prevRingTargetIdRef.current === selectedId;
+    prevRingTargetIdRef.current = selectedId;
+
+    if (reduced || isSameSpot) {
+      applyRingState(getTargetRadius(), 1);
+    } else {
+      const startRadius = 10;
+      const durationMs = 140;
+      let startTime = null;
+      applyRingState(startRadius, 0);
+
+      const step = (now) => {
+        if (startTime == null) startTime = now;
+        const t = Math.max(0, Math.min(1, (now - startTime) / durationMs));
+        const eased = 1 - Math.pow(1 - t, 3);
+        const currentRadius = startRadius + (getTargetRadius() - startRadius) * eased;
+        applyRingState(currentRadius, eased);
+        if (t < 1) {
+          ringAnimFrameRef.current = requestAnimationFrame(step);
+        } else {
+          ringAnimFrameRef.current = null;
+        }
+      };
+      ringAnimFrameRef.current = requestAnimationFrame(step);
+    }
+
+    const handleResize = () => {
+      if (ringAnimFrameRef.current == null && prevRingTargetIdRef.current === selectedId) {
+        applyRingState(getTargetRadius(), 1);
+      }
+    };
+    window.addEventListener('resize', handleResize);
+    return () => {
+      window.removeEventListener('resize', handleResize);
+      if (ringAnimFrameRef.current != null) {
+        cancelAnimationFrame(ringAnimFrameRef.current);
+        ringAnimFrameRef.current = null;
+      }
+    };
   }, [isStyleReady, viewMode, activeHotspot]);
 
   // Keep screen coordinates synced when activeHotspot changes
@@ -1002,7 +1407,7 @@ export default function CrowdMap({
     onScreenPointChange?.({ x: pt.x, y: pt.y });
   }, [isStyleReady, activeHotspot, onScreenPointChange]);
 
-  // Fly to a place selected from the side panel (zoom at least 12)
+  // Fly to a place selected from the side panel / sheet (zoom >= 12; mobile places dot at 40% height and waits for moveend)
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !isStyleReady || !flyToTarget) return;
@@ -1010,13 +1415,65 @@ export default function CrowdMap({
       typeof window !== 'undefined' &&
         window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
     );
+    const targetZoom = Math.max(map.getZoom(), Number(flyToTarget.minZoom) || 12);
+
+    if (flyToTarget.mobileFly) {
+      const vh = map.getCanvas()?.getBoundingClientRect()?.height || window.innerHeight;
+      const offsetY = Math.round(vh * Number(flyToTarget.offsetYRatio ?? -0.1));
+      let settled = false;
+      const onMoveEnd = () => {
+        if (settled) return;
+        settled = true;
+        callbacksRef.current.onFlyToArrived?.(flyToTarget);
+      };
+      map.once('moveend', onMoveEnd);
+      map.flyTo({
+        center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
+        zoom: targetZoom,
+        offset: [0, offsetY],
+        duration: reduced ? 0 : 650,
+        essential: true,
+      });
+      if (!map.isMoving() && !settled) {
+        settled = true;
+        map.off('moveend', onMoveEnd);
+        callbacksRef.current.onFlyToArrived?.(flyToTarget);
+      }
+      return () => {
+        settled = true;
+        map.off('moveend', onMoveEnd);
+      };
+    }
+
     map.flyTo({
       center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
-      zoom: Math.max(map.getZoom(), Number(flyToTarget.minZoom) || 12),
+      zoom: targetZoom,
       duration: reduced ? 0 : 750,
       essential: true,
     });
   }, [isStyleReady, flyToTarget]);
+
+  // Smooth minimal map pan when an expanded mobile card wouldn't otherwise fit above/below
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady || !panRequest) return;
+    const rect = map.getCanvas()?.getBoundingClientRect();
+    const vw = rect?.width || window.innerWidth;
+    const vh = rect?.height || window.innerHeight;
+    const reduced = Boolean(
+      typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
+    );
+    const nextCenter = map.unproject([
+      vw / 2 + Number(panRequest.dx || 0),
+      vh / 2 + Number(panRequest.dy || 0),
+    ]);
+    map.easeTo({
+      center: nextCenter,
+      duration: reduced ? 0 : 250,
+      essential: true,
+    });
+  }, [isStyleReady, panRequest]);
 
   return (
     <div

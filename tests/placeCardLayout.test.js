@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { computePlaceCardLayout } from '../src/utils/placeCardLayout.js';
+import { computeMobileCardPlacement, computePlaceCardLayout } from '../src/utils/placeCardLayout.js';
 
 const VIEWPORT_1080 = { width: 1920, height: 1080 };
 const PANEL_RECT_1080 = { left: 1640, top: 16, right: 1904, bottom: 320 };
@@ -88,4 +88,65 @@ test('computePlaceCardLayout mirrors upward near bottom edge and clamps at top/l
   });
   assert.ok(topLeft.cardLeft >= 16);
   assert.ok(topLeft.cardTop >= 16);
+});
+
+test('computeMobileCardPlacement places card below dot by default, clamps edges, and connects nearest edge point', () => {
+  const below = computeMobileCardPlacement({
+    spotPoint: { x: 180, y: 256 },
+    viewport: { width: 360, height: 640 },
+    cardHeight: 78,
+    chipsBottom: 155,
+  });
+
+  assert.equal(below.cardWidth, 260);
+  assert.equal(below.cardLeft, 50); // 180 - 130
+  assert.equal(below.placement, 'below');
+  assert.equal(below.cardTop, 292); // 256 + 36
+  assert.equal(below.attachX, 180);
+  assert.equal(below.attachY, 292);
+  assert.equal(below.panScreenOffsetY, 0);
+
+  // Near left & right edges clamps horizontal margin >= 12px while keeping direct leader line
+  const leftEdge = computeMobileCardPlacement({
+    spotPoint: { x: 20, y: 256 },
+    viewport: { width: 360, height: 640 },
+    cardHeight: 78,
+    chipsBottom: 155,
+  });
+  assert.equal(leftEdge.cardLeft, 12);
+  assert.equal(leftEdge.attachX, 24); // clamped within cardLeft + 12
+
+  const rightEdge = computeMobileCardPlacement({
+    spotPoint: { x: 345, y: 256 },
+    viewport: { width: 360, height: 640 },
+    cardHeight: 78,
+    chipsBottom: 155,
+  });
+  assert.equal(rightEdge.cardLeft, 88); // 360 - 260 - 12
+  assert.equal(rightEdge.attachX, 336); // clamped within cardRight - 12
+});
+
+test('computeMobileCardPlacement flips above near bottom and returns minimal easeTo pan offset on tight landscape expand', () => {
+  const nearBottom = computeMobileCardPlacement({
+    spotPoint: { x: 180, y: 560 },
+    viewport: { width: 360, height: 640 },
+    cardHeight: 78,
+    chipsBottom: 155,
+  });
+  assert.equal(nearBottom.placement, 'above');
+  assert.equal(nearBottom.cardTop, 560 - 36 - 78);
+  assert.equal(nearBottom.attachY, 560 - 36);
+  assert.equal(nearBottom.panScreenOffsetY, 0);
+
+  // Landscape 844x390 with dot near middle (y=260) and tall expanded card (190px) -> neither fits, requests minimal pan
+  const tightLandscape = computeMobileCardPlacement({
+    spotPoint: { x: 422, y: 260 },
+    viewport: { width: 844, height: 390 },
+    cardHeight: 190,
+    chipsBottom: 145,
+  });
+  assert.equal(tightLandscape.fitsWithoutPan, false);
+  assert.notEqual(tightLandscape.panScreenOffsetY, 0);
+  // Spot moves up to fit card below: 390 - 12 - 190 - 36 = 152, so dot shifts by 152 - 260 = -108 -> pan south +108
+  assert.equal(tightLandscape.panScreenOffsetY, 108);
 });

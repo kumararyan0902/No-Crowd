@@ -58,6 +58,17 @@ export default function DateTimePicker({
   const [viewMonth, setViewMonth] = useState(initialParts.viewMonth);
   const [settledHour, setSettledHour] = useState(initialParts.hour12);
   const [draftPeriod, setDraftPeriod] = useState(initialParts.period);
+  const [isMobileSheet, setIsMobileSheet] = useState(
+    () => typeof window !== 'undefined' && window.innerWidth < 1024
+  );
+
+  useEffect(() => {
+    const onResize = () => {
+      setIsMobileSheet(window.innerWidth < 1024);
+    };
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
 
   const popoverRef = useRef(null);
   const hourDrumRef = useRef(null);
@@ -219,9 +230,18 @@ export default function DateTimePicker({
       ensureAnimating();
     };
 
+    const handleTouchLock = (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+    };
+
     drumEl.addEventListener('wheel', handleWheel, { passive: false });
+    drumEl.addEventListener('touchstart', handleTouchLock, { passive: false });
+    drumEl.addEventListener('touchmove', handleTouchLock, { passive: false });
     return () => {
       drumEl.removeEventListener('wheel', handleWheel);
+      drumEl.removeEventListener('touchstart', handleTouchLock);
+      drumEl.removeEventListener('touchmove', handleTouchLock);
     };
   }, [ensureAnimating]);
 
@@ -392,6 +412,439 @@ export default function DateTimePicker({
     [holidays, districtName]
   );
 
+  const dayBtnSize = isMobileSheet ? 44 : 34;
+  const navBtnSize = isMobileSheet ? 44 : 30;
+
+  const calendarSection = (
+    <div
+      style={{
+        width: isMobileSheet ? '100%' : '264px',
+        maxWidth: isMobileSheet ? '328px' : '264px',
+        margin: isMobileSheet ? '0 auto' : undefined,
+      }}
+    >
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          marginBottom: '12px',
+        }}
+      >
+        <button
+          type="button"
+          onClick={handlePrevMonth}
+          disabled={isPrevMonthDisabled}
+          aria-label="Previous month"
+          className="dtp-nav-btn"
+          style={{
+            width: `${navBtnSize}px`,
+            height: `${navBtnSize}px`,
+            borderRadius: '9999px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            cursor: isPrevMonthDisabled ? 'not-allowed' : 'pointer',
+          }}
+        >
+          <ChevronLeft size={isMobileSheet ? 18 : 15} strokeWidth={1.8} aria-hidden="true" />
+        </button>
+
+        <span
+          style={{
+            fontSize: isMobileSheet ? '16px' : '15px',
+            fontWeight: 600,
+            lineHeight: 1.2,
+            letterSpacing: '-0.01em',
+            color: '#F4F4F5',
+          }}
+        >
+          {FULL_MONTHS[viewMonth]} {viewYear}
+        </span>
+
+        <button
+          type="button"
+          onClick={handleNextMonth}
+          disabled={isNextMonthDisabled}
+          aria-label="Next month"
+          className="dtp-nav-btn"
+          style={{
+            width: `${navBtnSize}px`,
+            height: `${navBtnSize}px`,
+            borderRadius: '9999px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            cursor: isNextMonthDisabled ? 'not-allowed' : 'pointer',
+          }}
+        >
+          <ChevronRight size={isMobileSheet ? 18 : 15} strokeWidth={1.8} aria-hidden="true" />
+        </button>
+      </div>
+
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(7, 1fr)',
+          textAlign: 'center',
+          marginBottom: '8px',
+        }}
+      >
+        {WEEKDAYS.map((dayLabel) => (
+          <span
+            key={dayLabel}
+            style={{
+              fontSize: isMobileSheet ? '14px' : '11.5px',
+              fontWeight: 500,
+              lineHeight: 1,
+              letterSpacing: '0.01em',
+              color: '#8A8A93',
+            }}
+          >
+            {dayLabel}
+          </span>
+        ))}
+      </div>
+
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(7, 1fr)',
+          rowGap: '4px',
+          columnGap: '2px',
+        }}
+      >
+        {calendarCells.map((cell) => {
+          const isSelected = cell.dateStr === draftDate;
+          const isToday = cell.dateStr === todayStr;
+          const holidayBoost =
+            !isSelected && cell.isCurrentMonth && !cell.isDisabled
+              ? holidayMap.get(cell.dateStr)
+              : undefined;
+
+          let dayStyle = {
+            width: `${dayBtnSize}px`,
+            height: `${dayBtnSize}px`,
+            borderRadius: '9999px',
+            margin: '0 auto',
+            position: 'relative',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            fontVariantNumeric: 'tabular-nums',
+            fontSize: isMobileSheet ? '14px' : '13px',
+            lineHeight: 1,
+            cursor: cell.isDisabled ? 'not-allowed' : 'pointer',
+            padding: 0,
+            background: 'transparent',
+            border: '1px solid transparent',
+            color: cell.isCurrentMonth ? '#E4E4E7' : '#52525B',
+            fontWeight: cell.isCurrentMonth ? 500 : 400,
+          };
+
+          if (isSelected) {
+            dayStyle = {
+              ...dayStyle,
+              background: '#F4F4F5',
+              border: '1px solid #FFFFFF',
+              color: '#0E0E10',
+              fontWeight: 700,
+              boxShadow:
+                '0 2px 10px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.10)',
+            };
+          } else if (isToday) {
+            dayStyle = {
+              ...dayStyle,
+              border: '1px solid rgba(255, 255, 255, 0.28)',
+            };
+          }
+
+          const stateClass = isSelected
+            ? ''
+            : cell.isCurrentMonth
+            ? 'dtp-day-btn--current'
+            : 'dtp-day-btn--outside';
+
+          return (
+            <button
+              key={cell.dateStr}
+              type="button"
+              disabled={cell.isDisabled}
+              aria-label={cell.dateStr}
+              aria-pressed={isSelected}
+              onClick={() => {
+                if (cell.isDisabled) return;
+                setDraftDate(cell.dateStr);
+                if (!cell.isCurrentMonth) {
+                  const clamped = clampViewYearMonth(cell.year, cell.month);
+                  setViewYear(clamped.year);
+                  setViewMonth(clamped.month);
+                }
+              }}
+              className={`dtp-day-btn ${stateClass}`}
+              style={dayStyle}
+            >
+              <span>{cell.day}</span>
+
+              {isSelected && (
+                <span
+                  aria-hidden="true"
+                  style={{
+                    width: '3px',
+                    height: '3px',
+                    background: '#18181B',
+                    position: 'absolute',
+                    bottom: isMobileSheet ? '5px' : '3.5px',
+                    left: '50%',
+                    transform: 'translateX(-50%)',
+                    borderRadius: '9999px',
+                    pointerEvents: 'none',
+                  }}
+                />
+              )}
+
+              {holidayBoost !== undefined && (
+                <span
+                  aria-hidden="true"
+                  style={{
+                    width: '3px',
+                    height: '3px',
+                    background: holidayBoost >= 40 ? '#E4E4E7' : '#71717A',
+                    position: 'absolute',
+                    bottom: isMobileSheet ? '4px' : '2.5px',
+                    left: '50%',
+                    transform: 'translateX(-50%)',
+                    borderRadius: '9999px',
+                    pointerEvents: 'none',
+                  }}
+                />
+              )}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+
+  const drumElement = (
+    <div
+      ref={hourDrumRef}
+      tabIndex={0}
+      role="spinbutton"
+      aria-label="Hour"
+      aria-valuemin={1}
+      aria-valuemax={12}
+      aria-valuenow={settledHour}
+      onPointerDown={handleDrumPointerDown}
+      onKeyDown={handleDrumKeyDown}
+      className="dtp-drum"
+      style={{
+        width: isMobileSheet ? '104px' : '88px',
+        height: '96px',
+        borderRadius: '14px',
+        position: 'relative',
+        overflow: 'hidden',
+        outline: 'none',
+        touchAction: 'none',
+        cursor: 'ns-resize',
+        background:
+          'linear-gradient(180deg, rgba(10, 10, 12, 0.92) 0%, rgba(30, 30, 34, 0.85) 50%, rgba(10, 10, 12, 0.92) 100%)',
+        boxShadow:
+          'inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(255, 255, 255, 0.05), inset 0 18px 20px -8px rgba(0, 0, 0, 0.78), inset 0 -18px 20px -8px rgba(0, 0, 0, 0.78)',
+      }}
+    >
+      {VISIBLE_SLOTS.map((slotIdx) => (
+        <div
+          key={slotIdx}
+          ref={(el) => {
+            slotRefs.current[slotIdx] = el;
+          }}
+          style={{
+            position: 'absolute',
+            top: '50%',
+            left: 0,
+            right: 0,
+            height: `${ROW_HEIGHT}px`,
+            marginTop: `-${ROW_HEIGHT / 2}px`,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            color: '#FFFFFF',
+            fontWeight: 600,
+            lineHeight: 1,
+            letterSpacing: '-0.02em',
+            fontVariantNumeric: 'tabular-nums',
+            pointerEvents: 'none',
+            willChange: 'transform, opacity, font-size',
+          }}
+        />
+      ))}
+
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          right: 0,
+          height: '20px',
+          background: 'linear-gradient(180deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
+          pointerEvents: 'none',
+          zIndex: 2,
+        }}
+      />
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          right: 0,
+          height: '20px',
+          background: 'linear-gradient(0deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
+          pointerEvents: 'none',
+          zIndex: 2,
+        }}
+      />
+    </div>
+  );
+
+  const periodButtons = ['AM', 'PM'].map((period) => {
+    const isActive = draftPeriod === period;
+    return (
+      <button
+        key={period}
+        type="button"
+        aria-pressed={isActive}
+        onClick={() => setDraftPeriod(period)}
+        className={isActive ? 'dtp-period-btn--active' : 'dtp-period-btn--inactive'}
+        style={{
+          width: '100%',
+          height: isMobileSheet ? '44px' : '30px',
+          borderRadius: '9px',
+          cursor: 'pointer',
+          transition: 'all 140ms ease',
+          fontSize: isMobileSheet ? '14px' : '11.5px',
+          fontWeight: 600,
+          letterSpacing: '0.03em',
+        }}
+      >
+        {period}
+      </button>
+    );
+  });
+
+  if (isMobileSheet) {
+    return (
+      <>
+        <div
+          aria-hidden="true"
+          data-picker-backdrop="true"
+          onPointerDown={(e) => {
+            e.stopPropagation();
+            onClose();
+          }}
+          onClick={(e) => e.stopPropagation()}
+          className="fixed inset-0 z-40 bg-black/45 pointer-events-auto"
+        />
+        <div
+          ref={popoverRef}
+          role="dialog"
+          aria-label="Date and time picker"
+          onClick={(e) => e.stopPropagation()}
+          onPointerDown={(e) => e.stopPropagation()}
+          onWheel={(e) => e.stopPropagation()}
+          onKeyDown={handlePopoverKeyDown}
+          className="dtp-popover pointer-events-auto"
+          style={{
+            position: 'fixed',
+            left: 0,
+            right: 0,
+            bottom: 0,
+            zIndex: 50,
+            width: '100%',
+            maxWidth: '520px',
+            margin: '0 auto',
+            maxHeight: 'calc(100dvh - 90px)',
+            overflowY: 'auto',
+            overscrollBehavior: 'contain',
+            padding:
+              '18px max(16px, env(safe-area-inset-right, 0px)) calc(18px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px))',
+            borderRadius: '22px 22px 0 0',
+            userSelect: 'none',
+            fontFamily: "'Plus Jakarta Sans', sans-serif",
+            background:
+              'linear-gradient(180deg, rgba(24, 24, 27, 0.96) 0%, rgba(16, 16, 18, 0.99) 100%)',
+            backdropFilter: 'blur(20px)',
+            WebkitBackdropFilter: 'blur(20px)',
+            borderTop: '1px solid rgba(255, 255, 255, 0.16)',
+            borderLeft: '1px solid rgba(255, 255, 255, 0.12)',
+            borderRight: '1px solid rgba(255, 255, 255, 0.12)',
+            boxShadow: '0 -12px 42px rgba(0, 0, 0, 0.78)',
+          }}
+        >
+          {calendarSection}
+
+          <div
+            aria-hidden="true"
+            style={{
+              height: '1px',
+              width: '100%',
+              margin: '14px 0',
+              background:
+                'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.12) 12%, rgba(255, 255, 255, 0.12) 88%, transparent 100%)',
+            }}
+          />
+
+          <div className="flex flex-col items-center">
+            <div className="flex items-center gap-[6px] mb-[10px]">
+              <Clock size={14} strokeWidth={1.8} color="#8A8A93" aria-hidden="true" />
+              <span
+                style={{
+                  fontSize: '14px',
+                  fontWeight: 500,
+                  lineHeight: 1,
+                  color: '#A1A1AA',
+                }}
+              >
+                Select time
+              </span>
+            </div>
+
+            <div className="flex items-center justify-center gap-[12px]">
+              {drumElement}
+              <div className="flex flex-col gap-[8px] w-[72px]">{periodButtons}</div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={commitAndClose}
+            className="dtp-apply-btn"
+            style={{
+              marginTop: '16px',
+              width: '100%',
+              height: '46px',
+              minHeight: '44px',
+              borderRadius: '9999px',
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              transition: 'all 140ms ease',
+              fontSize: '15px',
+              fontWeight: 600,
+              letterSpacing: '0.01em',
+              color: '#FFFFFF',
+            }}
+          >
+            Apply
+          </button>
+        </div>
+      </>
+    );
+  }
+
   return (
     <div
       ref={popoverRef}
@@ -433,209 +886,7 @@ export default function DateTimePicker({
           alignItems: 'stretch',
         }}
       >
-        {/* Left Column: Calendar (264px) */}
-        <div style={{ width: '264px' }}>
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              marginBottom: '14px',
-            }}
-          >
-            <button
-              type="button"
-              onClick={handlePrevMonth}
-              disabled={isPrevMonthDisabled}
-              aria-label="Previous month"
-              className="dtp-nav-btn"
-              style={{
-                width: '30px',
-                height: '30px',
-                borderRadius: '9999px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                cursor: isPrevMonthDisabled ? 'not-allowed' : 'pointer',
-              }}
-            >
-              <ChevronLeft size={15} strokeWidth={1.8} aria-hidden="true" />
-            </button>
-
-            <span
-              style={{
-                fontSize: '15px',
-                fontWeight: 600,
-                lineHeight: 1.2,
-                letterSpacing: '-0.01em',
-                color: '#F4F4F5',
-              }}
-            >
-              {FULL_MONTHS[viewMonth]} {viewYear}
-            </span>
-
-            <button
-              type="button"
-              onClick={handleNextMonth}
-              disabled={isNextMonthDisabled}
-              aria-label="Next month"
-              className="dtp-nav-btn"
-              style={{
-                width: '30px',
-                height: '30px',
-                borderRadius: '9999px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                cursor: isNextMonthDisabled ? 'not-allowed' : 'pointer',
-              }}
-            >
-              <ChevronRight size={15} strokeWidth={1.8} aria-hidden="true" />
-            </button>
-          </div>
-
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(7, 1fr)',
-              textAlign: 'center',
-              marginBottom: '8px',
-            }}
-          >
-            {WEEKDAYS.map((dayLabel) => (
-              <span
-                key={dayLabel}
-                style={{
-                  fontSize: '11.5px',
-                  fontWeight: 500,
-                  lineHeight: 1,
-                  letterSpacing: '0.01em',
-                  color: '#8A8A93',
-                }}
-              >
-                {dayLabel}
-              </span>
-            ))}
-          </div>
-
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(7, 1fr)',
-              rowGap: '4px',
-              columnGap: '2px',
-            }}
-          >
-            {calendarCells.map((cell) => {
-              const isSelected = cell.dateStr === draftDate;
-              const isToday = cell.dateStr === todayStr;
-              const holidayBoost =
-                !isSelected && cell.isCurrentMonth && !cell.isDisabled
-                  ? holidayMap.get(cell.dateStr)
-                  : undefined;
-
-              let dayStyle = {
-                width: '34px',
-                height: '34px',
-                borderRadius: '9999px',
-                margin: '0 auto',
-                position: 'relative',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                fontVariantNumeric: 'tabular-nums',
-                fontSize: '13px',
-                lineHeight: 1,
-                cursor: cell.isDisabled ? 'not-allowed' : 'pointer',
-                padding: 0,
-                background: 'transparent',
-                border: '1px solid transparent',
-                color: cell.isCurrentMonth ? '#E4E4E7' : '#52525B',
-                fontWeight: cell.isCurrentMonth ? 500 : 400,
-              };
-
-              if (isSelected) {
-                dayStyle = {
-                  ...dayStyle,
-                  background: '#F4F4F5',
-                  border: '1px solid #FFFFFF',
-                  color: '#0E0E10',
-                  fontWeight: 700,
-                  boxShadow:
-                    '0 2px 10px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.10)',
-                };
-              } else if (isToday) {
-                dayStyle = {
-                  ...dayStyle,
-                  border: '1px solid rgba(255, 255, 255, 0.28)',
-                };
-              }
-
-              const stateClass = isSelected
-                ? ''
-                : cell.isCurrentMonth
-                ? 'dtp-day-btn--current'
-                : 'dtp-day-btn--outside';
-
-              return (
-                <button
-                  key={cell.dateStr}
-                  type="button"
-                  disabled={cell.isDisabled}
-                  aria-label={cell.dateStr}
-                  aria-pressed={isSelected}
-                  onClick={() => {
-                    if (cell.isDisabled) return;
-                    setDraftDate(cell.dateStr);
-                    if (!cell.isCurrentMonth) {
-                      const clamped = clampViewYearMonth(cell.year, cell.month);
-                      setViewYear(clamped.year);
-                      setViewMonth(clamped.month);
-                    }
-                  }}
-                  className={`dtp-day-btn ${stateClass}`}
-                  style={dayStyle}
-                >
-                  <span>{cell.day}</span>
-
-                  {isSelected && (
-                    <span
-                      aria-hidden="true"
-                      style={{
-                        width: '3px',
-                        height: '3px',
-                        background: '#18181B',
-                        position: 'absolute',
-                        bottom: '3.5px',
-                        left: '50%',
-                        transform: 'translateX(-50%)',
-                        borderRadius: '9999px',
-                        pointerEvents: 'none',
-                      }}
-                    />
-                  )}
-
-                  {holidayBoost !== undefined && (
-                    <span
-                      aria-hidden="true"
-                      style={{
-                        width: '3px',
-                        height: '3px',
-                        background: holidayBoost >= 40 ? '#E4E4E7' : '#71717A',
-                        position: 'absolute',
-                        bottom: '2.5px',
-                        left: '50%',
-                        transform: 'translateX(-50%)',
-                        borderRadius: '9999px',
-                        pointerEvents: 'none',
-                      }}
-                    />
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </div>
+        {calendarSection}
 
         {/* 1px Vertical Divider */}
         <div
@@ -677,92 +928,8 @@ export default function DateTimePicker({
             </span>
           </div>
 
-          {/* 96px-tall Smooth Physics Hour Drum (32px rows) */}
-          <div
-            ref={hourDrumRef}
-            tabIndex={0}
-            role="spinbutton"
-            aria-label="Hour"
-            aria-valuemin={1}
-            aria-valuemax={12}
-            aria-valuenow={settledHour}
-            onPointerDown={handleDrumPointerDown}
-            onKeyDown={handleDrumKeyDown}
-            className="dtp-drum"
-            style={{
-              width: '88px',
-              height: '96px',
-              borderRadius: '14px',
-              position: 'relative',
-              overflow: 'hidden',
-              outline: 'none',
-              touchAction: 'none',
-              cursor: 'ns-resize',
-              background:
-                'linear-gradient(180deg, rgba(10, 10, 12, 0.92) 0%, rgba(30, 30, 34, 0.85) 50%, rgba(10, 10, 12, 0.92) 100%)',
-              boxShadow:
-                'inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(255, 255, 255, 0.05), inset 0 18px 20px -8px rgba(0, 0, 0, 0.78), inset 0 -18px 20px -8px rgba(0, 0, 0, 0.78)',
-            }}
-          >
-            {VISIBLE_SLOTS.map((slotIdx) => (
-              <div
-                key={slotIdx}
-                ref={(el) => {
-                  slotRefs.current[slotIdx] = el;
-                }}
-                style={{
-                  position: 'absolute',
-                  top: '50%',
-                  left: 0,
-                  right: 0,
-                  height: `${ROW_HEIGHT}px`,
-                  marginTop: `-${ROW_HEIGHT / 2}px`,
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  color: '#FFFFFF',
-                  fontWeight: 600,
-                  lineHeight: 1,
-                  letterSpacing: '-0.02em',
-                  fontVariantNumeric: 'tabular-nums',
-                  pointerEvents: 'none',
-                  willChange: 'transform, opacity, font-size',
-                }}
-              />
-            ))}
+          {drumElement}
 
-            {/* Top & Bottom Vignette Fades */}
-            <div
-              aria-hidden="true"
-              style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '20px',
-                background:
-                  'linear-gradient(180deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
-                pointerEvents: 'none',
-                zIndex: 2,
-              }}
-            />
-            <div
-              aria-hidden="true"
-              style={{
-                position: 'absolute',
-                bottom: 0,
-                left: 0,
-                right: 0,
-                height: '20px',
-                background:
-                  'linear-gradient(0deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
-                pointerEvents: 'none',
-                zIndex: 2,
-              }}
-            />
-          </div>
-
-          {/* Stacked AM / PM Buttons Below Drum */}
           <div
             style={{
               display: 'flex',
@@ -772,32 +939,7 @@ export default function DateTimePicker({
               width: '88px',
             }}
           >
-            {['AM', 'PM'].map((period) => {
-              const isActive = draftPeriod === period;
-              return (
-                <button
-                  key={period}
-                  type="button"
-                  aria-pressed={isActive}
-                  onClick={() => setDraftPeriod(period)}
-                  className={
-                    isActive ? 'dtp-period-btn--active' : 'dtp-period-btn--inactive'
-                  }
-                  style={{
-                    width: '100%',
-                    height: '30px',
-                    borderRadius: '9px',
-                    cursor: 'pointer',
-                    transition: 'all 140ms ease',
-                    fontSize: '11.5px',
-                    fontWeight: 600,
-                    letterSpacing: '0.03em',
-                  }}
-                >
-                  {period}
-                </button>
-              );
-            })}
+            {periodButtons}
           </div>
         </div>
       </div>

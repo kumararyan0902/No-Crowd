@@ -32,8 +32,24 @@ export default function CommandPill({
   errorMessage,
 }) {
   const [isPickerOpen, setIsPickerOpen] = useState(false);
+  const [viewportInfo, setViewportInfo] = useState(() =>
+    typeof window === 'undefined'
+      ? { width: 1280, height: 720 }
+      : { width: window.innerWidth, height: window.innerHeight }
+  );
   const dateTriggerRef = useRef(null);
   const timeTriggerRef = useRef(null);
+
+  useEffect(() => {
+    const onResize = () => {
+      setViewportInfo({ width: window.innerWidth, height: window.innerHeight });
+    };
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+
+  const isMobileBar = viewportInfo.width < 1024;
+  const isShortLandscape = viewportInfo.height < 500;
 
   useEffect(() => {
     if (!isDistrictView) {
@@ -133,8 +149,253 @@ export default function CommandPill({
     );
   }
 
+  if (isMobileBar) {
+    return (
+      <div
+        className="fixed z-40 flex flex-col items-stretch pointer-events-none"
+        style={{
+          top: `calc(${isShortLandscape ? 6 : 12}px + env(safe-area-inset-top, 0px))`,
+          left: 'max(12px, env(safe-area-inset-left, 0px))',
+          right: 'max(12px, env(safe-area-inset-right, 0px))',
+        }}
+      >
+        <div
+          data-mobile-top-bar="true"
+          style={{
+            position: 'relative',
+            borderRadius: '22px',
+            background:
+              'linear-gradient(180deg, rgba(28, 28, 31, 0.94) 0%, rgba(18, 18, 20, 0.96) 100%)',
+            backdropFilter: 'blur(16px)',
+            WebkitBackdropFilter: 'blur(16px)',
+            border: '1px solid rgba(255, 255, 255, 0.14)',
+            boxShadow:
+              'inset 0 1px 0 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 0 rgba(255, 255, 255, 0.03), 0 10px 28px rgba(0, 0, 0, 0.65)',
+            fontFamily: "'Plus Jakarta Sans', sans-serif",
+          }}
+          className="pointer-events-auto w-full"
+        >
+          {/* Row 1: Back | District | GPS */}
+          <form
+            onSubmit={handleFormSubmit}
+            className="flex items-center h-[44px] px-[4px]"
+          >
+            <button
+              type="button"
+              onClick={onResetToLanding}
+              title="Back to landing view"
+              aria-label="Back to landing view"
+              className="flex items-center justify-center min-w-[44px] h-[44px] text-[#A1A1AA] active:text-[#F4F4F5] shrink-0 cursor-pointer bg-transparent border-none p-0"
+            >
+              <ArrowLeft size={18} aria-hidden="true" />
+            </button>
+
+            <div
+              style={{
+                width: '1px',
+                height: '20px',
+                backgroundColor: 'rgba(255, 255, 255, 0.12)',
+                flexShrink: 0,
+              }}
+              aria-hidden="true"
+            />
+
+            <input
+              type="text"
+              value={query}
+              onChange={(e) => onQueryChange(e.target.value)}
+              placeholder="Search district..."
+              aria-label="Active district search"
+              disabled={isLoading}
+              style={{
+                fontFamily: "'Plus Jakarta Sans', sans-serif",
+                fontSize: '14px',
+                fontWeight: 500,
+                lineHeight: 1.25,
+                letterSpacing: '-0.01em',
+                color: '#F4F4F5',
+                height: '44px',
+                padding: '0 10px',
+              }}
+              className="flex-1 min-w-0 bg-transparent border-none placeholder:text-[#71717A] focus:outline-none truncate"
+            />
+
+            <div
+              style={{
+                width: '1px',
+                height: '20px',
+                backgroundColor: 'rgba(255, 255, 255, 0.12)',
+                flexShrink: 0,
+              }}
+              aria-hidden="true"
+            />
+
+            <button
+              type="button"
+              onClick={onDetectGps}
+              disabled={isLoading}
+              title="Detect my current district via GPS"
+              aria-label="Detect my current district via GPS"
+              className="flex items-center justify-center min-w-[44px] h-[44px] text-[#A1A1AA] active:text-[#F4F4F5] shrink-0 disabled:opacity-50 cursor-pointer bg-transparent border-none p-0"
+            >
+              <LocateFixed size={17} aria-hidden="true" />
+            </button>
+          </form>
+
+          <div
+            aria-hidden="true"
+            style={{
+              height: '1px',
+              width: '100%',
+              backgroundColor: 'rgba(255, 255, 255, 0.10)',
+            }}
+          />
+
+          {/* Row 2: Date | Time */}
+          <div className="flex items-center h-[44px]">
+            <button
+              ref={dateTriggerRef}
+              type="button"
+              data-open={isPickerOpen ? 'true' : 'false'}
+              aria-expanded={isPickerOpen}
+              aria-haspopup="dialog"
+              aria-label="Select prediction date"
+              onClick={() => setIsPickerOpen((prev) => !prev)}
+              className="cmd-dt-trigger flex-1 min-w-0"
+              style={{
+                position: 'relative',
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '7px',
+                height: '44px',
+                minWidth: '44px',
+                background: 'transparent',
+                border: 'none',
+                padding: '0 12px',
+                cursor: 'pointer',
+                whiteSpace: 'nowrap',
+                fontFamily: "'Plus Jakarta Sans', sans-serif",
+              }}
+            >
+              <Calendar
+                size={16}
+                strokeWidth={1.75}
+                color={isPickerOpen ? '#FFFFFF' : '#A1A1AA'}
+                aria-hidden="true"
+              />
+              <span
+                className="tabular-nums truncate"
+                style={{
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
+                  fontSize: '14px',
+                  fontWeight: 500,
+                  lineHeight: 1.2,
+                  color: '#F4F4F5',
+                }}
+              >
+                {formatTopBarDate(selectedDate)}
+              </span>
+            </button>
+
+            <div
+              style={{
+                width: '1px',
+                height: '20px',
+                backgroundColor: 'rgba(255, 255, 255, 0.12)',
+                flexShrink: 0,
+              }}
+              aria-hidden="true"
+            />
+
+            <button
+              ref={timeTriggerRef}
+              type="button"
+              data-open={isPickerOpen ? 'true' : 'false'}
+              aria-expanded={isPickerOpen}
+              aria-haspopup="dialog"
+              aria-label="Select prediction hour"
+              onClick={() => setIsPickerOpen((prev) => !prev)}
+              className="cmd-dt-trigger flex-1 min-w-0"
+              style={{
+                position: 'relative',
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '7px',
+                height: '44px',
+                minWidth: '44px',
+                background: 'transparent',
+                border: 'none',
+                padding: '0 12px',
+                cursor: 'pointer',
+                whiteSpace: 'nowrap',
+                fontFamily: "'Plus Jakarta Sans', sans-serif",
+              }}
+            >
+              <Clock
+                size={16}
+                strokeWidth={1.75}
+                color={isPickerOpen ? '#FFFFFF' : '#A1A1AA'}
+                aria-hidden="true"
+              />
+              <span
+                className="tabular-nums"
+                style={{
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
+                  fontSize: '14px',
+                  fontWeight: 500,
+                  lineHeight: 1.2,
+                  color: '#F4F4F5',
+                }}
+              >
+                {formatTopBarTime(selectedTime)}
+              </span>
+              <ChevronDown
+                size={15}
+                strokeWidth={2}
+                color="#A1A1AA"
+                aria-hidden="true"
+                style={{
+                  transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                  transition: 'transform 150ms ease',
+                }}
+              />
+            </button>
+          </div>
+        </div>
+
+        {isPickerOpen && (
+          <DateTimePicker
+            selectedDate={selectedDate}
+            selectedTime={selectedTime}
+            holidays={holidays}
+            districtName={districtName}
+            triggerRefs={[dateTriggerRef, timeTriggerRef]}
+            onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
+            onClose={() => setIsPickerOpen(false)}
+          />
+        )}
+
+        {errorMessage && (
+          <p
+            style={{
+              background: 'rgba(20, 20, 22, 0.92)',
+              backdropFilter: 'blur(12px)',
+              WebkitBackdropFilter: 'blur(12px)',
+              border: '1px solid rgba(255, 255, 255, 0.14)',
+            }}
+            className="mt-2 self-center text-[14px] text-red-400 px-3.5 py-1.5 rounded-full pointer-events-auto"
+          >
+            {errorMessage}
+          </p>
+        )}
+      </div>
+    );
+  }
+
   return (
-    <div className="fixed top-[20px] left-[12px] max-w-[calc(100vw-24px)] lg:left-[20px] lg:max-w-[calc(100vw-40px)] z-40 flex flex-col items-start pointer-events-none">
+    <div className="fixed top-[20px] left-[20px] max-w-[calc(100vw-40px)] z-40 flex flex-col items-start pointer-events-none">
       <div
         style={{
           position: 'relative',

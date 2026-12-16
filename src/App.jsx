@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo, useCallback } from 'react';
+import { useState, useEffect, useLayoutEffect, useMemo, useCallback, useRef } from 'react';
 import CrowdMap from './components/CrowdMap';
 import CommandPill from './components/CommandPill';
 import CategoryChips from './components/CategoryChips';
@@ -66,7 +66,14 @@ export default function App() {
   const [flyToTarget, setFlyToTarget] = useState(null);
 
   const [activeHotspot, setActiveHotspot] = useState(null);
+  const [isHotspotPinned, setIsHotspotPinned] = useState(false);
+  const isHotspotPinnedRef = useRef(false);
+  isHotspotPinnedRef.current = isHotspotPinned;
   const [hotspotScreenPoint, setHotspotScreenPoint] = useState(null);
+  const [sheetPref, setSheetPref] = useState('expanded');
+  const [pendingMobileSpot, setPendingMobileSpot] = useState(null);
+  const pendingMobileFlyNonceRef = useRef(null);
+  const [panRequest, setPanRequest] = useState(null);
   const [aboutOpen, setAboutOpen] = useState(false);
 
   const [isLoading, setIsLoading] = useState(false);
@@ -130,6 +137,10 @@ export default function App() {
         : resolvedDistrict.district_name
     );
     setActiveHotspot(null);
+    setIsHotspotPinned(false);
+    setPendingMobileSpot(null);
+    pendingMobileFlyNonceRef.current = null;
+    setSheetPref('expanded');
     setFlyToTarget(null);
     setViewMode('district');
 
@@ -228,6 +239,10 @@ export default function App() {
     setActiveChip('Sights');
     setFlyToTarget(null);
     setActiveHotspot(null);
+    setIsHotspotPinned(false);
+    setPendingMobileSpot(null);
+    pendingMobileFlyNonceRef.current = null;
+    setSheetPref('expanded');
     setErrorMessage('');
     setQuery('');
   };
@@ -235,27 +250,77 @@ export default function App() {
   const handleSelectChip = useCallback((nextChip) => {
     setActiveChip(nextChip);
     setActiveHotspot(null);
+    setIsHotspotPinned(false);
+    setPendingMobileSpot(null);
+    pendingMobileFlyNonceRef.current = null;
   }, []);
 
   const handlePanelSelectPlace = useCallback((spot) => {
     if (!spot) return;
     const withScore = { ...spot, crowd_score: spot.timeScore };
+    const isMobile = typeof window !== 'undefined' && window.innerWidth < 1024;
+    const nonce = Date.now();
+
+    if (isMobile) {
+      pendingMobileFlyNonceRef.current = nonce;
+      setActiveHotspot(null);
+      setIsHotspotPinned(false);
+      setPendingMobileSpot(withScore);
+      setFlyToTarget({
+        lat: Number(spot.lat),
+        lng: Number(spot.lng),
+        minZoom: 12,
+        offsetYRatio: -0.1,
+        mobileFly: true,
+        spot: withScore,
+        nonce,
+      });
+      return;
+    }
+
     setActiveHotspot(withScore);
+    setIsHotspotPinned(true);
     setFlyToTarget({
       lat: Number(spot.lat),
       lng: Number(spot.lng),
       minZoom: 12,
-      nonce: Date.now(),
+      nonce,
     });
+  }, []);
+
+  const handleFlyToArrived = useCallback((flyTarget) => {
+    if (!flyTarget?.mobileFly || !flyTarget?.spot) return;
+    if (pendingMobileFlyNonceRef.current !== flyTarget.nonce) return;
+    pendingMobileFlyNonceRef.current = null;
+    setPendingMobileSpot(null);
+    setActiveHotspot(flyTarget.spot);
+    setIsHotspotPinned(true);
   }, []);
 
   const handleSelectHotspot = useCallback((spot) => {
     if (!spot) return;
+    pendingMobileFlyNonceRef.current = null;
+    setPendingMobileSpot(null);
     setActiveHotspot(spot);
+    setIsHotspotPinned(true);
+  }, []);
+
+  const handleHoverHotspot = useCallback((spot) => {
+    if (!spot) {
+      if (!isHotspotPinnedRef.current) {
+        setActiveHotspot(null);
+      }
+      return;
+    }
+    setActiveHotspot(spot);
+    setIsHotspotPinned(false);
   }, []);
 
   const handleMapBackgroundClick = useCallback(() => {
+    pendingMobileFlyNonceRef.current = null;
+    setPendingMobileSpot(null);
     setActiveHotspot((prev) => (prev ? null : prev));
+    setIsHotspotPinned(false);
   }, []);
 
   const handleCloseHotspotCard = useCallback(() => {
@@ -276,17 +341,68 @@ export default function App() {
       if (e.key !== 'Escape') return;
       if (aboutOpen) {
         setAboutOpen(false);
-      } else if (activeHotspot) {
+      } else if (activeHotspot || pendingMobileSpot) {
+        pendingMobileFlyNonceRef.current = null;
+        setPendingMobileSpot(null);
         setActiveHotspot(null);
+        setIsHotspotPinned(false);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [aboutOpen, activeHotspot]);
+  }, [aboutOpen, activeHotspot, pendingMobileSpot]);
+
+  const isMobileSheetHidden = Boolean(activeScoredHotspot) || Boolean(pendingMobileSpot);
+  const mobileSheetState = isMobileSheetHidden ? 'hidden' : sheetPref;
+
+  // Keep mobile Legend and MapLibre attribution synced cleanly 8px above visible sheet top (or 12px + safe area when hidden)
+  useLayoutEffect(() => {
+    if (viewMode !== 'district' || typeof document === 'undefined') return undefined;
+
+    const updateDockClearance = () => {
+      if (window.innerWidth >= 1024) return;
+      if (mobileSheetState === 'hidden') {
+        document.documentElement.style.setProperty(
+          '--mobile-dock-clearance',
+          'calc(12px + env(safe-area-inset-bottom, 0px))'
+        );
+        return;
+      }
+      if (mobileSheetState === 'collapsed') {
+        document.documentElement.style.setProperty(
+          '--mobile-dock-clearance',
+          'calc(64px + env(safe-area-inset-bottom, 0px))'
+        );
+        return;
+      }
+      const dockEl = document.querySelector('[data-mobile-bottom-dock="sheet"]');
+      const dockHeight = dockEl ? Math.round(dockEl.getBoundingClientRect().height) : 280;
+      document.documentElement.style.setProperty(
+        '--mobile-dock-clearance',
+        `${dockHeight + 8}px`
+      );
+    };
+
+    updateDockClearance();
+    window.addEventListener('resize', updateDockClearance);
+    const dockEl = document.querySelector('[data-mobile-bottom-dock="sheet"]');
+    const observer =
+      typeof ResizeObserver !== 'undefined' && dockEl
+        ? new ResizeObserver(() => updateDockClearance())
+        : null;
+    if (observer && dockEl) {
+      observer.observe(dockEl);
+    }
+
+    return () => {
+      window.removeEventListener('resize', updateDockClearance);
+      observer?.disconnect();
+    };
+  }, [viewMode, mobileSheetState, scoredHotspots, activeChip, hasPopularityData]);
 
   return (
     <main
-      className={`relative w-screen h-screen overflow-hidden ${
+      className={`relative w-screen h-[100dvh] overflow-hidden ${
         viewMode === 'district' ? 'bg-[#0E0E10]' : 'bg-[#111113]'
       }`}
     >
@@ -298,9 +414,14 @@ export default function App() {
           hasRichPlaces={hasRichPlaces}
           scoredHotspots={scoredHotspots}
           activeHotspot={activeScoredHotspot}
+          isHotspotPinned={isHotspotPinned}
           flyToTarget={flyToTarget}
+          panRequest={panRequest}
           onSelectHotspot={handleSelectHotspot}
+          onHoverHotspot={handleHoverHotspot}
           onMapBackgroundClick={handleMapBackgroundClick}
+          onCardSpotOffscreen={handleMapBackgroundClick}
+          onFlyToArrived={handleFlyToArrived}
           onScreenPointChange={setHotspotScreenPoint}
         />
       )}
@@ -339,6 +460,11 @@ export default function App() {
             selectedDate={selectedDate}
             selectedTime={selectedTime}
             onSelectPlace={handlePanelSelectPlace}
+            sheetPref={sheetPref}
+            isSheetHidden={isMobileSheetHidden}
+            onToggleSheetPref={() =>
+              setSheetPref((prev) => (prev === 'expanded' ? 'collapsed' : 'expanded'))
+            }
           />
 
           <CrowdLegend />
@@ -371,6 +497,7 @@ export default function App() {
             selectedDate={selectedDate}
             selectedTime={selectedTime}
             todayStr={todayStr}
+            onRequestPan={setPanRequest}
           />
         </>
       )}
