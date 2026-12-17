@@ -1,15 +1,75 @@
+import { useLayoutEffect, useRef } from 'react';
 import { CHIP_GROUPS } from '../utils/timeProfiles';
 
 export default function CategoryChips({ activeChip, onSelectChip }) {
+  const chipsRef = useRef(null);
+
+  useLayoutEffect(() => {
+    if (typeof document === 'undefined') return undefined;
+
+    let rafId = 0;
+    let lastBottom = '';
+    const syncChipsBottom = () => {
+      const el = chipsRef.current;
+      if (!el) return;
+      const next = `${Math.round(el.getBoundingClientRect().bottom)}px`;
+      if (next !== lastBottom) {
+        lastBottom = next;
+        document.documentElement.style.setProperty('--chips-bottom', next);
+      }
+    };
+
+    const scheduleSync = () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(syncChipsBottom);
+    };
+
+    syncChipsBottom();
+    window.addEventListener('resize', syncChipsBottom);
+
+    const resizeObserver =
+      typeof ResizeObserver !== 'undefined' && chipsRef.current
+        ? new ResizeObserver(() => syncChipsBottom())
+        : null;
+    if (resizeObserver && chipsRef.current) {
+      resizeObserver.observe(chipsRef.current);
+    }
+
+    const styleObserver =
+      typeof MutationObserver !== 'undefined'
+        ? new MutationObserver(() => scheduleSync())
+        : null;
+    styleObserver?.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['style'],
+    });
+
+    document.fonts?.ready?.then(() => {
+      syncChipsBottom();
+    });
+
+    return () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      window.removeEventListener('resize', syncChipsBottom);
+      resizeObserver?.disconnect();
+      styleObserver?.disconnect();
+      document.documentElement.style.removeProperty('--chips-bottom');
+    };
+  }, []);
+
   return (
     <div
+      ref={chipsRef}
       role="tablist"
       aria-label="Place categories"
-      className="mobile-chips-row fixed left-0 right-0 px-[12px] overflow-x-auto no-scrollbar lg:overflow-visible lg:right-auto lg:left-[20px] lg:px-0 top-[calc(111px+env(safe-area-inset-top,0px))] lg:top-[78px] z-20 flex items-center gap-[8px] flex-nowrap pointer-events-auto"
+      className="fixed overflow-visible z-20 flex items-center gap-[12px] flex-wrap pointer-events-auto"
       style={{
-        fontFamily: "'Plus Jakarta Sans', sans-serif",
-        paddingLeft: 'max(12px, env(safe-area-inset-left, 0px))',
+        top: 'calc(var(--topbar-bottom, 68px) + 16px)',
+        left: 'var(--topbar-left, 20px)',
+        maxWidth: 'calc(100vw - 24px)',
+        paddingLeft: 0,
         paddingRight: 'max(12px, env(safe-area-inset-right, 0px))',
+        fontFamily: 'var(--font-body)',
       }}
     >
       {CHIP_GROUPS.map((group) => {
@@ -21,17 +81,7 @@ export default function CategoryChips({ activeChip, onSelectChip }) {
             role="tab"
             aria-selected={isSelected}
             onClick={() => onSelectChip(group)}
-            className="h-[44px] min-w-[44px] px-[18px] text-[14px] lg:h-[34px] lg:min-w-0 lg:px-[15px] lg:text-[13px] shrink-0 rounded-full font-medium leading-none cursor-pointer transition-all"
-            style={{
-              background: isSelected ? '#F4F4F5' : '#19191D',
-              color: isSelected ? '#0E0E10' : '#E4E4E7',
-              border: isSelected
-                ? '1px solid #FFFFFF'
-                : '1px solid rgba(255, 255, 255, 0.14)',
-              boxShadow: isSelected
-                ? '0 2px 10px rgba(0, 0, 0, 0.40)'
-                : '0 6px 16px rgba(0, 0, 0, 0.45)',
-            }}
+            className="nc-cat-chip inline-flex items-center justify-center shrink-0 cursor-pointer"
           >
             {group}
           </button>

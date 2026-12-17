@@ -5,16 +5,16 @@ import { buildPanelSections } from '../utils/timeProfiles';
 
 const LEVEL_PILL_STYLES = {
   Busy: {
-    background: '#E879F9',
-    color: '#0E0E10',
+    background: 'var(--busy)',
+    color: 'var(--dark-text)',
   },
   Moderate: {
-    background: '#2DD4BF',
-    color: '#0E0E10',
+    background: 'var(--moderate)',
+    color: 'var(--dark-text)',
   },
   Calm: {
-    background: '#86EFAC',
-    color: '#0E0E10',
+    background: 'var(--calm)',
+    color: 'var(--dark-text)',
   },
 };
 
@@ -25,25 +25,25 @@ function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace }) {
       type="button"
       tabIndex={tabIndex}
       onClick={() => onSelectPlace?.(spot)}
-      className={`w-full flex items-center justify-between gap-2 px-[6px] -mx-[6px] rounded-[8px] hover:bg-white/[0.06] text-left cursor-pointer bg-transparent border-none transition-colors ${
+      className={`nc-panel-row w-[calc(100%+12px)] flex items-center justify-between gap-2 px-[6px] -mx-[6px] rounded-none text-left cursor-pointer bg-transparent border-none transition-colors ${
         isMobileSheet ? 'min-h-[44px] py-[8px]' : 'py-[5px]'
       }`}
     >
       <span
-        className={`font-medium text-[#F4F4F5] truncate min-w-0 ${
-          isMobileSheet ? 'text-[14px]' : 'text-[13px]'
-        }`}
+        className="font-medium text-[15px] min-w-0 leading-snug"
+        style={{ fontFamily: 'var(--font-body)' }}
       >
         {spot.place_name}
       </span>
       <span
+        className="nc-font-button"
         style={{
           background: pillStyle.background,
           color: pillStyle.color,
-          borderRadius: '9999px',
-          padding: isMobileSheet ? '3px 10px' : '2px 8px',
-          fontSize: isMobileSheet ? '14px' : '11px',
-          fontWeight: 600,
+          borderRadius: 0,
+          padding: '3px 8px',
+          fontSize: '12px',
+          letterSpacing: '0.5px',
           lineHeight: 1.25,
           flexShrink: 0,
         }}
@@ -141,17 +141,19 @@ export default function PlacesPanel({
     <>
       {sections.mode === 'no_popularity' ? (
         <p
-          className={`text-[#A1A1AA] m-0 leading-snug ${
+          className={`text-[var(--muted)] m-0 leading-snug ${
             isMobileSheet ? 'text-[14px]' : 'text-[13px]'
           }`}
+          style={{ fontFamily: 'var(--font-body)' }}
         >
           Popularity data not added yet
         </p>
       ) : sections.mode === 'empty_group' ? (
         <p
-          className={`text-[#A1A1AA] m-0 leading-snug ${
+          className={`text-[var(--muted)] m-0 leading-snug ${
             isMobileSheet ? 'text-[14px]' : 'text-[13px]'
           }`}
+          style={{ fontFamily: 'var(--font-body)' }}
         >
           No places in this group yet
         </p>
@@ -159,29 +161,36 @@ export default function PlacesPanel({
         <>
           <div>
             <h2
-              className={`font-semibold text-[#F4F4F5] m-0 mb-[8px] ${
-                isMobileSheet ? 'text-[14px]' : 'text-[13px]'
-              }`}
+              className="nc-font-display text-[18px] text-[var(--cream)] m-0 mb-[8px]"
+              style={{ fontWeight: 400, letterSpacing: '0.5px' }}
             >
               {sections.busiestHeading}
             </h2>
             {sections.busiestRows.length > 0 ? (
-              <div className="flex flex-col gap-[4px]">
-                {sections.busiestRows.map((spot) => (
-                  <PanelRow
-                    key={spot.id}
-                    spot={spot}
-                    isMobileSheet={isMobileSheet}
-                    tabIndex={rowTabIndex}
-                    onSelectPlace={onSelectPlace}
-                  />
+              <div className={isMobileSheet ? 'flex flex-col' : 'flex flex-col gap-[4px]'}>
+                {sections.busiestRows.map((spot, idx) => (
+                  <div key={spot.id}>
+                    {isMobileSheet && idx > 0 && (
+                      <div
+                        aria-hidden="true"
+                        style={{ height: 0, borderTop: '1px solid var(--line)' }}
+                      />
+                    )}
+                    <PanelRow
+                      spot={spot}
+                      isMobileSheet={isMobileSheet}
+                      tabIndex={rowTabIndex}
+                      onSelectPlace={onSelectPlace}
+                    />
+                  </div>
                 ))}
               </div>
             ) : (
               <p
-                className={`text-[#A1A1AA] m-0 leading-snug ${
+                className={`text-[var(--muted)] m-0 leading-snug ${
                   isMobileSheet ? 'text-[14px]' : 'text-[12.5px]'
                 }`}
+                style={{ fontFamily: 'var(--font-body)' }}
               >
                 {sections.busiestEmptyText}
               </p>
@@ -191,37 +200,44 @@ export default function PlacesPanel({
           <div
             aria-hidden="true"
             style={{
-              height: '1px',
-              background: 'rgba(255, 255, 255, 0.10)',
+              height: 0,
+              borderTop: '2px solid var(--line)',
               margin: '12px 0',
             }}
           />
 
           <div>
             <h2
-              className={`font-semibold text-[#F4F4F5] m-0 mb-[8px] ${
-                isMobileSheet ? 'text-[14px]' : 'text-[13px]'
-              }`}
+              className="nc-font-display text-[18px] text-[var(--cream)] m-0 mb-[8px]"
+              style={{ fontWeight: 400, letterSpacing: '0.5px' }}
             >
               {sections.calmHeading}
             </h2>
             {sections.calmRows.length > 0 ? (
-              <div className="flex flex-col gap-[4px]">
-                {sections.calmRows.map((spot) => (
-                  <PanelRow
-                    key={spot.id}
-                    spot={spot}
-                    isMobileSheet={isMobileSheet}
-                    tabIndex={rowTabIndex}
-                    onSelectPlace={onSelectPlace}
-                  />
+              <div className={isMobileSheet ? 'flex flex-col' : 'flex flex-col gap-[4px]'}>
+                {sections.calmRows.map((spot, idx) => (
+                  <div key={spot.id}>
+                    {isMobileSheet && idx > 0 && (
+                      <div
+                        aria-hidden="true"
+                        style={{ height: 0, borderTop: '1px solid var(--line)' }}
+                      />
+                    )}
+                    <PanelRow
+                      spot={spot}
+                      isMobileSheet={isMobileSheet}
+                      tabIndex={rowTabIndex}
+                      onSelectPlace={onSelectPlace}
+                    />
+                  </div>
                 ))}
               </div>
             ) : (
               <p
-                className={`text-[#A1A1AA] m-0 leading-snug ${
+                className={`text-[var(--muted)] m-0 leading-snug ${
                   isMobileSheet ? 'text-[14px]' : 'text-[12.5px]'
                 }`}
+                style={{ fontFamily: 'var(--font-body)' }}
               >
                 {sections.calmEmptyText}
               </p>
@@ -229,9 +245,8 @@ export default function PlacesPanel({
           </div>
 
           <p
-            className={`mt-[12px] mb-0 text-[#71717A] ${
-              isMobileSheet ? 'text-[14px]' : 'text-[11.5px]'
-            }`}
+            className="mt-[12px] mb-0 text-[16px] text-[var(--muted)] leading-snug"
+            style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic' }}
           >
             Expected, not a live count
           </p>
@@ -251,10 +266,11 @@ export default function PlacesPanel({
         data-sheet-pref={sheetPref}
         className="mobile-sheet-panel fixed z-20 pointer-events-auto flex flex-col overflow-hidden"
         style={{
-          background: '#19191D',
-          border: '1px solid rgba(255, 255, 255, 0.14)',
-          boxShadow: '0 -8px 32px rgba(0, 0, 0, 0.55)',
-          fontFamily: "'Plus Jakarta Sans', sans-serif",
+          background: 'var(--surface)',
+          border: '2px solid var(--cream)',
+          borderRadius: 0,
+          boxShadow: 'none',
+          fontFamily: 'var(--font-body)',
         }}
       >
         <button
@@ -267,16 +283,21 @@ export default function PlacesPanel({
             height: '56px',
             minHeight: '56px',
             padding: '0 16px',
+            background: 'var(--cream)',
+            color: 'var(--dark-text)',
           }}
-          className="w-full flex items-center justify-between gap-[10px] bg-transparent border-none text-left cursor-pointer shrink-0"
+          className="w-full flex items-center justify-between gap-[10px] border-none text-left cursor-pointer shrink-0"
         >
-          <span className="text-[14px] font-medium text-[#F4F4F5] truncate min-w-0">
+          <span
+            className="nc-font-button text-[14px] truncate min-w-0"
+            style={{ color: 'var(--dark-text)' }}
+          >
             {mobileHeaderText}
           </span>
           <ChevronUp
             size={18}
             strokeWidth={2}
-            color="#A1A1AA"
+            color="var(--dark-text)"
             aria-hidden="true"
             style={{
               flexShrink: 0,
@@ -291,7 +312,7 @@ export default function PlacesPanel({
           className="mobile-sheet-scroll overflow-y-auto px-[16px] pb-[16px]"
           style={{
             overscrollBehavior: 'contain',
-            borderTop: '1px solid rgba(255, 255, 255, 0.10)',
+            borderTop: '2px solid var(--line)',
             paddingTop: '12px',
           }}
         >
@@ -304,15 +325,12 @@ export default function PlacesPanel({
   return (
     <aside
       aria-label="District places summary"
-      className="fixed top-[16px] right-[16px] z-20 pointer-events-auto"
+      className="nc-lift fixed top-[16px] right-[16px] z-20 pointer-events-auto"
       style={{
         width: '264px',
         padding: '16px',
-        borderRadius: '14px',
-        background: '#19191D',
-        border: '1px solid rgba(255, 255, 255, 0.14)',
-        boxShadow: '0 12px 32px rgba(0, 0, 0, 0.55)',
-        fontFamily: "'Plus Jakarta Sans', sans-serif",
+        '--lift-shadow': '6px',
+        fontFamily: 'var(--font-body)',
       }}
     >
       {panelBody}

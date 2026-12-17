@@ -5,7 +5,6 @@ import CategoryChips from './components/CategoryChips';
 import PlacesPanel from './components/PlacesPanel';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
-import AboutModal from './components/AboutModal';
 import HotspotCard from './components/HotspotCard';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
 import { getCurrentHourTimeString, getDistrictSlug } from './utils/dateTimeHelpers';
@@ -74,7 +73,6 @@ export default function App() {
   const [pendingMobileSpot, setPendingMobileSpot] = useState(null);
   const pendingMobileFlyNonceRef = useRef(null);
   const [panRequest, setPanRequest] = useState(null);
-  const [aboutOpen, setAboutOpen] = useState(false);
 
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
@@ -327,21 +325,11 @@ export default function App() {
     setActiveHotspot(null);
   }, []);
 
-  const handleOpenAbout = () => {
-    setAboutOpen(true);
-  };
-
-  const handleCloseAbout = () => {
-    setAboutOpen(false);
-  };
-
   // Global Escape key dismissal
   useEffect(() => {
     const onKeyDown = (e) => {
       if (e.key !== 'Escape') return;
-      if (aboutOpen) {
-        setAboutOpen(false);
-      } else if (activeHotspot || pendingMobileSpot) {
+      if (activeHotspot || pendingMobileSpot) {
         pendingMobileFlyNonceRef.current = null;
         setPendingMobileSpot(null);
         setActiveHotspot(null);
@@ -350,7 +338,7 @@ export default function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [aboutOpen, activeHotspot, pendingMobileSpot]);
+  }, [activeHotspot, pendingMobileSpot]);
 
   const isMobileSheetHidden = Boolean(activeScoredHotspot) || Boolean(pendingMobileSpot);
   const mobileSheetState = isMobileSheetHidden ? 'hidden' : sheetPref;
@@ -403,7 +391,7 @@ export default function App() {
   return (
     <main
       className={`relative w-screen h-[100dvh] overflow-hidden ${
-        viewMode === 'district' ? 'bg-[#0E0E10]' : 'bg-[#111113]'
+        viewMode === 'district' ? 'bg-[#0E0E10]' : 'bg-[var(--page)]'
       }`}
     >
       {/* Screen 2: District Heat Map (never mounted on landing page) */}
@@ -444,9 +432,8 @@ export default function App() {
         errorMessage={errorMessage}
       />
 
-      {/* Screen 1 Footer & About Modal */}
-      <LandingFooter visible={viewMode === 'landing'} onOpenAbout={handleOpenAbout} />
-      <AboutModal isOpen={aboutOpen} onClose={handleCloseAbout} />
+      {/* Screen 1 Footer */}
+      <LandingFooter visible={viewMode === 'landing'} />
 
       {/* Screen 2 District Overlays */}
       {viewMode === 'district' && (
@@ -472,12 +459,10 @@ export default function App() {
           {isLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
               <div
+                className="nc-box"
                 style={{
-                  background: 'rgba(18, 19, 24, 0.88)',
-                  backdropFilter: 'blur(12px)',
-                  WebkitBackdropFilter: 'blur(12px)',
-                  border: '1px solid rgba(255, 255, 255, 0.12)',
-                  borderRadius: '9999px',
+                  boxShadow: 'none',
+                  fontFamily: 'var(--font-body)',
                   padding: '10px 18px',
                   fontSize: '13px',
                   fontWeight: 500,
