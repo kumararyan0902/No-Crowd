@@ -52,9 +52,30 @@ async function loadDistrictStaticData(districtName) {
 const STYLES = {
   minimal: {
     landingBg: 'bg-[#111113]',
+    loadingPillClass: '',
+    loadingPillStyle: {
+      background: 'rgba(18, 19, 24, 0.88)',
+      backdropFilter: 'blur(12px)',
+      WebkitBackdropFilter: 'blur(12px)',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderRadius: '9999px',
+      padding: '10px 18px',
+      fontSize: '13px',
+      fontWeight: 500,
+      color: '#F4F4F5',
+    },
   },
   brutalist: {
     landingBg: 'bg-[var(--page)]',
+    loadingPillClass: 'nc-box',
+    loadingPillStyle: {
+      boxShadow: 'none',
+      fontFamily: 'var(--font-body)',
+      padding: '10px 18px',
+      fontSize: '13px',
+      fontWeight: 500,
+      color: '#F4F4F5',
+    },
   },
 };
 
@@ -490,17 +511,7 @@ export default function App() {
 
           {isLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
-              <div
-                className="nc-box"
-                style={{
-                  boxShadow: 'none',
-                  fontFamily: 'var(--font-body)',
-                  padding: '10px 18px',
-                  fontSize: '13px',
-                  fontWeight: 500,
-                  color: '#F4F4F5',
-                }}
-              >
+              <div className={s.loadingPillClass} style={s.loadingPillStyle}>
                 Loading district map...
               </div>
             </div>
