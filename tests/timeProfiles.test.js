@@ -486,6 +486,15 @@ test('buildPanelSections handles now/at headings, late-night message, no-popular
   assert.equal(empty.mode, 'empty_group');
 });
 
+test('prepareDistrictPlaces treats empty popularity array as no popularity data', () => {
+  const raw = [{ lat: 20.1, lng: 85.8, type: 'place_of_worship', name: 'Test Temple' }];
+  const { places, hasPopularityData } = prepareDistrictPlaces(raw, []);
+
+  assert.equal(hasPopularityData, false);
+  assert.equal(places[0].base_crowd_score, 40);
+  assert.equal(places[0].popularity, null);
+});
+
 test('computeHeatmapIntensityScale clamps max listed timeScore / 85 into [0.1, 1] and defaults to 1', () => {
   assert.equal(computeHeatmapIntensityScale([]), 1);
   assert.equal(computeHeatmapIntensityScale([{ isListed: false, timeScore: 10 }]), 1);

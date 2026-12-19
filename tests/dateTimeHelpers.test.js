@@ -94,6 +94,10 @@ test('buildHolidaySeverityMap filters holidays using affected_districts rule and
 
   assert.equal(matchesDistrict(['Puri'], 'Khordha'), false);
   assert.equal(matchesDistrict(['ALL'], 'Khordha'), true);
+  assert.equal(matchesDistrict(['Puri'], ''), false);
+  assert.equal(matchesDistrict(['ALL'], '   '), false);
+  assert.equal(matchesDistrict([], ''), false);
+  assert.equal(matchesDistrict([''], 'Puri'), false);
 
   const puriMap = buildHolidaySeverityMap(holidays, 'Puri');
   assert.equal(puriMap.get('2026-07-16'), 50);

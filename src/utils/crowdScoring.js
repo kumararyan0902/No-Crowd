@@ -1,3 +1,5 @@
+import { matchesDistrict } from './dateTimeHelpers.js';
+
 const WEEKEND_CATEGORIES = new Set(['market', 'beach', 'temple', 'highway', 'sight']);
 const WEATHER_CATEGORIES = new Set(['highway', 'transit']);
 const NEWS_CATEGORIES = new Set(['highway', 'transit', 'market']);
@@ -21,17 +23,6 @@ function diffInDays(dateStrA, dateStrB) {
   const a = parseLocalDate(dateStrA);
   const b = parseLocalDate(dateStrB);
   return Math.round((a.getTime() - b.getTime()) / (1000 * 60 * 60 * 24));
-}
-
-function matchesDistrict(affectedDistricts, districtName) {
-  if (!Array.isArray(affectedDistricts) || affectedDistricts.length === 0) {
-    return true;
-  }
-  const normalizedTarget = (districtName || '').toLowerCase().trim();
-  return affectedDistricts.some((entry) => {
-    const val = String(entry || '').toLowerCase().trim();
-    return val === 'all' || val === normalizedTarget || normalizedTarget.includes(val) || val.includes(normalizedTarget);
-  });
 }
 
 export function getCrowdTier(score) {

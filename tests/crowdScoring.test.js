@@ -98,6 +98,33 @@ test('scoreHotspots applies weekend +15 multiplier to sight category', () => {
   assert.equal(result.scoredHotspots[0].crowd_score, 85);
 });
 
+test('scoreHotspots ignores holidays when districtName is empty', () => {
+  const hotspots = [
+    { id: '1', place_name: 'Main Temple', category: 'temple', base_crowd_score: 40 },
+  ];
+  const holidays = [
+    {
+      holiday_date: '2026-07-16',
+      holiday_name: 'Ratha Yatra',
+      affected_districts: ['Puri'],
+      affected_categories: ['temple'],
+      crowd_boost: 50,
+    },
+  ];
+
+  const result = scoreHotspots({
+    hotspots,
+    holidays,
+    liveAlerts: null,
+    selectedDate: '2026-07-16',
+    districtName: '',
+    todayStr: '2026-07-01',
+  });
+
+  assert.equal(result.activeHolidays.length, 0);
+  assert.equal(result.scoredHotspots[0].crowd_score, 40);
+});
+
 test('geoHelpers computes bbox, point-in-polygon, and inverted mask holes', () => {
   const square = {
     type: 'Polygon',
