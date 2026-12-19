@@ -14,6 +14,110 @@ import {
   DEFAULT_PLACE_CARD_HEIGHT,
   PLACE_CARD_WIDTH,
 } from '../utils/placeCardLayout';
+import { useTheme } from '../theme/ThemeContext.jsx';
+
+const STYLES = {
+  minimal: {
+    leaderStroke: 'rgba(255, 255, 255, 0.38)',
+    leaderDotFill: '#A1A1AA',
+    desktopCardClass: 'fixed z-30 pointer-events-auto',
+    desktopCardStyle: {
+      background: 'rgba(25, 25, 29, 0.96)',
+      backdropFilter: 'blur(14px)',
+      WebkitBackdropFilter: 'blur(14px)',
+      border: '1px solid rgba(255, 255, 255, 0.16)',
+      borderRadius: '14px',
+      padding: '16px',
+      boxShadow: '0 18px 44px rgba(0, 0, 0, 0.58)',
+      fontFamily: "'Plus Jakarta Sans', sans-serif",
+    },
+    desktopTitleClass: 'text-[17px] font-semibold text-[#F4F4F5] m-0 line-clamp-2',
+    desktopTitleStyle: { lineHeight: 1.28 },
+    desktopStatusClass: 'text-[13.5px] text-[#A1A1AA] m-0',
+    desktopStatusStyle: { marginTop: '3px', lineHeight: 1.35 },
+    desktopBodyClass: 'text-[13.5px] text-[#A1A1AA]',
+    desktopBodyStyle: { marginTop: '14px', lineHeight: 1.4 },
+    desktopDirectionsClass:
+      'inline-flex items-center justify-center no-underline bg-[#F4F4F5] hover:bg-white text-[#0E0E10] text-[13.5px] font-semibold transition-colors cursor-pointer',
+    desktopDirectionsStyle: {
+      borderRadius: '8px',
+      padding: '8px 14px',
+      lineHeight: 1.2,
+    },
+    mobileCardClass: 'fixed z-30 pointer-events-auto',
+    mobileCardStyle: {
+      background: 'rgba(25, 25, 29, 0.96)',
+      backdropFilter: 'blur(14px)',
+      WebkitBackdropFilter: 'blur(14px)',
+      border: '1px solid rgba(255, 255, 255, 0.16)',
+      borderRadius: '14px',
+      boxShadow: '0 18px 44px rgba(0, 0, 0, 0.58)',
+      fontFamily: "'Plus Jakarta Sans', sans-serif",
+    },
+    mobileTitleClass: 'text-[17px] font-semibold text-[#F4F4F5] m-0 line-clamp-2',
+    mobileTitleStyle: { lineHeight: 1.25 },
+    mobileStatusClass: 'text-[14px] text-[#A1A1AA] m-0',
+    mobileStatusStyle: { marginTop: '2px', lineHeight: 1.3 },
+    mobileChevronColor: '#A1A1AA',
+    mobileBodyClass: 'text-[14px] text-[#A1A1AA]',
+    mobileBodyExtraStyle: {},
+    mobileDirectionsClass:
+      'inline-flex items-center justify-center no-underline bg-[#F4F4F5] hover:bg-white text-[#0E0E10] text-[14px] font-semibold min-h-[44px] min-w-[44px] px-[16px] transition-colors cursor-pointer',
+    mobileDirectionsStyle: {
+      borderRadius: '8px',
+      lineHeight: 1.2,
+    },
+  },
+  brutalist: {
+    leaderStroke: 'var(--cream)',
+    leaderDotFill: 'var(--cream)',
+    desktopCardClass: 'nc-box fixed z-30 pointer-events-auto',
+    desktopCardStyle: {
+      padding: '20px',
+      boxShadow: 'var(--shadow) var(--shadow) 0 var(--cream)',
+      fontFamily: 'var(--font-body)',
+    },
+    desktopTitleClass: 'nc-font-display text-[20px] text-[var(--cream)] m-0',
+    desktopTitleStyle: {
+      fontFamily: 'var(--font-display)',
+      fontWeight: 400,
+      lineHeight: 1.3,
+    },
+    desktopStatusClass: 'text-[14px] text-[var(--muted)] m-0',
+    desktopStatusStyle: { fontFamily: 'var(--font-body)', marginTop: '3px', lineHeight: 1.35 },
+    desktopBodyClass: 'text-[14px] text-[var(--cream)]',
+    desktopBodyStyle: { fontFamily: 'var(--font-body)', marginTop: '14px', lineHeight: 1.4 },
+    desktopDirectionsClass:
+      'nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center no-underline cursor-pointer',
+    desktopDirectionsStyle: {},
+    mobileCardClass: 'nc-box fixed z-30 pointer-events-auto',
+    mobileCardStyle: {
+      boxShadow: 'var(--shadow) var(--shadow) 0 var(--cream)',
+      fontFamily: 'var(--font-body)',
+    },
+    mobileTitleClass: 'nc-font-display text-[20px] text-[var(--cream)] m-0',
+    mobileTitleStyle: {
+      fontFamily: 'var(--font-display)',
+      fontWeight: 400,
+      lineHeight: 1.3,
+    },
+    mobileStatusClass: 'text-[14px] text-[var(--muted)] m-0',
+    mobileStatusStyle: { fontFamily: 'var(--font-body)', marginTop: '2px', lineHeight: 1.3 },
+    mobileChevronColor: 'var(--muted)',
+    mobileBodyClass: 'text-[14px] text-[var(--cream)]',
+    mobileBodyExtraStyle: {
+      fontFamily: 'var(--font-body)',
+      paddingBottom: '5px',
+      paddingLeft: '5px',
+      paddingRight: '5px',
+      marginLeft: '-5px',
+      marginRight: '-5px',
+    },
+    mobileDirectionsClass:
+      'nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center no-underline cursor-pointer',
+    mobileDirectionsStyle: {},
+  },
+};
 
 function getViewportSize() {
   if (typeof window === 'undefined') {
@@ -116,6 +220,9 @@ export default function HotspotCard({
   todayStr,
   onRequestPan,
 }) {
+  const { theme } = useTheme();
+  const s = STYLES[theme];
+
   const cardRef = useRef(null);
   const mobileHeaderRef = useRef(null);
   const mobileBodyInnerRef = useRef(null);
@@ -252,10 +359,10 @@ export default function HotspotCard({
           <polyline
             points={`${layout.dotX},${layout.dotY} ${layout.elbowX},${layout.attachY} ${layout.attachX},${layout.attachY}`}
             fill="none"
-            stroke="var(--cream)"
+            stroke={s.leaderStroke}
             strokeWidth="1"
           />
-          <circle cx={layout.dotX} cy={layout.dotY} r="4" fill="var(--cream)" />
+          <circle cx={layout.dotX} cy={layout.dotY} r="4" fill={s.leaderDotFill} />
         </svg>
 
         <div
@@ -264,37 +371,22 @@ export default function HotspotCard({
           data-place-card="true"
           aria-label={hotspot.place_name}
           style={{
-            padding: '20px',
-            boxShadow: 'var(--shadow) var(--shadow) 0 var(--cream)',
-            fontFamily: 'var(--font-body)',
+            ...s.desktopCardStyle,
             left: `${layout.cardLeft}px`,
             top: `${layout.cardTop}px`,
             width: `${PLACE_CARD_WIDTH}px`,
           }}
-          className="nc-box fixed z-30 pointer-events-auto"
+          className={s.desktopCardClass}
         >
-          <h3
-            className="nc-font-display text-[20px] text-[var(--cream)] m-0"
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontWeight: 400,
-              lineHeight: 1.3,
-            }}
-          >
+          <h3 className={s.desktopTitleClass} style={s.desktopTitleStyle}>
             {hotspot.place_name}
           </h3>
 
-          <p
-            className="text-[14px] text-[var(--muted)] m-0"
-            style={{ fontFamily: 'var(--font-body)', marginTop: '3px', lineHeight: 1.35 }}
-          >
+          <p className={s.desktopStatusClass} style={s.desktopStatusStyle}>
             {cardCopy.statusLine}
           </p>
 
-          <div
-            className="text-[14px] text-[var(--cream)]"
-            style={{ fontFamily: 'var(--font-body)', marginTop: '14px', lineHeight: 1.4 }}
-          >
+          <div className={s.desktopBodyClass} style={s.desktopBodyStyle}>
             <p className="m-0">{cardCopy.bestTimeLine}</p>
             <p className="m-0" style={{ marginTop: '2px' }}>
               {cardCopy.calmerOptionLine}
@@ -306,7 +398,8 @@ export default function HotspotCard({
               href={cardCopy.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center no-underline cursor-pointer"
+              className={s.desktopDirectionsClass}
+              style={s.desktopDirectionsStyle}
             >
               Directions
             </a>
@@ -361,10 +454,10 @@ export default function HotspotCard({
           y1={mobileLayout.dotY}
           x2={mobileLayout.attachX}
           y2={mobileLayout.attachY}
-          stroke="var(--cream)"
+          stroke={s.leaderStroke}
           strokeWidth="1"
         />
-        <circle cx={mobileLayout.dotX} cy={mobileLayout.dotY} r="4" fill="var(--cream)" />
+        <circle cx={mobileLayout.dotX} cy={mobileLayout.dotY} r="4" fill={s.leaderDotFill} />
       </svg>
 
       <div
@@ -375,14 +468,13 @@ export default function HotspotCard({
         data-card-expanded={isMobileExpanded ? 'true' : 'false'}
         aria-label={hotspot.place_name}
         style={{
+          ...s.mobileCardStyle,
           padding: isShortHeight ? '10px 14px' : '12px 14px',
-          boxShadow: 'var(--shadow) var(--shadow) 0 var(--cream)',
-          fontFamily: 'var(--font-body)',
           left: `${mobileLayout.cardLeft}px`,
           top: `${mobileLayout.cardTop}px`,
           width: `${mobileLayout.cardWidth}px`,
         }}
-        className="nc-box fixed z-30 pointer-events-auto"
+        className={s.mobileCardClass}
       >
         <button
           ref={mobileHeaderRef}
@@ -395,20 +487,10 @@ export default function HotspotCard({
           className="w-full min-h-[44px] flex items-center justify-between gap-[8px] bg-transparent border-none p-0 text-left cursor-pointer"
         >
           <div className="flex-1 min-w-0">
-            <h3
-              className="nc-font-display text-[20px] text-[var(--cream)] m-0"
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontWeight: 400,
-                lineHeight: 1.3,
-              }}
-            >
+            <h3 className={s.mobileTitleClass} style={s.mobileTitleStyle}>
               {hotspot.place_name}
             </h3>
-            <p
-              className="text-[14px] text-[var(--muted)] m-0"
-              style={{ fontFamily: 'var(--font-body)', marginTop: '2px', lineHeight: 1.3 }}
-            >
+            <p className={s.mobileStatusClass} style={s.mobileStatusStyle}>
               {cardCopy.statusLine}
             </p>
           </div>
@@ -420,7 +502,7 @@ export default function HotspotCard({
             <ChevronDown
               size={18}
               strokeWidth={2}
-              color="var(--muted)"
+              color={s.mobileChevronColor}
               style={{
                 transform: isMobileExpanded ? 'rotate(180deg)' : 'rotate(0deg)',
                 transition: reducedMotion
@@ -444,15 +526,10 @@ export default function HotspotCard({
             <div
               ref={mobileBodyInnerRef}
               style={{
-                fontFamily: 'var(--font-body)',
+                ...s.mobileBodyExtraStyle,
                 paddingTop: isShortHeight ? '8px' : '12px',
-                paddingBottom: '5px',
-                paddingLeft: '5px',
-                paddingRight: '5px',
-                marginLeft: '-5px',
-                marginRight: '-5px',
               }}
-              className="text-[14px] text-[var(--cream)]"
+              className={s.mobileBodyClass}
             >
               <p className="m-0" style={{ lineHeight: 1.38 }}>
                 {cardCopy.bestTimeLine}
@@ -466,7 +543,8 @@ export default function HotspotCard({
                   href={cardCopy.directionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center no-underline cursor-pointer"
+                  className={s.mobileDirectionsClass}
+                  style={s.mobileDirectionsStyle}
                 >
                   Directions
                 </a>
