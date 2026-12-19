@@ -5,8 +5,10 @@ import CategoryChips from './components/CategoryChips';
 import PlacesPanel from './components/PlacesPanel';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
+import AboutModal from './components/AboutModal';
 import HotspotCard from './components/HotspotCard';
 import ThemeToggle from './components/ThemeToggle';
+import { useTheme } from './theme/ThemeContext.jsx';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
 import { getCurrentHourTimeString, getDistrictSlug } from './utils/dateTimeHelpers';
 import { prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
@@ -47,7 +49,18 @@ async function loadDistrictStaticData(districtName) {
   return result;
 }
 
+const STYLES = {
+  minimal: {
+    landingBg: 'bg-[#111113]',
+  },
+  brutalist: {
+    landingBg: 'bg-[var(--page)]',
+  },
+};
+
 export default function App() {
+  const { theme } = useTheme();
+  const s = STYLES[theme];
   const todayStr = useMemo(() => getTodayDateString(), []);
   const initialTimeStr = useMemo(() => getCurrentHourTimeString(), []);
 
@@ -74,6 +87,7 @@ export default function App() {
   const [pendingMobileSpot, setPendingMobileSpot] = useState(null);
   const pendingMobileFlyNonceRef = useRef(null);
   const [panRequest, setPanRequest] = useState(null);
+  const [aboutOpen, setAboutOpen] = useState(false);
 
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
@@ -326,11 +340,21 @@ export default function App() {
     setActiveHotspot(null);
   }, []);
 
+  const handleOpenAbout = () => {
+    setAboutOpen(true);
+  };
+
+  const handleCloseAbout = () => {
+    setAboutOpen(false);
+  };
+
   // Global Escape key dismissal
   useEffect(() => {
     const onKeyDown = (e) => {
       if (e.key !== 'Escape') return;
-      if (activeHotspot || pendingMobileSpot) {
+      if (aboutOpen) {
+        setAboutOpen(false);
+      } else if (activeHotspot || pendingMobileSpot) {
         pendingMobileFlyNonceRef.current = null;
         setPendingMobileSpot(null);
         setActiveHotspot(null);
@@ -339,7 +363,7 @@ export default function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [activeHotspot, pendingMobileSpot]);
+  }, [aboutOpen, activeHotspot, pendingMobileSpot]);
 
   const isMobileSheetHidden = Boolean(activeScoredHotspot) || Boolean(pendingMobileSpot);
   const mobileSheetState = isMobileSheetHidden ? 'hidden' : sheetPref;
@@ -392,7 +416,7 @@ export default function App() {
   return (
     <main
       className={`relative w-screen h-[100dvh] overflow-hidden ${
-        viewMode === 'district' ? 'bg-[#0E0E10]' : 'bg-[var(--page)]'
+        viewMode === 'district' ? 'bg-[#0E0E10]' : s.landingBg
       }`}
     >
       {/* Screen 2: District Heat Map (never mounted on landing page) */}
@@ -435,8 +459,9 @@ export default function App() {
         onSelectChip={handleSelectChip}
       />
 
-      {/* Screen 1 Footer */}
-      <LandingFooter visible={viewMode === 'landing'} />
+      {/* Screen 1 Footer & About Modal */}
+      <LandingFooter visible={viewMode === 'landing'} onOpenAbout={handleOpenAbout} />
+      <AboutModal isOpen={aboutOpen} onClose={handleCloseAbout} />
       {viewMode === 'landing' && <ThemeToggle placement="home" />}
 
       {/* Screen 2 District Overlays */}
