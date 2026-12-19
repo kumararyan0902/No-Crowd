@@ -422,6 +422,7 @@ export default function App() {
       {/* Screen 2: District Heat Map (never mounted on landing page) */}
       {viewMode === 'district' && (
         <CrowdMap
+          key={theme}
           viewMode={viewMode}
           district={district}
           hasRichPlaces={hasRichPlaces}

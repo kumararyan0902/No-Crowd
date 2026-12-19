@@ -17,6 +17,7 @@ import {
   generateDistrictViridisHeatmap,
   getViridisStyleForScore,
 } from '../utils/viridisHeatmap';
+import { useTheme } from '../theme/ThemeContext.jsx';
 
 if (typeof window !== 'undefined' && maplibreWorkerUrl) {
   maplibregl.setWorkerUrl(maplibreWorkerUrl);
@@ -37,7 +38,89 @@ const POINT_HEATMAP_LAYER_IDS = [
   'point-hotspot-heatmap',
   'point-places-hit-area',
 ];
-const DEFAULT_BORDER_LINE_WIDTH = ['interpolate', ['linear'], ['zoom'], 8, 1.5, 12, 2, 15, 2.5];
+const MAP_STYLES = {
+  minimal: {
+    defaultBorderLineWidth: ['interpolate', ['linear'], ['zoom'], 8, 1.1, 12, 1.5, 15, 1.8],
+    maskFillOpacity: 0.50,
+    borderLineColor: 'rgba(255, 255, 255, 0.24)',
+    pointHeatmapBorderColor: 'rgba(255, 255, 255, 0.10)',
+    pointHeatmapBorderWidth: 1,
+    pointBaseTintOpacity: 0.08,
+    pointSoftGlowOpacity: 0.35,
+    pointSoftGlowHeatmapColor: [
+      'interpolate',
+      ['linear'],
+      ['heatmap-density'],
+      0,
+      'rgba(0, 0, 0, 0)',
+      0.1,
+      '#86EFAC',
+      0.4,
+      '#14B8A6',
+      0.7,
+      '#4F46E5',
+      1,
+      '#5B21B6',
+    ],
+    borderBeforeWater: false,
+    labelTextColor: '#FFFFFF',
+    labelTextHaloColor: 'rgba(0, 0, 0, 0.85)',
+    labelTextHaloWidth: 1.5,
+    labelTextHaloBlur: 0.5,
+    labelTextFont: null,
+    labelTextTransform: null,
+    labelTextLetterSpacing: null,
+    labelTextAnchor: null,
+    labelTextOffset: null,
+    labelTextVariableAnchor: null,
+    labelTextRadialOffset: null,
+    showDistrictShadow: false,
+  },
+  brutalist: {
+    defaultBorderLineWidth: ['interpolate', ['linear'], ['zoom'], 8, 1.5, 12, 2, 15, 2.5],
+    maskFillOpacity: 0.30,
+    borderLineColor: '#F0E6D2',
+    pointHeatmapBorderColor: '#F0E6D2',
+    pointHeatmapBorderWidth: ['interpolate', ['linear'], ['zoom'], 8, 1.5, 12, 2, 15, 2.5],
+    pointBaseTintOpacity: 0.14,
+    pointSoftGlowOpacity: 0.5,
+    pointSoftGlowHeatmapColor: [
+      'interpolate',
+      ['linear'],
+      ['heatmap-density'],
+      0,
+      'rgba(134,239,172,0)',
+      0.12,
+      'rgba(134,239,172,0)',
+      0.1201,
+      '#86EFAC',
+      0.4,
+      '#86EFAC',
+      0.4001,
+      '#A5B4FC',
+      0.7,
+      '#A5B4FC',
+      0.7001,
+      '#E879F9',
+      1,
+      '#E879F9',
+    ],
+    borderBeforeWater: true,
+    labelTextColor: '#F0E6D2',
+    labelTextHaloColor: '#121214',
+    labelTextHaloWidth: 3,
+    labelTextHaloBlur: 0,
+    labelTextFont: ['Noto Sans Bold'],
+    labelTextTransform: 'uppercase',
+    labelTextLetterSpacing: 0.1,
+    labelTextAnchor: undefined,
+    labelTextOffset: undefined,
+    labelTextVariableAnchor: ['bottom-right', 'bottom', 'right'],
+    labelTextRadialOffset: 1,
+    showDistrictShadow: true,
+  },
+};
+
 const ENGLISH_PLACE_TEXT_FIELD = [
   'coalesce',
   ['get', 'name:en'],
@@ -114,6 +197,9 @@ export default function CrowdMap({
   onFlyToArrived,
   onScreenPointChange,
 }) {
+  const { theme } = useTheme();
+  const ms = MAP_STYLES[theme];
+
   const containerRef = useRef(null);
   const mapRef = useRef(null);
   const layerGroupsRef = useRef({
@@ -188,47 +274,89 @@ export default function CrowdMap({
     const usePointHeatmap = hasRichPlacesRef.current;
 
     // Deterministic bottom-to-top WebGL layer stack
-    const orderedLayerIds = usePointHeatmap
-      ? [
-          ...backgroundLayerIds,
-          ...inlandWaterLayerIds,
-          ...waterwayLayerIds,
-          ...roadLayerIds,
-          'point-base-tint',
-          'point-soft-glow-heatmap',
-          'point-hotspot-heatmap',
-          'district-mask-fill',
-          'district-viridis-heatmap-layer',
-          'district-border-line',
-          ...waterFillLayerIds,
-          ...bridgeLineLayerIds,
-          'hotspots-faint-dots',
-          'hotspots-selection-glow',
-          'hotspots-selection-ring',
-          ...placeLabelLayerIds,
-          'hotspots-hit-area',
-          'point-places-hit-area',
-        ]
-      : [
-          ...backgroundLayerIds,
-          ...inlandWaterLayerIds,
-          ...waterwayLayerIds,
-          ...roadLayerIds,
-          'point-base-tint',
-          'point-soft-glow-heatmap',
-          'point-hotspot-heatmap',
-          'district-mask-fill',
-          'district-viridis-heatmap-layer',
-          'district-border-line',
-          ...waterFillLayerIds,
-          ...bridgeLineLayerIds,
-          'hotspots-faint-dots',
-          'hotspots-selection-glow',
-          'hotspots-selection-ring',
-          ...placeLabelLayerIds,
-          'hotspots-hit-area',
-          'point-places-hit-area',
-        ];
+    const orderedLayerIds = ms.borderBeforeWater
+      ? usePointHeatmap
+        ? [
+            ...backgroundLayerIds,
+            ...inlandWaterLayerIds,
+            ...waterwayLayerIds,
+            ...roadLayerIds,
+            'point-base-tint',
+            'point-soft-glow-heatmap',
+            'point-hotspot-heatmap',
+            'district-mask-fill',
+            'district-viridis-heatmap-layer',
+            'district-border-line',
+            ...waterFillLayerIds,
+            ...bridgeLineLayerIds,
+            'hotspots-faint-dots',
+            'hotspots-selection-glow',
+            'hotspots-selection-ring',
+            ...placeLabelLayerIds,
+            'hotspots-hit-area',
+            'point-places-hit-area',
+          ]
+        : [
+            ...backgroundLayerIds,
+            ...inlandWaterLayerIds,
+            ...waterwayLayerIds,
+            ...roadLayerIds,
+            'point-base-tint',
+            'point-soft-glow-heatmap',
+            'point-hotspot-heatmap',
+            'district-mask-fill',
+            'district-viridis-heatmap-layer',
+            'district-border-line',
+            ...waterFillLayerIds,
+            ...bridgeLineLayerIds,
+            'hotspots-faint-dots',
+            'hotspots-selection-glow',
+            'hotspots-selection-ring',
+            ...placeLabelLayerIds,
+            'hotspots-hit-area',
+            'point-places-hit-area',
+          ]
+      : usePointHeatmap
+        ? [
+            ...backgroundLayerIds,
+            ...inlandWaterLayerIds,
+            ...waterwayLayerIds,
+            ...roadLayerIds,
+            'point-base-tint',
+            'point-soft-glow-heatmap',
+            'point-hotspot-heatmap',
+            'district-mask-fill',
+            'district-viridis-heatmap-layer',
+            ...waterFillLayerIds,
+            ...bridgeLineLayerIds,
+            'district-border-line',
+            'hotspots-faint-dots',
+            'hotspots-selection-glow',
+            'hotspots-selection-ring',
+            ...placeLabelLayerIds,
+            'hotspots-hit-area',
+            'point-places-hit-area',
+          ]
+        : [
+            ...backgroundLayerIds,
+            ...inlandWaterLayerIds,
+            ...waterwayLayerIds,
+            ...roadLayerIds,
+            'point-base-tint',
+            'point-soft-glow-heatmap',
+            'point-hotspot-heatmap',
+            'district-mask-fill',
+            'district-viridis-heatmap-layer',
+            ...waterFillLayerIds,
+            ...bridgeLineLayerIds,
+            'district-border-line',
+            'hotspots-faint-dots',
+            'hotspots-selection-glow',
+            'hotspots-selection-ring',
+            ...placeLabelLayerIds,
+            'hotspots-hit-area',
+            'point-places-hit-area',
+          ];
 
     for (const layerId of orderedLayerIds) {
       if (map.getLayer(layerId)) {
@@ -463,7 +591,7 @@ export default function CrowdMap({
         source: 'district-mask-source',
         paint: {
           'fill-color': '#050506',
-          'fill-opacity': 0.30,
+          'fill-opacity': ms.maskFillOpacity,
         },
       });
 
@@ -476,8 +604,8 @@ export default function CrowdMap({
         type: 'line',
         source: 'district-border-source',
         paint: {
-          'line-color': '#F0E6D2',
-          'line-width': DEFAULT_BORDER_LINE_WIDTH,
+          'line-color': ms.borderLineColor,
+          'line-width': ms.defaultBorderLineWidth,
         },
       });
 
@@ -495,7 +623,7 @@ export default function CrowdMap({
         },
         paint: {
           'fill-color': '#86EFAC',
-          'fill-opacity': 0.14,
+          'fill-opacity': ms.pointBaseTintOpacity,
         },
       });
       map.addLayer({
@@ -519,7 +647,7 @@ export default function CrowdMap({
             100,
             1.6,
           ],
-          'heatmap-opacity': 0.5,
+          'heatmap-opacity': ms.pointSoftGlowOpacity,
           'heatmap-radius': [
             'interpolate',
             ['linear'],
@@ -542,27 +670,7 @@ export default function CrowdMap({
             13,
             0.7,
           ],
-          'heatmap-color': [
-            'interpolate',
-            ['linear'],
-            ['heatmap-density'],
-            0,
-            'rgba(134,239,172,0)',
-            0.12,
-            'rgba(134,239,172,0)',
-            0.1201,
-            '#86EFAC',
-            0.4,
-            '#86EFAC',
-            0.4001,
-            '#A5B4FC',
-            0.7,
-            '#A5B4FC',
-            0.7001,
-            '#E879F9',
-            1,
-            '#E879F9',
-          ],
+          'heatmap-color': ms.pointSoftGlowHeatmapColor,
         },
       });
       map.addLayer({
@@ -1073,7 +1181,8 @@ export default function CrowdMap({
 
     const heatmap = generateDistrictViridisHeatmap(
       district.boundary_geojson,
-      scoredHotspots
+      scoredHotspots,
+      theme
     );
     if (!heatmap) {
       if (map.getLayer('district-viridis-heatmap-layer')) {
@@ -1132,8 +1241,13 @@ export default function CrowdMap({
       : null;
 
     if (map.getLayer('district-border-line')) {
-      map.setPaintProperty('district-border-line', 'line-color', '#F0E6D2');
-      map.setPaintProperty('district-border-line', 'line-width', DEFAULT_BORDER_LINE_WIDTH);
+      if (usePointHeatmap) {
+        map.setPaintProperty('district-border-line', 'line-color', ms.pointHeatmapBorderColor);
+        map.setPaintProperty('district-border-line', 'line-width', ms.pointHeatmapBorderWidth);
+      } else {
+        map.setPaintProperty('district-border-line', 'line-color', ms.borderLineColor);
+        map.setPaintProperty('district-border-line', 'line-width', ms.defaultBorderLineWidth);
+      }
     }
 
     for (const id of placeLabelLayerIds) {
@@ -1149,17 +1263,31 @@ export default function CrowdMap({
           map.setFilter(id, combinedFilter);
         }
         map.setLayoutProperty(id, 'text-field', ENGLISH_PLACE_TEXT_FIELD);
-        map.setLayoutProperty(id, 'text-font', ['Noto Sans Bold']);
-        map.setLayoutProperty(id, 'text-transform', 'uppercase');
-        map.setLayoutProperty(id, 'text-letter-spacing', 0.1);
-        map.setLayoutProperty(id, 'text-anchor', undefined);
-        map.setLayoutProperty(id, 'text-offset', undefined);
-        map.setLayoutProperty(id, 'text-variable-anchor', ['bottom-right', 'bottom', 'right']);
-        map.setLayoutProperty(id, 'text-radial-offset', 1);
-        map.setPaintProperty(id, 'text-color', '#F0E6D2');
-        map.setPaintProperty(id, 'text-halo-color', '#121214');
-        map.setPaintProperty(id, 'text-halo-width', 3);
-        map.setPaintProperty(id, 'text-halo-blur', 0);
+        if (ms.labelTextFont !== null) {
+          map.setLayoutProperty(id, 'text-font', ms.labelTextFont);
+        }
+        if (ms.labelTextTransform !== null) {
+          map.setLayoutProperty(id, 'text-transform', ms.labelTextTransform);
+        }
+        if (ms.labelTextLetterSpacing !== null) {
+          map.setLayoutProperty(id, 'text-letter-spacing', ms.labelTextLetterSpacing);
+        }
+        if (ms.labelTextAnchor !== null) {
+          map.setLayoutProperty(id, 'text-anchor', ms.labelTextAnchor);
+        }
+        if (ms.labelTextOffset !== null) {
+          map.setLayoutProperty(id, 'text-offset', ms.labelTextOffset);
+        }
+        if (ms.labelTextVariableAnchor !== null) {
+          map.setLayoutProperty(id, 'text-variable-anchor', ms.labelTextVariableAnchor);
+        }
+        if (ms.labelTextRadialOffset !== null) {
+          map.setLayoutProperty(id, 'text-radial-offset', ms.labelTextRadialOffset);
+        }
+        map.setPaintProperty(id, 'text-color', ms.labelTextColor);
+        map.setPaintProperty(id, 'text-halo-color', ms.labelTextHaloColor);
+        map.setPaintProperty(id, 'text-halo-width', ms.labelTextHaloWidth);
+        map.setPaintProperty(id, 'text-halo-blur', ms.labelTextHaloBlur);
         map.setLayoutProperty(id, 'visibility', 'visible');
       } else {
         map.setLayoutProperty(id, 'visibility', 'none');
@@ -1285,7 +1413,7 @@ export default function CrowdMap({
       .filter((spot) => Number.isFinite(Number(spot.lat)) && Number.isFinite(Number(spot.lng)))
       .map((spot) => {
         const score = Number(spot.crowd_score);
-        const viridis = getViridisStyleForScore(score);
+        const viridis = getViridisStyleForScore(score, theme);
         return {
           type: 'Feature',
           properties: {
@@ -1519,7 +1647,7 @@ export default function CrowdMap({
       <DistrictShadow
         map={mapRef.current}
         geometry={shadowGeometry}
-        active={isStyleReady && viewMode === 'district' && Boolean(shadowGeometry)}
+        active={ms.showDistrictShadow && isStyleReady && viewMode === 'district' && Boolean(shadowGeometry)}
       />
     </>
   );
