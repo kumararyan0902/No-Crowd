@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import DistrictShadow from './DistrictShadow';
 import { buildInvertedMask, getBoundingBox, haversineKm } from '../utils/geoHelpers';
 import { computeHeatmapIntensityScale } from '../utils/timeProfiles';
 import {
@@ -36,7 +37,7 @@ const POINT_HEATMAP_LAYER_IDS = [
   'point-hotspot-heatmap',
   'point-places-hit-area',
 ];
-const DEFAULT_BORDER_LINE_WIDTH = ['interpolate', ['linear'], ['zoom'], 8, 1.1, 12, 1.5, 15, 1.8];
+const DEFAULT_BORDER_LINE_WIDTH = ['interpolate', ['linear'], ['zoom'], 8, 1.5, 12, 2, 15, 2.5];
 const ENGLISH_PLACE_TEXT_FIELD = [
   'coalesce',
   ['get', 'name:en'],
@@ -198,9 +199,9 @@ export default function CrowdMap({
           'point-hotspot-heatmap',
           'district-mask-fill',
           'district-viridis-heatmap-layer',
+          'district-border-line',
           ...waterFillLayerIds,
           ...bridgeLineLayerIds,
-          'district-border-line',
           'hotspots-faint-dots',
           'hotspots-selection-glow',
           'hotspots-selection-ring',
@@ -218,9 +219,9 @@ export default function CrowdMap({
           'point-hotspot-heatmap',
           'district-mask-fill',
           'district-viridis-heatmap-layer',
+          'district-border-line',
           ...waterFillLayerIds,
           ...bridgeLineLayerIds,
-          'district-border-line',
           'hotspots-faint-dots',
           'hotspots-selection-glow',
           'hotspots-selection-ring',
@@ -304,6 +305,13 @@ export default function CrowdMap({
             placeLabelDefaultsRef.current[layer.id] = {
               filter: layer.filter ?? null,
               textField: layer.layout?.['text-field'],
+              textFont: layer.layout?.['text-font'],
+              textTransform: layer.layout?.['text-transform'],
+              textLetterSpacing: layer.layout?.['text-letter-spacing'],
+              textVariableAnchor: layer.layout?.['text-variable-anchor'],
+              textRadialOffset: layer.layout?.['text-radial-offset'],
+              textAnchor: layer.layout?.['text-anchor'],
+              textOffset: layer.layout?.['text-offset'],
               textColor: layer.paint?.['text-color'],
               textHaloColor: layer.paint?.['text-halo-color'],
               textHaloWidth: layer.paint?.['text-halo-width'],
@@ -455,7 +463,7 @@ export default function CrowdMap({
         source: 'district-mask-source',
         paint: {
           'fill-color': '#050506',
-          'fill-opacity': 0.50,
+          'fill-opacity': 0.30,
         },
       });
 
@@ -468,7 +476,7 @@ export default function CrowdMap({
         type: 'line',
         source: 'district-border-source',
         paint: {
-          'line-color': 'rgba(255, 255, 255, 0.24)',
+          'line-color': '#F0E6D2',
           'line-width': DEFAULT_BORDER_LINE_WIDTH,
         },
       });
@@ -487,7 +495,7 @@ export default function CrowdMap({
         },
         paint: {
           'fill-color': '#86EFAC',
-          'fill-opacity': 0.08,
+          'fill-opacity': 0.14,
         },
       });
       map.addLayer({
@@ -511,7 +519,7 @@ export default function CrowdMap({
             100,
             1.6,
           ],
-          'heatmap-opacity': 0.35,
+          'heatmap-opacity': 0.5,
           'heatmap-radius': [
             'interpolate',
             ['linear'],
@@ -539,15 +547,21 @@ export default function CrowdMap({
             ['linear'],
             ['heatmap-density'],
             0,
-            'rgba(0, 0, 0, 0)',
-            0.1,
+            'rgba(134,239,172,0)',
+            0.12,
+            'rgba(134,239,172,0)',
+            0.1201,
             '#86EFAC',
             0.4,
-            '#14B8A6',
+            '#86EFAC',
+            0.4001,
+            '#A5B4FC',
             0.7,
-            '#4F46E5',
+            '#A5B4FC',
+            0.7001,
+            '#E879F9',
             1,
-            '#5B21B6',
+            '#E879F9',
           ],
         },
       });
@@ -1118,13 +1132,8 @@ export default function CrowdMap({
       : null;
 
     if (map.getLayer('district-border-line')) {
-      if (usePointHeatmap) {
-        map.setPaintProperty('district-border-line', 'line-color', 'rgba(255, 255, 255, 0.10)');
-        map.setPaintProperty('district-border-line', 'line-width', 1);
-      } else {
-        map.setPaintProperty('district-border-line', 'line-color', 'rgba(255, 255, 255, 0.24)');
-        map.setPaintProperty('district-border-line', 'line-width', DEFAULT_BORDER_LINE_WIDTH);
-      }
+      map.setPaintProperty('district-border-line', 'line-color', '#F0E6D2');
+      map.setPaintProperty('district-border-line', 'line-width', DEFAULT_BORDER_LINE_WIDTH);
     }
 
     for (const id of placeLabelLayerIds) {
@@ -1140,10 +1149,17 @@ export default function CrowdMap({
           map.setFilter(id, combinedFilter);
         }
         map.setLayoutProperty(id, 'text-field', ENGLISH_PLACE_TEXT_FIELD);
-        map.setPaintProperty(id, 'text-color', '#FFFFFF');
-        map.setPaintProperty(id, 'text-halo-color', 'rgba(0, 0, 0, 0.85)');
-        map.setPaintProperty(id, 'text-halo-width', 1.5);
-        map.setPaintProperty(id, 'text-halo-blur', 0.5);
+        map.setLayoutProperty(id, 'text-font', ['Noto Sans Bold']);
+        map.setLayoutProperty(id, 'text-transform', 'uppercase');
+        map.setLayoutProperty(id, 'text-letter-spacing', 0.1);
+        map.setLayoutProperty(id, 'text-anchor', undefined);
+        map.setLayoutProperty(id, 'text-offset', undefined);
+        map.setLayoutProperty(id, 'text-variable-anchor', ['bottom-right', 'bottom', 'right']);
+        map.setLayoutProperty(id, 'text-radial-offset', 1);
+        map.setPaintProperty(id, 'text-color', '#F0E6D2');
+        map.setPaintProperty(id, 'text-halo-color', '#121214');
+        map.setPaintProperty(id, 'text-halo-width', 3);
+        map.setPaintProperty(id, 'text-halo-blur', 0);
         map.setLayoutProperty(id, 'visibility', 'visible');
       } else {
         map.setLayoutProperty(id, 'visibility', 'none');
@@ -1152,6 +1168,17 @@ export default function CrowdMap({
         }
         if (defaults.textField !== undefined) {
           map.setLayoutProperty(id, 'text-field', defaults.textField);
+        }
+        map.setLayoutProperty(id, 'text-font', defaults.textFont);
+        map.setLayoutProperty(id, 'text-transform', defaults.textTransform ?? 'none');
+        map.setLayoutProperty(id, 'text-letter-spacing', defaults.textLetterSpacing ?? 0);
+        map.setLayoutProperty(id, 'text-variable-anchor', defaults.textVariableAnchor);
+        map.setLayoutProperty(id, 'text-radial-offset', defaults.textRadialOffset);
+        if (defaults.textAnchor !== undefined) {
+          map.setLayoutProperty(id, 'text-anchor', defaults.textAnchor);
+        }
+        if (defaults.textOffset !== undefined) {
+          map.setLayoutProperty(id, 'text-offset', defaults.textOffset);
         }
         if (defaults.textColor !== undefined) {
           map.setPaintProperty(id, 'text-color', defaults.textColor);
@@ -1475,11 +1502,25 @@ export default function CrowdMap({
     });
   }, [isStyleReady, panRequest]);
 
+  const shadowGeometry = useMemo(() => {
+    if (viewMode !== 'district' || !district?.boundary_geojson) return null;
+    const maskFeature = buildInvertedMask(district.boundary_geojson);
+    if (!maskFeature) return null;
+    return toGeoJsonFeature(district.boundary_geojson);
+  }, [viewMode, district?.boundary_geojson]);
+
   return (
-    <div
-      ref={containerRef}
-      style={{ backgroundColor: '#0E0E10' }}
-      className="fixed inset-0 w-screen h-screen z-0"
-    />
+    <>
+      <div
+        ref={containerRef}
+        style={{ backgroundColor: '#0E0E10' }}
+        className="fixed inset-0 w-screen h-screen z-0"
+      />
+      <DistrictShadow
+        map={mapRef.current}
+        geometry={shadowGeometry}
+        active={isStyleReady && viewMode === 'district' && Boolean(shadowGeometry)}
+      />
+    </>
   );
 }

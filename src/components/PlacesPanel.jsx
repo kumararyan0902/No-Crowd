@@ -134,6 +134,13 @@ export default function PlacesPanel({
     return `${sections.busiestHeading}: ${sections.busiestEmptyText}`;
   }, [sections]);
 
+  const topBusiest =
+    sections.mode !== 'no_popularity' &&
+    sections.mode !== 'empty_group' &&
+    sections.busiestRows.length > 0
+      ? sections.busiestRows[0]
+      : null;
+
   const mobileHeaderText = sheetPref === 'expanded' ? 'Popular places' : collapsedSummaryText;
   const rowTabIndex = !isMobileSheet || sheetState === 'expanded' ? 0 : -1;
 
@@ -288,12 +295,26 @@ export default function PlacesPanel({
           }}
           className="w-full flex items-center justify-between gap-[10px] border-none text-left cursor-pointer shrink-0"
         >
-          <span
-            className="nc-font-button text-[14px] truncate min-w-0"
-            style={{ color: 'var(--dark-text)' }}
-          >
-            {mobileHeaderText}
-          </span>
+          {sheetPref !== 'expanded' && topBusiest ? (
+            <span
+              className="nc-font-button text-[14px] flex items-center min-w-0"
+              style={{ color: 'var(--dark-text)' }}
+            >
+              <span className="truncate min-w-0">
+                {sections.busiestHeading}: {topBusiest.place_name}
+              </span>
+              <span className="shrink-0 whitespace-nowrap">
+                {`\u00A0· ${topBusiest.level}`}
+              </span>
+            </span>
+          ) : (
+            <span
+              className="nc-font-button text-[14px] truncate min-w-0"
+              style={{ color: 'var(--dark-text)' }}
+            >
+              {mobileHeaderText}
+            </span>
+          )}
           <ChevronUp
             size={18}
             strokeWidth={2}

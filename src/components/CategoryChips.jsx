@@ -1,11 +1,27 @@
-import { useLayoutEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { CHIP_GROUPS } from '../utils/timeProfiles';
 
 export default function CategoryChips({ activeChip, onSelectChip }) {
   const chipsRef = useRef(null);
+  const [isDesktop, setIsDesktop] = useState(
+    () => typeof window === 'undefined' || window.innerWidth >= 1024
+  );
+
+  useEffect(() => {
+    const onResize = () => {
+      setIsDesktop(window.innerWidth >= 1024);
+    };
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
 
   useLayoutEffect(() => {
-    if (typeof document === 'undefined') return undefined;
+    if (!isDesktop || typeof document === 'undefined') {
+      if (typeof document !== 'undefined') {
+        document.documentElement.style.removeProperty('--chips-bottom');
+      }
+      return undefined;
+    }
 
     let rafId = 0;
     let lastBottom = '';
@@ -55,7 +71,9 @@ export default function CategoryChips({ activeChip, onSelectChip }) {
       styleObserver?.disconnect();
       document.documentElement.style.removeProperty('--chips-bottom');
     };
-  }, []);
+  }, [isDesktop]);
+
+  if (!isDesktop) return null;
 
   return (
     <div

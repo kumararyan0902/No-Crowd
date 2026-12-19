@@ -21,7 +21,7 @@ export default function CrowdLegend() {
           display: 'inline-block',
           width: '64px',
           height: '10px',
-          background: 'linear-gradient(90deg, var(--calm), var(--moderate), var(--busy))',
+          background: 'linear-gradient(90deg, var(--calm) 0 33.33%, var(--moderate) 33.33% 66.66%, var(--busy) 66.66% 100%)',
           flexShrink: 0,
         }}
       />

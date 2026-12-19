@@ -12,8 +12,16 @@ import {
   formatTopBarDate,
   formatTopBarTime,
 } from '../utils/dateTimeHelpers';
+import { CHIP_GROUPS } from '../utils/timeProfiles';
 
 const POPULAR_DISTRICTS = ['Puri', 'Khordha', 'Panjim', 'Margao'];
+
+function prefersReducedMotion() {
+  return (
+    typeof window !== 'undefined' &&
+    Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches)
+  );
+}
 
 const TOPBAR_LOCATION_STYLE = {
   fontFamily: 'var(--font-button)',
@@ -34,6 +42,25 @@ const TOPBAR_DATETIME_TEXT_STYLE = {
   textTransform: 'uppercase',
   lineHeight: 1.2,
   color: 'var(--cream)',
+};
+
+const MOBILE_DATETIME_TEXT_STYLE = {
+  fontFamily: 'var(--font-mono)',
+  fontSize: '12px',
+  fontWeight: 500,
+  textTransform: 'uppercase',
+  lineHeight: 1.2,
+  color: 'var(--cream)',
+  whiteSpace: 'nowrap',
+};
+
+const MOBILE_CATEGORY_TEXT_STYLE = {
+  fontFamily: 'var(--font-button)',
+  fontSize: '14px',
+  fontWeight: 500,
+  textTransform: 'uppercase',
+  letterSpacing: '1.5px',
+  lineHeight: 1,
 };
 
 function ErrorBanner({ message, className = '', style }) {
@@ -93,9 +120,14 @@ export default function CommandPill({
   onResetToLanding,
   isLoading,
   errorMessage,
+  activeChip = CHIP_GROUPS[0],
+  onSelectChip,
 }) {
   const [isPickerOpen, setIsPickerOpen] = useState(false);
   const [isPickerMounted, setIsPickerMounted] = useState(false);
+  const [isCategoryOpen, setIsCategoryOpen] = useState(false);
+  const [isCategoryMounted, setIsCategoryMounted] = useState(false);
+  const [isCategoryRevealed, setIsCategoryRevealed] = useState(false);
   const [viewportInfo, setViewportInfo] = useState(() =>
     typeof window === 'undefined'
       ? { width: 1280, height: 720 }
@@ -103,6 +135,9 @@ export default function CommandPill({
   );
   const dateTriggerRef = useRef(null);
   const timeTriggerRef = useRef(null);
+  const dateTimeTriggerRef = useRef(null);
+  const categoryTriggerRef = useRef(null);
+  const categoryMenuRef = useRef(null);
   const topBarRef = useRef(null);
   const backBtnRef = useRef(null);
 
@@ -121,6 +156,9 @@ export default function CommandPill({
     if (!isDistrictView) {
       setIsPickerOpen(false);
       setIsPickerMounted(false);
+      setIsCategoryOpen(false);
+      setIsCategoryMounted(false);
+      setIsCategoryRevealed(false);
       return;
     }
     if (isPickerOpen) {
@@ -128,7 +166,65 @@ export default function CommandPill({
     } else if (!isMobileBar) {
       setIsPickerMounted(false);
     }
+    if (!isMobileBar) {
+      setIsCategoryOpen(false);
+      setIsCategoryMounted(false);
+      setIsCategoryRevealed(false);
+    }
   }, [isDistrictView, isPickerOpen, isMobileBar]);
+
+  useEffect(() => {
+    if (!isDistrictView || !isMobileBar) return undefined;
+
+    if (prefersReducedMotion()) {
+      setIsCategoryMounted(isCategoryOpen);
+      setIsCategoryRevealed(isCategoryOpen);
+      return undefined;
+    }
+
+    if (isCategoryOpen) {
+      setIsCategoryMounted(true);
+      let raf2 = 0;
+      const raf1 = requestAnimationFrame(() => {
+        raf2 = requestAnimationFrame(() => setIsCategoryRevealed(true));
+      });
+      return () => {
+        cancelAnimationFrame(raf1);
+        cancelAnimationFrame(raf2);
+      };
+    }
+
+    setIsCategoryRevealed(false);
+    const timer = setTimeout(() => {
+      setIsCategoryMounted(false);
+    }, 175);
+    return () => clearTimeout(timer);
+  }, [isCategoryOpen, isDistrictView, isMobileBar]);
+
+  useEffect(() => {
+    if (!isCategoryOpen) return undefined;
+
+    const handlePointerDownOutside = (e) => {
+      if (categoryMenuRef.current?.contains(e.target)) return;
+      if (categoryTriggerRef.current?.contains(e.target)) return;
+      setIsCategoryOpen(false);
+    };
+
+    const handleEscapeCapture = (e) => {
+      if (e.key !== 'Escape') return;
+      e.preventDefault();
+      e.stopPropagation();
+      setIsCategoryOpen(false);
+      categoryTriggerRef.current?.focus();
+    };
+
+    document.addEventListener('pointerdown', handlePointerDownOutside);
+    window.addEventListener('keydown', handleEscapeCapture, { capture: true });
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDownOutside);
+      window.removeEventListener('keydown', handleEscapeCapture, { capture: true });
+    };
+  }, [isCategoryOpen]);
 
   useLayoutEffect(() => {
     if (!isDistrictView || typeof document === 'undefined') {
@@ -174,6 +270,7 @@ export default function CommandPill({
     e.preventDefault();
     if (!query.trim() || isLoading) return;
     setIsPickerOpen(false);
+    setIsCategoryOpen(false);
     onSubmitSearch(query.trim());
   };
 
@@ -300,27 +397,29 @@ export default function CommandPill({
               </button>
             </div>
 
-            {/* Row 2: Date | Time */}
+            {/* Row 2: Date & Time | Category Dropdown */}
             <div className="flex items-center gap-[10px] w-full">
               <button
-                ref={dateTriggerRef}
+                ref={dateTimeTriggerRef}
                 type="button"
                 data-clickable="true"
                 data-open={isPickerOpen ? 'true' : 'false'}
                 aria-expanded={isPickerOpen}
                 aria-haspopup="dialog"
-                aria-label="Select prediction date"
-                onClick={() => setIsPickerOpen((prev) => !prev)}
+                aria-label="Select prediction date and time"
+                onClick={() => {
+                  setIsCategoryOpen(false);
+                  setIsPickerOpen((prev) => !prev);
+                }}
                 className="nc-lift cmd-dt-trigger flex-1 min-w-0"
                 style={{
                   position: 'relative',
-                  display: 'inline-flex',
+                  display: 'flex',
                   alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '7px',
+                  gap: '6px',
                   height: '48px',
-                  minWidth: '48px',
-                  padding: '0 16px',
+                  minWidth: 0,
+                  padding: '0 10px',
                   cursor: 'pointer',
                   whiteSpace: 'nowrap',
                   fontFamily: 'var(--font-body)',
@@ -330,63 +429,143 @@ export default function CommandPill({
                   size={16}
                   strokeWidth={1.75}
                   color="var(--cream)"
+                  className="shrink-0"
                   aria-hidden="true"
                 />
                 <span
-                  className="tabular-nums truncate"
-                  style={TOPBAR_DATETIME_TEXT_STYLE}
+                  className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
+                  style={{ gap: '4px', whiteSpace: 'nowrap' }}
                 >
-                  {formatTopBarDate(selectedDate)}
-                </span>
-              </button>
-
-              <button
-                ref={timeTriggerRef}
-                type="button"
-                data-clickable="true"
-                data-open={isPickerOpen ? 'true' : 'false'}
-                aria-expanded={isPickerOpen}
-                aria-haspopup="dialog"
-                aria-label="Select prediction hour"
-                onClick={() => setIsPickerOpen((prev) => !prev)}
-                className="nc-lift cmd-dt-trigger flex-1 min-w-0"
-                style={{
-                  position: 'relative',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '7px',
-                  height: '48px',
-                  minWidth: '48px',
-                  padding: '0 16px',
-                  cursor: 'pointer',
-                  whiteSpace: 'nowrap',
-                  fontFamily: 'var(--font-body)',
-                }}
-              >
-                <Clock
-                  size={16}
-                  strokeWidth={1.75}
-                  color="var(--cream)"
-                  aria-hidden="true"
-                />
-                <span
-                  className="tabular-nums"
-                  style={TOPBAR_DATETIME_TEXT_STYLE}
-                >
-                  {formatTopBarTime(selectedTime)}
+                  <span style={MOBILE_DATETIME_TEXT_STYLE}>
+                    {formatTopBarDate(selectedDate)}
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    style={{
+                      ...MOBILE_DATETIME_TEXT_STYLE,
+                      color: 'var(--muted)',
+                    }}
+                  >
+                    ·
+                  </span>
+                  <span style={MOBILE_DATETIME_TEXT_STYLE}>
+                    {formatTopBarTime(selectedTime)}
+                  </span>
                 </span>
                 <ChevronDown
                   size={15}
                   strokeWidth={2}
                   color="var(--cream)"
+                  className="shrink-0"
                   aria-hidden="true"
                   style={{
+                    marginLeft: 'auto',
                     transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                     transition: 'transform 150ms ease',
                   }}
                 />
               </button>
+
+              <div className="relative shrink-0">
+                <button
+                  ref={categoryTriggerRef}
+                  type="button"
+                  data-clickable="true"
+                  data-open={isCategoryOpen ? 'true' : 'false'}
+                  aria-haspopup="listbox"
+                  aria-expanded={isCategoryOpen}
+                  aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
+                  aria-label={`Category: ${activeChip}`}
+                  onClick={() => {
+                    setIsPickerOpen(false);
+                    setIsCategoryOpen((prev) => !prev);
+                  }}
+                  className="nc-lift shrink-0"
+                  style={{
+                    position: 'relative',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    gap: '4px',
+                    width: '116px',
+                    height: '48px',
+                    padding: '0 10px',
+                    cursor: 'pointer',
+                    color: 'var(--cream)',
+                    ...MOBILE_CATEGORY_TEXT_STYLE,
+                  }}
+                >
+                  <span className="truncate">{activeChip}</span>
+                  <ChevronDown
+                    size={15}
+                    strokeWidth={2}
+                    color="var(--cream)"
+                    className="shrink-0"
+                    aria-hidden="true"
+                    style={{
+                      transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                      transition: 'transform 150ms ease',
+                    }}
+                  />
+                </button>
+
+                {isCategoryMounted && (
+                  <div
+                    ref={categoryMenuRef}
+                    id="mobile-category-listbox"
+                    role="listbox"
+                    aria-label="Place categories"
+                    aria-hidden={!isCategoryOpen}
+                    className="nc-lift nc-cat-menu"
+                    style={{
+                      position: 'absolute',
+                      top: '100%',
+                      right: 0,
+                      width: '148px',
+                      zIndex: 50,
+                      '--lift-shadow': '4px',
+                      pointerEvents: isCategoryOpen ? 'auto' : 'none',
+                      clipPath: isCategoryRevealed
+                        ? 'inset(0 -8px -8px 0)'
+                        : 'inset(0 0 100% 0)',
+                      transition: prefersReducedMotion()
+                        ? 'none'
+                        : 'clip-path 160ms ease-out',
+                    }}
+                  >
+                    {CHIP_GROUPS.map((group, idx) => {
+                      const isSelected = activeChip === group;
+                      return (
+                        <button
+                          key={group}
+                          type="button"
+                          role="option"
+                          aria-selected={isSelected}
+                          onClick={() => {
+                            onSelectChip?.(group);
+                            setIsCategoryOpen(false);
+                          }}
+                          className="nc-cat-menu-item w-full cursor-pointer"
+                          style={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'flex-start',
+                            height: '42px',
+                            padding: '0 12px',
+                            border: 'none',
+                            borderTop: idx > 0 ? '1px solid var(--line)' : 'none',
+                            borderRadius: 0,
+                            textAlign: 'left',
+                            ...MOBILE_CATEGORY_TEXT_STYLE,
+                          }}
+                        >
+                          {group}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
             </div>
           </div>
 
@@ -397,7 +576,7 @@ export default function CommandPill({
               selectedTime={selectedTime}
               holidays={holidays}
               districtName={districtName}
-              triggerRefs={[dateTriggerRef, timeTriggerRef]}
+              triggerRefs={[dateTimeTriggerRef]}
               onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
               onClose={() => setIsPickerOpen(false)}
               onExited={() => setIsPickerMounted(false)}
@@ -408,7 +587,7 @@ export default function CommandPill({
         {errorMessage && (
           <div
             className="fixed left-0 right-0 z-20 flex justify-center pointer-events-none"
-            style={{ top: 'calc(var(--chips-bottom, 128px) + 12px)' }}
+            style={{ top: 'calc(var(--topbar-bottom, 118px) + 12px)' }}
           >
             <ErrorBanner message={errorMessage} className="pointer-events-auto" />
           </div>

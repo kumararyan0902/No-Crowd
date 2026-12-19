@@ -430,6 +430,8 @@ export default function App() {
         onResetToLanding={handleResetToLanding}
         isLoading={isLoading}
         errorMessage={errorMessage}
+        activeChip={activeChip}
+        onSelectChip={handleSelectChip}
       />
 
       {/* Screen 1 Footer */}

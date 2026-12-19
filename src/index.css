@@ -194,6 +194,22 @@ body {
   box-shadow: 3px 3px 0 var(--line);
 }
 
+.nc-cat-menu-item {
+  background: var(--surface);
+  color: var(--cream);
+  transition: background-color 80ms ease, color 80ms ease;
+}
+
+.nc-cat-menu-item[aria-selected="true"] {
+  background: var(--cream);
+  color: var(--dark-text);
+}
+
+.nc-cat-menu-item:active {
+  background: var(--cream-hover);
+  color: var(--dark-text);
+}
+
 .nc-panel-row {
   color: var(--cream);
   transition: background-color 80ms ease, color 80ms ease;
@@ -389,6 +405,11 @@ body,
     box-shadow: 3px 3px 0 var(--cream);
   }
 
+  .nc-cat-menu-item:hover {
+    background: var(--cream-hover);
+    color: var(--dark-text);
+  }
+
   .nc-panel-row:hover {
     background-color: var(--cream);
     color: var(--dark-text);
@@ -527,6 +548,8 @@ body,
   .nc-press,
   .nc-lift[data-clickable="true"],
   .nc-cat-chip,
+  .nc-cat-menu,
+  .nc-cat-menu-item,
   .nc-panel-row,
   .nc-popular-chip,
   .dtp-popover,
