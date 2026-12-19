@@ -2,50 +2,200 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ChevronUp } from 'lucide-react';
 import { getTodayDateString } from '../utils/crowdScoring';
 import { buildPanelSections } from '../utils/timeProfiles';
+import { useTheme } from '../theme/ThemeContext.jsx';
 
-const LEVEL_PILL_STYLES = {
-  Busy: {
-    background: 'var(--busy)',
-    color: 'var(--dark-text)',
+const STYLES = {
+  minimal: {
+    levelPillStyles: {
+      Busy: {
+        background: '#E879F9',
+        color: '#0E0E10',
+      },
+      Moderate: {
+        background: '#2DD4BF',
+        color: '#0E0E10',
+      },
+      Calm: {
+        background: '#86EFAC',
+        color: '#0E0E10',
+      },
+    },
+    rowBaseClass:
+      'w-full flex items-center justify-between gap-2 px-[6px] -mx-[6px] rounded-[8px] hover:bg-white/[0.06] text-left cursor-pointer bg-transparent border-none transition-colors',
+    rowNameBaseClass: 'font-medium text-[#F4F4F5] truncate min-w-0',
+    rowNameMobileSizeClass: 'text-[14px]',
+    rowNameDesktopSizeClass: 'text-[13px]',
+    rowNameStyle: {},
+    rowPillClass: '',
+    rowPillMobileStyle: {
+      borderRadius: '9999px',
+      padding: '3px 10px',
+      fontSize: '14px',
+      fontWeight: 600,
+      lineHeight: 1.25,
+      flexShrink: 0,
+    },
+    rowPillDesktopStyle: {
+      borderRadius: '9999px',
+      padding: '2px 8px',
+      fontSize: '11px',
+      fontWeight: 600,
+      lineHeight: 1.25,
+      flexShrink: 0,
+    },
+    mutedBaseClass: 'text-[#A1A1AA] m-0 leading-snug',
+    mutedMobileSizeClass: 'text-[14px]',
+    mutedDesktopSizeClass: 'text-[13px]',
+    emptyTextDesktopSizeClass: 'text-[12.5px]',
+    mutedStyle: {},
+    headingBaseClass: 'font-semibold text-[#F4F4F5] m-0 mb-[8px]',
+    headingMobileSizeClass: 'text-[14px]',
+    headingDesktopSizeClass: 'text-[13px]',
+    headingStyle: {},
+    listMobileClass: 'flex flex-col gap-[4px]',
+    dividerStyle: {
+      height: '1px',
+      background: 'rgba(255, 255, 255, 0.10)',
+      margin: '12px 0',
+    },
+    footnoteBaseClass: 'mt-[12px] mb-0 text-[#71717A]',
+    footnoteMobileSizeClass: 'text-[14px]',
+    footnoteDesktopSizeClass: 'text-[11.5px]',
+    footnoteStyle: {},
+    mobileSheetStyle: {
+      background: '#19191D',
+      border: '1px solid rgba(255, 255, 255, 0.14)',
+      boxShadow: '0 -8px 32px rgba(0, 0, 0, 0.55)',
+      fontFamily: "'Plus Jakarta Sans', sans-serif",
+    },
+    mobileHeaderBtnStyle: {
+      height: '56px',
+      minHeight: '56px',
+      padding: '0 16px',
+    },
+    mobileHeaderBtnClass:
+      'w-full flex items-center justify-between gap-[10px] bg-transparent border-none text-left cursor-pointer shrink-0',
+    mobileChevronColor: '#A1A1AA',
+    mobileScrollBorderTop: '1px solid rgba(255, 255, 255, 0.10)',
+    desktopAsideClass: 'fixed top-[16px] right-[16px] z-20 pointer-events-auto',
+    desktopAsideStyle: {
+      width: '264px',
+      padding: '16px',
+      borderRadius: '14px',
+      background: '#19191D',
+      border: '1px solid rgba(255, 255, 255, 0.14)',
+      boxShadow: '0 12px 32px rgba(0, 0, 0, 0.55)',
+      fontFamily: "'Plus Jakarta Sans', sans-serif",
+    },
   },
-  Moderate: {
-    background: 'var(--moderate)',
-    color: 'var(--dark-text)',
-  },
-  Calm: {
-    background: 'var(--calm)',
-    color: 'var(--dark-text)',
+  brutalist: {
+    levelPillStyles: {
+      Busy: {
+        background: 'var(--busy)',
+        color: 'var(--dark-text)',
+      },
+      Moderate: {
+        background: 'var(--moderate)',
+        color: 'var(--dark-text)',
+      },
+      Calm: {
+        background: 'var(--calm)',
+        color: 'var(--dark-text)',
+      },
+    },
+    rowBaseClass:
+      'nc-panel-row w-[calc(100%+12px)] flex items-center justify-between gap-2 px-[6px] -mx-[6px] rounded-none text-left cursor-pointer bg-transparent border-none transition-colors',
+    rowNameBaseClass: 'font-medium text-[15px] min-w-0 leading-snug',
+    rowNameMobileSizeClass: '',
+    rowNameDesktopSizeClass: '',
+    rowNameStyle: { fontFamily: 'var(--font-body)' },
+    rowPillClass: 'nc-font-button',
+    rowPillMobileStyle: {
+      borderRadius: 0,
+      padding: '3px 8px',
+      fontSize: '12px',
+      letterSpacing: '0.5px',
+      lineHeight: 1.25,
+      flexShrink: 0,
+    },
+    rowPillDesktopStyle: {
+      borderRadius: 0,
+      padding: '3px 8px',
+      fontSize: '12px',
+      letterSpacing: '0.5px',
+      lineHeight: 1.25,
+      flexShrink: 0,
+    },
+    mutedBaseClass: 'text-[var(--muted)] m-0 leading-snug',
+    mutedMobileSizeClass: 'text-[14px]',
+    mutedDesktopSizeClass: 'text-[13px]',
+    emptyTextDesktopSizeClass: 'text-[12.5px]',
+    mutedStyle: { fontFamily: 'var(--font-body)' },
+    headingBaseClass: 'nc-font-display text-[18px] text-[var(--cream)] m-0 mb-[8px]',
+    headingMobileSizeClass: '',
+    headingDesktopSizeClass: '',
+    headingStyle: { fontWeight: 400, letterSpacing: '0.5px' },
+    listMobileClass: 'flex flex-col',
+    dividerStyle: {
+      height: 0,
+      borderTop: '2px solid var(--line)',
+      margin: '12px 0',
+    },
+    footnoteBaseClass: 'mt-[12px] mb-0 text-[16px] text-[var(--muted)] leading-snug',
+    footnoteMobileSizeClass: '',
+    footnoteDesktopSizeClass: '',
+    footnoteStyle: { fontFamily: 'var(--font-serif)', fontStyle: 'italic' },
+    mobileSheetStyle: {
+      background: 'var(--surface)',
+      border: '2px solid var(--cream)',
+      borderRadius: 0,
+      boxShadow: 'none',
+      fontFamily: 'var(--font-body)',
+    },
+    mobileHeaderBtnStyle: {
+      height: '56px',
+      minHeight: '56px',
+      padding: '0 16px',
+      background: 'var(--cream)',
+      color: 'var(--dark-text)',
+    },
+    mobileHeaderBtnClass:
+      'w-full flex items-center justify-between gap-[10px] border-none text-left cursor-pointer shrink-0',
+    mobileChevronColor: 'var(--dark-text)',
+    mobileScrollBorderTop: '2px solid var(--line)',
+    desktopAsideClass: 'nc-lift fixed top-[16px] right-[16px] z-20 pointer-events-auto',
+    desktopAsideStyle: {
+      width: '264px',
+      padding: '16px',
+      '--lift-shadow': '6px',
+      fontFamily: 'var(--font-body)',
+    },
   },
 };
 
 function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace }) {
-  const pillStyle = LEVEL_PILL_STYLES[spot.level] || LEVEL_PILL_STYLES.Calm;
+  const { theme } = useTheme();
+  const s = STYLES[theme];
+  const pillStyle = s.levelPillStyles[spot.level] || s.levelPillStyles.Calm;
   return (
     <button
       type="button"
       tabIndex={tabIndex}
       onClick={() => onSelectPlace?.(spot)}
-      className={`nc-panel-row w-[calc(100%+12px)] flex items-center justify-between gap-2 px-[6px] -mx-[6px] rounded-none text-left cursor-pointer bg-transparent border-none transition-colors ${
-        isMobileSheet ? 'min-h-[44px] py-[8px]' : 'py-[5px]'
-      }`}
+      className={`${s.rowBaseClass} ${isMobileSheet ? 'min-h-[44px] py-[8px]' : 'py-[5px]'}`}
     >
       <span
-        className="font-medium text-[15px] min-w-0 leading-snug"
-        style={{ fontFamily: 'var(--font-body)' }}
+        className={`${s.rowNameBaseClass} ${isMobileSheet ? s.rowNameMobileSizeClass : s.rowNameDesktopSizeClass}`}
+        style={s.rowNameStyle}
       >
         {spot.place_name}
       </span>
       <span
-        className="nc-font-button"
+        className={s.rowPillClass}
         style={{
           background: pillStyle.background,
           color: pillStyle.color,
-          borderRadius: 0,
-          padding: '3px 8px',
-          fontSize: '12px',
-          letterSpacing: '0.5px',
-          lineHeight: 1.25,
-          flexShrink: 0,
+          ...(isMobileSheet ? s.rowPillMobileStyle : s.rowPillDesktopStyle),
         }}
       >
         {spot.level}
@@ -65,6 +215,9 @@ export default function PlacesPanel({
   isSheetHidden = false,
   onToggleSheetPref,
 }) {
+  const { theme } = useTheme();
+  const s = STYLES[theme];
+
   const [isMobileSheet, setIsMobileSheet] = useState(
     () => typeof window !== 'undefined' && window.innerWidth < 1024
   );
@@ -148,19 +301,15 @@ export default function PlacesPanel({
     <>
       {sections.mode === 'no_popularity' ? (
         <p
-          className={`text-[var(--muted)] m-0 leading-snug ${
-            isMobileSheet ? 'text-[14px]' : 'text-[13px]'
-          }`}
-          style={{ fontFamily: 'var(--font-body)' }}
+          className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.mutedDesktopSizeClass}`}
+          style={s.mutedStyle}
         >
           Popularity data not added yet
         </p>
       ) : sections.mode === 'empty_group' ? (
         <p
-          className={`text-[var(--muted)] m-0 leading-snug ${
-            isMobileSheet ? 'text-[14px]' : 'text-[13px]'
-          }`}
-          style={{ fontFamily: 'var(--font-body)' }}
+          className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.mutedDesktopSizeClass}`}
+          style={s.mutedStyle}
         >
           No places in this group yet
         </p>
@@ -168,83 +317,100 @@ export default function PlacesPanel({
         <>
           <div>
             <h2
-              className="nc-font-display text-[18px] text-[var(--cream)] m-0 mb-[8px]"
-              style={{ fontWeight: 400, letterSpacing: '0.5px' }}
+              className={`${s.headingBaseClass} ${isMobileSheet ? s.headingMobileSizeClass : s.headingDesktopSizeClass}`}
+              style={s.headingStyle}
             >
               {sections.busiestHeading}
             </h2>
             {sections.busiestRows.length > 0 ? (
-              <div className={isMobileSheet ? 'flex flex-col' : 'flex flex-col gap-[4px]'}>
-                {sections.busiestRows.map((spot, idx) => (
-                  <div key={spot.id}>
-                    {isMobileSheet && idx > 0 && (
-                      <div
-                        aria-hidden="true"
-                        style={{ height: 0, borderTop: '1px solid var(--line)' }}
+              theme === 'brutalist' ? (
+                <div className={isMobileSheet ? s.listMobileClass : 'flex flex-col gap-[4px]'}>
+                  {sections.busiestRows.map((spot, idx) => (
+                    <div key={spot.id}>
+                      {isMobileSheet && idx > 0 && (
+                        <div
+                          aria-hidden="true"
+                          style={{ height: 0, borderTop: '1px solid var(--line)' }}
+                        />
+                      )}
+                      <PanelRow
+                        spot={spot}
+                        isMobileSheet={isMobileSheet}
+                        tabIndex={rowTabIndex}
+                        onSelectPlace={onSelectPlace}
                       />
-                    )}
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="flex flex-col gap-[4px]">
+                  {sections.busiestRows.map((spot) => (
                     <PanelRow
+                      key={spot.id}
                       spot={spot}
                       isMobileSheet={isMobileSheet}
                       tabIndex={rowTabIndex}
                       onSelectPlace={onSelectPlace}
                     />
-                  </div>
-                ))}
-              </div>
+                  ))}
+                </div>
+              )
             ) : (
               <p
-                className={`text-[var(--muted)] m-0 leading-snug ${
-                  isMobileSheet ? 'text-[14px]' : 'text-[12.5px]'
-                }`}
-                style={{ fontFamily: 'var(--font-body)' }}
+                className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.emptyTextDesktopSizeClass}`}
+                style={s.mutedStyle}
               >
                 {sections.busiestEmptyText}
               </p>
             )}
           </div>
 
-          <div
-            aria-hidden="true"
-            style={{
-              height: 0,
-              borderTop: '2px solid var(--line)',
-              margin: '12px 0',
-            }}
-          />
+          <div aria-hidden="true" style={s.dividerStyle} />
 
           <div>
             <h2
-              className="nc-font-display text-[18px] text-[var(--cream)] m-0 mb-[8px]"
-              style={{ fontWeight: 400, letterSpacing: '0.5px' }}
+              className={`${s.headingBaseClass} ${isMobileSheet ? s.headingMobileSizeClass : s.headingDesktopSizeClass}`}
+              style={s.headingStyle}
             >
               {sections.calmHeading}
             </h2>
             {sections.calmRows.length > 0 ? (
-              <div className={isMobileSheet ? 'flex flex-col' : 'flex flex-col gap-[4px]'}>
-                {sections.calmRows.map((spot, idx) => (
-                  <div key={spot.id}>
-                    {isMobileSheet && idx > 0 && (
-                      <div
-                        aria-hidden="true"
-                        style={{ height: 0, borderTop: '1px solid var(--line)' }}
+              theme === 'brutalist' ? (
+                <div className={isMobileSheet ? s.listMobileClass : 'flex flex-col gap-[4px]'}>
+                  {sections.calmRows.map((spot, idx) => (
+                    <div key={spot.id}>
+                      {isMobileSheet && idx > 0 && (
+                        <div
+                          aria-hidden="true"
+                          style={{ height: 0, borderTop: '1px solid var(--line)' }}
+                        />
+                      )}
+                      <PanelRow
+                        spot={spot}
+                        isMobileSheet={isMobileSheet}
+                        tabIndex={rowTabIndex}
+                        onSelectPlace={onSelectPlace}
                       />
-                    )}
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="flex flex-col gap-[4px]">
+                  {sections.calmRows.map((spot) => (
                     <PanelRow
+                      key={spot.id}
                       spot={spot}
                       isMobileSheet={isMobileSheet}
                       tabIndex={rowTabIndex}
                       onSelectPlace={onSelectPlace}
                     />
-                  </div>
-                ))}
-              </div>
+                  ))}
+                </div>
+              )
             ) : (
               <p
-                className={`text-[var(--muted)] m-0 leading-snug ${
-                  isMobileSheet ? 'text-[14px]' : 'text-[12.5px]'
-                }`}
-                style={{ fontFamily: 'var(--font-body)' }}
+                className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.emptyTextDesktopSizeClass}`}
+                style={s.mutedStyle}
               >
                 {sections.calmEmptyText}
               </p>
@@ -252,8 +418,8 @@ export default function PlacesPanel({
           </div>
 
           <p
-            className="mt-[12px] mb-0 text-[16px] text-[var(--muted)] leading-snug"
-            style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic' }}
+            className={`${s.footnoteBaseClass} ${isMobileSheet ? s.footnoteMobileSizeClass : s.footnoteDesktopSizeClass}`}
+            style={s.footnoteStyle}
           >
             Expected, not a live count
           </p>
@@ -272,13 +438,7 @@ export default function PlacesPanel({
         data-sheet-state={sheetState}
         data-sheet-pref={sheetPref}
         className="mobile-sheet-panel fixed z-20 pointer-events-auto flex flex-col overflow-hidden"
-        style={{
-          background: 'var(--surface)',
-          border: '2px solid var(--cream)',
-          borderRadius: 0,
-          boxShadow: 'none',
-          fontFamily: 'var(--font-body)',
-        }}
+        style={s.mobileSheetStyle}
       >
         <button
           type="button"
@@ -286,39 +446,39 @@ export default function PlacesPanel({
           onClick={() => onToggleSheetPref?.()}
           aria-expanded={sheetState === 'expanded'}
           aria-label={sheetPref === 'expanded' ? 'Collapse places sheet' : 'Expand places sheet'}
-          style={{
-            height: '56px',
-            minHeight: '56px',
-            padding: '0 16px',
-            background: 'var(--cream)',
-            color: 'var(--dark-text)',
-          }}
-          className="w-full flex items-center justify-between gap-[10px] border-none text-left cursor-pointer shrink-0"
+          style={s.mobileHeaderBtnStyle}
+          className={s.mobileHeaderBtnClass}
         >
-          {sheetPref !== 'expanded' && topBusiest ? (
-            <span
-              className="nc-font-button text-[14px] flex items-center min-w-0"
-              style={{ color: 'var(--dark-text)' }}
-            >
-              <span className="truncate min-w-0">
-                {sections.busiestHeading}: {topBusiest.place_name}
+          {theme === 'brutalist' ? (
+            sheetPref !== 'expanded' && topBusiest ? (
+              <span
+                className="nc-font-button text-[14px] flex items-center min-w-0"
+                style={{ color: 'var(--dark-text)' }}
+              >
+                <span className="truncate min-w-0">
+                  {sections.busiestHeading}: {topBusiest.place_name}
+                </span>
+                <span className="shrink-0 whitespace-nowrap">
+                  {`\u00A0· ${topBusiest.level}`}
+                </span>
               </span>
-              <span className="shrink-0 whitespace-nowrap">
-                {`\u00A0· ${topBusiest.level}`}
+            ) : (
+              <span
+                className="nc-font-button text-[14px] truncate min-w-0"
+                style={{ color: 'var(--dark-text)' }}
+              >
+                {mobileHeaderText}
               </span>
-            </span>
+            )
           ) : (
-            <span
-              className="nc-font-button text-[14px] truncate min-w-0"
-              style={{ color: 'var(--dark-text)' }}
-            >
+            <span className="text-[14px] font-medium text-[#F4F4F5] truncate min-w-0">
               {mobileHeaderText}
             </span>
           )}
           <ChevronUp
             size={18}
             strokeWidth={2}
-            color="var(--dark-text)"
+            color={s.mobileChevronColor}
             aria-hidden="true"
             style={{
               flexShrink: 0,
@@ -333,7 +493,7 @@ export default function PlacesPanel({
           className="mobile-sheet-scroll overflow-y-auto px-[16px] pb-[16px]"
           style={{
             overscrollBehavior: 'contain',
-            borderTop: '2px solid var(--line)',
+            borderTop: s.mobileScrollBorderTop,
             paddingTop: '12px',
           }}
         >
@@ -346,13 +506,8 @@ export default function PlacesPanel({
   return (
     <aside
       aria-label="District places summary"
-      className="nc-lift fixed top-[16px] right-[16px] z-20 pointer-events-auto"
-      style={{
-        width: '264px',
-        padding: '16px',
-        '--lift-shadow': '6px',
-        fontFamily: 'var(--font-body)',
-      }}
+      className={s.desktopAsideClass}
+      style={s.desktopAsideStyle}
     >
       {panelBody}
     </aside>
