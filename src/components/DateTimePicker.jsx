@@ -11,10 +11,263 @@ import {
   formatTime12To24,
   parseTime24To12,
 } from '../utils/dateTimeHelpers';
+import { useTheme } from '../theme/ThemeContext.jsx';
 
 const WEEKDAYS = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
 const ROW_HEIGHT = 32;
 const VISIBLE_SLOTS = [0, 1, 2, 3, 4];
+
+const STYLES = {
+  minimal: {
+    drumSlotActiveWeight: '600',
+    drumSlotInactiveWeight: '600',
+    drumSlotActiveColor: '#FFFFFF',
+    drumSlotInactiveColor: '#FFFFFF',
+    calendarWrapWidth: null,
+    calendarHeaderStyle: {
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+      marginBottom: '12px',
+    },
+    calendarMonthStyle: {
+      fontWeight: 600,
+      lineHeight: 1.2,
+      letterSpacing: '-0.01em',
+      color: '#F4F4F5',
+    },
+    calendarMonthClass: '',
+    calendarMonthMobileSize: '16px',
+    gridCols: 'repeat(7, 1fr)',
+    weekdayBaseStyle: {
+      fontWeight: 500,
+      lineHeight: 1,
+      letterSpacing: '0.01em',
+      color: '#8A8A93',
+    },
+    weekdayMobileSize: '14px',
+    weekdayDesktopSize: '11.5px',
+    dayColumnGapMobile: '2px',
+    dayBorderRadius: '9999px',
+    dayFontFamily: null,
+    dayBorder: '1px solid transparent',
+    dayDisabledColor: null,
+    dayCurrentColor: '#E4E4E7',
+    dayOutsideColor: '#52525B',
+    daySelectedStyle: {
+      background: '#F4F4F5',
+      border: '1px solid #FFFFFF',
+      color: '#0E0E10',
+      fontWeight: 700,
+      boxShadow:
+        '0 2px 10px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.10)',
+    },
+    dayTodayBorder: '1px solid rgba(255, 255, 255, 0.28)',
+    selectedDotBg: '#18181B',
+    holidaySelectedDotBg: null,
+    drumStyle: {
+      height: '96px',
+      borderRadius: '14px',
+      position: 'relative',
+      overflow: 'hidden',
+      outline: 'none',
+      touchAction: 'none',
+      cursor: 'ns-resize',
+      background:
+        'linear-gradient(180deg, rgba(10, 10, 12, 0.92) 0%, rgba(30, 30, 34, 0.85) 50%, rgba(10, 10, 12, 0.92) 100%)',
+      boxShadow:
+        'inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(255, 255, 255, 0.05), inset 0 18px 20px -8px rgba(0, 0, 0, 0.78), inset 0 -18px 20px -8px rgba(0, 0, 0, 0.78)',
+    },
+    drumSlotStyle: {
+      color: '#FFFFFF',
+      fontWeight: 600,
+    },
+    drumTopFadeBg: 'linear-gradient(180deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
+    drumBottomFadeBg: 'linear-gradient(0deg, rgba(12, 12, 14, 0.65) 0%, transparent 100%)',
+    periodBtnBaseClass: '',
+    periodBtnStyle: {
+      borderRadius: '9px',
+      transition: 'all 140ms ease',
+      fontWeight: 600,
+      letterSpacing: '0.03em',
+    },
+    periodBtnDesktopHeight: '30px',
+    periodBtnMobileFontSize: '14px',
+    periodBtnDesktopFontSize: '11.5px',
+    desktopPopoverClass: 'dtp-popover',
+    desktopPopoverStyle: {
+      position: 'absolute',
+      top: 'calc(100% + 10px)',
+      right: 0,
+      zIndex: 50,
+      width: 'min(460px, calc(100vw - 24px))',
+      maxHeight: 'calc(100dvh - 90px)',
+      overflowY: 'auto',
+      overscrollBehavior: 'contain',
+      padding: '20px',
+      borderRadius: '22px',
+      userSelect: 'none',
+      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      background:
+        'linear-gradient(180deg, rgba(24, 24, 27, 0.94) 0%, rgba(16, 16, 18, 0.97) 100%)',
+      backdropFilter: 'blur(20px)',
+      WebkitBackdropFilter: 'blur(20px)',
+      border: '1px solid rgba(255, 255, 255, 0.14)',
+      boxShadow:
+        'inset 0 1px 0 0 rgba(255, 255, 255, 0.16), inset 0 -1px 0 0 rgba(255, 255, 255, 0.04), 0 24px 56px rgba(0, 0, 0, 0.78)',
+    },
+    desktopDividerBg:
+      'linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.12) 15%, rgba(255, 255, 255, 0.12) 85%, transparent 100%)',
+    desktopClockColor: '#8A8A93',
+    desktopSelectTimeClass: '',
+    desktopSelectTimeStyle: {
+      fontSize: '12.5px',
+      fontWeight: 500,
+      lineHeight: 1,
+      color: '#A1A1AA',
+    },
+    desktopPeriodGroupClass: '',
+    desktopPeriodGroupStyle: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: '8px',
+      marginTop: '12px',
+      width: '88px',
+    },
+    desktopApplyClass: 'dtp-apply-btn',
+    desktopApplyStyle: {
+      marginTop: '16px',
+      width: '100%',
+      height: '40px',
+      borderRadius: '9999px',
+      cursor: 'pointer',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      transition: 'all 140ms ease',
+      fontSize: '14px',
+      fontWeight: 500,
+      letterSpacing: '0.01em',
+      color: '#FFFFFF',
+    },
+  },
+  brutalist: {
+    drumSlotActiveWeight: '700',
+    drumSlotInactiveWeight: '500',
+    drumSlotActiveColor: 'var(--cream)',
+    drumSlotInactiveColor: 'var(--muted)',
+    calendarWrapWidth: '100%',
+    calendarHeaderStyle: {
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+      marginBottom: '12px',
+      gap: '12px',
+    },
+    calendarMonthStyle: {
+      fontFamily: 'var(--font-display)',
+      fontSize: '15px',
+      fontWeight: 400,
+      lineHeight: 1.2,
+      color: 'var(--cream)',
+    },
+    calendarMonthClass: 'nc-font-display',
+    calendarMonthMobileSize: '15px',
+    gridCols: 'repeat(7, minmax(0, 1fr))',
+    weekdayBaseStyle: {
+      fontFamily: 'var(--font-mono)',
+      fontSize: '11px',
+      fontWeight: 500,
+      textTransform: 'uppercase',
+      lineHeight: 1,
+      color: 'var(--muted)',
+    },
+    weekdayMobileSize: '11px',
+    weekdayDesktopSize: '11px',
+    dayColumnGapMobile: '1px',
+    dayBorderRadius: 0,
+    dayFontFamily: 'var(--font-body)',
+    dayBorder: '2px solid transparent',
+    dayDisabledColor: 'var(--line)',
+    dayCurrentColor: 'var(--cream)',
+    dayOutsideColor: 'var(--muted)',
+    daySelectedStyle: {
+      background: 'var(--cream)',
+      border: '2px solid var(--cream)',
+      color: 'var(--dark-text)',
+      fontWeight: 600,
+      boxShadow: 'none',
+    },
+    dayTodayBorder: '2px solid var(--line)',
+    selectedDotBg: 'var(--dark-text)',
+    holidaySelectedDotBg: 'var(--dark-text)',
+    drumStyle: {
+      height: '96px',
+      borderRadius: 0,
+      position: 'relative',
+      overflow: 'hidden',
+      touchAction: 'none',
+      cursor: 'ns-resize',
+      background: 'var(--surface)',
+      boxShadow: 'none',
+    },
+    drumSlotStyle: {
+      fontFamily: 'var(--font-mono)',
+      color: 'var(--muted)',
+      fontWeight: 500,
+    },
+    drumTopFadeBg: 'linear-gradient(180deg, var(--surface) 0%, transparent 100%)',
+    drumBottomFadeBg: 'linear-gradient(0deg, var(--surface) 0%, transparent 100%)',
+    periodBtnBaseClass: 'nc-font-button flex-1',
+    periodBtnStyle: {
+      borderRadius: 0,
+      transition: 'background-color 80ms ease, color 80ms ease',
+      fontSize: '14px',
+    },
+    periodBtnDesktopHeight: '32px',
+    periodBtnMobileFontSize: '14px',
+    periodBtnDesktopFontSize: '14px',
+    desktopPopoverClass: 'nc-box dtp-popover',
+    desktopPopoverStyle: {
+      position: 'absolute',
+      top: 'calc(100% + 10px)',
+      right: 0,
+      zIndex: 50,
+      width: 'min(460px, calc(100vw - 24px))',
+      maxHeight: 'calc(100dvh - 90px)',
+      overflowY: 'auto',
+      overscrollBehavior: 'contain',
+      padding: '20px',
+      userSelect: 'none',
+      fontFamily: 'var(--font-body)',
+      boxShadow: '4px 4px 0 var(--cream)',
+    },
+    desktopDividerBg: 'var(--line)',
+    desktopClockColor: 'var(--cream)',
+    desktopSelectTimeClass: 'nc-font-button',
+    desktopSelectTimeStyle: {
+      fontSize: '12.5px',
+      lineHeight: 1,
+      color: 'var(--cream)',
+    },
+    desktopPeriodGroupClass: 'dtp-period-group',
+    desktopPeriodGroupStyle: {
+      marginTop: '12px',
+      width: '88px',
+    },
+    desktopApplyClass: 'nc-font-button nc-press dtp-apply-btn',
+    desktopApplyStyle: {
+      marginTop: '16px',
+      width: '100%',
+      height: '40px',
+      cursor: 'pointer',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      fontSize: '14px',
+    },
+  },
+};
 
 function indexToHour12(idx) {
   return ((idx % 12) + 12) % 12 + 1;
@@ -38,6 +291,9 @@ export default function DateTimePicker({
   onClose,
   onExited,
 }) {
+  const { theme } = useTheme();
+  const s = STYLES[theme];
+
   const todayStr = useMemo(() => getTodayDateString(), []);
 
   const initialParts = useMemo(() => {
@@ -140,11 +396,11 @@ export default function DateTimePicker({
       el.textContent = label;
       el.style.transform = `translate3d(0, ${offsetRows * ROW_HEIGHT}px, 0)`;
       el.style.fontSize = `${fontSize.toFixed(2)}px`;
-      el.style.fontWeight = i === centerIdx ? '700' : '500';
+      el.style.fontWeight = i === centerIdx ? s.drumSlotActiveWeight : s.drumSlotInactiveWeight;
       el.style.opacity = `${opacity.toFixed(3)}`;
-      el.style.color = i === centerIdx ? 'var(--cream)' : 'var(--muted)';
+      el.style.color = i === centerIdx ? s.drumSlotActiveColor : s.drumSlotInactiveColor;
     }
-  }, []);
+  }, [s]);
 
   const commitSettled = useCallback((targetIdx) => {
     const nextHour = indexToHour12(Math.round(targetIdx));
@@ -451,38 +707,68 @@ export default function DateTimePicker({
   );
 
   const dayBtnSize = isMobileSheet ? 44 : 34;
+  const navBtnSize = isMobileSheet ? 44 : 30;
 
   const calendarSection = (
     <div
       style={{
-        width: '100%',
+        width: s.calendarWrapWidth ?? (isMobileSheet ? '100%' : '264px'),
         maxWidth: isMobileSheet ? '328px' : '264px',
         margin: isMobileSheet ? '0 auto' : undefined,
       }}
     >
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          marginBottom: '12px',
-          gap: '12px',
-        }}
-      >
-        <span
-          className="nc-font-display"
-          style={{
-            fontFamily: 'var(--font-display)',
-            fontSize: '15px',
-            fontWeight: 400,
-            lineHeight: 1.2,
-            color: 'var(--cream)',
-          }}
-        >
-          {FULL_MONTHS[viewMonth]} {viewYear}
-        </span>
+      {theme === 'brutalist' ? (
+        <div style={s.calendarHeaderStyle}>
+          <span className={s.calendarMonthClass} style={s.calendarMonthStyle}>
+            {FULL_MONTHS[viewMonth]} {viewYear}
+          </span>
 
-        <div className="dtp-nav-group shrink-0">
+          <div className="dtp-nav-group shrink-0">
+            <button
+              type="button"
+              onClick={(e) => {
+                if (e.detail > 0) e.currentTarget.blur();
+                handlePrevMonth();
+              }}
+              disabled={isPrevMonthDisabled}
+              aria-label="Previous month"
+              className="dtp-nav-btn"
+              style={{
+                cursor: isPrevMonthDisabled ? 'not-allowed' : 'pointer',
+              }}
+            >
+              <ChevronLeft size={16} strokeWidth={2.5} aria-hidden="true" />
+            </button>
+
+            <span
+              aria-hidden="true"
+              style={{
+                width: '2px',
+                background: 'var(--cream)',
+                alignSelf: 'stretch',
+                flexShrink: 0,
+              }}
+            />
+
+            <button
+              type="button"
+              onClick={(e) => {
+                if (e.detail > 0) e.currentTarget.blur();
+                handleNextMonth();
+              }}
+              disabled={isNextMonthDisabled}
+              aria-label="Next month"
+              className="dtp-nav-btn"
+              style={{
+                cursor: isNextMonthDisabled ? 'not-allowed' : 'pointer',
+              }}
+            >
+              <ChevronRight size={16} strokeWidth={2.5} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      ) : (
+        <div style={s.calendarHeaderStyle}>
           <button
             type="button"
             onClick={(e) => {
@@ -493,21 +779,26 @@ export default function DateTimePicker({
             aria-label="Previous month"
             className="dtp-nav-btn"
             style={{
+              width: `${navBtnSize}px`,
+              height: `${navBtnSize}px`,
+              borderRadius: '9999px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
               cursor: isPrevMonthDisabled ? 'not-allowed' : 'pointer',
             }}
           >
-            <ChevronLeft size={16} strokeWidth={2.5} aria-hidden="true" />
+            <ChevronLeft size={isMobileSheet ? 18 : 15} strokeWidth={1.8} aria-hidden="true" />
           </button>
 
           <span
-            aria-hidden="true"
             style={{
-              width: '2px',
-              background: 'var(--cream)',
-              alignSelf: 'stretch',
-              flexShrink: 0,
+              fontSize: isMobileSheet ? s.calendarMonthMobileSize : '15px',
+              ...s.calendarMonthStyle,
             }}
-          />
+          >
+            {FULL_MONTHS[viewMonth]} {viewYear}
+          </span>
 
           <button
             type="button"
@@ -519,18 +810,24 @@ export default function DateTimePicker({
             aria-label="Next month"
             className="dtp-nav-btn"
             style={{
+              width: `${navBtnSize}px`,
+              height: `${navBtnSize}px`,
+              borderRadius: '9999px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
               cursor: isNextMonthDisabled ? 'not-allowed' : 'pointer',
             }}
           >
-            <ChevronRight size={16} strokeWidth={2.5} aria-hidden="true" />
+            <ChevronRight size={isMobileSheet ? 18 : 15} strokeWidth={1.8} aria-hidden="true" />
           </button>
         </div>
-      </div>
+      )}
 
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(7, minmax(0, 1fr))',
+          gridTemplateColumns: s.gridCols,
           textAlign: 'center',
           marginBottom: '8px',
         }}
@@ -539,12 +836,8 @@ export default function DateTimePicker({
           <span
             key={dayLabel}
             style={{
-              fontFamily: 'var(--font-mono)',
-              fontSize: '11px',
-              fontWeight: 500,
-              textTransform: 'uppercase',
-              lineHeight: 1,
-              color: 'var(--muted)',
+              ...s.weekdayBaseStyle,
+              fontSize: isMobileSheet ? s.weekdayMobileSize : s.weekdayDesktopSize,
             }}
           >
             {dayLabel}
@@ -555,9 +848,9 @@ export default function DateTimePicker({
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(7, minmax(0, 1fr))',
+          gridTemplateColumns: s.gridCols,
           rowGap: '4px',
-          columnGap: isMobileSheet ? '1px' : '2px',
+          columnGap: isMobileSheet ? s.dayColumnGapMobile : '2px',
         }}
       >
         {calendarCells.map((cell) => {
@@ -569,44 +862,41 @@ export default function DateTimePicker({
               : undefined;
 
           let dayStyle = {
-            width: isMobileSheet ? '100%' : `${dayBtnSize}px`,
-            maxWidth: `${dayBtnSize}px`,
+            width: theme === 'brutalist' && isMobileSheet ? '100%' : `${dayBtnSize}px`,
+            ...(theme === 'brutalist' ? { maxWidth: `${dayBtnSize}px` } : {}),
             height: `${dayBtnSize}px`,
-            borderRadius: 0,
+            borderRadius: s.dayBorderRadius,
             margin: '0 auto',
             position: 'relative',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            fontFamily: 'var(--font-body)',
+            ...(s.dayFontFamily ? { fontFamily: s.dayFontFamily } : {}),
             fontVariantNumeric: 'tabular-nums',
             fontSize: isMobileSheet ? '14px' : '13px',
             lineHeight: 1,
             cursor: cell.isDisabled ? 'not-allowed' : 'pointer',
             padding: 0,
             background: 'transparent',
-            border: '2px solid transparent',
-            color: cell.isDisabled
-              ? 'var(--line)'
-              : cell.isCurrentMonth
-              ? 'var(--cream)'
-              : 'var(--muted)',
+            border: s.dayBorder,
+            color:
+              s.dayDisabledColor && cell.isDisabled
+                ? s.dayDisabledColor
+                : cell.isCurrentMonth
+                ? s.dayCurrentColor
+                : s.dayOutsideColor,
             fontWeight: cell.isCurrentMonth ? 500 : 400,
           };
 
           if (isSelected) {
             dayStyle = {
               ...dayStyle,
-              background: 'var(--cream)',
-              border: '2px solid var(--cream)',
-              color: 'var(--dark-text)',
-              fontWeight: 600,
-              boxShadow: 'none',
+              ...s.daySelectedStyle,
             };
           } else if (isToday) {
             dayStyle = {
               ...dayStyle,
-              border: '2px solid var(--line)',
+              border: s.dayTodayBorder,
             };
           }
 
@@ -644,7 +934,7 @@ export default function DateTimePicker({
                   style={{
                     width: '3px',
                     height: '3px',
-                    background: 'var(--dark-text)',
+                    background: s.selectedDotBg,
                     position: 'absolute',
                     bottom: isMobileSheet ? '5px' : '3.5px',
                     left: '50%',
@@ -661,11 +951,12 @@ export default function DateTimePicker({
                   style={{
                     width: '3px',
                     height: '3px',
-                    background: isSelected
-                      ? 'var(--dark-text)'
-                      : holidayBoost >= 40
-                      ? '#E4E4E7'
-                      : '#71717A',
+                    background:
+                      s.holidaySelectedDotBg && isSelected
+                        ? s.holidaySelectedDotBg
+                        : holidayBoost >= 40
+                        ? '#E4E4E7'
+                        : '#71717A',
                     position: 'absolute',
                     bottom: isMobileSheet ? '4px' : '2.5px',
                     left: '50%',
@@ -698,14 +989,7 @@ export default function DateTimePicker({
       className="dtp-drum"
       style={{
         width: isMobileSheet ? '104px' : '88px',
-        height: '96px',
-        borderRadius: 0,
-        position: 'relative',
-        overflow: 'hidden',
-        touchAction: 'none',
-        cursor: 'ns-resize',
-        background: 'var(--surface)',
-        boxShadow: 'none',
+        ...s.drumStyle,
       }}
     >
       {VISIBLE_SLOTS.map((slotIdx) => (
@@ -724,9 +1008,7 @@ export default function DateTimePicker({
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            fontFamily: 'var(--font-mono)',
-            color: 'var(--muted)',
-            fontWeight: 500,
+            ...s.drumSlotStyle,
             lineHeight: 1,
             letterSpacing: '-0.02em',
             fontVariantNumeric: 'tabular-nums',
@@ -736,32 +1018,36 @@ export default function DateTimePicker({
         />
       ))}
 
-      <div
-        aria-hidden="true"
-        style={{
-          position: 'absolute',
-          top: 'calc(50% - 18px)',
-          left: 0,
-          right: 0,
-          height: '2px',
-          background: 'var(--cream)',
-          pointerEvents: 'none',
-          zIndex: 3,
-        }}
-      />
-      <div
-        aria-hidden="true"
-        style={{
-          position: 'absolute',
-          top: 'calc(50% + 16px)',
-          left: 0,
-          right: 0,
-          height: '2px',
-          background: 'var(--cream)',
-          pointerEvents: 'none',
-          zIndex: 3,
-        }}
-      />
+      {theme === 'brutalist' && (
+        <>
+          <div
+            aria-hidden="true"
+            style={{
+              position: 'absolute',
+              top: 'calc(50% - 18px)',
+              left: 0,
+              right: 0,
+              height: '2px',
+              background: 'var(--cream)',
+              pointerEvents: 'none',
+              zIndex: 3,
+            }}
+          />
+          <div
+            aria-hidden="true"
+            style={{
+              position: 'absolute',
+              top: 'calc(50% + 16px)',
+              left: 0,
+              right: 0,
+              height: '2px',
+              background: 'var(--cream)',
+              pointerEvents: 'none',
+              zIndex: 3,
+            }}
+          />
+        </>
+      )}
 
       <div
         aria-hidden="true"
@@ -771,7 +1057,7 @@ export default function DateTimePicker({
           left: 0,
           right: 0,
           height: '20px',
-          background: 'linear-gradient(180deg, var(--surface) 0%, transparent 100%)',
+          background: s.drumTopFadeBg,
           pointerEvents: 'none',
           zIndex: 2,
         }}
@@ -784,7 +1070,7 @@ export default function DateTimePicker({
           left: 0,
           right: 0,
           height: '20px',
-          background: 'linear-gradient(0deg, var(--surface) 0%, transparent 100%)',
+          background: s.drumBottomFadeBg,
           pointerEvents: 'none',
           zIndex: 2,
         }}
@@ -803,14 +1089,13 @@ export default function DateTimePicker({
           if (e.detail > 0) e.currentTarget.blur();
           setDraftPeriod(period);
         }}
-        className={`nc-font-button flex-1 ${isActive ? 'dtp-period-btn--active' : 'dtp-period-btn--inactive'}`}
+        className={`${s.periodBtnBaseClass ? `${s.periodBtnBaseClass} ` : ''}${isActive ? 'dtp-period-btn--active' : 'dtp-period-btn--inactive'}`}
         style={{
           width: '100%',
-          height: isMobileSheet ? '44px' : '32px',
-          borderRadius: 0,
+          height: isMobileSheet ? '44px' : s.periodBtnDesktopHeight,
           cursor: 'pointer',
-          transition: 'background-color 80ms ease, color 80ms ease',
-          fontSize: '14px',
+          ...s.periodBtnStyle,
+          fontSize: isMobileSheet ? s.periodBtnMobileFontSize : s.periodBtnDesktopFontSize,
         }}
       >
         {period}
@@ -819,7 +1104,9 @@ export default function DateTimePicker({
   });
 
   if (isMobileSheet) {
-    return (
+    if (theme === 'minimal' && !isOpen) return null;
+
+    return theme === 'brutalist' ? (
       <>
         <div
           aria-hidden="true"
@@ -921,6 +1208,116 @@ export default function DateTimePicker({
           </button>
         </div>
       </>
+    ) : (
+      <>
+        <div
+          aria-hidden="true"
+          data-picker-backdrop="true"
+          onPointerDown={(e) => {
+            e.stopPropagation();
+            onClose();
+          }}
+          onClick={(e) => e.stopPropagation()}
+          className="fixed inset-0 z-40 bg-black/45 pointer-events-auto"
+        />
+        <div
+          ref={popoverRef}
+          role="dialog"
+          aria-label="Date and time picker"
+          onClick={(e) => e.stopPropagation()}
+          onPointerDown={(e) => e.stopPropagation()}
+          onWheel={(e) => e.stopPropagation()}
+          onKeyDown={handlePopoverKeyDown}
+          className="dtp-popover pointer-events-auto"
+          style={{
+            position: 'fixed',
+            left: 0,
+            right: 0,
+            bottom: 0,
+            zIndex: 50,
+            width: '100%',
+            maxWidth: '520px',
+            margin: '0 auto',
+            maxHeight: 'calc(100dvh - 90px)',
+            overflowY: 'auto',
+            overscrollBehavior: 'contain',
+            padding:
+              '18px max(16px, env(safe-area-inset-right, 0px)) calc(18px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px))',
+            borderRadius: '22px 22px 0 0',
+            userSelect: 'none',
+            fontFamily: "'Plus Jakarta Sans', sans-serif",
+            background:
+              'linear-gradient(180deg, rgba(24, 24, 27, 0.96) 0%, rgba(16, 16, 18, 0.99) 100%)',
+            backdropFilter: 'blur(20px)',
+            WebkitBackdropFilter: 'blur(20px)',
+            borderTop: '1px solid rgba(255, 255, 255, 0.16)',
+            borderLeft: '1px solid rgba(255, 255, 255, 0.12)',
+            borderRight: '1px solid rgba(255, 255, 255, 0.12)',
+            boxShadow: '0 -12px 42px rgba(0, 0, 0, 0.78)',
+          }}
+        >
+          {calendarSection}
+
+          <div
+            aria-hidden="true"
+            style={{
+              height: '1px',
+              width: '100%',
+              margin: '14px 0',
+              background:
+                'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.12) 12%, rgba(255, 255, 255, 0.12) 88%, transparent 100%)',
+            }}
+          />
+
+          <div className="flex flex-col items-center">
+            <div className="flex items-center gap-[6px] mb-[10px]">
+              <Clock size={14} strokeWidth={1.8} color="#8A8A93" aria-hidden="true" />
+              <span
+                style={{
+                  fontSize: '14px',
+                  fontWeight: 500,
+                  lineHeight: 1,
+                  color: '#A1A1AA',
+                }}
+              >
+                Select time
+              </span>
+            </div>
+
+            <div className="flex items-center justify-center gap-[12px]">
+              {drumElement}
+              <div className="flex flex-col gap-[8px] w-[72px]">{periodButtons}</div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={(e) => {
+              if (e.detail > 0) e.currentTarget.blur();
+              commitAndClose();
+            }}
+            className="dtp-apply-btn"
+            style={{
+              marginTop: '16px',
+              width: '100%',
+              height: '46px',
+              minHeight: '44px',
+              borderRadius: '9999px',
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              transition: 'all 140ms ease',
+              fontSize: '15px',
+              fontWeight: 600,
+              letterSpacing: '0.01em',
+              color: '#FFFFFF',
+            }}
+          >
+            Apply
+          </button>
+        </div>
+      </>
     );
   }
 
@@ -933,21 +1330,8 @@ export default function DateTimePicker({
       onPointerDown={(e) => e.stopPropagation()}
       onWheel={(e) => e.stopPropagation()}
       onKeyDown={handlePopoverKeyDown}
-      className="nc-box dtp-popover"
-      style={{
-        position: 'absolute',
-        top: 'calc(100% + 10px)',
-        right: 0,
-        zIndex: 50,
-        width: 'min(460px, calc(100vw - 24px))',
-        maxHeight: 'calc(100dvh - 90px)',
-        overflowY: 'auto',
-        overscrollBehavior: 'contain',
-        padding: '20px',
-        userSelect: 'none',
-        fontFamily: 'var(--font-body)',
-        boxShadow: '4px 4px 0 var(--cream)',
-      }}
+      className={s.desktopPopoverClass}
+      style={s.desktopPopoverStyle}
     >
       {/* Two-Column Body: 264px Calendar | 1px Divider | Time Column */}
       <div
@@ -965,7 +1349,7 @@ export default function DateTimePicker({
           aria-hidden="true"
           style={{
             width: '1px',
-            background: 'var(--line)',
+            background: s.desktopDividerBg,
           }}
         />
 
@@ -986,28 +1370,15 @@ export default function DateTimePicker({
               marginBottom: '12px',
             }}
           >
-            <Clock size={13} strokeWidth={1.8} color="var(--cream)" aria-hidden="true" />
-            <span
-              className="nc-font-button"
-              style={{
-                fontSize: '12.5px',
-                lineHeight: 1,
-                color: 'var(--cream)',
-              }}
-            >
+            <Clock size={13} strokeWidth={1.8} color={s.desktopClockColor} aria-hidden="true" />
+            <span className={s.desktopSelectTimeClass} style={s.desktopSelectTimeStyle}>
               Select time
             </span>
           </div>
 
           {drumElement}
 
-          <div
-            className="dtp-period-group"
-            style={{
-              marginTop: '12px',
-              width: '88px',
-            }}
-          >
+          <div className={s.desktopPeriodGroupClass} style={s.desktopPeriodGroupStyle}>
             {periodButtons}
           </div>
         </div>
@@ -1020,17 +1391,8 @@ export default function DateTimePicker({
           if (e.detail > 0) e.currentTarget.blur();
           commitAndClose();
         }}
-        className="nc-font-button nc-press dtp-apply-btn"
-        style={{
-          marginTop: '16px',
-          width: '100%',
-          height: '40px',
-          cursor: 'pointer',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          fontSize: '14px',
-        }}
+        className={s.desktopApplyClass}
+        style={s.desktopApplyStyle}
       >
         Apply
       </button>
