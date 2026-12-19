@@ -472,7 +472,8 @@ html[data-theme="minimal"],
   transition: border-color 100ms ease, box-shadow 100ms ease, background-color 100ms ease, color 100ms ease;
 }
 
-[data-theme="brutalist"] .nc-cat-chip[aria-selected="true"] {
+[data-theme="brutalist"] .nc-cat-chip[aria-selected="true"],
+[data-theme="brutalist"] .nc-cat-chip[aria-pressed="true"] {
   background: var(--cream);
   color: var(--dark-text);
   border-color: var(--cream);
@@ -629,7 +630,8 @@ html[data-theme="brutalist"],
     box-shadow: 6px 6px 0 var(--lift-shadow-color, var(--cream));
   }
 
-  [data-theme="brutalist"] .nc-cat-chip[aria-selected="false"]:hover {
+  [data-theme="brutalist"] .nc-cat-chip[aria-selected="false"]:hover,
+  [data-theme="brutalist"] .nc-cat-chip[aria-pressed="false"]:hover {
     border-color: var(--cream);
     box-shadow: 3px 3px 0 var(--cream);
   }

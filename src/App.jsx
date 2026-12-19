@@ -6,6 +6,7 @@ import PlacesPanel from './components/PlacesPanel';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import HotspotCard from './components/HotspotCard';
+import ThemeToggle from './components/ThemeToggle';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
 import { getCurrentHourTimeString, getDistrictSlug } from './utils/dateTimeHelpers';
 import { prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
@@ -436,6 +437,7 @@ export default function App() {
 
       {/* Screen 1 Footer */}
       <LandingFooter visible={viewMode === 'landing'} />
+      {viewMode === 'landing' && <ThemeToggle placement="home" />}
 
       {/* Screen 2 District Overlays */}
       {viewMode === 'district' && (
@@ -457,6 +459,8 @@ export default function App() {
           />
 
           <CrowdLegend />
+
+          <ThemeToggle placement="district" />
 
           {isLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
