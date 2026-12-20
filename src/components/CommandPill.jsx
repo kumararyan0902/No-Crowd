@@ -378,6 +378,7 @@ export default function CommandPill({
   const categoryMenuRef = useRef(null);
   const topBarRef = useRef(null);
   const backBtnRef = useRef(null);
+  const locationInputRef = useRef(null);
 
   useEffect(() => {
     const onResize = () => {
@@ -503,6 +504,12 @@ export default function CommandPill({
       observer?.disconnect();
     };
   }, [isDistrictView, isMobileBar, isShortLandscape]);
+
+  useEffect(() => {
+    const el = locationInputRef.current;
+    if (!el || document.activeElement === el) return;
+    el.scrollLeft = 0;
+  }, [query, isDistrictView, isMobileBar, theme, isLoading]);
 
   const handleFormSubmit = (e) => {
     e.preventDefault();
@@ -684,9 +691,13 @@ export default function CommandPill({
 
               <form onSubmit={handleFormSubmit} className="flex-1 min-w-0">
                 <input
+                  ref={locationInputRef}
                   type="text"
                   value={query}
                   onChange={(e) => onQueryChange(e.target.value)}
+                  onBlur={(e) => {
+                    e.currentTarget.scrollLeft = 0;
+                  }}
                   placeholder="Search district..."
                   aria-label="Active district search"
                   disabled={isLoading}
@@ -933,9 +944,13 @@ export default function CommandPill({
             />
 
             <input
+              ref={locationInputRef}
               type="text"
               value={query}
               onChange={(e) => onQueryChange(e.target.value)}
+              onBlur={(e) => {
+                e.currentTarget.scrollLeft = 0;
+              }}
               placeholder="Search district..."
               aria-label="Active district search"
               disabled={isLoading}
