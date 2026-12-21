@@ -1,0 +1,394 @@
+/* ===== SHARED LAYOUT LAYER (Theme-independent; Brutalist is source of truth) ===== */
+
+/* Global 90% desktop scale for BOTH themes at >= 768px; 100% below 768px */
+:root {
+  font-size: 100%;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Shared geometry defaults (≥1280px desktop scale values in rem; root=90% => 1rem=14.4px) */
+  --edge: 1.25rem;
+  --row-h: 3rem;
+  --pill-gap: 0.875rem;
+  --chip-h: 2.5rem;
+  --chip-gap: 0.75rem;
+  --chip-row-gap: 1rem;
+  --card-w: 16.5rem;
+  --card-top-gap: 1.5rem;
+  --card-pad: 1rem;
+  --card-row-gap: 0.25rem;
+  --legend-h: 1.8125rem;
+  --legend-w: 10.875rem;
+  --legend-left: 1rem;
+  --legend-bottom: 1rem;
+  --toggle-w: 4.25rem;
+  --toggle-h: 2.25rem;
+  --thumb: 1.75rem;
+  --toggle-inset: 0.25rem;
+  --toggle-icon: 0.625rem;
+  --place-card-w: 16.5rem;
+  --place-card-pad: 1.25rem;
+
+  /* Shared typography size tokens (role-based) */
+  --bar-text: 1rem;
+  --bar-meta-text: 0.8125rem;
+  --chip-text: 0.875rem;
+  --card-heading: 1.125rem;
+  --card-row: 0.9375rem;
+  --tag-text: 0.75rem;
+  --legend-text: 0.75rem;
+  --place-title: 1.5rem;
+  --place-meta: 0.75rem;
+  --box-text: 0.875rem;
+  --button-text: 0.875rem;
+
+  /* Supporting shared layout tokens */
+  --bar-loc-w: 12.25rem;
+  --bar-date-w: 9.25rem;
+  --bar-time-w: 8.75rem;
+  --bar-total-w: calc(2 * var(--row-h) + var(--bar-loc-w) + var(--bar-date-w) + var(--bar-time-w) + 4 * var(--pill-gap));
+  --mobile-bar-gap: 0.625rem;
+  --mobile-bar-top: 0.75rem;
+  --card-footnote: 1rem;
+  --card-muted: 0.8125rem;
+  --card-empty: 0.78125rem;
+  --card-divider-gap: 0.75rem;
+  --sheet-header-h: 3.5rem;
+  --sheet-pad-x: 1rem;
+  --place-card-pad-mobile: 0.75rem 0.875rem;
+  --place-card-pad-short: 0.625rem 0.875rem;
+  --home-edge: 1.25rem;
+  --home-row-h: 3.5rem;
+  --home-chip-h: 2.5rem;
+  --home-chip-text: 0.875rem;
+  --home-btn-text: 0.9375rem;
+  --mobile-dock-clearance: 4.875rem;
+
+  /* Aliases for existing references */
+  --cmd-edge: var(--edge);
+  --cmd-row-h: var(--row-h);
+  --cmd-mobile-row1-h: var(--row-h);
+  --ts-w: var(--toggle-w);
+  --ts-h: var(--toggle-h);
+}
+
+@media (min-width: 768px) {
+  :root {
+    font-size: 90%;
+  }
+}
+
+/* Breakpoint 1: ≥1280px (14.4px root) */
+@media (min-width: 1280px) {
+  :root {
+    --edge: 1.25rem;              /* 18px */
+    --row-h: 3rem;                /* 43.2px */
+    --pill-gap: 0.875rem;         /* 12.6px */
+    --chip-h: 2.5rem;             /* 36px */
+    --chip-gap: 0.75rem;          /* 10.8px */
+    --chip-row-gap: 1rem;         /* 14.4px */
+    --card-w: 16.5rem;            /* 237.6px */
+    --card-top-gap: 1.5rem;       /* 21.6px */
+    --card-pad: 1rem;             /* 14.4px */
+    --card-row-gap: 0.25rem;      /* 3.6px */
+    --legend-h: 1.8125rem;        /* 26.1px */
+    --legend-w: 10.875rem;        /* 156.6px */
+    --legend-left: 1rem;          /* 14.4px */
+    --legend-bottom: 1rem;        /* 14.4px */
+    --toggle-w: 4.25rem;          /* 61.2px */
+    --toggle-h: 2.25rem;          /* 32.4px */
+    --thumb: 1.75rem;             /* 25.2px */
+    --toggle-inset: 0.25rem;      /* 3.6px */
+    --toggle-icon: 0.625rem;      /* 9px */
+    --place-card-w: 16.5rem;      /* 237.6px */
+    --place-card-pad: 1.25rem;    /* 18px */
+    --bar-text: 1rem;             /* 14.4px */
+    --bar-meta-text: 0.8125rem;   /* 11.7px */
+    --chip-text: 0.875rem;        /* 12.6px */
+    --card-heading: 1.125rem;     /* 16.2px */
+    --card-row: 0.9375rem;        /* 13.5px */
+    --tag-text: 0.75rem;          /* 10.8px */
+    --legend-text: 0.75rem;       /* 10.8px */
+    --place-title: 1.5rem;        /* 21.6px */
+    --place-meta: 0.75rem;        /* 10.8px */
+    --box-text: 0.875rem;         /* 12.6px */
+    --button-text: 0.875rem;      /* 12.6px */
+  }
+}
+
+/* Breakpoint 2: 1024px–1279px (14.4px root) */
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  :root {
+    --edge: 1.25rem;              /* 18px */
+    --row-h: 3rem;                /* 43.2px */
+    --pill-gap: 0.875rem;         /* 12.6px */
+    --chip-h: 2.5rem;             /* 36px */
+    --chip-gap: 0.75rem;          /* 10.8px */
+    --chip-row-gap: 1rem;         /* 14.4px */
+    --card-w: 16.5rem;            /* 237.6px */
+    --card-top-gap: 1.5rem;       /* 21.6px */
+    --card-pad: 1rem;             /* 14.4px */
+    --card-row-gap: 0.25rem;      /* 3.6px */
+    --legend-h: 1.8125rem;        /* 26.1px */
+    --legend-w: 10.875rem;        /* 156.6px */
+    --legend-left: 1rem;          /* 14.4px */
+    --legend-bottom: 1rem;        /* 14.4px */
+    --toggle-w: 4.25rem;          /* 61.2px */
+    --toggle-h: 2.25rem;          /* 32.4px */
+    --thumb: 1.75rem;             /* 25.2px */
+    --toggle-inset: 0.25rem;      /* 3.6px */
+    --toggle-icon: 0.625rem;      /* 9px */
+    --place-card-w: 16.5rem;      /* 237.6px */
+    --place-card-pad: 1.25rem;    /* 18px */
+    --bar-text: 1rem;             /* 14.4px */
+    --bar-meta-text: 0.8125rem;   /* 11.7px */
+    --chip-text: 0.875rem;        /* 12.6px */
+    --card-heading: 1.125rem;     /* 16.2px */
+    --card-row: 0.9375rem;        /* 13.5px */
+    --tag-text: 0.75rem;          /* 10.8px */
+    --legend-text: 0.75rem;       /* 10.8px */
+    --place-title: 1.5rem;        /* 21.6px */
+    --place-meta: 0.75rem;        /* 10.8px */
+    --box-text: 0.875rem;         /* 12.6px */
+    --button-text: 0.875rem;      /* 12.6px */
+  }
+}
+
+/* Breakpoint 3: 768px–1023px (14.4px root) */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  :root {
+    --edge: 0.75rem;              /* 10.8px */
+    --row-h: 3rem;                /* 43.2px */
+    --pill-gap: 0.625rem;         /* 9px */
+    --chip-h: 2.5rem;             /* 36px */
+    --chip-gap: 0.5rem;           /* 7.2px */
+    --chip-row-gap: 0.625rem;     /* 9px */
+    --card-w: 16.5rem;            /* 237.6px */
+    --card-top-gap: 1.5rem;       /* 21.6px */
+    --card-pad: 1rem;             /* 14.4px */
+    --card-row-gap: 0;            /* 0px */
+    --legend-h: 1.8125rem;        /* 26.1px */
+    --legend-w: 10.875rem;        /* 156.6px */
+    --legend-left: 0.75rem;       /* 10.8px */
+    --legend-bottom: 0.75rem;     /* 10.8px */
+    --toggle-w: 4.25rem;          /* 61.2px */
+    --toggle-h: 2.25rem;          /* 32.4px */
+    --thumb: 1.75rem;             /* 25.2px */
+    --toggle-inset: 0.25rem;      /* 3.6px */
+    --toggle-icon: 0.625rem;      /* 9px */
+    --place-card-w: 16.25rem;     /* 234px (mobile layout caps at 260px) */
+    --place-card-pad: 0.75rem 0.875rem;
+    --bar-text: 1rem;             /* 14.4px */
+    --bar-meta-text: 0.75rem;     /* 10.8px */
+    --chip-text: 0.875rem;        /* 12.6px */
+    --card-heading: 1.125rem;     /* 16.2px */
+    --card-row: 0.9375rem;        /* 13.5px */
+    --tag-text: 0.75rem;          /* 10.8px */
+    --legend-text: 0.75rem;       /* 10.8px */
+    --place-title: 1.125rem;      /* 16.2px */
+    --place-meta: 0.75rem;        /* 10.8px */
+    --box-text: 0.875rem;         /* 12.6px */
+    --button-text: 0.875rem;      /* 12.6px */
+    --card-muted: 0.875rem;       /* 12.6px */
+    --home-edge: 1.25rem;         /* 18px */
+  }
+}
+
+/* Breakpoint 4: 481px–767px (16px root) */
+@media (min-width: 481px) and (max-width: 767.98px) {
+  :root {
+    --edge: 0.75rem;              /* 12px */
+    --row-h: 3rem;                /* 48px */
+    --pill-gap: 0.625rem;         /* 10px */
+    --chip-h: 2.5rem;             /* 40px */
+    --chip-gap: 0.5rem;           /* 8px */
+    --chip-row-gap: 0.625rem;     /* 10px */
+    --card-w: 16.5rem;            /* 264px */
+    --card-top-gap: 1.5rem;       /* 24px */
+    --card-pad: 1rem;             /* 16px */
+    --card-row-gap: 0;            /* 0px */
+    --legend-h: 1.9375rem;        /* 31px */
+    --legend-w: 10.875rem;        /* 174px */
+    --legend-left: 0.75rem;       /* 12px */
+    --legend-bottom: 0.75rem;     /* 12px */
+    --toggle-w: 3.5rem;           /* 56px */
+    --toggle-h: 1.875rem;         /* 30px */
+    --thumb: 1.375rem;            /* 22px */
+    --toggle-inset: 0.25rem;      /* 4px */
+    --toggle-icon: 0.5rem;        /* 8px */
+    --place-card-w: 16.25rem;     /* 260px */
+    --place-card-pad: 0.75rem 0.875rem;
+    --bar-text: 1rem;             /* 16px */
+    --bar-meta-text: 0.75rem;     /* 12px */
+    --chip-text: 0.875rem;        /* 14px */
+    --card-heading: 1.125rem;     /* 18px */
+    --card-row: 0.9375rem;        /* 15px */
+    --tag-text: 0.75rem;          /* 12px */
+    --legend-text: 0.75rem;       /* 12px */
+    --place-title: 1.125rem;      /* 18px */
+    --place-meta: 0.75rem;        /* 12px */
+    --box-text: 0.875rem;         /* 14px */
+    --button-text: 0.875rem;      /* 14px */
+    --card-muted: 0.875rem;       /* 14px */
+    --home-edge: 1.25rem;         /* 20px */
+  }
+}
+
+/* Breakpoint 5: ≤480px (16px root) */
+@media (max-width: 480px) {
+  :root {
+    --edge: 0.75rem;              /* 12px */
+    --row-h: 3rem;                /* 48px */
+    --pill-gap: 0.625rem;         /* 10px */
+    --chip-h: 2.5rem;             /* 40px */
+    --chip-gap: 0.5rem;           /* 8px */
+    --chip-row-gap: 0.625rem;     /* 10px */
+    --card-w: 16.5rem;            /* 264px */
+    --card-top-gap: 1.5rem;       /* 24px */
+    --card-pad: 1rem;             /* 16px */
+    --card-row-gap: 0;            /* 0px */
+    --legend-h: 1.9375rem;        /* 31px */
+    --legend-w: 10.875rem;        /* 174px */
+    --legend-left: 0.75rem;       /* 12px */
+    --legend-bottom: 0.75rem;     /* 12px */
+    --toggle-w: 3.5rem;           /* 56px */
+    --toggle-h: 1.875rem;         /* 30px */
+    --thumb: 1.375rem;            /* 22px */
+    --toggle-inset: 0.25rem;      /* 4px */
+    --toggle-icon: 0.5rem;        /* 8px */
+    --place-card-w: 16.25rem;     /* 260px */
+    --place-card-pad: 0.75rem 0.875rem;
+    --bar-text: 1rem;             /* 16px */
+    --bar-meta-text: 0.75rem;     /* 12px */
+    --chip-text: 0.875rem;        /* 14px */
+    --card-heading: 1.125rem;     /* 18px */
+    --card-row: 0.9375rem;        /* 15px */
+    --tag-text: 0.75rem;          /* 12px */
+    --legend-text: 0.75rem;       /* 12px */
+    --place-title: 1.125rem;      /* 18px */
+    --place-meta: 0.75rem;        /* 12px */
+    --box-text: 0.875rem;         /* 14px */
+    --button-text: 0.875rem;      /* 14px */
+    --card-muted: 0.875rem;       /* 14px */
+    --home-edge: 1.25rem;         /* 20px */
+  }
+}
+
+/* Shared border-box sizing on all chrome & surfaces so border width (1px vs 2px) never alters outer box */
+.nc-layout-topbar,
+.nc-layout-topbar *,
+.nc-layout-chips,
+.nc-layout-chips button,
+.nc-layout-panel,
+.nc-layout-legend,
+.nc-layout-place-card,
+.nc-layout-place-card * {
+  box-sizing: border-box;
+}
+
+/* Shared district bottom controls & legend geometry */
+.mobile-bottom-controls {
+  left: var(--legend-left);
+  bottom: var(--legend-bottom);
+}
+
+.mobile-legend-pill {
+  box-sizing: border-box;
+  width: var(--legend-w);
+  height: var(--legend-h);
+  font-size: var(--legend-text);
+  line-height: 1.2;
+}
+
+/* Shared mobile & tablet (< 1024px) sheet, bottom controls & attribution layout */
+@media (max-width: 1023.98px) {
+  .maplibregl-ctrl-bottom-right {
+    bottom: var(--mobile-dock-clearance, calc(var(--legend-bottom) + env(safe-area-inset-bottom, 0px))) !important;
+    right: max(var(--edge), env(safe-area-inset-right, 0px)) !important;
+    transition: bottom 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    z-index: 15 !important;
+  }
+
+  .maplibregl-ctrl-attrib.maplibregl-compact {
+    margin: 0 !important;
+    min-height: 2.75rem !important;
+    min-width: 2.75rem !important;
+    max-width: calc(100vw - 1.5rem - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)) !important;
+    padding: 0 !important;
+    border-radius: 1.375rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .maplibregl-ctrl-attrib.maplibregl-compact-show {
+    padding: 0.375rem 2.75rem 0.375rem 0.875rem !important;
+    font-size: 0.875rem !important;
+  }
+
+  .maplibregl-ctrl-attrib-button {
+    width: 2.75rem !important;
+    height: 2.75rem !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: 1.25rem 1.25rem !important;
+  }
+
+  .mobile-bottom-controls {
+    left: max(var(--legend-left), env(safe-area-inset-left, 0px)) !important;
+    right: max(var(--legend-left), env(safe-area-inset-right, 0px)) !important;
+    bottom: var(--mobile-dock-clearance, calc(var(--legend-bottom) + env(safe-area-inset-bottom, 0px))) !important;
+    transition: bottom 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .mobile-sheet-panel {
+    box-sizing: border-box;
+    left: max(var(--edge), env(safe-area-inset-left, 0px)) !important;
+    right: max(var(--edge), env(safe-area-inset-right, 0px)) !important;
+    bottom: 0 !important;
+    padding-bottom: env(safe-area-inset-bottom, 0px) !important;
+    border-bottom: none !important;
+    max-height: 55dvh !important;
+    transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: transform;
+  }
+
+  .mobile-sheet-panel[data-sheet-state="expanded"] {
+    transform: translateY(0);
+  }
+
+  .mobile-sheet-panel[data-sheet-state="collapsed"] {
+    transform: translateY(calc(100% - var(--sheet-header-h) - env(safe-area-inset-bottom, 0px)));
+  }
+
+  .mobile-sheet-panel[data-sheet-state="hidden"] {
+    transform: translateY(calc(100% + 1.75rem));
+    pointer-events: none !important;
+  }
+
+  .mobile-sheet-scroll {
+    max-height: calc(55dvh - var(--sheet-header-h) - 1px - env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+@media (max-width: 1023.98px) and (max-height: 499px) {
+  .mobile-legend-pill {
+    display: none !important;
+  }
+
+  .mobile-sheet-panel {
+    max-height: 40dvh !important;
+  }
+
+  .mobile-sheet-scroll {
+    max-height: calc(40dvh - var(--sheet-header-h) - 1px - env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-sheet-panel,
+  .mobile-legend-pill,
+  .mobile-bottom-controls,
+  .maplibregl-ctrl-bottom-right {
+    transition: none !important;
+  }
+}

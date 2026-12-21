@@ -72,7 +72,12 @@ function buildProjectedShadowState(map, geometry) {
   }
 
   const shortSide = Math.min(maxX - minX, maxY - minY);
-  const maxOffset = typeof window !== 'undefined' && window.innerWidth >= 1024 ? 6 : 3;
+  const maxOffset =
+    typeof window !== 'undefined' && window.innerWidth >= 1024
+      ? 5.4
+      : typeof window !== 'undefined' && window.innerWidth >= 768
+      ? 2.7
+      : 3;
   const d = Math.min(maxOffset, Math.max(1, shortSide * 0.03));
   return {
     pathD: ringPaths.join(' '),

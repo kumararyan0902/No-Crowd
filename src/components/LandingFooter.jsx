@@ -2,27 +2,28 @@ import { useTheme } from '../theme/ThemeContext.jsx';
 
 const STYLES = {
   minimal: {
-    footerClass: 'z-20 pointer-events-auto',
+    footerClass: 'z-20 pointer-events-none',
     footerStyle: {
       position: 'fixed',
-      bottom: '36px',
+      bottom: '3.5rem',
       left: '50%',
       transform: 'translateX(-50%)',
       textAlign: 'center',
     },
     headingStyle: {
-      fontFamily: "'Montserrat', sans-serif",
+      fontFamily: 'var(--min-font-wordmark)',
       fontWeight: 700,
-      fontSize: '20px',
-      letterSpacing: '0.24em',
-      paddingLeft: '0.24em',
-      color: '#F4F4F5',
+      fontSize: 'clamp(1.75rem, 2.4vw, 2.25rem)',
+      textTransform: 'uppercase',
+      letterSpacing: '0.3em',
+      paddingLeft: '0.3em',
+      color: 'var(--min-text)',
       lineHeight: 1,
     },
     navClass:
-      'mt-[12px] flex items-center justify-center gap-[10px] text-[12.5px] font-normal text-[#6E6E77] whitespace-nowrap',
+      'mt-[0.75rem] flex items-center justify-center gap-[0.625rem] text-[0.78125rem] font-normal text-[#6E6E77] whitespace-nowrap',
     portfolioLinkClass: 'text-[#6E6E77] hover:text-[#D4D4D8]',
-    separatorClass: 'text-[10px] text-[#3F3F46]',
+    separatorClass: 'text-[0.625rem] text-[#3F3F46]',
     linkedInLinkClass: 'text-[#A1A1AA] hover:text-[#F4F4F5] flex items-center',
     whatsAppLinkClass: 'text-[#8E8E93] hover:text-[#F4F4F5] flex items-center',
     aboutBtnClass:
@@ -32,7 +33,7 @@ const STYLES = {
     footerClass: 'z-20 pointer-events-none',
     footerStyle: {
       position: 'fixed',
-      bottom: '40px',
+      bottom: '2.5rem',
       left: '50%',
       transform: 'translateX(-50%)',
       textAlign: 'center',
@@ -40,9 +41,9 @@ const STYLES = {
     headingStyle: {
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
-      fontSize: '22px',
-      letterSpacing: '6px',
-      paddingLeft: '6px',
+      fontSize: '1.375rem',
+      letterSpacing: '0.375rem',
+      paddingLeft: '0.375rem',
       color: 'var(--cream)',
       lineHeight: 1,
     },
@@ -70,69 +71,6 @@ export default function LandingFooter({ visible, onOpenAbout }) {
       <h1 style={s.headingStyle} className="whitespace-nowrap m-0">
         NO CROWD.
       </h1>
-
-      {theme === 'minimal' && (
-        <nav aria-label="Footer links" className={s.navClass}>
-          <a href="#" onClick={preventNav} className={s.portfolioLinkClass}>
-            Portfolio
-          </a>
-
-          <span aria-hidden="true" className={s.separatorClass}>
-            •
-          </span>
-
-          <a
-            href="#"
-            onClick={preventNav}
-            aria-label="LinkedIn"
-            title="LinkedIn"
-            className={s.linkedInLinkClass}
-          >
-            <svg
-              width="13"
-              height="13"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true"
-            >
-              <circle cx="4.98" cy="5" r="2.1" />
-              <rect x="3.1" y="9" width="3.75" height="12" rx="0.4" />
-              <path d="M10.1 9h3.65v1.64h.05c.51-.96 1.75-1.98 3.61-1.98 3.86 0 4.58 2.54 4.58 5.84V21h-3.8v-5.6c0-1.34-.03-3.05-1.86-3.05-1.86 0-2.15 1.45-2.15 2.95V21H10.1V9z" />
-            </svg>
-          </a>
-
-          <a
-            href="#"
-            onClick={preventNav}
-            aria-label="WhatsApp"
-            title="WhatsApp"
-            className={s.whatsAppLinkClass}
-          >
-            <svg
-              width="13.5"
-              height="13.5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
-              <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
-            </svg>
-          </a>
-
-          <span aria-hidden="true" className={s.separatorClass}>
-            •
-          </span>
-
-          <button type="button" onClick={onOpenAbout} className={s.aboutBtnClass}>
-            About Us
-          </button>
-        </nav>
-      )}
     </footer>
   );
 }

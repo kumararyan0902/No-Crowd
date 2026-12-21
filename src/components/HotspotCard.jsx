@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { Check, ChevronDown, CornerUpRight, Sparkles } from 'lucide-react';
 import {
   computeBestTime,
   findCalmerOption,
@@ -19,103 +19,268 @@ import { useTheme } from '../theme/ThemeContext.jsx';
 const STYLES = {
   minimal: {
     leaderStroke: 'rgba(255, 255, 255, 0.38)',
-    leaderDotFill: '#A1A1AA',
-    desktopCardClass: 'fixed z-30 pointer-events-auto',
+    leaderDotFill: '#A3A7B0',
+    tagStyles: {
+      Busy: {
+        background: 'var(--min-tag-busy-bg)',
+        color: 'var(--min-tag-busy-text)',
+      },
+      Moderate: {
+        background: 'var(--min-tag-moderate-bg)',
+        color: 'var(--min-tag-moderate-text)',
+      },
+      Calm: {
+        background: 'var(--min-tag-calm-bg)',
+        color: 'var(--min-tag-calm-text)',
+      },
+    },
+    desktopCardClass: 'nc-layout-place-card fixed z-30 pointer-events-auto',
     desktopCardStyle: {
-      background: 'rgba(25, 25, 29, 0.96)',
-      backdropFilter: 'blur(14px)',
-      WebkitBackdropFilter: 'blur(14px)',
-      border: '1px solid rgba(255, 255, 255, 0.16)',
-      borderRadius: '14px',
-      padding: '16px',
-      boxShadow: '0 18px 44px rgba(0, 0, 0, 0.58)',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      '--i': 2,
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      borderRadius: '1rem',
+      padding: 'var(--place-card-pad)',
+      boxShadow: 'var(--min-shadow-soft)',
+      fontFamily: 'var(--min-font-ui)',
     },
-    desktopTitleClass: 'text-[17px] font-semibold text-[#F4F4F5] m-0 line-clamp-2',
-    desktopTitleStyle: { lineHeight: 1.28 },
-    desktopStatusClass: 'text-[13.5px] text-[#A1A1AA] m-0',
-    desktopStatusStyle: { marginTop: '3px', lineHeight: 1.35 },
-    desktopBodyClass: 'text-[13.5px] text-[#A1A1AA]',
-    desktopBodyStyle: { marginTop: '14px', lineHeight: 1.4 },
+    desktopTitleClass: 'font-semibold text-[var(--min-text)] m-0',
+    desktopTitleStyle: { fontSize: 'var(--place-title)', letterSpacing: '-0.01em', lineHeight: 1.2 },
+    desktopTagStyle: {
+      '--i': 3,
+      display: 'inline-flex',
+      alignItems: 'center',
+      width: 'fit-content',
+      maxWidth: '100%',
+      marginTop: '0.625rem',
+      borderRadius: '0.375rem',
+      padding: '0.25rem 0.625rem',
+      fontSize: 'var(--place-meta)',
+      fontWeight: 600,
+      lineHeight: 1.2,
+      border: '0.125rem solid transparent',
+      boxShadow: 'var(--min-shadow-none)',
+    },
+    detailStackStyle: {
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'flex-start',
+      gap: '0.5rem',
+      marginTop: '1rem',
+    },
+    detailBoxStyle: {
+      '--i': 3,
+      display: 'inline-flex',
+      alignItems: 'center',
+      gap: '0.5rem',
+      width: 'fit-content',
+      maxWidth: '100%',
+      background: 'rgba(255, 255, 255, 0.03)',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderRadius: '0.5rem',
+      padding: 'calc(0.5rem + var(--min-border-comp, 0px)) calc(0.75rem + var(--min-border-comp, 0px))',
+      fontSize: 'var(--box-text)',
+      fontWeight: 400,
+      lineHeight: 1.35,
+      color: '#E8E9EC',
+      fontFamily: 'var(--min-font-ui)',
+      boxShadow: 'var(--min-shadow-none)',
+    },
+    detailIconColor: '#A3A7B0',
+    detailIconStroke: 1.75,
+    desktopDirectionsWrapStyle: { marginTop: '1.25rem' },
     desktopDirectionsClass:
-      'inline-flex items-center justify-center no-underline bg-[#F4F4F5] hover:bg-white text-[#0E0E10] text-[13.5px] font-semibold transition-colors cursor-pointer',
+      'inline-flex items-center justify-center gap-[0.5rem] no-underline bg-[#F4F4F5] hover:bg-white text-[#0B0C0F] font-semibold transition-colors cursor-pointer',
     desktopDirectionsStyle: {
-      borderRadius: '8px',
-      padding: '8px 14px',
-      lineHeight: 1.2,
+      '--i': 3,
+      borderRadius: '0.625rem',
+      height: '2.75rem',
+      padding: '0 1.25rem',
+      fontSize: 'var(--button-text)',
+      lineHeight: 1,
+      boxShadow: 'var(--min-shadow-none)',
     },
-    mobileCardClass: 'fixed z-30 pointer-events-auto',
+    directionsIconSize: 16,
+    iconRemSize: '1rem',
+    mobileCardClass: 'nc-layout-place-card fixed z-30 pointer-events-auto',
     mobileCardStyle: {
-      background: 'rgba(25, 25, 29, 0.96)',
-      backdropFilter: 'blur(14px)',
-      WebkitBackdropFilter: 'blur(14px)',
-      border: '1px solid rgba(255, 255, 255, 0.16)',
-      borderRadius: '14px',
-      boxShadow: '0 18px 44px rgba(0, 0, 0, 0.58)',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      '--i': 2,
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      borderRadius: '1rem',
+      boxShadow: 'var(--min-shadow-soft)',
+      fontFamily: 'var(--min-font-ui)',
     },
-    mobileTitleClass: 'text-[17px] font-semibold text-[#F4F4F5] m-0 line-clamp-2',
-    mobileTitleStyle: { lineHeight: 1.25 },
-    mobileStatusClass: 'text-[14px] text-[#A1A1AA] m-0',
-    mobileStatusStyle: { marginTop: '2px', lineHeight: 1.3 },
-    mobileChevronColor: '#A1A1AA',
-    mobileBodyClass: 'text-[14px] text-[#A1A1AA]',
-    mobileBodyExtraStyle: {},
-    mobileDirectionsClass:
-      'inline-flex items-center justify-center no-underline bg-[#F4F4F5] hover:bg-white text-[#0E0E10] text-[14px] font-semibold min-h-[44px] min-w-[44px] px-[16px] transition-colors cursor-pointer',
-    mobileDirectionsStyle: {
-      borderRadius: '8px',
+    mobilePadCompensation: 'var(--min-border-comp, 0px)',
+    mobileTitleClass: 'font-semibold text-[var(--min-text)] m-0',
+    mobileTitleStyle: { fontSize: 'var(--place-title)', letterSpacing: '-0.01em', lineHeight: 1.2 },
+    mobileTagStyle: {
+      '--i': 3,
+      display: 'inline-flex',
+      alignItems: 'center',
+      width: 'fit-content',
+      maxWidth: '100%',
+      marginTop: '0.375rem',
+      borderRadius: '0.375rem',
+      padding: '0.25rem 0.625rem',
+      fontSize: 'var(--place-meta)',
+      fontWeight: 600,
       lineHeight: 1.2,
+      border: '0.125rem solid transparent',
+      boxShadow: 'var(--min-shadow-none)',
+    },
+    mobileChevronColor: '#A3A7B0',
+    mobileBodyExtraStyle: {
+      fontFamily: 'var(--min-font-ui)',
+      paddingBottom: '0.3125rem',
+      paddingLeft: '0.3125rem',
+      paddingRight: '0.3125rem',
+      marginLeft: '-0.3125rem',
+      marginRight: '-0.3125rem',
+    },
+    mobileDirectionsClass:
+      'inline-flex items-center justify-center gap-[0.5rem] no-underline bg-[#F4F4F5] hover:bg-white text-[#0B0C0F] font-semibold min-h-[2.75rem] h-[2.75rem] min-w-[2.75rem] px-[1.25rem] transition-colors cursor-pointer',
+    mobileDirectionsStyle: {
+      '--i': 3,
+      borderRadius: '0.625rem',
+      fontSize: 'var(--button-text)',
+      lineHeight: 1,
+      boxShadow: 'var(--min-shadow-none)',
     },
   },
   brutalist: {
     leaderStroke: 'var(--cream)',
     leaderDotFill: 'var(--cream)',
-    desktopCardClass: 'nc-box fixed z-30 pointer-events-auto',
+    tagStyles: {
+      Busy: {
+        background: 'rgba(232, 121, 249, 0.12)',
+        border: '0.125rem solid var(--busy)',
+        color: 'var(--busy)',
+      },
+      Moderate: {
+        background: 'rgba(165, 180, 252, 0.12)',
+        border: '0.125rem solid var(--moderate)',
+        color: 'var(--moderate)',
+      },
+      Calm: {
+        background: 'rgba(134, 239, 172, 0.12)',
+        border: '0.125rem solid var(--calm)',
+        color: 'var(--calm)',
+      },
+    },
+    desktopCardClass: 'nc-layout-place-card nc-box fixed z-30 pointer-events-auto',
     desktopCardStyle: {
-      padding: '20px',
-      boxShadow: 'var(--shadow) var(--shadow) 0 var(--cream)',
+      '--i': 2,
+      padding: 'var(--place-card-pad)',
+      boxShadow: 'var(--shadow) var(--shadow) 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
       fontFamily: 'var(--font-body)',
     },
-    desktopTitleClass: 'nc-font-display text-[20px] text-[var(--cream)] m-0',
+    desktopTitleClass: 'font-bold text-[var(--cream)] m-0',
     desktopTitleStyle: {
-      fontFamily: 'var(--font-display)',
-      fontWeight: 400,
-      lineHeight: 1.3,
+      fontFamily: 'var(--font-body)',
+      fontSize: 'var(--place-title)',
+      fontWeight: 700,
+      letterSpacing: 0,
+      textTransform: 'none',
+      lineHeight: 1.2,
     },
-    desktopStatusClass: 'text-[14px] text-[var(--muted)] m-0',
-    desktopStatusStyle: { fontFamily: 'var(--font-body)', marginTop: '3px', lineHeight: 1.35 },
-    desktopBodyClass: 'text-[14px] text-[var(--cream)]',
-    desktopBodyStyle: { fontFamily: 'var(--font-body)', marginTop: '14px', lineHeight: 1.4 },
+    desktopTagStyle: {
+      '--i': 3,
+      display: 'inline-flex',
+      alignItems: 'center',
+      width: 'fit-content',
+      maxWidth: '100%',
+      marginTop: '0.625rem',
+      borderRadius: 0,
+      padding: '0.25rem 0.625rem',
+      fontFamily: 'var(--font-mono)',
+      fontSize: 'var(--place-meta)',
+      fontWeight: 700,
+      textTransform: 'uppercase',
+      letterSpacing: '0.06em',
+      lineHeight: 1.2,
+      boxShadow: '0 0 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
+    },
+    detailStackStyle: {
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'flex-start',
+      gap: '0.5rem',
+      marginTop: '1rem',
+    },
+    detailBoxStyle: {
+      '--i': 3,
+      display: 'inline-flex',
+      alignItems: 'center',
+      gap: '0.5rem',
+      width: 'fit-content',
+      maxWidth: '100%',
+      background: 'transparent',
+      border: '0.125rem solid var(--cream)',
+      borderRadius: 0,
+      padding: '0.5rem 0.75rem',
+      fontFamily: 'var(--font-body)',
+      fontSize: 'var(--box-text)',
+      fontWeight: 500,
+      textTransform: 'none',
+      letterSpacing: 0,
+      lineHeight: 1.35,
+      color: 'var(--cream)',
+      boxShadow: '0 0 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
+    },
+    detailIconColor: 'var(--cream)',
+    detailIconStroke: 2,
+    desktopDirectionsWrapStyle: { marginTop: '1.25rem' },
     desktopDirectionsClass:
-      'nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center no-underline cursor-pointer',
-    desktopDirectionsStyle: {},
-    mobileCardClass: 'nc-box fixed z-30 pointer-events-auto',
+      'nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center gap-[0.5rem] no-underline cursor-pointer',
+    desktopDirectionsStyle: { '--i': 3, fontWeight: 600 },
+    directionsIconSize: 16,
+    iconRemSize: '1rem',
+    mobileCardClass: 'nc-layout-place-card nc-box fixed z-30 pointer-events-auto',
     mobileCardStyle: {
-      boxShadow: 'var(--shadow) var(--shadow) 0 var(--cream)',
+      '--i': 2,
+      boxShadow: 'var(--shadow) var(--shadow) 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
       fontFamily: 'var(--font-body)',
     },
-    mobileTitleClass: 'nc-font-display text-[20px] text-[var(--cream)] m-0',
+    mobilePadCompensation: '0px',
+    mobileTitleClass: 'font-bold text-[var(--cream)] m-0',
     mobileTitleStyle: {
-      fontFamily: 'var(--font-display)',
-      fontWeight: 400,
-      lineHeight: 1.3,
+      fontFamily: 'var(--font-body)',
+      fontSize: 'var(--place-title)',
+      fontWeight: 700,
+      letterSpacing: 0,
+      textTransform: 'none',
+      lineHeight: 1.2,
     },
-    mobileStatusClass: 'text-[14px] text-[var(--muted)] m-0',
-    mobileStatusStyle: { fontFamily: 'var(--font-body)', marginTop: '2px', lineHeight: 1.3 },
+    mobileTagStyle: {
+      '--i': 3,
+      display: 'inline-flex',
+      alignItems: 'center',
+      width: 'fit-content',
+      maxWidth: '100%',
+      marginTop: '0.375rem',
+      borderRadius: 0,
+      padding: '0.25rem 0.625rem',
+      fontFamily: 'var(--font-mono)',
+      fontSize: 'var(--place-meta)',
+      fontWeight: 700,
+      textTransform: 'uppercase',
+      letterSpacing: '0.06em',
+      lineHeight: 1.2,
+      boxShadow: '0 0 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
+    },
     mobileChevronColor: 'var(--muted)',
-    mobileBodyClass: 'text-[14px] text-[var(--cream)]',
     mobileBodyExtraStyle: {
       fontFamily: 'var(--font-body)',
-      paddingBottom: '5px',
-      paddingLeft: '5px',
-      paddingRight: '5px',
-      marginLeft: '-5px',
-      marginRight: '-5px',
+      paddingBottom: '0.3125rem',
+      paddingLeft: '0.3125rem',
+      paddingRight: '0.3125rem',
+      marginLeft: '-0.3125rem',
+      marginRight: '-0.3125rem',
     },
     mobileDirectionsClass:
-      'nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center no-underline cursor-pointer',
-    mobileDirectionsStyle: {},
+      'nc-font-button nc-press nc-directions-btn inline-flex items-center justify-center gap-[0.5rem] no-underline cursor-pointer',
+    mobileDirectionsStyle: { '--i': 3, fontWeight: 600 },
   },
 };
 
@@ -190,7 +355,7 @@ function measureMobileBottomObstacles(viewport, safeInsets) {
   const attrib = document.querySelector('.maplibregl-ctrl-attrib');
   if (attrib) {
     const r = attrib.getBoundingClientRect();
-    const w = Math.max(44, Math.round(r.width || 44));
+    const w = Math.max(vw <= 767 ? 56 : 44, Math.round(r.width || 44));
     const h = Math.max(44, Math.round(r.height || 44));
     obstacles.push({
       left: vw - 12 - safeRight - w,
@@ -301,13 +466,19 @@ export default function HotspotCard({
       hotspot.dayScore ?? hotspot.crowd_score ?? hotspot.base_crowd_score ?? 40
     );
 
-    const statusLine = `${weekday}, ${hourLabel} · ${level}`;
-    const bestTimeLine = computeBestTime({
+    const statusLine = `${weekday}, ${hourLabel} · ${String(level).toUpperCase()}`;
+    const rawBestTime = computeBestTime({
       dayScore,
       category: hotspot.category || hotspot.profileType,
       selectedDate,
       todayStr,
     });
+    const bestTimeWindow = rawBestTime.includes(': ')
+      ? rawBestTime.split(': ').slice(1).join(': ')
+      : rawBestTime;
+    const bestTimeBoxText =
+      level === 'Calm' ? 'Best time: any time' : `Best time: ${bestTimeWindow}`;
+
     const calmerOptionLine = findCalmerOption(
       {
         ...hotspot,
@@ -317,6 +488,15 @@ export default function HotspotCard({
       timeScoredHotspots,
       Boolean(hasPopularityData)
     );
+    let altBoxText = null;
+    if (level === 'Calm') {
+      altBoxText = 'Already a calm choice';
+    } else if (calmerOptionLine.startsWith('Calmer option: ')) {
+      const candidate = calmerOptionLine.slice('Calmer option: '.length).trim();
+      if (candidate && candidate !== 'not available yet' && candidate !== 'none nearby') {
+        altBoxText = `Alternative: ${candidate}`;
+      }
+    }
 
     const lat = Number(hotspot.lat);
     const lng = Number(hotspot.lng);
@@ -326,9 +506,10 @@ export default function HotspotCard({
         : '#';
 
     return {
+      level,
       statusLine,
-      bestTimeLine,
-      calmerOptionLine,
+      bestTimeBoxText,
+      altBoxText,
       directionsUrl,
     };
   }, [hotspot, selectedDate, selectedTime, todayStr, timeScoredHotspots, hasPopularityData]);
@@ -337,13 +518,16 @@ export default function HotspotCard({
 
   const isDesktop = viewport.width >= 1024;
   const reducedMotion = prefersReducedMotion();
+  const activeTagStyle = s.tagStyles?.[cardCopy.level] || s.tagStyles?.Calm || {};
 
   if (isDesktop) {
+    const effectiveCardWidth =
+      viewport.width >= 768 ? PLACE_CARD_WIDTH * 0.9 : PLACE_CARD_WIDTH;
     const layout = computePlaceCardLayout({
       spotPoint: screenPoint,
       viewport,
       cardHeight,
-      cardWidth: PLACE_CARD_WIDTH,
+      cardWidth: effectiveCardWidth,
       panelRect,
     });
 
@@ -369,12 +553,13 @@ export default function HotspotCard({
           ref={cardRef}
           role="region"
           data-place-card="true"
+          data-surface=""
           aria-label={hotspot.place_name}
           style={{
             ...s.desktopCardStyle,
             left: `${layout.cardLeft}px`,
             top: `${layout.cardTop}px`,
-            width: `${PLACE_CARD_WIDTH}px`,
+            width: 'var(--place-card-w)',
           }}
           className={s.desktopCardClass}
         >
@@ -382,26 +567,54 @@ export default function HotspotCard({
             {hotspot.place_name}
           </h3>
 
-          <p className={s.desktopStatusClass} style={s.desktopStatusStyle}>
+          <span data-surface="" style={{ ...s.desktopTagStyle, ...activeTagStyle }}>
             {cardCopy.statusLine}
-          </p>
+          </span>
 
-          <div className={s.desktopBodyClass} style={s.desktopBodyStyle}>
-            <p className="m-0">{cardCopy.bestTimeLine}</p>
-            <p className="m-0" style={{ marginTop: '2px' }}>
-              {cardCopy.calmerOptionLine}
-            </p>
+          <div style={s.detailStackStyle}>
+            <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
+              <Check
+                size={16}
+                strokeWidth={s.detailIconStroke}
+                color={s.detailIconColor}
+                style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                className="shrink-0"
+                aria-hidden="true"
+              />
+              <span>{cardCopy.bestTimeBoxText}</span>
+            </div>
+            {cardCopy.altBoxText && (
+              <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
+                <Sparkles
+                  size={16}
+                  strokeWidth={s.detailIconStroke}
+                  color={s.detailIconColor}
+                  style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                  className="shrink-0"
+                  aria-hidden="true"
+                />
+                <span>{cardCopy.altBoxText}</span>
+              </div>
+            )}
           </div>
 
-          <div style={{ marginTop: '14px' }}>
+          <div style={s.desktopDirectionsWrapStyle}>
             <a
               href={cardCopy.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
+              data-surface=""
               className={s.desktopDirectionsClass}
               style={s.desktopDirectionsStyle}
             >
-              Directions
+              <CornerUpRight
+                size={s.directionsIconSize}
+                strokeWidth={2}
+                style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                className="shrink-0"
+                aria-hidden="true"
+              />
+              <span>Directions</span>
             </a>
           </div>
         </div>
@@ -465,11 +678,14 @@ export default function HotspotCard({
         role="region"
         data-place-card="true"
         data-mobile-compact-card="true"
+        data-surface=""
         data-card-expanded={isMobileExpanded ? 'true' : 'false'}
         aria-label={hotspot.place_name}
         style={{
           ...s.mobileCardStyle,
-          padding: isShortHeight ? '10px 14px' : '12px 14px',
+          padding: isShortHeight
+            ? `calc(0.625rem + ${s.mobilePadCompensation}) calc(0.875rem + ${s.mobilePadCompensation})`
+            : `calc(0.75rem + ${s.mobilePadCompensation}) calc(0.875rem + ${s.mobilePadCompensation})`,
           left: `${mobileLayout.cardLeft}px`,
           top: `${mobileLayout.cardTop}px`,
           width: `${mobileLayout.cardWidth}px`,
@@ -484,26 +700,44 @@ export default function HotspotCard({
           aria-label={
             isMobileExpanded ? 'Collapse place details' : 'Expand place details'
           }
-          className="w-full min-h-[44px] flex items-center justify-between gap-[8px] bg-transparent border-none p-0 text-left cursor-pointer"
+          className="w-full min-h-[2.75rem] flex items-center justify-between gap-[0.5rem] bg-transparent border-none p-0 text-left cursor-pointer"
         >
           <div className="flex-1 min-w-0">
-            <h3 className={s.mobileTitleClass} style={s.mobileTitleStyle}>
+            <h3
+              className={s.mobileTitleClass}
+              style={{
+                ...s.mobileTitleStyle,
+                ...(isMobileExpanded
+                  ? {
+                      whiteSpace: 'normal',
+                      overflow: 'visible',
+                      textOverflow: 'clip',
+                    }
+                  : {
+                      whiteSpace: 'nowrap',
+                      overflow: 'hidden',
+                      textOverflow: 'ellipsis',
+                    }),
+              }}
+            >
               {hotspot.place_name}
             </h3>
-            <p className={s.mobileStatusClass} style={s.mobileStatusStyle}>
+            <span data-surface="" style={{ ...s.mobileTagStyle, ...activeTagStyle }}>
               {cardCopy.statusLine}
-            </p>
+            </span>
           </div>
 
           <span
             aria-hidden="true"
-            className="min-w-[44px] min-h-[44px] flex items-center justify-center shrink-0 -mr-[8px]"
+            className="min-w-[2.75rem] min-h-[2.75rem] flex items-center justify-center shrink-0 -mr-[0.5rem]"
           >
             <ChevronDown
               size={18}
               strokeWidth={2}
               color={s.mobileChevronColor}
               style={{
+                width: '1.125rem',
+                height: '1.125rem',
                 transform: isMobileExpanded ? 'rotate(180deg)' : 'rotate(0deg)',
                 transition: reducedMotion
                   ? 'none'
@@ -527,26 +761,53 @@ export default function HotspotCard({
               ref={mobileBodyInnerRef}
               style={{
                 ...s.mobileBodyExtraStyle,
-                paddingTop: isShortHeight ? '8px' : '12px',
+                paddingTop: isShortHeight ? '0.5rem' : '0.75rem',
               }}
-              className={s.mobileBodyClass}
             >
-              <p className="m-0" style={{ lineHeight: 1.38 }}>
-                {cardCopy.bestTimeLine}
-              </p>
-              <p className="m-0" style={{ marginTop: '2px', lineHeight: 1.38 }}>
-                {cardCopy.calmerOptionLine}
-              </p>
+              <div style={{ ...s.detailStackStyle, marginTop: 0 }}>
+                <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
+                  <Check
+                    size={16}
+                    strokeWidth={s.detailIconStroke}
+                    color={s.detailIconColor}
+                    style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                    className="shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>{cardCopy.bestTimeBoxText}</span>
+                </div>
+                {cardCopy.altBoxText && (
+                  <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
+                    <Sparkles
+                      size={16}
+                      strokeWidth={s.detailIconStroke}
+                      color={s.detailIconColor}
+                      style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                      className="shrink-0"
+                      aria-hidden="true"
+                    />
+                    <span>{cardCopy.altBoxText}</span>
+                  </div>
+                )}
+              </div>
 
-              <div style={{ marginTop: isShortHeight ? '10px' : '12px' }}>
+              <div style={{ marginTop: isShortHeight ? '0.625rem' : '0.875rem' }}>
                 <a
                   href={cardCopy.directionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-surface=""
                   className={s.mobileDirectionsClass}
                   style={s.mobileDirectionsStyle}
                 >
-                  Directions
+                  <CornerUpRight
+                    size={s.directionsIconSize}
+                    strokeWidth={2}
+                    style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                    className="shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>Directions</span>
                 </a>
               </div>
             </div>

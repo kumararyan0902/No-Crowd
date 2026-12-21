@@ -12,6 +12,7 @@ export function ThemeProvider({ children }) {
 
   const setTheme = useCallback((next) => {
     if (!THEMES.includes(next)) return;
+    document.documentElement.setAttribute('data-theme', next);
     writeStoredTheme(next);
     setThemeState(next);
   }, []);

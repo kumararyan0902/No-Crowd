@@ -5,39 +5,50 @@ import { useTheme } from '../theme/ThemeContext.jsx';
 const STYLES = {
   minimal: {
     containerClass:
-      'mobile-chips-row fixed left-0 right-0 px-[12px] overflow-x-auto no-scrollbar lg:overflow-visible lg:right-auto lg:left-[20px] lg:px-0 top-[calc(111px+env(safe-area-inset-top,0px))] lg:top-[78px] z-20 flex items-center gap-[8px] flex-nowrap pointer-events-auto',
+      'nc-layout-chips fixed overflow-visible z-20 flex items-center flex-nowrap pointer-events-auto',
     containerStyle: {
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
-      paddingLeft: 'max(12px, env(safe-area-inset-left, 0px))',
-      paddingRight: 'max(12px, env(safe-area-inset-right, 0px))',
+      top: 'calc(var(--edge) + var(--row-h) + var(--chip-row-gap))',
+      left: 'var(--edge)',
+      maxWidth: 'calc(100vw - 2 * var(--edge))',
+      gap: 'var(--chip-gap)',
+      fontFamily: 'var(--min-font-ui)',
     },
     chipClass:
-      'h-[44px] min-w-[44px] px-[18px] text-[14px] lg:h-[34px] lg:min-w-0 lg:px-[15px] lg:text-[13px] shrink-0 rounded-full font-medium leading-none cursor-pointer transition-all',
+      'inline-flex items-center justify-center shrink-0 font-medium leading-none cursor-pointer',
+    chipBaseStyle: {
+      height: 'var(--chip-h)',
+      padding: '0 1.25rem',
+      fontSize: 'var(--chip-text)',
+      borderRadius: 'calc(var(--chip-h) / 2)',
+    },
     chipSelectedStyle: {
       background: '#F4F4F5',
-      color: '#0E0E10',
+      color: 'var(--min-page)',
       border: '1px solid #FFFFFF',
-      boxShadow: '0 2px 10px rgba(0, 0, 0, 0.40)',
+      boxShadow: 'var(--min-shadow-chip-active)',
     },
     chipUnselectedStyle: {
-      background: '#19191D',
-      color: '#E4E4E7',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
-      boxShadow: '0 6px 16px rgba(0, 0, 0, 0.45)',
+      background: 'var(--min-surface)',
+      color: 'var(--min-text)',
+      border: '1px solid var(--min-border)',
+      boxShadow: 'var(--min-shadow-soft)',
     },
   },
   brutalist: {
     containerClass:
-      'fixed overflow-visible z-20 flex items-center gap-[12px] flex-wrap pointer-events-auto',
+      'nc-layout-chips fixed overflow-visible z-20 flex items-center flex-wrap pointer-events-auto',
     containerStyle: {
-      top: 'calc(var(--topbar-bottom, 68px) + 16px)',
-      left: 'var(--topbar-left, 20px)',
-      maxWidth: 'calc(100vw - 24px)',
+      top: 'calc(var(--edge) + var(--row-h) + var(--chip-row-gap))',
+      left: 'var(--edge)',
+      maxWidth: 'calc(100vw - 2 * var(--edge))',
+      gap: 'var(--chip-gap)',
       paddingLeft: 0,
-      paddingRight: 'max(12px, env(safe-area-inset-right, 0px))',
+      paddingRight: 'max(0.75rem, env(safe-area-inset-right, 0px))',
       fontFamily: 'var(--font-body)',
     },
+    mobileContainerStyle: null,
     chipClass: 'nc-cat-chip inline-flex items-center justify-center shrink-0 cursor-pointer',
+    chipBaseStyle: {},
     chipSelectedStyle: {},
     chipUnselectedStyle: {},
   },
@@ -118,7 +129,7 @@ export default function CategoryChips({ activeChip, onSelectChip }) {
     };
   }, [isDesktop]);
 
-  if (theme === 'brutalist' && !isDesktop) return null;
+  if (!isDesktop) return null;
 
   return (
     <div
@@ -135,10 +146,15 @@ export default function CategoryChips({ activeChip, onSelectChip }) {
             key={group}
             type="button"
             role="tab"
+            data-surface=""
             aria-selected={isSelected}
             onClick={() => onSelectChip(group)}
             className={s.chipClass}
-            style={isSelected ? s.chipSelectedStyle : s.chipUnselectedStyle}
+            style={{
+              '--i': 1,
+              ...s.chipBaseStyle,
+              ...(isSelected ? s.chipSelectedStyle : s.chipUnselectedStyle),
+            }}
           >
             {group}
           </button>

@@ -8,84 +8,94 @@ const STYLES = {
   minimal: {
     levelPillStyles: {
       Busy: {
-        background: '#E879F9',
-        color: '#0E0E10',
+        background: 'var(--min-tag-busy-bg)',
+        color: 'var(--min-tag-busy-text)',
       },
       Moderate: {
-        background: '#2DD4BF',
-        color: '#0E0E10',
+        background: 'var(--min-tag-moderate-bg)',
+        color: 'var(--min-tag-moderate-text)',
       },
       Calm: {
-        background: '#86EFAC',
-        color: '#0E0E10',
+        background: 'var(--min-tag-calm-bg)',
+        color: 'var(--min-tag-calm-text)',
       },
     },
     rowBaseClass:
-      'w-full flex items-center justify-between gap-2 px-[6px] -mx-[6px] rounded-[8px] hover:bg-white/[0.06] text-left cursor-pointer bg-transparent border-none transition-colors',
-    rowNameBaseClass: 'font-medium text-[#F4F4F5] truncate min-w-0',
-    rowNameMobileSizeClass: 'text-[14px]',
-    rowNameDesktopSizeClass: 'text-[13px]',
-    rowNameStyle: {},
+      'w-[calc(100%+0.75rem)] flex items-center justify-between gap-[0.5rem] px-[0.375rem] -mx-[0.375rem] rounded-[0.5rem] hover:bg-white/[0.06] text-left cursor-pointer bg-transparent border-none transition-colors',
+    rowNameBaseClass: 'font-normal text-[#E8E9EC] truncate min-w-0 leading-snug',
+    rowNameMobileSizeClass: '',
+    rowNameDesktopSizeClass: '',
+    rowNameStyle: { fontSize: 'var(--min-card-row, var(--card-row))' },
     rowPillClass: '',
     rowPillMobileStyle: {
-      borderRadius: '9999px',
-      padding: '3px 10px',
-      fontSize: '14px',
+      borderRadius: '0.375rem',
+      padding: '0.1875rem 0.5rem',
+      fontSize: 'var(--tag-text)',
       fontWeight: 600,
       lineHeight: 1.25,
+      border: 'none',
+      boxShadow: 'var(--min-shadow-none)',
       flexShrink: 0,
     },
     rowPillDesktopStyle: {
-      borderRadius: '9999px',
-      padding: '2px 8px',
-      fontSize: '11px',
+      borderRadius: '0.375rem',
+      padding: '0.1875rem 0.5rem',
+      fontSize: 'var(--tag-text)',
       fontWeight: 600,
       lineHeight: 1.25,
+      border: 'none',
+      boxShadow: 'var(--min-shadow-none)',
       flexShrink: 0,
     },
-    mutedBaseClass: 'text-[#A1A1AA] m-0 leading-snug',
-    mutedMobileSizeClass: 'text-[14px]',
-    mutedDesktopSizeClass: 'text-[13px]',
-    emptyTextDesktopSizeClass: 'text-[12.5px]',
-    mutedStyle: {},
-    headingBaseClass: 'font-semibold text-[#F4F4F5] m-0 mb-[8px]',
-    headingMobileSizeClass: 'text-[14px]',
-    headingDesktopSizeClass: 'text-[13px]',
-    headingStyle: {},
-    listMobileClass: 'flex flex-col gap-[4px]',
+    mutedBaseClass: 'text-[var(--min-text-2)] m-0 leading-snug',
+    mutedMobileSizeClass: '',
+    mutedDesktopSizeClass: '',
+    emptyTextDesktopSizeClass: '',
+    mutedStyle: { fontSize: 'var(--card-muted)' },
+    emptyStyle: { fontSize: 'var(--card-empty)' },
+    headingBaseClass: 'font-semibold text-[var(--min-text)] m-0 mb-[0.5rem]',
+    headingMobileSizeClass: '',
+    headingDesktopSizeClass: '',
+    headingStyle: { fontSize: 'var(--card-heading)' },
+    listMobileClass: 'flex flex-col',
     dividerStyle: {
-      height: '1px',
-      background: 'rgba(255, 255, 255, 0.10)',
-      margin: '12px 0',
+      height: 0,
+      borderTop: '0.125rem solid rgba(255, 255, 255, 0.07)',
+      margin: 'var(--card-divider-gap) 0',
     },
-    footnoteBaseClass: 'mt-[12px] mb-0 text-[#71717A]',
-    footnoteMobileSizeClass: 'text-[14px]',
-    footnoteDesktopSizeClass: 'text-[11.5px]',
-    footnoteStyle: {},
+    footnoteBaseClass: 'mb-0 text-[var(--min-text-3)] leading-snug',
+    footnoteMobileSizeClass: '',
+    footnoteDesktopSizeClass: '',
+    footnoteStyle: { marginTop: 'var(--card-divider-gap)', fontSize: 'var(--card-footnote)' },
     mobileSheetStyle: {
-      background: '#19191D',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
-      boxShadow: '0 -8px 32px rgba(0, 0, 0, 0.55)',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      '--i': 2,
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      boxShadow: 'var(--min-shadow-soft)',
+      fontFamily: 'var(--min-font-ui)',
     },
     mobileHeaderBtnStyle: {
-      height: '56px',
-      minHeight: '56px',
-      padding: '0 16px',
+      height: 'var(--sheet-header-h)',
+      minHeight: 'var(--sheet-header-h)',
+      padding: '0 var(--sheet-pad-x)',
     },
     mobileHeaderBtnClass:
-      'w-full flex items-center justify-between gap-[10px] bg-transparent border-none text-left cursor-pointer shrink-0',
-    mobileChevronColor: '#A1A1AA',
-    mobileScrollBorderTop: '1px solid rgba(255, 255, 255, 0.10)',
-    desktopAsideClass: 'fixed top-[16px] right-[16px] z-20 pointer-events-auto',
+      'w-full flex items-center justify-between gap-[0.625rem] bg-transparent border-none text-left cursor-pointer shrink-0',
+    mobileChevronColor: '#A3A7B0',
+    mobileScrollBorderTop: '0.125rem solid rgba(255, 255, 255, 0.07)',
+    mobileRowDividerColor: 'transparent',
+    desktopAsideClass: 'nc-layout-panel fixed z-20 pointer-events-auto',
     desktopAsideStyle: {
-      width: '264px',
-      padding: '16px',
-      borderRadius: '14px',
-      background: '#19191D',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
-      boxShadow: '0 12px 32px rgba(0, 0, 0, 0.55)',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      '--i': 2,
+      top: 'calc(var(--edge) + var(--row-h) + var(--card-top-gap))',
+      right: 'var(--edge)',
+      width: 'var(--card-w)',
+      padding: 'var(--card-pad)',
+      borderRadius: '1rem',
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      boxShadow: 'var(--min-shadow-soft)',
+      fontFamily: 'var(--min-font-ui)',
     },
   },
   brutalist: {
@@ -104,70 +114,83 @@ const STYLES = {
       },
     },
     rowBaseClass:
-      'nc-panel-row w-[calc(100%+12px)] flex items-center justify-between gap-2 px-[6px] -mx-[6px] rounded-none text-left cursor-pointer bg-transparent border-none transition-colors',
-    rowNameBaseClass: 'font-medium text-[15px] min-w-0 leading-snug',
+      'nc-panel-row w-[calc(100%+0.75rem)] flex items-center justify-between gap-[0.5rem] px-[0.375rem] -mx-[0.375rem] rounded-none text-left cursor-pointer bg-transparent border-none transition-colors',
+    rowNameBaseClass: 'font-medium min-w-0 leading-snug',
     rowNameMobileSizeClass: '',
     rowNameDesktopSizeClass: '',
-    rowNameStyle: { fontFamily: 'var(--font-body)' },
+    rowNameStyle: { fontFamily: 'var(--font-body)', fontSize: 'var(--card-row)' },
     rowPillClass: 'nc-font-button',
     rowPillMobileStyle: {
       borderRadius: 0,
-      padding: '3px 8px',
-      fontSize: '12px',
-      letterSpacing: '0.5px',
+      padding: '0.1875rem 0.5rem',
+      fontSize: 'var(--tag-text)',
+      letterSpacing: '0.03125rem',
       lineHeight: 1.25,
+      boxShadow: '0 0 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
       flexShrink: 0,
     },
     rowPillDesktopStyle: {
       borderRadius: 0,
-      padding: '3px 8px',
-      fontSize: '12px',
-      letterSpacing: '0.5px',
+      padding: '0.1875rem 0.5rem',
+      fontSize: 'var(--tag-text)',
+      letterSpacing: '0.03125rem',
       lineHeight: 1.25,
+      boxShadow: '0 0 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
       flexShrink: 0,
     },
     mutedBaseClass: 'text-[var(--muted)] m-0 leading-snug',
-    mutedMobileSizeClass: 'text-[14px]',
-    mutedDesktopSizeClass: 'text-[13px]',
-    emptyTextDesktopSizeClass: 'text-[12.5px]',
-    mutedStyle: { fontFamily: 'var(--font-body)' },
-    headingBaseClass: 'nc-font-display text-[18px] text-[var(--cream)] m-0 mb-[8px]',
+    mutedMobileSizeClass: '',
+    mutedDesktopSizeClass: '',
+    emptyTextDesktopSizeClass: '',
+    mutedStyle: { fontFamily: 'var(--font-body)', fontSize: 'var(--card-muted)' },
+    emptyStyle: { fontFamily: 'var(--font-body)', fontSize: 'var(--card-empty)' },
+    headingBaseClass: 'nc-font-display text-[var(--cream)] m-0 mb-[0.5rem]',
     headingMobileSizeClass: '',
     headingDesktopSizeClass: '',
-    headingStyle: { fontWeight: 400, letterSpacing: '0.5px' },
+    headingStyle: { fontWeight: 400, letterSpacing: '0.03125rem', fontSize: 'var(--card-heading)' },
     listMobileClass: 'flex flex-col',
     dividerStyle: {
       height: 0,
-      borderTop: '2px solid var(--line)',
-      margin: '12px 0',
+      borderTop: '0.125rem solid var(--line)',
+      margin: 'var(--card-divider-gap) 0',
     },
-    footnoteBaseClass: 'mt-[12px] mb-0 text-[16px] text-[var(--muted)] leading-snug',
+    footnoteBaseClass: 'mb-0 text-[var(--muted)] leading-snug',
     footnoteMobileSizeClass: '',
     footnoteDesktopSizeClass: '',
-    footnoteStyle: { fontFamily: 'var(--font-serif)', fontStyle: 'italic' },
+    footnoteStyle: {
+      marginTop: 'var(--card-divider-gap)',
+      fontFamily: 'var(--font-serif)',
+      fontStyle: 'italic',
+      fontSize: 'var(--card-footnote)',
+    },
     mobileSheetStyle: {
+      '--i': 2,
       background: 'var(--surface)',
-      border: '2px solid var(--cream)',
+      border: '0.125rem solid var(--cream)',
       borderRadius: 0,
-      boxShadow: 'none',
+      boxShadow: '0 0 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0)',
       fontFamily: 'var(--font-body)',
     },
     mobileHeaderBtnStyle: {
-      height: '56px',
-      minHeight: '56px',
-      padding: '0 16px',
+      height: 'var(--sheet-header-h)',
+      minHeight: 'var(--sheet-header-h)',
+      padding: '0 var(--sheet-pad-x)',
       background: 'var(--cream)',
       color: 'var(--dark-text)',
     },
     mobileHeaderBtnClass:
-      'w-full flex items-center justify-between gap-[10px] border-none text-left cursor-pointer shrink-0',
+      'w-full flex items-center justify-between gap-[0.625rem] border-none text-left cursor-pointer shrink-0',
     mobileChevronColor: 'var(--dark-text)',
-    mobileScrollBorderTop: '2px solid var(--line)',
-    desktopAsideClass: 'nc-lift fixed top-[16px] right-[16px] z-20 pointer-events-auto',
+    mobileScrollBorderTop: '0.125rem solid var(--line)',
+    mobileRowDividerColor: 'var(--line)',
+    desktopAsideClass: 'nc-layout-panel nc-lift fixed z-20 pointer-events-auto',
     desktopAsideStyle: {
-      width: '264px',
-      padding: '16px',
-      '--lift-shadow': '6px',
+      '--i': 2,
+      top: 'calc(var(--edge) + var(--row-h) + var(--card-top-gap))',
+      right: 'var(--edge)',
+      width: 'var(--card-w)',
+      padding: 'var(--card-pad)',
+      '--lift-shadow': '0.375rem',
       fontFamily: 'var(--font-body)',
     },
   },
@@ -182,7 +205,7 @@ function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace }) {
       type="button"
       tabIndex={tabIndex}
       onClick={() => onSelectPlace?.(spot)}
-      className={`${s.rowBaseClass} ${isMobileSheet ? 'min-h-[44px] py-[8px]' : 'py-[5px]'}`}
+      className={`${s.rowBaseClass} ${isMobileSheet ? 'min-h-[2.75rem] py-[0.5rem]' : 'py-[0.3125rem]'}`}
     >
       <span
         className={`${s.rowNameBaseClass} ${isMobileSheet ? s.rowNameMobileSizeClass : s.rowNameDesktopSizeClass}`}
@@ -191,8 +214,10 @@ function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace }) {
         {spot.place_name}
       </span>
       <span
+        data-surface=""
         className={s.rowPillClass}
         style={{
+          '--i': 3,
           background: pillStyle.background,
           color: pillStyle.color,
           ...(isMobileSheet ? s.rowPillMobileStyle : s.rowPillDesktopStyle),
@@ -323,42 +348,31 @@ export default function PlacesPanel({
               {sections.busiestHeading}
             </h2>
             {sections.busiestRows.length > 0 ? (
-              theme === 'brutalist' ? (
-                <div className={isMobileSheet ? s.listMobileClass : 'flex flex-col gap-[4px]'}>
-                  {sections.busiestRows.map((spot, idx) => (
-                    <div key={spot.id}>
-                      {isMobileSheet && idx > 0 && (
-                        <div
-                          aria-hidden="true"
-                          style={{ height: 0, borderTop: '1px solid var(--line)' }}
-                        />
-                      )}
-                      <PanelRow
-                        spot={spot}
-                        isMobileSheet={isMobileSheet}
-                        tabIndex={rowTabIndex}
-                        onSelectPlace={onSelectPlace}
+              <div
+                className={isMobileSheet ? s.listMobileClass : 'flex flex-col'}
+                style={isMobileSheet ? undefined : { gap: 'var(--card-row-gap)' }}
+              >
+                {sections.busiestRows.map((spot, idx) => (
+                  <div key={spot.id}>
+                    {isMobileSheet && idx > 0 && (
+                      <div
+                        aria-hidden="true"
+                        style={{ height: 0, borderTop: `1px solid ${s.mobileRowDividerColor}` }}
                       />
-                    </div>
-                  ))}
-                </div>
-              ) : (
-                <div className="flex flex-col gap-[4px]">
-                  {sections.busiestRows.map((spot) => (
+                    )}
                     <PanelRow
-                      key={spot.id}
                       spot={spot}
                       isMobileSheet={isMobileSheet}
                       tabIndex={rowTabIndex}
                       onSelectPlace={onSelectPlace}
                     />
-                  ))}
-                </div>
-              )
+                  </div>
+                ))}
+              </div>
             ) : (
               <p
-                className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.emptyTextDesktopSizeClass}`}
-                style={s.mutedStyle}
+                className={s.mutedBaseClass}
+                style={isMobileSheet ? s.mutedStyle : s.emptyStyle}
               >
                 {sections.busiestEmptyText}
               </p>
@@ -375,42 +389,31 @@ export default function PlacesPanel({
               {sections.calmHeading}
             </h2>
             {sections.calmRows.length > 0 ? (
-              theme === 'brutalist' ? (
-                <div className={isMobileSheet ? s.listMobileClass : 'flex flex-col gap-[4px]'}>
-                  {sections.calmRows.map((spot, idx) => (
-                    <div key={spot.id}>
-                      {isMobileSheet && idx > 0 && (
-                        <div
-                          aria-hidden="true"
-                          style={{ height: 0, borderTop: '1px solid var(--line)' }}
-                        />
-                      )}
-                      <PanelRow
-                        spot={spot}
-                        isMobileSheet={isMobileSheet}
-                        tabIndex={rowTabIndex}
-                        onSelectPlace={onSelectPlace}
+              <div
+                className={isMobileSheet ? s.listMobileClass : 'flex flex-col'}
+                style={isMobileSheet ? undefined : { gap: 'var(--card-row-gap)' }}
+              >
+                {sections.calmRows.map((spot, idx) => (
+                  <div key={spot.id}>
+                    {isMobileSheet && idx > 0 && (
+                      <div
+                        aria-hidden="true"
+                        style={{ height: 0, borderTop: `1px solid ${s.mobileRowDividerColor}` }}
                       />
-                    </div>
-                  ))}
-                </div>
-              ) : (
-                <div className="flex flex-col gap-[4px]">
-                  {sections.calmRows.map((spot) => (
+                    )}
                     <PanelRow
-                      key={spot.id}
                       spot={spot}
                       isMobileSheet={isMobileSheet}
                       tabIndex={rowTabIndex}
                       onSelectPlace={onSelectPlace}
                     />
-                  ))}
-                </div>
-              )
+                  </div>
+                ))}
+              </div>
             ) : (
               <p
-                className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.emptyTextDesktopSizeClass}`}
-                style={s.mutedStyle}
+                className={s.mutedBaseClass}
+                style={isMobileSheet ? s.mutedStyle : s.emptyStyle}
               >
                 {sections.calmEmptyText}
               </p>
@@ -432,12 +435,13 @@ export default function PlacesPanel({
     return (
       <aside
         ref={sheetRef}
+        data-surface="side-card"
         aria-label="District places summary"
         aria-hidden={sheetState === 'hidden'}
         data-mobile-bottom-dock="sheet"
         data-sheet-state={sheetState}
         data-sheet-pref={sheetPref}
-        className="mobile-sheet-panel fixed z-20 pointer-events-auto flex flex-col overflow-hidden"
+        className="nc-layout-panel mobile-sheet-panel fixed z-20 pointer-events-auto flex flex-col overflow-hidden"
         style={s.mobileSheetStyle}
       >
         <button
@@ -452,7 +456,7 @@ export default function PlacesPanel({
           {theme === 'brutalist' ? (
             sheetPref !== 'expanded' && topBusiest ? (
               <span
-                className="nc-font-button text-[14px] flex items-center min-w-0"
+                className="nc-font-button text-[0.875rem] flex items-center min-w-0"
                 style={{ color: 'var(--dark-text)' }}
               >
                 <span className="truncate min-w-0">
@@ -464,14 +468,14 @@ export default function PlacesPanel({
               </span>
             ) : (
               <span
-                className="nc-font-button text-[14px] truncate min-w-0"
+                className="nc-font-button text-[0.875rem] truncate min-w-0"
                 style={{ color: 'var(--dark-text)' }}
               >
                 {mobileHeaderText}
               </span>
             )
           ) : (
-            <span className="text-[14px] font-medium text-[#F4F4F5] truncate min-w-0">
+            <span className="text-[0.875rem] font-medium text-[#F4F4F5] truncate min-w-0">
               {mobileHeaderText}
             </span>
           )}
@@ -481,6 +485,8 @@ export default function PlacesPanel({
             color={s.mobileChevronColor}
             aria-hidden="true"
             style={{
+              width: '1.125rem',
+              height: '1.125rem',
               flexShrink: 0,
               transform: sheetPref === 'expanded' ? 'rotate(180deg)' : 'rotate(0deg)',
               transition: 'transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1)',
@@ -490,11 +496,11 @@ export default function PlacesPanel({
 
         <div
           aria-hidden={sheetState !== 'expanded'}
-          className="mobile-sheet-scroll overflow-y-auto px-[16px] pb-[16px]"
+          className="mobile-sheet-scroll overflow-y-auto px-[1rem] pb-[1rem]"
           style={{
             overscrollBehavior: 'contain',
             borderTop: s.mobileScrollBorderTop,
-            paddingTop: '12px',
+            paddingTop: '0.75rem',
           }}
         >
           {panelBody}
@@ -505,6 +511,7 @@ export default function PlacesPanel({
 
   return (
     <aside
+      data-surface="side-card"
       aria-label="District places summary"
       className={s.desktopAsideClass}
       style={s.desktopAsideStyle}

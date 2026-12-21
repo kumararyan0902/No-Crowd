@@ -6,6 +6,7 @@ import {
   Calendar,
   Clock,
   ChevronDown,
+  Check,
 } from 'lucide-react';
 import DateTimePicker from './DateTimePicker';
 import {
@@ -28,170 +29,197 @@ const STYLES = {
   minimal: {
     topbarLocationStyle: {},
     topbarDatetimeTextStyle: {
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
-      fontSize: '13.5px',
+      fontFamily: 'var(--min-font-ui)',
+      fontSize: 'var(--bar-meta-text)',
       fontWeight: 500,
       lineHeight: 1.2,
       letterSpacing: '-0.01em',
-      color: '#F4F4F5',
+      color: 'var(--min-text)',
     },
     mobileDatetimeTextStyle: {
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
-      fontSize: '14px',
-      fontWeight: 500,
+      fontFamily: 'var(--min-font-ui)',
+      fontSize: 'var(--bar-meta-text)',
+      fontWeight: 600,
       lineHeight: 1.2,
-      color: '#F4F4F5',
+      color: 'var(--min-text)',
+      whiteSpace: 'nowrap',
     },
-    mobileCategoryTextStyle: {},
+    mobileCategoryTextStyle: {
+      fontFamily: 'var(--min-font-ui)',
+      fontSize: 'var(--bar-meta-text)',
+      fontWeight: 600,
+      lineHeight: 1.2,
+      color: 'var(--min-text)',
+      whiteSpace: 'nowrap',
+    },
     homeOuterClass:
       'fixed inset-0 z-20 flex flex-col items-center justify-center pointer-events-none px-4',
-    homeInnerStyle: { marginTop: '-24px' },
+    homeInnerStyle: { marginTop: '-1.5rem' },
     homeFormClass:
-      'bg-[#18181B] border border-[#27272A] rounded-full p-[6px] flex items-center',
-    homeFormStyle: { width: 'min(92vw, 620px)', height: '52px' },
+      'bg-[#111216] border border-[rgba(255,255,255,0.07)] rounded-[1.625rem] p-[0.375rem] flex items-center',
+    homeFormStyle: {
+      '--i': 1,
+      width: 'min(92vw, 38.75rem)',
+      height: '3.25rem',
+      fontFamily: 'var(--min-font-ui)',
+      boxShadow: 'var(--min-shadow-none)',
+    },
     homeDetectClass:
-      'h-[38px] px-[14px] rounded-full bg-[#202024] border border-[#2E2E32] text-[#D4D4D8] hover:border-[#3F3F46] hover:text-white flex items-center gap-[6px] text-[13px] font-medium leading-none shrink-0 cursor-pointer disabled:opacity-60',
+      'min-home-detect h-[2.375rem] px-[0.875rem] rounded-[1.1875rem] flex items-center gap-[0.375rem] text-[0.8125rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
     homeInputClass:
-      'flex-1 min-w-0 bg-transparent border-none outline-none text-[13.5px] font-normal text-[#F4F4F5] placeholder:text-[#71717A] pr-2',
+      'flex-1 min-w-0 bg-transparent border-none outline-none text-[0.84375rem] font-normal text-[var(--min-text)] placeholder:text-[var(--min-text-3)] pr-2',
     homeEnterClass:
-      'h-[38px] px-[14px] rounded-full bg-[#202024] border border-[#2E2E32] text-[#D4D4D8] hover:border-[#3F3F46] hover:text-white flex items-center gap-[5px] text-[12.5px] font-medium leading-none shrink-0 cursor-pointer disabled:opacity-60',
-    homeChipsRowClass: 'mt-[18px] flex items-center justify-center gap-[8px] flex-wrap',
+      'min-home-enter h-[2.375rem] px-[0.875rem] rounded-[1.1875rem] flex items-center gap-[0.3125rem] text-[0.78125rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
+    homeChipsRowClass: 'mt-[1.125rem] flex items-center justify-center gap-[0.5rem] flex-wrap',
     homeChipClass:
-      'bg-[#161619] border border-[#252529] rounded-full py-[3px] px-[12px] text-[11.5px] font-normal text-[#8E8E93] hover:border-[#3F3F46] hover:text-[#E4E4E7] cursor-pointer disabled:opacity-60',
+      'min-home-chip inline-flex items-center justify-center cursor-pointer disabled:opacity-60',
     homeErrorClass:
-      'mt-4 text-[12.5px] text-red-400 bg-[#18181B] border border-[#27272A] px-3.5 py-1.5 rounded-full',
+      'mt-4 text-[0.78125rem] text-red-400 bg-[var(--min-surface)] border border-[var(--min-border)] px-[0.875rem] py-[0.375rem] rounded-[1rem]',
     mobileBarStyle: {
+      '--i': 0,
       position: 'relative',
-      borderRadius: '22px',
-      background:
-        'linear-gradient(180deg, rgba(28, 28, 31, 0.94) 0%, rgba(18, 18, 20, 0.96) 100%)',
-      backdropFilter: 'blur(16px)',
-      WebkitBackdropFilter: 'blur(16px)',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
-      boxShadow:
-        'inset 0 1px 0 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 0 rgba(255, 255, 255, 0.03), 0 10px 28px rgba(0, 0, 0, 0.65)',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      zIndex: 45,
+      display: 'flex',
+      flexDirection: 'column',
+      justifyContent: 'space-between',
+      height: 'calc(2 * var(--row-h) + var(--mobile-bar-gap))',
+      borderRadius: '1rem',
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      boxShadow: 'var(--min-shadow-soft)',
+      fontFamily: 'var(--min-font-ui)',
     },
     mobileBarClass: 'pointer-events-auto w-full',
     mobileBackBtnClass:
-      'flex items-center justify-center min-w-[44px] h-[44px] text-[#A1A1AA] active:text-[#F4F4F5] shrink-0 cursor-pointer bg-transparent border-none p-0',
+      'flex items-center justify-center text-[var(--min-text-2)] active:text-[var(--min-text)] shrink-0 cursor-pointer bg-transparent border-none p-0',
     mobileInputStyle: {
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
-      fontSize: '14px',
+      fontFamily: 'var(--min-font-ui)',
+      fontSize: 'var(--bar-text)',
       fontWeight: 500,
       lineHeight: 1.25,
       letterSpacing: '-0.01em',
-      color: '#F4F4F5',
-      height: '44px',
-      padding: '0 10px',
+      color: 'var(--min-text)',
+      height: 'var(--row-h)',
+      padding: '0 1rem',
+      minWidth: 0,
+      flex: 1,
+      overflow: 'hidden',
+      textOverflow: 'ellipsis',
+      whiteSpace: 'nowrap',
     },
     mobileInputClass:
-      'flex-1 min-w-0 bg-transparent border-none placeholder:text-[#71717A] focus:outline-none truncate',
+      'flex-1 min-w-0 bg-transparent border-none placeholder:text-[var(--min-text-3)] focus:outline-none truncate',
     mobileGpsBtnClass:
-      'flex items-center justify-center min-w-[44px] h-[44px] text-[#A1A1AA] active:text-[#F4F4F5] shrink-0 disabled:opacity-50 cursor-pointer bg-transparent border-none p-0',
+      'flex items-center justify-center text-[var(--min-text-2)] active:text-[var(--min-text)] shrink-0 disabled:opacity-50 cursor-pointer bg-transparent border-none p-0',
     mobileDtBtnClass: 'cmd-dt-trigger flex-1 min-w-0',
     mobileDtBtnStyle: {
+      '--i': 0,
       position: 'relative',
       display: 'inline-flex',
       alignItems: 'center',
-      justifyContent: 'center',
-      gap: '7px',
-      height: '44px',
-      minWidth: '44px',
+      justifyContent: 'flex-start',
+      gap: '0.4375rem',
+      height: 'var(--row-h)',
+      minWidth: '2.75rem',
       background: 'transparent',
       border: 'none',
-      padding: '0 12px',
+      padding: '0 0.75rem',
       cursor: 'pointer',
       whiteSpace: 'nowrap',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      fontFamily: 'var(--min-font-ui)',
+      boxShadow: 'var(--min-shadow-none)',
     },
     mobileErrorClass:
-      'mt-2 self-center text-[14px] text-red-400 px-3.5 py-1.5 rounded-full pointer-events-auto',
+      'mt-2 self-center text-[0.875rem] text-red-400 px-[0.875rem] py-[0.375rem] rounded-[1rem] pointer-events-auto',
     mobileErrorStyle: {
-      background: 'rgba(20, 20, 22, 0.92)',
-      backdropFilter: 'blur(12px)',
-      WebkitBackdropFilter: 'blur(12px)',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      boxShadow: '0 1.5rem 3.75rem rgba(0, 0, 0, 0.5)',
+      fontFamily: 'var(--min-font-ui)',
     },
     desktopBarStyle: {
+      '--i': 0,
       position: 'relative',
-      display: 'flex',
-      alignItems: 'center',
-      height: '44px',
-      padding: '0 4px 0 14px',
-      borderRadius: '9999px',
-      background:
-        'linear-gradient(180deg, rgba(28, 28, 31, 0.92) 0%, rgba(18, 18, 20, 0.95) 100%)',
-      backdropFilter: 'blur(16px)',
-      WebkitBackdropFilter: 'blur(16px)',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
-      boxShadow:
-        'inset 0 1px 0 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 0 rgba(255, 255, 255, 0.03), 0 10px 28px rgba(0, 0, 0, 0.65)',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      height: 'var(--row-h)',
+      width: 'var(--bar-total-w)',
+      borderRadius: 'calc(var(--row-h) / 2)',
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      boxShadow: 'var(--min-shadow-soft)',
+      fontFamily: 'var(--min-font-ui)',
+      overflow: 'visible',
     },
     desktopBackBtnClass:
-      'flex items-center justify-center text-[#A1A1AA] hover:text-[#F4F4F5] shrink-0 cursor-pointer bg-transparent border-none p-0',
+      'flex items-center justify-center text-[var(--min-text-2)] hover:text-[var(--min-text)] shrink-0 cursor-pointer bg-transparent border-none p-0',
     desktopGpsBtnClass:
-      'flex items-center justify-center text-[#A1A1AA] hover:text-[#F4F4F5] shrink-0 disabled:opacity-50 cursor-pointer bg-transparent border-none p-0',
+      'flex items-center justify-center text-[var(--min-text-2)] hover:text-[var(--min-text)] shrink-0 disabled:opacity-50 cursor-pointer bg-transparent border-none p-0',
     desktopInputStyle: {
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
-      fontSize: '13.5px',
+      fontFamily: 'var(--min-font-ui)',
+      fontSize: 'var(--bar-text)',
       fontWeight: 500,
       lineHeight: 1.2,
       letterSpacing: '-0.01em',
-      color: '#F4F4F5',
+      color: 'var(--min-text)',
     },
     desktopInputClass:
-      'flex-1 min-w-[72px] lg:flex-none lg:w-[164px] bg-transparent border-none placeholder:text-[#71717A] focus:outline-none truncate pr-2',
+      'flex-1 min-w-0 bg-transparent border-none placeholder:text-[var(--min-text-3)] focus:outline-none truncate pr-[0.75rem]',
     desktopDateBtnStyle: {
-      position: 'relative',
+      position: 'absolute',
+      top: '-1px',
+      left: 'calc(2 * var(--row-h) + 3 * var(--pill-gap) + var(--bar-loc-w) - 1px)',
+      width: 'var(--bar-date-w)',
+      height: 'var(--row-h)',
       display: 'inline-flex',
       alignItems: 'center',
-      gap: '7px',
-      height: '100%',
+      justifyContent: 'center',
+      gap: '0.4375rem',
       background: 'transparent',
       border: 'none',
-      padding: '0 12px',
+      padding: '0 0.75rem',
       cursor: 'pointer',
       whiteSpace: 'nowrap',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      fontFamily: 'var(--min-font-ui)',
     },
     desktopTimeBtnStyle: {
-      position: 'relative',
+      position: 'absolute',
+      top: '-1px',
+      left: 'calc(2 * var(--row-h) + 4 * var(--pill-gap) + var(--bar-loc-w) + var(--bar-date-w) - 1px)',
+      width: 'var(--bar-time-w)',
+      height: 'var(--row-h)',
       display: 'inline-flex',
       alignItems: 'center',
-      gap: '7px',
-      height: '100%',
+      justifyContent: 'center',
+      gap: '0.4375rem',
       background: 'transparent',
       border: 'none',
-      padding: '0 12px',
+      padding: '0 0.75rem',
       cursor: 'pointer',
       whiteSpace: 'nowrap',
-      fontFamily: "'Plus Jakarta Sans', sans-serif",
+      fontFamily: 'var(--min-font-ui)',
     },
-    desktopErrorClass: 'mt-2 text-[12px] text-red-400 px-3 py-1 rounded-full pointer-events-auto',
+    desktopErrorClass: 'mt-2 text-[0.75rem] text-red-400 px-[0.75rem] py-[0.25rem] rounded-[1rem] pointer-events-auto',
     desktopErrorStyle: {
-      background: 'rgba(20, 20, 22, 0.92)',
-      backdropFilter: 'blur(12px)',
-      WebkitBackdropFilter: 'blur(12px)',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      boxShadow: '0 1.5rem 3.75rem rgba(0, 0, 0, 0.5)',
+      fontFamily: 'var(--min-font-ui)',
     },
   },
   brutalist: {
     topbarLocationStyle: {
       fontFamily: 'var(--font-button)',
-      fontSize: '16px',
+      fontSize: 'var(--bar-text)',
       fontWeight: 500,
       textTransform: 'uppercase',
-      letterSpacing: '1.5px',
+      letterSpacing: '0.09375rem',
       lineHeight: 1.2,
       color: 'var(--cream)',
-      height: '48px',
-      padding: '0 16px',
+      height: 'var(--row-h)',
+      padding: '0 1rem',
     },
     topbarDatetimeTextStyle: {
       fontFamily: 'var(--font-mono)',
-      fontSize: '13px',
+      fontSize: 'var(--bar-meta-text)',
       fontWeight: 500,
       textTransform: 'uppercase',
       lineHeight: 1.2,
@@ -199,7 +227,7 @@ const STYLES = {
     },
     mobileDatetimeTextStyle: {
       fontFamily: 'var(--font-mono)',
-      fontSize: '12px',
+      fontSize: 'var(--bar-meta-text)',
       fontWeight: 500,
       textTransform: 'uppercase',
       lineHeight: 1.2,
@@ -208,23 +236,23 @@ const STYLES = {
     },
     mobileCategoryTextStyle: {
       fontFamily: 'var(--font-button)',
-      fontSize: '14px',
+      fontSize: '0.875rem',
       fontWeight: 500,
       textTransform: 'uppercase',
-      letterSpacing: '1.5px',
+      letterSpacing: '0.09375rem',
       lineHeight: 1,
     },
     homeOuterClass:
       'fixed inset-0 z-20 flex flex-col items-center justify-center pointer-events-none',
-    homeInnerStyle: { width: 'calc(100% - 40px)', maxWidth: '720px' },
+    homeInnerStyle: { width: 'calc(100% - 2.5rem)', maxWidth: '45rem' },
     homeFormClass: 'nc-home-search-form',
     homeFormStyle: {},
     homeDetectClass:
-      'nc-box nc-font-button nc-press nc-home-detect flex items-center justify-center gap-[6px] leading-none cursor-pointer disabled:opacity-60',
+      'nc-box nc-font-button nc-press nc-home-detect flex items-center justify-center gap-[0.375rem] leading-none cursor-pointer disabled:opacity-60',
     homeInputClass: 'nc-box nc-home-input',
     homeEnterClass:
-      'nc-font-button nc-press nc-home-enter flex items-center justify-center gap-[5px] leading-none cursor-pointer disabled:opacity-60',
-    homeChipsRowClass: 'mt-[28px] flex items-center justify-center gap-[12px] flex-wrap',
+      'nc-font-button nc-press nc-home-enter flex items-center justify-center gap-[0.3125rem] leading-none cursor-pointer disabled:opacity-60',
+    homeChipsRowClass: 'mt-[1.75rem] flex items-center justify-center gap-[0.75rem] flex-wrap',
     homeChipClass:
       'nc-popular-chip inline-flex items-center justify-center cursor-pointer disabled:opacity-60',
     homeErrorClass: 'mt-4',
@@ -232,48 +260,52 @@ const STYLES = {
       position: 'relative',
       fontFamily: 'var(--font-body)',
     },
-    mobileBarClass: 'pointer-events-auto w-full flex flex-col gap-[10px]',
+    mobileBarClass: 'pointer-events-auto w-full flex flex-col gap-[var(--mobile-bar-gap)]',
     mobileBackBtnClass:
-      'nc-lift flex items-center justify-center w-[48px] h-[48px] text-[var(--cream)] shrink-0 cursor-pointer p-0',
+      'nc-lift flex items-center justify-center w-[var(--row-h)] h-[var(--row-h)] text-[var(--cream)] shrink-0 cursor-pointer p-0',
     mobileInputStyle: {},
     mobileInputClass: 'nc-lift nc-topbar-input nc-font-button w-full min-w-0 truncate',
     mobileGpsBtnClass:
-      'nc-lift flex items-center justify-center w-[48px] h-[48px] text-[var(--cream)] shrink-0 disabled:opacity-50 cursor-pointer p-0',
+      'nc-lift flex items-center justify-center w-[var(--row-h)] h-[var(--row-h)] text-[var(--cream)] shrink-0 disabled:opacity-50 cursor-pointer p-0',
     mobileDtBtnClass: 'nc-lift cmd-dt-trigger flex-1 min-w-0',
     mobileDtBtnStyle: {
       position: 'relative',
       display: 'flex',
       alignItems: 'center',
-      gap: '6px',
-      height: '48px',
+      gap: '0.375rem',
+      height: 'var(--row-h)',
       minWidth: 0,
-      padding: '0 10px',
+      padding: '0 0.625rem',
       cursor: 'pointer',
       whiteSpace: 'nowrap',
       fontFamily: 'var(--font-body)',
     },
     mobileErrorClass: 'fixed left-0 right-0 z-20 flex justify-center pointer-events-none',
-    mobileErrorStyle: { top: 'calc(var(--topbar-bottom, 118px) + 12px)' },
+    mobileErrorStyle: { top: 'calc(var(--topbar-bottom, 7.375rem) + 0.75rem)' },
     desktopBarStyle: {
       position: 'relative',
       display: 'flex',
       alignItems: 'center',
-      gap: '14px',
+      height: 'var(--row-h)',
+      width: 'var(--bar-total-w)',
+      gap: 'var(--pill-gap)',
       fontFamily: 'var(--font-body)',
     },
     desktopBackBtnClass:
-      'nc-lift flex items-center justify-center w-[48px] h-[48px] text-[var(--cream)] shrink-0 cursor-pointer p-0',
+      'nc-lift flex items-center justify-center w-[var(--row-h)] h-[var(--row-h)] text-[var(--cream)] shrink-0 cursor-pointer p-0',
     desktopGpsBtnClass:
-      'nc-lift flex items-center justify-center w-[48px] h-[48px] text-[var(--cream)] shrink-0 disabled:opacity-50 cursor-pointer p-0',
+      'nc-lift flex items-center justify-center w-[var(--row-h)] h-[var(--row-h)] text-[var(--cream)] shrink-0 disabled:opacity-50 cursor-pointer p-0',
     desktopInputStyle: {},
-    desktopInputClass: 'nc-lift nc-topbar-input nc-font-button w-[196px] min-w-[72px] truncate',
+    desktopInputClass: 'nc-lift nc-topbar-input nc-font-button w-[var(--bar-loc-w)] min-w-[4.5rem] truncate',
     desktopDateBtnStyle: {
       position: 'relative',
       display: 'inline-flex',
       alignItems: 'center',
-      gap: '7px',
-      height: '48px',
-      padding: '0 16px',
+      justifyContent: 'center',
+      gap: '0.4375rem',
+      width: 'var(--bar-date-w)',
+      height: 'var(--row-h)',
+      padding: '0 0.75rem',
       cursor: 'pointer',
       whiteSpace: 'nowrap',
       fontFamily: 'var(--font-body)',
@@ -282,18 +314,20 @@ const STYLES = {
       position: 'relative',
       display: 'inline-flex',
       alignItems: 'center',
-      gap: '7px',
-      height: '48px',
-      padding: '0 16px',
+      justifyContent: 'center',
+      gap: '0.4375rem',
+      width: 'var(--bar-time-w)',
+      height: 'var(--row-h)',
+      padding: '0 0.75rem',
       cursor: 'pointer',
       whiteSpace: 'nowrap',
       fontFamily: 'var(--font-body)',
     },
     desktopErrorClass: 'fixed left-0 right-0 z-20 flex justify-start pointer-events-none',
     desktopErrorStyle: {
-      top: 'calc(var(--chips-bottom, 128px) + 12px)',
-      paddingLeft: 'var(--topbar-left, 20px)',
-      paddingRight: '280px',
+      top: 'calc(var(--chips-bottom, 8rem) + 0.75rem)',
+      paddingLeft: 'var(--edge)',
+      paddingRight: '17.5rem',
     },
   },
 };
@@ -307,11 +341,11 @@ function ErrorBanner({ message, className = '', style }) {
       style={{
         borderColor: 'var(--danger)',
         '--lift-shadow-color': 'var(--danger)',
-        padding: '10px 14px',
-        gap: '10px',
-        maxWidth: 'calc(100% - 32px)',
+        padding: '0.625rem 0.875rem',
+        gap: '0.625rem',
+        maxWidth: 'calc(100% - 2rem)',
         fontFamily: 'var(--font-body)',
-        fontSize: '14px',
+        fontSize: '0.875rem',
         color: 'var(--cream)',
         lineHeight: 1.35,
         ...style,
@@ -321,13 +355,13 @@ function ErrorBanner({ message, className = '', style }) {
         aria-hidden="true"
         className="inline-flex items-center justify-center shrink-0 select-none"
         style={{
-          width: '20px',
-          height: '20px',
+          width: '1.25rem',
+          height: '1.25rem',
           backgroundColor: 'var(--danger)',
           color: 'var(--dark-text)',
           fontFamily: 'var(--font-body)',
           fontWeight: 600,
-          fontSize: '13px',
+          fontSize: '0.8125rem',
           lineHeight: 1,
         }}
       >
@@ -479,10 +513,12 @@ export default function CommandPill({
       const barEl = topBarRef.current;
       const backEl = backBtnRef.current;
       if (!barEl) return;
-      const barRect = barEl.getBoundingClientRect();
-      const backRect = backEl ? backEl.getBoundingClientRect() : barRect;
-      document.documentElement.style.setProperty('--topbar-bottom', `${Math.round(barRect.bottom)}px`);
-      document.documentElement.style.setProperty('--topbar-left', `${Math.round(backRect.left)}px`);
+      const wrapEl = barEl.parentElement;
+      const topY = wrapEl ? wrapEl.getBoundingClientRect().top : barEl.getBoundingClientRect().top;
+      const barBottom = topY + barEl.offsetHeight;
+      const leftX = wrapEl ? wrapEl.getBoundingClientRect().left : (backEl ? backEl.getBoundingClientRect().left : 0);
+      document.documentElement.style.setProperty('--topbar-bottom', `${Math.round(barBottom)}px`);
+      document.documentElement.style.setProperty('--topbar-left', `${Math.round(leftX)}px`);
     };
 
     syncTopBarMetrics();
@@ -503,7 +539,7 @@ export default function CommandPill({
       window.removeEventListener('resize', syncTopBarMetrics);
       observer?.disconnect();
     };
-  }, [isDistrictView, isMobileBar, isShortLandscape]);
+  }, [isDistrictView, isMobileBar, isShortLandscape, theme]);
 
   useEffect(() => {
     const el = locationInputRef.current;
@@ -529,18 +565,22 @@ export default function CommandPill({
           <form onSubmit={handleFormSubmit} className={s.homeFormClass}>
             <button
               type="button"
+              data-surface=""
+              style={{ '--i': 1 }}
               onClick={onDetectGps}
               disabled={isLoading}
               title="Detect my current district via GPS"
               aria-label="Detect"
               className={s.homeDetectClass}
             >
-              <LocateFixed size={14} aria-hidden="true" />
+              <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
               <span>Detect</span>
             </button>
 
             <input
               type="text"
+              data-surface=""
+              style={{ '--i': 1 }}
               value={query}
               onChange={(e) => onQueryChange(e.target.value)}
               placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
@@ -551,10 +591,12 @@ export default function CommandPill({
 
             <button
               type="submit"
+              data-surface=""
+              style={{ '--i': 1 }}
               disabled={isLoading}
               className={s.homeEnterClass}
             >
-              <CornerDownLeft size={13} aria-hidden="true" />
+              <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
               <span>Enter</span>
             </button>
           </form>
@@ -564,6 +606,8 @@ export default function CommandPill({
               <button
                 key={city}
                 type="button"
+                data-surface=""
+                style={{ '--i': 1 }}
                 disabled={isLoading}
                 onClick={() => onQuickSelect(city)}
                 className={s.homeChipClass}
@@ -584,6 +628,7 @@ export default function CommandPill({
         >
           <form
             onSubmit={handleFormSubmit}
+            data-surface=""
             style={s.homeFormStyle}
             className={s.homeFormClass}
           >
@@ -595,12 +640,12 @@ export default function CommandPill({
               aria-label="Detect"
               className={s.homeDetectClass}
             >
-              <LocateFixed size={14} aria-hidden="true" />
+              <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
               <span>Detect</span>
             </button>
 
             <div
-              className="w-[1px] h-[22px] bg-[#27272A] mx-[12px] shrink-0"
+              className="w-[1px] h-[1.375rem] bg-[rgba(255,255,255,0.07)] mx-[0.75rem] shrink-0"
               aria-hidden="true"
             />
 
@@ -619,13 +664,13 @@ export default function CommandPill({
               disabled={isLoading}
               className={s.homeEnterClass}
             >
-              <CornerDownLeft size={13} aria-hidden="true" />
+              <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
               <span>Enter</span>
             </button>
           </form>
 
           <div className={s.homeChipsRowClass}>
-            <span className="text-[12px] font-normal text-[#6E6E77] mr-[4px]">
+            <span className="text-[0.75rem] font-normal text-[var(--min-text-3)] mr-[0.25rem]">
               Popular
             </span>
             {POPULAR_DISTRICTS.map((city, idx) => (
@@ -633,13 +678,15 @@ export default function CommandPill({
                 {idx > 0 && (
                   <span
                     aria-hidden="true"
-                    className="text-[10px] text-[#3F3F46] select-none"
+                    className="text-[0.625rem] text-[#3A3D45] select-none"
                   >
                     •
                   </span>
                 )}
                 <button
                   type="button"
+                  data-surface=""
+                  style={{ '--i': 1 }}
                   disabled={isLoading}
                   onClick={() => onQuickSelect(city)}
                   className={s.homeChipClass}
@@ -660,11 +707,11 @@ export default function CommandPill({
     return theme === 'brutalist' ? (
       <>
         <div
-          className="fixed z-40 flex flex-col items-stretch pointer-events-none"
+          className="nc-mobile-topbar-wrap nc-layout-topbar fixed z-40 flex flex-col items-stretch pointer-events-none"
           style={{
-            top: `calc(${isShortLandscape ? 6 : 12}px + env(safe-area-inset-top, 0px))`,
-            left: 'max(12px, env(safe-area-inset-left, 0px))',
-            right: 'max(12px, env(safe-area-inset-right, 0px))',
+            top: `calc(${isShortLandscape ? 0.375 : 0.75}rem + env(safe-area-inset-top, 0px))`,
+            left: 'max(var(--edge), env(safe-area-inset-left, 0px))',
+            right: 'max(var(--edge), env(safe-area-inset-right, 0px))',
           }}
         >
           <div
@@ -675,18 +722,20 @@ export default function CommandPill({
             className={s.mobileBarClass}
           >
             {/* Row 1: Back | Location | GPS */}
-            <div className="flex items-center gap-[10px] w-full">
+            <div className="flex items-center gap-[0.625rem] w-full">
               <button
                 ref={backBtnRef}
                 data-topbar-back="true"
                 data-clickable="true"
+                data-surface=""
+                style={{ '--i': 0 }}
                 type="button"
                 onClick={onResetToLanding}
                 title="Back to landing view"
                 aria-label="Back to landing view"
                 className={s.mobileBackBtnClass}
               >
-                <ArrowLeft size={18} aria-hidden="true" />
+                <ArrowLeft size={18} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
               </button>
 
               <form onSubmit={handleFormSubmit} className="flex-1 min-w-0">
@@ -702,7 +751,8 @@ export default function CommandPill({
                   aria-label="Active district search"
                   disabled={isLoading}
                   data-clickable="true"
-                  style={s.topbarLocationStyle}
+                  data-surface=""
+                  style={{ ...s.topbarLocationStyle, '--i': 0 }}
                   className={s.mobileInputClass}
                 />
               </form>
@@ -712,20 +762,23 @@ export default function CommandPill({
                 onClick={onDetectGps}
                 disabled={isLoading}
                 data-clickable="true"
+                data-surface=""
+                style={{ '--i': 0 }}
                 title="Detect my current district via GPS"
                 aria-label="Detect my current district via GPS"
                 className={s.mobileGpsBtnClass}
               >
-                <LocateFixed size={17} aria-hidden="true" />
+                <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
               </button>
             </div>
 
             {/* Row 2: Date & Time | Category Dropdown */}
-            <div className="flex items-center gap-[10px] w-full">
+            <div className="flex items-center gap-[0.625rem] w-full">
               <button
                 ref={dateTimeTriggerRef}
                 type="button"
                 data-clickable="true"
+                data-surface=""
                 data-open={isPickerOpen ? 'true' : 'false'}
                 aria-expanded={isPickerOpen}
                 aria-haspopup="dialog"
@@ -735,18 +788,19 @@ export default function CommandPill({
                   setIsPickerOpen((prev) => !prev);
                 }}
                 className={s.mobileDtBtnClass}
-                style={s.mobileDtBtnStyle}
+                style={{ ...s.mobileDtBtnStyle, '--i': 0 }}
               >
                 <Calendar
                   size={16}
                   strokeWidth={1.75}
                   color="var(--cream)"
+                  style={{ width: '1rem', height: '1rem' }}
                   className="shrink-0"
                   aria-hidden="true"
                 />
                 <span
                   className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
-                  style={{ gap: '4px', whiteSpace: 'nowrap' }}
+                  style={{ gap: '0.25rem', whiteSpace: 'nowrap' }}
                 >
                   <span style={s.mobileDatetimeTextStyle}>
                     {formatTopBarDate(selectedDate)}
@@ -771,6 +825,8 @@ export default function CommandPill({
                   className="shrink-0"
                   aria-hidden="true"
                   style={{
+                    width: '0.9375rem',
+                    height: '0.9375rem',
                     marginLeft: 'auto',
                     transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                     transition: 'transform 150ms ease',
@@ -784,6 +840,7 @@ export default function CommandPill({
                     ref={categoryTriggerRef}
                     type="button"
                     data-clickable="true"
+                    data-surface=""
                     data-open={isCategoryOpen ? 'true' : 'false'}
                     aria-haspopup="listbox"
                     aria-expanded={isCategoryOpen}
@@ -795,14 +852,15 @@ export default function CommandPill({
                     }}
                     className="nc-lift shrink-0"
                     style={{
+                      '--i': 0,
                       position: 'relative',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'space-between',
-                      gap: '4px',
-                      width: '116px',
-                      height: '48px',
-                      padding: '0 10px',
+                      gap: '0.25rem',
+                      width: '7.25rem',
+                      height: '3rem',
+                      padding: '0 0.625rem',
                       cursor: 'pointer',
                       color: 'var(--cream)',
                       ...s.mobileCategoryTextStyle,
@@ -816,6 +874,8 @@ export default function CommandPill({
                       className="shrink-0"
                       aria-hidden="true"
                       style={{
+                        width: '0.9375rem',
+                        height: '0.9375rem',
                         transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                         transition: 'transform 150ms ease',
                       }}
@@ -834,12 +894,12 @@ export default function CommandPill({
                         position: 'absolute',
                         top: '100%',
                         right: 0,
-                        width: '148px',
+                        width: '9.25rem',
                         zIndex: 50,
-                        '--lift-shadow': '4px',
+                        '--lift-shadow': '0.25rem',
                         pointerEvents: isCategoryOpen ? 'auto' : 'none',
                         clipPath: isCategoryRevealed
-                          ? 'inset(0 -8px -8px 0)'
+                          ? 'inset(0 -0.5rem -0.5rem 0)'
                           : 'inset(0 0 100% 0)',
                         transition: prefersReducedMotion()
                           ? 'none'
@@ -863,8 +923,8 @@ export default function CommandPill({
                               display: 'flex',
                               alignItems: 'center',
                               justifyContent: 'flex-start',
-                              height: '42px',
-                              padding: '0 12px',
+                              height: '2.625rem',
+                              padding: '0 0.75rem',
                               border: 'none',
                               borderTop: idx > 0 ? '1px solid var(--line)' : 'none',
                               borderRadius: 0,
@@ -906,42 +966,44 @@ export default function CommandPill({
       </>
     ) : (
       <div
-        className="fixed z-40 flex flex-col items-stretch pointer-events-none"
+        className="nc-mobile-topbar-wrap nc-layout-topbar fixed z-40 flex flex-col items-stretch pointer-events-none"
         style={{
-          top: `calc(${isShortLandscape ? 6 : 12}px + env(safe-area-inset-top, 0px))`,
-          left: 'max(12px, env(safe-area-inset-left, 0px))',
-          right: 'max(12px, env(safe-area-inset-right, 0px))',
+          top: `calc(${isShortLandscape ? 0.375 : 0.75}rem + env(safe-area-inset-top, 0px))`,
+          left: 'max(var(--edge), env(safe-area-inset-left, 0px))',
+          right: 'max(var(--edge), env(safe-area-inset-right, 0px))',
         }}
       >
         <div
+          ref={topBarRef}
           data-mobile-top-bar="true"
+          data-district-top-bar="true"
+          data-surface=""
           style={s.mobileBarStyle}
           className={s.mobileBarClass}
         >
           {/* Row 1: Back | District | GPS */}
           <form
             onSubmit={handleFormSubmit}
-            className="flex items-center h-[44px] px-[4px]"
+            className="flex items-center"
+            style={{
+              height: 'var(--row-h)',
+              margin: '-1px -1px 0 -1px',
+              width: 'calc(100% + 2px)',
+              gap: 'var(--mobile-bar-gap)',
+            }}
           >
             <button
+              ref={backBtnRef}
+              data-topbar-back="true"
               type="button"
               onClick={onResetToLanding}
               title="Back to landing view"
               aria-label="Back to landing view"
+              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
               className={s.mobileBackBtnClass}
             >
-              <ArrowLeft size={18} aria-hidden="true" />
+              <ArrowLeft size={18} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
             </button>
-
-            <div
-              style={{
-                width: '1px',
-                height: '20px',
-                backgroundColor: 'rgba(255, 255, 255, 0.12)',
-                flexShrink: 0,
-              }}
-              aria-hidden="true"
-            />
 
             <input
               ref={locationInputRef}
@@ -958,105 +1020,234 @@ export default function CommandPill({
               className={s.mobileInputClass}
             />
 
-            <div
-              style={{
-                width: '1px',
-                height: '20px',
-                backgroundColor: 'rgba(255, 255, 255, 0.12)',
-                flexShrink: 0,
-              }}
-              aria-hidden="true"
-            />
-
             <button
               type="button"
               onClick={onDetectGps}
               disabled={isLoading}
               title="Detect my current district via GPS"
               aria-label="Detect my current district via GPS"
+              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
               className={s.mobileGpsBtnClass}
             >
-              <LocateFixed size={17} aria-hidden="true" />
+              <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
             </button>
           </form>
 
           <div
             aria-hidden="true"
             style={{
+              position: 'absolute',
+              top: 'calc(var(--row-h) + var(--mobile-bar-gap) / 2 - 1px)',
+              left: 0,
+              right: 0,
               height: '1px',
-              width: '100%',
               backgroundColor: 'rgba(255, 255, 255, 0.10)',
+              pointerEvents: 'none',
             }}
           />
 
-          {/* Row 2: Date | Time */}
-          <div className="flex items-center h-[44px]">
+          {/* Row 2: Merged Date & Time | Category Dropdown */}
+          <div
+            className="flex items-center"
+            style={{
+              height: 'var(--row-h)',
+              margin: '0 -1px -1px -1px',
+              width: 'calc(100% + 2px)',
+            }}
+          >
             <button
-              ref={dateTriggerRef}
+              ref={dateTimeTriggerRef}
               type="button"
+              data-surface=""
               data-open={isPickerOpen ? 'true' : 'false'}
               aria-expanded={isPickerOpen}
               aria-haspopup="dialog"
-              aria-label="Select prediction date"
-              onClick={() => setIsPickerOpen((prev) => !prev)}
+              aria-label="Select prediction date and time"
+              onClick={() => {
+                setIsCategoryOpen(false);
+                setIsPickerOpen((prev) => !prev);
+              }}
               className={s.mobileDtBtnClass}
               style={s.mobileDtBtnStyle}
             >
               <Calendar
                 size={16}
                 strokeWidth={1.75}
-                color={isPickerOpen ? '#FFFFFF' : '#A1A1AA'}
+                style={{ width: '1rem', height: '1rem' }}
+                color={isPickerOpen ? '#FFFFFF' : '#A3A7B0'}
+                className="shrink-0"
                 aria-hidden="true"
               />
               <span
-                className="tabular-nums truncate"
-                style={s.mobileDatetimeTextStyle}
+                className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
+                style={{ gap: '0.25rem', whiteSpace: 'nowrap' }}
               >
-                {formatTopBarDate(selectedDate)}
-              </span>
-            </button>
-
-            <div
-              style={{
-                width: '1px',
-                height: '20px',
-                backgroundColor: 'rgba(255, 255, 255, 0.12)',
-                flexShrink: 0,
-              }}
-              aria-hidden="true"
-            />
-
-            <button
-              ref={timeTriggerRef}
-              type="button"
-              data-open={isPickerOpen ? 'true' : 'false'}
-              aria-expanded={isPickerOpen}
-              aria-haspopup="dialog"
-              aria-label="Select prediction hour"
-              onClick={() => setIsPickerOpen((prev) => !prev)}
-              className={s.mobileDtBtnClass}
-              style={s.mobileDtBtnStyle}
-            >
-              <Clock
-                size={16}
-                strokeWidth={1.75}
-                color={isPickerOpen ? '#FFFFFF' : '#A1A1AA'}
-                aria-hidden="true"
-              />
-              <span className="tabular-nums" style={s.mobileDatetimeTextStyle}>
-                {formatTopBarTime(selectedTime)}
+                <span style={s.mobileDatetimeTextStyle}>
+                  {formatTopBarDate(selectedDate)}
+                </span>
+                <span
+                  aria-hidden="true"
+                  style={{
+                    ...s.mobileDatetimeTextStyle,
+                    color: 'var(--min-text-2)',
+                  }}
+                >
+                  ·
+                </span>
+                <span style={s.mobileDatetimeTextStyle}>
+                  {formatTopBarTime(selectedTime)}
+                </span>
               </span>
               <ChevronDown
                 size={15}
                 strokeWidth={2}
-                color="#A1A1AA"
+                color="#A3A7B0"
+                className="shrink-0"
                 aria-hidden="true"
                 style={{
+                  width: '0.9375rem',
+                  height: '0.9375rem',
+                  marginLeft: 'auto',
                   transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                   transition: 'transform 150ms ease',
                 }}
               />
             </button>
+
+            <div
+              style={{
+                width: '1px',
+                height: '1.25rem',
+                backgroundColor: 'var(--min-border)',
+                flexShrink: 0,
+              }}
+              aria-hidden="true"
+            />
+
+            <div className="relative shrink-0" style={{ width: '7.25rem' }}>
+              <button
+                ref={categoryTriggerRef}
+                type="button"
+                data-surface=""
+                data-open={isCategoryOpen ? 'true' : 'false'}
+                aria-haspopup="listbox"
+                aria-expanded={isCategoryOpen}
+                aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
+                aria-label={`Category: ${activeChip}`}
+                onClick={() => {
+                  setIsPickerOpen(false);
+                  setIsCategoryOpen((prev) => !prev);
+                }}
+                className="w-full shrink-0"
+                style={{
+                  '--i': 1,
+                  position: 'relative',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: '0.25rem',
+                  width: '100%',
+                  height: 'var(--row-h)',
+                  padding: '0 0.75rem',
+                  background: 'transparent',
+                  border: 'none',
+                  boxShadow: 'var(--min-shadow-none)',
+                  cursor: 'pointer',
+                  ...s.mobileCategoryTextStyle,
+                }}
+              >
+                <span className="truncate">{activeChip}</span>
+                <ChevronDown
+                  size={15}
+                  strokeWidth={2}
+                  color="#A3A7B0"
+                  className="shrink-0"
+                  aria-hidden="true"
+                  style={{
+                    width: '0.9375rem',
+                    height: '0.9375rem',
+                    transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                    transition: 'transform 150ms ease',
+                  }}
+                />
+              </button>
+
+              {isCategoryMounted && (
+                <div
+                  ref={categoryMenuRef}
+                  id="mobile-category-listbox"
+                  role="listbox"
+                  aria-label="Place categories"
+                  aria-hidden={!isCategoryOpen}
+                  style={{
+                    position: 'absolute',
+                    top: 'calc(100% + 0.375rem)',
+                    right: 0,
+                    minWidth: '10rem',
+                    width: '100%',
+                    zIndex: 50,
+                    padding: '0.25rem',
+                    borderRadius: '0.75rem',
+                    background: '#121317',
+                    border: '1px solid rgba(255, 255, 255, 0.09)',
+                    boxShadow: '0 1rem 2.5rem rgba(0, 0, 0, 0.5)',
+                    pointerEvents: isCategoryOpen ? 'auto' : 'none',
+                    clipPath: isCategoryRevealed
+                      ? 'inset(0 -2.5rem -2.5rem -2.5rem round 0.75rem)'
+                      : 'inset(0 0 100% 0 round 0.75rem)',
+                    transition: prefersReducedMotion()
+                      ? 'none'
+                      : 'clip-path 160ms ease-out',
+                  }}
+                >
+                  {CHIP_GROUPS.map((group) => {
+                    const isSelected = activeChip === group;
+                    return (
+                      <button
+                        key={group}
+                        type="button"
+                        role="option"
+                        aria-selected={isSelected}
+                        onClick={() => {
+                          onSelectChip?.(group);
+                          setIsCategoryOpen(false);
+                        }}
+                        className="w-full cursor-pointer"
+                        style={{
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'space-between',
+                          height: '2.5rem',
+                          padding: '0 0.75rem',
+                          border: 'none',
+                          borderRadius: '0.5rem',
+                          background: isSelected
+                            ? 'rgba(255, 255, 255, 0.06)'
+                            : 'transparent',
+                          color: '#E8E9EC',
+                          fontFamily: 'var(--min-font-ui)',
+                          fontSize: '0.9375rem',
+                          fontWeight: 500,
+                          lineHeight: 1,
+                          textAlign: 'left',
+                        }}
+                      >
+                        <span>{group}</span>
+                        {isSelected && (
+                          <Check
+                            size={16}
+                            strokeWidth={2}
+                            color="#E8E9EC"
+                            style={{ width: '1rem', height: '1rem', flexShrink: 0 }}
+                            aria-hidden="true"
+                          />
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
           </div>
         </div>
 
@@ -1067,7 +1258,7 @@ export default function CommandPill({
             selectedTime={selectedTime}
             holidays={holidays}
             districtName={districtName}
-            triggerRefs={[dateTriggerRef, timeTriggerRef]}
+            triggerRefs={[dateTimeTriggerRef]}
             onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
             onClose={() => setIsPickerOpen(false)}
             onExited={() => setIsPickerMounted(false)}
@@ -1085,7 +1276,14 @@ export default function CommandPill({
 
   return theme === 'brutalist' ? (
     <>
-      <div className="fixed top-[20px] left-[20px] max-w-[calc(100vw-40px)] z-40 flex flex-col items-start pointer-events-none">
+      <div
+        className="nc-layout-topbar fixed z-40 flex flex-col items-start pointer-events-none"
+        style={{
+          top: 'var(--edge)',
+          left: 'var(--edge)',
+          maxWidth: 'calc(100vw - 2 * var(--edge))',
+        }}
+      >
         <div
           ref={topBarRef}
           data-district-top-bar="true"
@@ -1096,13 +1294,15 @@ export default function CommandPill({
             ref={backBtnRef}
             data-topbar-back="true"
             data-clickable="true"
+            data-surface=""
+            style={{ '--i': 0 }}
             type="button"
             onClick={onResetToLanding}
             title="Back to landing view"
             aria-label="Back to landing view"
             className={s.desktopBackBtnClass}
           >
-            <ArrowLeft size={16} aria-hidden="true" />
+            <ArrowLeft size={16} style={{ width: '1rem', height: '1rem' }} aria-hidden="true" />
           </button>
 
           <button
@@ -1110,11 +1310,13 @@ export default function CommandPill({
             onClick={onDetectGps}
             disabled={isLoading}
             data-clickable="true"
+            data-surface=""
+            style={{ '--i': 0 }}
             title="Detect my current district via GPS"
             aria-label="Detect my current district via GPS"
             className={s.desktopGpsBtnClass}
           >
-            <LocateFixed size={15} aria-hidden="true" />
+            <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
           </button>
 
           <form onSubmit={handleFormSubmit} className="min-w-0">
@@ -1126,7 +1328,8 @@ export default function CommandPill({
               aria-label="Active district search"
               disabled={isLoading}
               data-clickable="true"
-              style={s.topbarLocationStyle}
+              data-surface=""
+              style={{ ...s.topbarLocationStyle, '--i': 0 }}
               className={s.desktopInputClass}
             />
           </form>
@@ -1135,18 +1338,20 @@ export default function CommandPill({
             ref={dateTriggerRef}
             type="button"
             data-clickable="true"
+            data-surface=""
             data-open={isPickerOpen ? 'true' : 'false'}
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction date"
             onClick={() => setIsPickerOpen((prev) => !prev)}
             className="nc-lift cmd-dt-trigger shrink-0"
-            style={s.desktopDateBtnStyle}
+            style={{ ...s.desktopDateBtnStyle, '--i': 0 }}
           >
             <Calendar
               size={15}
               strokeWidth={1.75}
               color="var(--cream)"
+              style={{ width: '0.9375rem', height: '0.9375rem' }}
               aria-hidden="true"
             />
             <span className="tabular-nums" style={s.topbarDatetimeTextStyle}>
@@ -1158,18 +1363,20 @@ export default function CommandPill({
             ref={timeTriggerRef}
             type="button"
             data-clickable="true"
+            data-surface=""
             data-open={isPickerOpen ? 'true' : 'false'}
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction hour"
             onClick={() => setIsPickerOpen((prev) => !prev)}
             className="nc-lift cmd-dt-trigger shrink-0"
-            style={s.desktopTimeBtnStyle}
+            style={{ ...s.desktopTimeBtnStyle, '--i': 0 }}
           >
             <Clock
               size={15}
               strokeWidth={1.75}
               color="var(--cream)"
+              style={{ width: '0.9375rem', height: '0.9375rem' }}
               aria-hidden="true"
             />
             <span className="tabular-nums" style={s.topbarDatetimeTextStyle}>
@@ -1181,6 +1388,8 @@ export default function CommandPill({
               color="var(--cream)"
               aria-hidden="true"
               style={{
+                width: '0.875rem',
+                height: '0.875rem',
                 transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                 transition: 'transform 150ms ease',
               }}
@@ -1210,41 +1419,75 @@ export default function CommandPill({
       )}
     </>
   ) : (
-    <div className="fixed top-[20px] left-[20px] max-w-[calc(100vw-40px)] z-40 flex flex-col items-start pointer-events-none">
-      <div style={s.desktopBarStyle} className="pointer-events-auto max-w-full">
+    <div
+      className="nc-layout-topbar fixed z-40 flex flex-col items-start pointer-events-none"
+      style={{
+        top: 'var(--edge)',
+        left: 'var(--edge)',
+        maxWidth: 'calc(100vw - 2 * var(--edge))',
+      }}
+    >
+      <div
+        ref={topBarRef}
+        data-district-top-bar="true"
+        data-surface=""
+        style={s.desktopBarStyle}
+        className="pointer-events-auto max-w-full"
+      >
+        <button
+          ref={backBtnRef}
+          data-topbar-back="true"
+          type="button"
+          onClick={onResetToLanding}
+          title="Back to landing view"
+          aria-label="Back to landing view"
+          style={{
+            position: 'absolute',
+            top: '-1px',
+            left: '-1px',
+            width: 'var(--row-h)',
+            height: 'var(--row-h)',
+          }}
+          className={s.desktopBackBtnClass}
+        >
+          <ArrowLeft size={16} style={{ width: '1rem', height: '1rem' }} aria-hidden="true" />
+        </button>
+
+        <div
+          style={{
+            position: 'absolute',
+            top: '50%',
+            transform: 'translateY(-50%)',
+            left: 'calc(var(--row-h) + var(--pill-gap) / 2 - 1px)',
+            width: '1px',
+            height: '1.125rem',
+            backgroundColor: 'rgba(255, 255, 255, 0.12)',
+            pointerEvents: 'none',
+          }}
+          aria-hidden="true"
+        />
+
         <form
           onSubmit={handleFormSubmit}
-          className="flex items-center gap-[10px] flex-1 min-w-0"
+          className="flex items-center min-w-0"
+          style={{
+            position: 'absolute',
+            top: '-1px',
+            left: 'calc(var(--row-h) + var(--pill-gap) - 1px)',
+            width: 'calc(var(--row-h) + var(--pill-gap) + var(--bar-loc-w))',
+            height: 'var(--row-h)',
+          }}
         >
-          <button
-            type="button"
-            onClick={onResetToLanding}
-            title="Back to landing view"
-            aria-label="Back to landing view"
-            className={s.desktopBackBtnClass}
-          >
-            <ArrowLeft size={16} aria-hidden="true" />
-          </button>
-
-          <div
-            style={{
-              width: '1px',
-              height: '18px',
-              backgroundColor: 'rgba(255, 255, 255, 0.12)',
-              flexShrink: 0,
-            }}
-            aria-hidden="true"
-          />
-
           <button
             type="button"
             onClick={onDetectGps}
             disabled={isLoading}
             title="Detect my current district via GPS"
             aria-label="Detect my current district via GPS"
+            style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
             className={s.desktopGpsBtnClass}
           >
-            <LocateFixed size={15} aria-hidden="true" />
+            <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
           </button>
 
           <input
@@ -1254,17 +1497,25 @@ export default function CommandPill({
             placeholder="Search district..."
             aria-label="Active district search"
             disabled={isLoading}
-            style={s.desktopInputStyle}
+            style={{
+              ...s.desktopInputStyle,
+              height: 'var(--row-h)',
+              paddingLeft: 'var(--pill-gap)',
+            }}
             className={s.desktopInputClass}
           />
         </form>
 
         <div
           style={{
+            position: 'absolute',
+            top: '50%',
+            transform: 'translateY(-50%)',
+            left: 'calc(2 * var(--row-h) + 2.5 * var(--pill-gap) + var(--bar-loc-w) - 1px)',
             width: '1px',
-            height: '18px',
+            height: '1.125rem',
             backgroundColor: 'rgba(255, 255, 255, 0.12)',
-            flexShrink: 0,
+            pointerEvents: 'none',
           }}
           aria-hidden="true"
         />
@@ -1283,7 +1534,8 @@ export default function CommandPill({
           <Calendar
             size={15}
             strokeWidth={1.75}
-            color={isPickerOpen ? '#FFFFFF' : '#A1A1AA'}
+            style={{ width: '0.9375rem', height: '0.9375rem' }}
+            color={isPickerOpen ? '#FFFFFF' : '#A3A7B0'}
             aria-hidden="true"
           />
           <span className="tabular-nums" style={s.topbarDatetimeTextStyle}>
@@ -1295,8 +1547,8 @@ export default function CommandPill({
             style={{
               position: 'absolute',
               bottom: '1px',
-              left: '12px',
-              right: '12px',
+              left: '0.75rem',
+              right: '0.75rem',
               height: '1px',
               background:
                 'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%)',
@@ -1308,10 +1560,14 @@ export default function CommandPill({
 
         <div
           style={{
+            position: 'absolute',
+            top: '50%',
+            transform: 'translateY(-50%)',
+            left: 'calc(2 * var(--row-h) + 3.5 * var(--pill-gap) + var(--bar-loc-w) + var(--bar-date-w) - 1px)',
             width: '1px',
-            height: '18px',
-            backgroundColor: 'rgba(255, 255, 255, 0.12)',
-            flexShrink: 0,
+            height: '1.125rem',
+            backgroundColor: 'var(--min-border)',
+            pointerEvents: 'none',
           }}
           aria-hidden="true"
         />
@@ -1330,7 +1586,8 @@ export default function CommandPill({
           <Clock
             size={15}
             strokeWidth={1.75}
-            color={isPickerOpen ? '#FFFFFF' : '#A1A1AA'}
+            style={{ width: '0.9375rem', height: '0.9375rem' }}
+            color={isPickerOpen ? '#FFFFFF' : '#A3A7B0'}
             aria-hidden="true"
           />
           <span className="tabular-nums" style={s.topbarDatetimeTextStyle}>
@@ -1339,9 +1596,11 @@ export default function CommandPill({
           <ChevronDown
             size={14}
             strokeWidth={2}
-            color="#A1A1AA"
+            color="#A3A7B0"
             aria-hidden="true"
             style={{
+              width: '0.875rem',
+              height: '0.875rem',
               transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
               transition: 'transform 150ms ease',
             }}
@@ -1352,8 +1611,8 @@ export default function CommandPill({
             style={{
               position: 'absolute',
               bottom: '1px',
-              left: '12px',
-              right: '12px',
+              left: '0.75rem',
+              right: '0.75rem',
               height: '1px',
               background:
                 'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%)',
