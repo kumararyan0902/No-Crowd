@@ -495,7 +495,7 @@ export default function PlacesPanel({
         </button>
 
         <div
-          aria-hidden={sheetState !== 'expanded'}
+          aria-hidden={sheetState === 'collapsed'}
           className="mobile-sheet-scroll overflow-y-auto px-[1rem] pb-[1rem]"
           style={{
             overscrollBehavior: 'contain',
