@@ -437,7 +437,7 @@ export default function PlacesPanel({
         ref={sheetRef}
         data-surface="side-card"
         aria-label="District places summary"
-        aria-hidden={sheetState === 'hidden'}
+        inert={sheetState === 'hidden'}
         data-mobile-bottom-dock="sheet"
         data-sheet-state={sheetState}
         data-sheet-pref={sheetPref}

@@ -888,7 +888,7 @@ export default function CommandPill({
                       id="mobile-category-listbox"
                       role="listbox"
                       aria-label="Place categories"
-                      aria-hidden={!isCategoryOpen}
+                      inert={!isCategoryOpen}
                       className="nc-lift nc-cat-menu"
                       style={{
                         position: 'absolute',
@@ -916,6 +916,7 @@ export default function CommandPill({
                             aria-selected={isSelected}
                             onClick={() => {
                               onSelectChip?.(group);
+                              categoryTriggerRef.current?.focus();
                               setIsCategoryOpen(false);
                             }}
                             className="nc-cat-menu-item w-full cursor-pointer"
@@ -1178,7 +1179,7 @@ export default function CommandPill({
                   id="mobile-category-listbox"
                   role="listbox"
                   aria-label="Place categories"
-                  aria-hidden={!isCategoryOpen}
+                  inert={!isCategoryOpen}
                   style={{
                     position: 'absolute',
                     top: 'calc(100% + 0.375rem)',
@@ -1210,6 +1211,7 @@ export default function CommandPill({
                         aria-selected={isSelected}
                         onClick={() => {
                           onSelectChip?.(group);
+                          categoryTriggerRef.current?.focus();
                           setIsCategoryOpen(false);
                         }}
                         className="w-full cursor-pointer"
