@@ -17,9 +17,13 @@ const CATEGORY_CAPS = {
   highway: 6,
 };
 
-function classifyOverpassElement(tags = {}) {
+export function classifyOverpassElement(tags = {}) {
   if (tags.amenity === 'place_of_worship') return 'temple';
-  if (tags.natural === 'beach' || tags.tourism === 'attraction') return 'beach';
+  if (tags.natural === 'beach') return 'beach';
+  if (tags.tourism === 'attraction') {
+    const name = `${tags.name || ''} ${tags['name:en'] || ''}`;
+    return /\bbeach\b/i.test(name) ? 'beach' : 'sight';
+  }
   if (tags.amenity === 'marketplace' || tags.shop === 'mall') return 'market';
   if (tags.railway === 'station' || tags.amenity === 'bus_station') return 'transit';
   if (
@@ -100,10 +104,11 @@ function buildFallbackHotspots(district) {
   ];
 }
 
-function curateHotspots(elements, district) {
+export function curateHotspots(elements, district) {
   const byCategory = {
     temple: [],
     beach: [],
+    sight: [],
     market: [],
     transit: [],
     highway: [],

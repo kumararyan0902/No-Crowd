@@ -4,32 +4,43 @@
  * through emerald, teal, ocean blue, and indigo to deep violet (#7212A6) at t = 1.0.
  */
 
-const VIRIDIS_STOPS = [
-  { t: 0.0, rgba: [118, 212, 82, 108] }, // #76D452, alpha 0.42
-  { t: 0.18, rgba: [53, 183, 121, 125] }, // #35B779, alpha 0.49
-  { t: 0.36, rgba: [33, 145, 140, 148] }, // #21918C, alpha 0.58
-  { t: 0.54, rgba: [49, 104, 142, 172] }, // #31688E, alpha 0.67
-  { t: 0.72, rgba: [68, 57, 131, 198] }, // #443983, alpha 0.78
-  { t: 0.88, rgba: [92, 26, 142, 218] }, // #5C1A8E, alpha 0.85
-  { t: 1.0, rgba: [114, 18, 166, 232] }, // #7212A6, alpha 0.91
-];
+const PALETTES = {
+  minimal: [
+    { t: 0.0, rgba: [118, 212, 82, 108] }, // #76D452, alpha 0.42
+    { t: 0.18, rgba: [53, 183, 121, 125] }, // #35B779, alpha 0.49
+    { t: 0.36, rgba: [33, 145, 140, 148] }, // #21918C, alpha 0.58
+    { t: 0.54, rgba: [49, 104, 142, 172] }, // #31688E, alpha 0.67
+    { t: 0.72, rgba: [68, 57, 131, 198] }, // #443983, alpha 0.78
+    { t: 0.88, rgba: [92, 26, 142, 218] }, // #5C1A8E, alpha 0.85
+    { t: 1.0, rgba: [114, 18, 166, 232] }, // #7212A6, alpha 0.91
+  ],
+  brutalist: [
+    { t: 0.0, rgba: [134, 239, 172, 108] }, // #86EFAC, alpha 0.42
+    { t: 0.18, rgba: [145, 218, 201, 125] }, // #91DAC9, alpha 0.49
+    { t: 0.36, rgba: [156, 197, 230, 148] }, // #9CC5E6, alpha 0.58
+    { t: 0.54, rgba: [170, 175, 252, 172] }, // #AAAFFC, alpha 0.67
+    { t: 0.72, rgba: [194, 154, 251, 198] }, // #C29AFB, alpha 0.78
+    { t: 0.88, rgba: [216, 135, 250, 218] }, // #D887FA, alpha 0.85
+    { t: 1.0, rgba: [232, 121, 249, 232] }, // #E879F9, alpha 0.91
+  ],
+};
 
 const MAX_FIELD_DIM = 320;
 const MAX_CLIP_DIM = 1024;
 const W_BASE = 0.15;
 const V_BASE = 0.04;
 
-function buildViridisLut() {
+function buildViridisLut(stops = PALETTES.brutalist) {
   const lut = new Uint8ClampedArray(256 * 4);
   for (let i = 0; i < 256; i++) {
     const t = i / 255;
-    let s0 = VIRIDIS_STOPS[0];
-    let s1 = VIRIDIS_STOPS[VIRIDIS_STOPS.length - 1];
+    let s0 = stops[0];
+    let s1 = stops[stops.length - 1];
 
-    for (let k = 0; k < VIRIDIS_STOPS.length - 1; k++) {
-      if (t >= VIRIDIS_STOPS[k].t && t <= VIRIDIS_STOPS[k + 1].t) {
-        s0 = VIRIDIS_STOPS[k];
-        s1 = VIRIDIS_STOPS[k + 1];
+    for (let k = 0; k < stops.length - 1; k++) {
+      if (t >= stops[k].t && t <= stops[k + 1].t) {
+        s0 = stops[k];
+        s1 = stops[k + 1];
         break;
       }
     }
@@ -45,7 +56,16 @@ function buildViridisLut() {
   return lut;
 }
 
-export const VIRIDIS_LUT = buildViridisLut();
+const VIRIDIS_LUTS = {
+  minimal: buildViridisLut(PALETTES.minimal),
+  brutalist: buildViridisLut(PALETTES.brutalist),
+};
+
+export const VIRIDIS_LUT = VIRIDIS_LUTS.brutalist;
+
+export function getViridisLut(theme = 'brutalist') {
+  return VIRIDIS_LUTS[theme] || VIRIDIS_LUTS.brutalist;
+}
 
 function rgbToHex(r, g, b) {
   return (
@@ -61,14 +81,15 @@ function rgbToHex(r, g, b) {
  * Maps a hotspot crowd_score (0-100) to exact Reversed Viridis LUT swatch colors,
  * high-contrast dark-card text colors, pill tint styles, and crowd tier label.
  */
-export function getViridisStyleForScore(score) {
+export function getViridisStyleForScore(score, theme = 'brutalist') {
+  const lut = getViridisLut(theme);
   const numericScore = Number.isFinite(Number(score)) ? Number(score) : 0;
   const t = Math.min(1, Math.max(0, (numericScore - 15) / 80));
   const offset = Math.round(t * 255) * 4;
 
-  const r = VIRIDIS_LUT[offset];
-  const g = VIRIDIS_LUT[offset + 1];
-  const b = VIRIDIS_LUT[offset + 2];
+  const r = lut[offset];
+  const g = lut[offset + 1];
+  const b = lut[offset + 2];
   const lutHex = rgbToHex(r, g, b);
 
   let textHex = '#76D452';
@@ -208,7 +229,8 @@ export function computeMercatorBounds(polygons) {
 /**
  * Computes the continuous RGBA scalar field buffer on the fast field grid (max 320px).
  */
-export function computeViridisField(bounds, scoredHotspots) {
+export function computeViridisField(bounds, scoredHotspots, theme = 'brutalist') {
+  const lut = getViridisLut(theme);
   const { minLng, maxLng, minLat, maxLat, maxMercY, mercH, aspect } = bounds;
 
   const fieldW = aspect >= 1 ? MAX_FIELD_DIM : Math.max(64, Math.round(MAX_FIELD_DIM * aspect));
@@ -278,10 +300,10 @@ export function computeViridisField(bounds, scoredHotspots) {
       const t = Math.min(1, Math.max(0, (v - 0.04) / 0.88));
       const lutIdx = Math.round(t * 255) * 4;
       const pIdx = rowOffset + px * 4;
-      data[pIdx] = VIRIDIS_LUT[lutIdx];
-      data[pIdx + 1] = VIRIDIS_LUT[lutIdx + 1];
-      data[pIdx + 2] = VIRIDIS_LUT[lutIdx + 2];
-      data[pIdx + 3] = VIRIDIS_LUT[lutIdx + 3];
+      data[pIdx] = lut[lutIdx];
+      data[pIdx + 1] = lut[lutIdx + 1];
+      data[pIdx + 2] = lut[lutIdx + 2];
+      data[pIdx + 3] = lut[lutIdx + 3];
     }
   }
 
@@ -292,7 +314,7 @@ export function computeViridisField(bounds, scoredHotspots) {
  * Generates a district-clipped Reversed Viridis raster PNG data URL and geographic
  * quad coordinates for a MapLibre 'image' source.
  */
-export function generateDistrictViridisHeatmap(boundaryGeoJson, scoredHotspots) {
+export function generateDistrictViridisHeatmap(boundaryGeoJson, scoredHotspots, theme = 'brutalist') {
   if (typeof document === 'undefined') return null;
 
   const polygons = normalizeGeoJsonPolygons(boundaryGeoJson);
@@ -303,7 +325,7 @@ export function generateDistrictViridisHeatmap(boundaryGeoJson, scoredHotspots) 
 
   const { minLng, maxLng, minLat, maxLat, maxMercY, mercH, aspect } = bounds;
   const lngSpan = maxLng - minLng;
-  const { fieldW, fieldH, data } = computeViridisField(bounds, scoredHotspots);
+  const { fieldW, fieldH, data } = computeViridisField(bounds, scoredHotspots, theme);
 
   // Pass 1: Low-res fast scalar field canvas
   const fieldCanvas = document.createElement('canvas');

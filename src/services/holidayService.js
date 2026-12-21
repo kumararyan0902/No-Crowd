@@ -118,7 +118,7 @@ async function callGeminiTagging(prompt) {
   throw new Error('No supported Gemini model endpoint responded');
 }
 
-async function tagHolidaysWithGemini(filteredHolidays, stateName, year) {
+export async function tagHolidaysWithGemini(filteredHolidays, stateName, year) {
   if (!GEMINI_KEY || filteredHolidays.length === 0) {
     return deterministicHolidayFallback(filteredHolidays, stateName, year);
   }
@@ -136,7 +136,7 @@ Return a strict JSON array of objects, each with:
 - "holiday_date": "YYYY-MM-DD"
 - "holiday_name": string
 - "affected_districts": string[] (either ["ALL"] for statewide/national surges, or specific district names in ${stateName})
-- "affected_categories": subset of ["temple", "beach", "market", "transit", "highway"]
+- "affected_categories": subset of ["temple", "beach", "sight", "market", "transit", "highway"]
 - "crowd_boost": integer between 25 and 55
 
 Holidays JSON:
@@ -165,7 +165,7 @@ ${JSON.stringify(condensed)}
         affected_categories:
           Array.isArray(item.affected_categories) && item.affected_categories.length > 0
             ? item.affected_categories
-            : ['temple', 'market', 'transit'],
+            : ['temple', 'sight', 'market', 'transit'],
         crowd_boost: Math.max(25, Math.min(55, Number(item.crowd_boost) || 35)),
       }));
 

@@ -223,7 +223,7 @@ export function getCrowdLevel(timeScore) {
  * and applies popularity/{slug}.json overrides before scoreHotspots runs.
  */
 export function prepareDistrictPlaces(rawPlaces = [], popularityEntries = null) {
-  const hasPopularityData = Array.isArray(popularityEntries);
+  const hasPopularityData = Array.isArray(popularityEntries) && popularityEntries.length > 0;
 
   const normalized = [];
   for (let i = 0; i < rawPlaces.length; i++) {

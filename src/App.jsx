@@ -7,6 +7,8 @@ import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
 import HotspotCard from './components/HotspotCard';
+import ThemeSlider from './components/ThemeSlider';
+import { useTheme } from './theme/ThemeContext.jsx';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
 import { getCurrentHourTimeString, getDistrictSlug } from './utils/dateTimeHelpers';
 import { prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
@@ -47,7 +49,41 @@ async function loadDistrictStaticData(districtName) {
   return result;
 }
 
+const STYLES = {
+  minimal: {
+    landingBg: 'min-landing-bg',
+    districtBg: 'bg-[#0B0C0F]',
+    loadingPillClass: '',
+    loadingPillStyle: {
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      borderRadius: '1rem',
+      boxShadow: '0 1.5rem 3.75rem rgba(0, 0, 0, 0.5)',
+      padding: '0.625rem 1.125rem',
+      fontFamily: 'var(--min-font-ui)',
+      fontSize: '0.8125rem',
+      fontWeight: 500,
+      color: 'var(--min-text)',
+    },
+  },
+  brutalist: {
+    landingBg: 'bg-[var(--page)]',
+    districtBg: 'bg-[#0E0E10]',
+    loadingPillClass: 'nc-box',
+    loadingPillStyle: {
+      boxShadow: 'none',
+      fontFamily: 'var(--font-body)',
+      padding: '0.625rem 1.125rem',
+      fontSize: '0.8125rem',
+      fontWeight: 500,
+      color: '#F4F4F5',
+    },
+  },
+};
+
 export default function App() {
+  const { theme } = useTheme();
+  const s = STYLES[theme];
   const todayStr = useMemo(() => getTodayDateString(), []);
   const initialTimeStr = useMemo(() => getCurrentHourTimeString(), []);
 
@@ -361,17 +397,18 @@ export default function App() {
 
     const updateDockClearance = () => {
       if (window.innerWidth >= 1024) return;
+      const isCompactMobile = window.innerWidth <= 767;
       if (mobileSheetState === 'hidden') {
         document.documentElement.style.setProperty(
           '--mobile-dock-clearance',
-          'calc(12px + env(safe-area-inset-bottom, 0px))'
+          isCompactMobile ? '12px' : 'calc(12px + env(safe-area-inset-bottom, 0px))'
         );
         return;
       }
       if (mobileSheetState === 'collapsed') {
         document.documentElement.style.setProperty(
           '--mobile-dock-clearance',
-          'calc(64px + env(safe-area-inset-bottom, 0px))'
+          isCompactMobile ? '64px' : 'calc(64px + env(safe-area-inset-bottom, 0px))'
         );
         return;
       }
@@ -398,17 +435,18 @@ export default function App() {
       window.removeEventListener('resize', updateDockClearance);
       observer?.disconnect();
     };
-  }, [viewMode, mobileSheetState, scoredHotspots, activeChip, hasPopularityData]);
+  }, [viewMode, mobileSheetState, scoredHotspots, activeChip, hasPopularityData, theme]);
 
   return (
     <main
       className={`relative w-screen h-[100dvh] overflow-hidden ${
-        viewMode === 'district' ? 'bg-[#0E0E10]' : 'bg-[#111113]'
+        viewMode === 'district' ? s.districtBg : s.landingBg
       }`}
     >
       {/* Screen 2: District Heat Map (never mounted on landing page) */}
       {viewMode === 'district' && (
         <CrowdMap
+          key={theme}
           viewMode={viewMode}
           district={district}
           hasRichPlaces={hasRichPlaces}
@@ -442,11 +480,14 @@ export default function App() {
         onResetToLanding={handleResetToLanding}
         isLoading={isLoading}
         errorMessage={errorMessage}
+        activeChip={activeChip}
+        onSelectChip={handleSelectChip}
       />
 
       {/* Screen 1 Footer & About Modal */}
       <LandingFooter visible={viewMode === 'landing'} onOpenAbout={handleOpenAbout} />
       <AboutModal isOpen={aboutOpen} onClose={handleCloseAbout} />
+      {viewMode === 'landing' && <ThemeSlider placement="home" />}
 
       {/* Screen 2 District Overlays */}
       {viewMode === 'district' && (
@@ -469,21 +510,11 @@ export default function App() {
 
           <CrowdLegend />
 
+          <ThemeSlider placement="district" />
+
           {isLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
-              <div
-                style={{
-                  background: 'rgba(18, 19, 24, 0.88)',
-                  backdropFilter: 'blur(12px)',
-                  WebkitBackdropFilter: 'blur(12px)',
-                  border: '1px solid rgba(255, 255, 255, 0.12)',
-                  borderRadius: '9999px',
-                  padding: '10px 18px',
-                  fontSize: '13px',
-                  fontWeight: 500,
-                  color: '#F4F4F5',
-                }}
-              >
+              <div className={s.loadingPillClass} style={s.loadingPillStyle}>
                 Loading district map...
               </div>
             </div>

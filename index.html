@@ -4,14 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>No Crowd — District Crowd Radar</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <script>
+      (function () {
+        var theme = 'brutalist'; // default theme (final)
+        try {
+          var stored = window.localStorage.getItem('nocrowd-theme');
+          if (stored === 'minimal' || stored === 'brutalist') theme = stored;
+        } catch (e) {}
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
   </head>
-  <body class="bg-[#111113] text-[#F4F4F5] overflow-hidden select-none antialiased">
+  <body class="bg-[var(--page)] text-[#F4F4F5] overflow-hidden select-none antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

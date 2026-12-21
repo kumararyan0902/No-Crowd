@@ -149,15 +149,19 @@ export function clampViewYearMonth(year, month) {
 }
 
 /**
- * Mirrors crowdScoring.js affected_districts matching so holiday dots align with scoring.
+ * Shared affected_districts matcher used by holiday scoring and calendar dots.
  */
 export function matchesDistrict(affectedDistricts, districtName) {
+  const normalizedTarget = (districtName || '').toLowerCase().trim();
+  if (!normalizedTarget) {
+    return false;
+  }
   if (!Array.isArray(affectedDistricts) || affectedDistricts.length === 0) {
     return true;
   }
-  const normalizedTarget = (districtName || '').toLowerCase().trim();
   return affectedDistricts.some((entry) => {
     const val = String(entry || '').toLowerCase().trim();
+    if (!val) return false;
     return (
       val === 'all' ||
       val === normalizedTarget ||
