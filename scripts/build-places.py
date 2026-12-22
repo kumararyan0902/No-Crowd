@@ -220,3 +220,31 @@ out = here / "output" / f"places-{district}-ranked.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps(final, indent=2, ensure_ascii=False), encoding="utf-8")
 print(f"Saved {out}")
+
+# App export: never overwrites existing district files
+public = here.parent / "public" / "data"
+places_file = public / f"{district.lower()}-places.json"
+popularity_file = public / "popularity" / f"{district.lower()}.json"
+if places_file.exists() or popularity_file.exists():
+    print(f"App files for {district} already exist, left untouched")
+else:
+    def app_type(p):
+        return "place_of_worship" if p["type"] == "worship" else p["type"]
+
+    def popularity(p):
+        if p["sitelinks"] >= 10:
+            return 3
+        return 2 if p["sitelinks"] > 0 or p["source"] == "override" else 1
+
+    extras = [p for p in final if p["source"] == "override"]
+    listed = {(p["name"], p["type"]) for p in final}
+    rest = [p for p in unique if (p["name"], p["type"]) not in listed and p["name"] not in hidden
+            and not any(same_place(p, e, 300, 0.8) for e in extras)]
+    places = [{"lat": round(p["lat"], 7), "lng": round(p["lon"], 7), "type": app_type(p),
+               "name": p["name"], "name_en": None} for p in final + rest]
+    entries = [{"name": p["name"], "type": app_type(p), "lat": p["lat"], "lng": p["lon"],
+                "popularity": popularity(p)} for p in final]
+    popularity_file.parent.mkdir(parents=True, exist_ok=True)
+    places_file.write_text(json.dumps(places, indent=2, ensure_ascii=False), encoding="utf-8")
+    popularity_file.write_text(json.dumps(entries, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"App export: {len(places)} places, {len(entries)} with popularity")
