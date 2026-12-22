@@ -1,0 +1,19 @@
+{
+  "Puri": {
+    "add": [
+      { "name": "Swargadwar Market", "type": "market", "osm": "node/1051797070" },
+      { "name": "Raghurajpur Heritage Village", "type": "attraction", "osm": "node/4156997240" },
+      { "name": "Pipili Applique Market", "type": "market", "osm": "node/2441444585" },
+      { "name": "Lokanath Temple", "type": "worship", "osm": "node/14143970939" }
+    ],
+    "hide": ["Vimala Temple", "Model Beach", "Kuruma"],
+    "rename": { "Golden Beach, Puri": "Puri Golden Beach" }
+  },
+  "Khordha": {
+    "add": [
+      { "name": "Ekamra Haat", "type": "market", "osm": "way/421695074" }
+    ],
+    "hide": ["Banpur", "Kalabhoomi", "Tribal Museum", "Market Building", "Hathigumpha inscription"],
+    "rename": {}
+  }
+}
