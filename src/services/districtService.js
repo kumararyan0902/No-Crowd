@@ -94,6 +94,8 @@ function extractCanonicalLocation(candidate, fallbackName, fallbackState) {
  * Step 1: Cache-first district resolution (Supabase `districts` -> Nominatim).
  */
 export async function resolveDistrict(rawQuery, stateOverride = '') {
+  const aliases = { sonepur: 'Subarnapur, Odisha', deogarh: 'Debagarh, Odisha' };
+  rawQuery = aliases[String(rawQuery || '').trim().toLowerCase()] || rawQuery;
   const { primary, stateHint, fullQuery } = parseSearchInput(rawQuery);
   if (!primary) {
     throw new Error('Please enter a district or city name.');
