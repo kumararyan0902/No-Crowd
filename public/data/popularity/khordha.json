@@ -28,10 +28,10 @@
     "popularity": 2
   },
   {
-    "name": "Kanjia lake",
+    "name": "Golabai",
     "type": "attraction",
-    "lat": 20.401332,
-    "lng": 85.819734,
+    "lat": 20.0225,
+    "lng": 85.55,
     "popularity": 2
   },
   {
@@ -77,24 +77,10 @@
     "popularity": 1
   },
   {
-    "name": "Kala Bhoomi Odisha Crafts Museum",
-    "type": "museum",
-    "lat": 20.25213,
-    "lng": 85.8075541,
-    "popularity": 2
-  },
-  {
     "name": "Odisha State Museum",
     "type": "museum",
     "lat": 20.2558788,
     "lng": 85.8411761,
-    "popularity": 2
-  },
-  {
-    "name": "Tribal Research Institute Museum",
-    "type": "museum",
-    "lat": 20.2562,
-    "lng": 85.8415,
     "popularity": 2
   },
   {
@@ -109,6 +95,13 @@
     "type": "museum",
     "lat": 20.2994645,
     "lng": 85.8317449,
+    "popularity": 1
+  },
+  {
+    "name": "Regional Science Center",
+    "type": "museum",
+    "lat": 20.2938495,
+    "lng": 85.8326136,
     "popularity": 1
   },
   {

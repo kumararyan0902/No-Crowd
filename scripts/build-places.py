@@ -56,11 +56,12 @@ def osm_type(tags):
         return "market"
     if tags.get("tourism") == "museum":
         return "museum"
-    if tags.get("tourism") in ("attraction", "zoo", "viewpoint"):
+    if tags.get("tourism") in ("attraction", "zoo", "viewpoint", "theme_park"):
         return "attraction"
     return None
 
 
+containers = []
 def read_osm(boundary):
     places, by_id = [], {}
     reader = osmium.FileProcessor(pbf).with_areas().with_filter(osmium.filter.KeyFilter("tourism", "natural", "amenity", "place"))
@@ -88,6 +89,8 @@ def read_osm(boundary):
             places.append({"name": name, "type": kind, "lat": point.y, "lon": point.x,
                            "wikidata": o.tags.get("wikidata"), "sitelinks": 0,
                            "source": "osm", "detail": len(o.tags)})
+            if o.is_area() and (o.tags.get("tourism") in ("zoo", "theme_park", "attraction", "museum") or o.tags.get("amenity") == "place_of_worship"):
+                containers.append((places[-1], shapely.from_wkb(wkb.create_multipolygon(o))))
     return places, by_id
 
 
@@ -182,6 +185,21 @@ if missing:
         if p["wikidata"] in links:
             p["sitelinks"], p["source"] = links[p["wikidata"]], "osm+wikidata"
     print(f"Looked up {len(missing)} extra map items, found {len(links)}")
+
+# One venue, one dot: swallow sights that sit inside a bigger venue's outline
+absorbed = []
+for parent, shape in sorted(containers, key=lambda c: -c[1].area):
+    km2 = shape.area * 111.32 ** 2 * math.cos(math.radians(parent["lat"]))
+    if km2 > 10 or any(parent is a for a in absorbed):
+        continue
+    shapely.prepare(shape)
+    inside = [p for p in osm if p is not parent and p["type"] != "market"
+              and p["sitelinks"] <= parent["sitelinks"]
+              and shape.covers(shapely.Point(p["lon"], p["lat"]))]
+    if inside:
+        print(f"Merged into {parent['name']}: {', '.join(p['name'] for p in inside)}")
+        absorbed += inside
+        osm = [p for p in osm if not any(p is a for a in inside)]
 
 ranked = sorted(osm, key=lambda p: (-p["sitelinks"], -p["detail"], p["name"]))
 unique = []

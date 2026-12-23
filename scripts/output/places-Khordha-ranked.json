@@ -36,11 +36,11 @@
     "source": "osm+wikidata"
   },
   {
-    "name": "Kanjia lake",
-    "lat": 20.401332,
-    "lon": 85.819734,
-    "wikidata": "Q13430219",
-    "sitelinks": 6,
+    "name": "Golabai",
+    "lat": 20.0225,
+    "lon": 85.55,
+    "wikidata": "Q5578345",
+    "sitelinks": 3,
     "type": "attraction",
     "source": "wikidata"
   },
@@ -99,15 +99,6 @@
     "source": "osm"
   },
   {
-    "name": "Kala Bhoomi Odisha Crafts Museum",
-    "type": "museum",
-    "lat": 20.25213,
-    "lon": 85.8075541,
-    "wikidata": "Q55256163",
-    "sitelinks": 8,
-    "source": "osm+wikidata"
-  },
-  {
     "name": "Odisha State Museum",
     "type": "museum",
     "lat": 20.2558788,
@@ -115,15 +106,6 @@
     "wikidata": "Q7077853",
     "sitelinks": 8,
     "source": "osm+wikidata"
-  },
-  {
-    "name": "Tribal Research Institute Museum",
-    "lat": 20.2562,
-    "lon": 85.8415,
-    "wikidata": "Q7840311",
-    "sitelinks": 6,
-    "type": "museum",
-    "source": "wikidata"
   },
   {
     "name": "Gandhi Peace Center",
@@ -139,6 +121,15 @@
     "type": "museum",
     "lat": 20.2994645,
     "lon": 85.8317449,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Regional Science Center",
+    "type": "museum",
+    "lat": 20.2938495,
+    "lon": 85.8326136,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
