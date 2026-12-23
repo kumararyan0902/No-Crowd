@@ -52,7 +52,7 @@ async function loadDistrictStaticData(districtName) {
 const STYLES = {
   minimal: {
     landingBg: 'min-landing-bg',
-    districtBg: 'bg-[#0B0C0F]',
+    districtBg: 'bg-[#121317]',
     loadingPillClass: '',
     loadingPillStyle: {
       background: 'var(--min-surface)',
@@ -68,7 +68,7 @@ const STYLES = {
   },
   brutalist: {
     landingBg: 'bg-[var(--page)]',
-    districtBg: 'bg-[#0E0E10]',
+    districtBg: 'bg-[#141417]',
     loadingPillClass: 'nc-box',
     loadingPillStyle: {
       boxShadow: 'none',
@@ -446,7 +446,6 @@ export default function App() {
       {/* Screen 2: District Heat Map (never mounted on landing page) */}
       {viewMode === 'district' && (
         <CrowdMap
-          key={theme}
           viewMode={viewMode}
           district={district}
           hasRichPlaces={hasRichPlaces}
