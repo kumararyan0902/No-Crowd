@@ -16,7 +16,7 @@ import {
 import { CHIP_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
-const POPULAR_DISTRICTS = ['Puri', 'Khordha', 'Panjim', 'Margao'];
+const POPULAR_DISTRICTS = ['Puri', 'Cuttack', 'Khordha', 'Ganjam'];
 
 function prefersReducedMotion() {
   return (
@@ -670,9 +670,6 @@ export default function CommandPill({
           </form>
 
           <div className={s.homeChipsRowClass}>
-            <span className="text-[0.75rem] font-normal text-[var(--min-text-3)] mr-[0.25rem]">
-              Popular
-            </span>
             {POPULAR_DISTRICTS.map((city, idx) => (
               <Fragment key={city}>
                 {idx > 0 && (
