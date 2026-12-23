@@ -27,6 +27,42 @@
     "source": "osm"
   },
   {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 20.9325581,
+    "lon": 85.542945,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stand, Dhenkanal",
+    "type": "bus_station",
+    "lat": 20.6534069,
+    "lon": 85.5993841,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hadubereni, Kamagara high school, Dhenkanal ",
+    "type": "bus_station",
+    "lat": 20.7627774,
+    "lon": 85.5557563,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 20.6361891,
+    "lon": 85.5935872,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Haat- Weekly(Friday)",
     "type": "market",
     "lat": 20.8575836,
@@ -61,6 +97,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Dhenkanal",
+    "type": "station",
+    "lat": 20.6767247,
+    "lon": 85.5901721,
+    "wikidata": "Q22135019",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hindol Road",
+    "type": "station",
+    "lat": 20.7684042,
+    "lon": 85.4239195,
+    "wikidata": "Q63371000",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Joranda Road",
+    "type": "station",
+    "lat": 20.6222861,
+    "lon": 85.6418336,
+    "wikidata": "Q63370837",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sadashibapur",
+    "type": "station",
+    "lat": 20.7356727,
+    "lon": 85.5056083,
+    "wikidata": "Q63370997",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shyama Charanpur",
+    "type": "station",
+    "lat": 20.6376351,
+    "lon": 85.6196251,
+    "wikidata": "Q63370840",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
   },
   {
     "name": "Kapilash Temple",

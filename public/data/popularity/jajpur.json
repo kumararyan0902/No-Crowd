@@ -1,5 +1,12 @@
 [
   {
+    "name": "Sukinda Airfield",
+    "type": "airport",
+    "lat": 21.0322111,
+    "lng": 85.7542187,
+    "popularity": 2
+  },
+  {
     "name": "Pushpagiri",
     "type": "attraction",
     "lat": 20.722739,
@@ -42,11 +49,53 @@
     "popularity": 1
   },
   {
+    "name": "Utkal Point",
+    "type": "market",
+    "lat": 20.9519142,
+    "lng": 86.1305971,
+    "popularity": 1
+  },
+  {
     "name": "chadeidhara market",
     "type": "market",
     "lat": 20.8040667,
     "lng": 86.05578,
     "popularity": 1
+  },
+  {
+    "name": "Jajpur Keonjhar Road Junction",
+    "type": "station",
+    "lat": 20.9435669,
+    "lng": 86.133103,
+    "popularity": 2
+  },
+  {
+    "name": "Baitarni Road",
+    "type": "station",
+    "lat": 20.9870591,
+    "lng": 86.2344547,
+    "popularity": 2
+  },
+  {
+    "name": "Dhanmandal",
+    "type": "station",
+    "lat": 20.6868438,
+    "lng": 86.1124226,
+    "popularity": 2
+  },
+  {
+    "name": "Jakhapura Junction",
+    "type": "station",
+    "lat": 20.9162794,
+    "lng": 86.0647151,
+    "popularity": 2
+  },
+  {
+    "name": "Tomka Jn.",
+    "type": "station",
+    "lat": 21.1077362,
+    "lng": 85.9761779,
+    "popularity": 2
   },
   {
     "name": "Biraja Temple",

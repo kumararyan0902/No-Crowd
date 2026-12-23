@@ -1,5 +1,23 @@
 [
   {
+    "name": "Jeypore",
+    "type": "airport",
+    "lat": 18.8812875,
+    "lon": 82.552768,
+    "wikidata": "Q12693189",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jeypore Airport",
+    "type": "airport",
+    "lat": 18.879324,
+    "lon": 82.5525292,
+    "wikidata": "Q12693189",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "BONDHA MARKET PLACE",
     "type": "attraction",
     "lat": 18.5127696,
@@ -45,19 +63,64 @@
     "source": "osm"
   },
   {
-    "name": "Jeypore market",
-    "type": "market",
-    "lat": 18.8587117,
-    "lon": 82.5725311,
+    "name": "Damanjodi Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7610321,
+    "lon": 82.8980199,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
   },
   {
-    "name": "Thursday Onukudelli Market",
+    "name": "Koraput bus station",
+    "type": "bus_station",
+    "lat": 18.8124896,
+    "lon": 82.7116976,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "OSRTC Bus Terminal",
+    "type": "bus_station",
+    "lat": 18.7165533,
+    "lon": 82.847267,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Semiliguda Bus Stand",
+    "type": "bus_station",
+    "lat": 18.7065017,
+    "lon": 82.8536473,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "damanjodi bus terminal",
+    "type": "bus_station",
+    "lat": 18.7591775,
+    "lon": 82.8985369,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gruhlaxmi The Shopper's Palace",
     "type": "market",
-    "lat": 18.5156019,
-    "lon": 82.4314181,
+    "lat": 18.7030107,
+    "lon": 82.8475992,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "dmj mall",
+    "type": "market",
+    "lat": 18.7603881,
+    "lon": 82.917044,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -106,6 +169,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Koraput Junction",
+    "type": "station",
+    "lat": 18.7920432,
+    "lon": 82.718925,
+    "wikidata": "Q12421373",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Baiguda",
+    "type": "station",
+    "lat": 18.8272132,
+    "lon": 82.9656737,
+    "wikidata": "Q25549084",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Damanjodi",
+    "type": "station",
+    "lat": 18.7694958,
+    "lon": 82.8653924,
+    "wikidata": "Q31292738",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dumuriput",
+    "type": "station",
+    "lat": 18.7804557,
+    "lon": 82.8040183,
+    "wikidata": "Q31294256",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jeypore",
+    "type": "station",
+    "lat": 18.896046,
+    "lon": 82.5539664,
+    "wikidata": "Q63356413",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
   },
   {
     "name": "Neelkantheswar Temple",

@@ -90,6 +90,51 @@
     "source": "osm"
   },
   {
+    "name": "Bus to Puri station",
+    "type": "bus_station",
+    "lat": 19.7933187,
+    "lon": 85.8186734,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kakatpur New Bus Stand",
+    "type": "bus_station",
+    "lat": 20.0066486,
+    "lon": 86.1878812,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Konark Bus Stand",
+    "type": "bus_station",
+    "lat": 19.891183,
+    "lon": 86.1021442,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Malatipatpur Bus Stand",
+    "type": "bus_station",
+    "lat": 19.8661473,
+    "lon": 85.8293361,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nimapara Bus Stand",
+    "type": "bus_station",
+    "lat": 20.0668733,
+    "lon": 85.990804,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Pipili Applique Market",
     "type": "market",
     "lat": 20.1200208,
@@ -97,6 +142,24 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "override"
+  },
+  {
+    "name": "Reliance Smart Bazaar",
+    "type": "market",
+    "lat": 19.8091116,
+    "lon": 85.8228349,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Reliance Smart Point",
+    "type": "market",
+    "lat": 20.0072892,
+    "lon": 86.1861549,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
   },
   {
     "name": "Swargadwar Market",
@@ -142,6 +205,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Puri",
+    "type": "station",
+    "lat": 19.8079337,
+    "lon": 85.8377905,
+    "wikidata": "Q7261236",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sakhigopal",
+    "type": "station",
+    "lat": 19.9427763,
+    "lon": 85.8160362,
+    "wikidata": "Q5451747",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jenapur Road",
+    "type": "station",
+    "lat": 20.0182016,
+    "lon": 85.7863296,
+    "wikidata": "Q63370818",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Malatipatpur",
+    "type": "station",
+    "lat": 19.8657782,
+    "lon": 85.8314557,
+    "wikidata": "Q63370807",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Janakadeipur",
+    "type": "station",
+    "lat": 19.8894616,
+    "lon": 85.8191164,
+    "wikidata": "Q63370809",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
   },
   {
     "name": "Jagannath Temple",

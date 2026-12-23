@@ -1,5 +1,23 @@
 [
   {
+    "name": "Boudh bus stand",
+    "type": "bus_station",
+    "lat": 20.8383598,
+    "lon": 84.3221303,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Purunakatak",
+    "type": "station",
+    "lat": 20.6296289,
+    "lon": 84.4326299,
+    "wikidata": "Q15269352",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Chari sambhu temple",
     "lat": 20.874982,
     "lon": 84.20538,

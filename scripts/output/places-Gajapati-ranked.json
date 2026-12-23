@@ -45,6 +45,51 @@
     "source": "osm"
   },
   {
+    "name": "Hadduhbangi Bus Stop",
+    "type": "bus_station",
+    "lat": 18.8141848,
+    "lon": 83.9448783,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kashinagar Bus Stop",
+    "type": "bus_station",
+    "lat": 18.8587319,
+    "lon": 83.8812094,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Parlakhemundi  X Roads Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7719501,
+    "lon": 84.0978152,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Parlakhemundi Bus Station",
+    "type": "bus_station",
+    "lat": 18.7872445,
+    "lon": 84.0888505,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Parlakhemundi Three Road Junction Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7734121,
+    "lon": 84.0979726,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "MARKET ZONE",
     "type": "market",
     "lat": 18.7801658,
@@ -61,6 +106,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Parlakhemundi",
+    "type": "station",
+    "lat": 18.785724,
+    "lon": 84.0816192,
+    "wikidata": "Q18129235",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bansadhara",
+    "type": "station",
+    "lat": 18.9700181,
+    "lon": 83.8227788,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Haddubhangi",
+    "type": "station",
+    "lat": 18.8216503,
+    "lon": 83.9418687,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kashinagar",
+    "type": "station",
+    "lat": 18.8570005,
+    "lon": 83.8762787,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sitapuram",
+    "type": "station",
+    "lat": 18.8152908,
+    "lon": 83.9823797,
+    "wikidata": "Q63355536",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
   },
   {
     "name": "Padmasambhava Mahavihara Monastery",

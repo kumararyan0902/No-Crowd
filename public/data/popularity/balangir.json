@@ -1,5 +1,12 @@
 [
   {
+    "name": "Nuagaon Airstrip",
+    "type": "airport",
+    "lat": 20.5123864,
+    "lng": 83.4469754,
+    "popularity": 2
+  },
+  {
     "name": "Daily Market",
     "type": "market",
     "lat": 20.4680948,
@@ -12,6 +19,41 @@
     "lat": 20.4677213,
     "lng": 82.9231708,
     "popularity": 1
+  },
+  {
+    "name": "Balangir Junction",
+    "type": "station",
+    "lat": 20.6891742,
+    "lng": 83.4943334,
+    "popularity": 2
+  },
+  {
+    "name": "Saintala",
+    "type": "station",
+    "lat": 20.4340048,
+    "lng": 83.3347371,
+    "popularity": 2
+  },
+  {
+    "name": "Badmal",
+    "type": "station",
+    "lat": 20.3849529,
+    "lng": 83.2716619,
+    "popularity": 2
+  },
+  {
+    "name": "Titlagarh Junction",
+    "type": "station",
+    "lat": 20.2853019,
+    "lng": 83.1535757,
+    "popularity": 2
+  },
+  {
+    "name": "Kantabanji",
+    "type": "station",
+    "lat": 20.4739574,
+    "lng": 82.9073006,
+    "popularity": 2
   },
   {
     "name": "Harishankar Temple",

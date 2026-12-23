@@ -1,5 +1,12 @@
 [
   {
+    "lat": 21.0322111,
+    "lng": 85.7542187,
+    "type": "airport",
+    "name": "Sukinda Airfield",
+    "name_en": null
+  },
+  {
     "lat": 20.722739,
     "lng": 86.190338,
     "type": "attraction",
@@ -42,10 +49,52 @@
     "name_en": null
   },
   {
+    "lat": 20.9519142,
+    "lng": 86.1305971,
+    "type": "market",
+    "name": "Utkal Point",
+    "name_en": null
+  },
+  {
     "lat": 20.8040667,
     "lng": 86.05578,
     "type": "market",
     "name": "chadeidhara market",
+    "name_en": null
+  },
+  {
+    "lat": 20.9435669,
+    "lng": 86.133103,
+    "type": "station",
+    "name": "Jajpur Keonjhar Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.9870591,
+    "lng": 86.2344547,
+    "type": "station",
+    "name": "Baitarni Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.6868438,
+    "lng": 86.1124226,
+    "type": "station",
+    "name": "Dhanmandal",
+    "name_en": null
+  },
+  {
+    "lat": 20.9162794,
+    "lng": 86.0647151,
+    "type": "station",
+    "name": "Jakhapura Junction",
+    "name_en": null
+  },
+  {
+    "lat": 21.1077362,
+    "lng": 85.9761779,
+    "type": "station",
+    "name": "Tomka Jn.",
     "name_en": null
   },
   {
@@ -84,10 +133,122 @@
     "name_en": null
   },
   {
+    "lat": 21.0420811,
+    "lng": 86.0128928,
+    "type": "station",
+    "name": "Baghuapal",
+    "name_en": null
+  },
+  {
+    "lat": 20.6568942,
+    "lng": 86.05915,
+    "type": "station",
+    "name": "Barithengarh",
+    "name_en": null
+  },
+  {
+    "lat": 20.6284141,
+    "lng": 86.0351983,
+    "type": "station",
+    "name": "Byree",
+    "name_en": null
+  },
+  {
+    "lat": 20.7242481,
+    "lng": 86.1172217,
+    "type": "station",
+    "name": "Haridaspur",
+    "name_en": null
+  },
+  {
+    "lat": 20.8511749,
+    "lng": 86.0656448,
+    "type": "station",
+    "name": "Jenapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.975038,
+    "lng": 86.0514034,
+    "type": "station",
+    "name": "Sukinda Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.7988428,
+    "lng": 86.072409,
+    "type": "station",
+    "name": "New Garh Madhopur",
+    "name_en": null
+  },
+  {
+    "lat": 20.8911642,
+    "lng": 86.0569364,
+    "type": "station",
+    "name": "Brahmani",
+    "name_en": null
+  },
+  {
+    "lat": 21.0076144,
+    "lng": 86.2820771,
+    "type": "station",
+    "name": "Dulakhapatna",
+    "name_en": null
+  },
+  {
+    "lat": 20.9597395,
+    "lng": 86.176728,
+    "type": "station",
+    "name": "Korai",
+    "name_en": null
+  },
+  {
     "lat": 20.9049437,
     "lng": 86.1515149,
     "type": "place_of_worship",
     "name": "Hingual Temple ,Sankhachila",
+    "name_en": null
+  },
+  {
+    "lat": 20.9956521,
+    "lng": 85.9620803,
+    "type": "station",
+    "name": "Duburi Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.9737596,
+    "lng": 85.9021288,
+    "type": "station",
+    "name": "Sukinda Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 21.0485444,
+    "lng": 85.9961424,
+    "type": "station",
+    "name": "Tomka Y Connection Block Cabin A",
+    "name_en": null
+  },
+  {
+    "lat": 20.5976269,
+    "lng": 86.2873466,
+    "type": "station",
+    "name": "Lalitgiri",
+    "name_en": null
+  },
+  {
+    "lat": 20.7073982,
+    "lng": 86.1465668,
+    "type": "station",
+    "name": "Chandikhole Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.6370063,
+    "lng": 86.2068576,
+    "type": "station",
+    "name": "Ratnagiri Road",
     "name_en": null
   },
   {

@@ -1,5 +1,12 @@
 [
   {
+    "lat": 21.5795448,
+    "lng": 84.006128,
+    "type": "airport",
+    "name": "Hirakud Airfield",
+    "name_en": null
+  },
+  {
     "lat": 21.4714816,
     "lng": 83.9916481,
     "type": "attraction",
@@ -21,24 +28,66 @@
     "name_en": null
   },
   {
-    "lat": 21.4651575,
-    "lng": 83.9741167,
-    "type": "market",
-    "name": "Golebazar Chowk",
+    "lat": 21.4953852,
+    "lng": 83.9839559,
+    "type": "bus_station",
+    "name": "Ainthapali Bus Terminal",
     "name_en": null
   },
   {
-    "lat": 21.4300832,
-    "lng": 83.8997097,
-    "type": "market",
-    "name": "Goshala Market",
+    "lat": 21.5276034,
+    "lng": 83.898798,
+    "type": "bus_station",
+    "name": "Hirakud Bus Stand",
     "name_en": null
   },
   {
-    "lat": 21.4725686,
-    "lng": 83.9612496,
+    "lat": 21.2393085,
+    "lng": 84.138219,
+    "type": "bus_station",
+    "name": "Jujomura Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 21.4951192,
+    "lng": 83.9816401,
+    "type": "bus_station",
+    "name": "Sambalpur bus station",
+    "name_en": null
+  },
+  {
+    "lat": 21.481116,
+    "lng": 83.9789803,
     "type": "market",
-    "name": "Rajiv Gandhi Market Complex",
+    "name": "Bishnu Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 21.4794769,
+    "lng": 83.978669,
+    "type": "market",
+    "name": "Jagannath Complex",
+    "name_en": null
+  },
+  {
+    "lat": 21.4739709,
+    "lng": 83.976571,
+    "type": "market",
+    "name": "Kalyan Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 21.4473392,
+    "lng": 83.9910114,
+    "type": "market",
+    "name": "Kesab Complex",
+    "name_en": null
+  },
+  {
+    "lat": 21.446952,
+    "lng": 83.9910283,
+    "type": "market",
+    "name": "Mid Town Complex",
     "name_en": null
   },
   {
@@ -46,6 +95,41 @@
     "lng": 83.974282,
     "type": "museum",
     "name": "Veer Surendra Sai Museum, Sambalpur",
+    "name_en": null
+  },
+  {
+    "lat": 21.477722,
+    "lng": 83.9761971,
+    "type": "station",
+    "name": "Sambalpur Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.0516508,
+    "lng": 84.2915621,
+    "type": "station",
+    "name": "Bamra",
+    "name_en": null
+  },
+  {
+    "lat": 21.4798269,
+    "lng": 83.905355,
+    "type": "station",
+    "name": "Hirakud",
+    "name_en": null
+  },
+  {
+    "lat": 21.476515,
+    "lng": 84.0076678,
+    "type": "station",
+    "name": "Sambalpur City",
+    "name_en": null
+  },
+  {
+    "lat": 21.4829631,
+    "lng": 83.9613243,
+    "type": "station",
+    "name": "Sambalpur Junction",
     "name_en": null
   },
   {
@@ -84,10 +168,101 @@
     "name_en": null
   },
   {
+    "lat": 21.241612,
+    "lng": 84.1343642,
+    "type": "station",
+    "name": "Jujumura",
+    "name_en": null
+  },
+  {
+    "lat": 21.6360466,
+    "lng": 84.0424879,
+    "type": "station",
+    "name": "Rengali",
+    "name_en": null
+  },
+  {
+    "lat": 22.1344126,
+    "lng": 84.4204747,
+    "type": "station",
+    "name": "Garposh",
+    "name_en": null
+  },
+  {
+    "lat": 21.0462204,
+    "lng": 84.3333106,
+    "type": "station",
+    "name": "Rairakhol",
+    "name_en": null
+  },
+  {
+    "lat": 21.095391,
+    "lng": 84.204417,
+    "type": "station",
+    "name": "Charmal",
+    "name_en": null
+  },
+  {
+    "lat": 21.5066111,
+    "lng": 84.0144923,
+    "type": "station",
+    "name": "Sarla Junction",
+    "name_en": null
+  },
+  {
+    "lat": 21.7324912,
+    "lng": 84.0396219,
+    "type": "station",
+    "name": "Lapanga",
+    "name_en": null
+  },
+  {
+    "lat": 21.5593974,
+    "lng": 84.0390808,
+    "type": "station",
+    "name": "Sason",
+    "name_en": null
+  },
+  {
+    "lat": 21.4168236,
+    "lng": 83.8575495,
+    "type": "station",
+    "name": "Godbhaga",
+    "name_en": null
+  },
+  {
+    "lat": 22.1524638,
+    "lng": 84.4603076,
+    "type": "station",
+    "name": "Sogra",
+    "name_en": null
+  },
+  {
+    "lat": 22.0934781,
+    "lng": 84.3591503,
+    "type": "station",
+    "name": "Tangarmunda",
+    "name_en": null
+  },
+  {
+    "lat": 21.4107462,
+    "lng": 84.0436246,
+    "type": "station",
+    "name": "Maneswar",
+    "name_en": null
+  },
+  {
     "lat": 21.4314424,
     "lng": 84.0140708,
     "type": "place_of_worship",
     "name": "Naksapali masjid",
+    "name_en": null
+  },
+  {
+    "lat": 22.0516909,
+    "lng": 84.2911136,
+    "type": "station",
+    "name": "Bamra Railway Station",
     "name_en": null
   },
   {
@@ -280,10 +455,24 @@
     "name_en": null
   },
   {
+    "lat": 21.4828942,
+    "lng": 83.9813305,
+    "type": "market",
+    "name": "R K Complex",
+    "name_en": null
+  },
+  {
     "lat": 21.7877958,
     "lng": 84.3632734,
     "type": "place_of_worship",
     "name": "Shiva Temple Chaitra Hill",
+    "name_en": null
+  },
+  {
+    "lat": 21.478474,
+    "lng": 83.9781264,
+    "type": "market",
+    "name": "Yamuna Complex",
     "name_en": null
   },
   {
@@ -312,6 +501,34 @@
     "lng": 83.9506875,
     "type": "place_of_worship",
     "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 21.4725686,
+    "lng": 83.9612496,
+    "type": "market",
+    "name": "Rajiv Gandhi Market Complex",
+    "name_en": null
+  },
+  {
+    "lat": 21.4696054,
+    "lng": 83.992899,
+    "type": "market",
+    "name": "Reveals Mart - Super Market",
+    "name_en": null
+  },
+  {
+    "lat": 21.4651575,
+    "lng": 83.9741167,
+    "type": "market",
+    "name": "Golebazar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.4300832,
+    "lng": 83.8997097,
+    "type": "market",
+    "name": "Goshala Market",
     "name_en": null
   },
   {

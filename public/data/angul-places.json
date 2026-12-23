@@ -1,9 +1,30 @@
 [
   {
+    "lat": 20.9105222,
+    "lng": 85.0355182,
+    "type": "airport",
+    "name": "Savitri Jindal Airport",
+    "name_en": null
+  },
+  {
     "lat": 20.8474199,
     "lng": 85.1557832,
     "type": "attraction",
     "name": "Deer Park",
+    "name_en": null
+  },
+  {
+    "lat": 20.7254676,
+    "lng": 84.5341181,
+    "type": "bus_station",
+    "name": "Athmallik Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 21.4335787,
+    "lng": 85.1923501,
+    "type": "bus_station",
+    "name": "Pallahara Bus Station",
     "name_en": null
   },
   {
@@ -14,10 +35,52 @@
     "name_en": null
   },
   {
+    "lat": 20.8457442,
+    "lng": 85.0883758,
+    "type": "market",
+    "name": "ZUDIO-Angul",
+    "name_en": null
+  },
+  {
     "lat": 20.84,
     "lng": 85.15,
     "type": "museum",
     "name": "Black Diamond Museum, Angul",
+    "name_en": null
+  },
+  {
+    "lat": 20.8602508,
+    "lng": 85.1021043,
+    "type": "station",
+    "name": "Angul",
+    "name_en": null
+  },
+  {
+    "lat": 21.0066884,
+    "lng": 84.4740594,
+    "type": "station",
+    "name": "Bamur",
+    "name_en": null
+  },
+  {
+    "lat": 20.8526478,
+    "lng": 85.256013,
+    "type": "station",
+    "name": "Budhapank",
+    "name_en": null
+  },
+  {
+    "lat": 20.9322302,
+    "lng": 85.2005822,
+    "type": "station",
+    "name": "Talcher",
+    "name_en": null
+  },
+  {
+    "lat": 20.8867714,
+    "lng": 85.2083046,
+    "type": "station",
+    "name": "Talcher Road Junction",
     "name_en": null
   },
   {
@@ -56,6 +119,41 @@
     "name_en": null
   },
   {
+    "lat": 20.8551631,
+    "lng": 84.9764052,
+    "type": "station",
+    "name": "Kerejanga",
+    "name_en": null
+  },
+  {
+    "lat": 20.9200366,
+    "lng": 84.7482064,
+    "type": "station",
+    "name": "Boinda",
+    "name_en": null
+  },
+  {
+    "lat": 20.943324,
+    "lng": 84.684665,
+    "type": "station",
+    "name": "Handapa",
+    "name_en": null
+  },
+  {
+    "lat": 20.885087,
+    "lng": 84.887597,
+    "type": "station",
+    "name": "Jarapada",
+    "name_en": null
+  },
+  {
+    "lat": 20.9842554,
+    "lng": 84.5638947,
+    "type": "station",
+    "name": "Saragipali",
+    "name_en": null
+  },
+  {
     "lat": 20.7193937,
     "lng": 84.5335703,
     "type": "place_of_worship",
@@ -81,6 +179,27 @@
     "lng": 85.138474,
     "type": "place_of_worship",
     "name": "Shiv temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.9046676,
+    "lng": 85.2167625,
+    "type": "station",
+    "name": "Talcher Thermal",
+    "name_en": null
+  },
+  {
+    "lat": 21.1102149,
+    "lng": 85.1383514,
+    "type": "station",
+    "name": "Samal",
+    "name_en": null
+  },
+  {
+    "lat": 21.0337404,
+    "lng": 85.1572019,
+    "type": "station",
+    "name": "Sunakhani",
     "name_en": null
   },
   {
@@ -116,6 +235,13 @@
     "lng": 84.8809026,
     "type": "place_of_worship",
     "name": "Budha Thakura Mandap",
+    "name_en": null
+  },
+  {
+    "lat": 21.2596313,
+    "lng": 85.1938409,
+    "type": "station",
+    "name": "Khamar",
     "name_en": null
   },
   {

@@ -1,5 +1,14 @@
 [
   {
+    "name": "Rairangpur Airstrip",
+    "type": "airport",
+    "lat": 22.3058016,
+    "lon": 86.1350932,
+    "wikidata": "Q55631113",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Barehipani Falls",
     "lat": 21.933576,
     "lon": 86.380343,
@@ -45,10 +54,28 @@
     "source": "wikidata"
   },
   {
+    "name": "ᱵᱟᱹᱨᱯᱟᱫᱟ ᱵᱚᱥ ᱥᱴᱟᱱᱰ",
+    "type": "bus_station",
+    "lat": 21.9411345,
+    "lon": 86.7292642,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Ankurpur hata jatra padia",
     "type": "market",
     "lat": 21.5924545,
     "lon": 86.6702923,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 22.1609884,
+    "lon": 86.405969,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -61,6 +88,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Bangriposi",
+    "type": "station",
+    "lat": 22.1464821,
+    "lon": 86.5400764,
+    "wikidata": "Q4855605",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhanjpur",
+    "type": "station",
+    "lat": 21.9540145,
+    "lon": 86.7344242,
+    "wikidata": "Q63369299",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Baripada",
+    "type": "station",
+    "lat": 21.9235128,
+    "lon": 86.7375453,
+    "wikidata": "Q4860783",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Badampahar",
+    "type": "station",
+    "lat": 22.0887913,
+    "lon": 86.1121185,
+    "wikidata": "Q25549050",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bahalda Road",
+    "type": "station",
+    "lat": 22.441687,
+    "lon": 86.1643225,
+    "wikidata": "Q87155068",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
   },
   {
     "name": "Kichakeshwari Temple",

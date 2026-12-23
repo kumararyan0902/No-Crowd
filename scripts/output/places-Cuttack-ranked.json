@@ -1,5 +1,14 @@
 [
   {
+    "name": "Charbatia Air Base",
+    "type": "airport",
+    "lat": 20.5481506,
+    "lon": 85.8900346,
+    "wikidata": "Q1837207",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Lalitgiri",
     "lat": 20.5894,
     "lon": 86.2506,
@@ -45,6 +54,69 @@
     "source": "osm"
   },
   {
+    "name": "Badambadi Bus Stand",
+    "type": "bus_station",
+    "lat": 20.4587134,
+    "lon": 85.8813249,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Parking Area",
+    "type": "bus_station",
+    "lat": 20.4559935,
+    "lon": 85.8802145,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Netaji Bus Terminal (CNBT)",
+    "type": "bus_station",
+    "lat": 20.4546001,
+    "lon": 85.8795219,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 20.4580458,
+    "lon": 85.884329,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Puri Bus Stand, Pala Mandap",
+    "type": "bus_station",
+    "lat": 20.4573019,
+    "lon": 85.8851031,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Baazar Kolkata",
+    "type": "market",
+    "lat": 20.4579888,
+    "lon": 85.8827609,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bhartiya Tower",
+    "type": "market",
+    "lat": 20.4596556,
+    "lon": 85.88188,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Champeswar Hata",
     "type": "market",
     "lat": 20.4335084,
@@ -54,19 +126,19 @@
     "source": "osm"
   },
   {
-    "name": "Trinath Bazar",
+    "name": "Rusipada Market Place",
     "type": "market",
-    "lat": 20.4601323,
-    "lon": 85.0764593,
+    "lat": 20.4194843,
+    "lon": 85.1965023,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
   },
   {
-    "name": "manoharpur",
+    "name": "SGBL Mega-Mart",
     "type": "market",
-    "lat": 20.4823592,
-    "lon": 86.1092175,
+    "lat": 20.4709704,
+    "lon": 85.8482118,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -106,6 +178,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Cuttack Junction",
+    "type": "station",
+    "lat": 20.4640266,
+    "lon": 85.9002044,
+    "wikidata": "Q5196924",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gopalpur Balikuda",
+    "type": "station",
+    "lat": 20.4327894,
+    "lon": 85.8786691,
+    "wikidata": "Q63371864",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ghantikal Nidhipur Railway Station",
+    "type": "station",
+    "lat": 20.5109523,
+    "lon": 85.7364046,
+    "wikidata": "Q63370832",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kapilas Road Junction",
+    "type": "station",
+    "lat": 20.5572991,
+    "lon": 85.9930663,
+    "wikidata": "Q63370320",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kathajori",
+    "type": "station",
+    "lat": 20.4504061,
+    "lon": 85.8962883,
+    "wikidata": "Q63371865",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
   },
   {
     "name": "Bhattarika Temple",

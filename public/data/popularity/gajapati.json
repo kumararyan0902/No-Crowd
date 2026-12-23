@@ -35,6 +35,41 @@
     "popularity": 1
   },
   {
+    "name": "Hadduhbangi Bus Stop",
+    "type": "bus_station",
+    "lat": 18.8141848,
+    "lng": 83.9448783,
+    "popularity": 2
+  },
+  {
+    "name": "Kashinagar Bus Stop",
+    "type": "bus_station",
+    "lat": 18.8587319,
+    "lng": 83.8812094,
+    "popularity": 2
+  },
+  {
+    "name": "Parlakhemundi  X Roads Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7719501,
+    "lng": 84.0978152,
+    "popularity": 2
+  },
+  {
+    "name": "Parlakhemundi Bus Station",
+    "type": "bus_station",
+    "lat": 18.7872445,
+    "lng": 84.0888505,
+    "popularity": 2
+  },
+  {
+    "name": "Parlakhemundi Three Road Junction Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7734121,
+    "lng": 84.0979726,
+    "popularity": 2
+  },
+  {
     "name": "MARKET ZONE",
     "type": "market",
     "lat": 18.7801658,
@@ -47,6 +82,41 @@
     "lat": 18.7804907,
     "lng": 84.0896652,
     "popularity": 1
+  },
+  {
+    "name": "Parlakhemundi",
+    "type": "station",
+    "lat": 18.785724,
+    "lng": 84.0816192,
+    "popularity": 2
+  },
+  {
+    "name": "Bansadhara",
+    "type": "station",
+    "lat": 18.9700181,
+    "lng": 83.8227788,
+    "popularity": 2
+  },
+  {
+    "name": "Haddubhangi",
+    "type": "station",
+    "lat": 18.8216503,
+    "lng": 83.9418687,
+    "popularity": 2
+  },
+  {
+    "name": "Kashinagar",
+    "type": "station",
+    "lat": 18.8570005,
+    "lng": 83.8762787,
+    "popularity": 2
+  },
+  {
+    "name": "Sitapuram",
+    "type": "station",
+    "lat": 18.8152908,
+    "lng": 83.9823797,
+    "popularity": 2
   },
   {
     "name": "Padmasambhava Mahavihara Monastery",

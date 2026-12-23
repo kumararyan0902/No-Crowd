@@ -1,9 +1,36 @@
 [
   {
+    "name": "Savitri Jindal Airport",
+    "type": "airport",
+    "lat": 20.9105222,
+    "lon": 85.0355182,
+    "wikidata": "Q18355676",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Deer Park",
     "type": "attraction",
     "lat": 20.8474199,
     "lon": 85.1557832,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Athmallik Bus Stand",
+    "type": "bus_station",
+    "lat": 20.7254676,
+    "lon": 84.5341181,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pallahara Bus Station",
+    "type": "bus_station",
+    "lat": 21.4335787,
+    "lon": 85.1923501,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -18,6 +45,15 @@
     "source": "osm"
   },
   {
+    "name": "ZUDIO-Angul",
+    "type": "market",
+    "lat": 20.8457442,
+    "lon": 85.0883758,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Black Diamond Museum, Angul",
     "lat": 20.84,
     "lon": 85.15,
@@ -25,6 +61,51 @@
     "sitelinks": 3,
     "type": "museum",
     "source": "wikidata"
+  },
+  {
+    "name": "Angul",
+    "type": "station",
+    "lat": 20.8602508,
+    "lon": 85.1021043,
+    "wikidata": "Q15181169",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bamur",
+    "type": "station",
+    "lat": 21.0066884,
+    "lon": 84.4740594,
+    "wikidata": "Q63371022",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Budhapank",
+    "type": "station",
+    "lat": 20.8526478,
+    "lon": 85.256013,
+    "wikidata": "Q63371006",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Talcher",
+    "type": "station",
+    "lat": 20.9322302,
+    "lon": 85.2005822,
+    "wikidata": "Q63371697",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Talcher Road Junction",
+    "type": "station",
+    "lat": 20.8867714,
+    "lon": 85.2083046,
+    "wikidata": "Q55634629",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
   },
   {
     "name": "Budhi Thakurani Temple",

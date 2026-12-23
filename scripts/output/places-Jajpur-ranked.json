@@ -1,5 +1,14 @@
 [
   {
+    "name": "Sukinda Airfield",
+    "type": "airport",
+    "lat": 21.0322111,
+    "lon": 85.7542187,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Pushpagiri",
     "lat": 20.722739,
     "lon": 86.190338,
@@ -54,6 +63,15 @@
     "source": "osm"
   },
   {
+    "name": "Utkal Point",
+    "type": "market",
+    "lat": 20.9519142,
+    "lon": 86.1305971,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "chadeidhara market",
     "type": "market",
     "lat": 20.8040667,
@@ -61,6 +79,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Jajpur Keonjhar Road Junction",
+    "type": "station",
+    "lat": 20.9435669,
+    "lon": 86.133103,
+    "wikidata": "Q21593132",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Baitarni Road",
+    "type": "station",
+    "lat": 20.9870591,
+    "lon": 86.2344547,
+    "wikidata": "Q63370334",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhanmandal",
+    "type": "station",
+    "lat": 20.6868438,
+    "lon": 86.1124226,
+    "wikidata": "Q31293440",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jakhapura Junction",
+    "type": "station",
+    "lat": 20.9162794,
+    "lon": 86.0647151,
+    "wikidata": "Q63370332",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tomka Jn.",
+    "type": "station",
+    "lat": 21.1077362,
+    "lon": 85.9761779,
+    "wikidata": "Q63360839",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
   },
   {
     "name": "Biraja Temple",

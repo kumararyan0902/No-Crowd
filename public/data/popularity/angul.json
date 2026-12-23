@@ -1,10 +1,31 @@
 [
   {
+    "name": "Savitri Jindal Airport",
+    "type": "airport",
+    "lat": 20.9105222,
+    "lng": 85.0355182,
+    "popularity": 2
+  },
+  {
     "name": "Deer Park",
     "type": "attraction",
     "lat": 20.8474199,
     "lng": 85.1557832,
     "popularity": 1
+  },
+  {
+    "name": "Athmallik Bus Stand",
+    "type": "bus_station",
+    "lat": 20.7254676,
+    "lng": 84.5341181,
+    "popularity": 2
+  },
+  {
+    "name": "Pallahara Bus Station",
+    "type": "bus_station",
+    "lat": 21.4335787,
+    "lng": 85.1923501,
+    "popularity": 2
   },
   {
     "name": "Balanda Colony Market",
@@ -14,10 +35,52 @@
     "popularity": 1
   },
   {
+    "name": "ZUDIO-Angul",
+    "type": "market",
+    "lat": 20.8457442,
+    "lng": 85.0883758,
+    "popularity": 1
+  },
+  {
     "name": "Black Diamond Museum, Angul",
     "type": "museum",
     "lat": 20.84,
     "lng": 85.15,
+    "popularity": 2
+  },
+  {
+    "name": "Angul",
+    "type": "station",
+    "lat": 20.8602508,
+    "lng": 85.1021043,
+    "popularity": 2
+  },
+  {
+    "name": "Bamur",
+    "type": "station",
+    "lat": 21.0066884,
+    "lng": 84.4740594,
+    "popularity": 2
+  },
+  {
+    "name": "Budhapank",
+    "type": "station",
+    "lat": 20.8526478,
+    "lng": 85.256013,
+    "popularity": 2
+  },
+  {
+    "name": "Talcher",
+    "type": "station",
+    "lat": 20.9322302,
+    "lng": 85.2005822,
+    "popularity": 2
+  },
+  {
+    "name": "Talcher Road Junction",
+    "type": "station",
+    "lat": 20.8867714,
+    "lng": 85.2083046,
     "popularity": 2
   },
   {

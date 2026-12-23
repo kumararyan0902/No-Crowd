@@ -1,5 +1,14 @@
 [
   {
+    "name": "Nuagaon Airstrip",
+    "type": "airport",
+    "lat": 20.5123864,
+    "lon": 83.4469754,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Daily Market",
     "type": "market",
     "lat": 20.4680948,
@@ -16,6 +25,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Balangir Junction",
+    "type": "station",
+    "lat": 20.6891742,
+    "lon": 83.4943334,
+    "wikidata": "Q23035320",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Saintala",
+    "type": "station",
+    "lat": 20.4340048,
+    "lon": 83.3347371,
+    "wikidata": "Q7402324",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Badmal",
+    "type": "station",
+    "lat": 20.3849529,
+    "lon": 83.2716619,
+    "wikidata": "Q25549046",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Titlagarh Junction",
+    "type": "station",
+    "lat": 20.2853019,
+    "lon": 83.1535757,
+    "wikidata": "Q12430031",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kantabanji",
+    "type": "station",
+    "lat": 20.4739574,
+    "lon": 82.9073006,
+    "wikidata": "Q62005357",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
   },
   {
     "name": "Harishankar Temple",

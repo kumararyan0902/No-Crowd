@@ -1,5 +1,41 @@
 [
   {
+    "name": "Nuapada Airstrip",
+    "type": "airport",
+    "lat": 20.869594,
+    "lon": 82.519646,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Khariar Road",
+    "type": "station",
+    "lat": 20.9013244,
+    "lon": 82.5109747,
+    "wikidata": "Q2120394",
+    "sitelinks": 11,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nawapara Road",
+    "type": "station",
+    "lat": 20.8097256,
+    "lon": 82.5625643,
+    "wikidata": "Q63371665",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lakhna",
+    "type": "station",
+    "lat": 20.7301889,
+    "lon": 82.6630385,
+    "wikidata": "Q63371666",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Mousi Maa Mandir",
     "type": "worship",
     "lat": 20.8934546,

@@ -21,6 +21,34 @@
     "popularity": 1
   },
   {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 20.9325581,
+    "lng": 85.542945,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand, Dhenkanal",
+    "type": "bus_station",
+    "lat": 20.6534069,
+    "lng": 85.5993841,
+    "popularity": 2
+  },
+  {
+    "name": "Hadubereni, Kamagara high school, Dhenkanal ",
+    "type": "bus_station",
+    "lat": 20.7627774,
+    "lng": 85.5557563,
+    "popularity": 2
+  },
+  {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 20.6361891,
+    "lng": 85.5935872,
+    "popularity": 2
+  },
+  {
     "name": "Haat- Weekly(Friday)",
     "type": "market",
     "lat": 20.8575836,
@@ -47,6 +75,41 @@
     "lat": 20.931546,
     "lng": 85.5466572,
     "popularity": 1
+  },
+  {
+    "name": "Dhenkanal",
+    "type": "station",
+    "lat": 20.6767247,
+    "lng": 85.5901721,
+    "popularity": 2
+  },
+  {
+    "name": "Hindol Road",
+    "type": "station",
+    "lat": 20.7684042,
+    "lng": 85.4239195,
+    "popularity": 2
+  },
+  {
+    "name": "Joranda Road",
+    "type": "station",
+    "lat": 20.6222861,
+    "lng": 85.6418336,
+    "popularity": 2
+  },
+  {
+    "name": "Sadashibapur",
+    "type": "station",
+    "lat": 20.7356727,
+    "lng": 85.5056083,
+    "popularity": 2
+  },
+  {
+    "name": "Shyama Charanpur",
+    "type": "station",
+    "lat": 20.6376351,
+    "lng": 85.6196251,
+    "popularity": 2
   },
   {
     "name": "Kapilash Temple",

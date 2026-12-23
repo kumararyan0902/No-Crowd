@@ -1,5 +1,12 @@
 [
   {
+    "lat": 20.5123864,
+    "lng": 83.4469754,
+    "type": "airport",
+    "name": "Nuagaon Airstrip",
+    "name_en": null
+  },
+  {
     "lat": 20.4680948,
     "lng": 82.9184093,
     "type": "market",
@@ -11,6 +18,41 @@
     "lng": 82.9231708,
     "type": "market",
     "name": "Kantabanji Weekly Market",
+    "name_en": null
+  },
+  {
+    "lat": 20.6891742,
+    "lng": 83.4943334,
+    "type": "station",
+    "name": "Balangir Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.4340048,
+    "lng": 83.3347371,
+    "type": "station",
+    "name": "Saintala",
+    "name_en": null
+  },
+  {
+    "lat": 20.3849529,
+    "lng": 83.2716619,
+    "type": "station",
+    "name": "Badmal",
+    "name_en": null
+  },
+  {
+    "lat": 20.2853019,
+    "lng": 83.1535757,
+    "type": "station",
+    "name": "Titlagarh Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.4739574,
+    "lng": 82.9073006,
+    "type": "station",
+    "name": "Kantabanji",
     "name_en": null
   },
   {
@@ -39,6 +81,76 @@
     "lng": 82.8500876,
     "type": "place_of_worship",
     "name": "jaganath tample",
+    "name_en": null
+  },
+  {
+    "lat": 20.3853577,
+    "lng": 83.0173838,
+    "type": "station",
+    "name": "Muribahal",
+    "name_en": null
+  },
+  {
+    "lat": 20.852667,
+    "lng": 83.514083,
+    "type": "station",
+    "name": "Loisingha",
+    "name_en": null
+  },
+  {
+    "lat": 20.554779,
+    "lng": 83.430063,
+    "type": "station",
+    "name": "Deogan Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.7352302,
+    "lng": 83.6167065,
+    "type": "station",
+    "name": "Bichhupali",
+    "name_en": null
+  },
+  {
+    "lat": 20.6270918,
+    "lng": 82.7653509,
+    "type": "station",
+    "name": "Harishanker Rd",
+    "name_en": null
+  },
+  {
+    "lat": 20.3242978,
+    "lng": 83.0955112,
+    "type": "station",
+    "name": "Rahenbata",
+    "name_en": null
+  },
+  {
+    "lat": 20.5688917,
+    "lng": 82.8098601,
+    "type": "station",
+    "name": "Turekala Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.949141,
+    "lng": 83.5359621,
+    "type": "station",
+    "name": "Khaliapali",
+    "name_en": null
+  },
+  {
+    "lat": 20.5626068,
+    "lng": 82.8141849,
+    "type": "station",
+    "name": "Turekala Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.7065757,
+    "lng": 83.499284,
+    "type": "station",
+    "name": "Balangir Road",
     "name_en": null
   }
 ]

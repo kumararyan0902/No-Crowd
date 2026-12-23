@@ -1,9 +1,65 @@
 [
   {
+    "lat": 21.915943,
+    "lng": 84.0505048,
+    "type": "airport",
+    "name": "Veer Surendra Sai Airport",
+    "name_en": null
+  },
+  {
     "lat": 21.85,
     "lng": 83.8,
     "type": "attraction",
     "name": "Vikramkhol",
+    "name_en": null
+  },
+  {
+    "lat": 21.8650158,
+    "lng": 84.0239208,
+    "type": "bus_station",
+    "name": "Old Bus Stand (JSG)",
+    "name_en": null
+  },
+  {
+    "lat": 21.8503856,
+    "lng": 84.0130291,
+    "type": "market",
+    "name": "Reliance Smart Point",
+    "name_en": null
+  },
+  {
+    "lat": 21.8271334,
+    "lng": 83.8486587,
+    "type": "station",
+    "name": "Belpahar",
+    "name_en": null
+  },
+  {
+    "lat": 21.8227382,
+    "lng": 83.9236777,
+    "type": "station",
+    "name": "Brajarajnagar",
+    "name_en": null
+  },
+  {
+    "lat": 21.816317,
+    "lng": 83.9490012,
+    "type": "station",
+    "name": "Ib",
+    "name_en": null
+  },
+  {
+    "lat": 21.8632067,
+    "lng": 84.018896,
+    "type": "station",
+    "name": "Jharsuguda Junction",
+    "name_en": null
+  },
+  {
+    "lat": 21.8461265,
+    "lng": 84.0115004,
+    "type": "station",
+    "name": "Jharsuguda Road",
     "name_en": null
   },
   {
@@ -32,6 +88,41 @@
     "lng": 84.0456769,
     "type": "place_of_worship",
     "name": "Trinath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 21.9512688,
+    "lng": 84.1868406,
+    "type": "station",
+    "name": "Bagdihi",
+    "name_en": null
+  },
+  {
+    "lat": 21.8065089,
+    "lng": 84.0164516,
+    "type": "station",
+    "name": "Brundamal",
+    "name_en": null
+  },
+  {
+    "lat": 21.8970319,
+    "lng": 84.0912491,
+    "type": "station",
+    "name": "Dhutra",
+    "name_en": null
+  },
+  {
+    "lat": 21.9156603,
+    "lng": 84.1396327,
+    "type": "station",
+    "name": "Panpali",
+    "name_en": null
+  },
+  {
+    "lat": 21.9204996,
+    "lng": 83.8722119,
+    "type": "station",
+    "name": "Kechobahal",
     "name_en": null
   }
 ]

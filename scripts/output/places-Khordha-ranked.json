@@ -1,5 +1,14 @@
 [
   {
+    "name": "Biju Patnaik International Airport",
+    "type": "airport",
+    "lat": 20.2522954,
+    "lon": 85.8134847,
+    "wikidata": "Q598850",
+    "sitelinks": 27,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Dhauli",
     "lat": 20.1833333,
     "lon": 85.8333333,
@@ -36,19 +45,64 @@
     "source": "osm+wikidata"
   },
   {
-    "name": "Golabai",
-    "lat": 20.0225,
-    "lon": 85.55,
-    "wikidata": "Q5578345",
-    "sitelinks": 3,
+    "name": "Janta Maidan exhibition centre",
     "type": "attraction",
-    "source": "wikidata"
+    "lat": 20.3059734,
+    "lon": 85.8243505,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
   },
   {
-    "name": "BMC vending zone",
+    "name": "Baramunda Bus Stand",
+    "type": "bus_station",
+    "lat": 20.2731407,
+    "lon": 85.7922703,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "DALATOLA BUS STAND",
+    "type": "bus_station",
+    "lat": 20.1400278,
+    "lon": 85.5102674,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "NEW BUS STAND",
+    "type": "bus_station",
+    "lat": 20.1747135,
+    "lon": 85.6142468,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "NIANMUHA BUS STOP",
+    "type": "bus_station",
+    "lat": 20.1382463,
+    "lon": 85.519013,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "PURUNA BUS STANDE",
+    "type": "bus_station",
+    "lat": 20.1868659,
+    "lon": 85.621162,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "DN Regalia",
     "type": "market",
-    "lat": 20.3531398,
-    "lon": 85.8261988,
+    "lat": 20.240886,
+    "lon": 85.7582299,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -72,19 +126,19 @@
     "source": "osm"
   },
   {
-    "name": "Gol Market",
+    "name": "IIT Shoping Center",
     "type": "market",
-    "lat": 20.2779462,
-    "lon": 85.8316088,
+    "lat": 20.1543565,
+    "lon": 85.6635869,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
   },
   {
-    "name": "New Market Complex",
+    "name": "SS The Mart",
     "type": "market",
-    "lat": 20.276749,
-    "lon": 85.8317903,
+    "lat": 20.2848561,
+    "lon": 85.8263988,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -142,6 +196,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Bhubaneswar",
+    "type": "station",
+    "lat": 20.2667774,
+    "lon": 85.8435592,
+    "wikidata": "Q4902094",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhubaneswar New",
+    "type": "station",
+    "lat": 20.3815145,
+    "lon": 85.8354476,
+    "wikidata": "Q24942830",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khurda Road Junction",
+    "type": "station",
+    "lat": 20.1531141,
+    "lon": 85.7076331,
+    "wikidata": "Q6403068",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Balugaon",
+    "type": "station",
+    "lat": 19.7480397,
+    "lon": 85.2014998,
+    "wikidata": "Q25549112",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nirakarpur",
+    "type": "station",
+    "lat": 19.9915833,
+    "lon": 85.5297916,
+    "wikidata": "Q63371583",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
   },
   {
     "name": "Lord Lingaraj Temple",

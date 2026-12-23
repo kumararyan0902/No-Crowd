@@ -1,5 +1,41 @@
 [
   {
+    "name": "Birmaharajpur Bus Stand",
+    "type": "bus_station",
+    "lat": 20.865768,
+    "lon": 84.0498543,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dungripali",
+    "type": "station",
+    "lat": 21.0608408,
+    "lon": 83.559072,
+    "wikidata": "Q63371678",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jhartarbha railway station",
+    "type": "station",
+    "lat": 20.749642,
+    "lon": 83.7096371,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sonepur",
+    "type": "station",
+    "lat": 20.8386889,
+    "lon": 83.8729763,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Balaji Mandir",
     "type": "worship",
     "lat": 20.8507027,

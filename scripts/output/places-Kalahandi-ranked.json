@@ -1,5 +1,14 @@
 [
   {
+    "name": "Utkela",
+    "type": "airport",
+    "lat": 20.0977317,
+    "lon": 83.1833781,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Phurlijharan",
     "lat": 19.7815046,
     "lon": 83.1110626,
@@ -18,10 +27,64 @@
     "source": "wikidata"
   },
   {
+    "name": "Bus Station",
+    "type": "bus_station",
+    "lat": 19.9062756,
+    "lon": 83.1615194,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Weekly Market",
     "type": "market",
     "lat": 19.908805,
     "lon": 83.1723888,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Junagarh Road",
+    "type": "station",
+    "lat": 19.8738436,
+    "lon": 82.9467452,
+    "wikidata": "Q17059052",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kesinga",
+    "type": "station",
+    "lat": 20.1906391,
+    "lon": 83.2227735,
+    "wikidata": "Q63371499",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lanjigarh Road Jn",
+    "type": "station",
+    "lat": 19.9442779,
+    "lon": 83.4012857,
+    "wikidata": "Q63371493",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhawanipatna",
+    "type": "station",
+    "lat": 19.9337618,
+    "lon": 83.1584605,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Deypur P.H.",
+    "type": "station",
+    "lat": 19.9759586,
+    "lon": 83.2716141,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"

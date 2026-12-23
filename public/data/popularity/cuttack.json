@@ -1,5 +1,12 @@
 [
   {
+    "name": "Charbatia Air Base",
+    "type": "airport",
+    "lat": 20.5481506,
+    "lng": 85.8900346,
+    "popularity": 2
+  },
+  {
     "name": "Lalitgiri",
     "type": "attraction",
     "lat": 20.5894,
@@ -35,6 +42,55 @@
     "popularity": 1
   },
   {
+    "name": "Badambadi Bus Stand",
+    "type": "bus_station",
+    "lat": 20.4587134,
+    "lng": 85.8813249,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Parking Area",
+    "type": "bus_station",
+    "lat": 20.4559935,
+    "lng": 85.8802145,
+    "popularity": 2
+  },
+  {
+    "name": "Netaji Bus Terminal (CNBT)",
+    "type": "bus_station",
+    "lat": 20.4546001,
+    "lng": 85.8795219,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 20.4580458,
+    "lng": 85.884329,
+    "popularity": 2
+  },
+  {
+    "name": "Puri Bus Stand, Pala Mandap",
+    "type": "bus_station",
+    "lat": 20.4573019,
+    "lng": 85.8851031,
+    "popularity": 2
+  },
+  {
+    "name": "Baazar Kolkata",
+    "type": "market",
+    "lat": 20.4579888,
+    "lng": 85.8827609,
+    "popularity": 1
+  },
+  {
+    "name": "Bhartiya Tower",
+    "type": "market",
+    "lat": 20.4596556,
+    "lng": 85.88188,
+    "popularity": 1
+  },
+  {
     "name": "Champeswar Hata",
     "type": "market",
     "lat": 20.4335084,
@@ -42,17 +98,17 @@
     "popularity": 1
   },
   {
-    "name": "Trinath Bazar",
+    "name": "Rusipada Market Place",
     "type": "market",
-    "lat": 20.4601323,
-    "lng": 85.0764593,
+    "lat": 20.4194843,
+    "lng": 85.1965023,
     "popularity": 1
   },
   {
-    "name": "manoharpur",
+    "name": "SGBL Mega-Mart",
     "type": "market",
-    "lat": 20.4823592,
-    "lng": 86.1092175,
+    "lat": 20.4709704,
+    "lng": 85.8482118,
     "popularity": 1
   },
   {
@@ -82,6 +138,41 @@
     "lat": 20.4788792,
     "lng": 85.8964053,
     "popularity": 1
+  },
+  {
+    "name": "Cuttack Junction",
+    "type": "station",
+    "lat": 20.4640266,
+    "lng": 85.9002044,
+    "popularity": 2
+  },
+  {
+    "name": "Gopalpur Balikuda",
+    "type": "station",
+    "lat": 20.4327894,
+    "lng": 85.8786691,
+    "popularity": 2
+  },
+  {
+    "name": "Ghantikal Nidhipur Railway Station",
+    "type": "station",
+    "lat": 20.5109523,
+    "lng": 85.7364046,
+    "popularity": 2
+  },
+  {
+    "name": "Kapilas Road Junction",
+    "type": "station",
+    "lat": 20.5572991,
+    "lng": 85.9930663,
+    "popularity": 2
+  },
+  {
+    "name": "Kathajori",
+    "type": "station",
+    "lat": 20.4504061,
+    "lng": 85.8962883,
+    "popularity": 2
   },
   {
     "name": "Bhattarika Temple",

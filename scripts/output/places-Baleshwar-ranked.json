@@ -45,6 +45,51 @@
     "source": "osm"
   },
   {
+    "name": "Balasore Main Bus Stand",
+    "type": "bus_station",
+    "lat": 21.5039578,
+    "lon": 86.9193621,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gopalpur",
+    "type": "bus_station",
+    "lat": 21.3223682,
+    "lon": 86.82192,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Raj Berhampur Bus Stand",
+    "type": "bus_station",
+    "lat": 21.5316267,
+    "lon": 86.6532383,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Cosmo Bazaar",
+    "type": "market",
+    "lat": 21.5001092,
+    "lon": 86.9301414,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "More Hypermart",
+    "type": "market",
+    "lat": 21.4953242,
+    "lon": 86.9353636,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Motiganj Bazar",
     "type": "market",
     "lat": 21.4906001,
@@ -63,15 +108,6 @@
     "source": "osm"
   },
   {
-    "name": "Phandi Chhak",
-    "type": "market",
-    "lat": 21.5034461,
-    "lon": 86.9244958,
-    "wikidata": null,
-    "sitelinks": 0,
-    "source": "osm"
-  },
-  {
     "name": "kamarpal",
     "type": "market",
     "lat": 21.3384381,
@@ -79,6 +115,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Bahanaga Bazar",
+    "type": "station",
+    "lat": 21.3359373,
+    "lon": 86.7615758,
+    "wikidata": "Q63370347",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Balasore",
+    "type": "station",
+    "lat": 21.5006421,
+    "lon": 86.919884,
+    "wikidata": "Q4850112",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Basta",
+    "type": "station",
+    "lat": 21.7017313,
+    "lon": 87.0629478,
+    "wikidata": "Q25549226",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rupsa Junction",
+    "type": "station",
+    "lat": 21.6223651,
+    "lon": 87.018874,
+    "wikidata": "Q63370353",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khantapara",
+    "type": "station",
+    "lat": 21.3964498,
+    "lon": 86.8229414,
+    "wikidata": "Q63370349",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
   },
   {
     "name": "Khirachora Gopinatha Temple",

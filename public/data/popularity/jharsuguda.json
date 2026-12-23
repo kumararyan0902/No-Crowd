@@ -1,9 +1,65 @@
 [
   {
+    "name": "Veer Surendra Sai Airport",
+    "type": "airport",
+    "lat": 21.915943,
+    "lng": 84.0505048,
+    "popularity": 3
+  },
+  {
     "name": "Vikramkhol",
     "type": "attraction",
     "lat": 21.85,
     "lng": 83.8,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bus Stand (JSG)",
+    "type": "bus_station",
+    "lat": 21.8650158,
+    "lng": 84.0239208,
+    "popularity": 2
+  },
+  {
+    "name": "Reliance Smart Point",
+    "type": "market",
+    "lat": 21.8503856,
+    "lng": 84.0130291,
+    "popularity": 1
+  },
+  {
+    "name": "Belpahar",
+    "type": "station",
+    "lat": 21.8271334,
+    "lng": 83.8486587,
+    "popularity": 3
+  },
+  {
+    "name": "Brajarajnagar",
+    "type": "station",
+    "lat": 21.8227382,
+    "lng": 83.9236777,
+    "popularity": 3
+  },
+  {
+    "name": "Ib",
+    "type": "station",
+    "lat": 21.816317,
+    "lng": 83.9490012,
+    "popularity": 2
+  },
+  {
+    "name": "Jharsuguda Junction",
+    "type": "station",
+    "lat": 21.8632067,
+    "lng": 84.018896,
+    "popularity": 2
+  },
+  {
+    "name": "Jharsuguda Road",
+    "type": "station",
+    "lat": 21.8461265,
+    "lng": 84.0115004,
     "popularity": 2
   },
   {

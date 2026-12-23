@@ -1,5 +1,14 @@
 [
   {
+    "name": "Rourkela Airport",
+    "type": "airport",
+    "lat": 22.2548446,
+    "lon": 84.815512,
+    "wikidata": "Q7371313",
+    "sitelinks": 15,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Demul waterfall",
     "lat": 22.0553434,
     "lon": 84.5492269,
@@ -16,6 +25,24 @@
     "sitelinks": 0,
     "type": "attraction",
     "source": "wikidata"
+  },
+  {
+    "name": "Government Bus Stand Sundargarh",
+    "type": "bus_station",
+    "lat": 22.1219404,
+    "lon": 84.0426267,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jogimal Bus Stop",
+    "type": "bus_station",
+    "lat": 21.9903956,
+    "lon": 83.9767071,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
   },
   {
     "name": "Chhend Vegetable Market",
@@ -70,6 +97,51 @@
     "sitelinks": 1,
     "type": "museum",
     "source": "wikidata"
+  },
+  {
+    "name": "Rourkela Junction",
+    "type": "station",
+    "lat": 22.2277166,
+    "lon": 84.8631585,
+    "wikidata": "Q7371310",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Barsuan",
+    "type": "station",
+    "lat": 21.8445103,
+    "lon": 85.1194765,
+    "wikidata": "Q25549209",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bimlagarh Junction",
+    "type": "station",
+    "lat": 21.9679393,
+    "lon": 85.0101442,
+    "wikidata": "Q63357840",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kalunga",
+    "type": "station",
+    "lat": 22.2220668,
+    "lon": 84.7339761,
+    "wikidata": "Q63371700",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rajgangpur",
+    "type": "station",
+    "lat": 22.1861154,
+    "lon": 84.5835067,
+    "wikidata": "Q63371693",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
   },
   {
     "name": "sacred heart Cathedral Cgurch",

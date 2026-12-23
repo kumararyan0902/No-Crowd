@@ -1,5 +1,12 @@
 [
   {
+    "lat": 20.5481506,
+    "lng": 85.8900346,
+    "type": "airport",
+    "name": "Charbatia Air Base",
+    "name_en": null
+  },
+  {
     "lat": 20.5894,
     "lng": 86.2506,
     "type": "attraction",
@@ -35,6 +42,55 @@
     "name_en": null
   },
   {
+    "lat": 20.4587134,
+    "lng": 85.8813249,
+    "type": "bus_station",
+    "name": "Badambadi Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.4559935,
+    "lng": 85.8802145,
+    "type": "bus_station",
+    "name": "Bus Parking Area",
+    "name_en": null
+  },
+  {
+    "lat": 20.4546001,
+    "lng": 85.8795219,
+    "type": "bus_station",
+    "name": "Netaji Bus Terminal (CNBT)",
+    "name_en": null
+  },
+  {
+    "lat": 20.4580458,
+    "lng": 85.884329,
+    "type": "bus_station",
+    "name": "Private Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.4573019,
+    "lng": 85.8851031,
+    "type": "bus_station",
+    "name": "Puri Bus Stand, Pala Mandap",
+    "name_en": null
+  },
+  {
+    "lat": 20.4579888,
+    "lng": 85.8827609,
+    "type": "market",
+    "name": "Baazar Kolkata",
+    "name_en": null
+  },
+  {
+    "lat": 20.4596556,
+    "lng": 85.88188,
+    "type": "market",
+    "name": "Bhartiya Tower",
+    "name_en": null
+  },
+  {
     "lat": 20.4335084,
     "lng": 85.1591969,
     "type": "market",
@@ -42,17 +98,17 @@
     "name_en": null
   },
   {
-    "lat": 20.4601323,
-    "lng": 85.0764593,
+    "lat": 20.4194843,
+    "lng": 85.1965023,
     "type": "market",
-    "name": "Trinath Bazar",
+    "name": "Rusipada Market Place",
     "name_en": null
   },
   {
-    "lat": 20.4823592,
-    "lng": 86.1092175,
+    "lat": 20.4709704,
+    "lng": 85.8482118,
     "type": "market",
-    "name": "manoharpur",
+    "name": "SGBL Mega-Mart",
     "name_en": null
   },
   {
@@ -81,6 +137,41 @@
     "lng": 85.8964053,
     "type": "museum",
     "name": "Odisha State Maritime Museum",
+    "name_en": null
+  },
+  {
+    "lat": 20.4640266,
+    "lng": 85.9002044,
+    "type": "station",
+    "name": "Cuttack Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.4327894,
+    "lng": 85.8786691,
+    "type": "station",
+    "name": "Gopalpur Balikuda",
+    "name_en": null
+  },
+  {
+    "lat": 20.5109523,
+    "lng": 85.7364046,
+    "type": "station",
+    "name": "Ghantikal Nidhipur Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.5572991,
+    "lng": 85.9930663,
+    "type": "station",
+    "name": "Kapilas Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.4504061,
+    "lng": 85.8962883,
+    "type": "station",
+    "name": "Kathajori",
     "name_en": null
   },
   {
@@ -119,6 +210,55 @@
     "name_en": null
   },
   {
+    "lat": 20.4985117,
+    "lng": 85.9178107,
+    "type": "station",
+    "name": "Kendrapara Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.4597264,
+    "lng": 85.7805487,
+    "type": "station",
+    "name": "Naraja Marthapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.5378159,
+    "lng": 85.9586661,
+    "type": "station",
+    "name": "Nergundi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.3970438,
+    "lng": 86.0181623,
+    "type": "station",
+    "name": "Kandarpur",
+    "name_en": null
+  },
+  {
+    "lat": 20.5613018,
+    "lng": 85.7550593,
+    "type": "station",
+    "name": "Radhakishorepur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.5757906,
+    "lng": 85.7423033,
+    "type": "station",
+    "name": "Rajathgarh Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.5691695,
+    "lng": 85.9111621,
+    "type": "station",
+    "name": "Charbatia",
+    "name_en": null
+  },
+  {
     "lat": 20.3333333,
     "lng": 85.4,
     "type": "place_of_worship",
@@ -147,10 +287,66 @@
     "name_en": null
   },
   {
+    "lat": 20.5694362,
+    "lng": 85.8336049,
+    "type": "station",
+    "name": "Gurudijhatia",
+    "name_en": null
+  },
+  {
+    "lat": 20.5694433,
+    "lng": 85.7689869,
+    "type": "station",
+    "name": "Machapur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.5635,
+    "lng": 85.9572772,
+    "type": "station",
+    "name": "Salegaon",
+    "name_en": null
+  },
+  {
+    "lat": 20.5705164,
+    "lng": 85.8736325,
+    "type": "station",
+    "name": "Bada Padagaon",
+    "name_en": null
+  },
+  {
     "lat": 20.4652672,
     "lng": 85.8617771,
     "type": "place_of_worship",
     "name": "Jama Majid",
+    "name_en": null
+  },
+  {
+    "lat": 20.5258083,
+    "lng": 85.9368704,
+    "type": "station",
+    "name": "Manguli Chowdwar",
+    "name_en": null
+  },
+  {
+    "lat": 20.4428999,
+    "lng": 85.9452781,
+    "type": "station",
+    "name": "Mattagajapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.4758673,
+    "lng": 85.7550247,
+    "type": "station",
+    "name": "Sarpeswar",
+    "name_en": null
+  },
+  {
+    "lat": 20.6032041,
+    "lng": 86.0279734,
+    "type": "station",
+    "name": "Sri Jhadeswar",
     "name_en": null
   },
   {
@@ -588,6 +784,13 @@
     "name_en": null
   },
   {
+    "lat": 20.4069226,
+    "lng": 85.175694,
+    "type": "market",
+    "name": "Kanpur Upara Chhaka Market Area",
+    "name_en": null
+  },
+  {
     "lat": 20.4666843,
     "lng": 85.8946896,
     "type": "place_of_worship",
@@ -602,10 +805,38 @@
     "name_en": null
   },
   {
+    "lat": 20.4568569,
+    "lng": 85.885241,
+    "type": "market",
+    "name": "Mall a Mall",
+    "name_en": null
+  },
+  {
+    "lat": 20.4763009,
+    "lng": 85.8859846,
+    "type": "market",
+    "name": "Manorama Metro Complex",
+    "name_en": null
+  },
+  {
     "lat": 20.4629473,
     "lng": 85.8603914,
     "type": "place_of_worship",
     "name": "Nanda Deula",
+    "name_en": null
+  },
+  {
+    "lat": 20.4816172,
+    "lng": 85.7823553,
+    "type": "bus_station",
+    "name": "New Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.5170017,
+    "lng": 85.6276602,
+    "type": "bus_station",
+    "name": "New Bus Stand Athagarh",
     "name_en": null
   },
   {
@@ -630,10 +861,24 @@
     "name_en": null
   },
   {
+    "lat": 20.4601323,
+    "lng": 85.0764593,
+    "type": "market",
+    "name": "Trinath Bazar",
+    "name_en": null
+  },
+  {
     "lat": 20.4788086,
     "lng": 85.8813575,
     "type": "place_of_worship",
     "name": "Vivekanand Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 20.4823592,
+    "lng": 86.1092175,
+    "type": "market",
+    "name": "manoharpur",
     "name_en": null
   },
   {

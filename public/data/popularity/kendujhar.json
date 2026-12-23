@@ -1,5 +1,19 @@
 [
   {
+    "name": "Barbil Tonto Airport",
+    "type": "airport",
+    "lat": 22.0449963,
+    "lng": 85.3734465,
+    "popularity": 2
+  },
+  {
+    "name": "Raisuna Airfield",
+    "type": "airport",
+    "lat": 21.6968652,
+    "lng": 85.582107,
+    "popularity": 2
+  },
+  {
     "name": "Sanaghagara Waterfall",
     "type": "attraction",
     "lat": 21.632792,
@@ -11,6 +25,41 @@
     "type": "attraction",
     "lat": 21.608739,
     "lng": 85.55574,
+    "popularity": 2
+  },
+  {
+    "name": "Barbil",
+    "type": "station",
+    "lat": 22.1048613,
+    "lng": 85.3690447,
+    "popularity": 2
+  },
+  {
+    "name": "Banspani",
+    "type": "station",
+    "lat": 22.0008145,
+    "lng": 85.4236572,
+    "popularity": 2
+  },
+  {
+    "name": "Deojhar",
+    "type": "station",
+    "lat": 22.0819366,
+    "lng": 85.4772913,
+    "popularity": 2
+  },
+  {
+    "name": "Naranpur",
+    "type": "station",
+    "lat": 21.6171438,
+    "lng": 85.6372317,
+    "popularity": 2
+  },
+  {
+    "name": "Tangiriapal",
+    "type": "station",
+    "lat": 21.1678291,
+    "lng": 85.9240409,
     "popularity": 2
   },
   {

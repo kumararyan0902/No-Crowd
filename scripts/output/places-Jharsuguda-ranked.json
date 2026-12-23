@@ -1,5 +1,14 @@
 [
   {
+    "name": "Veer Surendra Sai Airport",
+    "type": "airport",
+    "lat": 21.915943,
+    "lon": 84.0505048,
+    "wikidata": "Q2902684",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Vikramkhol",
     "lat": 21.85,
     "lon": 83.8,
@@ -7,6 +16,69 @@
     "sitelinks": 6,
     "type": "attraction",
     "source": "wikidata"
+  },
+  {
+    "name": "Old Bus Stand (JSG)",
+    "type": "bus_station",
+    "lat": 21.8650158,
+    "lon": 84.0239208,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Reliance Smart Point",
+    "type": "market",
+    "lat": 21.8503856,
+    "lon": 84.0130291,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Belpahar",
+    "type": "station",
+    "lat": 21.8271334,
+    "lon": 83.8486587,
+    "wikidata": "Q760254",
+    "sitelinks": 17,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Brajarajnagar",
+    "type": "station",
+    "lat": 21.8227382,
+    "lon": 83.9236777,
+    "wikidata": "Q860215",
+    "sitelinks": 15,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ib",
+    "type": "station",
+    "lat": 21.816317,
+    "lon": 83.9490012,
+    "wikidata": "Q5983556",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jharsuguda Junction",
+    "type": "station",
+    "lat": 21.8632067,
+    "lon": 84.018896,
+    "wikidata": "Q6190989",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jharsuguda Road",
+    "type": "station",
+    "lat": 21.8461265,
+    "lon": 84.0115004,
+    "wikidata": "Q63371863",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
   },
   {
     "name": "BTM, Jagannath mandir",

@@ -1,5 +1,54 @@
 [
   {
+    "lat": 21.073849,
+    "lng": 86.5021799,
+    "type": "bus_station",
+    "name": "New Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 21.0742487,
+    "lng": 86.508892,
+    "type": "market",
+    "name": "Vishal Mega Mart",
+    "name_en": null
+  },
+  {
+    "lat": 21.0909064,
+    "lng": 86.5165421,
+    "type": "station",
+    "name": "Bhadrak Junction",
+    "name_en": null
+  },
+  {
+    "lat": 21.0301868,
+    "lng": 86.3833702,
+    "type": "station",
+    "name": "Kenduapada",
+    "name_en": null
+  },
+  {
+    "lat": 21.0116455,
+    "lng": 86.3199288,
+    "type": "station",
+    "name": "Manjuri Road",
+    "name_en": null
+  },
+  {
+    "lat": 21.0631236,
+    "lng": 86.4627195,
+    "type": "station",
+    "name": "Baudpur",
+    "name_en": null
+  },
+  {
+    "lat": 21.1498149,
+    "lng": 86.5567664,
+    "type": "station",
+    "name": "Ranital",
+    "name_en": null
+  },
+  {
     "lat": 21.0152722,
     "lng": 86.5367194,
     "type": "place_of_worship",
@@ -25,6 +74,13 @@
     "lng": 86.5034463,
     "type": "place_of_worship",
     "name": "Dakshinakali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 21.0454974,
+    "lng": 86.4201479,
+    "type": "station",
+    "name": "Kapali Road",
     "name_en": null
   }
 ]
