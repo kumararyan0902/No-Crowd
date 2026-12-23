@@ -77,10 +77,24 @@
     "name_en": null
   },
   {
+    "lat": 20.25213,
+    "lng": 85.8075541,
+    "type": "museum",
+    "name": "Kala Bhoomi Odisha Crafts Museum",
+    "name_en": null
+  },
+  {
     "lat": 20.2558788,
     "lng": 85.8411761,
     "type": "museum",
     "name": "Odisha State Museum",
+    "name_en": null
+  },
+  {
+    "lat": 20.2562,
+    "lng": 85.8415,
+    "type": "museum",
+    "name": "Tribal Research Institute Museum",
     "name_en": null
   },
   {
@@ -95,13 +109,6 @@
     "lng": 85.8317449,
     "type": "museum",
     "name": "Regional Museum of Natural History",
-    "name_en": null
-  },
-  {
-    "lat": 20.2938495,
-    "lng": 85.8326136,
-    "type": "museum",
-    "name": "Regional Science Center",
     "name_en": null
   },
   {
@@ -385,17 +392,10 @@
     "name_en": null
   },
   {
-    "lat": 20.2394444,
-    "lng": 85.8413889,
-    "type": "place_of_worship",
-    "name": "Purvesvara Siva Temple",
-    "name_en": null
-  },
-  {
     "lat": 20.2408,
-    "lng": 85.8442,
+    "lng": 85.8367,
     "type": "place_of_worship",
-    "name": "Svapnesvara Siva Temple",
+    "name": "Subarnesvara Siva Temple",
     "name_en": null
   },
   {
@@ -522,13 +522,6 @@
     "lng": 85.8354235,
     "type": "place_of_worship",
     "name": "Hanuman Temple",
-    "name_en": null
-  },
-  {
-    "lat": 20.2447222,
-    "lng": 85.835,
-    "type": "place_of_worship",
-    "name": "Arjunesvara Siva Temple",
     "name_en": null
   },
   {
@@ -1467,6 +1460,13 @@
     "lng": 85.5095527,
     "type": "place_of_worship",
     "name": "PUJAA MONDAP",
+    "name_en": null
+  },
+  {
+    "lat": 20.2938495,
+    "lng": 85.8326136,
+    "type": "museum",
+    "name": "Regional Science Center",
     "name_en": null
   },
   {

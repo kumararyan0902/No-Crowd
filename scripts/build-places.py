@@ -186,15 +186,17 @@ if missing:
             p["sitelinks"], p["source"] = links[p["wikidata"]], "osm+wikidata"
     print(f"Looked up {len(missing)} extra map items, found {len(links)}")
 
+osm = [p for p in osm if p["name"] not in set(overrides.get("hide", []))]
 # One venue, one dot: swallow sights that sit inside a bigger venue's outline
 absorbed = []
 for parent, shape in sorted(containers, key=lambda c: -c[1].area):
     km2 = shape.area * 111.32 ** 2 * math.cos(math.radians(parent["lat"]))
-    if km2 > 10 or any(parent is a for a in absorbed):
+    if km2 > 10 or not any(parent is p for p in osm):
         continue
     shapely.prepare(shape)
     inside = [p for p in osm if p is not parent and p["type"] != "market"
               and p["sitelinks"] <= parent["sitelinks"]
+              and not (p["type"] == parent["type"] == "museum" and p["sitelinks"] > 0)
               and shape.covers(shapely.Point(p["lon"], p["lat"]))]
     if inside:
         print(f"Merged into {parent['name']}: {', '.join(p['name'] for p in inside)}")
