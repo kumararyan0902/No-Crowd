@@ -243,6 +243,22 @@
   100% { translate: 0 0; }
 }
 
+.crowd-map-container,
+.crowd-map-container .maplibregl-map,
+.crowd-map-container .maplibregl-canvas-container,
+.crowd-map-container .maplibregl-canvas,
+:root[data-theme-switching] .crowd-map-container,
+:root[data-theme-switching] .maplibregl-map,
+:root[data-theme-switching] .maplibregl-canvas-container,
+:root[data-theme-switching] .maplibregl-canvas {
+  transition: none !important;
+  animation: none !important;
+  translate: none !important;
+  transform: none;
+  box-shadow: none !important;
+  will-change: auto !important;
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
@@ -335,7 +351,7 @@
   --min-shadow-soft: 0 0 0 0 rgba(242, 232, 213, 0), 0 1.5rem 3.75rem rgba(0, 0, 0, 0.5);
   --min-shadow-chip-active: 0 0 0 0 rgba(242, 232, 213, 0), 0 0.125rem 0.625rem rgba(0, 0, 0, 0.40);
   --bg-void: #0B0C0F;
-  --bg-map: #0B0C0F;
+  --bg-map: #121317;
 }
 
 @media (min-width: 768px) {
@@ -429,7 +445,7 @@ html[data-theme="minimal"],
 
 /* MapLibre GL dark compact attribution */
 [data-theme="minimal"] .maplibregl-map {
-  background-color: #0B0C0F;
+  background-color: #121317;
   font-family: var(--min-font-ui);
 }
 
@@ -549,7 +565,7 @@ html[data-theme="minimal"],
 :root[data-theme="brutalist"] {
   color-scheme: dark;
   --bg-void: #111113;
-  --bg-map: #0E0E10;
+  --bg-map: #141417;
   --page: #121214;
   --surface: #1a1a1e;
   --surface-hover: #26262b;
@@ -805,7 +821,7 @@ html[data-theme="brutalist"],
 
 /* MapLibre GL dark compact attribution */
 [data-theme="brutalist"] .maplibregl-map {
-  background-color: #0E0E10;
+  background-color: #141417;
   font-family: var(--font-body);
 }
 
