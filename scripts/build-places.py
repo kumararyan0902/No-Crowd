@@ -52,8 +52,17 @@ def osm_type(tags):
         return "worship"
     if tags.get("natural") == "beach":
         return "beach"
-    if tags.get("amenity") == "marketplace":
+    name = tags.get("name:en") or tags.get("name") or ""
+    if (tags.get("amenity") == "marketplace" or tags.get("shop") == "mall"
+            or (tags.get("landuse") in ("retail", "commercial")
+                and re.search(r"\b(market|bazaa?r|haa?t|hatt)\b", name, re.I))):
         return "market"
+    if tags.get("aeroway") == "aerodrome":
+        return "airport"
+    if tags.get("railway") in ("station", "halt"):
+        return "station"
+    if tags.get("amenity") == "bus_station":
+        return "bus_station"
     if tags.get("tourism") == "museum":
         return "museum"
     if tags.get("tourism") in ("attraction", "zoo", "viewpoint", "theme_park"):
@@ -64,7 +73,7 @@ def osm_type(tags):
 containers = []
 def read_osm(boundary):
     places, by_id = [], {}
-    reader = osmium.FileProcessor(pbf).with_areas().with_filter(osmium.filter.KeyFilter("tourism", "natural", "amenity", "place"))
+    reader = osmium.FileProcessor(pbf).with_areas().with_filter(osmium.filter.KeyFilter("tourism", "natural", "amenity", "place", "shop", "landuse", "railway", "aeroway"))
     for o in reader:
         try:
             if o.is_node():
@@ -194,7 +203,7 @@ for parent, shape in sorted(containers, key=lambda c: -c[1].area):
     if km2 > 10 or not any(parent is p for p in osm):
         continue
     shapely.prepare(shape)
-    inside = [p for p in osm if p is not parent and p["type"] != "market"
+    inside = [p for p in osm if p is not parent and p["type"] not in ("market", "station", "bus_station", "airport")
               and p["sitelinks"] <= parent["sitelinks"]
               and not (p["type"] == parent["type"] == "museum" and p["sitelinks"] > 0)
               and shape.covers(shapely.Point(p["lon"], p["lat"]))]
@@ -254,6 +263,8 @@ else:
     def popularity(p):
         if p["sitelinks"] >= 10:
             return 3
+        if p["type"] in ("station", "bus_station", "airport"):
+            return 2
         return 2 if p["sitelinks"] > 0 or p["source"] == "override" else 1
 
     extras = [p for p in final if p["source"] == "override"]

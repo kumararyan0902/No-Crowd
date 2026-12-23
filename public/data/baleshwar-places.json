@@ -35,6 +35,41 @@
     "name_en": null
   },
   {
+    "lat": 21.5039578,
+    "lng": 86.9193621,
+    "type": "bus_station",
+    "name": "Balasore Main Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 21.3223682,
+    "lng": 86.82192,
+    "type": "bus_station",
+    "name": "Gopalpur",
+    "name_en": null
+  },
+  {
+    "lat": 21.5316267,
+    "lng": 86.6532383,
+    "type": "bus_station",
+    "name": "Raj Berhampur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 21.5001092,
+    "lng": 86.9301414,
+    "type": "market",
+    "name": "Cosmo Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 21.4953242,
+    "lng": 86.9353636,
+    "type": "market",
+    "name": "More Hypermart",
+    "name_en": null
+  },
+  {
     "lat": 21.4906001,
     "lng": 86.9434742,
     "type": "market",
@@ -49,17 +84,45 @@
     "name_en": null
   },
   {
-    "lat": 21.5034461,
-    "lng": 86.9244958,
-    "type": "market",
-    "name": "Phandi Chhak",
-    "name_en": null
-  },
-  {
     "lat": 21.3384381,
     "lng": 86.5508125,
     "type": "market",
     "name": "kamarpal",
+    "name_en": null
+  },
+  {
+    "lat": 21.3359373,
+    "lng": 86.7615758,
+    "type": "station",
+    "name": "Bahanaga Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 21.5006421,
+    "lng": 86.919884,
+    "type": "station",
+    "name": "Balasore",
+    "name_en": null
+  },
+  {
+    "lat": 21.7017313,
+    "lng": 87.0629478,
+    "type": "station",
+    "name": "Basta",
+    "name_en": null
+  },
+  {
+    "lat": 21.6223651,
+    "lng": 87.018874,
+    "type": "station",
+    "name": "Rupsa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 21.3964498,
+    "lng": 86.8229414,
+    "type": "station",
+    "name": "Khantapara",
     "name_en": null
   },
   {
@@ -98,6 +161,41 @@
     "name_en": null
   },
   {
+    "lat": 21.7976371,
+    "lng": 87.2200637,
+    "type": "station",
+    "name": "Jaleswar",
+    "name_en": null
+  },
+  {
+    "lat": 21.1953958,
+    "lng": 86.5962592,
+    "type": "station",
+    "name": "Markona",
+    "name_en": null
+  },
+  {
+    "lat": 21.5715171,
+    "lng": 86.9968329,
+    "type": "station",
+    "name": "Haldipada",
+    "name_en": null
+  },
+  {
+    "lat": 21.4263126,
+    "lng": 86.8555381,
+    "type": "station",
+    "name": "Nilgiri Road",
+    "name_en": null
+  },
+  {
+    "lat": 21.2911418,
+    "lng": 86.6923513,
+    "type": "station",
+    "name": "Sora",
+    "name_en": null
+  },
+  {
     "lat": 21.4880063,
     "lng": 86.9583586,
     "type": "place_of_worship",
@@ -116,6 +214,27 @@
     "lng": 86.828227,
     "type": "place_of_worship",
     "name": "Mahishamardini Temple",
+    "name_en": null
+  },
+  {
+    "lat": 21.7339329,
+    "lng": 87.1023642,
+    "type": "station",
+    "name": "Amarda Road",
+    "name_en": null
+  },
+  {
+    "lat": 21.841977,
+    "lng": 87.2509725,
+    "type": "station",
+    "name": "Lakshannath Road",
+    "name_en": null
+  },
+  {
+    "lat": 21.3617637,
+    "lng": 86.7932658,
+    "type": "station",
+    "name": "Panpana",
     "name_en": null
   },
   {
@@ -196,10 +315,38 @@
     "name_en": null
   },
   {
+    "lat": 21.6682559,
+    "lng": 87.0397039,
+    "type": "station",
+    "name": "Nuagaon Mayurbhanj Road",
+    "name_en": null
+  },
+  {
+    "lat": 21.7645137,
+    "lng": 87.1549272,
+    "type": "station",
+    "name": "Rajghat",
+    "name_en": null
+  },
+  {
+    "lat": 21.2382064,
+    "lng": 86.6312939,
+    "type": "station",
+    "name": "Sabira",
+    "name_en": null
+  },
+  {
     "lat": 21.5702568,
     "lng": 86.7912482,
     "type": "place_of_worship",
     "name": "Singiri Shiv temple",
+    "name_en": null
+  },
+  {
+    "lat": 21.536209,
+    "lng": 86.9449541,
+    "type": "station",
+    "name": "Tikirapal",
     "name_en": null
   },
   {
@@ -256,6 +403,13 @@
     "lng": 86.9458946,
     "type": "place_of_worship",
     "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 21.5021997,
+    "lng": 86.9271852,
+    "type": "market",
+    "name": "Mission Shakti Bazaar",
     "name_en": null
   },
   {
@@ -361,6 +515,13 @@
     "lng": 86.9181786,
     "type": "place_of_worship",
     "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 21.5034461,
+    "lng": 86.9244958,
+    "type": "market",
+    "name": "Phandi Chhak",
     "name_en": null
   },
   {

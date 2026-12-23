@@ -1,5 +1,14 @@
 [
   {
+    "name": "Therubali Airstrip",
+    "type": "airport",
+    "lat": 19.3471343,
+    "lon": 83.4350939,
+    "wikidata": "Q55635675",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Durgapadu Waterfall",
     "lat": 19.0484375,
     "lon": 83.5232376,
@@ -45,6 +54,51 @@
     "source": "osm"
   },
   {
+    "name": "Rayagada",
+    "type": "bus_station",
+    "lat": 19.1683789,
+    "lon": 83.407467,
+    "wikidata": "Q2352184",
+    "sitelinks": 25,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Battili / Gunupur X Roads Bus Stop",
+    "type": "bus_station",
+    "lat": 19.03144,
+    "lon": 83.7707986,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gunupur Bus Station",
+    "type": "bus_station",
+    "lat": 19.0692592,
+    "lon": 83.8122769,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hata Seskhal Bus Stop",
+    "type": "bus_station",
+    "lat": 19.0109375,
+    "lon": 83.4410633,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hata Seskhal.",
+    "type": "bus_station",
+    "lat": 19.0188648,
+    "lon": 83.4485538,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Vegetable market",
     "type": "market",
     "lat": 19.166741,
@@ -52,6 +106,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Gunupur",
+    "type": "station",
+    "lat": 19.0698358,
+    "lon": 83.8106029,
+    "wikidata": "Q18125348",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rayagada",
+    "type": "station",
+    "lat": 19.1753646,
+    "lon": 83.41068,
+    "wikidata": "Q7298364",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Singapur Road Junction",
+    "type": "station",
+    "lat": 19.2574688,
+    "lon": 83.4029297,
+    "wikidata": "Q7523328",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tikiri",
+    "type": "station",
+    "lat": 19.1768872,
+    "lon": 83.098243,
+    "wikidata": "Q7801938",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ambadala",
+    "type": "station",
+    "lat": 19.8352599,
+    "lon": 83.4572209,
+    "wikidata": "Q63371492",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
   },
   {
     "name": "Jagannath Temple, Rayagada",

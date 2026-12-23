@@ -1,5 +1,19 @@
 [
   {
+    "name": "Jeypore",
+    "type": "airport",
+    "lat": 18.8812875,
+    "lng": 82.552768,
+    "popularity": 2
+  },
+  {
+    "name": "Jeypore Airport",
+    "type": "airport",
+    "lat": 18.879324,
+    "lng": 82.5525292,
+    "popularity": 2
+  },
+  {
     "name": "BONDHA MARKET PLACE",
     "type": "attraction",
     "lat": 18.5127696,
@@ -35,17 +49,52 @@
     "popularity": 1
   },
   {
-    "name": "Jeypore market",
+    "name": "Damanjodi Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7610321,
+    "lng": 82.8980199,
+    "popularity": 2
+  },
+  {
+    "name": "Koraput bus station",
+    "type": "bus_station",
+    "lat": 18.8124896,
+    "lng": 82.7116976,
+    "popularity": 2
+  },
+  {
+    "name": "OSRTC Bus Terminal",
+    "type": "bus_station",
+    "lat": 18.7165533,
+    "lng": 82.847267,
+    "popularity": 2
+  },
+  {
+    "name": "Semiliguda Bus Stand",
+    "type": "bus_station",
+    "lat": 18.7065017,
+    "lng": 82.8536473,
+    "popularity": 2
+  },
+  {
+    "name": "damanjodi bus terminal",
+    "type": "bus_station",
+    "lat": 18.7591775,
+    "lng": 82.8985369,
+    "popularity": 2
+  },
+  {
+    "name": "Gruhlaxmi The Shopper's Palace",
     "type": "market",
-    "lat": 18.8587117,
-    "lng": 82.5725311,
+    "lat": 18.7030107,
+    "lng": 82.8475992,
     "popularity": 1
   },
   {
-    "name": "Thursday Onukudelli Market",
+    "name": "dmj mall",
     "type": "market",
-    "lat": 18.5156019,
-    "lng": 82.4314181,
+    "lat": 18.7603881,
+    "lng": 82.917044,
     "popularity": 1
   },
   {
@@ -82,6 +131,41 @@
     "lat": 18.809335,
     "lng": 82.7076468,
     "popularity": 1
+  },
+  {
+    "name": "Koraput Junction",
+    "type": "station",
+    "lat": 18.7920432,
+    "lng": 82.718925,
+    "popularity": 2
+  },
+  {
+    "name": "Baiguda",
+    "type": "station",
+    "lat": 18.8272132,
+    "lng": 82.9656737,
+    "popularity": 2
+  },
+  {
+    "name": "Damanjodi",
+    "type": "station",
+    "lat": 18.7694958,
+    "lng": 82.8653924,
+    "popularity": 2
+  },
+  {
+    "name": "Dumuriput",
+    "type": "station",
+    "lat": 18.7804557,
+    "lng": 82.8040183,
+    "popularity": 2
+  },
+  {
+    "name": "Jeypore",
+    "type": "station",
+    "lat": 18.896046,
+    "lng": 82.5539664,
+    "popularity": 2
   },
   {
     "name": "Neelkantheswar Temple",

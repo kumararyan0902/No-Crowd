@@ -14,10 +14,24 @@
     "popularity": 1
   },
   {
+    "name": "Paradip Port Trust Bus Stand",
+    "type": "bus_station",
+    "lat": 20.267558,
+    "lng": 86.6623809,
+    "popularity": 2
+  },
+  {
     "name": "Jagatsinghpur Market",
     "type": "market",
     "lat": 20.248364,
     "lng": 86.1670378,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Centre",
+    "type": "market",
+    "lat": 20.2975792,
+    "lng": 86.6154421,
     "popularity": 1
   },
   {
@@ -26,6 +40,41 @@
     "lat": 20.2695173,
     "lng": 86.6559173,
     "popularity": 1
+  },
+  {
+    "name": "Paradeep",
+    "type": "station",
+    "lat": 20.2797383,
+    "lng": 86.6122727,
+    "popularity": 2
+  },
+  {
+    "name": "Rahama",
+    "type": "station",
+    "lat": 20.2983235,
+    "lng": 86.404877,
+    "popularity": 2
+  },
+  {
+    "name": "Badabandha",
+    "type": "station",
+    "lat": 20.2771315,
+    "lng": 86.5203906,
+    "popularity": 2
+  },
+  {
+    "name": "Raghunathpur",
+    "type": "station",
+    "lat": 20.3519157,
+    "lng": 86.1499006,
+    "popularity": 2
+  },
+  {
+    "name": "Gorakhnath",
+    "type": "station",
+    "lat": 20.3084823,
+    "lng": 86.2604737,
+    "popularity": 2
   },
   {
     "name": "Gorakhnath Temple",

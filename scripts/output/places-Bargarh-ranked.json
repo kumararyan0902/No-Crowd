@@ -9,6 +9,42 @@
     "source": "osm"
   },
   {
+    "name": "Bargarh Road",
+    "type": "station",
+    "lat": 21.3330284,
+    "lon": 83.6433256,
+    "wikidata": "Q25549189",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Barpali",
+    "type": "station",
+    "lat": 21.1842092,
+    "lon": 83.5953985,
+    "wikidata": "Q25549204",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Attabira",
+    "type": "station",
+    "lat": 21.387956,
+    "lon": 83.792911,
+    "wikidata": "Q63371680",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Deobahal",
+    "type": "station",
+    "lat": 21.3715379,
+    "lon": 83.7359168,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Sri Nrusinghanath Temple",
     "type": "worship",
     "lat": 20.8958363,

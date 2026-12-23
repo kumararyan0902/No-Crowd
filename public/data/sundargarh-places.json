@@ -1,5 +1,12 @@
 [
   {
+    "lat": 22.2548446,
+    "lng": 84.815512,
+    "type": "airport",
+    "name": "Rourkela Airport",
+    "name_en": null
+  },
+  {
     "lat": 22.0553434,
     "lng": 84.5492269,
     "type": "attraction",
@@ -11,6 +18,20 @@
     "lng": 84.7089701,
     "type": "attraction",
     "name": "Samir Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 22.1219404,
+    "lng": 84.0426267,
+    "type": "bus_station",
+    "name": "Government Bus Stand Sundargarh",
+    "name_en": null
+  },
+  {
+    "lat": 21.9903956,
+    "lng": 83.9767071,
+    "type": "bus_station",
+    "name": "Jogimal Bus Stop",
     "name_en": null
   },
   {
@@ -56,6 +77,41 @@
     "name_en": null
   },
   {
+    "lat": 22.2277166,
+    "lng": 84.8631585,
+    "type": "station",
+    "name": "Rourkela Junction",
+    "name_en": null
+  },
+  {
+    "lat": 21.8445103,
+    "lng": 85.1194765,
+    "type": "station",
+    "name": "Barsuan",
+    "name_en": null
+  },
+  {
+    "lat": 21.9679393,
+    "lng": 85.0101442,
+    "type": "station",
+    "name": "Bimlagarh Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.2220668,
+    "lng": 84.7339761,
+    "type": "station",
+    "name": "Kalunga",
+    "name_en": null
+  },
+  {
+    "lat": 22.1861154,
+    "lng": 84.5835067,
+    "type": "station",
+    "name": "Rajgangpur",
+    "name_en": null
+  },
+  {
     "lat": 22.2688493,
     "lng": 84.8629076,
     "type": "place_of_worship",
@@ -88,6 +144,181 @@
     "lng": 84.7857515,
     "type": "place_of_worship",
     "name": "Sai Mandir ,Vedvyas",
+    "name_en": null
+  },
+  {
+    "lat": 22.2478236,
+    "lng": 84.9978404,
+    "type": "station",
+    "name": "Bisra",
+    "name_en": null
+  },
+  {
+    "lat": 22.3971312,
+    "lng": 84.7369583,
+    "type": "station",
+    "name": "Biramitrapur",
+    "name_en": null
+  },
+  {
+    "lat": 22.3093625,
+    "lng": 85.1134192,
+    "type": "station",
+    "name": "Jaraikela",
+    "name_en": null
+  },
+  {
+    "lat": 22.0293419,
+    "lng": 84.9196949,
+    "type": "station",
+    "name": "Chandiposh",
+    "name_en": null
+  },
+  {
+    "lat": 22.2359031,
+    "lng": 84.9254992,
+    "type": "station",
+    "name": "Bondamunda",
+    "name_en": null
+  },
+  {
+    "lat": 22.0649637,
+    "lng": 84.9095575,
+    "type": "station",
+    "name": "Champajharan",
+    "name_en": null
+  },
+  {
+    "lat": 22.2138727,
+    "lng": 84.9328434,
+    "type": "station",
+    "name": "Dumetra",
+    "name_en": null
+  },
+  {
+    "lat": 21.9282866,
+    "lng": 85.0454128,
+    "type": "station",
+    "name": "Gaganaposh",
+    "name_en": null
+  },
+  {
+    "lat": 22.2122835,
+    "lng": 84.6675807,
+    "type": "station",
+    "name": "Kansbahal",
+    "name_en": null
+  },
+  {
+    "lat": 22.1406257,
+    "lng": 84.8910886,
+    "type": "station",
+    "name": "Lathikata",
+    "name_en": null
+  },
+  {
+    "lat": 22.007659,
+    "lng": 85.0825104,
+    "type": "station",
+    "name": "Rakshi",
+    "name_en": null
+  },
+  {
+    "lat": 22.2868231,
+    "lng": 84.9712068,
+    "type": "station",
+    "name": "Bangurkela",
+    "name_en": null
+  },
+  {
+    "lat": 22.2285985,
+    "lng": 84.8053233,
+    "type": "station",
+    "name": "Panposh",
+    "name_en": null
+  },
+  {
+    "lat": 21.9844506,
+    "lng": 84.9503687,
+    "type": "station",
+    "name": "Patasahi",
+    "name_en": null
+  },
+  {
+    "lat": 22.0432377,
+    "lng": 85.14584,
+    "type": "station",
+    "name": "Rangra",
+    "name_en": null
+  },
+  {
+    "lat": 22.0525156,
+    "lng": 85.178968,
+    "type": "station",
+    "name": "Tupadih",
+    "name_en": null
+  },
+  {
+    "lat": 22.2664242,
+    "lng": 85.0606535,
+    "type": "station",
+    "name": "Bhalulata",
+    "name_en": null
+  },
+  {
+    "lat": 21.8571379,
+    "lng": 83.6790811,
+    "type": "station",
+    "name": "Daghora",
+    "name_en": null
+  },
+  {
+    "lat": 21.9947446,
+    "lng": 84.2233264,
+    "type": "station",
+    "name": "Dharuadihi",
+    "name_en": null
+  },
+  {
+    "lat": 22.1663107,
+    "lng": 84.5200627,
+    "type": "station",
+    "name": "Sonakhan",
+    "name_en": null
+  },
+  {
+    "lat": 21.8761448,
+    "lng": 83.7428037,
+    "type": "station",
+    "name": "Hemagir",
+    "name_en": null
+  },
+  {
+    "lat": 21.9898498,
+    "lng": 83.977465,
+    "type": "market",
+    "name": "Kishor Kumura Market Complex, Jogimal",
+    "name_en": null
+  },
+  {
+    "lat": 22.3944711,
+    "lng": 84.9381003,
+    "type": "station",
+    "name": "Nuagaon",
+    "name_en": null
+  },
+  {
+    "lat": 22.2247824,
+    "lng": 84.8198661,
+    "type": "market",
+    "name": "Galleria Forum",
+    "name_en": null
+  },
+  {
+    "lat": 22.3047011,
+    "lng": 84.7797936,
+    "type": "station",
+    "name": "Kuarmunda",
     "name_en": null
   },
   {
@@ -196,10 +427,24 @@
     "name_en": null
   },
   {
+    "lat": 22.2557344,
+    "lng": 84.8646304,
+    "type": "market",
+    "name": "Ispat Market",
+    "name_en": null
+  },
+  {
     "lat": 22.2392853,
     "lng": 84.8219532,
     "type": "market",
     "name": "Jagat Janani market",
+    "name_en": null
+  },
+  {
+    "lat": 22.2613027,
+    "lng": 84.8637053,
+    "type": "market",
+    "name": "Rural Vegetable Market",
     "name_en": null
   },
   {

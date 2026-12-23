@@ -1,5 +1,12 @@
 [
   {
+    "name": "Biju Patnaik International Airport",
+    "type": "airport",
+    "lat": 20.2522954,
+    "lng": 85.8134847,
+    "popularity": 3
+  },
+  {
     "name": "Dhauli",
     "type": "attraction",
     "lat": 20.1833333,
@@ -28,17 +35,52 @@
     "popularity": 2
   },
   {
-    "name": "Golabai",
+    "name": "Janta Maidan exhibition centre",
     "type": "attraction",
-    "lat": 20.0225,
-    "lng": 85.55,
+    "lat": 20.3059734,
+    "lng": 85.8243505,
+    "popularity": 1
+  },
+  {
+    "name": "Baramunda Bus Stand",
+    "type": "bus_station",
+    "lat": 20.2731407,
+    "lng": 85.7922703,
     "popularity": 2
   },
   {
-    "name": "BMC vending zone",
+    "name": "DALATOLA BUS STAND",
+    "type": "bus_station",
+    "lat": 20.1400278,
+    "lng": 85.5102674,
+    "popularity": 2
+  },
+  {
+    "name": "NEW BUS STAND",
+    "type": "bus_station",
+    "lat": 20.1747135,
+    "lng": 85.6142468,
+    "popularity": 2
+  },
+  {
+    "name": "NIANMUHA BUS STOP",
+    "type": "bus_station",
+    "lat": 20.1382463,
+    "lng": 85.519013,
+    "popularity": 2
+  },
+  {
+    "name": "PURUNA BUS STANDE",
+    "type": "bus_station",
+    "lat": 20.1868659,
+    "lng": 85.621162,
+    "popularity": 2
+  },
+  {
+    "name": "DN Regalia",
     "type": "market",
-    "lat": 20.3531398,
-    "lng": 85.8261988,
+    "lat": 20.240886,
+    "lng": 85.7582299,
     "popularity": 1
   },
   {
@@ -56,17 +98,17 @@
     "popularity": 1
   },
   {
-    "name": "Gol Market",
+    "name": "IIT Shoping Center",
     "type": "market",
-    "lat": 20.2779462,
-    "lng": 85.8316088,
+    "lat": 20.1543565,
+    "lng": 85.6635869,
     "popularity": 1
   },
   {
-    "name": "New Market Complex",
+    "name": "SS The Mart",
     "type": "market",
-    "lat": 20.276749,
-    "lng": 85.8317903,
+    "lat": 20.2848561,
+    "lng": 85.8263988,
     "popularity": 1
   },
   {
@@ -110,6 +152,41 @@
     "lat": 20.2994645,
     "lng": 85.8317449,
     "popularity": 1
+  },
+  {
+    "name": "Bhubaneswar",
+    "type": "station",
+    "lat": 20.2667774,
+    "lng": 85.8435592,
+    "popularity": 3
+  },
+  {
+    "name": "Bhubaneswar New",
+    "type": "station",
+    "lat": 20.3815145,
+    "lng": 85.8354476,
+    "popularity": 2
+  },
+  {
+    "name": "Khurda Road Junction",
+    "type": "station",
+    "lat": 20.1531141,
+    "lng": 85.7076331,
+    "popularity": 2
+  },
+  {
+    "name": "Balugaon",
+    "type": "station",
+    "lat": 19.7480397,
+    "lng": 85.2014998,
+    "popularity": 2
+  },
+  {
+    "name": "Nirakarpur",
+    "type": "station",
+    "lat": 19.9915833,
+    "lng": 85.5297916,
+    "popularity": 2
   },
   {
     "name": "Lord Lingaraj Temple",

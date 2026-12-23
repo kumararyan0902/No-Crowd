@@ -1,5 +1,19 @@
 [
   {
+    "lat": 22.0449963,
+    "lng": 85.3734465,
+    "type": "airport",
+    "name": "Barbil Tonto Airport",
+    "name_en": null
+  },
+  {
+    "lat": 21.6968652,
+    "lng": 85.582107,
+    "type": "airport",
+    "name": "Raisuna Airfield",
+    "name_en": null
+  },
+  {
     "lat": 21.632792,
     "lng": 85.55688,
     "type": "attraction",
@@ -11,6 +25,41 @@
     "lng": 85.55574,
     "type": "attraction",
     "name": "Badaghagara Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 22.1048613,
+    "lng": 85.3690447,
+    "type": "station",
+    "name": "Barbil",
+    "name_en": null
+  },
+  {
+    "lat": 22.0008145,
+    "lng": 85.4236572,
+    "type": "station",
+    "name": "Banspani",
+    "name_en": null
+  },
+  {
+    "lat": 22.0819366,
+    "lng": 85.4772913,
+    "type": "station",
+    "name": "Deojhar",
+    "name_en": null
+  },
+  {
+    "lat": 21.6171438,
+    "lng": 85.6372317,
+    "type": "station",
+    "name": "Naranpur",
+    "name_en": null
+  },
+  {
+    "lat": 21.1678291,
+    "lng": 85.9240409,
+    "type": "station",
+    "name": "Tangiriapal",
     "name_en": null
   },
   {
@@ -32,6 +81,104 @@
     "lng": 85.5518326,
     "type": "place_of_worship",
     "name": "Gonasika Guptaganga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 21.952427,
+    "lng": 85.4190629,
+    "type": "station",
+    "name": "Jaroli",
+    "name_en": null
+  },
+  {
+    "lat": 21.5509028,
+    "lng": 85.6748028,
+    "type": "station",
+    "name": "Basantapur",
+    "name_en": null
+  },
+  {
+    "lat": 21.7267316,
+    "lng": 85.5470536,
+    "type": "station",
+    "name": "Goaldih",
+    "name_en": null
+  },
+  {
+    "lat": 21.3269269,
+    "lng": 85.7947889,
+    "type": "station",
+    "name": "Harichandanpur",
+    "name_en": null
+  },
+  {
+    "lat": 21.2443028,
+    "lng": 85.9114098,
+    "type": "station",
+    "name": "Sagadapata",
+    "name_en": null
+  },
+  {
+    "lat": 21.6604642,
+    "lng": 85.6266109,
+    "type": "station",
+    "name": "Kendujhargarh",
+    "name_en": null
+  },
+  {
+    "lat": 22.1026911,
+    "lng": 85.3329697,
+    "type": "station",
+    "name": "Bolanikhadan",
+    "name_en": null
+  },
+  {
+    "lat": 21.1143838,
+    "lng": 85.9080841,
+    "type": "station",
+    "name": "Daitari",
+    "name_en": null
+  },
+  {
+    "lat": 21.8393385,
+    "lng": 85.4335322,
+    "type": "station",
+    "name": "Nayagarh",
+    "name_en": null
+  },
+  {
+    "lat": 21.5001758,
+    "lng": 85.7895581,
+    "type": "station",
+    "name": "Sitabinji",
+    "name_en": null
+  },
+  {
+    "lat": 22.0602021,
+    "lng": 85.4654735,
+    "type": "station",
+    "name": "Murga Mahadev Road",
+    "name_en": null
+  },
+  {
+    "lat": 21.4235485,
+    "lng": 85.7981908,
+    "type": "station",
+    "name": "Nilakantheswar",
+    "name_en": null
+  },
+  {
+    "lat": 21.7855791,
+    "lng": 85.524112,
+    "type": "station",
+    "name": "Porjanpur",
+    "name_en": null
+  },
+  {
+    "lat": 21.2480893,
+    "lng": 85.8088458,
+    "type": "station",
+    "name": "Chilikidara",
     "name_en": null
   }
 ]

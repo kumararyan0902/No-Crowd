@@ -1,5 +1,12 @@
 [
   {
+    "lat": 19.2978772,
+    "lng": 84.8768375,
+    "type": "airport",
+    "name": "Rangai Lunda Air Strip",
+    "name_en": null
+  },
+  {
     "lat": 19.1671865,
     "lng": 84.7635527,
     "type": "attraction",
@@ -49,10 +56,52 @@
     "name_en": null
   },
   {
+    "lat": 19.3128254,
+    "lng": 84.8022154,
+    "type": "bus_station",
+    "name": "Brahmapur New Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 19.351127,
+    "lng": 84.9816138,
+    "type": "bus_station",
+    "name": "CHATRAPUR BUS STATION",
+    "name_en": null
+  },
+  {
+    "lat": 19.3555959,
+    "lng": 84.9871841,
+    "type": "bus_station",
+    "name": "Chatrapur Main Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 19.0738459,
+    "lng": 84.6596601,
+    "type": "bus_station",
+    "name": "Dandu Gedda Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.5200417,
+    "lng": 84.887749,
+    "type": "bus_station",
+    "name": "Purushottampur Bus Stand",
+    "name_en": null
+  },
+  {
     "lat": 19.3159929,
     "lng": 84.778279,
     "type": "market",
     "name": "Big Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 19.3050188,
+    "lng": 84.8056985,
+    "type": "market",
+    "name": "CMR Shopping Mall",
     "name_en": null
   },
   {
@@ -70,17 +119,45 @@
     "name_en": null
   },
   {
-    "lat": 19.3155358,
-    "lng": 84.7838632,
-    "type": "market",
-    "name": "Hanuman Bazar",
-    "name_en": null
-  },
-  {
     "lat": 19.3149299,
     "lng": 84.7857964,
     "type": "market",
     "name": "Mahatma Gandhi Cloth Market",
+    "name_en": null
+  },
+  {
+    "lat": 19.2967523,
+    "lng": 84.7974004,
+    "type": "station",
+    "name": "Brahmapur",
+    "name_en": null
+  },
+  {
+    "lat": 19.3952541,
+    "lng": 85.0462766,
+    "type": "station",
+    "name": "Ganjam",
+    "name_en": null
+  },
+  {
+    "lat": 19.2184785,
+    "lng": 84.7406656,
+    "type": "station",
+    "name": "Golanthra",
+    "name_en": null
+  },
+  {
+    "lat": 19.611017,
+    "lng": 85.1277618,
+    "type": "station",
+    "name": "Khallikot",
+    "name_en": null
+  },
+  {
+    "lat": 19.538359,
+    "lng": 85.0947217,
+    "type": "station",
+    "name": "Rambha",
     "name_en": null
   },
   {
@@ -119,6 +196,41 @@
     "name_en": null
   },
   {
+    "lat": 19.1764605,
+    "lng": 84.7189649,
+    "type": "station",
+    "name": "Surla Road",
+    "name_en": null
+  },
+  {
+    "lat": 19.33037,
+    "lng": 84.867785,
+    "type": "station",
+    "name": "Jagannathapur",
+    "name_en": null
+  },
+  {
+    "lat": 19.3592282,
+    "lng": 84.9737421,
+    "type": "station",
+    "name": "Chatrapur",
+    "name_en": null
+  },
+  {
+    "lat": 19.3592077,
+    "lng": 84.982905,
+    "type": "station",
+    "name": "Chatrapur Court",
+    "name_en": null
+  },
+  {
+    "lat": 19.4435426,
+    "lng": 85.076313,
+    "type": "station",
+    "name": "Humma",
+    "name_en": null
+  },
+  {
     "lat": 19.20022,
     "lng": 84.6386658,
     "type": "place_of_worship",
@@ -147,6 +259,13 @@
     "name_en": null
   },
   {
+    "lat": 19.6478491,
+    "lng": 85.1519054,
+    "type": "station",
+    "name": "Kalijai",
+    "name_en": null
+  },
+  {
     "lat": 19.4301932,
     "lng": 85.0173432,
     "type": "place_of_worship",
@@ -158,6 +277,13 @@
     "lng": 85.0165405,
     "type": "place_of_worship",
     "name": "Maa Ramchandi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.3658956,
+    "lng": 84.9185434,
+    "type": "station",
+    "name": "Narasimhapur",
     "name_en": null
   },
   {
@@ -179,6 +305,13 @@
     "lng": 84.7801547,
     "type": "place_of_worship",
     "name": "Sri Ragunath Jiu Matha",
+    "name_en": null
+  },
+  {
+    "lat": 19.4828482,
+    "lng": 85.0873373,
+    "type": "station",
+    "name": "Burudi B.H.",
     "name_en": null
   },
   {
@@ -413,6 +546,13 @@
     "name_en": null
   },
   {
+    "lat": 19.2585806,
+    "lng": 84.9004722,
+    "type": "bus_station",
+    "name": "Gopalpur Main Bus Terminal",
+    "name_en": null
+  },
+  {
     "lat": 19.221306,
     "lng": 84.8318253,
     "type": "place_of_worship",
@@ -564,6 +704,13 @@
     "lng": 84.9082887,
     "type": "attraction",
     "name": "Gopalpur Sea Beach",
+    "name_en": null
+  },
+  {
+    "lat": 19.3155358,
+    "lng": 84.7838632,
+    "type": "market",
+    "name": "Hanuman Bazar",
     "name_en": null
   },
   {

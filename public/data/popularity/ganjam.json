@@ -1,5 +1,12 @@
 [
   {
+    "name": "Rangai Lunda Air Strip",
+    "type": "airport",
+    "lat": 19.2978772,
+    "lng": 84.8768375,
+    "popularity": 2
+  },
+  {
     "name": "Bahadur Pentho Water Tank",
     "type": "attraction",
     "lat": 19.1671865,
@@ -49,10 +56,52 @@
     "popularity": 1
   },
   {
+    "name": "Brahmapur New Bus Stand",
+    "type": "bus_station",
+    "lat": 19.3128254,
+    "lng": 84.8022154,
+    "popularity": 2
+  },
+  {
+    "name": "CHATRAPUR BUS STATION",
+    "type": "bus_station",
+    "lat": 19.351127,
+    "lng": 84.9816138,
+    "popularity": 2
+  },
+  {
+    "name": "Chatrapur Main Bus stand",
+    "type": "bus_station",
+    "lat": 19.3555959,
+    "lng": 84.9871841,
+    "popularity": 2
+  },
+  {
+    "name": "Dandu Gedda Bus Stop",
+    "type": "bus_station",
+    "lat": 19.0738459,
+    "lng": 84.6596601,
+    "popularity": 2
+  },
+  {
+    "name": "Purushottampur Bus Stand",
+    "type": "bus_station",
+    "lat": 19.5200417,
+    "lng": 84.887749,
+    "popularity": 2
+  },
+  {
     "name": "Big Bazar",
     "type": "market",
     "lat": 19.3159929,
     "lng": 84.778279,
+    "popularity": 1
+  },
+  {
+    "name": "CMR Shopping Mall",
+    "type": "market",
+    "lat": 19.3050188,
+    "lng": 84.8056985,
     "popularity": 1
   },
   {
@@ -70,18 +119,46 @@
     "popularity": 1
   },
   {
-    "name": "Hanuman Bazar",
-    "type": "market",
-    "lat": 19.3155358,
-    "lng": 84.7838632,
-    "popularity": 1
-  },
-  {
     "name": "Mahatma Gandhi Cloth Market",
     "type": "market",
     "lat": 19.3149299,
     "lng": 84.7857964,
     "popularity": 1
+  },
+  {
+    "name": "Brahmapur",
+    "type": "station",
+    "lat": 19.2967523,
+    "lng": 84.7974004,
+    "popularity": 2
+  },
+  {
+    "name": "Ganjam",
+    "type": "station",
+    "lat": 19.3952541,
+    "lng": 85.0462766,
+    "popularity": 2
+  },
+  {
+    "name": "Golanthra",
+    "type": "station",
+    "lat": 19.2184785,
+    "lng": 84.7406656,
+    "popularity": 2
+  },
+  {
+    "name": "Khallikot",
+    "type": "station",
+    "lat": 19.611017,
+    "lng": 85.1277618,
+    "popularity": 2
+  },
+  {
+    "name": "Rambha",
+    "type": "station",
+    "lat": 19.538359,
+    "lng": 85.0947217,
+    "popularity": 2
   },
   {
     "name": "Tara Tarini Temple",

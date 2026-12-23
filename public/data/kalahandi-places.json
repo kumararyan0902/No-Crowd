@@ -1,5 +1,12 @@
 [
   {
+    "lat": 20.0977317,
+    "lng": 83.1833781,
+    "type": "airport",
+    "name": "Utkela",
+    "name_en": null
+  },
+  {
     "lat": 19.7815046,
     "lng": 83.1110626,
     "type": "attraction",
@@ -14,10 +21,52 @@
     "name_en": null
   },
   {
+    "lat": 19.9062756,
+    "lng": 83.1615194,
+    "type": "bus_station",
+    "name": "Bus Station",
+    "name_en": null
+  },
+  {
     "lat": 19.908805,
     "lng": 83.1723888,
     "type": "market",
     "name": "Weekly Market",
+    "name_en": null
+  },
+  {
+    "lat": 19.8738436,
+    "lng": 82.9467452,
+    "type": "station",
+    "name": "Junagarh Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.1906391,
+    "lng": 83.2227735,
+    "type": "station",
+    "name": "Kesinga",
+    "name_en": null
+  },
+  {
+    "lat": 19.9442779,
+    "lng": 83.4012857,
+    "type": "station",
+    "name": "Lanjigarh Road Jn",
+    "name_en": null
+  },
+  {
+    "lat": 19.9337618,
+    "lng": 83.1584605,
+    "type": "station",
+    "name": "Bhawanipatna",
+    "name_en": null
+  },
+  {
+    "lat": 19.9759586,
+    "lng": 83.2716141,
+    "type": "station",
+    "name": "Deypur P.H.",
     "name_en": null
   },
   {
@@ -53,6 +102,41 @@
     "lng": 83.1661437,
     "type": "place_of_worship",
     "name": "Jagannath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.1290567,
+    "lng": 83.2772405,
+    "type": "station",
+    "name": "Kandel Road",
+    "name_en": null
+  },
+  {
+    "lat": 19.9908971,
+    "lng": 83.348079,
+    "type": "station",
+    "name": "Ramchandrapur P.H.",
+    "name_en": null
+  },
+  {
+    "lat": 19.9038959,
+    "lng": 83.0585262,
+    "type": "station",
+    "name": "Kutrukhamar PH",
+    "name_en": null
+  },
+  {
+    "lat": 20.0406644,
+    "lng": 83.3732762,
+    "type": "station",
+    "name": "Norla Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.0848229,
+    "lng": 83.3317649,
+    "type": "station",
+    "name": "Rupra Road",
     "name_en": null
   },
   {

@@ -21,6 +21,34 @@
     "name_en": null
   },
   {
+    "lat": 20.9325581,
+    "lng": 85.542945,
+    "type": "bus_station",
+    "name": "Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.6534069,
+    "lng": 85.5993841,
+    "type": "bus_station",
+    "name": "Bus Stand, Dhenkanal",
+    "name_en": null
+  },
+  {
+    "lat": 20.7627774,
+    "lng": 85.5557563,
+    "type": "bus_station",
+    "name": "Hadubereni, Kamagara high school, Dhenkanal ",
+    "name_en": null
+  },
+  {
+    "lat": 20.6361891,
+    "lng": 85.5935872,
+    "type": "bus_station",
+    "name": "New Bus Stand",
+    "name_en": null
+  },
+  {
     "lat": 20.8575836,
     "lng": 85.6668808,
     "type": "market",
@@ -46,6 +74,41 @@
     "lng": 85.5466572,
     "type": "market",
     "name": "ShopingMarket",
+    "name_en": null
+  },
+  {
+    "lat": 20.6767247,
+    "lng": 85.5901721,
+    "type": "station",
+    "name": "Dhenkanal",
+    "name_en": null
+  },
+  {
+    "lat": 20.7684042,
+    "lng": 85.4239195,
+    "type": "station",
+    "name": "Hindol Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.6222861,
+    "lng": 85.6418336,
+    "type": "station",
+    "name": "Joranda Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.7356727,
+    "lng": 85.5056083,
+    "type": "station",
+    "name": "Sadashibapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.6376351,
+    "lng": 85.6196251,
+    "type": "station",
+    "name": "Shyama Charanpur",
     "name_en": null
   },
   {
@@ -84,10 +147,80 @@
     "name_en": null
   },
   {
+    "lat": 20.8019176,
+    "lng": 85.3053186,
+    "type": "station",
+    "name": "Meramandali",
+    "name_en": null
+  },
+  {
     "lat": 20.8399289,
     "lng": 85.5272151,
     "type": "place_of_worship",
     "name": "Shri Jagannath Matha",
+    "name_en": null
+  },
+  {
+    "lat": 20.7137228,
+    "lng": 85.5368366,
+    "type": "station",
+    "name": "Dandimal",
+    "name_en": null
+  },
+  {
+    "lat": 20.7505826,
+    "lng": 85.4768121,
+    "type": "station",
+    "name": "Mahadia",
+    "name_en": null
+  },
+  {
+    "lat": 20.7813456,
+    "lng": 85.3869966,
+    "type": "station",
+    "name": "Nayabhagirathipur",
+    "name_en": null
+  },
+  {
+    "lat": 20.9219139,
+    "lng": 85.7976717,
+    "type": "station",
+    "name": "Bhuban Road Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.9249719,
+    "lng": 85.5390653,
+    "type": "station",
+    "name": "Kamakhyanagar Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.9401846,
+    "lng": 85.4227415,
+    "type": "station",
+    "name": "Muktaposi Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.914917,
+    "lng": 85.3260998,
+    "type": "station",
+    "name": "Parjang Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.9127628,
+    "lng": 85.6314767,
+    "type": "station",
+    "name": "Rangamatia Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 20.9125363,
+    "lng": 85.7215049,
+    "type": "station",
+    "name": "Tangaria Railway Station",
     "name_en": null
   },
   {

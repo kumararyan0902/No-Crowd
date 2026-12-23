@@ -1,5 +1,54 @@
 [
   {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 21.073849,
+    "lng": 86.5021799,
+    "popularity": 2
+  },
+  {
+    "name": "Vishal Mega Mart",
+    "type": "market",
+    "lat": 21.0742487,
+    "lng": 86.508892,
+    "popularity": 1
+  },
+  {
+    "name": "Bhadrak Junction",
+    "type": "station",
+    "lat": 21.0909064,
+    "lng": 86.5165421,
+    "popularity": 2
+  },
+  {
+    "name": "Kenduapada",
+    "type": "station",
+    "lat": 21.0301868,
+    "lng": 86.3833702,
+    "popularity": 2
+  },
+  {
+    "name": "Manjuri Road",
+    "type": "station",
+    "lat": 21.0116455,
+    "lng": 86.3199288,
+    "popularity": 2
+  },
+  {
+    "name": "Baudpur",
+    "type": "station",
+    "lat": 21.0631236,
+    "lng": 86.4627195,
+    "popularity": 2
+  },
+  {
+    "name": "Ranital",
+    "type": "station",
+    "lat": 21.1498149,
+    "lng": 86.5567664,
+    "popularity": 2
+  },
+  {
     "name": "Bhadrakali Temple",
     "type": "place_of_worship",
     "lat": 21.0152722,

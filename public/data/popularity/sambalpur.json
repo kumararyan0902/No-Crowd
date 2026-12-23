@@ -1,5 +1,12 @@
 [
   {
+    "name": "Hirakud Airfield",
+    "type": "airport",
+    "lat": 21.5795448,
+    "lng": 84.006128,
+    "popularity": 2
+  },
+  {
     "name": "Deer Park",
     "type": "attraction",
     "lat": 21.4714816,
@@ -21,24 +28,66 @@
     "popularity": 1
   },
   {
-    "name": "Golebazar Chowk",
+    "name": "Ainthapali Bus Terminal",
+    "type": "bus_station",
+    "lat": 21.4953852,
+    "lng": 83.9839559,
+    "popularity": 2
+  },
+  {
+    "name": "Hirakud Bus Stand",
+    "type": "bus_station",
+    "lat": 21.5276034,
+    "lng": 83.898798,
+    "popularity": 2
+  },
+  {
+    "name": "Jujomura Bus Stand",
+    "type": "bus_station",
+    "lat": 21.2393085,
+    "lng": 84.138219,
+    "popularity": 2
+  },
+  {
+    "name": "Sambalpur bus station",
+    "type": "bus_station",
+    "lat": 21.4951192,
+    "lng": 83.9816401,
+    "popularity": 2
+  },
+  {
+    "name": "Bishnu Shopping Complex",
     "type": "market",
-    "lat": 21.4651575,
-    "lng": 83.9741167,
+    "lat": 21.481116,
+    "lng": 83.9789803,
     "popularity": 1
   },
   {
-    "name": "Goshala Market",
+    "name": "Jagannath Complex",
     "type": "market",
-    "lat": 21.4300832,
-    "lng": 83.8997097,
+    "lat": 21.4794769,
+    "lng": 83.978669,
     "popularity": 1
   },
   {
-    "name": "Rajiv Gandhi Market Complex",
+    "name": "Kalyan Plaza",
     "type": "market",
-    "lat": 21.4725686,
-    "lng": 83.9612496,
+    "lat": 21.4739709,
+    "lng": 83.976571,
+    "popularity": 1
+  },
+  {
+    "name": "Kesab Complex",
+    "type": "market",
+    "lat": 21.4473392,
+    "lng": 83.9910114,
+    "popularity": 1
+  },
+  {
+    "name": "Mid Town Complex",
+    "type": "market",
+    "lat": 21.446952,
+    "lng": 83.9910283,
     "popularity": 1
   },
   {
@@ -46,6 +95,41 @@
     "type": "museum",
     "lat": 21.4606463,
     "lng": 83.974282,
+    "popularity": 2
+  },
+  {
+    "name": "Sambalpur Road",
+    "type": "station",
+    "lat": 21.477722,
+    "lng": 83.9761971,
+    "popularity": 2
+  },
+  {
+    "name": "Bamra",
+    "type": "station",
+    "lat": 22.0516508,
+    "lng": 84.2915621,
+    "popularity": 2
+  },
+  {
+    "name": "Hirakud",
+    "type": "station",
+    "lat": 21.4798269,
+    "lng": 83.905355,
+    "popularity": 2
+  },
+  {
+    "name": "Sambalpur City",
+    "type": "station",
+    "lat": 21.476515,
+    "lng": 84.0076678,
+    "popularity": 2
+  },
+  {
+    "name": "Sambalpur Junction",
+    "type": "station",
+    "lat": 21.4829631,
+    "lng": 83.9613243,
     "popularity": 2
   },
   {

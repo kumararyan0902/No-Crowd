@@ -1,5 +1,14 @@
 [
   {
+    "name": "Hirakud Airfield",
+    "type": "airport",
+    "lat": 21.5795448,
+    "lon": 84.006128,
+    "wikidata": "Q12693011",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Deer Park",
     "type": "attraction",
     "lat": 21.4714816,
@@ -27,28 +36,82 @@
     "source": "osm"
   },
   {
-    "name": "Golebazar Chowk",
-    "type": "market",
-    "lat": 21.4651575,
-    "lon": 83.9741167,
+    "name": "Ainthapali Bus Terminal",
+    "type": "bus_station",
+    "lat": 21.4953852,
+    "lon": 83.9839559,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
   },
   {
-    "name": "Goshala Market",
-    "type": "market",
-    "lat": 21.4300832,
-    "lon": 83.8997097,
+    "name": "Hirakud Bus Stand",
+    "type": "bus_station",
+    "lat": 21.5276034,
+    "lon": 83.898798,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
   },
   {
-    "name": "Rajiv Gandhi Market Complex",
+    "name": "Jujomura Bus Stand",
+    "type": "bus_station",
+    "lat": 21.2393085,
+    "lon": 84.138219,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sambalpur bus station",
+    "type": "bus_station",
+    "lat": 21.4951192,
+    "lon": 83.9816401,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bishnu Shopping Complex",
     "type": "market",
-    "lat": 21.4725686,
-    "lon": 83.9612496,
+    "lat": 21.481116,
+    "lon": 83.9789803,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jagannath Complex",
+    "type": "market",
+    "lat": 21.4794769,
+    "lon": 83.978669,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kalyan Plaza",
+    "type": "market",
+    "lat": 21.4739709,
+    "lon": 83.976571,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kesab Complex",
+    "type": "market",
+    "lat": 21.4473392,
+    "lon": 83.9910114,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mid Town Complex",
+    "type": "market",
+    "lat": 21.446952,
+    "lon": 83.9910283,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -59,6 +122,51 @@
     "lat": 21.4606463,
     "lon": 83.974282,
     "wikidata": "Q139458670",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sambalpur Road",
+    "type": "station",
+    "lat": 21.477722,
+    "lon": 83.9761971,
+    "wikidata": "Q63370995",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bamra",
+    "type": "station",
+    "lat": 22.0516508,
+    "lon": 84.2915621,
+    "wikidata": "Q25549121",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hirakud",
+    "type": "station",
+    "lat": 21.4798269,
+    "lon": 83.905355,
+    "wikidata": "Q31296565",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sambalpur City",
+    "type": "station",
+    "lat": 21.476515,
+    "lon": 84.0076678,
+    "wikidata": "Q63371037",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sambalpur Junction",
+    "type": "station",
+    "lat": 21.4829631,
+    "lon": 83.9613243,
+    "wikidata": "Q7408993",
     "sitelinks": 3,
     "source": "osm+wikidata"
   },

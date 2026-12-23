@@ -1,5 +1,14 @@
 [
   {
+    "name": "Rangai Lunda Air Strip",
+    "type": "airport",
+    "lat": 19.2978772,
+    "lon": 84.8768375,
+    "wikidata": "Q4891770",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Bahadur Pentho Water Tank",
     "type": "attraction",
     "lat": 19.1671865,
@@ -63,10 +72,64 @@
     "source": "osm"
   },
   {
+    "name": "Brahmapur New Bus Stand",
+    "type": "bus_station",
+    "lat": 19.3128254,
+    "lon": 84.8022154,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "CHATRAPUR BUS STATION",
+    "type": "bus_station",
+    "lat": 19.351127,
+    "lon": 84.9816138,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chatrapur Main Bus stand",
+    "type": "bus_station",
+    "lat": 19.3555959,
+    "lon": 84.9871841,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dandu Gedda Bus Stop",
+    "type": "bus_station",
+    "lat": 19.0738459,
+    "lon": 84.6596601,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Purushottampur Bus Stand",
+    "type": "bus_station",
+    "lat": 19.5200417,
+    "lon": 84.887749,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Big Bazar",
     "type": "market",
     "lat": 19.3159929,
     "lon": 84.778279,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "CMR Shopping Mall",
+    "type": "market",
+    "lat": 19.3050188,
+    "lon": 84.8056985,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
@@ -90,15 +153,6 @@
     "source": "osm"
   },
   {
-    "name": "Hanuman Bazar",
-    "type": "market",
-    "lat": 19.3155358,
-    "lon": 84.7838632,
-    "wikidata": null,
-    "sitelinks": 0,
-    "source": "osm"
-  },
-  {
     "name": "Mahatma Gandhi Cloth Market",
     "type": "market",
     "lat": 19.3149299,
@@ -106,6 +160,51 @@
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"
+  },
+  {
+    "name": "Brahmapur",
+    "type": "station",
+    "lat": 19.2967523,
+    "lon": 84.7974004,
+    "wikidata": "Q4955570",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ganjam",
+    "type": "station",
+    "lat": 19.3952541,
+    "lon": 85.0462766,
+    "wikidata": "Q63371566",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Golanthra",
+    "type": "station",
+    "lat": 19.2184785,
+    "lon": 84.7406656,
+    "wikidata": "Q5578415",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khallikot",
+    "type": "station",
+    "lat": 19.611017,
+    "lon": 85.1277618,
+    "wikidata": "Q63371570",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rambha",
+    "type": "station",
+    "lat": 19.538359,
+    "lon": 85.0947217,
+    "wikidata": "Q63371569",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
   },
   {
     "name": "Tara Tarini Temple",

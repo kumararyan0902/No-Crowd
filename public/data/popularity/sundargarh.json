@@ -1,5 +1,12 @@
 [
   {
+    "name": "Rourkela Airport",
+    "type": "airport",
+    "lat": 22.2548446,
+    "lng": 84.815512,
+    "popularity": 3
+  },
+  {
     "name": "Demul waterfall",
     "type": "attraction",
     "lat": 22.0553434,
@@ -12,6 +19,20 @@
     "lat": 22.3654089,
     "lng": 84.7089701,
     "popularity": 1
+  },
+  {
+    "name": "Government Bus Stand Sundargarh",
+    "type": "bus_station",
+    "lat": 22.1219404,
+    "lng": 84.0426267,
+    "popularity": 2
+  },
+  {
+    "name": "Jogimal Bus Stop",
+    "type": "bus_station",
+    "lat": 21.9903956,
+    "lng": 83.9767071,
+    "popularity": 2
   },
   {
     "name": "Chhend Vegetable Market",
@@ -53,6 +74,41 @@
     "type": "museum",
     "lat": 22.2604,
     "lng": 84.8536,
+    "popularity": 2
+  },
+  {
+    "name": "Rourkela Junction",
+    "type": "station",
+    "lat": 22.2277166,
+    "lng": 84.8631585,
+    "popularity": 2
+  },
+  {
+    "name": "Barsuan",
+    "type": "station",
+    "lat": 21.8445103,
+    "lng": 85.1194765,
+    "popularity": 2
+  },
+  {
+    "name": "Bimlagarh Junction",
+    "type": "station",
+    "lat": 21.9679393,
+    "lng": 85.0101442,
+    "popularity": 2
+  },
+  {
+    "name": "Kalunga",
+    "type": "station",
+    "lat": 22.2220668,
+    "lng": 84.7339761,
+    "popularity": 2
+  },
+  {
+    "name": "Rajgangpur",
+    "type": "station",
+    "lat": 22.1861154,
+    "lng": 84.5835067,
     "popularity": 2
   },
   {

@@ -1,5 +1,19 @@
 [
   {
+    "lat": 18.8812875,
+    "lng": 82.552768,
+    "type": "airport",
+    "name": "Jeypore",
+    "name_en": null
+  },
+  {
+    "lat": 18.879324,
+    "lng": 82.5525292,
+    "type": "airport",
+    "name": "Jeypore Airport",
+    "name_en": null
+  },
+  {
     "lat": 18.5127696,
     "lng": 82.4263524,
     "type": "attraction",
@@ -35,17 +49,52 @@
     "name_en": null
   },
   {
-    "lat": 18.8587117,
-    "lng": 82.5725311,
-    "type": "market",
-    "name": "Jeypore market",
+    "lat": 18.7610321,
+    "lng": 82.8980199,
+    "type": "bus_station",
+    "name": "Damanjodi Bus Stop",
     "name_en": null
   },
   {
-    "lat": 18.5156019,
-    "lng": 82.4314181,
+    "lat": 18.8124896,
+    "lng": 82.7116976,
+    "type": "bus_station",
+    "name": "Koraput bus station",
+    "name_en": null
+  },
+  {
+    "lat": 18.7165533,
+    "lng": 82.847267,
+    "type": "bus_station",
+    "name": "OSRTC Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 18.7065017,
+    "lng": 82.8536473,
+    "type": "bus_station",
+    "name": "Semiliguda Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 18.7591775,
+    "lng": 82.8985369,
+    "type": "bus_station",
+    "name": "damanjodi bus terminal",
+    "name_en": null
+  },
+  {
+    "lat": 18.7030107,
+    "lng": 82.8475992,
     "type": "market",
-    "name": "Thursday Onukudelli Market",
+    "name": "Gruhlaxmi The Shopper's Palace",
+    "name_en": null
+  },
+  {
+    "lat": 18.7603881,
+    "lng": 82.917044,
+    "type": "market",
+    "name": "dmj mall",
     "name_en": null
   },
   {
@@ -84,6 +133,41 @@
     "name_en": null
   },
   {
+    "lat": 18.7920432,
+    "lng": 82.718925,
+    "type": "station",
+    "name": "Koraput Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.8272132,
+    "lng": 82.9656737,
+    "type": "station",
+    "name": "Baiguda",
+    "name_en": null
+  },
+  {
+    "lat": 18.7694958,
+    "lng": 82.8653924,
+    "type": "station",
+    "name": "Damanjodi",
+    "name_en": null
+  },
+  {
+    "lat": 18.7804557,
+    "lng": 82.8040183,
+    "type": "station",
+    "name": "Dumuriput",
+    "name_en": null
+  },
+  {
+    "lat": 18.896046,
+    "lng": 82.5539664,
+    "type": "station",
+    "name": "Jeypore",
+    "name_en": null
+  },
+  {
     "lat": 18.862555,
     "lng": 82.57836,
     "type": "place_of_worship",
@@ -119,6 +203,104 @@
     "name_en": null
   },
   {
+    "lat": 19.0615932,
+    "lng": 82.2408216,
+    "type": "station",
+    "name": "Ambagaon",
+    "name_en": null
+  },
+  {
+    "lat": 18.4728196,
+    "lng": 82.6853163,
+    "type": "station",
+    "name": "Bheja",
+    "name_en": null
+  },
+  {
+    "lat": 18.3497328,
+    "lng": 82.7036266,
+    "type": "station",
+    "name": "Darliput",
+    "name_en": null
+  },
+  {
+    "lat": 18.9224246,
+    "lng": 83.0067656,
+    "type": "station",
+    "name": "Kakiriguma",
+    "name_en": null
+  },
+  {
+    "lat": 19.0029669,
+    "lng": 83.1041297,
+    "type": "station",
+    "name": "Lakshmipur Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.5671421,
+    "lng": 82.66715,
+    "type": "station",
+    "name": "Machkunda Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.6605353,
+    "lng": 82.6961114,
+    "type": "station",
+    "name": "Paliba",
+    "name_en": null
+  },
+  {
+    "lat": 19.1102971,
+    "lng": 83.1044679,
+    "type": "station",
+    "name": "Singaram",
+    "name_en": null
+  },
+  {
+    "lat": 19.0161887,
+    "lng": 82.4158147,
+    "type": "station",
+    "name": "Charamula Kusumi",
+    "name_en": null
+  },
+  {
+    "lat": 18.9232259,
+    "lng": 82.5901195,
+    "type": "station",
+    "name": "Chatariput",
+    "name_en": null
+  },
+  {
+    "lat": 18.9421392,
+    "lng": 82.5129241,
+    "type": "station",
+    "name": "Dhanapur",
+    "name_en": null
+  },
+  {
+    "lat": 18.8908306,
+    "lng": 82.6654572,
+    "type": "station",
+    "name": "Jarati",
+    "name_en": null
+  },
+  {
+    "lat": 18.9827348,
+    "lng": 82.4687311,
+    "type": "station",
+    "name": "Khadapa",
+    "name_en": null
+  },
+  {
+    "lat": 19.0411514,
+    "lng": 82.3083506,
+    "type": "station",
+    "name": "Kotapar Road",
+    "name_en": null
+  },
+  {
     "lat": 18.7172619,
     "lng": 82.8457514,
     "type": "place_of_worship",
@@ -133,10 +315,38 @@
     "name_en": null
   },
   {
+    "lat": 18.9535944,
+    "lng": 82.638825,
+    "type": "station",
+    "name": "Maligura",
+    "name_en": null
+  },
+  {
+    "lat": 18.8400228,
+    "lng": 82.6962013,
+    "type": "station",
+    "name": "Manabar",
+    "name_en": null
+  },
+  {
+    "lat": 18.3981375,
+    "lng": 82.6887564,
+    "type": "station",
+    "name": "Padua",
+    "name_en": null
+  },
+  {
     "lat": 18.6967668,
     "lng": 82.8400528,
     "type": "place_of_worship",
     "name": "Sri Gangamaa Budhi Thakurani Temple Kodigaon",
+    "name_en": null
+  },
+  {
+    "lat": 18.7149897,
+    "lng": 82.726238,
+    "type": "station",
+    "name": "Suku",
     "name_en": null
   },
   {
@@ -224,10 +434,31 @@
     "name_en": null
   },
   {
+    "lat": 18.6185346,
+    "lng": 82.5924448,
+    "type": "bus_station",
+    "name": "Lamtaput Bus  Stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.5187619,
+    "lng": 82.4314944,
+    "type": "bus_station",
+    "name": "ONUKUDELLI BUS STOP",
+    "name_en": null
+  },
+  {
     "lat": 18.8105079,
     "lng": 82.7094447,
     "type": "place_of_worship",
     "name": "Sri Jaganath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 18.7595387,
+    "lng": 82.903591,
+    "type": "bus_station",
+    "name": "bus stop",
     "name_en": null
   },
   {
@@ -263,6 +494,20 @@
     "lng": 82.7154456,
     "type": "place_of_worship",
     "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 18.5156019,
+    "lng": 82.4314181,
+    "type": "market",
+    "name": "Thursday Onukudelli Market",
+    "name_en": null
+  },
+  {
+    "lat": 18.8587117,
+    "lng": 82.5725311,
+    "type": "market",
+    "name": "Jeypore market",
     "name_en": null
   },
   {

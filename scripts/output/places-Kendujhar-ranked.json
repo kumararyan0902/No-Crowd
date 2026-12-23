@@ -1,5 +1,23 @@
 [
   {
+    "name": "Barbil Tonto Airport",
+    "type": "airport",
+    "lat": 22.0449963,
+    "lon": 85.3734465,
+    "wikidata": "Q18110250",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Raisuna Airfield",
+    "type": "airport",
+    "lat": 21.6968652,
+    "lon": 85.582107,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Sanaghagara Waterfall",
     "lat": 21.632792,
     "lon": 85.55688,
@@ -16,6 +34,51 @@
     "sitelinks": 8,
     "type": "attraction",
     "source": "wikidata"
+  },
+  {
+    "name": "Barbil",
+    "type": "station",
+    "lat": 22.1048613,
+    "lon": 85.3690447,
+    "wikidata": "Q4859688",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Banspani",
+    "type": "station",
+    "lat": 22.0008145,
+    "lon": 85.4236572,
+    "wikidata": "Q24951755",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Deojhar",
+    "type": "station",
+    "lat": 22.0819366,
+    "lon": 85.4772913,
+    "wikidata": "Q63368807",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Naranpur",
+    "type": "station",
+    "lat": 21.6171438,
+    "lon": 85.6372317,
+    "wikidata": "Q63355329",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tangiriapal",
+    "type": "station",
+    "lat": 21.1678291,
+    "lon": 85.9240409,
+    "wikidata": "Q63357195",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
   },
   {
     "name": "Maa Tarini Temple, Ghatgaon",

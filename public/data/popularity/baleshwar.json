@@ -35,6 +35,41 @@
     "popularity": 1
   },
   {
+    "name": "Balasore Main Bus Stand",
+    "type": "bus_station",
+    "lat": 21.5039578,
+    "lng": 86.9193621,
+    "popularity": 2
+  },
+  {
+    "name": "Gopalpur",
+    "type": "bus_station",
+    "lat": 21.3223682,
+    "lng": 86.82192,
+    "popularity": 2
+  },
+  {
+    "name": "Raj Berhampur Bus Stand",
+    "type": "bus_station",
+    "lat": 21.5316267,
+    "lng": 86.6532383,
+    "popularity": 2
+  },
+  {
+    "name": "Cosmo Bazaar",
+    "type": "market",
+    "lat": 21.5001092,
+    "lng": 86.9301414,
+    "popularity": 1
+  },
+  {
+    "name": "More Hypermart",
+    "type": "market",
+    "lat": 21.4953242,
+    "lng": 86.9353636,
+    "popularity": 1
+  },
+  {
     "name": "Motiganj Bazar",
     "type": "market",
     "lat": 21.4906001,
@@ -49,18 +84,46 @@
     "popularity": 1
   },
   {
-    "name": "Phandi Chhak",
-    "type": "market",
-    "lat": 21.5034461,
-    "lng": 86.9244958,
-    "popularity": 1
-  },
-  {
     "name": "kamarpal",
     "type": "market",
     "lat": 21.3384381,
     "lng": 86.5508125,
     "popularity": 1
+  },
+  {
+    "name": "Bahanaga Bazar",
+    "type": "station",
+    "lat": 21.3359373,
+    "lng": 86.7615758,
+    "popularity": 2
+  },
+  {
+    "name": "Balasore",
+    "type": "station",
+    "lat": 21.5006421,
+    "lng": 86.919884,
+    "popularity": 2
+  },
+  {
+    "name": "Basta",
+    "type": "station",
+    "lat": 21.7017313,
+    "lng": 87.0629478,
+    "popularity": 2
+  },
+  {
+    "name": "Rupsa Junction",
+    "type": "station",
+    "lat": 21.6223651,
+    "lng": 87.018874,
+    "popularity": 2
+  },
+  {
+    "name": "Khantapara",
+    "type": "station",
+    "lat": 21.3964498,
+    "lng": 86.8229414,
+    "popularity": 2
   },
   {
     "name": "Khirachora Gopinatha Temple",

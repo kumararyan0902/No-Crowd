@@ -27,6 +27,51 @@
     "source": "osm"
   },
   {
+    "name": "Kendrapara",
+    "type": "station",
+    "lat": 20.4962185,
+    "lon": 86.4120016,
+    "wikidata": "Q2082443",
+    "sitelinks": 29,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bajipara",
+    "type": "station",
+    "lat": 20.5399903,
+    "lon": 86.3637829,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kalaghar",
+    "type": "station",
+    "lat": 20.3820942,
+    "lon": 86.5100974,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Marshaghai Road",
+    "type": "station",
+    "lat": 20.4512264,
+    "lon": 86.4670479,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nuagaon",
+    "type": "station",
+    "lat": 20.3645486,
+    "lon": 86.5606195,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
     "name": "Sri Baladevjew Temple",
     "type": "worship",
     "lat": 20.4847504,

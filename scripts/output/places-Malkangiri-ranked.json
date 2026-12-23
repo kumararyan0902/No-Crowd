@@ -1,9 +1,36 @@
 [
   {
+    "name": "Malkangiri Airport",
+    "type": "airport",
+    "lat": 18.3284821,
+    "lon": 81.9225207,
+    "wikidata": "Q124323080",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Odisha's lands end",
     "type": "attraction",
     "lat": 17.816654,
     "lon": 81.3920686,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Malkangiri Bus stand",
+    "type": "bus_station",
+    "lat": 18.3643445,
+    "lon": 81.8924758,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Motu Bus Station",
+    "type": "bus_station",
+    "lat": 17.8333525,
+    "lon": 81.4004471,
     "wikidata": null,
     "sitelinks": 0,
     "source": "osm"

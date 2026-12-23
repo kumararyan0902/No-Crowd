@@ -1,5 +1,12 @@
 [
   {
+    "name": "Therubali Airstrip",
+    "type": "airport",
+    "lat": 19.3471343,
+    "lng": 83.4350939,
+    "popularity": 2
+  },
+  {
     "name": "Durgapadu Waterfall",
     "type": "attraction",
     "lat": 19.0484375,
@@ -35,11 +42,81 @@
     "popularity": 1
   },
   {
+    "name": "Rayagada",
+    "type": "bus_station",
+    "lat": 19.1683789,
+    "lng": 83.407467,
+    "popularity": 3
+  },
+  {
+    "name": "Battili / Gunupur X Roads Bus Stop",
+    "type": "bus_station",
+    "lat": 19.03144,
+    "lng": 83.7707986,
+    "popularity": 2
+  },
+  {
+    "name": "Gunupur Bus Station",
+    "type": "bus_station",
+    "lat": 19.0692592,
+    "lng": 83.8122769,
+    "popularity": 2
+  },
+  {
+    "name": "Hata Seskhal Bus Stop",
+    "type": "bus_station",
+    "lat": 19.0109375,
+    "lng": 83.4410633,
+    "popularity": 2
+  },
+  {
+    "name": "Hata Seskhal.",
+    "type": "bus_station",
+    "lat": 19.0188648,
+    "lng": 83.4485538,
+    "popularity": 2
+  },
+  {
     "name": "Vegetable market",
     "type": "market",
     "lat": 19.166741,
     "lng": 83.410909,
     "popularity": 1
+  },
+  {
+    "name": "Gunupur",
+    "type": "station",
+    "lat": 19.0698358,
+    "lng": 83.8106029,
+    "popularity": 2
+  },
+  {
+    "name": "Rayagada",
+    "type": "station",
+    "lat": 19.1753646,
+    "lng": 83.41068,
+    "popularity": 2
+  },
+  {
+    "name": "Singapur Road Junction",
+    "type": "station",
+    "lat": 19.2574688,
+    "lng": 83.4029297,
+    "popularity": 2
+  },
+  {
+    "name": "Tikiri",
+    "type": "station",
+    "lat": 19.1768872,
+    "lng": 83.098243,
+    "popularity": 2
+  },
+  {
+    "name": "Ambadala",
+    "type": "station",
+    "lat": 19.8352599,
+    "lng": 83.4572209,
+    "popularity": 2
   },
   {
     "name": "Jagannath Temple, Rayagada",

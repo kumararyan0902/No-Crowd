@@ -1,5 +1,12 @@
 [
   {
+    "lat": 20.2522954,
+    "lng": 85.8134847,
+    "type": "airport",
+    "name": "Biju Patnaik International Airport",
+    "name_en": null
+  },
+  {
     "lat": 20.1833333,
     "lng": 85.8333333,
     "type": "attraction",
@@ -28,17 +35,52 @@
     "name_en": null
   },
   {
-    "lat": 20.0225,
-    "lng": 85.55,
+    "lat": 20.3059734,
+    "lng": 85.8243505,
     "type": "attraction",
-    "name": "Golabai",
+    "name": "Janta Maidan exhibition centre",
     "name_en": null
   },
   {
-    "lat": 20.3531398,
-    "lng": 85.8261988,
+    "lat": 20.2731407,
+    "lng": 85.7922703,
+    "type": "bus_station",
+    "name": "Baramunda Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.1400278,
+    "lng": 85.5102674,
+    "type": "bus_station",
+    "name": "DALATOLA BUS STAND",
+    "name_en": null
+  },
+  {
+    "lat": 20.1747135,
+    "lng": 85.6142468,
+    "type": "bus_station",
+    "name": "NEW BUS STAND",
+    "name_en": null
+  },
+  {
+    "lat": 20.1382463,
+    "lng": 85.519013,
+    "type": "bus_station",
+    "name": "NIANMUHA BUS STOP",
+    "name_en": null
+  },
+  {
+    "lat": 20.1868659,
+    "lng": 85.621162,
+    "type": "bus_station",
+    "name": "PURUNA BUS STANDE",
+    "name_en": null
+  },
+  {
+    "lat": 20.240886,
+    "lng": 85.7582299,
     "type": "market",
-    "name": "BMC vending zone",
+    "name": "DN Regalia",
     "name_en": null
   },
   {
@@ -56,17 +98,17 @@
     "name_en": null
   },
   {
-    "lat": 20.2779462,
-    "lng": 85.8316088,
+    "lat": 20.1543565,
+    "lng": 85.6635869,
     "type": "market",
-    "name": "Gol Market",
+    "name": "IIT Shoping Center",
     "name_en": null
   },
   {
-    "lat": 20.276749,
-    "lng": 85.8317903,
+    "lat": 20.2848561,
+    "lng": 85.8263988,
     "type": "market",
-    "name": "New Market Complex",
+    "name": "SS The Mart",
     "name_en": null
   },
   {
@@ -109,6 +151,41 @@
     "lng": 85.8317449,
     "type": "museum",
     "name": "Regional Museum of Natural History",
+    "name_en": null
+  },
+  {
+    "lat": 20.2667774,
+    "lng": 85.8435592,
+    "type": "station",
+    "name": "Bhubaneswar",
+    "name_en": null
+  },
+  {
+    "lat": 20.3815145,
+    "lng": 85.8354476,
+    "type": "station",
+    "name": "Bhubaneswar New",
+    "name_en": null
+  },
+  {
+    "lat": 20.1531141,
+    "lng": 85.7076331,
+    "type": "station",
+    "name": "Khurda Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.7480397,
+    "lng": 85.2014998,
+    "type": "station",
+    "name": "Balugaon",
+    "name_en": null
+  },
+  {
+    "lat": 19.9915833,
+    "lng": 85.5297916,
+    "type": "station",
+    "name": "Nirakarpur",
     "name_en": null
   },
   {
@@ -399,6 +476,20 @@
     "name_en": null
   },
   {
+    "lat": 20.2351133,
+    "lng": 85.8163773,
+    "type": "station",
+    "name": "Lingaraj Temple Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.0172553,
+    "lng": 85.5562232,
+    "type": "station",
+    "name": "Golabai",
+    "name_en": null
+  },
+  {
     "lat": 20.2392227,
     "lng": 85.8336098,
     "type": "place_of_worship",
@@ -508,6 +599,41 @@
     "lng": 85.8578,
     "type": "place_of_worship",
     "name": "Visvanath Siva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.404384,
+    "lng": 85.8320554,
+    "type": "station",
+    "name": "Barang Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.6865198,
+    "lng": 85.1792496,
+    "type": "station",
+    "name": "Chilka",
+    "name_en": null
+  },
+  {
+    "lat": 19.8971348,
+    "lng": 85.4034215,
+    "type": "station",
+    "name": "Kalupara Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 20.3223078,
+    "lng": 85.8449016,
+    "type": "station",
+    "name": "Mancheswar",
+    "name_en": null
+  },
+  {
+    "lat": 19.8599897,
+    "lng": 85.352654,
+    "type": "station",
+    "name": "Kuhuri B.H.",
     "name_en": null
   },
   {
@@ -658,6 +784,41 @@
     "name_en": null
   },
   {
+    "lat": 20.1998224,
+    "lng": 85.7608821,
+    "type": "station",
+    "name": "Retang",
+    "name_en": null
+  },
+  {
+    "lat": 19.9528387,
+    "lng": 85.4772096,
+    "type": "station",
+    "name": "Bhusandpur",
+    "name_en": null
+  },
+  {
+    "lat": 20.1046053,
+    "lng": 85.6394566,
+    "type": "station",
+    "name": "Kaipadar Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.051579,
+    "lng": 85.5799952,
+    "type": "station",
+    "name": "Tapang",
+    "name_en": null
+  },
+  {
+    "lat": 19.8157335,
+    "lng": 85.2929916,
+    "type": "station",
+    "name": "Gangadharpur",
+    "name_en": null
+  },
+  {
     "lat": 20.3563674,
     "lng": 85.8055876,
     "type": "place_of_worship",
@@ -777,6 +938,27 @@
     "name_en": null
   },
   {
+    "lat": 20.1581206,
+    "lng": 85.5933014,
+    "type": "station",
+    "name": "Khurda Town",
+    "name_en": null
+  },
+  {
+    "lat": 20.1871614,
+    "lng": 85.4319267,
+    "type": "station",
+    "name": "Begunia",
+    "name_en": null
+  },
+  {
+    "lat": 20.1693127,
+    "lng": 85.2232488,
+    "type": "station",
+    "name": "Bolagarh Road",
+    "name_en": null
+  },
+  {
     "lat": 20.1446034,
     "lng": 85.7529174,
     "type": "place_of_worship",
@@ -784,10 +966,73 @@
     "name_en": null
   },
   {
+    "lat": 20.1242439,
+    "lng": 85.6706386,
+    "type": "station",
+    "name": "Argul",
+    "name_en": null
+  },
+  {
+    "lat": 20.1242845,
+    "lng": 85.6703167,
+    "type": "station",
+    "name": "Argul P.H.",
+    "name_en": null
+  },
+  {
     "lat": 20.1425335,
     "lng": 85.5188345,
     "type": "place_of_worship",
     "name": "BABA BALUNKESWAR TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 20.1666522,
+    "lng": 85.2788613,
+    "type": "station",
+    "name": "Bolagarh Town",
+    "name_en": null
+  },
+  {
+    "lat": 20.078933,
+    "lng": 85.605061,
+    "type": "station",
+    "name": "Dhaulimuhan",
+    "name_en": null
+  },
+  {
+    "lat": 19.9186662,
+    "lng": 85.437545,
+    "type": "station",
+    "name": "Mukteswar",
+    "name_en": null
+  },
+  {
+    "lat": 20.3479245,
+    "lng": 85.841137,
+    "type": "station",
+    "name": "Patia",
+    "name_en": null
+  },
+  {
+    "lat": 20.2225588,
+    "lng": 85.7895651,
+    "type": "station",
+    "name": "Sarkantra",
+    "name_en": null
+  },
+  {
+    "lat": 19.8006582,
+    "lng": 85.2482412,
+    "type": "station",
+    "name": "Solari B.H.",
+    "name_en": null
+  },
+  {
+    "lat": 20.2925983,
+    "lng": 85.8532785,
+    "type": "station",
+    "name": "Vani Vihar",
     "name_en": null
   },
   {
@@ -830,13 +1075,6 @@
     "lng": 85.1704641,
     "type": "place_of_worship",
     "name": "Dakshyprajapati Temple",
-    "name_en": null
-  },
-  {
-    "lat": 20.3059734,
-    "lng": 85.8243505,
-    "type": "attraction",
-    "name": "Janta Maidan exhibition centre",
     "name_en": null
   },
   {
@@ -910,10 +1148,24 @@
     "name_en": null
   },
   {
+    "lat": 20.2654616,
+    "lng": 85.7862281,
+    "type": "bus_station",
+    "name": "Khandagiri Bus Stand",
+    "name_en": null
+  },
+  {
     "lat": 20.2405704,
     "lng": 85.8340075,
     "type": "place_of_worship",
     "name": "Mohini Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.2987569,
+    "lng": 85.8232098,
+    "type": "market",
+    "name": "Pal Heights Mall",
     "name_en": null
   },
   {
@@ -1169,6 +1421,13 @@
     "name_en": null
   },
   {
+    "lat": 20.2347059,
+    "lng": 85.8415784,
+    "type": "market",
+    "name": "Parijat Enclave",
+    "name_en": null
+  },
+  {
     "lat": 19.8573911,
     "lng": 85.3237805,
     "type": "place_of_worship",
@@ -1288,6 +1547,13 @@
     "name_en": null
   },
   {
+    "lat": 20.2866465,
+    "lng": 85.8472159,
+    "type": "market",
+    "name": "BMC Bhawani Mall",
+    "name_en": null
+  },
+  {
     "lat": 20.2406534,
     "lng": 85.8315623,
     "type": "place_of_worship",
@@ -1299,6 +1565,13 @@
     "lng": 85.9180917,
     "type": "attraction",
     "name": "Balikanthia Kaaja",
+    "name_en": null
+  },
+  {
+    "lat": 20.2582395,
+    "lng": 85.787551,
+    "type": "market",
+    "name": "Barabhuja Market Complex",
     "name_en": null
   },
   {
@@ -1344,6 +1617,13 @@
     "name_en": null
   },
   {
+    "lat": 20.2779462,
+    "lng": 85.8316088,
+    "type": "market",
+    "name": "Gol Market",
+    "name_en": null
+  },
+  {
     "lat": 20.2450009,
     "lng": 85.8372757,
     "type": "place_of_worship",
@@ -1383,6 +1663,13 @@
     "lng": 85.2296144,
     "type": "place_of_worship",
     "name": "JALESWAR MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 20.2704888,
+    "lng": 85.763205,
+    "type": "market",
+    "name": "K7 BDA Market Complex",
     "name_en": null
   },
   {
@@ -1456,10 +1743,24 @@
     "name_en": null
   },
   {
+    "lat": 20.276749,
+    "lng": 85.8317903,
+    "type": "market",
+    "name": "New Market Complex",
+    "name_en": null
+  },
+  {
     "lat": 20.1403963,
     "lng": 85.5095527,
     "type": "place_of_worship",
     "name": "PUJAA MONDAP",
+    "name_en": null
+  },
+  {
+    "lat": 20.2940326,
+    "lng": 85.8427742,
+    "type": "market",
+    "name": "Pantaloons",
     "name_en": null
   },
   {
@@ -1575,6 +1876,13 @@
     "name_en": null
   },
   {
+    "lat": 20.3531398,
+    "lng": 85.8261988,
+    "type": "market",
+    "name": "BMC vending zone",
+    "name_en": null
+  },
+  {
     "lat": 20.24242,
     "lng": 85.8323936,
     "type": "place_of_worship",
@@ -1593,6 +1901,13 @@
     "lng": 85.5085449,
     "type": "market",
     "name": "Dalatola Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 20.2915925,
+    "lng": 85.8562713,
+    "type": "market",
+    "name": "Esplanade",
     "name_en": null
   },
   {
@@ -1621,6 +1936,27 @@
     "lng": 85.8401634,
     "type": "place_of_worship",
     "name": "Nageshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.3936153,
+    "lng": 85.8266071,
+    "type": "bus_station",
+    "name": "Nandankanan Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.1864343,
+    "lng": 85.628901,
+    "type": "market",
+    "name": "SMART BAZAR",
+    "name_en": null
+  },
+  {
+    "lat": 20.3229675,
+    "lng": 85.882034,
+    "type": "market",
+    "name": "Symphony Mall",
     "name_en": null
   },
   {

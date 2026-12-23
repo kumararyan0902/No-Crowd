@@ -1,5 +1,12 @@
 [
   {
+    "name": "Rairangpur Airstrip",
+    "type": "airport",
+    "lat": 22.3058016,
+    "lng": 86.1350932,
+    "popularity": 2
+  },
+  {
     "name": "Barehipani Falls",
     "type": "attraction",
     "lat": 21.933576,
@@ -35,10 +42,24 @@
     "popularity": 1
   },
   {
+    "name": "ᱵᱟᱹᱨᱯᱟᱫᱟ ᱵᱚᱥ ᱥᱴᱟᱱᱰ",
+    "type": "bus_station",
+    "lat": 21.9411345,
+    "lng": 86.7292642,
+    "popularity": 2
+  },
+  {
     "name": "Ankurpur hata jatra padia",
     "type": "market",
     "lat": 21.5924545,
     "lng": 86.6702923,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 22.1609884,
+    "lng": 86.405969,
     "popularity": 1
   },
   {
@@ -47,6 +68,41 @@
     "lat": 21.51078,
     "lng": 86.5577492,
     "popularity": 1
+  },
+  {
+    "name": "Bangriposi",
+    "type": "station",
+    "lat": 22.1464821,
+    "lng": 86.5400764,
+    "popularity": 2
+  },
+  {
+    "name": "Bhanjpur",
+    "type": "station",
+    "lat": 21.9540145,
+    "lng": 86.7344242,
+    "popularity": 2
+  },
+  {
+    "name": "Baripada",
+    "type": "station",
+    "lat": 21.9235128,
+    "lng": 86.7375453,
+    "popularity": 2
+  },
+  {
+    "name": "Badampahar",
+    "type": "station",
+    "lat": 22.0887913,
+    "lng": 86.1121185,
+    "popularity": 2
+  },
+  {
+    "name": "Bahalda Road",
+    "type": "station",
+    "lat": 22.441687,
+    "lng": 86.1643225,
+    "popularity": 2
   },
   {
     "name": "Kichakeshwari Temple",

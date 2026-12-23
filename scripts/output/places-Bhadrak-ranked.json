@@ -1,5 +1,68 @@
 [
   {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 21.073849,
+    "lon": 86.5021799,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vishal Mega Mart",
+    "type": "market",
+    "lat": 21.0742487,
+    "lon": 86.508892,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bhadrak Junction",
+    "type": "station",
+    "lat": 21.0909064,
+    "lon": 86.5165421,
+    "wikidata": "Q24929998",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kenduapada",
+    "type": "station",
+    "lat": 21.0301868,
+    "lon": 86.3833702,
+    "wikidata": "Q63370339",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Manjuri Road",
+    "type": "station",
+    "lat": 21.0116455,
+    "lon": 86.3199288,
+    "wikidata": "Q63370337",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Baudpur",
+    "type": "station",
+    "lat": 21.0631236,
+    "lon": 86.4627195,
+    "wikidata": "Q63370341",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ranital",
+    "type": "station",
+    "lat": 21.1498149,
+    "lon": 86.5567664,
+    "wikidata": "Q63370342",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
     "name": "Bhadrakali Temple",
     "lat": 21.0152722,
     "lon": 86.5367194,

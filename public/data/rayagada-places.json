@@ -1,5 +1,12 @@
 [
   {
+    "lat": 19.3471343,
+    "lng": 83.4350939,
+    "type": "airport",
+    "name": "Therubali Airstrip",
+    "name_en": null
+  },
+  {
     "lat": 19.0484375,
     "lng": 83.5232376,
     "type": "attraction",
@@ -35,10 +42,80 @@
     "name_en": null
   },
   {
+    "lat": 19.1683789,
+    "lng": 83.407467,
+    "type": "bus_station",
+    "name": "Rayagada",
+    "name_en": null
+  },
+  {
+    "lat": 19.03144,
+    "lng": 83.7707986,
+    "type": "bus_station",
+    "name": "Battili / Gunupur X Roads Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.0692592,
+    "lng": 83.8122769,
+    "type": "bus_station",
+    "name": "Gunupur Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 19.0109375,
+    "lng": 83.4410633,
+    "type": "bus_station",
+    "name": "Hata Seskhal Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.0188648,
+    "lng": 83.4485538,
+    "type": "bus_station",
+    "name": "Hata Seskhal.",
+    "name_en": null
+  },
+  {
     "lat": 19.166741,
     "lng": 83.410909,
     "type": "market",
     "name": "Vegetable market",
+    "name_en": null
+  },
+  {
+    "lat": 19.0698358,
+    "lng": 83.8106029,
+    "type": "station",
+    "name": "Gunupur",
+    "name_en": null
+  },
+  {
+    "lat": 19.1753646,
+    "lng": 83.41068,
+    "type": "station",
+    "name": "Rayagada",
+    "name_en": null
+  },
+  {
+    "lat": 19.2574688,
+    "lng": 83.4029297,
+    "type": "station",
+    "name": "Singapur Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.1768872,
+    "lng": 83.098243,
+    "type": "station",
+    "name": "Tikiri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8352599,
+    "lng": 83.4572209,
+    "type": "station",
+    "name": "Ambadala",
     "name_en": null
   },
   {
@@ -77,6 +154,62 @@
     "name_en": null
   },
   {
+    "lat": 19.627061,
+    "lng": 83.4887531,
+    "type": "station",
+    "name": "Muniguda",
+    "name_en": null
+  },
+  {
+    "lat": 19.3277162,
+    "lng": 83.2939687,
+    "type": "station",
+    "name": "Bhalumaska",
+    "name_en": null
+  },
+  {
+    "lat": 19.3041291,
+    "lng": 83.3683994,
+    "type": "station",
+    "name": "Keutguda Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.3038966,
+    "lng": 83.2084712,
+    "type": "station",
+    "name": "Lelligumma",
+    "name_en": null
+  },
+  {
+    "lat": 19.2308542,
+    "lng": 83.1676748,
+    "type": "station",
+    "name": "Rauli",
+    "name_en": null
+  },
+  {
+    "lat": 19.3846678,
+    "lng": 83.3295433,
+    "type": "station",
+    "name": "Sikarpai",
+    "name_en": null
+  },
+  {
+    "lat": 19.4869808,
+    "lng": 83.4587729,
+    "type": "station",
+    "name": "Bissamcuttack",
+    "name_en": null
+  },
+  {
+    "lat": 19.3356051,
+    "lng": 83.4213191,
+    "type": "station",
+    "name": "Therubali",
+    "name_en": null
+  },
+  {
     "lat": 19.0600441,
     "lng": 83.8228792,
     "type": "place_of_worship",
@@ -98,10 +231,38 @@
     "name_en": null
   },
   {
+    "lat": 19.7412274,
+    "lng": 83.4848525,
+    "type": "station",
+    "name": "Doikallu",
+    "name_en": null
+  },
+  {
+    "lat": 19.044582,
+    "lng": 83.422344,
+    "type": "station",
+    "name": "Jimidipeta",
+    "name_en": null
+  },
+  {
+    "lat": 19.1027668,
+    "lng": 83.4125205,
+    "type": "station",
+    "name": "Ladda",
+    "name_en": null
+  },
+  {
     "lat": 19.3980881,
     "lng": 83.3183726,
     "type": "place_of_worship",
     "name": "SHRI HANUMAN TEMPLE SIKARPAI",
+    "name_en": null
+  },
+  {
+    "lat": 19.529222,
+    "lng": 83.479773,
+    "type": "station",
+    "name": "Sansartali",
     "name_en": null
   },
   {
@@ -112,6 +273,62 @@
     "name_en": null
   },
   {
+    "lat": 19.2438228,
+    "lng": 83.4216499,
+    "type": "bus_station",
+    "name": "Jaykaypur Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.0373258,
+    "lng": 83.4297097,
+    "type": "bus_station",
+    "name": "Jimidi Peta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.2372054,
+    "lng": 83.6081997,
+    "type": "bus_station",
+    "name": "Kisiri",
+    "name_en": null
+  },
+  {
+    "lat": 19.2046414,
+    "lng": 83.4222084,
+    "type": "bus_station",
+    "name": "Kothapeta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.1067428,
+    "lng": 83.4137373,
+    "type": "bus_station",
+    "name": "Ladda Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.1331073,
+    "lng": 83.412337,
+    "type": "bus_station",
+    "name": "Pitamahel Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.2149612,
+    "lng": 83.6650503,
+    "type": "bus_station",
+    "name": "Ramanguda Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 19.1680777,
+    "lng": 83.4081186,
+    "type": "bus_station",
+    "name": "Rayagada Bus Stand",
+    "name_en": null
+  },
+  {
     "lat": 19.1699824,
     "lng": 83.4080685,
     "type": "place_of_worship",
@@ -119,10 +336,24 @@
     "name_en": null
   },
   {
+    "lat": 19.0135253,
+    "lng": 83.4338738,
+    "type": "bus_station",
+    "name": "Seskhal Bus Stop",
+    "name_en": null
+  },
+  {
     "lat": 19.2270738,
     "lng": 83.4220504,
     "type": "place_of_worship",
     "name": "Sri Sri Maa Bangaramma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.0005219,
+    "lng": 83.444994,
+    "type": "bus_station",
+    "name": "Vattada Bus Stop",
     "name_en": null
   },
   {
