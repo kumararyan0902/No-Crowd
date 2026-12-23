@@ -166,7 +166,11 @@ export default function App() {
   const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate) => {
     const targetYear = Number((targetDate || todayStr).slice(0, 4)) || new Date().getFullYear();
 
-    setDistrict(resolvedDistrict);
+    const outlineSlug = getDistrictSlug(resolvedDistrict.district_name);
+    const outlineFile = resolvedDistrict.state_name === 'Odisha'
+      ? await fetchOptionalJsonArray(`${import.meta.env.BASE_URL || '/'}data/boundaries/${outlineSlug}.json`)
+      : null;
+    setDistrict(outlineFile?.[0] ? { ...resolvedDistrict, boundary_geojson: outlineFile[0] } : resolvedDistrict);
     setQuery(
       resolvedDistrict.state_name
         ? `${resolvedDistrict.district_name}, ${resolvedDistrict.state_name}`

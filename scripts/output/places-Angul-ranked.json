@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Deer Park",
+    "type": "attraction",
+    "lat": 20.8474199,
+    "lon": 85.1557832,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Balanda Colony Market",
+    "type": "market",
+    "lat": 20.9280046,
+    "lon": 85.1564006,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Black Diamond Museum, Angul",
+    "lat": 20.84,
+    "lon": 85.15,
+    "wikidata": "Q139496208",
+    "sitelinks": 3,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Budhi Thakurani Temple",
+    "lat": 20.8346431,
+    "lon": 85.0732121,
+    "wikidata": "Q15724866",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Hingula Temple",
+    "lat": 20.9724925,
+    "lon": 85.038347,
+    "wikidata": "Q15725419",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Jagannath Temple, Angul",
+    "lat": 20.844,
+    "lon": 85.1515,
+    "wikidata": "Q139761986",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Jagannath Temple, Banarpal",
+    "lat": 20.8419746,
+    "lon": 85.1896066,
+    "wikidata": "Q15724128",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Maa Lobhi Thakurani Temple",
+    "lat": 20.8025831,
+    "lon": 85.1972697,
+    "wikidata": "Q15725184",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]
