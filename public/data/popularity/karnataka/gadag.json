@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Magadi Bird Sanctuary",
+    "type": "attraction",
+    "lat": 15.2166472,
+    "lng": 75.5119528,
+    "popularity": 2
+  },
+  {
+    "name": "Gadag Zoo",
+    "type": "attraction",
+    "lat": 15.414013,
+    "lng": 75.5960408,
+    "popularity": 1
+  },
+  {
+    "name": "Musukina stepwell",
+    "type": "attraction",
+    "lat": 15.3930544,
+    "lng": 75.7203671,
+    "popularity": 1
+  },
+  {
+    "name": "Gadag Old Bus Stand",
+    "type": "bus_station",
+    "lat": 15.4291114,
+    "lng": 75.6329352,
+    "popularity": 2
+  },
+  {
+    "name": "Hulakoti Bus Station",
+    "type": "bus_station",
+    "lat": 15.4232392,
+    "lng": 75.5437452,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Gadag New Bus Stand",
+    "type": "bus_station",
+    "lat": 15.4176039,
+    "lng": 75.6363405,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC bus stand gajendragada",
+    "type": "bus_station",
+    "lat": 15.7301404,
+    "lng": 75.9643071,
+    "popularity": 2
+  },
+  {
+    "name": "Lakshmeshwar KSRTC Bus stand",
+    "type": "bus_station",
+    "lat": 15.12373,
+    "lng": 75.4741167,
+    "popularity": 2
+  },
+  {
+    "name": "Gadag Vegetable Market",
+    "type": "market",
+    "lat": 15.427604,
+    "lng": 75.6304987,
+    "popularity": 1
+  },
+  {
+    "name": "Gadag Museum",
+    "type": "museum",
+    "lat": 15.4359272,
+    "lng": 75.6358707,
+    "popularity": 1
+  },
+  {
+    "name": "Gadag Junction",
+    "type": "station",
+    "lat": 15.4364738,
+    "lng": 75.6421607,
+    "popularity": 2
+  },
+  {
+    "name": "Hole Alur",
+    "type": "station",
+    "lat": 15.82027,
+    "lng": 75.6467462,
+    "popularity": 2
+  },
+  {
+    "name": "Binkadakatti",
+    "type": "station",
+    "lat": 15.4366971,
+    "lng": 75.5960923,
+    "popularity": 2
+  },
+  {
+    "name": "Kanginhal",
+    "type": "station",
+    "lat": 15.448401,
+    "lng": 75.7195787,
+    "popularity": 2
+  },
+  {
+    "name": "Mallapur",
+    "type": "station",
+    "lat": 15.672561,
+    "lng": 75.6107402,
+    "popularity": 2
+  },
+  {
+    "name": "Doddabasappa Temple, Dambal",
+    "type": "place_of_worship",
+    "lat": 15.3018611,
+    "lng": 75.7716389,
+    "popularity": 2
+  },
+  {
+    "name": "Kasivisvesvara Temple, Lakkundi",
+    "type": "place_of_worship",
+    "lat": 15.3875833,
+    "lng": 75.7171806,
+    "popularity": 2
+  },
+  {
+    "name": "Brahma Jinalaya, Lakkundi",
+    "type": "place_of_worship",
+    "lat": 15.3895,
+    "lng": 75.7142222,
+    "popularity": 2
+  },
+  {
+    "name": "Nannesvara Temple, Lakkundi",
+    "type": "place_of_worship",
+    "lat": 15.3873611,
+    "lng": 75.7165556,
+    "popularity": 2
+  },
+  {
+    "name": "Veeranarayana Temple, Gadag",
+    "type": "place_of_worship",
+    "lat": 15.41,
+    "lng": 75.61,
+    "popularity": 2
+  }
+]

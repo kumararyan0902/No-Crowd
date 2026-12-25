@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Jhajha",
+    "type": "station",
+    "lat": 24.7728576,
+    "lon": 86.3862997,
+    "wikidata": "Q6190753",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gidhaur",
+    "type": "station",
+    "lat": 24.856169,
+    "lon": 86.324005,
+    "wikidata": "Q31295270",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lahabon",
+    "type": "station",
+    "lat": 24.6406835,
+    "lon": 86.6004825,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Narganjo Halt",
+    "type": "station",
+    "lat": 24.7438895,
+    "lon": 86.4579041,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rajla Halt",
+    "type": "station",
+    "lat": 24.7556576,
+    "lon": 86.4227203,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

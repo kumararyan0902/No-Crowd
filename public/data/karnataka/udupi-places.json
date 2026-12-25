@@ -1,0 +1,2095 @@
+[
+  {
+    "lat": 13.7088543,
+    "lng": 74.6418646,
+    "type": "attraction",
+    "name": "Maravanthe Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.3396134,
+    "lng": 74.7074473,
+    "type": "attraction",
+    "name": "Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 13.134552,
+    "lng": 74.9705239,
+    "type": "attraction",
+    "name": "Kantheshwara Temple Arch",
+    "name_en": null
+  },
+  {
+    "lat": 13.4103862,
+    "lng": 75.1218925,
+    "type": "attraction",
+    "name": "Kudluteertha Falls",
+    "name_en": null
+  },
+  {
+    "lat": 13.5131943,
+    "lng": 75.0749686,
+    "type": "attraction",
+    "name": "Vanake Abbi Waterfall View Point",
+    "name_en": null
+  },
+  {
+    "lat": 13.1319444,
+    "lng": 74.7622222,
+    "type": "beach",
+    "name": "Padubidri Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.3907437,
+    "lng": 74.6966124,
+    "type": "beach",
+    "name": "Aasare Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.4458212,
+    "lng": 74.6938933,
+    "type": "beach",
+    "name": "Delta Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.4079024,
+    "lng": 74.6970756,
+    "type": "beach",
+    "name": "Hoode Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.2186902,
+    "lng": 74.7388508,
+    "type": "beach",
+    "name": "Kapu Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.3448445,
+    "lng": 74.7381416,
+    "type": "bus_station",
+    "name": "KSRTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.860698,
+    "lng": 74.8103939,
+    "type": "bus_station",
+    "name": "KSRTC Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 13.3411429,
+    "lng": 74.7472705,
+    "type": "bus_station",
+    "name": "KSRTC Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 13.2128848,
+    "lng": 74.9985856,
+    "type": "bus_station",
+    "name": "Karkala Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.6360236,
+    "lng": 74.6895419,
+    "type": "bus_station",
+    "name": "New Kundapur Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 13.341328,
+    "lng": 74.7478943,
+    "type": "market",
+    "name": "CPC Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 13.3527374,
+    "lng": 74.7901687,
+    "type": "market",
+    "name": "Canara Mall",
+    "name_en": null
+  },
+  {
+    "lat": 13.751102,
+    "lng": 74.7300438,
+    "type": "market",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.7511277,
+    "lng": 74.729711,
+    "type": "market",
+    "name": "Santhe - Weekly Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.3876275,
+    "lng": 74.7389723,
+    "type": "market",
+    "name": "Santhekatte Sunday Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.3427618,
+    "lng": 74.7502906,
+    "type": "museum",
+    "name": "Corporation Bank Heritage Museum",
+    "name_en": null
+  },
+  {
+    "lat": 13.3507126,
+    "lng": 74.7876447,
+    "type": "museum",
+    "name": "Dr. T. M. A. Pai Museum",
+    "name_en": null
+  },
+  {
+    "lat": 13.3525202,
+    "lng": 74.7854428,
+    "type": "museum",
+    "name": "Manipal Museum of Anatomy & Pathology",
+    "name_en": null
+  },
+  {
+    "lat": 13.337986,
+    "lng": 74.7818837,
+    "type": "museum",
+    "name": "Old Heritage Village",
+    "name_en": null
+  },
+  {
+    "lat": 13.4770273,
+    "lng": 74.7598682,
+    "type": "station",
+    "name": "Barkur",
+    "name_en": null
+  },
+  {
+    "lat": 13.6133737,
+    "lng": 74.7286856,
+    "type": "station",
+    "name": "Kundapura",
+    "name_en": null
+  },
+  {
+    "lat": 13.3360985,
+    "lng": 74.770758,
+    "type": "station",
+    "name": "Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.8718003,
+    "lng": 74.6327162,
+    "type": "station",
+    "name": "Mookambika Road Byndoor",
+    "name_en": null
+  },
+  {
+    "lat": 13.1326378,
+    "lng": 74.8060452,
+    "type": "station",
+    "name": "Nandikoor",
+    "name_en": null
+  },
+  {
+    "lat": 13.3322222,
+    "lng": 74.7461111,
+    "type": "place_of_worship",
+    "name": "Udupi Sri Krishna Matha",
+    "name_en": null
+  },
+  {
+    "lat": 13.8637235,
+    "lng": 74.8145495,
+    "type": "place_of_worship",
+    "name": "Kollur Sri Mookambika Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2057521,
+    "lng": 74.9720869,
+    "type": "place_of_worship",
+    "name": "St Lawrence Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.2086499,
+    "lng": 75.0048779,
+    "type": "place_of_worship",
+    "name": "Chaturmukha Basadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.3956935,
+    "lng": 74.7359642,
+    "type": "place_of_worship",
+    "name": "Milagres Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.6283333,
+    "lng": 74.6888889,
+    "type": "place_of_worship",
+    "name": "Sri Vinayaka Temple, Guddattu",
+    "name_en": null
+  },
+  {
+    "lat": 13.1811,
+    "lng": 74.7976,
+    "type": "place_of_worship",
+    "name": "Yelluru Shri Vishweshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.8220069,
+    "lng": 74.6426189,
+    "type": "station",
+    "name": "Bijoor",
+    "name_en": null
+  },
+  {
+    "lat": 13.2565102,
+    "lng": 74.761499,
+    "type": "station",
+    "name": "Innanje",
+    "name_en": null
+  },
+  {
+    "lat": 13.1969885,
+    "lng": 74.7680651,
+    "type": "station",
+    "name": "Padubidri",
+    "name_en": null
+  },
+  {
+    "lat": 13.717875,
+    "lng": 74.6844721,
+    "type": "station",
+    "name": "Senapura",
+    "name_en": null
+  },
+  {
+    "lat": 13.9309723,
+    "lng": 74.5942465,
+    "type": "station",
+    "name": "Shiroor",
+    "name_en": null
+  },
+  {
+    "lat": 13.4986999,
+    "lng": 74.7117663,
+    "type": "place_of_worship",
+    "name": "Sri Guru Narasimha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3869412,
+    "lng": 74.7359127,
+    "type": "place_of_worship",
+    "name": "Mount Rosary Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.2723333,
+    "lng": 74.8959722,
+    "type": "place_of_worship",
+    "name": "Our Lady of Lourdes Church, Kanajar",
+    "name_en": null
+  },
+  {
+    "lat": 13.3088333,
+    "lng": 74.7391389,
+    "type": "place_of_worship",
+    "name": "Prasanna Somesvara temple, Udiyavara Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.4881963,
+    "lng": 74.7028787,
+    "type": "place_of_worship",
+    "name": "Shri Ammanavara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.289,
+    "lng": 74.7528,
+    "type": "place_of_worship",
+    "name": "St Vincent De Paul Church, Katapady",
+    "name_en": null
+  },
+  {
+    "lat": 13.16625,
+    "lng": 74.8700556,
+    "type": "place_of_worship",
+    "name": "St. Joseph Church, Belman",
+    "name_en": null
+  },
+  {
+    "lat": 13.4982574,
+    "lng": 74.8103269,
+    "type": "place_of_worship",
+    "name": "Durgaparameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3400218,
+    "lng": 74.7514611,
+    "type": "place_of_worship",
+    "name": "Adamaru Matha Sri Narahari Teertha Samsthana",
+    "name_en": null
+  },
+  {
+    "lat": 13.7415826,
+    "lng": 74.7061584,
+    "type": "place_of_worship",
+    "name": "Mahaganapathi temple- Harkoor",
+    "name_en": null
+  },
+  {
+    "lat": 13.4549462,
+    "lng": 74.7844493,
+    "type": "place_of_worship",
+    "name": "Mahatobhaara Sri Mahishamardini Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3469425,
+    "lng": 74.7839398,
+    "type": "place_of_worship",
+    "name": "Bread of Life Prayer & Praise Centre",
+    "name_en": null
+  },
+  {
+    "lat": 13.4569635,
+    "lng": 74.7397046,
+    "type": "place_of_worship",
+    "name": "Honnebali kutumbadthara Panjurli devasthanam",
+    "name_en": null
+  },
+  {
+    "lat": 13.4062759,
+    "lng": 74.7000815,
+    "type": "place_of_worship",
+    "name": "Jadeed Jumma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.5250885,
+    "lng": 74.7054151,
+    "type": "place_of_worship",
+    "name": "Kota Shri Kashimatha",
+    "name_en": null
+  },
+  {
+    "lat": 13.5887531,
+    "lng": 74.6934729,
+    "type": "place_of_worship",
+    "name": "Kotilingeshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4364247,
+    "lng": 74.7263389,
+    "type": "place_of_worship",
+    "name": "Kumar Chavadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.4363031,
+    "lng": 74.7260387,
+    "type": "place_of_worship",
+    "name": "Mari Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 13.4358318,
+    "lng": 74.7262911,
+    "type": "place_of_worship",
+    "name": "Panjurli Rahu Jattiga (ಪಂಜುರ್ಲಿ ರಾಹು ಜಟ್ಟಿಗ)",
+    "name_en": null
+  },
+  {
+    "lat": 13.5243209,
+    "lng": 74.7046057,
+    "type": "place_of_worship",
+    "name": "Rajashekara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4578607,
+    "lng": 74.9878821,
+    "type": "place_of_worship",
+    "name": "Shri Ananthapadmanabha Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4332115,
+    "lng": 74.7259816,
+    "type": "place_of_worship",
+    "name": "Shri Brahmalinga Veerabhadra Durgaparameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5694638,
+    "lng": 74.7047081,
+    "type": "place_of_worship",
+    "name": "Shri Kshetra Anegudde",
+    "name_en": null
+  },
+  {
+    "lat": 13.6025458,
+    "lng": 74.8645897,
+    "type": "place_of_worship",
+    "name": "Shri Pathala Durgaparameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.525302,
+    "lng": 74.7048346,
+    "type": "place_of_worship",
+    "name": "Sri Amratheshwari Halavu Makkala Thayi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4838728,
+    "lng": 74.7221505,
+    "type": "place_of_worship",
+    "name": "Sri Brahmalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3407517,
+    "lng": 74.7521949,
+    "type": "place_of_worship",
+    "name": "Sri Chandramauleeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4362082,
+    "lng": 74.726316,
+    "type": "place_of_worship",
+    "name": "ಬೊಬ್ಬರ್ಯ ಗುಡಿ",
+    "name_en": null
+  },
+  {
+    "lat": 13.4768192,
+    "lng": 74.7461526,
+    "type": "place_of_worship",
+    "name": "Bhandarkeri Matha",
+    "name_en": null
+  },
+  {
+    "lat": 13.4007321,
+    "lng": 74.7593748,
+    "type": "place_of_worship",
+    "name": "Chittari Mahabaleshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4907085,
+    "lng": 74.7111283,
+    "type": "place_of_worship",
+    "name": "Divine Park",
+    "name_en": null
+  },
+  {
+    "lat": 13.4882662,
+    "lng": 74.7061037,
+    "type": "place_of_worship",
+    "name": "Gundmi Bhagavathi Ammanavara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4803314,
+    "lng": 74.7060717,
+    "type": "place_of_worship",
+    "name": "Gundmi Mani Chennakeshava Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2453141,
+    "lng": 75.0229348,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.467145,
+    "lng": 74.7548339,
+    "type": "place_of_worship",
+    "name": "Kacchur Nageshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4909677,
+    "lng": 74.7112625,
+    "type": "place_of_worship",
+    "name": "Kripa Kunja",
+    "name_en": null
+  },
+  {
+    "lat": 13.3411736,
+    "lng": 74.7520049,
+    "type": "place_of_worship",
+    "name": "Krishna Matha Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.3541152,
+    "lng": 74.7924492,
+    "type": "place_of_worship",
+    "name": "Manipal Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.22073,
+    "lng": 74.8176535,
+    "type": "place_of_worship",
+    "name": "Our Lady of Health Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.4845238,
+    "lng": 74.7058466,
+    "type": "place_of_worship",
+    "name": "Pathala Ganapathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3410092,
+    "lng": 74.7526583,
+    "type": "place_of_worship",
+    "name": "Shree Kaniyoor Math",
+    "name_en": null
+  },
+  {
+    "lat": 13.5684211,
+    "lng": 74.7021937,
+    "type": "place_of_worship",
+    "name": "Shree Suryarayana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4681235,
+    "lng": 74.7571906,
+    "type": "place_of_worship",
+    "name": "Shree Venugopalakrishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.475447,
+    "lng": 74.7518235,
+    "type": "place_of_worship",
+    "name": "Sri Bhairava Ganapathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4978165,
+    "lng": 74.8122413,
+    "type": "place_of_worship",
+    "name": "Sri Chamundeshwari Temple Mandarthi",
+    "name_en": null
+  },
+  {
+    "lat": 13.4876087,
+    "lng": 74.7108752,
+    "type": "place_of_worship",
+    "name": "Sri Lakshmi Venkataramana Temple,",
+    "name_en": null
+  },
+  {
+    "lat": 13.3169189,
+    "lng": 74.7644789,
+    "type": "place_of_worship",
+    "name": "Sri Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4499573,
+    "lng": 74.7046614,
+    "type": "place_of_worship",
+    "name": "Sri Mata Balekudru",
+    "name_en": null
+  },
+  {
+    "lat": 13.4691162,
+    "lng": 74.7243131,
+    "type": "place_of_worship",
+    "name": "Theerthabailu Sri Shankara Narayana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6590384,
+    "lng": 74.8847809,
+    "type": "place_of_worship",
+    "name": "Badriya juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.5047962,
+    "lng": 74.8032623,
+    "type": "place_of_worship",
+    "name": "Balaali Mahaganapati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2112375,
+    "lng": 74.766349,
+    "type": "place_of_worship",
+    "name": "Hazrath Mohammed Shah Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 13.1674897,
+    "lng": 74.761519,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.2715185,
+    "lng": 74.7640439,
+    "type": "place_of_worship",
+    "name": "Jumma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.1162535,
+    "lng": 74.9011749,
+    "type": "place_of_worship",
+    "name": "Jumma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.1962035,
+    "lng": 74.7489785,
+    "type": "place_of_worship",
+    "name": "Jumma Masjid Muloor",
+    "name_en": null
+  },
+  {
+    "lat": 13.5211602,
+    "lng": 74.706359,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2558402,
+    "lng": 75.0782015,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple Kervashe",
+    "name_en": null
+  },
+  {
+    "lat": 13.8626958,
+    "lng": 74.8103631,
+    "type": "place_of_worship",
+    "name": "Marikamba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6368544,
+    "lng": 74.6864668,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.5459806,
+    "lng": 74.7990389,
+    "type": "place_of_worship",
+    "name": "Nandikeshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3185839,
+    "lng": 74.9935046,
+    "type": "place_of_worship",
+    "name": "Noorani Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.3665529,
+    "lng": 74.7691079,
+    "type": "place_of_worship",
+    "name": "Our Lady of Fatima Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.2255831,
+    "lng": 75.1333281,
+    "type": "place_of_worship",
+    "name": "Parashurama Temple Mala",
+    "name_en": null
+  },
+  {
+    "lat": 13.3413799,
+    "lng": 74.7515597,
+    "type": "place_of_worship",
+    "name": "Shiruru Mutt Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.5471237,
+    "lng": 74.7951742,
+    "type": "place_of_worship",
+    "name": "Shri Durgaparameshwari Temple Shiriyara",
+    "name_en": null
+  },
+  {
+    "lat": 13.6054811,
+    "lng": 74.8621811,
+    "type": "place_of_worship",
+    "name": "Shri Veera Kallukutika Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6508354,
+    "lng": 74.9027806,
+    "type": "place_of_worship",
+    "name": "Siddeswara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3407779,
+    "lng": 74.7518614,
+    "type": "place_of_worship",
+    "name": "Sri Anantheshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4984485,
+    "lng": 74.7096423,
+    "type": "place_of_worship",
+    "name": "Sri Anjaneya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5688719,
+    "lng": 74.702325,
+    "type": "place_of_worship",
+    "name": "Sri sode vadiraja matha Kumbhashi",
+    "name_en": null
+  },
+  {
+    "lat": 13.4729678,
+    "lng": 74.7143812,
+    "type": "place_of_worship",
+    "name": "St. Thomas Orthodox Syrian Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.3448213,
+    "lng": 74.7911689,
+    "type": "place_of_worship",
+    "name": "Venugopal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3421818,
+    "lng": 74.7888377,
+    "type": "place_of_worship",
+    "name": "Christ Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.342173,
+    "lng": 74.7527795,
+    "type": "place_of_worship",
+    "name": "Geetha Mandir Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.1677311,
+    "lng": 75.0420508,
+    "type": "place_of_worship",
+    "name": "Hazrath Beebi Fathima Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 13.0971406,
+    "lng": 74.7730971,
+    "type": "place_of_worship",
+    "name": "Hejmady Kodi Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.3389721,
+    "lng": 74.7545306,
+    "type": "place_of_worship",
+    "name": "ISKCON Temple Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.3386023,
+    "lng": 74.7783074,
+    "type": "place_of_worship",
+    "name": "Indrali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2547149,
+    "lng": 75.0789262,
+    "type": "place_of_worship",
+    "name": "Jain Basadi Kervashe",
+    "name_en": null
+  },
+  {
+    "lat": 13.3425727,
+    "lng": 74.7496792,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.3246097,
+    "lng": 74.7367375,
+    "type": "place_of_worship",
+    "name": "Jayadurga Parameshwari",
+    "name_en": null
+  },
+  {
+    "lat": 13.7349871,
+    "lng": 74.749385,
+    "type": "place_of_worship",
+    "name": "Mahaganapathi temple-Kali",
+    "name_en": null
+  },
+  {
+    "lat": 13.3484257,
+    "lng": 74.7033154,
+    "type": "bus_station",
+    "name": "Malpe Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.2009791,
+    "lng": 74.9955863,
+    "type": "place_of_worship",
+    "name": "Masjid And Madrasa",
+    "name_en": null
+  },
+  {
+    "lat": 13.2264546,
+    "lng": 74.8123474,
+    "type": "place_of_worship",
+    "name": "Masjid-e-noor",
+    "name_en": null
+  },
+  {
+    "lat": 13.2819644,
+    "lng": 74.7442218,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 13.3580354,
+    "lng": 75.0433855,
+    "type": "place_of_worship",
+    "name": "Mutlupady Ardhanareeshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3407709,
+    "lng": 74.7511417,
+    "type": "place_of_worship",
+    "name": "Palimaaru Mutt Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.3403163,
+    "lng": 74.7511812,
+    "type": "place_of_worship",
+    "name": "Pejavara Mutt Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.3402569,
+    "lng": 74.7524866,
+    "type": "place_of_worship",
+    "name": "Puttige Matha",
+    "name_en": null
+  },
+  {
+    "lat": 13.3422784,
+    "lng": 74.7520979,
+    "type": "place_of_worship",
+    "name": "Raajangana",
+    "name_en": null
+  },
+  {
+    "lat": 13.2940954,
+    "lng": 74.7691029,
+    "type": "place_of_worship",
+    "name": "Rahmaniya Jumma Masjid Manipura",
+    "name_en": null
+  },
+  {
+    "lat": 13.4067124,
+    "lng": 74.713619,
+    "type": "place_of_worship",
+    "name": "Shri Ganapati Temple, Padukudru",
+    "name_en": null
+  },
+  {
+    "lat": 13.5950949,
+    "lng": 74.8489069,
+    "type": "place_of_worship",
+    "name": "Shri Venkataramana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3403495,
+    "lng": 74.7527044,
+    "type": "place_of_worship",
+    "name": "Sode Mutt",
+    "name_en": null
+  },
+  {
+    "lat": 13.3533694,
+    "lng": 74.7914448,
+    "type": "place_of_worship",
+    "name": "Sri Babbuswami Daivasthana",
+    "name_en": null
+  },
+  {
+    "lat": 13.3410475,
+    "lng": 74.751063,
+    "type": "place_of_worship",
+    "name": "Sri Raghavendra Swamy Matha",
+    "name_en": null
+  },
+  {
+    "lat": 13.4649022,
+    "lng": 74.7451811,
+    "type": "place_of_worship",
+    "name": "St Peter's Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.7027418,
+    "lng": 74.672797,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3879138,
+    "lng": 74.7225369,
+    "type": "place_of_worship",
+    "name": "Umme Aysha Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.3961853,
+    "lng": 75.0085544,
+    "type": "place_of_worship",
+    "name": "Varanga Kere Basadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.58184,
+    "lng": 74.8585893,
+    "type": "place_of_worship",
+    "name": "Adi Marllu Chikku Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4025025,
+    "lng": 74.7496546,
+    "type": "place_of_worship",
+    "name": "Anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.7532016,
+    "lng": 74.6569488,
+    "type": "place_of_worship",
+    "name": "Arehole Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.7051341,
+    "lng": 74.7061329,
+    "type": "place_of_worship",
+    "name": "Badriya Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.8634875,
+    "lng": 74.8150033,
+    "type": "place_of_worship",
+    "name": "Balamuri Ganapathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4667115,
+    "lng": 74.7522154,
+    "type": "place_of_worship",
+    "name": "Barkur Kalikamba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1607149,
+    "lng": 74.815007,
+    "type": "place_of_worship",
+    "name": "Bellibettu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.7546655,
+    "lng": 74.728377,
+    "type": "place_of_worship",
+    "name": "Bobbarya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4729984,
+    "lng": 74.8319578,
+    "type": "place_of_worship",
+    "name": "Brahmalingeshwara Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.635842,
+    "lng": 74.7159601,
+    "type": "place_of_worship",
+    "name": "Chennakeshava Temple, Anagalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.7190206,
+    "lng": 74.6978165,
+    "type": "place_of_worship",
+    "name": "Chikku Parivara",
+    "name_en": null
+  },
+  {
+    "lat": 13.182259,
+    "lng": 74.9326886,
+    "type": "bus_station",
+    "name": "College Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.6304602,
+    "lng": 74.6896564,
+    "type": "place_of_worship",
+    "name": "Dattatreya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2060354,
+    "lng": 74.9866142,
+    "type": "place_of_worship",
+    "name": "Digambar Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4596975,
+    "lng": 74.8333578,
+    "type": "place_of_worship",
+    "name": "Durgaparameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.455203,
+    "lng": 74.8261542,
+    "type": "place_of_worship",
+    "name": "Durgaparameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4902507,
+    "lng": 75.0674572,
+    "type": "place_of_worship",
+    "name": "Ganapathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3367658,
+    "lng": 74.7488017,
+    "type": "place_of_worship",
+    "name": "Garodi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3541559,
+    "lng": 74.7833254,
+    "type": "place_of_worship",
+    "name": "Grace Home Bible Chapel (Brethren church)",
+    "name_en": null
+  },
+  {
+    "lat": 13.8014625,
+    "lng": 74.6733719,
+    "type": "place_of_worship",
+    "name": "Gude Mahalingeswara Temple, Heranjalu",
+    "name_en": null
+  },
+  {
+    "lat": 13.1846901,
+    "lng": 75.0639011,
+    "type": "place_of_worship",
+    "name": "Hall",
+    "name_en": null
+  },
+  {
+    "lat": 13.2162207,
+    "lng": 74.9928115,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6469344,
+    "lng": 74.7334077,
+    "type": "place_of_worship",
+    "name": "Hattiangadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.6467899,
+    "lng": 74.7330458,
+    "type": "place_of_worship",
+    "name": "Iddi Vinayaka Temple, Hattiangadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.2004829,
+    "lng": 75.0743782,
+    "type": "place_of_worship",
+    "name": "Jain Basadi Bajagoli",
+    "name_en": null
+  },
+  {
+    "lat": 13.571257,
+    "lng": 74.8131044,
+    "type": "place_of_worship",
+    "name": "Jatigeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4612914,
+    "lng": 74.7459996,
+    "type": "place_of_worship",
+    "name": "Kachchur malthi Devi temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.230066,
+    "lng": 74.7457654,
+    "type": "place_of_worship",
+    "name": "Kapu Hosa Maarigudi",
+    "name_en": null
+  },
+  {
+    "lat": 13.2038458,
+    "lng": 75.0055847,
+    "type": "place_of_worship",
+    "name": "Karkala Gomateshwara",
+    "name_en": null
+  },
+  {
+    "lat": 13.459472,
+    "lng": 74.8394217,
+    "type": "bus_station",
+    "name": "Kokkarne",
+    "name_en": null
+  },
+  {
+    "lat": 13.4828996,
+    "lng": 74.7655658,
+    "type": "place_of_worship",
+    "name": "Koodli Janardhana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6249899,
+    "lng": 74.6883382,
+    "type": "place_of_worship",
+    "name": "Kundeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5826618,
+    "lng": 74.8654995,
+    "type": "place_of_worship",
+    "name": "Lakshmi Narasimha Swamy Temple, Haladi",
+    "name_en": null
+  },
+  {
+    "lat": 13.3371948,
+    "lng": 74.7307214,
+    "type": "place_of_worship",
+    "name": "Mahakali and Janardhana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4612081,
+    "lng": 74.7893945,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1878248,
+    "lng": 74.7498409,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5491979,
+    "lng": 74.7210927,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5765927,
+    "lng": 74.7193421,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.7429662,
+    "lng": 74.7347838,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple - Halli",
+    "name_en": null
+  },
+  {
+    "lat": 13.4462661,
+    "lng": 74.8530452,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple, Suralu",
+    "name_en": null
+  },
+  {
+    "lat": 13.6482599,
+    "lng": 74.729953,
+    "type": "place_of_worship",
+    "name": "Marala Devi Temple, Hattiangadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.1321846,
+    "lng": 74.8020346,
+    "type": "place_of_worship",
+    "name": "Nandikur Durga Parameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1856158,
+    "lng": 74.9314235,
+    "type": "place_of_worship",
+    "name": "Nitte Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.4660245,
+    "lng": 74.7462142,
+    "type": "place_of_worship",
+    "name": "Panchalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2978382,
+    "lng": 74.8429909,
+    "type": "place_of_worship",
+    "name": "Peranankila Ganapathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1977976,
+    "lng": 74.8493485,
+    "type": "place_of_worship",
+    "name": "Pilarukana Mahaganapati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3399775,
+    "lng": 74.785311,
+    "type": "place_of_worship",
+    "name": "Prasanna Ganapathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6059712,
+    "lng": 74.8599549,
+    "type": "bus_station",
+    "name": "Shankaranarayana",
+    "name_en": null
+  },
+  {
+    "lat": 13.730987,
+    "lng": 74.7134741,
+    "type": "place_of_worship",
+    "name": "Shree Nandikeshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6443684,
+    "lng": 74.8468711,
+    "type": "place_of_worship",
+    "name": "Shree Siddivinayaka Temple, Nukyadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.7667712,
+    "lng": 74.6323032,
+    "type": "place_of_worship",
+    "name": "Shri Agasthyeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5778954,
+    "lng": 74.8527584,
+    "type": "place_of_worship",
+    "name": "Shri Durga Parameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2290928,
+    "lng": 74.7497118,
+    "type": "place_of_worship",
+    "name": "Shri Janardhana Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2717338,
+    "lng": 74.7815853,
+    "type": "place_of_worship",
+    "name": "Shri Kunjaru Giri Devastana",
+    "name_en": null
+  },
+  {
+    "lat": 13.6315736,
+    "lng": 74.7817915,
+    "type": "place_of_worship",
+    "name": "Shri Mahaganapathi Temple, Halanadu",
+    "name_en": null
+  },
+  {
+    "lat": 13.6539703,
+    "lng": 74.8506903,
+    "type": "place_of_worship",
+    "name": "Shri Mahaganapathi Temple, Masvadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.1340688,
+    "lng": 74.770107,
+    "type": "place_of_worship",
+    "name": "Shri Mahalingeshwara Mahaganapathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1525688,
+    "lng": 74.9255074,
+    "type": "place_of_worship",
+    "name": "Shri Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4431566,
+    "lng": 74.7047087,
+    "type": "place_of_worship",
+    "name": "Shri Rakteshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.636981,
+    "lng": 74.6898326,
+    "type": "place_of_worship",
+    "name": "Shri Rakteshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.595306,
+    "lng": 74.8483865,
+    "type": "place_of_worship",
+    "name": "Shri Sambasadashiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6049832,
+    "lng": 74.8573157,
+    "type": "place_of_worship",
+    "name": "Shri Shankaranarayana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6345206,
+    "lng": 74.6890487,
+    "type": "place_of_worship",
+    "name": "Shri Venkataramana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3586288,
+    "lng": 74.7681792,
+    "type": "place_of_worship",
+    "name": "Sri Durga Adi Shakthi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4042725,
+    "lng": 74.7281826,
+    "type": "place_of_worship",
+    "name": "Sri Durgaparameshwari Matt Mudukudru",
+    "name_en": null
+  },
+  {
+    "lat": 13.7698205,
+    "lng": 74.7278501,
+    "type": "place_of_worship",
+    "name": "Sri Durgaparameshwari Temple Hunthinagoli",
+    "name_en": null
+  },
+  {
+    "lat": 13.5388801,
+    "lng": 74.9362746,
+    "type": "place_of_worship",
+    "name": "Sri Durgaparameshwari Temple, Marooru",
+    "name_en": null
+  },
+  {
+    "lat": 13.1371767,
+    "lng": 74.9700631,
+    "type": "place_of_worship",
+    "name": "Sri Kantheshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6467193,
+    "lng": 74.7335017,
+    "type": "place_of_worship",
+    "name": "Sri Lokanatheshwara Temple, Hattiangadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.7513221,
+    "lng": 74.7313262,
+    "type": "place_of_worship",
+    "name": "Sri Marikamba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.7510965,
+    "lng": 74.7295,
+    "type": "place_of_worship",
+    "name": "Sri Rama Bajana Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 13.6463963,
+    "lng": 74.7330082,
+    "type": "place_of_worship",
+    "name": "Sri Shankaranarayana Temple, Hattiangadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.8629592,
+    "lng": 74.8118149,
+    "type": "place_of_worship",
+    "name": "Sri Shankarashrama",
+    "name_en": null
+  },
+  {
+    "lat": 13.3887569,
+    "lng": 74.7552362,
+    "type": "place_of_worship",
+    "name": "Sri Siddivinayaka Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4676883,
+    "lng": 74.755553,
+    "type": "place_of_worship",
+    "name": "Sri Someshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3404572,
+    "lng": 74.7512048,
+    "type": "place_of_worship",
+    "name": "Sri Uttaradi math",
+    "name_en": null
+  },
+  {
+    "lat": 13.3614141,
+    "lng": 74.7030831,
+    "type": "place_of_worship",
+    "name": "Sri Vadabhanda Balarama",
+    "name_en": null
+  },
+  {
+    "lat": 13.2157741,
+    "lng": 74.9927827,
+    "type": "place_of_worship",
+    "name": "Sri Venkataramana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.337437,
+    "lng": 74.7523026,
+    "type": "place_of_worship",
+    "name": "Sri Venktaramana Temple, Udupi",
+    "name_en": null
+  },
+  {
+    "lat": 13.3407468,
+    "lng": 74.7527141,
+    "type": "place_of_worship",
+    "name": "Sri Vidyavarindhi Teerta",
+    "name_en": null
+  },
+  {
+    "lat": 13.3462753,
+    "lng": 74.7985189,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4765745,
+    "lng": 74.8315608,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1843141,
+    "lng": 75.0681926,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1890275,
+    "lng": 75.0602786,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4188558,
+    "lng": 74.8174785,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4091397,
+    "lng": 74.8186528,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3373784,
+    "lng": 74.7942939,
+    "type": "place_of_worship",
+    "name": "Temple Arbi falls",
+    "name_en": null
+  },
+  {
+    "lat": 13.1857774,
+    "lng": 74.7568329,
+    "type": "place_of_worship",
+    "name": "Uchila Mahalaxmi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3416374,
+    "lng": 74.7522588,
+    "type": "place_of_worship",
+    "name": "Vasanata Mantapa and Bhojana Shaale",
+    "name_en": null
+  },
+  {
+    "lat": 13.3880794,
+    "lng": 74.7382121,
+    "type": "place_of_worship",
+    "name": "Veerabhadra Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1716979,
+    "lng": 74.7620042,
+    "type": "place_of_worship",
+    "name": "Yermal Laxmi Janardana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1660836,
+    "lng": 74.9456668,
+    "type": "place_of_worship",
+    "name": "\"Brahmasthan\"",
+    "name_en": null
+  },
+  {
+    "lat": 13.3504824,
+    "lng": 74.864895,
+    "type": "place_of_worship",
+    "name": "Anantha Padmanabha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3843843,
+    "lng": 74.903772,
+    "type": "place_of_worship",
+    "name": "Anantha Padmanabha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1677119,
+    "lng": 74.9516797,
+    "type": "place_of_worship",
+    "name": "Ayyappa Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.7279846,
+    "lng": 74.779809,
+    "type": "place_of_worship",
+    "name": "Brahmalingeshwara Maranakatte Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5754067,
+    "lng": 74.7232427,
+    "type": "place_of_worship",
+    "name": "Chiththari",
+    "name_en": null
+  },
+  {
+    "lat": 13.5283622,
+    "lng": 74.732584,
+    "type": "place_of_worship",
+    "name": "Delattu Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5719296,
+    "lng": 74.6986227,
+    "type": "place_of_worship",
+    "name": "Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1838525,
+    "lng": 74.9338725,
+    "type": "place_of_worship",
+    "name": "Ganapathi Temple-Nitte",
+    "name_en": null
+  },
+  {
+    "lat": 13.7110311,
+    "lng": 74.6425558,
+    "type": "place_of_worship",
+    "name": "Ganesha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.7064732,
+    "lng": 74.7660479,
+    "type": "place_of_worship",
+    "name": "Jumma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.2266986,
+    "lng": 74.7453206,
+    "type": "place_of_worship",
+    "name": "Kapu Marigudi",
+    "name_en": null
+  },
+  {
+    "lat": 13.360701,
+    "lng": 74.7571562,
+    "type": "place_of_worship",
+    "name": "Karamballi Sri Venkataramana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4844203,
+    "lng": 74.6885085,
+    "type": "beach",
+    "name": "Kodi Beach Sasthan",
+    "name_en": null
+  },
+  {
+    "lat": 13.5775706,
+    "lng": 74.7237009,
+    "type": "place_of_worship",
+    "name": "Kote Haklu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3635144,
+    "lng": 75.0091927,
+    "type": "place_of_worship",
+    "name": "Lakshmi Venkataramana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6329088,
+    "lng": 74.7341577,
+    "type": "place_of_worship",
+    "name": "Mahalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.362013,
+    "lng": 74.6978648,
+    "type": "beach",
+    "name": "Malpe Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.2795603,
+    "lng": 74.8248158,
+    "type": "market",
+    "name": "Moodubelle Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.3288307,
+    "lng": 74.7634409,
+    "type": "place_of_worship",
+    "name": "Narayana Guru Bhajana Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 13.1161626,
+    "lng": 74.7658587,
+    "type": "beach",
+    "name": "Padubidri",
+    "name_en": null
+  },
+  {
+    "lat": 13.3864755,
+    "lng": 74.9053712,
+    "type": "bus_station",
+    "name": "Perdur Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 13.9114004,
+    "lng": 74.6027654,
+    "type": "place_of_worship",
+    "name": "Pete Shri Venkataramana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4301793,
+    "lng": 74.7415338,
+    "type": "place_of_worship",
+    "name": "SMS Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.7511773,
+    "lng": 74.7297325,
+    "type": "market",
+    "name": "Santhe - Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.9063696,
+    "lng": 74.5911689,
+    "type": "beach",
+    "name": "Shiroor Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.3096823,
+    "lng": 74.7377785,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6450669,
+    "lng": 74.8446529,
+    "type": "place_of_worship",
+    "name": "Shree Mahavishnu Temple, Devarabettu",
+    "name_en": null
+  },
+  {
+    "lat": 13.3538303,
+    "lng": 74.9168122,
+    "type": "place_of_worship",
+    "name": "Shri Mahalasa Narayani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6321172,
+    "lng": 74.9351932,
+    "type": "place_of_worship",
+    "name": "Shri Mahalingeshwara Temple, Kote",
+    "name_en": null
+  },
+  {
+    "lat": 13.6074964,
+    "lng": 74.8664083,
+    "type": "place_of_worship",
+    "name": "Shri Mahisha Mardhini Temple Abyadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.353375,
+    "lng": 74.9201323,
+    "type": "place_of_worship",
+    "name": "Shri Venkata Ramana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5527072,
+    "lng": 74.790761,
+    "type": "place_of_worship",
+    "name": "Shri Vinayaka Temple Guddattu",
+    "name_en": null
+  },
+  {
+    "lat": 13.6512833,
+    "lng": 74.766959,
+    "type": "place_of_worship",
+    "name": "Sowkur Durgaparameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.693058,
+    "lng": 74.6960878,
+    "type": "place_of_worship",
+    "name": "Sree Brahmalingeshwara Devasthana Mandakattu, Yelloru, thoplu",
+    "name_en": null
+  },
+  {
+    "lat": 13.3572259,
+    "lng": 74.7525144,
+    "type": "place_of_worship",
+    "name": "Sri Panchadhoomavathi Dhaivasthana",
+    "name_en": null
+  },
+  {
+    "lat": 13.1339818,
+    "lng": 74.9063619,
+    "type": "place_of_worship",
+    "name": "Sri Rudra Somatheshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.5535046,
+    "lng": 74.7918962,
+    "type": "place_of_worship",
+    "name": "Sri Vishnumurthy Temple, Guddattu",
+    "name_en": null
+  },
+  {
+    "lat": 13.3309162,
+    "lng": 74.7569489,
+    "type": "place_of_worship",
+    "name": "Srinivasa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3370782,
+    "lng": 74.7485102,
+    "type": "place_of_worship",
+    "name": "St Mary's Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.3462743,
+    "lng": 74.752527,
+    "type": "market",
+    "name": "Times Square Mall",
+    "name_en": null
+  },
+  {
+    "lat": 13.3406752,
+    "lng": 74.7476977,
+    "type": "market",
+    "name": "Udupi Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.7548009,
+    "lng": 74.728226,
+    "type": "place_of_worship",
+    "name": "Bobbrya temple hegginakere",
+    "name_en": null
+  },
+  {
+    "lat": 13.2735547,
+    "lng": 74.8597631,
+    "type": "place_of_worship",
+    "name": "Brahmalingeshwara, Chithabailu",
+    "name_en": null
+  },
+  {
+    "lat": 13.736408,
+    "lng": 74.7085561,
+    "type": "place_of_worship",
+    "name": "Chamundeshwari temple harkoor",
+    "name_en": null
+  },
+  {
+    "lat": 13.3477174,
+    "lng": 74.6965469,
+    "type": "attraction",
+    "name": "Ferry St. Mary's Island",
+    "name_en": null
+  },
+  {
+    "lat": 13.7510198,
+    "lng": 74.7300294,
+    "type": "market",
+    "name": "Fish Market - Alooru",
+    "name_en": null
+  },
+  {
+    "lat": 13.2133247,
+    "lng": 74.9983389,
+    "type": "market",
+    "name": "Gopal Towers",
+    "name_en": null
+  },
+  {
+    "lat": 13.7547569,
+    "lng": 74.7283655,
+    "type": "place_of_worship",
+    "name": "Heggina kere and Bobbrya temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1924513,
+    "lng": 75.0408858,
+    "type": "attraction",
+    "name": "Kambala",
+    "name_en": null
+  },
+  {
+    "lat": 13.6302717,
+    "lng": 74.6662563,
+    "type": "attraction",
+    "name": "Kodi beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.3478931,
+    "lng": 74.6955203,
+    "type": "attraction",
+    "name": "Malpe Seawalk",
+    "name_en": null
+  },
+  {
+    "lat": 13.9061204,
+    "lng": 74.607553,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 13.8764634,
+    "lng": 74.6034603,
+    "type": "attraction",
+    "name": "Sai Vishram Resort",
+    "name_en": null
+  },
+  {
+    "lat": 13.1636098,
+    "lng": 74.9516019,
+    "type": "place_of_worship",
+    "name": "Shani Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 13.3486366,
+    "lng": 74.7425931,
+    "type": "place_of_worship",
+    "name": "Shani temple big murti",
+    "name_en": null
+  },
+  {
+    "lat": 13.8711284,
+    "lng": 74.6051363,
+    "type": "attraction",
+    "name": "Someshwara. Beach",
+    "name_en": null
+  },
+  {
+    "lat": 13.3444171,
+    "lng": 74.7485482,
+    "type": "market",
+    "name": "Sony World",
+    "name_en": null
+  },
+  {
+    "lat": 13.3482764,
+    "lng": 74.7185956,
+    "type": "place_of_worship",
+    "name": "Stella Maris Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.8550133,
+    "lng": 74.8709235,
+    "type": "attraction",
+    "name": "Sunrise Point",
+    "name_en": null
+  },
+  {
+    "lat": 13.3378308,
+    "lng": 74.7484889,
+    "type": "market",
+    "name": "Super Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 13.3436615,
+    "lng": 74.7478946,
+    "type": "bus_station",
+    "name": "Udupi City Bus Terminus",
+    "name_en": null
+  },
+  {
+    "lat": 13.3248376,
+    "lng": 74.7397265,
+    "type": "attraction",
+    "name": "Udupi Entrance Arch",
+    "name_en": null
+  },
+  {
+    "lat": 13.8725172,
+    "lng": 74.6051256,
+    "type": "attraction",
+    "name": "Vathinane Sun Set View Point",
+    "name_en": null
+  },
+  {
+    "lat": 13.2792487,
+    "lng": 74.7393738,
+    "type": "place_of_worship",
+    "name": "Vishnu Temple Muttu",
+    "name_en": null
+  }
+]

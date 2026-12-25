@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Deeg Fort",
+    "type": "attraction",
+    "lat": 27.4706823,
+    "lng": 77.3289066,
+    "popularity": 2
+  },
+  {
+    "name": "Brij Nagar",
+    "type": "station",
+    "lat": 27.4391492,
+    "lng": 77.0899454,
+    "popularity": 2
+  },
+  {
+    "name": "Deeg",
+    "type": "station",
+    "lat": 27.4867908,
+    "lng": 77.3249866,
+    "popularity": 2
+  },
+  {
+    "name": "Helak",
+    "type": "station",
+    "lat": 27.2341434,
+    "lng": 77.3745682,
+    "popularity": 2
+  },
+  {
+    "name": "Bedham",
+    "type": "station",
+    "lat": 27.4538988,
+    "lng": 77.2095114,
+    "popularity": 2
+  },
+  {
+    "name": "Vehaj",
+    "type": "station",
+    "lat": 27.4824519,
+    "lng": 77.3873573,
+    "popularity": 2
+  },
+  {
+    "name": "Madina Mewat Masjid",
+    "type": "place_of_worship",
+    "lat": 27.5924032,
+    "lng": 77.1396562,
+    "popularity": 1
+  },
+  {
+    "name": "Makkah Masjid",
+    "type": "place_of_worship",
+    "lat": 27.5988233,
+    "lng": 77.132381,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Abubakar",
+    "type": "place_of_worship",
+    "lat": 27.5948125,
+    "lng": 77.1307639,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Eidgah",
+    "type": "place_of_worship",
+    "lat": 27.5954588,
+    "lng": 77.1281748,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Market",
+    "type": "place_of_worship",
+    "lat": 27.5943899,
+    "lng": 77.13276,
+    "popularity": 1
+  }
+]

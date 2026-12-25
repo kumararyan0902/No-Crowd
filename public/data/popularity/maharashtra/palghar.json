@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Vasai",
+    "type": "attraction",
+    "lat": 19.330539,
+    "lng": 72.8147546,
+    "popularity": 3
+  },
+  {
+    "name": "Arnala Fort",
+    "type": "attraction",
+    "lat": 19.46577,
+    "lng": 72.73247,
+    "popularity": 3
+  },
+  {
+    "name": "Asheri Fort",
+    "type": "attraction",
+    "lat": 19.8204167,
+    "lng": 72.9211111,
+    "popularity": 2
+  },
+  {
+    "name": "Kaldurg Fort",
+    "type": "attraction",
+    "lat": 19.6913,
+    "lng": 72.817,
+    "popularity": 2
+  },
+  {
+    "name": "Dabhosa Waterfalls",
+    "type": "attraction",
+    "lat": 20.0038889,
+    "lng": 73.2068333,
+    "popularity": 2
+  },
+  {
+    "name": "Arnala Beach",
+    "type": "beach",
+    "lat": 19.4508895,
+    "lng": 72.748848,
+    "popularity": 1
+  },
+  {
+    "name": "Bordi Beach",
+    "type": "beach",
+    "lat": 20.0997836,
+    "lng": 72.7326657,
+    "popularity": 1
+  },
+  {
+    "name": "Shirgoan beach",
+    "type": "beach",
+    "lat": 19.7005018,
+    "lng": 72.7106733,
+    "popularity": 1
+  },
+  {
+    "name": "Boisar Bus Stand",
+    "type": "bus_station",
+    "lat": 19.8016936,
+    "lng": 72.7586003,
+    "popularity": 2
+  },
+  {
+    "name": "Nalasopara",
+    "type": "bus_station",
+    "lat": 19.4174424,
+    "lng": 72.8175975,
+    "popularity": 2
+  },
+  {
+    "name": "Vasai",
+    "type": "bus_station",
+    "lat": 19.3445987,
+    "lng": 72.8058882,
+    "popularity": 2
+  },
+  {
+    "name": "Virar",
+    "type": "bus_station",
+    "lat": 19.4521606,
+    "lng": 72.8099745,
+    "popularity": 2
+  },
+  {
+    "name": "Virar East Bus Terminus",
+    "type": "bus_station",
+    "lat": 19.4555481,
+    "lng": 72.8125019,
+    "popularity": 2
+  },
+  {
+    "name": "Jio Mart",
+    "type": "market",
+    "lat": 19.6975842,
+    "lng": 72.7666378,
+    "popularity": 1
+  },
+  {
+    "name": "Mangalwaar Baazar",
+    "type": "market",
+    "lat": 19.4513043,
+    "lng": 72.8038008,
+    "popularity": 1
+  },
+  {
+    "name": "Market place of Zari Only tuesday",
+    "type": "market",
+    "lat": 20.1302072,
+    "lng": 72.8688609,
+    "popularity": 1
+  },
+  {
+    "name": "Rajput Mall",
+    "type": "market",
+    "lat": 20.1262201,
+    "lng": 72.9177368,
+    "popularity": 1
+  },
+  {
+    "name": "Wednesday market",
+    "type": "market",
+    "lat": 19.4703865,
+    "lng": 72.7986912,
+    "popularity": 1
+  },
+  {
+    "name": "Dahanu Road",
+    "type": "station",
+    "lat": 19.9915236,
+    "lng": 72.7434083,
+    "popularity": 2
+  },
+  {
+    "name": "Kelve Road",
+    "type": "station",
+    "lat": 19.6240526,
+    "lng": 72.7911751,
+    "popularity": 2
+  },
+  {
+    "name": "Saphale",
+    "type": "station",
+    "lat": 19.5771316,
+    "lng": 72.8218812,
+    "popularity": 2
+  },
+  {
+    "name": "Vaitarna",
+    "type": "station",
+    "lat": 19.5186517,
+    "lng": 72.8499772,
+    "popularity": 2
+  },
+  {
+    "name": "Vasai Road",
+    "type": "station",
+    "lat": 19.3826676,
+    "lng": 72.8320245,
+    "popularity": 2
+  },
+  {
+    "name": "Shede dev",
+    "type": "place_of_worship",
+    "lat": 19.577985,
+    "lng": 72.747883,
+    "popularity": 2
+  },
+  {
+    "name": "St. Francis Xavier's Church, Giriz",
+    "type": "place_of_worship",
+    "lat": 19.3723675,
+    "lng": 72.7910885,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 19.3547703,
+    "lng": 72.8125435,
+    "popularity": 1
+  },
+  {
+    "name": "Om Uttaleshwar Mahadev Mandir",
+    "type": "place_of_worship",
+    "lat": 19.3726497,
+    "lng": 72.7986377,
+    "popularity": 1
+  },
+  {
+    "name": "St. Gonsalo Garcia Church",
+    "type": "place_of_worship",
+    "lat": 19.4040301,
+    "lng": 72.7965729,
+    "popularity": 1
+  }
+]

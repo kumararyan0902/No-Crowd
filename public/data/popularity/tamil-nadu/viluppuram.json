@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Gingee Fort",
+    "type": "attraction",
+    "lat": 12.2505581,
+    "lng": 79.3974713,
+    "popularity": 3
+  },
+  {
+    "name": "Thalagireeshwarar Temple",
+    "type": "attraction",
+    "lat": 12.1041667,
+    "lng": 79.3786111,
+    "popularity": 2
+  },
+  {
+    "name": "Krishnagiri Fort",
+    "type": "attraction",
+    "lat": 12.2584063,
+    "lng": 79.4051597,
+    "popularity": 2
+  },
+  {
+    "name": "Aranya Forest & Sanctuary",
+    "type": "attraction",
+    "lat": 11.9652334,
+    "lng": 79.7663097,
+    "popularity": 1
+  },
+  {
+    "name": "Mani Arasi Thirumana Mandabam",
+    "type": "attraction",
+    "lat": 11.9368277,
+    "lng": 79.521719,
+    "popularity": 1
+  },
+  {
+    "name": "Anumanthai Kuppam Beach",
+    "type": "beach",
+    "lat": 12.1205414,
+    "lng": 79.9211012,
+    "popularity": 1
+  },
+  {
+    "name": "Auroville Beach",
+    "type": "beach",
+    "lat": 11.9853413,
+    "lng": 79.8488751,
+    "popularity": 1
+  },
+  {
+    "name": "Chettinagar Beach",
+    "type": "beach",
+    "lat": 12.1125301,
+    "lng": 79.9158822,
+    "popularity": 1
+  },
+  {
+    "name": "Chettinagar Rock Beach",
+    "type": "beach",
+    "lat": 12.1036254,
+    "lng": 79.9100319,
+    "popularity": 1
+  },
+  {
+    "name": "Serenity Beach",
+    "type": "beach",
+    "lat": 11.9705187,
+    "lng": 79.8445562,
+    "popularity": 1
+  },
+  {
+    "name": "Annai Indira Gandhi Bus Stand",
+    "type": "bus_station",
+    "lat": 12.2377257,
+    "lng": 79.6598902,
+    "popularity": 2
+  },
+  {
+    "name": "Gingee Bus Station",
+    "type": "bus_station",
+    "lat": 12.2542017,
+    "lng": 79.4165021,
+    "popularity": 2
+  },
+  {
+    "name": "Vikravandi Bus Station",
+    "type": "bus_station",
+    "lat": 12.0376242,
+    "lng": 79.5432185,
+    "popularity": 2
+  },
+  {
+    "name": "Villupuram Bus Stand",
+    "type": "bus_station",
+    "lat": 11.9306386,
+    "lng": 79.4828008,
+    "popularity": 2
+  },
+  {
+    "name": "Villupuram old Bus Stand",
+    "type": "bus_station",
+    "lat": 11.9405651,
+    "lng": 79.4917379,
+    "popularity": 2
+  },
+  {
+    "name": "Regulated Market Committee",
+    "type": "market",
+    "lat": 11.9407723,
+    "lng": 79.4884614,
+    "popularity": 1
+  },
+  {
+    "name": "Uzhavar Santhai",
+    "type": "market",
+    "lat": 11.9401745,
+    "lng": 79.4978721,
+    "popularity": 1
+  },
+  {
+    "name": "fish market",
+    "type": "market",
+    "lat": 11.9437348,
+    "lng": 79.4932972,
+    "popularity": 1
+  },
+  {
+    "name": "mahalakshmi stores",
+    "type": "market",
+    "lat": 11.9451073,
+    "lng": 79.4935225,
+    "popularity": 1
+  },
+  {
+    "name": "Bharat Nivas",
+    "type": "museum",
+    "lat": 12.0069895,
+    "lng": 79.801692,
+    "popularity": 1
+  },
+  {
+    "name": "Gnanananda House",
+    "type": "museum",
+    "lat": 11.9783009,
+    "lng": 79.1848085,
+    "popularity": 1
+  },
+  {
+    "name": "Rock Paintings, Sethavarai, Sathiyamangalam",
+    "type": "museum",
+    "lat": 12.1660229,
+    "lng": 79.2508628,
+    "popularity": 1
+  },
+  {
+    "name": "Viluppuram Junction",
+    "type": "station",
+    "lat": 11.941697,
+    "lng": 79.4991491,
+    "popularity": 2
+  },
+  {
+    "name": "Tindivanam",
+    "type": "station",
+    "lat": 12.2291607,
+    "lng": 79.6515314,
+    "popularity": 2
+  },
+  {
+    "name": "Valavanur",
+    "type": "station",
+    "lat": 11.9178314,
+    "lng": 79.5742203,
+    "popularity": 2
+  },
+  {
+    "name": "Chinnababu Samudram",
+    "type": "station",
+    "lat": 11.9196011,
+    "lng": 79.6866894,
+    "popularity": 2
+  },
+  {
+    "name": "Mundiyampakkam",
+    "type": "station",
+    "lat": 11.9951648,
+    "lng": 79.5115683,
+    "popularity": 2
+  },
+  {
+    "name": "Matrimandir",
+    "type": "place_of_worship",
+    "lat": 12.0070259,
+    "lng": 79.810634,
+    "popularity": 3
+  },
+  {
+    "name": "Atulya Nadheswarar Temple",
+    "type": "place_of_worship",
+    "lat": 11.9744444,
+    "lng": 79.2202778,
+    "popularity": 2
+  },
+  {
+    "name": "Abirameswarar temple",
+    "type": "place_of_worship",
+    "lat": 11.9676389,
+    "lng": 79.4656944,
+    "popularity": 2
+  },
+  {
+    "name": "Arasaleeswarar temple",
+    "type": "place_of_worship",
+    "lat": 12.0525,
+    "lng": 79.7727778,
+    "popularity": 2
+  },
+  {
+    "name": "Chandramouleeswar temple, Thiruvakkarai",
+    "type": "place_of_worship",
+    "lat": 12.0277778,
+    "lng": 79.6522222,
+    "popularity": 2
+  }
+]

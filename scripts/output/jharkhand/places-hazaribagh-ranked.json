@@ -1,0 +1,110 @@
+[
+  {
+    "name": "New Bus Depot",
+    "type": "bus_station",
+    "lat": 23.9904358,
+    "lon": 85.3655245,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Old Bus Depot",
+    "type": "bus_station",
+    "lat": 23.9932855,
+    "lon": 85.3626831,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hazaribag Town",
+    "type": "station",
+    "lat": 23.9831981,
+    "lon": 85.3403658,
+    "wikidata": "Q19891701",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Charhi",
+    "type": "station",
+    "lat": 23.8419527,
+    "lon": 85.4415588,
+    "wikidata": "Q55607030",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chaube",
+    "type": "station",
+    "lat": 24.237027,
+    "lon": 85.8157311,
+    "wikidata": "Q31291791",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Barhi",
+    "type": "station",
+    "lat": 24.302575,
+    "lon": 85.4089728,
+    "wikidata": "Q104520884",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kole",
+    "type": "station",
+    "lat": 23.6857321,
+    "lon": 85.1249617,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Harihar Dham",
+    "type": "worship",
+    "lat": 24.0702801,
+    "lon": 85.8216674,
+    "wikidata": "Q15223032",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Church",
+    "type": "worship",
+    "lat": 23.9891023,
+    "lon": 85.3662758,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Durga Mandap",
+    "type": "worship",
+    "lat": 23.9885845,
+    "lon": 85.3775903,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Holy Cross Church",
+    "type": "worship",
+    "lat": 23.994436,
+    "lon": 85.3701065,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "narsingh temple",
+    "type": "worship",
+    "lat": 23.9826669,
+    "lon": 85.3630892,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

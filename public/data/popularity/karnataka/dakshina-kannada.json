@@ -1,0 +1,261 @@
+[
+  {
+    "name": "Mangalore International Airport",
+    "type": "airport",
+    "lat": 12.9546178,
+    "lng": 74.8847182,
+    "popularity": 3
+  },
+  {
+    "name": "Coast Guard Air enclave",
+    "type": "airport",
+    "lat": 12.9631611,
+    "lng": 74.8901344,
+    "popularity": 2
+  },
+  {
+    "name": "Cashew Plant - Achal Industries",
+    "type": "attraction",
+    "lat": 12.9528679,
+    "lng": 74.820926,
+    "popularity": 1
+  },
+  {
+    "name": "Chowta Palace",
+    "type": "attraction",
+    "lat": 13.0716349,
+    "lng": 74.996381,
+    "popularity": 1
+  },
+  {
+    "name": "Dr Soans / diSoans Farm",
+    "type": "attraction",
+    "lat": 13.0987438,
+    "lng": 75.0001098,
+    "popularity": 1
+  },
+  {
+    "name": "Kudroli Temple Complex",
+    "type": "attraction",
+    "lat": 12.8759448,
+    "lng": 74.8313888,
+    "popularity": 1
+  },
+  {
+    "name": "Mantra Surf Club",
+    "type": "attraction",
+    "lat": 13.0828799,
+    "lng": 74.7805124,
+    "popularity": 1
+  },
+  {
+    "name": "Chithrapura Beach",
+    "type": "beach",
+    "lat": 12.9510946,
+    "lng": 74.8012858,
+    "popularity": 1
+  },
+  {
+    "name": "New Thannirbhavi Beach",
+    "type": "beach",
+    "lat": 12.8852319,
+    "lng": 74.8152887,
+    "popularity": 1
+  },
+  {
+    "name": "Panambur Beach",
+    "type": "beach",
+    "lat": 12.9373062,
+    "lng": 74.8042355,
+    "popularity": 1
+  },
+  {
+    "name": "Sasihitlu Beach",
+    "type": "beach",
+    "lat": 13.0590048,
+    "lng": 74.7788613,
+    "popularity": 1
+  },
+  {
+    "name": "Surathkal Beach",
+    "type": "beach",
+    "lat": 12.9994746,
+    "lng": 74.7912849,
+    "popularity": 1
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 12.5571791,
+    "lng": 75.3934171,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 12.759678,
+    "lng": 75.1031902,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Terminal",
+    "type": "bus_station",
+    "lat": 12.8818241,
+    "lng": 75.0275947,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 12.7636733,
+    "lng": 75.1025394,
+    "popularity": 2
+  },
+  {
+    "name": "Uppinangadi Bus Stand",
+    "type": "bus_station",
+    "lat": 12.8398234,
+    "lng": 75.2488618,
+    "popularity": 2
+  },
+  {
+    "name": "Fiza by Nexus",
+    "type": "market",
+    "lat": 12.8576356,
+    "lng": 74.8382586,
+    "popularity": 2
+  },
+  {
+    "name": "Empire Mall",
+    "type": "market",
+    "lat": 12.7632874,
+    "lng": 75.1029143,
+    "popularity": 1
+  },
+  {
+    "name": "Moti City Mall",
+    "type": "market",
+    "lat": 12.7636477,
+    "lng": 75.1004838,
+    "popularity": 1
+  },
+  {
+    "name": "Smart City",
+    "type": "market",
+    "lat": 12.7638172,
+    "lng": 75.1037941,
+    "popularity": 1
+  },
+  {
+    "name": "Vitla Market",
+    "type": "market",
+    "lat": 12.7638972,
+    "lng": 75.1035267,
+    "popularity": 1
+  },
+  {
+    "name": "Manjusha Museum",
+    "type": "museum",
+    "lat": 12.9511698,
+    "lng": 75.3821343,
+    "popularity": 2
+  },
+  {
+    "name": "Swami Vivekananda Planetarium",
+    "type": "museum",
+    "lat": 12.8686971,
+    "lng": 74.8384518,
+    "popularity": 2
+  },
+  {
+    "name": "Aloyseum",
+    "type": "museum",
+    "lat": 12.8576963,
+    "lng": 74.8714508,
+    "popularity": 2
+  },
+  {
+    "name": "Pilikula Gutthu Mane",
+    "type": "museum",
+    "lat": 12.9279017,
+    "lng": 74.9048008,
+    "popularity": 1
+  },
+  {
+    "name": "Rani Abbakka Tulu Adhyayana Kendra",
+    "type": "museum",
+    "lat": 12.8835053,
+    "lng": 75.0240211,
+    "popularity": 1
+  },
+  {
+    "name": "Mangaluru Junction",
+    "type": "station",
+    "lat": 12.866628,
+    "lng": 74.8792308,
+    "popularity": 2
+  },
+  {
+    "name": "Mangaluru Central",
+    "type": "station",
+    "lat": 12.8634037,
+    "lng": 74.8432387,
+    "popularity": 2
+  },
+  {
+    "name": "Mulki",
+    "type": "station",
+    "lat": 13.068958,
+    "lng": 74.8052727,
+    "popularity": 2
+  },
+  {
+    "name": "Thokur",
+    "type": "station",
+    "lat": 12.9634227,
+    "lng": 74.8295413,
+    "popularity": 2
+  },
+  {
+    "name": "Surathkal",
+    "type": "station",
+    "lat": 12.9902433,
+    "lng": 74.8053518,
+    "popularity": 2
+  },
+  {
+    "name": "Kukke Subrahmanya Temple",
+    "type": "place_of_worship",
+    "lat": 12.6634204,
+    "lng": 75.615833,
+    "popularity": 2
+  },
+  {
+    "name": "Savira Khambada Basadi",
+    "type": "place_of_worship",
+    "lat": 13.0741732,
+    "lng": 74.9977182,
+    "popularity": 2
+  },
+  {
+    "name": "Dharmasthala Temple",
+    "type": "place_of_worship",
+    "lat": 12.96012,
+    "lng": 75.37836,
+    "popularity": 2
+  },
+  {
+    "name": "Kadri Manjunatha Temple",
+    "type": "place_of_worship",
+    "lat": 12.8858853,
+    "lng": 74.8556002,
+    "popularity": 2
+  },
+  {
+    "name": "Mangaladevi Temple",
+    "type": "place_of_worship",
+    "lat": 12.8491,
+    "lng": 74.8432,
+    "popularity": 2
+  }
+]

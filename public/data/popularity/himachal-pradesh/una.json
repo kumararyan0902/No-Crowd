@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Interstate Bus Terminus",
+    "type": "bus_station",
+    "lat": 31.6864009,
+    "lng": 76.1169777,
+    "popularity": 2
+  },
+  {
+    "name": "Una Interstate Bus Terminal",
+    "type": "bus_station",
+    "lat": 31.4694905,
+    "lng": 76.2659132,
+    "popularity": 2
+  },
+  {
+    "name": "Amb Andaura",
+    "type": "station",
+    "lat": 31.6703546,
+    "lng": 76.1103728,
+    "popularity": 2
+  },
+  {
+    "name": "Chintpurni Marg",
+    "type": "station",
+    "lat": 31.7227969,
+    "lng": 76.0483166,
+    "popularity": 2
+  },
+  {
+    "name": "Daulatpur Chowk",
+    "type": "station",
+    "lat": 31.7715794,
+    "lng": 76.0081621,
+    "popularity": 2
+  },
+  {
+    "name": "Panoh",
+    "type": "station",
+    "lat": 31.5480863,
+    "lng": 76.2023892,
+    "popularity": 2
+  },
+  {
+    "name": "Una Himachal",
+    "type": "station",
+    "lat": 31.4787354,
+    "lng": 76.2750706,
+    "popularity": 2
+  },
+  {
+    "name": "Baba Rangi Ram Ji Baliwal",
+    "type": "place_of_worship",
+    "lat": 31.4069224,
+    "lng": 76.1926356,
+    "popularity": 1
+  },
+  {
+    "name": "Chintpurni Manidir",
+    "type": "place_of_worship",
+    "lat": 31.8085212,
+    "lng": 76.1005138,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Sahib Baliwal",
+    "type": "place_of_worship",
+    "lat": 31.4110996,
+    "lng": 76.1911817,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Durga Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 31.4871438,
+    "lng": 76.2446227,
+    "popularity": 1
+  }
+]

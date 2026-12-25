@@ -1,0 +1,263 @@
+[
+  {
+    "name": "Behala Airport",
+    "type": "airport",
+    "lat": 22.5054448,
+    "lon": 88.2940087,
+    "wikidata": "Q1654647",
+    "sitelinks": 13,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Canning Helipad",
+    "type": "airport",
+    "lat": 22.3200728,
+    "lon": 88.651891,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sagar Island",
+    "lat": 21.726891,
+    "lon": 88.109612,
+    "wikidata": "Q3518805",
+    "sitelinks": 20,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Chintamoni Kar Bird Sanctuary",
+    "lat": 22.4295,
+    "lon": 88.4007,
+    "wikidata": "Q5101326",
+    "sitelinks": 3,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Deulpota",
+    "lat": 22.2006667,
+    "lon": 88.1584722,
+    "wikidata": "Q85756582",
+    "sitelinks": 3,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Marichjhanpi Island",
+    "lat": 22.107,
+    "lon": 88.951,
+    "wikidata": "Q6762572",
+    "sitelinks": 3,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Chariswar",
+    "lat": 22.52095,
+    "lon": 88.54302,
+    "wikidata": "Q20824082",
+    "sitelinks": 2,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "3A bus stand",
+    "type": "bus_station",
+    "lat": 22.4567383,
+    "lon": 88.3045672,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KB22 Bus stand",
+    "type": "bus_station",
+    "lat": 22.5463522,
+    "lon": 88.6246884,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kakdwip",
+    "type": "bus_station",
+    "lat": 21.8707565,
+    "lon": 88.1857791,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Santoshpur BBD BAG mini bus stopage",
+    "type": "bus_station",
+    "lat": 22.4886964,
+    "lon": 88.4162519,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dutta Complex",
+    "type": "market",
+    "lat": 22.1702352,
+    "lon": 88.4160198,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dutta Market",
+    "type": "market",
+    "lat": 22.1713095,
+    "lon": 88.4224947,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "JD Bazaar",
+    "type": "market",
+    "lat": 22.1699296,
+    "lon": 88.4156771,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "More Super Market",
+    "type": "market",
+    "lat": 22.5019832,
+    "lon": 88.2254079,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Popped-Rice Market (Muri Thek)",
+    "type": "market",
+    "lat": 22.1706463,
+    "lon": 88.4164969,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Museum of Bengal Modern Arts",
+    "type": "museum",
+    "lat": 22.5502064,
+    "lon": 88.5216124,
+    "wikidata": "Q111461856",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "PATNA",
+    "type": "museum",
+    "lat": 22.4155442,
+    "lon": 88.5803272,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "PEOBRICS",
+    "type": "museum",
+    "lat": 22.4625088,
+    "lon": 88.5477115,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Baruipur Junction",
+    "type": "station",
+    "lat": 22.3663286,
+    "lon": 88.4312776,
+    "wikidata": "Q55639272",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Garia",
+    "type": "station",
+    "lat": 22.4656393,
+    "lon": 88.4055149,
+    "wikidata": "Q5523277",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kakdwip",
+    "type": "station",
+    "lat": 21.881292,
+    "lon": 88.1939952,
+    "wikidata": "Q60165010",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kavi Subhash",
+    "type": "station",
+    "lat": 22.4711093,
+    "lon": 88.3980989,
+    "wikidata": "Q6379216",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sonarpur Junction",
+    "type": "station",
+    "lat": 22.443192,
+    "lon": 88.4303414,
+    "wikidata": "Q55641786",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jatar Deul",
+    "lat": 21.9944534,
+    "lon": 88.4899139,
+    "wikidata": "Q25378223",
+    "sitelinks": 5,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Chinese temple, Achhipur",
+    "lat": 22.451384,
+    "lon": 88.128846,
+    "wikidata": "Q137780795",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Keshabeshwar temple",
+    "lat": 22.1541778,
+    "lon": 88.3220556,
+    "wikidata": "Q124226835",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "BAPS Shri Swaminarayan Mandir Kolkata",
+    "type": "worship",
+    "lat": 22.4145089,
+    "lon": 88.2839351,
+    "wikidata": "Q115085006",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gourdaha Maa Kali Temple",
+    "lat": 22.3797472,
+    "lon": 88.5315111,
+    "wikidata": "Q97383054",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

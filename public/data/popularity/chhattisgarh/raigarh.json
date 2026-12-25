@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Raigarh Airfield",
+    "type": "airport",
+    "lat": 21.8217237,
+    "lng": 83.3653352,
+    "popularity": 2
+  },
+  {
+    "name": "JSPL Airstrip",
+    "type": "airport",
+    "lat": 21.9362099,
+    "lng": 83.347678,
+    "popularity": 2
+  },
+  {
+    "name": "jindal airport",
+    "type": "airport",
+    "lat": 21.9414194,
+    "lng": 83.3455408,
+    "popularity": 2
+  },
+  {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 21.9870215,
+    "lng": 83.1015687,
+    "popularity": 2
+  },
+  {
+    "name": "Raigarh",
+    "type": "station",
+    "lat": 21.8923059,
+    "lng": 83.3893578,
+    "popularity": 2
+  },
+  {
+    "name": "Bhupdeopur",
+    "type": "station",
+    "lat": 21.974827,
+    "lng": 83.2592519,
+    "popularity": 2
+  },
+  {
+    "name": "Jamga",
+    "type": "station",
+    "lat": 21.8750733,
+    "lng": 83.5644515,
+    "popularity": 2
+  },
+  {
+    "name": "Jharadih",
+    "type": "station",
+    "lat": 22.0004143,
+    "lng": 83.049222,
+    "popularity": 2
+  },
+  {
+    "name": "Kharsia",
+    "type": "station",
+    "lat": 21.9920491,
+    "lng": 83.1040855,
+    "popularity": 2
+  },
+  {
+    "name": "Ram Mandir",
+    "type": "place_of_worship",
+    "lat": 21.9893389,
+    "lng": 83.1021319,
+    "popularity": 1
+  },
+  {
+    "name": "budhimai mandir",
+    "type": "place_of_worship",
+    "lat": 21.9110539,
+    "lng": 83.2234625,
+    "popularity": 1
+  },
+  {
+    "name": "sant sahab",
+    "type": "place_of_worship",
+    "lat": 21.9866029,
+    "lng": 83.1059173,
+    "popularity": 1
+  },
+  {
+    "name": "shiv mandir",
+    "type": "place_of_worship",
+    "lat": 21.9858203,
+    "lng": 83.1060247,
+    "popularity": 1
+  }
+]

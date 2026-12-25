@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Ziro Airfield",
+    "type": "airport",
+    "lat": 27.5892209,
+    "lon": 93.8287365,
+    "wikidata": "Q8069497",
+    "sitelinks": 13,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sikek",
+    "type": "attraction",
+    "lat": 27.6135883,
+    "lon": 93.8235939,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Talle Valley",
+    "type": "attraction",
+    "lat": 27.5341444,
+    "lon": 93.9515305,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sululya Bus Station",
+    "type": "bus_station",
+    "lat": 27.5999385,
+    "lon": 93.8257835,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "District Museum",
+    "type": "museum",
+    "lat": 27.5395092,
+    "lon": 93.8179974,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Town Baptist Church",
+    "type": "worship",
+    "lat": 27.5445179,
+    "lon": 93.81,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Town Church",
+    "type": "worship",
+    "lat": 27.5971732,
+    "lon": 93.8339547,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

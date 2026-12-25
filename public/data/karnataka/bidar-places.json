@@ -1,0 +1,786 @@
+[
+  {
+    "lat": 17.9018898,
+    "lng": 77.4596205,
+    "type": "airport",
+    "name": "Bidar Air Force Station",
+    "name_en": null
+  },
+  {
+    "lat": 17.9152914,
+    "lng": 77.5601374,
+    "type": "attraction",
+    "name": "Bahmani Tombs",
+    "name_en": null
+  },
+  {
+    "lat": 17.9252651,
+    "lng": 77.5266224,
+    "type": "attraction",
+    "name": "Bidar Fort",
+    "name_en": null
+  },
+  {
+    "lat": 17.9167464,
+    "lng": 77.5545688,
+    "type": "attraction",
+    "name": "Chaukhandi Step Well",
+    "name_en": null
+  },
+  {
+    "lat": 17.918108,
+    "lng": 77.5543188,
+    "type": "attraction",
+    "name": "Dargah Hazrat Khalil Ullah Kirmani",
+    "name_en": null
+  },
+  {
+    "lat": 18.0460775,
+    "lng": 77.2116324,
+    "type": "bus_station",
+    "name": "Bhalki Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 17.9216631,
+    "lng": 77.5074659,
+    "type": "bus_station",
+    "name": "Central Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 17.7719882,
+    "lng": 77.1243947,
+    "type": "bus_station",
+    "name": "Humnabad KSRTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 17.9356415,
+    "lng": 77.4742643,
+    "type": "bus_station",
+    "name": "KSRTC Depot",
+    "name_en": null
+  },
+  {
+    "lat": 17.9149422,
+    "lng": 77.5162215,
+    "type": "bus_station",
+    "name": "Old Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 17.9203001,
+    "lng": 77.5122511,
+    "type": "market",
+    "name": "Venkateshwara Shopping Maal",
+    "name_en": null
+  },
+  {
+    "lat": 17.8826525,
+    "lng": 76.9483154,
+    "type": "museum",
+    "name": "Kalyani Fort museum",
+    "name_en": null
+  },
+  {
+    "lat": 17.9118862,
+    "lng": 77.5154346,
+    "type": "station",
+    "name": "Bidar",
+    "name_en": null
+  },
+  {
+    "lat": 17.7715078,
+    "lng": 77.1393693,
+    "type": "station",
+    "name": "Humanabad",
+    "name_en": null
+  },
+  {
+    "lat": 18.0470691,
+    "lng": 77.2281379,
+    "type": "station",
+    "name": "Bhalki",
+    "name_en": null
+  },
+  {
+    "lat": 18.158217,
+    "lng": 77.1937008,
+    "type": "station",
+    "name": "Kalagapura",
+    "name_en": null
+  },
+  {
+    "lat": 17.7255541,
+    "lng": 77.1210886,
+    "type": "station",
+    "name": "Kattalli",
+    "name_en": null
+  },
+  {
+    "lat": 17.9285735,
+    "lng": 77.5079531,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sri Nanak Jhira Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 17.8312028,
+    "lng": 77.176375,
+    "type": "place_of_worship",
+    "name": "Iswara temple in Jalasangvi",
+    "name_en": null
+  },
+  {
+    "lat": 17.858346,
+    "lng": 76.974583,
+    "type": "place_of_worship",
+    "name": "Shiva temple in Narayanapur",
+    "name_en": null
+  },
+  {
+    "lat": 17.8616222,
+    "lng": 76.9450417,
+    "type": "place_of_worship",
+    "name": "Akka Nagamma Cave",
+    "name_en": null
+  },
+  {
+    "lat": 17.9026201,
+    "lng": 77.5379844,
+    "type": "place_of_worship",
+    "name": "Hazrat Khwaja Abul Faiz dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9748757,
+    "lng": 77.3405192,
+    "type": "station",
+    "name": "Halbarga",
+    "name_en": null
+  },
+  {
+    "lat": 17.8482455,
+    "lng": 77.2772066,
+    "type": "station",
+    "name": "Hallikhed",
+    "name_en": null
+  },
+  {
+    "lat": 17.6711467,
+    "lng": 77.0686483,
+    "type": "station",
+    "name": "Hallikhed K.",
+    "name_en": null
+  },
+  {
+    "lat": 18.2406264,
+    "lng": 77.1787242,
+    "type": "station",
+    "name": "Kamalnagar",
+    "name_en": null
+  },
+  {
+    "lat": 17.9132305,
+    "lng": 77.3086438,
+    "type": "station",
+    "name": "Kanaji",
+    "name_en": null
+  },
+  {
+    "lat": 17.9424998,
+    "lng": 77.3842209,
+    "type": "station",
+    "name": "Khanapur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7851852,
+    "lng": 77.185632,
+    "type": "station",
+    "name": "Nandagaon",
+    "name_en": null
+  },
+  {
+    "lat": 17.8939031,
+    "lng": 77.507762,
+    "type": "place_of_worship",
+    "name": "Bilal Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 18.2542704,
+    "lng": 77.4144948,
+    "type": "place_of_worship",
+    "name": "Dargah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.9026469,
+    "lng": 77.5374296,
+    "type": "place_of_worship",
+    "name": "Hazrat Qutub E Sani dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9111917,
+    "lng": 77.5364268,
+    "type": "place_of_worship",
+    "name": "Hazrat Syed Shah Badruddin Habeebullah Qadri dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.7976965,
+    "lng": 77.0440121,
+    "type": "place_of_worship",
+    "name": "Hussaini Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.751365,
+    "lng": 77.395662,
+    "type": "place_of_worship",
+    "name": "Hussaini Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.6978533,
+    "lng": 76.7713984,
+    "type": "place_of_worship",
+    "name": "Jaama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7269519,
+    "lng": 76.9366601,
+    "type": "place_of_worship",
+    "name": "Jaame Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 18.0153533,
+    "lng": 77.0103216,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8781901,
+    "lng": 76.9483874,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8447043,
+    "lng": 77.1671054,
+    "type": "place_of_worship",
+    "name": "Jama Masjid Warwatti",
+    "name_en": null
+  },
+  {
+    "lat": 17.6997266,
+    "lng": 76.9670126,
+    "type": "place_of_worship",
+    "name": "Jame Masjid Hirnagaon",
+    "name_en": null
+  },
+  {
+    "lat": 18.1638295,
+    "lng": 77.4672081,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 18.1619296,
+    "lng": 77.4401613,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 18.0459521,
+    "lng": 77.4324778,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 18.0022903,
+    "lng": 77.4769056,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8685946,
+    "lng": 77.3610281,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8458734,
+    "lng": 77.4209876,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8295423,
+    "lng": 77.1744822,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7856813,
+    "lng": 77.1960763,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7717869,
+    "lng": 77.1306173,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7634995,
+    "lng": 77.1785393,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.750428,
+    "lng": 77.398202,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.724321,
+    "lng": 77.3686443,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7090051,
+    "lng": 77.4165237,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.6295842,
+    "lng": 77.3847731,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8751814,
+    "lng": 77.5032105,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid Amlapur",
+    "name_en": null
+  },
+  {
+    "lat": 18.0424184,
+    "lng": 77.2043288,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid Bhalki",
+    "name_en": null
+  },
+  {
+    "lat": 18.3451754,
+    "lng": 77.3244763,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid Bhandar Kumta",
+    "name_en": null
+  },
+  {
+    "lat": 17.8514653,
+    "lng": 77.0553002,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid Rajola",
+    "name_en": null
+  },
+  {
+    "lat": 17.963029,
+    "lng": 77.172105,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8774588,
+    "lng": 77.1611526,
+    "type": "place_of_worship",
+    "name": "Jamiya Mosque Othagi",
+    "name_en": null
+  },
+  {
+    "lat": 18.2391268,
+    "lng": 77.4849294,
+    "type": "place_of_worship",
+    "name": "Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8611051,
+    "lng": 76.9522585,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8023796,
+    "lng": 77.014646,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7732906,
+    "lng": 77.1342883,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7219503,
+    "lng": 76.7951921,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.7475573,
+    "lng": 77.3989274,
+    "type": "place_of_worship",
+    "name": "Makkah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.8651327,
+    "lng": 76.9530718,
+    "type": "place_of_worship",
+    "name": "Noor Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.9039156,
+    "lng": 77.4944365,
+    "type": "place_of_worship",
+    "name": "Beerappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7068023,
+    "lng": 77.4111593,
+    "type": "place_of_worship",
+    "name": "Eidga Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.9004949,
+    "lng": 77.5346575,
+    "type": "place_of_worship",
+    "name": "Hazrat Bande Ali Shah dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9274748,
+    "lng": 77.4952149,
+    "type": "place_of_worship",
+    "name": "Hazrat Dada Peer dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9097473,
+    "lng": 77.5076332,
+    "type": "place_of_worship",
+    "name": "Hazrat Maqdoomji Qadri Al Multani dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9182085,
+    "lng": 77.5255394,
+    "type": "place_of_worship",
+    "name": "Hazrat Multani Pasha Rahmatullah dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9145917,
+    "lng": 77.5281663,
+    "type": "place_of_worship",
+    "name": "Hazrat Noor Badsha Qadri Rahmatullah dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9282906,
+    "lng": 77.5007024,
+    "type": "place_of_worship",
+    "name": "Hazrat Syed Khwaja Wali Ullah Hussaini Rahmatullah dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9285392,
+    "lng": 77.5092865,
+    "type": "place_of_worship",
+    "name": "Hazrat Syed Sadat Rahmatullah Alaih dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.7948062,
+    "lng": 76.8048405,
+    "type": "place_of_worship",
+    "name": "Kalleshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9173881,
+    "lng": 77.5008995,
+    "type": "place_of_worship",
+    "name": "Kunjenasheen Junaidi Al Baghdadi dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.8563356,
+    "lng": 77.2931327,
+    "type": "place_of_worship",
+    "name": "Masjid Atival",
+    "name_en": null
+  },
+  {
+    "lat": 17.9050459,
+    "lng": 77.5288103,
+    "type": "place_of_worship",
+    "name": "Masjid E Fatah Bidar",
+    "name_en": null
+  },
+  {
+    "lat": 17.8770516,
+    "lng": 76.9520972,
+    "type": "place_of_worship",
+    "name": "Masjid E Gulfamiya",
+    "name_en": null
+  },
+  {
+    "lat": 18.0601923,
+    "lng": 77.2234342,
+    "type": "place_of_worship",
+    "name": "Masjid E Ilahi Kgn Colony Bhalki",
+    "name_en": null
+  },
+  {
+    "lat": 17.9174841,
+    "lng": 77.523356,
+    "type": "place_of_worship",
+    "name": "Masjid E Omar Farooq",
+    "name_en": null
+  },
+  {
+    "lat": 17.7270935,
+    "lng": 77.368755,
+    "type": "place_of_worship",
+    "name": "Masjid-e- Yousuf Aziz",
+    "name_en": null
+  },
+  {
+    "lat": 18.0422654,
+    "lng": 77.2025639,
+    "type": "place_of_worship",
+    "name": "Masjid-e-sarai",
+    "name_en": null
+  },
+  {
+    "lat": 17.9053068,
+    "lng": 77.4946686,
+    "type": "place_of_worship",
+    "name": "Nandi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8934924,
+    "lng": 77.5465869,
+    "type": "place_of_worship",
+    "name": "Peer Pasha Alvi dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.894161,
+    "lng": 77.546978,
+    "type": "place_of_worship",
+    "name": "Shaik Noor Samdani dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.8117469,
+    "lng": 77.366648,
+    "type": "place_of_worship",
+    "name": "Sirsi a Masjid E Fatima",
+    "name_en": null
+  },
+  {
+    "lat": 17.9280625,
+    "lng": 77.544394,
+    "type": "place_of_worship",
+    "name": "Anantashayana Vishnu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 18.1188083,
+    "lng": 77.4390976,
+    "type": "place_of_worship",
+    "name": "Dhari hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8823181,
+    "lng": 76.9349746,
+    "type": "place_of_worship",
+    "name": "Dum Ganesh temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9234251,
+    "lng": 77.5064712,
+    "type": "place_of_worship",
+    "name": "Eidgah",
+    "name_en": null
+  },
+  {
+    "lat": 17.7587906,
+    "lng": 76.7644727,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.9179894,
+    "lng": 77.0276755,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir, Limbapur",
+    "name_en": null
+  },
+  {
+    "lat": 17.7894009,
+    "lng": 76.7778591,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6999979,
+    "lng": 76.8268984,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7732158,
+    "lng": 77.1289057,
+    "type": "place_of_worship",
+    "name": "Hire Matha",
+    "name_en": null
+  },
+  {
+    "lat": 17.7816719,
+    "lng": 77.1132456,
+    "type": "place_of_worship",
+    "name": "Manik Prabhu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9145635,
+    "lng": 77.518766,
+    "type": "place_of_worship",
+    "name": "Masjid - e - Eilahi",
+    "name_en": null
+  },
+  {
+    "lat": 17.9153873,
+    "lng": 77.5246273,
+    "type": "place_of_worship",
+    "name": "Osmaniyah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.9388408,
+    "lng": 77.4779429,
+    "type": "place_of_worship",
+    "name": "Siddheshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7776118,
+    "lng": 77.1294178,
+    "type": "place_of_worship",
+    "name": "Sri Veerabhadreshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7966587,
+    "lng": 76.8059141,
+    "type": "place_of_worship",
+    "name": "Buddh Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 17.9540979,
+    "lng": 77.4740532,
+    "type": "place_of_worship",
+    "name": "Chauli Matha",
+    "name_en": null
+  },
+  {
+    "lat": 17.9606781,
+    "lng": 77.0758927,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9606877,
+    "lng": 77.0754214,
+    "type": "place_of_worship",
+    "name": "Lakshmi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9589188,
+    "lng": 77.0744307,
+    "type": "place_of_worship",
+    "name": "Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9287039,
+    "lng": 77.4919152,
+    "type": "place_of_worship",
+    "name": "Papanesh Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.770425,
+    "lng": 77.1226926,
+    "type": "place_of_worship",
+    "name": "Shirdi Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8522286,
+    "lng": 77.2611911,
+    "type": "place_of_worship",
+    "name": "shiva temple",
+    "name_en": null
+  }
+]

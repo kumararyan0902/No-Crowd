@@ -1,0 +1,870 @@
+[
+  {
+    "lat": 26.9138153,
+    "lng": 88.8062687,
+    "type": "attraction",
+    "name": "AIBHEEL MORE",
+    "name_en": null
+  },
+  {
+    "lat": 26.7918307,
+    "lng": 88.4496937,
+    "type": "attraction",
+    "name": "Bengal Safari",
+    "name_en": null
+  },
+  {
+    "lat": 26.8853669,
+    "lng": 88.8028833,
+    "type": "attraction",
+    "name": "Chalsa, Sinclairs viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 26.7510986,
+    "lng": 88.5861588,
+    "type": "attraction",
+    "name": "Gajoldoba View Point",
+    "name_en": null
+  },
+  {
+    "lat": 26.5870988,
+    "lng": 89.0040235,
+    "type": "bus_station",
+    "name": "Dhupguri Bus Terminus",
+    "name_en": null
+  },
+  {
+    "lat": 26.5234144,
+    "lng": 88.7167111,
+    "type": "bus_station",
+    "name": "Kadamtala Bus Terminus",
+    "name_en": null
+  },
+  {
+    "lat": 26.5364932,
+    "lng": 88.712799,
+    "type": "bus_station",
+    "name": "NBSTC Jalpaiguri Depot",
+    "name_en": null
+  },
+  {
+    "lat": 26.5363988,
+    "lng": 88.7120621,
+    "type": "bus_station",
+    "name": "Netaji Subhash Bus Terminus",
+    "name_en": null
+  },
+  {
+    "lat": 26.6889513,
+    "lng": 88.4209521,
+    "type": "bus_station",
+    "name": "Tinbatti Bus Terminus",
+    "name_en": null
+  },
+  {
+    "lat": 26.5236331,
+    "lng": 89.0300565,
+    "type": "market",
+    "name": "Dakshin Khayer Bari Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.7386875,
+    "lng": 88.4339685,
+    "type": "market",
+    "name": "Cosmos",
+    "name_en": null
+  },
+  {
+    "lat": 26.5250027,
+    "lng": 88.7240877,
+    "type": "market",
+    "name": "Cosmos Arcade",
+    "name_en": null
+  },
+  {
+    "lat": 26.7296979,
+    "lng": 88.4318939,
+    "type": "market",
+    "name": "ML Acropolis",
+    "name_en": null
+  },
+  {
+    "lat": 26.5156078,
+    "lng": 88.7300766,
+    "type": "market",
+    "name": "Mini Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.6828552,
+    "lng": 88.4424796,
+    "type": "station",
+    "name": "New Jalpaiguri Junction",
+    "name_en": null
+  },
+  {
+    "lat": 26.8703655,
+    "lng": 88.5853156,
+    "type": "station",
+    "name": "Bagrakot",
+    "name_en": null
+  },
+  {
+    "lat": 26.798976,
+    "lng": 89.0257573,
+    "type": "station",
+    "name": "Banarhat",
+    "name_en": null
+  },
+  {
+    "lat": 26.5591792,
+    "lng": 88.7094385,
+    "type": "station",
+    "name": "Jalpaiguri Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.8658935,
+    "lng": 88.7373863,
+    "type": "station",
+    "name": "Malbazar",
+    "name_en": null
+  },
+  {
+    "lat": 26.52565,
+    "lng": 88.86684,
+    "type": "place_of_worship",
+    "name": "Jalpeshwar Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5430556,
+    "lng": 88.9186111,
+    "type": "place_of_worship",
+    "name": "Jatileswar Siva temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.2994444,
+    "lng": 88.7347222,
+    "type": "place_of_worship",
+    "name": "Bhadrakali temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5169506,
+    "lng": 88.7292771,
+    "type": "place_of_worship",
+    "name": "Dakkhinpally Club Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5371472,
+    "lng": 88.7131463,
+    "type": "place_of_worship",
+    "name": "Netaji Para Baroari Kali O Sheetala Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5741749,
+    "lng": 88.9938148,
+    "type": "station",
+    "name": "Dhupguri Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 26.5186255,
+    "lng": 88.7240129,
+    "type": "station",
+    "name": "Jalpaiguri",
+    "name_en": null
+  },
+  {
+    "lat": 26.5268547,
+    "lng": 88.7999421,
+    "type": "station",
+    "name": "Maynaguri Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.8669367,
+    "lng": 88.6244478,
+    "type": "station",
+    "name": "Oodlabari",
+    "name_en": null
+  },
+  {
+    "lat": 26.7470082,
+    "lng": 89.0536687,
+    "type": "station",
+    "name": "Binnaguri",
+    "name_en": null
+  },
+  {
+    "lat": 26.8589329,
+    "lng": 88.6702466,
+    "type": "station",
+    "name": "Damdim",
+    "name_en": null
+  },
+  {
+    "lat": 26.8731037,
+    "lng": 88.7235998,
+    "type": "station",
+    "name": "New Mal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 26.5786085,
+    "lng": 88.8229099,
+    "type": "station",
+    "name": "New Maynaguri",
+    "name_en": null
+  },
+  {
+    "lat": 26.5694911,
+    "lng": 88.7858917,
+    "type": "station",
+    "name": "New Domohani",
+    "name_en": null
+  },
+  {
+    "lat": 26.5306499,
+    "lng": 88.667677,
+    "type": "station",
+    "name": "Mohitnagar",
+    "name_en": null
+  },
+  {
+    "lat": 26.5439826,
+    "lng": 88.6480173,
+    "type": "station",
+    "name": "Raninagar Jalpaiguri Junction",
+    "name_en": null
+  },
+  {
+    "lat": 26.8821508,
+    "lng": 88.7982502,
+    "type": "station",
+    "name": "Chalsa",
+    "name_en": null
+  },
+  {
+    "lat": 26.8858311,
+    "lng": 88.9180178,
+    "type": "station",
+    "name": "Nagrakata",
+    "name_en": null
+  },
+  {
+    "lat": 26.6106492,
+    "lng": 88.9432231,
+    "type": "station",
+    "name": "Altagram",
+    "name_en": null
+  },
+  {
+    "lat": 26.7974349,
+    "lng": 88.7401049,
+    "type": "station",
+    "name": "Baradighi",
+    "name_en": null
+  },
+  {
+    "lat": 26.879957,
+    "lng": 88.9705051,
+    "type": "station",
+    "name": "Carron",
+    "name_en": null
+  },
+  {
+    "lat": 26.7056042,
+    "lng": 88.7698155,
+    "type": "station",
+    "name": "Lataguri",
+    "name_en": null
+  },
+  {
+    "lat": 26.741827,
+    "lng": 88.7471557,
+    "type": "station",
+    "name": "Neoranadi",
+    "name_en": null
+  },
+  {
+    "lat": 26.5791556,
+    "lng": 88.7696117,
+    "type": "station",
+    "name": "Domohani",
+    "name_en": null
+  },
+  {
+    "lat": 26.5457384,
+    "lng": 89.104758,
+    "type": "station",
+    "name": "Salbari",
+    "name_en": null
+  },
+  {
+    "lat": 26.4708756,
+    "lng": 88.8513279,
+    "type": "station",
+    "name": "Bhotepati",
+    "name_en": null
+  },
+  {
+    "lat": 26.6411476,
+    "lng": 88.5105056,
+    "type": "station",
+    "name": "Ambari Falakata",
+    "name_en": null
+  },
+  {
+    "lat": 26.5913646,
+    "lng": 88.5854217,
+    "type": "station",
+    "name": "Belakoba",
+    "name_en": null
+  },
+  {
+    "lat": 26.5998592,
+    "lng": 88.8596197,
+    "type": "station",
+    "name": "Betgara",
+    "name_en": null
+  },
+  {
+    "lat": 26.5516499,
+    "lng": 89.0498871,
+    "type": "station",
+    "name": "Kolaigram",
+    "name_en": null
+  },
+  {
+    "lat": 26.4808333,
+    "lng": 88.7291891,
+    "type": "station",
+    "name": "Kada Bari Halt",
+    "name_en": null
+  },
+  {
+    "lat": 26.4365147,
+    "lng": 88.7528839,
+    "type": "station",
+    "name": "Mandal Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 26.5351551,
+    "lng": 88.6947542,
+    "type": "place_of_worship",
+    "name": "Jalpaiguri Tetultala Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.8679141,
+    "lng": 88.7513243,
+    "type": "place_of_worship",
+    "name": "Anukul Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5235774,
+    "lng": 88.7152298,
+    "type": "place_of_worship",
+    "name": "Anandapara Shree Shree Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5074797,
+    "lng": 88.7161336,
+    "type": "place_of_worship",
+    "name": "Bajrang Bali Dham",
+    "name_en": null
+  },
+  {
+    "lat": 26.5159445,
+    "lng": 88.7249171,
+    "type": "place_of_worship",
+    "name": "Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5303911,
+    "lng": 88.7163836,
+    "type": "place_of_worship",
+    "name": "Keranipara Sarbamangala Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5230851,
+    "lng": 88.7277083,
+    "type": "place_of_worship",
+    "name": "Babupara Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5319072,
+    "lng": 88.7113892,
+    "type": "place_of_worship",
+    "name": "Deshbandhu Para Sarbojonin Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5237469,
+    "lng": 89.0303206,
+    "type": "place_of_worship",
+    "name": "Hari Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5206302,
+    "lng": 88.7106608,
+    "type": "place_of_worship",
+    "name": "Hazrat Kalu Shah Rahman Mazhar Sharif",
+    "name_en": null
+  },
+  {
+    "lat": 26.5231821,
+    "lng": 88.725906,
+    "type": "place_of_worship",
+    "name": "Jogmaya Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5363504,
+    "lng": 88.707701,
+    "type": "place_of_worship",
+    "name": "Maskalaibari Shashan Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.4130057,
+    "lng": 88.759467,
+    "type": "station",
+    "name": "Nandanpur Kerar Para Halt",
+    "name_en": null
+  },
+  {
+    "lat": 26.5195661,
+    "lng": 88.736285,
+    "type": "place_of_worship",
+    "name": "Shree Shree Maa Raksha Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5165303,
+    "lng": 88.7287195,
+    "type": "place_of_worship",
+    "name": "Sri Sri Laxmi Narayan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5257241,
+    "lng": 88.8669339,
+    "type": "place_of_worship",
+    "name": "Jalpesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5388176,
+    "lng": 88.7203546,
+    "type": "place_of_worship",
+    "name": "Manasha Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5175351,
+    "lng": 88.7286447,
+    "type": "place_of_worship",
+    "name": "Nayabasti Church",
+    "name_en": null
+  },
+  {
+    "lat": 26.5062646,
+    "lng": 88.714503,
+    "type": "place_of_worship",
+    "name": "Pandapara Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5212548,
+    "lng": 88.7332701,
+    "type": "place_of_worship",
+    "name": "Saint Michael and All Angels' Church",
+    "name_en": null
+  },
+  {
+    "lat": 26.5161521,
+    "lng": 88.7031955,
+    "type": "place_of_worship",
+    "name": "Sebagram Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5246379,
+    "lng": 88.720159,
+    "type": "place_of_worship",
+    "name": "Shree Shankat Mochan Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5343429,
+    "lng": 88.720901,
+    "type": "place_of_worship",
+    "name": "Shree Shree Shani Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5242907,
+    "lng": 88.7218637,
+    "type": "place_of_worship",
+    "name": "Shree Shree Shani Thakur Bari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5251462,
+    "lng": 88.7248368,
+    "type": "place_of_worship",
+    "name": "Bharat Sevashram Sangha",
+    "name_en": null
+  },
+  {
+    "lat": 26.529946,
+    "lng": 88.7232899,
+    "type": "place_of_worship",
+    "name": "Dinbazar Kali Bari",
+    "name_en": null
+  },
+  {
+    "lat": 26.5550714,
+    "lng": 89.014633,
+    "type": "place_of_worship",
+    "name": "Ghutur Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 26.5288221,
+    "lng": 88.7235825,
+    "type": "place_of_worship",
+    "name": "Harisaran mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6719891,
+    "lng": 88.4155009,
+    "type": "place_of_worship",
+    "name": "Kamrangaguri Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 26.672359,
+    "lng": 88.4141582,
+    "type": "place_of_worship",
+    "name": "Maa Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5210451,
+    "lng": 88.7226996,
+    "type": "place_of_worship",
+    "name": "Maa Shitala Debi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6940611,
+    "lng": 88.4130159,
+    "type": "place_of_worship",
+    "name": "Manskamna Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.9348332,
+    "lng": 88.8070926,
+    "type": "market",
+    "name": "Mateli bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.7469543,
+    "lng": 88.4383658,
+    "type": "market",
+    "name": "PBR Towers",
+    "name_en": null
+  },
+  {
+    "lat": 26.7420339,
+    "lng": 88.4345828,
+    "type": "bus_station",
+    "name": "PC Memorial Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 26.5225856,
+    "lng": 88.7259698,
+    "type": "place_of_worship",
+    "name": "Piya Ladies Beauty Parlour",
+    "name_en": null
+  },
+  {
+    "lat": 26.6885516,
+    "lng": 88.4366558,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5323274,
+    "lng": 88.7219274,
+    "type": "place_of_worship",
+    "name": "Raikatpara Rakha Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5393541,
+    "lng": 88.7181529,
+    "type": "place_of_worship",
+    "name": "Rajbari Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5292986,
+    "lng": 88.7182503,
+    "type": "place_of_worship",
+    "name": "Shibbari Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6923155,
+    "lng": 88.4363197,
+    "type": "place_of_worship",
+    "name": "Shree Shree Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.729385,
+    "lng": 88.4411202,
+    "type": "place_of_worship",
+    "name": "Shri Shri Siddheshwari Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.7283569,
+    "lng": 88.443468,
+    "type": "place_of_worship",
+    "name": "Sri Sri Jagannath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.520136,
+    "lng": 88.7261072,
+    "type": "place_of_worship",
+    "name": "Station Road Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5527308,
+    "lng": 88.7032304,
+    "type": "place_of_worship",
+    "name": "Agrani Sangha Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.7291198,
+    "lng": 88.4434062,
+    "type": "place_of_worship",
+    "name": "ISKCON Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5234773,
+    "lng": 88.7170281,
+    "type": "market",
+    "name": "Kadamtala Municipal Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.5718066,
+    "lng": 88.8087618,
+    "type": "place_of_worship",
+    "name": "Kamakhya Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5204037,
+    "lng": 88.7273655,
+    "type": "market",
+    "name": "Karmatirtha Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 26.8969403,
+    "lng": 88.8112443,
+    "type": "place_of_worship",
+    "name": "Killcott t.g. Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5253274,
+    "lng": 88.7193005,
+    "type": "market",
+    "name": "PRM Market City",
+    "name_en": null
+  },
+  {
+    "lat": 26.5247855,
+    "lng": 88.7201174,
+    "type": "market",
+    "name": "PRM Town Square",
+    "name_en": null
+  },
+  {
+    "lat": 26.5415896,
+    "lng": 89.0209094,
+    "type": "market",
+    "name": "Panchanon More Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.7669467,
+    "lng": 88.4449766,
+    "type": "place_of_worship",
+    "name": "Salugarha monastery",
+    "name_en": null
+  },
+  {
+    "lat": 26.5185957,
+    "lng": 88.7247499,
+    "type": "market",
+    "name": "Station Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 26.7523526,
+    "lng": 88.4389619,
+    "type": "market",
+    "name": "Vega Circle",
+    "name_en": null
+  },
+  {
+    "lat": 26.5378394,
+    "lng": 88.7325034,
+    "type": "market",
+    "name": "Bandher Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 26.541796,
+    "lng": 88.7292093,
+    "type": "place_of_worship",
+    "name": "Bhabatarini Kalibari, Rabindra nagar",
+    "name_en": null
+  },
+  {
+    "lat": 26.6860115,
+    "lng": 88.3996656,
+    "type": "market",
+    "name": "Biswa Bangla Shilpi Haat",
+    "name_en": null
+  },
+  {
+    "lat": 26.5590285,
+    "lng": 89.0554957,
+    "type": "market",
+    "name": "Choupathi More",
+    "name_en": null
+  },
+  {
+    "lat": 26.5440136,
+    "lng": 89.0378075,
+    "type": "market",
+    "name": "Dangdhori Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.5901202,
+    "lng": 89.0114702,
+    "type": "market",
+    "name": "Dhupguri Super Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.5805081,
+    "lng": 89.0528981,
+    "type": "market",
+    "name": "Gadong Club More",
+    "name_en": null
+  },
+  {
+    "lat": 26.5291272,
+    "lng": 88.7312456,
+    "type": "place_of_worship",
+    "name": "Hakimpara temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.8695817,
+    "lng": 88.7474302,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5252516,
+    "lng": 88.7081441,
+    "type": "place_of_worship",
+    "name": "Hindu temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.564556,
+    "lng": 89.0059233,
+    "type": "market",
+    "name": "Kadamtala Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.5281808,
+    "lng": 88.7096902,
+    "type": "place_of_worship",
+    "name": "Kanteshwari",
+    "name_en": null
+  },
+  {
+    "lat": 26.524096,
+    "lng": 88.7256705,
+    "type": "place_of_worship",
+    "name": "Laxmi Narayan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.8774909,
+    "lng": 88.6689326,
+    "type": "place_of_worship",
+    "name": "Line",
+    "name_en": null
+  },
+  {
+    "lat": 26.5866503,
+    "lng": 89.0064819,
+    "type": "market",
+    "name": "Machh Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.8958277,
+    "lng": 88.7420513,
+    "type": "place_of_worship",
+    "name": "Naga Baba,Baccha baba",
+    "name_en": null
+  },
+  {
+    "lat": 26.5866098,
+    "lng": 89.0069778,
+    "type": "market",
+    "name": "New Market",
+    "name_en": null
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Patiala Airport",
+    "type": "airport",
+    "lat": 30.3157571,
+    "lng": 76.361802,
+    "popularity": 2
+  },
+  {
+    "name": "Qila Mubarak, Patiala",
+    "type": "attraction",
+    "lat": 30.3242743,
+    "lng": 76.4007578,
+    "popularity": 2
+  },
+  {
+    "name": "Moti Bagh Palace (Old)",
+    "type": "attraction",
+    "lat": 30.3060307,
+    "lng": 76.394357,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 30.3393845,
+    "lng": 76.402686,
+    "popularity": 2
+  },
+  {
+    "name": "New Bus Station",
+    "type": "bus_station",
+    "lat": 30.3427431,
+    "lng": 76.4338275,
+    "popularity": 2
+  },
+  {
+    "name": "Patran bus stand",
+    "type": "bus_station",
+    "lat": 29.9555805,
+    "lng": 76.0513331,
+    "popularity": 2
+  },
+  {
+    "name": "Samana",
+    "type": "bus_station",
+    "lat": 30.1468329,
+    "lng": 76.1876421,
+    "popularity": 2
+  },
+  {
+    "name": "Sanaur Bus Stand",
+    "type": "bus_station",
+    "lat": 30.3017491,
+    "lng": 76.4534124,
+    "popularity": 2
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 30.3055977,
+    "lng": 76.4625959,
+    "popularity": 1
+  },
+  {
+    "name": "Rudra Enterprise",
+    "type": "market",
+    "lat": 30.3539662,
+    "lng": 76.3627866,
+    "popularity": 1
+  },
+  {
+    "name": "National Institute of Sports",
+    "type": "museum",
+    "lat": 30.3081,
+    "lng": 76.3936,
+    "popularity": 2
+  },
+  {
+    "name": "Patiala",
+    "type": "station",
+    "lat": 30.3421592,
+    "lng": 76.4022665,
+    "popularity": 2
+  },
+  {
+    "name": "Rajpura Junction",
+    "type": "station",
+    "lat": 30.4862768,
+    "lng": 76.5936242,
+    "popularity": 2
+  },
+  {
+    "name": "Dhablan",
+    "type": "station",
+    "lat": 30.3375636,
+    "lng": 76.2751107,
+    "popularity": 2
+  },
+  {
+    "name": "Nabha",
+    "type": "station",
+    "lat": 30.3634981,
+    "lng": 76.1460696,
+    "popularity": 2
+  },
+  {
+    "name": "Sarai Banjara",
+    "type": "station",
+    "lat": 30.5375961,
+    "lng": 76.5154463,
+    "popularity": 2
+  },
+  {
+    "name": "Gurudwara Dukh Niwarn Sahib",
+    "type": "place_of_worship",
+    "lat": 30.347286,
+    "lng": 76.3964156,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Parmeshar Dwar Sahib",
+    "type": "place_of_worship",
+    "lat": 30.2867612,
+    "lng": 76.2516893,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Shri Guru Tegh Bahadur Sahib",
+    "type": "place_of_worship",
+    "lat": 30.3682861,
+    "lng": 76.4663694,
+    "popularity": 2
+  },
+  {
+    "name": "Badrinath Temple",
+    "type": "place_of_worship",
+    "lat": 30.3681582,
+    "lng": 76.4784372,
+    "popularity": 1
+  },
+  {
+    "name": "Gurdwara Khel Sahib",
+    "type": "place_of_worship",
+    "lat": 30.340382,
+    "lng": 76.3806563,
+    "popularity": 1
+  }
+]

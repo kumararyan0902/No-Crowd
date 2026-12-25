@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Akodia",
+    "type": "station",
+    "lat": 23.3786554,
+    "lon": 76.5993567,
+    "wikidata": "Q25548881",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jabri",
+    "type": "station",
+    "lat": 23.2936408,
+    "lon": 76.8904607,
+    "wikidata": "Q30593972",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Maksi Junction",
+    "type": "station",
+    "lat": 23.252069,
+    "lon": 76.1584869,
+    "wikidata": "Q6740126",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shajapur",
+    "type": "station",
+    "lat": 23.4253101,
+    "lon": 76.2978867,
+    "wikidata": "Q24949011",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shujalpur",
+    "type": "station",
+    "lat": 23.3805757,
+    "lon": 76.7232104,
+    "wikidata": "Q30593547",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ramdevra temple",
+    "type": "worship",
+    "lat": 23.2081232,
+    "lon": 76.7061168,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "shri balagi mandir",
+    "type": "worship",
+    "lat": 23.6285779,
+    "lon": 76.2496554,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

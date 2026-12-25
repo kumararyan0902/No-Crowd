@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Chandra Taal",
+    "type": "attraction",
+    "lat": 32.4751806,
+    "lng": 77.6170611,
+    "popularity": 3
+  },
+  {
+    "name": "Baralacha Pass",
+    "type": "attraction",
+    "lat": 32.7585845,
+    "lng": 77.4201973,
+    "popularity": 3
+  },
+  {
+    "name": "Dhankar Lake",
+    "type": "attraction",
+    "lat": 32.0905556,
+    "lng": 78.2283333,
+    "popularity": 2
+  },
+  {
+    "name": "Sissu Falls",
+    "type": "attraction",
+    "lat": 32.466385,
+    "lng": 77.122033,
+    "popularity": 2
+  },
+  {
+    "name": "Phoo Gumpha, Tabo",
+    "type": "attraction",
+    "lat": 32.0964228,
+    "lng": 78.3822328,
+    "popularity": 2
+  },
+  {
+    "name": "Kaza Bus Station",
+    "type": "bus_station",
+    "lat": 32.2236431,
+    "lng": 78.0740354,
+    "popularity": 2
+  },
+  {
+    "name": "Tabo",
+    "type": "bus_station",
+    "lat": 32.0951979,
+    "lng": 78.3856747,
+    "popularity": 2
+  },
+  {
+    "name": "Triloknath Bus Station",
+    "type": "bus_station",
+    "lat": 32.6832215,
+    "lng": 76.6972369,
+    "popularity": 2
+  },
+  {
+    "name": "Udaipur Bus Station",
+    "type": "bus_station",
+    "lat": 32.7259223,
+    "lng": 76.667197,
+    "popularity": 2
+  },
+  {
+    "name": "Rock Art Museum",
+    "type": "museum",
+    "lat": 32.2282749,
+    "lng": 78.0672754,
+    "popularity": 1
+  },
+  {
+    "name": "Ki Gompa",
+    "type": "place_of_worship",
+    "lat": 32.29728,
+    "lng": 78.011849,
+    "popularity": 3
+  },
+  {
+    "name": "Tabo Monastery, Himachal Pradesh",
+    "type": "place_of_worship",
+    "lat": 32.0938194,
+    "lng": 78.3822785,
+    "popularity": 2
+  },
+  {
+    "name": "Lhalung Gompa",
+    "type": "place_of_worship",
+    "lat": 32.1453786,
+    "lng": 78.234926,
+    "popularity": 2
+  },
+  {
+    "name": "(Old) Dankhar Gompa",
+    "type": "place_of_worship",
+    "lat": 32.0894296,
+    "lng": 78.212578,
+    "popularity": 2
+  },
+  {
+    "name": "Gemur Monastery",
+    "type": "place_of_worship",
+    "lat": 32.61537,
+    "lng": 77.14689,
+    "popularity": 2
+  }
+]

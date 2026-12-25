@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Ghudsal Sheopur Fort",
+    "type": "attraction",
+    "lat": 25.6566667,
+    "lng": 76.6963889,
+    "popularity": 2
+  },
+  {
+    "name": "Kuno Fort",
+    "type": "attraction",
+    "lat": 25.8174211,
+    "lng": 77.1777386,
+    "popularity": 1
+  },
+  {
+    "name": "bus stop",
+    "type": "bus_station",
+    "lat": 25.6719741,
+    "lng": 76.696151,
+    "popularity": 2
+  },
+  {
+    "name": "Sheopur Kalan",
+    "type": "station",
+    "lat": 25.6713529,
+    "lng": 76.7005775,
+    "popularity": 2
+  },
+  {
+    "name": "Birpur",
+    "type": "station",
+    "lat": 26.1434371,
+    "lng": 77.158385,
+    "popularity": 2
+  },
+  {
+    "name": "Datarda Kalan",
+    "type": "station",
+    "lat": 25.7394512,
+    "lng": 76.6971022,
+    "popularity": 2
+  },
+  {
+    "name": "Durgapuri",
+    "type": "station",
+    "lat": 25.8450396,
+    "lng": 76.7946527,
+    "popularity": 2
+  },
+  {
+    "name": "Ikdori",
+    "type": "station",
+    "lat": 26.0543688,
+    "lng": 76.9517329,
+    "popularity": 2
+  },
+  {
+    "name": "Bhramapura ke bheruji",
+    "type": "place_of_worship",
+    "lat": 25.6511209,
+    "lng": 76.6988075,
+    "popularity": 1
+  },
+  {
+    "name": "Ram mandir",
+    "type": "place_of_worship",
+    "lat": 25.6591347,
+    "lng": 76.6937908,
+    "popularity": 1
+  },
+  {
+    "name": "chintaharan hanuman mandir",
+    "type": "place_of_worship",
+    "lat": 25.6635508,
+    "lng": 76.6936968,
+    "popularity": 1
+  },
+  {
+    "name": "gupteswar mahadev",
+    "type": "place_of_worship",
+    "lat": 25.6547555,
+    "lng": 76.7022794,
+    "popularity": 1
+  },
+  {
+    "name": "gurjar mandir",
+    "type": "place_of_worship",
+    "lat": 25.6660182,
+    "lng": 76.6983617,
+    "popularity": 1
+  }
+]

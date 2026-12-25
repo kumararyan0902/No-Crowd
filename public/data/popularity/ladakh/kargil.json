@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Kargil Airport",
+    "type": "airport",
+    "lat": 34.5234345,
+    "lng": 76.1552349,
+    "popularity": 2
+  },
+  {
+    "name": "Chiktan Fort",
+    "type": "attraction",
+    "lat": 34.4581613,
+    "lng": 76.519623,
+    "popularity": 1
+  },
+  {
+    "name": "Fokar Urgen Cave",
+    "type": "attraction",
+    "lat": 34.3688718,
+    "lng": 76.2867128,
+    "popularity": 1
+  },
+  {
+    "name": "Fokar Urgen Zong",
+    "type": "attraction",
+    "lat": 34.3672027,
+    "lng": 76.2880364,
+    "popularity": 1
+  },
+  {
+    "name": "Kargil City View Point",
+    "type": "attraction",
+    "lat": 34.5453501,
+    "lng": 76.1518599,
+    "popularity": 1
+  },
+  {
+    "name": "Mulbekh Buddha statue",
+    "type": "attraction",
+    "lat": 34.3786546,
+    "lng": 76.3666183,
+    "popularity": 1
+  },
+  {
+    "name": "Kargil bus station",
+    "type": "bus_station",
+    "lat": 34.5520643,
+    "lng": 76.1286097,
+    "popularity": 2
+  },
+  {
+    "name": "CSD Canteen",
+    "type": "market",
+    "lat": 34.5528949,
+    "lng": 76.1332581,
+    "popularity": 1
+  },
+  {
+    "name": "کارگل بازار",
+    "type": "market",
+    "lat": 34.5613681,
+    "lng": 76.1251322,
+    "popularity": 1
+  },
+  {
+    "name": "Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artifacts",
+    "type": "museum",
+    "lat": 34.562,
+    "lng": 76.123,
+    "popularity": 2
+  },
+  {
+    "name": "War Memorial and Heritage Hut Museum",
+    "type": "museum",
+    "lat": 34.5582087,
+    "lng": 76.1365709,
+    "popularity": 1
+  },
+  {
+    "name": "Mulbekh Monastery",
+    "type": "place_of_worship",
+    "lat": 34.378502,
+    "lng": 76.3665698,
+    "popularity": 2
+  },
+  {
+    "name": "Darsgah e Mehdi",
+    "type": "place_of_worship",
+    "lat": 34.5564845,
+    "lng": 76.136211,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Charan Kamal Sahib",
+    "type": "place_of_worship",
+    "lat": 34.5531876,
+    "lng": 76.1329526,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid",
+    "type": "place_of_worship",
+    "lat": 34.560879,
+    "lng": 76.1255594,
+    "popularity": 1
+  },
+  {
+    "name": "Platue Nath Baba Mandir",
+    "type": "place_of_worship",
+    "lat": 34.5240063,
+    "lng": 76.1426085,
+    "popularity": 1
+  }
+]

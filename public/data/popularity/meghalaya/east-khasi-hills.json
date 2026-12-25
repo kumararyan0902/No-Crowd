@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Shillong",
+    "type": "attraction",
+    "lat": 25.5759931,
+    "lng": 91.8827872,
+    "popularity": 3
+  },
+  {
+    "name": "Sohra (Cherrapunji)",
+    "type": "attraction",
+    "lat": 25.2777336,
+    "lng": 91.7292416,
+    "popularity": 3
+  },
+  {
+    "name": "Mawsynram",
+    "type": "attraction",
+    "lat": 25.2988198,
+    "lng": 91.5824514,
+    "popularity": 3
+  },
+  {
+    "name": "Mawlynnong",
+    "type": "attraction",
+    "lat": 25.2019507,
+    "lng": 91.9155148,
+    "popularity": 3
+  },
+  {
+    "name": "Nohkalikai Falls",
+    "type": "attraction",
+    "lat": 25.2756548,
+    "lng": 91.6865847,
+    "popularity": 3
+  },
+  {
+    "name": "Dawki - Guwahati bus stand",
+    "type": "bus_station",
+    "lat": 25.5735853,
+    "lng": 91.8768251,
+    "popularity": 2
+  },
+  {
+    "name": "ISBT",
+    "type": "bus_station",
+    "lat": 25.6311051,
+    "lng": 91.8927209,
+    "popularity": 2
+  },
+  {
+    "name": "Mawsynram Station",
+    "type": "bus_station",
+    "lat": 25.2988116,
+    "lng": 91.5814165,
+    "popularity": 2
+  },
+  {
+    "name": "SRGT Parking Lot",
+    "type": "bus_station",
+    "lat": 25.5824923,
+    "lng": 91.8904024,
+    "popularity": 2
+  },
+  {
+    "name": "Taxi to Shillong",
+    "type": "bus_station",
+    "lat": 25.2990071,
+    "lng": 91.5816423,
+    "popularity": 2
+  },
+  {
+    "name": "7 Rishot",
+    "type": "market",
+    "lat": 25.5953865,
+    "lng": 91.8988423,
+    "popularity": 1
+  },
+  {
+    "name": "Gold Cinema",
+    "type": "market",
+    "lat": 25.577889,
+    "lng": 91.8802907,
+    "popularity": 1
+  },
+  {
+    "name": "Laitumkhrah Bazar",
+    "type": "market",
+    "lat": 25.5692252,
+    "lng": 91.8978612,
+    "popularity": 1
+  },
+  {
+    "name": "Polo Bazar",
+    "type": "market",
+    "lat": 25.581431,
+    "lng": 91.8875985,
+    "popularity": 1
+  },
+  {
+    "name": "Sohra Market",
+    "type": "market",
+    "lat": 25.2845202,
+    "lng": 91.7215058,
+    "popularity": 1
+  },
+  {
+    "name": "Brookside Bunglow Rabindranath Tagore Museum",
+    "type": "museum",
+    "lat": 25.5689065,
+    "lng": 91.8727957,
+    "popularity": 1
+  },
+  {
+    "name": "Butterfly museum",
+    "type": "museum",
+    "lat": 25.5816224,
+    "lng": 91.8801886,
+    "popularity": 1
+  },
+  {
+    "name": "Don Bosco Museum",
+    "type": "museum",
+    "lat": 25.5929791,
+    "lng": 91.8825275,
+    "popularity": 1
+  },
+  {
+    "name": "Ever Living Museum",
+    "type": "museum",
+    "lat": 25.559919,
+    "lng": 91.9344629,
+    "popularity": 1
+  },
+  {
+    "name": "State Museum",
+    "type": "museum",
+    "lat": 25.569539,
+    "lng": 91.8839432,
+    "popularity": 1
+  },
+  {
+    "name": "Church of the Epiphany",
+    "type": "place_of_worship",
+    "lat": 25.2029742,
+    "lng": 91.9149511,
+    "popularity": 2
+  },
+  {
+    "name": "Lumshyiap Presbyterian Church",
+    "type": "place_of_worship",
+    "lat": 25.5912784,
+    "lng": 91.9032286,
+    "popularity": 1
+  },
+  {
+    "name": "MAWTHANG PRESBYTERIAN CHURCH",
+    "type": "place_of_worship",
+    "lat": 25.2069614,
+    "lng": 91.7221499,
+    "popularity": 1
+  },
+  {
+    "name": "Mawsynram Church of God",
+    "type": "place_of_worship",
+    "lat": 25.2977628,
+    "lng": 91.584381,
+    "popularity": 1
+  },
+  {
+    "name": "Mawsynram Presbyterian Church",
+    "type": "place_of_worship",
+    "lat": 25.2989157,
+    "lng": 91.5834487,
+    "popularity": 1
+  }
+]

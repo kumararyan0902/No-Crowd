@@ -1,0 +1,86 @@
+[
+  {
+    "name": "New Bus Depot",
+    "type": "bus_station",
+    "lat": 23.9904358,
+    "lng": 85.3655245,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bus Depot",
+    "type": "bus_station",
+    "lat": 23.9932855,
+    "lng": 85.3626831,
+    "popularity": 2
+  },
+  {
+    "name": "Hazaribag Town",
+    "type": "station",
+    "lat": 23.9831981,
+    "lng": 85.3403658,
+    "popularity": 2
+  },
+  {
+    "name": "Charhi",
+    "type": "station",
+    "lat": 23.8419527,
+    "lng": 85.4415588,
+    "popularity": 2
+  },
+  {
+    "name": "Chaube",
+    "type": "station",
+    "lat": 24.237027,
+    "lng": 85.8157311,
+    "popularity": 2
+  },
+  {
+    "name": "Barhi",
+    "type": "station",
+    "lat": 24.302575,
+    "lng": 85.4089728,
+    "popularity": 2
+  },
+  {
+    "name": "Kole",
+    "type": "station",
+    "lat": 23.6857321,
+    "lng": 85.1249617,
+    "popularity": 2
+  },
+  {
+    "name": "Harihar Dham",
+    "type": "place_of_worship",
+    "lat": 24.0702801,
+    "lng": 85.8216674,
+    "popularity": 2
+  },
+  {
+    "name": "Church",
+    "type": "place_of_worship",
+    "lat": 23.9891023,
+    "lng": 85.3662758,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Mandap",
+    "type": "place_of_worship",
+    "lat": 23.9885845,
+    "lng": 85.3775903,
+    "popularity": 1
+  },
+  {
+    "name": "Holy Cross Church",
+    "type": "place_of_worship",
+    "lat": 23.994436,
+    "lng": 85.3701065,
+    "popularity": 1
+  },
+  {
+    "name": "narsingh temple",
+    "type": "place_of_worship",
+    "lat": 23.9826669,
+    "lng": 85.3630892,
+    "popularity": 1
+  }
+]

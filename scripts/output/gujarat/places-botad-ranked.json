@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Vejalka",
+    "lat": 22.2513976,
+    "lon": 71.8575489,
+    "wikidata": "Q2773520",
+    "sitelinks": 3,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Barwala",
+    "type": "bus_station",
+    "lat": 22.1579836,
+    "lon": 71.8919929,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Botad Junction",
+    "type": "station",
+    "lat": 22.1825073,
+    "lon": 71.6655674,
+    "wikidata": "Q24945105",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhasa Junction",
+    "type": "station",
+    "lat": 21.7827419,
+    "lon": 71.518056,
+    "wikidata": "Q31293542",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ranpur",
+    "type": "station",
+    "lat": 22.3598858,
+    "lon": 71.7169084,
+    "wikidata": "Q60569605",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhimnath",
+    "type": "station",
+    "lat": 22.2394979,
+    "lon": 71.9220762,
+    "wikidata": "Q25549355",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jalila Road",
+    "type": "station",
+    "lat": 22.2427527,
+    "lon": 71.8033709,
+    "wikidata": "Q31297223",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shree Kashtabhanjan dev Hanuman Temple",
+    "type": "worship",
+    "lat": 22.1588943,
+    "lon": 71.7710351,
+    "wikidata": "Q2776618",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "BAPA SITARAM MADHULI LAKHANKA",
+    "type": "worship",
+    "lat": 21.9589852,
+    "lon": 71.6622469,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "BAPS Pramukhswami mandir",
+    "type": "worship",
+    "lat": 22.157481,
+    "lon": 71.7666696,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "BAPS Swaminarayan Temple",
+    "type": "worship",
+    "lat": 22.1570403,
+    "lon": 71.7706604,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bhurakhiya Hanuman Temple Lakhanka",
+    "type": "worship",
+    "lat": 21.9618196,
+    "lon": 71.6604111,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

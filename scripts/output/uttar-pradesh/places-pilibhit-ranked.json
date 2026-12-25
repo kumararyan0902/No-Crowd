@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Pilibhit Junction",
+    "type": "station",
+    "lat": 28.6157057,
+    "lon": 79.8124297,
+    "wikidata": "Q30593369",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Puranpur",
+    "type": "station",
+    "lat": 28.5143487,
+    "lon": 80.1512946,
+    "wikidata": "Q63358206",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dudhiya Khurd",
+    "type": "station",
+    "lat": 28.4500746,
+    "lon": 80.2124653,
+    "wikidata": "Q31294123",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Majhola Pakarya",
+    "type": "station",
+    "lat": 28.8208101,
+    "lon": 79.8918673,
+    "wikidata": "Q63357527",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mala",
+    "type": "station",
+    "lat": 28.5875023,
+    "lon": 79.9359481,
+    "wikidata": "Q63355256",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jama Masjid mosque",
+    "lat": 28.63583,
+    "lon": 79.80069,
+    "wikidata": "Q1990886",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Shiv mandir",
+    "type": "worship",
+    "lat": 28.152041,
+    "lon": 79.9819646,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

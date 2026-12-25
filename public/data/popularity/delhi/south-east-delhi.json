@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Humayun's Tomb",
+    "type": "attraction",
+    "lat": 28.5932856,
+    "lng": 77.2506468,
+    "popularity": 3
+  },
+  {
+    "name": "Ghiyas-ud-Din Tughlaq's Tomb",
+    "type": "attraction",
+    "lat": 28.5093029,
+    "lng": 77.2614012,
+    "popularity": 3
+  },
+  {
+    "name": "Purana Qila",
+    "type": "attraction",
+    "lat": 28.6091959,
+    "lng": 77.2441111,
+    "popularity": 3
+  },
+  {
+    "name": "Tughlakabad Fort",
+    "type": "attraction",
+    "lat": 28.5139311,
+    "lng": 77.2601179,
+    "popularity": 3
+  },
+  {
+    "name": "Kotla Firoz Shah Ruins",
+    "type": "attraction",
+    "lat": 28.6353072,
+    "lng": 77.2444797,
+    "popularity": 2
+  },
+  {
+    "name": "Badarpur Border",
+    "type": "bus_station",
+    "lat": 28.4941138,
+    "lng": 77.3022635,
+    "popularity": 2
+  },
+  {
+    "name": "Doctor Ambedkar Terminal (Dilli Gate)",
+    "type": "bus_station",
+    "lat": 28.6393724,
+    "lng": 77.2437318,
+    "popularity": 2
+  },
+  {
+    "name": "Jal Vihar Terminal",
+    "type": "bus_station",
+    "lat": 28.5784721,
+    "lng": 77.2462696,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Place",
+    "type": "bus_station",
+    "lat": 28.548536,
+    "lng": 77.2556895,
+    "popularity": 2
+  },
+  {
+    "name": "Safdarjung Terminal",
+    "type": "bus_station",
+    "lat": 28.5796637,
+    "lng": 77.2134862,
+    "popularity": 2
+  },
+  {
+    "name": "Central Market",
+    "type": "market",
+    "lat": 28.5689166,
+    "lng": 77.2421596,
+    "popularity": 1
+  },
+  {
+    "name": "Lajpat Nagar Central Market",
+    "type": "market",
+    "lat": 28.5689873,
+    "lng": 77.2408267,
+    "popularity": 1
+  },
+  {
+    "name": "Meena Bazar",
+    "type": "market",
+    "lat": 28.5112583,
+    "lng": 77.2634592,
+    "popularity": 1
+  },
+  {
+    "name": "Nagar Mandi",
+    "type": "market",
+    "lat": 28.5087555,
+    "lng": 77.3363135,
+    "popularity": 1
+  },
+  {
+    "name": "Tundelkar Office",
+    "type": "market",
+    "lat": 28.5329749,
+    "lng": 77.2759483,
+    "popularity": 1
+  },
+  {
+    "name": "National Handicrafts Museum",
+    "type": "museum",
+    "lat": 28.6139091,
+    "lng": 77.2422964,
+    "popularity": 2
+  },
+  {
+    "name": "National Science Center",
+    "type": "museum",
+    "lat": 28.6134282,
+    "lng": 77.2454509,
+    "popularity": 2
+  },
+  {
+    "name": "Shanker's International Doll Museum",
+    "type": "museum",
+    "lat": 28.6303917,
+    "lng": 77.2416988,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Darshan",
+    "type": "museum",
+    "lat": 28.6376013,
+    "lng": 77.2501015,
+    "popularity": 1
+  },
+  {
+    "name": "National Gandhi Museum",
+    "type": "museum",
+    "lat": 28.6388049,
+    "lng": 77.2459507,
+    "popularity": 1
+  },
+  {
+    "name": "Hazrat Nizamuddin Junction",
+    "type": "station",
+    "lat": 28.5889646,
+    "lng": 77.2535202,
+    "popularity": 3
+  },
+  {
+    "name": "Badarpur",
+    "type": "station",
+    "lat": 28.4932633,
+    "lng": 77.3030303,
+    "popularity": 2
+  },
+  {
+    "name": "Indraprastha",
+    "type": "station",
+    "lat": 28.6206019,
+    "lng": 77.249551,
+    "popularity": 2
+  },
+  {
+    "name": "Kalkaji Mandir",
+    "type": "station",
+    "lat": 28.5494785,
+    "lng": 77.25909,
+    "popularity": 2
+  },
+  {
+    "name": "Supreme Court",
+    "type": "station",
+    "lat": 28.6234752,
+    "lng": 77.2425278,
+    "popularity": 2
+  },
+  {
+    "name": "Lotus Temple",
+    "type": "place_of_worship",
+    "lat": 28.5533633,
+    "lng": 77.2586061,
+    "popularity": 3
+  },
+  {
+    "name": "Nizamuddin Dargah",
+    "type": "place_of_worship",
+    "lat": 28.5913795,
+    "lng": 77.2419763,
+    "popularity": 3
+  },
+  {
+    "name": "Kalkaji Mandir",
+    "type": "place_of_worship",
+    "lat": 28.5497752,
+    "lng": 77.2606671,
+    "popularity": 3
+  },
+  {
+    "name": "St Luke's church",
+    "type": "place_of_worship",
+    "lat": 28.5698514,
+    "lng": 77.2273023,
+    "popularity": 2
+  },
+  {
+    "name": "Masjid Baitul Hadi",
+    "type": "place_of_worship",
+    "lat": 28.512953,
+    "lng": 77.2438206,
+    "popularity": 2
+  }
+]

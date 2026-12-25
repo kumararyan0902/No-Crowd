@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Madurai International Airport",
+    "type": "airport",
+    "lat": 9.8362608,
+    "lng": 78.0939177,
+    "popularity": 3
+  },
+  {
+    "name": "Kutladampatti Falls",
+    "type": "attraction",
+    "lat": 10.131,
+    "lng": 78.017,
+    "popularity": 2
+  },
+  {
+    "name": "Tirumalai Nayak Palace",
+    "type": "attraction",
+    "lat": 9.9148038,
+    "lng": 78.1238899,
+    "popularity": 2
+  },
+  {
+    "name": "Yanaimalai",
+    "type": "attraction",
+    "lat": 9.972202,
+    "lng": 78.1991044,
+    "popularity": 2
+  },
+  {
+    "name": "Samanar Hills",
+    "type": "attraction",
+    "lat": 9.9242516,
+    "lng": 78.0446675,
+    "popularity": 2
+  },
+  {
+    "name": "Athisayam",
+    "type": "attraction",
+    "lat": 9.9687212,
+    "lng": 78.0403556,
+    "popularity": 2
+  },
+  {
+    "name": "Anna Bus Stand",
+    "type": "bus_station",
+    "lat": 9.9247192,
+    "lng": 78.1385939,
+    "popularity": 2
+  },
+  {
+    "name": "Kottampatti Bus stand",
+    "type": "bus_station",
+    "lat": 10.2243766,
+    "lng": 78.3743725,
+    "popularity": 2
+  },
+  {
+    "name": "MGR Bus Terminal",
+    "type": "bus_station",
+    "lat": 9.94386,
+    "lng": 78.1561874,
+    "popularity": 2
+  },
+  {
+    "name": "Periyar Bus Terminal",
+    "type": "bus_station",
+    "lat": 9.9159778,
+    "lng": 78.1111067,
+    "popularity": 2
+  },
+  {
+    "name": "Sholavandhan Bus Stand",
+    "type": "bus_station",
+    "lat": 10.0225951,
+    "lng": 77.9636506,
+    "popularity": 2
+  },
+  {
+    "name": "Central Vegetable Market",
+    "type": "market",
+    "lat": 9.9387162,
+    "lng": 78.1482274,
+    "popularity": 1
+  },
+  {
+    "name": "Fish market",
+    "type": "market",
+    "lat": 9.9427267,
+    "lng": 78.1566415,
+    "popularity": 1
+  },
+  {
+    "name": "Flower Market",
+    "type": "market",
+    "lat": 9.94154,
+    "lng": 78.1520123,
+    "popularity": 1
+  },
+  {
+    "name": "Nelpettai Market",
+    "type": "market",
+    "lat": 9.9218007,
+    "lng": 78.1243507,
+    "popularity": 1
+  },
+  {
+    "name": "Vishal De Mall",
+    "type": "market",
+    "lat": 9.9382621,
+    "lng": 78.1359978,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Memorial Museum",
+    "type": "museum",
+    "lat": 9.9298787,
+    "lng": 78.1386083,
+    "popularity": 2
+  },
+  {
+    "name": "Government Museum - Madurai",
+    "type": "museum",
+    "lat": 9.9303356,
+    "lng": 78.138719,
+    "popularity": 2
+  },
+  {
+    "name": "Gallery Kutir Asthi Peedam",
+    "type": "museum",
+    "lat": 9.9295471,
+    "lng": 78.1381114,
+    "popularity": 1
+  },
+  {
+    "name": "Madurai Junction",
+    "type": "station",
+    "lat": 9.9192715,
+    "lng": 78.1098809,
+    "popularity": 2
+  },
+  {
+    "name": "Madurai East",
+    "type": "station",
+    "lat": 9.9090767,
+    "lng": 78.1345452,
+    "popularity": 2
+  },
+  {
+    "name": "Samayanallur",
+    "type": "station",
+    "lat": 9.9820699,
+    "lng": 78.0336061,
+    "popularity": 2
+  },
+  {
+    "name": "Sholavandan",
+    "type": "station",
+    "lat": 10.022662,
+    "lng": 77.9653911,
+    "popularity": 2
+  },
+  {
+    "name": "Usilampatti",
+    "type": "station",
+    "lat": 9.9706372,
+    "lng": 77.7939864,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Meenakshi Amman Temple",
+    "type": "place_of_worship",
+    "lat": 9.9188911,
+    "lng": 78.1195482,
+    "popularity": 3
+  },
+  {
+    "name": "Kazimar Big Mosque",
+    "type": "place_of_worship",
+    "lat": 9.9127351,
+    "lng": 78.1142518,
+    "popularity": 2
+  },
+  {
+    "name": "Arulmigu Subramaniya Swami Temple",
+    "type": "place_of_worship",
+    "lat": 9.8795,
+    "lng": 78.0709858,
+    "popularity": 2
+  },
+  {
+    "name": "Goripalayam Mosque",
+    "type": "place_of_worship",
+    "lat": 9.929764,
+    "lng": 78.129125,
+    "popularity": 2
+  },
+  {
+    "name": "Koodal Azhagar Temple",
+    "type": "place_of_worship",
+    "lat": 9.93,
+    "lng": 78.0997222,
+    "popularity": 2
+  }
+]

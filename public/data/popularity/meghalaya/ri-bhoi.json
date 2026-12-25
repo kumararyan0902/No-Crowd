@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Shillong Airport",
+    "type": "airport",
+    "lat": 25.7035712,
+    "lng": 91.9762982,
+    "popularity": 3
+  },
+  {
+    "name": "Ganesh Mandir",
+    "type": "place_of_worship",
+    "lat": 26.1133063,
+    "lng": 91.835227,
+    "popularity": 1
+  },
+  {
+    "name": "Lum Sohpet Bneng",
+    "type": "place_of_worship",
+    "lat": 25.7087127,
+    "lng": 91.9228448,
+    "popularity": 1
+  },
+  {
+    "name": "Mawtneng, Presbyterian Chruch",
+    "type": "place_of_worship",
+    "lat": 25.7227847,
+    "lng": 92.037062,
+    "popularity": 1
+  },
+  {
+    "name": "Nongpoh Parish",
+    "type": "place_of_worship",
+    "lat": 25.9085753,
+    "lng": 91.8810125,
+    "popularity": 1
+  },
+  {
+    "name": "Nongpoh Presbyterian Church",
+    "type": "place_of_worship",
+    "lat": 25.8987696,
+    "lng": 91.8830348,
+    "popularity": 1
+  }
+]

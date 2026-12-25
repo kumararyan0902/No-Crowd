@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Patiala Airport",
+    "type": "airport",
+    "lat": 30.3157571,
+    "lon": 76.361802,
+    "wikidata": "Q7144915",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Qila Mubarak, Patiala",
+    "lat": 30.3242743,
+    "lon": 76.4007578,
+    "wikidata": "Q7267731",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Moti Bagh Palace (Old)",
+    "type": "attraction",
+    "lat": 30.3060307,
+    "lon": 76.394357,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 30.3393845,
+    "lon": 76.402686,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "New Bus Station",
+    "type": "bus_station",
+    "lat": 30.3427431,
+    "lon": 76.4338275,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Patran bus stand",
+    "type": "bus_station",
+    "lat": 29.9555805,
+    "lon": 76.0513331,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Samana",
+    "type": "bus_station",
+    "lat": 30.1468329,
+    "lon": 76.1876421,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sanaur Bus Stand",
+    "type": "bus_station",
+    "lat": 30.3017491,
+    "lon": 76.4534124,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 30.3055977,
+    "lon": 76.4625959,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rudra Enterprise",
+    "type": "market",
+    "lat": 30.3539662,
+    "lon": 76.3627866,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "National Institute of Sports",
+    "lat": 30.3081,
+    "lon": 76.3936,
+    "wikidata": "Q6973707",
+    "sitelinks": 7,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Patiala",
+    "type": "station",
+    "lat": 30.3421592,
+    "lon": 76.4022665,
+    "wikidata": "Q24944905",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rajpura Junction",
+    "type": "station",
+    "lat": 30.4862768,
+    "lon": 76.5936242,
+    "wikidata": "Q24944913",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhablan",
+    "type": "station",
+    "lat": 30.3375636,
+    "lon": 76.2751107,
+    "wikidata": "Q63354883",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nabha",
+    "type": "station",
+    "lat": 30.3634981,
+    "lon": 76.1460696,
+    "wikidata": "Q63356744",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sarai Banjara",
+    "type": "station",
+    "lat": 30.5375961,
+    "lon": 76.5154463,
+    "wikidata": "Q63354992",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gurudwara Dukh Niwarn Sahib",
+    "type": "worship",
+    "lat": 30.347286,
+    "lon": 76.3964156,
+    "wikidata": "Q5619956",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gurdwara Parmeshar Dwar Sahib",
+    "lat": 30.2867612,
+    "lon": 76.2516893,
+    "wikidata": "Q139694316",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Gurdwara Shri Guru Tegh Bahadur Sahib",
+    "lat": 30.3682861,
+    "lon": 76.4663694,
+    "wikidata": "Q25624561",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Badrinath Temple",
+    "type": "worship",
+    "lat": 30.3681582,
+    "lon": 76.4784372,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gurdwara Khel Sahib",
+    "type": "worship",
+    "lat": 30.340382,
+    "lon": 76.3806563,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

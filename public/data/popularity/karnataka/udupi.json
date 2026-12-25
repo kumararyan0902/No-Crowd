@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Maravanthe Beach",
+    "type": "attraction",
+    "lat": 13.7088543,
+    "lng": 74.6418646,
+    "popularity": 2
+  },
+  {
+    "name": "Bridge",
+    "type": "attraction",
+    "lat": 13.3396134,
+    "lng": 74.7074473,
+    "popularity": 1
+  },
+  {
+    "name": "Kantheshwara Temple Arch",
+    "type": "attraction",
+    "lat": 13.134552,
+    "lng": 74.9705239,
+    "popularity": 1
+  },
+  {
+    "name": "Kudluteertha Falls",
+    "type": "attraction",
+    "lat": 13.4103862,
+    "lng": 75.1218925,
+    "popularity": 1
+  },
+  {
+    "name": "Vanake Abbi Waterfall View Point",
+    "type": "attraction",
+    "lat": 13.5131943,
+    "lng": 75.0749686,
+    "popularity": 1
+  },
+  {
+    "name": "Padubidri Beach",
+    "type": "beach",
+    "lat": 13.1319444,
+    "lng": 74.7622222,
+    "popularity": 2
+  },
+  {
+    "name": "Aasare Beach",
+    "type": "beach",
+    "lat": 13.3907437,
+    "lng": 74.6966124,
+    "popularity": 1
+  },
+  {
+    "name": "Delta Beach",
+    "type": "beach",
+    "lat": 13.4458212,
+    "lng": 74.6938933,
+    "popularity": 1
+  },
+  {
+    "name": "Hoode Beach",
+    "type": "beach",
+    "lat": 13.4079024,
+    "lng": 74.6970756,
+    "popularity": 1
+  },
+  {
+    "name": "Kapu Beach",
+    "type": "beach",
+    "lat": 13.2186902,
+    "lng": 74.7388508,
+    "popularity": 1
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 13.3448445,
+    "lng": 74.7381416,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 13.860698,
+    "lng": 74.8103939,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 13.3411429,
+    "lng": 74.7472705,
+    "popularity": 2
+  },
+  {
+    "name": "Karkala Bus Stand",
+    "type": "bus_station",
+    "lat": 13.2128848,
+    "lng": 74.9985856,
+    "popularity": 2
+  },
+  {
+    "name": "New Kundapur Bus Terminal",
+    "type": "bus_station",
+    "lat": 13.6360236,
+    "lng": 74.6895419,
+    "popularity": 2
+  },
+  {
+    "name": "CPC Plaza",
+    "type": "market",
+    "lat": 13.341328,
+    "lng": 74.7478943,
+    "popularity": 1
+  },
+  {
+    "name": "Canara Mall",
+    "type": "market",
+    "lat": 13.3527374,
+    "lng": 74.7901687,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 13.751102,
+    "lng": 74.7300438,
+    "popularity": 1
+  },
+  {
+    "name": "Santhe - Weekly Market",
+    "type": "market",
+    "lat": 13.7511277,
+    "lng": 74.729711,
+    "popularity": 1
+  },
+  {
+    "name": "Santhekatte Sunday Market",
+    "type": "market",
+    "lat": 13.3876275,
+    "lng": 74.7389723,
+    "popularity": 1
+  },
+  {
+    "name": "Corporation Bank Heritage Museum",
+    "type": "museum",
+    "lat": 13.3427618,
+    "lng": 74.7502906,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. T. M. A. Pai Museum",
+    "type": "museum",
+    "lat": 13.3507126,
+    "lng": 74.7876447,
+    "popularity": 1
+  },
+  {
+    "name": "Manipal Museum of Anatomy & Pathology",
+    "type": "museum",
+    "lat": 13.3525202,
+    "lng": 74.7854428,
+    "popularity": 1
+  },
+  {
+    "name": "Old Heritage Village",
+    "type": "museum",
+    "lat": 13.337986,
+    "lng": 74.7818837,
+    "popularity": 1
+  },
+  {
+    "name": "Barkur",
+    "type": "station",
+    "lat": 13.4770273,
+    "lng": 74.7598682,
+    "popularity": 2
+  },
+  {
+    "name": "Kundapura",
+    "type": "station",
+    "lat": 13.6133737,
+    "lng": 74.7286856,
+    "popularity": 2
+  },
+  {
+    "name": "Udupi",
+    "type": "station",
+    "lat": 13.3360985,
+    "lng": 74.770758,
+    "popularity": 2
+  },
+  {
+    "name": "Mookambika Road Byndoor",
+    "type": "station",
+    "lat": 13.8718003,
+    "lng": 74.6327162,
+    "popularity": 2
+  },
+  {
+    "name": "Nandikoor",
+    "type": "station",
+    "lat": 13.1326378,
+    "lng": 74.8060452,
+    "popularity": 2
+  },
+  {
+    "name": "Udupi Sri Krishna Matha",
+    "type": "place_of_worship",
+    "lat": 13.3322222,
+    "lng": 74.7461111,
+    "popularity": 3
+  },
+  {
+    "name": "Kollur Sri Mookambika Temple",
+    "type": "place_of_worship",
+    "lat": 13.8637235,
+    "lng": 74.8145495,
+    "popularity": 3
+  },
+  {
+    "name": "St Lawrence Church",
+    "type": "place_of_worship",
+    "lat": 13.2057521,
+    "lng": 74.9720869,
+    "popularity": 2
+  },
+  {
+    "name": "Chaturmukha Basadi",
+    "type": "place_of_worship",
+    "lat": 13.2086499,
+    "lng": 75.0048779,
+    "popularity": 2
+  },
+  {
+    "name": "Milagres Church",
+    "type": "place_of_worship",
+    "lat": 13.3956935,
+    "lng": 74.7359642,
+    "popularity": 2
+  }
+]

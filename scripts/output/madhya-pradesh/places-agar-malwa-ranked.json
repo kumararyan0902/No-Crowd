@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Old Bus Station",
+    "type": "bus_station",
+    "lat": 23.7140442,
+    "lon": 76.0059725,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bagalamukhi Temple",
+    "lat": 23.840311,
+    "lon": 76.2367101,
+    "wikidata": "Q61363549",
+    "sitelinks": 4,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Maa Baglamukhi Temple",
+    "type": "worship",
+    "lat": 23.827352,
+    "lon": 76.2819564,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Tri murti mandir",
+    "type": "worship",
+    "lat": 23.9421628,
+    "lon": 76.1015944,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

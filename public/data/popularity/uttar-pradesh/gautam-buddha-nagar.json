@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Noida International Airport",
+    "type": "airport",
+    "lat": 28.1716887,
+    "lng": 77.6089353,
+    "popularity": 3
+  },
+  {
+    "name": "Worlds of Wonder",
+    "type": "attraction",
+    "lat": 28.5649332,
+    "lng": 77.3259652,
+    "popularity": 2
+  },
+  {
+    "name": "Botanic Garden Bus Station",
+    "type": "bus_station",
+    "lat": 28.5618904,
+    "lng": 77.3374619,
+    "popularity": 2
+  },
+  {
+    "name": "Sector 35 Bus Terminus",
+    "type": "bus_station",
+    "lat": 28.5772526,
+    "lng": 77.3570017,
+    "popularity": 2
+  },
+  {
+    "name": "UP Roadways Bus Stand",
+    "type": "bus_station",
+    "lat": 28.4460383,
+    "lng": 77.5444761,
+    "popularity": 2
+  },
+  {
+    "name": "A-Square Mall",
+    "type": "market",
+    "lat": 28.5914028,
+    "lng": 77.3812547,
+    "popularity": 1
+  },
+  {
+    "name": "DLF Mall Of India",
+    "type": "market",
+    "lat": 28.5674178,
+    "lng": 77.3211131,
+    "popularity": 1
+  },
+  {
+    "name": "Phase 1 Market",
+    "type": "market",
+    "lat": 28.4444047,
+    "lng": 77.5113479,
+    "popularity": 1
+  },
+  {
+    "name": "SAYA Status Mall",
+    "type": "market",
+    "lat": 28.5117841,
+    "lng": 77.3842239,
+    "popularity": 1
+  },
+  {
+    "name": "The Great India Place - Sector 38A",
+    "type": "market",
+    "lat": 28.5675234,
+    "lng": 77.325898,
+    "popularity": 1
+  },
+  {
+    "name": "Rashtriya Dalit Prerna Sthal and Green Garden",
+    "type": "museum",
+    "lat": 28.568057,
+    "lng": 77.311784,
+    "popularity": 2
+  },
+  {
+    "name": "Botanical Garden (Magenta Line)",
+    "type": "station",
+    "lat": 28.5639051,
+    "lng": 77.3338373,
+    "popularity": 2
+  },
+  {
+    "name": "Noida City Centre",
+    "type": "station",
+    "lat": 28.5747334,
+    "lng": 77.3561638,
+    "popularity": 2
+  },
+  {
+    "name": "Noida Sector 15",
+    "type": "station",
+    "lat": 28.5848835,
+    "lng": 77.3116118,
+    "popularity": 2
+  },
+  {
+    "name": "Noida Golf Course",
+    "type": "station",
+    "lat": 28.5673755,
+    "lng": 77.3463247,
+    "popularity": 2
+  },
+  {
+    "name": "Noida Sector 16",
+    "type": "station",
+    "lat": 28.578081,
+    "lng": 77.3177778,
+    "popularity": 2
+  },
+  {
+    "name": "St. Mary's Church",
+    "type": "place_of_worship",
+    "lat": 28.5848609,
+    "lng": 77.3601866,
+    "popularity": 2
+  },
+  {
+    "name": "Arya Samaj Mandir",
+    "type": "place_of_worship",
+    "lat": 28.5897355,
+    "lng": 77.3562774,
+    "popularity": 1
+  },
+  {
+    "name": "Barahi Tample",
+    "type": "place_of_worship",
+    "lat": 28.5173352,
+    "lng": 77.4872757,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 28.5632055,
+    "lng": 77.3891119,
+    "popularity": 1
+  },
+  {
+    "name": "Hindu shiv temple",
+    "type": "place_of_worship",
+    "lat": 28.5893507,
+    "lng": 77.3696447,
+    "popularity": 1
+  }
+]

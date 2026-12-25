@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Rajouri Airport",
+    "type": "airport",
+    "lat": 33.3775715,
+    "lng": 74.3153141,
+    "popularity": 2
+  },
+  {
+    "name": "Bus stand salani Rajouri",
+    "type": "bus_station",
+    "lat": 33.3660905,
+    "lng": 74.3126381,
+    "popularity": 2
+  },
+  {
+    "name": "Eid Ga Rajouri",
+    "type": "place_of_worship",
+    "lat": 33.3753574,
+    "lng": 74.3137714,
+    "popularity": 1
+  },
+  {
+    "name": "JAI BABA MAIMAL JI DEVSTHAN KANORA",
+    "type": "place_of_worship",
+    "lat": 33.0425127,
+    "lng": 74.3568022,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid Panja chowk",
+    "type": "place_of_worship",
+    "lat": 33.3697953,
+    "lng": 74.3158843,
+    "popularity": 1
+  },
+  {
+    "name": "chandi mata mandir seryo",
+    "type": "place_of_worship",
+    "lat": 33.1393782,
+    "lng": 74.6024566,
+    "popularity": 1
+  },
+  {
+    "name": "kaali Mata Mandir Metka",
+    "type": "place_of_worship",
+    "lat": 33.2138173,
+    "lng": 74.4652461,
+    "popularity": 1
+  }
+]

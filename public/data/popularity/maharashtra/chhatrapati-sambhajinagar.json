@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Chhatrapati Sambhajinagar Airport",
+    "type": "airport",
+    "lat": 19.8643701,
+    "lng": 75.402442,
+    "popularity": 3
+  },
+  {
+    "name": "Ajanta Caves",
+    "type": "attraction",
+    "lat": 20.5524497,
+    "lng": 75.6994201,
+    "popularity": 3
+  },
+  {
+    "name": "Ellora Caves",
+    "type": "attraction",
+    "lat": 20.0267525,
+    "lng": 75.1775152,
+    "popularity": 3
+  },
+  {
+    "name": "Sambhajinagar Caves",
+    "type": "attraction",
+    "lat": 19.9169444,
+    "lng": 75.3119444,
+    "popularity": 3
+  },
+  {
+    "name": "Daulatabad Fort",
+    "type": "attraction",
+    "lat": 19.9445428,
+    "lng": 75.2171866,
+    "popularity": 3
+  },
+  {
+    "name": "Ghatotkacha Cave",
+    "type": "attraction",
+    "lat": 20.55262,
+    "lng": 75.584977,
+    "popularity": 2
+  },
+  {
+    "name": "Aurangabad Central Bus Station",
+    "type": "bus_station",
+    "lat": 19.8811786,
+    "lng": 75.3167065,
+    "popularity": 2
+  },
+  {
+    "name": "Bidkin Bus Stand",
+    "type": "bus_station",
+    "lat": 19.7040657,
+    "lng": 75.2997111,
+    "popularity": 2
+  },
+  {
+    "name": "CIDCO Bus Station",
+    "type": "bus_station",
+    "lat": 19.875445,
+    "lng": 75.3670834,
+    "popularity": 2
+  },
+  {
+    "name": "Easy Day Mall Bus Stop",
+    "type": "bus_station",
+    "lat": 19.8576887,
+    "lng": 75.3358197,
+    "popularity": 2
+  },
+  {
+    "name": "Phulambri",
+    "type": "bus_station",
+    "lat": 20.0882454,
+    "lng": 75.420996,
+    "popularity": 2
+  },
+  {
+    "name": "APMC Wholesale Market",
+    "type": "market",
+    "lat": 19.9037754,
+    "lng": 75.3640888,
+    "popularity": 1
+  },
+  {
+    "name": "Bidkin Bajar",
+    "type": "market",
+    "lat": 19.7053285,
+    "lng": 75.3056244,
+    "popularity": 1
+  },
+  {
+    "name": "Prozone",
+    "type": "market",
+    "lat": 19.8766288,
+    "lng": 75.372114,
+    "popularity": 1
+  },
+  {
+    "name": "Reliance Mall",
+    "type": "market",
+    "lat": 19.8657856,
+    "lng": 75.3499524,
+    "popularity": 1
+  },
+  {
+    "name": "dorkesh market",
+    "type": "market",
+    "lat": 19.8679994,
+    "lng": 75.4070259,
+    "popularity": 1
+  },
+  {
+    "name": "Chatrapati Shivaji Raje Museum",
+    "type": "museum",
+    "lat": 19.8947033,
+    "lng": 75.3358457,
+    "popularity": 1
+  },
+  {
+    "name": "MTDC Ellora Visitor Centre",
+    "type": "museum",
+    "lat": 20.0208308,
+    "lng": 75.17164,
+    "popularity": 1
+  },
+  {
+    "name": "Open Air Canon Gallery",
+    "type": "museum",
+    "lat": 19.9438064,
+    "lng": 75.2173108,
+    "popularity": 1
+  },
+  {
+    "name": "Sunehari Mahal",
+    "type": "museum",
+    "lat": 19.9067018,
+    "lng": 75.3099657,
+    "popularity": 1
+  },
+  {
+    "name": "Chhatrapati Sambhajinagar",
+    "type": "station",
+    "lat": 19.8597998,
+    "lng": 75.3114008,
+    "popularity": 2
+  },
+  {
+    "name": "Chikalthana",
+    "type": "station",
+    "lat": 19.8596828,
+    "lng": 75.4024016,
+    "popularity": 2
+  },
+  {
+    "name": "Daulatabad",
+    "type": "station",
+    "lat": 19.9168755,
+    "lng": 75.2097419,
+    "popularity": 2
+  },
+  {
+    "name": "Mukundawadi",
+    "type": "station",
+    "lat": 19.8594624,
+    "lng": 75.367555,
+    "popularity": 2
+  },
+  {
+    "name": "Rotegaon",
+    "type": "station",
+    "lat": 19.9554395,
+    "lng": 74.7583238,
+    "popularity": 2
+  },
+  {
+    "name": "Ghrishneshwar Mandir",
+    "type": "place_of_worship",
+    "lat": 20.0249265,
+    "lng": 75.1697952,
+    "popularity": 3
+  },
+  {
+    "name": "Jama Mosque",
+    "type": "place_of_worship",
+    "lat": 19.8915692,
+    "lng": 75.3259927,
+    "popularity": 2
+  },
+  {
+    "name": "Alamgir Mosque, Aurangabad",
+    "type": "place_of_worship",
+    "lat": 19.8959759,
+    "lng": 75.3328769,
+    "popularity": 2
+  },
+  {
+    "name": "Bhadra maruti mandir",
+    "type": "place_of_worship",
+    "lat": 20.0098134,
+    "lng": 75.1956726,
+    "popularity": 2
+  },
+  {
+    "name": "Chowk Masjid",
+    "type": "place_of_worship",
+    "lat": 19.8886111,
+    "lng": 75.3305556,
+    "popularity": 2
+  }
+]

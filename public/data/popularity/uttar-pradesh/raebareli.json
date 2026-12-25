@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Raebareli Bus Stand",
+    "type": "bus_station",
+    "lat": 26.2259897,
+    "lng": 81.234279,
+    "popularity": 2
+  },
+  {
+    "name": "Jila Parishad Market",
+    "type": "market",
+    "lat": 26.4701034,
+    "lng": 81.1121442,
+    "popularity": 1
+  },
+  {
+    "name": "Rae Bareli Junction",
+    "type": "station",
+    "lat": 26.2313438,
+    "lng": 81.2403133,
+    "popularity": 2
+  },
+  {
+    "name": "Unchahar Junction",
+    "type": "station",
+    "lat": 25.9032351,
+    "lng": 81.2999494,
+    "popularity": 2
+  },
+  {
+    "name": "Bachhrawan",
+    "type": "station",
+    "lat": 26.4766008,
+    "lng": 81.1049522,
+    "popularity": 2
+  },
+  {
+    "name": "Dalmau Junction",
+    "type": "station",
+    "lat": 26.075646,
+    "lng": 81.0544333,
+    "popularity": 2
+  },
+  {
+    "name": "Daryapur Junction",
+    "type": "station",
+    "lat": 26.1825848,
+    "lng": 81.2484241,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Ji Mandir",
+    "type": "place_of_worship",
+    "lat": 26.2207984,
+    "lng": 81.2369719,
+    "popularity": 1
+  },
+  {
+    "name": "Temple",
+    "type": "place_of_worship",
+    "lat": 26.231519,
+    "lng": 81.236954,
+    "popularity": 1
+  },
+  {
+    "name": "mehboob-a-alam",
+    "type": "place_of_worship",
+    "lat": 26.2234723,
+    "lng": 81.2339641,
+    "popularity": 1
+  }
+]

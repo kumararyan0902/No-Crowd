@@ -1,0 +1,688 @@
+[
+  {
+    "lat": 28.9039047,
+    "lng": 77.680695,
+    "type": "airport",
+    "name": "Dr. Bhimrao Ambedkar Airstrip",
+    "name_en": null
+  },
+  {
+    "lat": 29.0048529,
+    "lng": 77.7045818,
+    "type": "attraction",
+    "name": "Captured Paki Tank",
+    "name_en": null
+  },
+  {
+    "lat": 28.9893209,
+    "lng": 77.7013569,
+    "type": "bus_station",
+    "name": "Bhainsali Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.9938328,
+    "lng": 77.7218561,
+    "type": "bus_station",
+    "name": "Mawana Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.9706208,
+    "lng": 77.7222712,
+    "type": "bus_station",
+    "name": "Sohrab Gate",
+    "name_en": null
+  },
+  {
+    "lat": 29.063344,
+    "lng": 77.7092424,
+    "type": "market",
+    "name": "Chauhan Market",
+    "name_en": null
+  },
+  {
+    "lat": 29.0648072,
+    "lng": 77.709735,
+    "type": "market",
+    "name": "City Square Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.9878137,
+    "lng": 77.7272522,
+    "type": "market",
+    "name": "Gol Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.953024,
+    "lng": 77.7315599,
+    "type": "market",
+    "name": "PVS Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.9478311,
+    "lng": 77.6755382,
+    "type": "market",
+    "name": "Shopprix Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.9789661,
+    "lng": 77.6756994,
+    "type": "station",
+    "name": "Meerut City Junction",
+    "name_en": null
+  },
+  {
+    "lat": 29.0163246,
+    "lng": 77.6870982,
+    "type": "station",
+    "name": "Meerut Cantonment",
+    "name_en": null
+  },
+  {
+    "lat": 28.9047287,
+    "lng": 77.6328394,
+    "type": "station",
+    "name": "Meerut South",
+    "name_en": null
+  },
+  {
+    "lat": 29.1239388,
+    "lng": 77.707651,
+    "type": "station",
+    "name": "Daurala",
+    "name_en": null
+  },
+  {
+    "lat": 29.0159642,
+    "lng": 77.7046213,
+    "type": "station",
+    "name": "MES Colony",
+    "name_en": null
+  },
+  {
+    "lat": 29.1476752,
+    "lng": 77.6165351,
+    "type": "place_of_worship",
+    "name": "Basilica of Our Lady of Graces",
+    "name_en": null
+  },
+  {
+    "lat": 29.1613056,
+    "lng": 78.0065556,
+    "type": "place_of_worship",
+    "name": "Digamber Jain Bada Mandir Hastinapur",
+    "name_en": null
+  },
+  {
+    "lat": 29.16575,
+    "lng": 78.0067778,
+    "type": "place_of_worship",
+    "name": "Jambudweep",
+    "name_en": null
+  },
+  {
+    "lat": 28.9967882,
+    "lng": 77.6911342,
+    "type": "place_of_worship",
+    "name": "Baba Augharnath Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.012625,
+    "lng": 77.708895,
+    "type": "place_of_worship",
+    "name": "St. John's Church, Meerut",
+    "name_en": null
+  },
+  {
+    "lat": 29.0560197,
+    "lng": 77.6977204,
+    "type": "station",
+    "name": "Pabli Khas",
+    "name_en": null
+  },
+  {
+    "lat": 28.9967378,
+    "lng": 77.7056015,
+    "type": "station",
+    "name": "Begumpul",
+    "name_en": null
+  },
+  {
+    "lat": 29.0723286,
+    "lng": 77.7088842,
+    "type": "station",
+    "name": "Modipuram",
+    "name_en": null
+  },
+  {
+    "lat": 29.0407063,
+    "lng": 77.7068561,
+    "type": "station",
+    "name": "Daurli",
+    "name_en": null
+  },
+  {
+    "lat": 28.9213421,
+    "lng": 77.6470522,
+    "type": "station",
+    "name": "Partapur",
+    "name_en": null
+  },
+  {
+    "lat": 28.9477478,
+    "lng": 77.673876,
+    "type": "station",
+    "name": "Shatabdi Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.9880918,
+    "lng": 77.7003171,
+    "type": "station",
+    "name": "Bhainsali",
+    "name_en": null
+  },
+  {
+    "lat": 28.9602963,
+    "lng": 77.684812,
+    "type": "station",
+    "name": "Brahmapuri",
+    "name_en": null
+  },
+  {
+    "lat": 28.9728721,
+    "lng": 77.6906029,
+    "type": "station",
+    "name": "Meerut Central",
+    "name_en": null
+  },
+  {
+    "lat": 29.053349,
+    "lng": 77.7080168,
+    "type": "station",
+    "name": "Meerut North",
+    "name_en": null
+  },
+  {
+    "lat": 28.8857645,
+    "lng": 77.6220085,
+    "type": "station",
+    "name": "Mohiuddinpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.922018,
+    "lng": 77.6505847,
+    "type": "station",
+    "name": "Partapur",
+    "name_en": null
+  },
+  {
+    "lat": 28.9320375,
+    "lng": 77.6605476,
+    "type": "station",
+    "name": "Rithani",
+    "name_en": null
+  },
+  {
+    "lat": 28.9791264,
+    "lng": 77.6800975,
+    "type": "place_of_worship",
+    "name": "Mansa Devi Dham",
+    "name_en": null
+  },
+  {
+    "lat": 29.1925465,
+    "lng": 77.7186284,
+    "type": "station",
+    "name": "Sakhoti Tanda",
+    "name_en": null
+  },
+  {
+    "lat": 28.8416711,
+    "lng": 77.7361143,
+    "type": "station",
+    "name": "Kharkhauda",
+    "name_en": null
+  },
+  {
+    "lat": 29.0847501,
+    "lng": 77.7024822,
+    "type": "station",
+    "name": "Modipuram Depot",
+    "name_en": null
+  },
+  {
+    "lat": 28.9473662,
+    "lng": 77.6773423,
+    "type": "place_of_worship",
+    "name": "Shiv mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.0313596,
+    "lng": 77.6192674,
+    "type": "station",
+    "name": "New Meerut",
+    "name_en": null
+  },
+  {
+    "lat": 29.0537219,
+    "lng": 77.7068579,
+    "type": "place_of_worship",
+    "name": "Dev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.955262,
+    "lng": 77.749462,
+    "type": "place_of_worship",
+    "name": "Mansa Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1047098,
+    "lng": 77.6691151,
+    "type": "station",
+    "name": "New Daurala",
+    "name_en": null
+  },
+  {
+    "lat": 28.9290378,
+    "lng": 77.6107704,
+    "type": "station",
+    "name": "New Partapur",
+    "name_en": null
+  },
+  {
+    "lat": 29.1675992,
+    "lng": 77.713645,
+    "type": "station",
+    "name": "New Sakoti",
+    "name_en": null
+  },
+  {
+    "lat": 28.9838299,
+    "lng": 77.7379539,
+    "type": "place_of_worship",
+    "name": "Sri Shiv Parvati Maa Naini Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.0012318,
+    "lng": 77.705445,
+    "type": "place_of_worship",
+    "name": "St. Joseph's Cathedral",
+    "name_en": null
+  },
+  {
+    "lat": 29.0667541,
+    "lng": 77.7150374,
+    "type": "place_of_worship",
+    "name": "Uday Park Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.8935022,
+    "lng": 77.719683,
+    "type": "station",
+    "name": "Chandsara Halt",
+    "name_en": null
+  },
+  {
+    "lat": 28.9887486,
+    "lng": 77.7236638,
+    "type": "place_of_worship",
+    "name": "City Methodist Church",
+    "name_en": null
+  },
+  {
+    "lat": 29.0634791,
+    "lng": 77.7186863,
+    "type": "place_of_worship",
+    "name": "Hanuman Madir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9883673,
+    "lng": 77.7361449,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9822563,
+    "lng": 77.7080927,
+    "type": "place_of_worship",
+    "name": "Jai Shiv Mahadev Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 28.7902138,
+    "lng": 77.7513975,
+    "type": "station",
+    "name": "Kaili",
+    "name_en": null
+  },
+  {
+    "lat": 29.14962,
+    "lng": 77.6049335,
+    "type": "place_of_worship",
+    "name": "Maqbara",
+    "name_en": null
+  },
+  {
+    "lat": 29.1497135,
+    "lng": 77.6042562,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 28.9081335,
+    "lng": 77.7148524,
+    "type": "station",
+    "name": "Nurnagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.9863157,
+    "lng": 77.7389084,
+    "type": "place_of_worship",
+    "name": "Shiv Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9713712,
+    "lng": 77.7314388,
+    "type": "place_of_worship",
+    "name": "Siddh Peeth Panchmukhi Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.0100845,
+    "lng": 77.703351,
+    "type": "place_of_worship",
+    "name": "St Paul's Methodist Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.958802,
+    "lng": 77.7382967,
+    "type": "place_of_worship",
+    "name": "E - block temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.0236211,
+    "lng": 77.687156,
+    "type": "place_of_worship",
+    "name": "Eidgah",
+    "name_en": null
+  },
+  {
+    "lat": 28.9651383,
+    "lng": 77.7261648,
+    "type": "place_of_worship",
+    "name": "Gol Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9639766,
+    "lng": 77.7273177,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 28.9847734,
+    "lng": 77.7057446,
+    "type": "place_of_worship",
+    "name": "Saint Thomas Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.9752118,
+    "lng": 77.7295582,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9653399,
+    "lng": 77.7297266,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.0508438,
+    "lng": 77.7119657,
+    "type": "place_of_worship",
+    "name": "Shree Lakshmi Narayan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.9752429,
+    "lng": 77.721869,
+    "type": "place_of_worship",
+    "name": "Shree Mahadev Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.9789592,
+    "lng": 77.7313927,
+    "type": "place_of_worship",
+    "name": "Sri Bateswar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.9947084,
+    "lng": 77.6954494,
+    "type": "place_of_worship",
+    "name": "Sri Shanidham Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9705729,
+    "lng": 77.7215838,
+    "type": "place_of_worship",
+    "name": "Baba Jadugar Pracheen Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9982172,
+    "lng": 77.6987094,
+    "type": "place_of_worship",
+    "name": "Dakhsinmukhi Sankat Mochan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9837228,
+    "lng": 77.7137588,
+    "type": "place_of_worship",
+    "name": "Dayaleshwar Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.0076589,
+    "lng": 77.7175747,
+    "type": "place_of_worship",
+    "name": "Dogar mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1616219,
+    "lng": 78.0059045,
+    "type": "place_of_worship",
+    "name": "Jain Udaseen Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 28.963892,
+    "lng": 77.741409,
+    "type": "market",
+    "name": "Krishna Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 28.9708906,
+    "lng": 77.7064345,
+    "type": "place_of_worship",
+    "name": "Lisari gate hanuman mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1768835,
+    "lng": 78.0063348,
+    "type": "place_of_worship",
+    "name": "Nishiya Ji",
+    "name_en": null
+  },
+  {
+    "lat": 28.9749657,
+    "lng": 77.7163113,
+    "type": "place_of_worship",
+    "name": "SAI BABA MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 28.9883634,
+    "lng": 77.7177735,
+    "type": "place_of_worship",
+    "name": "Shani Dev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.9668677,
+    "lng": 77.6788055,
+    "type": "place_of_worship",
+    "name": "Shiv Parvati Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9627403,
+    "lng": 77.7332795,
+    "type": "place_of_worship",
+    "name": "Shiv Parvati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.9690862,
+    "lng": 77.724272,
+    "type": "place_of_worship",
+    "name": "Shree Sita Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9827866,
+    "lng": 77.7354608,
+    "type": "place_of_worship",
+    "name": "Sri Kanthi Mata Old Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.9896283,
+    "lng": 77.7059373,
+    "type": "place_of_worship",
+    "name": "Sri Pipleshwar Mahadev Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.0254249,
+    "lng": 77.6854077,
+    "type": "place_of_worship",
+    "name": "shiv mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1732155,
+    "lng": 78.003945,
+    "type": "place_of_worship",
+    "name": "Bhagwan ShantiNath Nishiya Ji",
+    "name_en": null
+  },
+  {
+    "lat": 29.0528792,
+    "lng": 77.7132575,
+    "type": "market",
+    "name": "DH Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.9681424,
+    "lng": 77.6759459,
+    "type": "place_of_worship",
+    "name": "Gauri Shanker Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1621254,
+    "lng": 78.0078108,
+    "type": "place_of_worship",
+    "name": "Kailash Parvat Rachna",
+    "name_en": null
+  },
+  {
+    "lat": 29.1641931,
+    "lng": 78.0074034,
+    "type": "place_of_worship",
+    "name": "Kamal Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9752181,
+    "lng": 77.701279,
+    "type": "market",
+    "name": "Kotla bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.9670845,
+    "lng": 77.6749343,
+    "type": "place_of_worship",
+    "name": "Laal Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.9975834,
+    "lng": 77.7157799,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.0638721,
+    "lng": 77.7093024,
+    "type": "market",
+    "name": "Pallav Towers",
+    "name_en": null
+  },
+  {
+    "lat": 29.161101,
+    "lng": 78.0076032,
+    "type": "place_of_worship",
+    "name": "Sh. Hastinapur Jain Tirth",
+    "name_en": null
+  },
+  {
+    "lat": 28.9768879,
+    "lng": 77.7006021,
+    "type": "market",
+    "name": "Subhash Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 29.1648141,
+    "lng": 78.0074146,
+    "type": "place_of_worship",
+    "name": "Sumeru Parvat",
+    "name_en": null
+  }
+]

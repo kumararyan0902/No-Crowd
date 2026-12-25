@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Siddipet Old Bus Stop",
+    "type": "bus_station",
+    "lat": 18.1016059,
+    "lng": 78.8515968,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC  Bus Depot , Siddipet",
+    "type": "bus_station",
+    "lat": 18.0933328,
+    "lng": 78.8528384,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC  Bus Station , Gajwel",
+    "type": "bus_station",
+    "lat": 17.8448817,
+    "lng": 78.6830476,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC Bus Station , Dubbaka",
+    "type": "bus_station",
+    "lat": 18.1721858,
+    "lng": 78.6634687,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC Bus Station , Pragnapur",
+    "type": "bus_station",
+    "lat": 17.8315278,
+    "lng": 78.7060668,
+    "popularity": 2
+  },
+  {
+    "name": "Chennai shopping mall",
+    "type": "market",
+    "lat": 18.1053019,
+    "lng": 78.8491504,
+    "popularity": 1
+  },
+  {
+    "name": "Integrated Market Gajwel",
+    "type": "market",
+    "lat": 17.8459002,
+    "lng": 78.6823274,
+    "popularity": 1
+  },
+  {
+    "name": "Mangalya shopping mall",
+    "type": "market",
+    "lat": 18.1039892,
+    "lng": 78.8514322,
+    "popularity": 1
+  },
+  {
+    "name": "Sukibhava",
+    "type": "market",
+    "lat": 18.1014872,
+    "lng": 78.8505012,
+    "popularity": 1
+  },
+  {
+    "name": "Trends",
+    "type": "market",
+    "lat": 18.1030223,
+    "lng": 78.8460481,
+    "popularity": 1
+  },
+  {
+    "name": "Gajwel",
+    "type": "station",
+    "lat": 17.8597645,
+    "lng": 78.6677635,
+    "popularity": 2
+  },
+  {
+    "name": "Iranagaram",
+    "type": "station",
+    "lat": 17.8643317,
+    "lng": 78.6246952,
+    "popularity": 2
+  },
+  {
+    "name": "Nacharam",
+    "type": "station",
+    "lat": 17.832562,
+    "lng": 78.5254656,
+    "popularity": 2
+  },
+  {
+    "name": "Wargal Saraswati Temple",
+    "type": "place_of_worship",
+    "lat": 17.7761,
+    "lng": 78.6153,
+    "popularity": 2
+  },
+  {
+    "name": "Komrelly Mallanna Temple",
+    "type": "place_of_worship",
+    "lat": 17.9202,
+    "lng": 78.9732,
+    "popularity": 2
+  },
+  {
+    "name": "Saraswathi Kshetramu, Ananthasagar",
+    "type": "place_of_worship",
+    "lat": 18.2058333,
+    "lng": 78.9880556,
+    "popularity": 2
+  },
+  {
+    "name": "Lakshmi Narasimha Swamy Temple, Bejjanki",
+    "type": "place_of_worship",
+    "lat": 18.2489722,
+    "lng": 79.0131389,
+    "popularity": 2
+  },
+  {
+    "name": "Mallanna Swamy Temple, Komuravelle",
+    "type": "place_of_worship",
+    "lat": 17.9300278,
+    "lng": 78.8956667,
+    "popularity": 2
+  }
+]

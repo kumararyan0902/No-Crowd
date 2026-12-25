@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Mansar Lake",
+    "lat": 32.696076,
+    "lon": 75.146806,
+    "wikidata": "Q15245380",
+    "sitelinks": 11,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Vijaypur Jammu",
+    "type": "station",
+    "lat": 32.5720985,
+    "lon": 75.0214426,
+    "wikidata": "Q24948853",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bari Brahman",
+    "type": "station",
+    "lat": 32.6385839,
+    "lon": 74.9163996,
+    "wikidata": "Q25549195",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ghagwal",
+    "type": "station",
+    "lat": 32.5051699,
+    "lon": 75.2134193,
+    "wikidata": "Q31295081",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Samba",
+    "type": "station",
+    "lat": 32.528497,
+    "lon": 75.1201349,
+    "wikidata": "Q63355543",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Block Hut Basantar",
+    "type": "station",
+    "lat": 32.5582347,
+    "lon": 75.0683324,
+    "wikidata": "Q63368971",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sheshnag Mandir",
+    "type": "worship",
+    "lat": 32.6974794,
+    "lon": 75.1397737,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shiva Temple",
+    "type": "worship",
+    "lat": 32.6956636,
+    "lon": 75.0608663,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

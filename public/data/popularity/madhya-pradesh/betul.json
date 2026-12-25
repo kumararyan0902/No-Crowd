@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Amla Airstrip",
+    "type": "airport",
+    "lat": 21.9255887,
+    "lng": 78.1136848,
+    "popularity": 2
+  },
+  {
+    "name": "Barbatpur",
+    "type": "station",
+    "lat": 22.196907,
+    "lng": 77.9197282,
+    "popularity": 2
+  },
+  {
+    "name": "Ghoradongri",
+    "type": "station",
+    "lat": 22.1256421,
+    "lng": 78.0021998,
+    "popularity": 2
+  },
+  {
+    "name": "Amla Juncion",
+    "type": "station",
+    "lat": 21.9195099,
+    "lng": 78.1227559,
+    "popularity": 2
+  },
+  {
+    "name": "Barsali",
+    "type": "station",
+    "lat": 21.910178,
+    "lng": 78.0313949,
+    "popularity": 2
+  },
+  {
+    "name": "Maramjhiri",
+    "type": "station",
+    "lat": 21.9445336,
+    "lng": 77.8834156,
+    "popularity": 2
+  },
+  {
+    "name": "Bhainsdehi",
+    "type": "place_of_worship",
+    "lat": 21.65,
+    "lng": 77.63,
+    "popularity": 3
+  },
+  {
+    "name": "E.L. Church Padhar",
+    "type": "place_of_worship",
+    "lat": 22.0537145,
+    "lng": 77.8635677,
+    "popularity": 1
+  },
+  {
+    "name": "Purna Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 21.649914,
+    "lng": 77.616612,
+    "popularity": 1
+  }
+]

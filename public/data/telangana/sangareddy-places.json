@@ -1,0 +1,989 @@
+[
+  {
+    "lat": 17.5168229,
+    "lng": 78.2890592,
+    "type": "bus_station",
+    "name": "APSRTC BUS DEPOT PARKING AREA , RAMACHANDRAPURAM",
+    "name_en": null
+  },
+  {
+    "lat": 17.4969408,
+    "lng": 78.2973819,
+    "type": "bus_station",
+    "name": "Keerthi Mahal Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 17.6155144,
+    "lng": 77.499867,
+    "type": "bus_station",
+    "name": "Mogudampally Bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.0369848,
+    "lng": 77.779591,
+    "type": "bus_station",
+    "name": "TGSRTC Bus Station , Narayanakhed",
+    "name_en": null
+  },
+  {
+    "lat": 17.5287421,
+    "lng": 78.2641359,
+    "type": "bus_station",
+    "name": "TGSRTC Bus Station , Patancheru",
+    "name_en": null
+  },
+  {
+    "lat": 18.0351867,
+    "lng": 77.7745168,
+    "type": "market",
+    "name": "Lavanya Saree Center",
+    "name_en": null
+  },
+  {
+    "lat": 17.5321188,
+    "lng": 78.2730347,
+    "type": "market",
+    "name": "Market Yard",
+    "name_en": null
+  },
+  {
+    "lat": 17.5133926,
+    "lng": 78.3008599,
+    "type": "market",
+    "name": "Monday Market",
+    "name_en": null
+  },
+  {
+    "lat": 17.469347,
+    "lng": 78.1637214,
+    "type": "market",
+    "name": "New Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 17.6226212,
+    "lng": 78.0864615,
+    "type": "market",
+    "name": "Sony Bangle Stores",
+    "name_en": null
+  },
+  {
+    "lat": 17.630175,
+    "lng": 78.086844,
+    "type": "museum",
+    "name": "Heritage Jail Museum",
+    "name_en": null
+  },
+  {
+    "lat": 17.4749602,
+    "lng": 78.2849764,
+    "type": "station",
+    "name": "Telapur",
+    "name_en": null
+  },
+  {
+    "lat": 17.7721339,
+    "lng": 77.5605171,
+    "type": "station",
+    "name": "Matalkunta",
+    "name_en": null
+  },
+  {
+    "lat": 17.460242,
+    "lng": 78.2300829,
+    "type": "station",
+    "name": "Nagalapalli",
+    "name_en": null
+  },
+  {
+    "lat": 17.5102204,
+    "lng": 78.2824464,
+    "type": "station",
+    "name": "Ramachandrapuram TS",
+    "name_en": null
+  },
+  {
+    "lat": 17.6758253,
+    "lng": 77.6106926,
+    "type": "station",
+    "name": "Zahirabad",
+    "name_en": null
+  },
+  {
+    "lat": 17.61013,
+    "lng": 77.99189,
+    "type": "place_of_worship",
+    "name": "Ramalingeswara Temple, Nandikandi",
+    "name_en": null
+  },
+  {
+    "lat": 17.7638,
+    "lng": 77.7123,
+    "type": "place_of_worship",
+    "name": "Sri Ketaki Sangameswara Swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5440232,
+    "lng": 78.217805,
+    "type": "place_of_worship",
+    "name": "Divine Word Centre",
+    "name_en": null
+  },
+  {
+    "lat": 17.6804815,
+    "lng": 77.6263464,
+    "type": "place_of_worship",
+    "name": "MRHS Methodist Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.6806908,
+    "lng": 77.6256271,
+    "type": "place_of_worship",
+    "name": "MRHS New Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.5022187,
+    "lng": 78.2823111,
+    "type": "station",
+    "name": "BHEL",
+    "name_en": null
+  },
+  {
+    "lat": 17.8203406,
+    "lng": 77.5389844,
+    "type": "station",
+    "name": "Chitta",
+    "name_en": null
+  },
+  {
+    "lat": 17.6091634,
+    "lng": 77.7125093,
+    "type": "station",
+    "name": "Kohir Deccan",
+    "name_en": null
+  },
+  {
+    "lat": 17.5185512,
+    "lng": 78.3051757,
+    "type": "place_of_worship",
+    "name": "Sri Venkateswara swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5172646,
+    "lng": 78.3397352,
+    "type": "place_of_worship",
+    "name": "HMT Swarnapuri Venkateswara Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5320507,
+    "lng": 78.260868,
+    "type": "place_of_worship",
+    "name": "Sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.506446,
+    "lng": 78.3041949,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.5196042,
+    "lng": 78.3058564,
+    "type": "place_of_worship",
+    "name": "Sri Bramarambha Mallikarjuna Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5187243,
+    "lng": 78.3053678,
+    "type": "place_of_worship",
+    "name": "Sri Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6101662,
+    "lng": 77.9919597,
+    "type": "place_of_worship",
+    "name": "Sri Ramalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5127277,
+    "lng": 78.3010967,
+    "type": "place_of_worship",
+    "name": "Ganesh temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5281211,
+    "lng": 78.2659819,
+    "type": "place_of_worship",
+    "name": "Hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5371916,
+    "lng": 78.2621539,
+    "type": "place_of_worship",
+    "name": "Hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5303791,
+    "lng": 78.2650489,
+    "type": "place_of_worship",
+    "name": "Mahankali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5373121,
+    "lng": 78.2625739,
+    "type": "place_of_worship",
+    "name": "Pochamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5314752,
+    "lng": 78.3152008,
+    "type": "place_of_worship",
+    "name": "Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.512359,
+    "lng": 78.3033085,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.4732862,
+    "lng": 78.2958557,
+    "type": "place_of_worship",
+    "name": "Sri Shirdi Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.4989729,
+    "lng": 78.3077699,
+    "type": "place_of_worship",
+    "name": "United Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.6199851,
+    "lng": 77.9407212,
+    "type": "place_of_worship",
+    "name": "Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5498791,
+    "lng": 78.1644039,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6069292,
+    "lng": 78.0782593,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6677904,
+    "lng": 77.6082726,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.5299445,
+    "lng": 78.2625722,
+    "type": "place_of_worship",
+    "name": "masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.6179544,
+    "lng": 77.4980415,
+    "type": "place_of_worship",
+    "name": "Bakkaprabu temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6316802,
+    "lng": 78.0432717,
+    "type": "place_of_worship",
+    "name": "Beerappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6253535,
+    "lng": 78.0646573,
+    "type": "place_of_worship",
+    "name": "Bhavani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6161056,
+    "lng": 77.4975979,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.602849,
+    "lng": 77.719437,
+    "type": "place_of_worship",
+    "name": "Church, Ekkaldevikunta",
+    "name_en": null
+  },
+  {
+    "lat": 17.711475,
+    "lng": 77.9159086,
+    "type": "place_of_worship",
+    "name": "Durga Bhavani Matha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5999307,
+    "lng": 78.0772372,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandhir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6185143,
+    "lng": 77.4967081,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6098072,
+    "lng": 78.0825732,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.4930766,
+    "lng": 78.3158756,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 18.1021536,
+    "lng": 77.6757931,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.500956,
+    "lng": 78.124238,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple, Yeddumailaram",
+    "name_en": null
+  },
+  {
+    "lat": 17.6830093,
+    "lng": 77.6032654,
+    "type": "place_of_worship",
+    "name": "Hari Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.5355403,
+    "lng": 78.2611081,
+    "type": "place_of_worship",
+    "name": "Jesus Pentecostal Prayer Ministries",
+    "name_en": null
+  },
+  {
+    "lat": 17.5095743,
+    "lng": 78.2998972,
+    "type": "place_of_worship",
+    "name": "Living Word Of Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.5861753,
+    "lng": 78.0965915,
+    "type": "place_of_worship",
+    "name": "MASJID-E-AHMED",
+    "name_en": null
+  },
+  {
+    "lat": 17.6082432,
+    "lng": 78.0827525,
+    "type": "place_of_worship",
+    "name": "Masjid-e-mustafa",
+    "name_en": null
+  },
+  {
+    "lat": 17.7570098,
+    "lng": 77.7367557,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 17.6176677,
+    "lng": 77.49862,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 17.6185568,
+    "lng": 77.4973139,
+    "type": "place_of_worship",
+    "name": "Panduranga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6188141,
+    "lng": 77.496877,
+    "type": "place_of_worship",
+    "name": "Pochamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.4649395,
+    "lng": 78.163824,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7069495,
+    "lng": 77.5225287,
+    "type": "place_of_worship",
+    "name": "Satwara",
+    "name_en": null
+  },
+  {
+    "lat": 17.5068239,
+    "lng": 78.3073655,
+    "type": "place_of_worship",
+    "name": "Seetharamanjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5338761,
+    "lng": 78.3162722,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.617828,
+    "lng": 77.4967922,
+    "type": "place_of_worship",
+    "name": "Siddeshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5882663,
+    "lng": 78.0812154,
+    "type": "place_of_worship",
+    "name": "Sri Durgamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5882365,
+    "lng": 78.080623,
+    "type": "place_of_worship",
+    "name": "Sri Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.506081,
+    "lng": 78.282745,
+    "type": "place_of_worship",
+    "name": "Sri Ramalingeshwara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5073262,
+    "lng": 78.3366888,
+    "type": "place_of_worship",
+    "name": "Sri Vishnu Panchayatana Multiplex Temple Complex",
+    "name_en": null
+  },
+  {
+    "lat": 17.621163,
+    "lng": 77.9513318,
+    "type": "place_of_worship",
+    "name": "Sri ram  Mandhir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6153488,
+    "lng": 78.0819561,
+    "type": "bus_station",
+    "name": "TGSRTC Bus Station , Sangareddy",
+    "name_en": null
+  },
+  {
+    "lat": 17.6815045,
+    "lng": 77.6141178,
+    "type": "bus_station",
+    "name": "TGSRTC Bus Station , Zaheerabad",
+    "name_en": null
+  },
+  {
+    "lat": 17.617774,
+    "lng": 77.4967841,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6256532,
+    "lng": 77.5043841,
+    "type": "place_of_worship",
+    "name": "Yellama Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6328564,
+    "lng": 78.0432384,
+    "type": "place_of_worship",
+    "name": "Yellamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5988438,
+    "lng": 78.0533081,
+    "type": "place_of_worship",
+    "name": "Yellamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9063804,
+    "lng": 77.7150775,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.6765353,
+    "lng": 77.6146841,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.8585419,
+    "lng": 77.9394064,
+    "type": "place_of_worship",
+    "name": "hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8695766,
+    "lng": 77.96112,
+    "type": "place_of_worship",
+    "name": "hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5354411,
+    "lng": 78.260801,
+    "type": "place_of_worship",
+    "name": "shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.6773604,
+    "lng": 77.6212805,
+    "type": "place_of_worship",
+    "name": "venkateshwara swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5006457,
+    "lng": 78.29755,
+    "type": "place_of_worship",
+    "name": "BHEL Temples",
+    "name_en": null
+  },
+  {
+    "lat": 17.6290102,
+    "lng": 78.0880745,
+    "type": "place_of_worship",
+    "name": "Bhavani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6257247,
+    "lng": 77.6782567,
+    "type": "place_of_worship",
+    "name": "CHURCH",
+    "name_en": null
+  },
+  {
+    "lat": 17.7102187,
+    "lng": 77.7784801,
+    "type": "place_of_worship",
+    "name": "CHURCH",
+    "name_en": null
+  },
+  {
+    "lat": 17.5996131,
+    "lng": 78.0818278,
+    "type": "place_of_worship",
+    "name": "CSI-church",
+    "name_en": null
+  },
+  {
+    "lat": 17.7793836,
+    "lng": 78.0936346,
+    "type": "place_of_worship",
+    "name": "Durga Templ",
+    "name_en": null
+  },
+  {
+    "lat": 17.4995671,
+    "lng": 78.3037509,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 17.6275531,
+    "lng": 78.0906521,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6287699,
+    "lng": 78.0852985,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6133765,
+    "lng": 77.5052542,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.7792127,
+    "lng": 78.09345,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5584702,
+    "lng": 78.2226379,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8085072,
+    "lng": 77.6274566,
+    "type": "place_of_worship",
+    "name": "Hanuman_temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5905848,
+    "lng": 77.7001134,
+    "type": "place_of_worship",
+    "name": "METHODIST",
+    "name_en": null
+  },
+  {
+    "lat": 17.6688553,
+    "lng": 77.6658943,
+    "type": "place_of_worship",
+    "name": "Mallana Swamy",
+    "name_en": null
+  },
+  {
+    "lat": 17.6286702,
+    "lng": 78.0847298,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.6244191,
+    "lng": 78.0819859,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.5020947,
+    "lng": 78.2922769,
+    "type": "place_of_worship",
+    "name": "Panchmukha Anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5425844,
+    "lng": 78.2121841,
+    "type": "place_of_worship",
+    "name": "Pochamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6277318,
+    "lng": 78.0862742,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6143261,
+    "lng": 77.5027185,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.6072305,
+    "lng": 78.0771547,
+    "type": "place_of_worship",
+    "name": "Sri Shirdi Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5585712,
+    "lng": 78.2229187,
+    "type": "place_of_worship",
+    "name": "Venu gopala swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6339305,
+    "lng": 77.9560859,
+    "type": "place_of_worship",
+    "name": "athmakur",
+    "name_en": null
+  },
+  {
+    "lat": 17.6281281,
+    "lng": 78.1569409,
+    "type": "place_of_worship",
+    "name": "bhavani matha",
+    "name_en": null
+  },
+  {
+    "lat": 17.7559384,
+    "lng": 77.7373323,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.5853192,
+    "lng": 77.6428846,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.6334358,
+    "lng": 77.6942853,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.646847,
+    "lng": 77.690942,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.5846162,
+    "lng": 77.6435871,
+    "type": "place_of_worship",
+    "name": "chuurch parsapally",
+    "name_en": null
+  },
+  {
+    "lat": 17.6204042,
+    "lng": 77.6788366,
+    "type": "place_of_worship",
+    "name": "cross",
+    "name_en": null
+  },
+  {
+    "lat": 17.6352563,
+    "lng": 77.754376,
+    "type": "place_of_worship",
+    "name": "hanman madir",
+    "name_en": null
+  },
+  {
+    "lat": 17.5909705,
+    "lng": 77.7135626,
+    "type": "place_of_worship",
+    "name": "hebron church",
+    "name_en": null
+  },
+  {
+    "lat": 17.6834311,
+    "lng": 77.6355177,
+    "type": "place_of_worship",
+    "name": "last ministry",
+    "name_en": null
+  },
+  {
+    "lat": 17.5913957,
+    "lng": 78.0847388,
+    "type": "place_of_worship",
+    "name": "merrymatha",
+    "name_en": null
+  },
+  {
+    "lat": 17.7180502,
+    "lng": 77.7293765,
+    "type": "place_of_worship",
+    "name": "methadistchurch",
+    "name_en": null
+  },
+  {
+    "lat": 17.7565231,
+    "lng": 77.7370298,
+    "type": "place_of_worship",
+    "name": "methodish church",
+    "name_en": null
+  },
+  {
+    "lat": 17.6130477,
+    "lng": 77.6854883,
+    "type": "place_of_worship",
+    "name": "methodist church",
+    "name_en": null
+  },
+  {
+    "lat": 17.5948215,
+    "lng": 77.7148626,
+    "type": "place_of_worship",
+    "name": "methodist church",
+    "name_en": null
+  },
+  {
+    "lat": 17.8096794,
+    "lng": 77.6249427,
+    "type": "place_of_worship",
+    "name": "pochamma_temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.612417,
+    "lng": 77.6871877,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.614184,
+    "lng": 77.6814804,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.5311164,
+    "lng": 78.261494,
+    "type": "market",
+    "name": "thursday market",
+    "name_en": null
+  },
+  {
+    "lat": 17.8082046,
+    "lng": 77.6277725,
+    "type": "place_of_worship",
+    "name": "yellamma_temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.4694264,
+    "lng": 78.1618356,
+    "type": "market",
+    "name": "BDL Market",
+    "name_en": null
+  },
+  {
+    "lat": 17.711911,
+    "lng": 78.208336,
+    "type": "place_of_worship",
+    "name": "Bitla House",
+    "name_en": null
+  },
+  {
+    "lat": 17.5921094,
+    "lng": 78.2826435,
+    "type": "place_of_worship",
+    "name": "Deccan Auto Limited",
+    "name_en": null
+  },
+  {
+    "lat": 17.9091684,
+    "lng": 77.8803733,
+    "type": "market",
+    "name": "Govt Market Yard",
+    "name_en": null
+  },
+  {
+    "lat": 17.6124424,
+    "lng": 78.0780584,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.53001,
+    "lng": 78.2609685,
+    "type": "market",
+    "name": "Market entrance",
+    "name_en": null
+  },
+  {
+    "lat": 17.487459,
+    "lng": 78.2707388,
+    "type": "place_of_worship",
+    "name": "Old tree temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.6268984,
+    "lng": 78.0860703,
+    "type": "bus_station",
+    "name": "Sangareddy Old Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 17.6864014,
+    "lng": 77.5872301,
+    "type": "bus_station",
+    "name": "sri sai dhaba zahirabad",
+    "name_en": null
+  }
+]

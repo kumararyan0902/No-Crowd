@@ -1,5 +1,5 @@
 {
-  "Puri": {
+  "odisha/puri": {
     "add": [
       { "name": "Swargadwar Market", "type": "market", "osm": "node/1051797070" },
       { "name": "Raghurajpur Heritage Village", "type": "attraction", "osm": "node/4156997240" },
@@ -9,7 +9,7 @@
     "hide": ["Vimala Temple", "Model Beach", "Kuruma"],
     "rename": { "Golden Beach, Puri": "Puri Golden Beach" }
   },
-  "Khordha": {
+  "odisha/khordha": {
     "add": [
       { "name": "Ekamra Haat", "type": "market", "osm": "way/421695074" },
       { "name": "Master Canteen Square", "type": "highway", "osm": "node/1051669720", "popularity": 3 },
@@ -26,7 +26,7 @@
     "hide": ["Banpur", "Kalabhoomi", "Tribal Museum", "Market Building", "Hathigumpha inscription", "Bhaiji Hotel"],
     "rename": {}
   },
-  "Cuttack": {
+  "odisha/cuttack": {
     "add": [
       { "name": "Dolamundai Square", "type": "highway", "osm": "way/489199360", "popularity": 3 },
       { "name": "Jobra Circle", "type": "highway", "osm": "way/77355855", "popularity": 2 },

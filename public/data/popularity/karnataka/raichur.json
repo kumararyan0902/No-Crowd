@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Raichur Fort",
+    "type": "attraction",
+    "lat": 16.2,
+    "lng": 77.37,
+    "popularity": 2
+  },
+  {
+    "name": "Big Park",
+    "type": "attraction",
+    "lat": 16.1919221,
+    "lng": 76.6509039,
+    "popularity": 1
+  },
+  {
+    "name": "Mudagal Fort",
+    "type": "attraction",
+    "lat": 16.0098204,
+    "lng": 76.4358422,
+    "popularity": 1
+  },
+  {
+    "name": "Mudgal Fort Eastern Entrance",
+    "type": "attraction",
+    "lat": 16.0106495,
+    "lng": 76.4394824,
+    "popularity": 1
+  },
+  {
+    "name": "Mudgal Fort Northern Entrance",
+    "type": "attraction",
+    "lat": 16.0141665,
+    "lng": 76.4349768,
+    "popularity": 1
+  },
+  {
+    "name": "Hutti Bus Station",
+    "type": "bus_station",
+    "lat": 16.2010747,
+    "lng": 76.6663036,
+    "popularity": 2
+  },
+  {
+    "name": "Hutti Camp Bus Stand",
+    "type": "bus_station",
+    "lat": 16.1956206,
+    "lng": 76.6564791,
+    "popularity": 2
+  },
+  {
+    "name": "Hutti New Bus Station",
+    "type": "bus_station",
+    "lat": 16.1988121,
+    "lng": 76.6602424,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Shakthinagar Bus Station",
+    "type": "bus_station",
+    "lat": 16.3649018,
+    "lng": 77.3589492,
+    "popularity": 2
+  },
+  {
+    "name": "Manvi Bus Station",
+    "type": "bus_station",
+    "lat": 15.9972448,
+    "lng": 77.049118,
+    "popularity": 2
+  },
+  {
+    "name": "APMC",
+    "type": "market",
+    "lat": 15.7666493,
+    "lng": 76.7451032,
+    "popularity": 1
+  },
+  {
+    "name": "Hutti Market",
+    "type": "market",
+    "lat": 16.2022029,
+    "lng": 76.6661641,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 16.2036727,
+    "lng": 77.3554835,
+    "popularity": 1
+  },
+  {
+    "name": "Raichur",
+    "type": "station",
+    "lat": 16.1928034,
+    "lng": 77.338997,
+    "popularity": 2
+  },
+  {
+    "name": "Chandrabanda",
+    "type": "station",
+    "lat": 16.2365444,
+    "lng": 77.444122,
+    "popularity": 2
+  },
+  {
+    "name": "Chikkasuguru",
+    "type": "station",
+    "lat": 16.3359279,
+    "lng": 77.3448444,
+    "popularity": 2
+  },
+  {
+    "name": "Hanumapura",
+    "type": "station",
+    "lat": 15.9726429,
+    "lng": 77.306724,
+    "popularity": 2
+  },
+  {
+    "name": "Marichethal",
+    "type": "station",
+    "lat": 16.109887,
+    "lng": 77.3094389,
+    "popularity": 2
+  },
+  {
+    "name": "Ek Minar Mosque, Raichur",
+    "type": "place_of_worship",
+    "lat": 16.203295,
+    "lng": 77.3526662,
+    "popularity": 2
+  },
+  {
+    "name": "Bahauddin Masjid",
+    "type": "place_of_worship",
+    "lat": 16.2027843,
+    "lng": 77.3607773,
+    "popularity": 1
+  },
+  {
+    "name": "Fatima Masjid",
+    "type": "place_of_worship",
+    "lat": 16.208744,
+    "lng": 77.3450042,
+    "popularity": 1
+  },
+  {
+    "name": "Methodist Church",
+    "type": "place_of_worship",
+    "lat": 16.1999652,
+    "lng": 76.6630871,
+    "popularity": 1
+  },
+  {
+    "name": "Noorani Masjid",
+    "type": "place_of_worship",
+    "lat": 16.2031504,
+    "lng": 77.3542263,
+    "popularity": 1
+  }
+]

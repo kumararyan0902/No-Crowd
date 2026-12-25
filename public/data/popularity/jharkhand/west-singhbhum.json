@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Gua Airstrip",
+    "type": "airport",
+    "lat": 22.2159681,
+    "lng": 85.3841373,
+    "popularity": 2
+  },
+  {
+    "name": "Hirni Falls",
+    "type": "attraction",
+    "lat": 22.8667,
+    "lng": 85.3333,
+    "popularity": 3
+  },
+  {
+    "name": "Chaibasa Bus Stand",
+    "type": "bus_station",
+    "lat": 22.5531554,
+    "lng": 85.8065612,
+    "popularity": 2
+  },
+  {
+    "name": "Balandia Weekly Vegetable Market.",
+    "type": "market",
+    "lat": 22.2554423,
+    "lng": 85.8140259,
+    "popularity": 1
+  },
+  {
+    "name": "Hat Gamaria Fuel Station",
+    "type": "market",
+    "lat": 22.2707097,
+    "lng": 85.7403525,
+    "popularity": 1
+  },
+  {
+    "name": "Hat Gamaria Weekly Market: Monday.",
+    "type": "market",
+    "lat": 22.2699872,
+    "lng": 85.7414927,
+    "popularity": 1
+  },
+  {
+    "name": "Chaibasa",
+    "type": "station",
+    "lat": 22.5593029,
+    "lng": 85.812196,
+    "popularity": 2
+  },
+  {
+    "name": "Chakradharpur",
+    "type": "station",
+    "lat": 22.6783014,
+    "lng": 85.6270604,
+    "popularity": 2
+  },
+  {
+    "name": "Lotapahar",
+    "type": "station",
+    "lat": 22.6175962,
+    "lng": 85.5664442,
+    "popularity": 2
+  },
+  {
+    "name": "Manoharpur",
+    "type": "station",
+    "lat": 22.3739741,
+    "lng": 85.1978006,
+    "popularity": 2
+  },
+  {
+    "name": "Tunia",
+    "type": "station",
+    "lat": 22.5448017,
+    "lng": 85.4288109,
+    "popularity": 2
+  },
+  {
+    "name": "Benisagar temple complex",
+    "type": "place_of_worship",
+    "lat": 21.9873383,
+    "lng": 85.8892495,
+    "popularity": 2
+  },
+  {
+    "name": "Durga Mantap Area",
+    "type": "place_of_worship",
+    "lat": 22.3097006,
+    "lng": 85.2744464,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Puja Pandal, Kiriburu Prospecting",
+    "type": "place_of_worship",
+    "lat": 22.1142976,
+    "lng": 85.2970709,
+    "popularity": 1
+  },
+  {
+    "name": "Kali Mandir",
+    "type": "place_of_worship",
+    "lat": 22.1105754,
+    "lng": 85.2898253,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 22.5257784,
+    "lng": 85.426463,
+    "popularity": 1
+  }
+]

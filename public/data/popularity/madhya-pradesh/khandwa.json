@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Khandwa Airstrip",
+    "type": "airport",
+    "lat": 21.8573191,
+    "lng": 76.3351708,
+    "popularity": 2
+  },
+  {
+    "name": "Mandhata",
+    "type": "attraction",
+    "lat": 22.25,
+    "lng": 76.15,
+    "popularity": 2
+  },
+  {
+    "name": "Narmada Ghat",
+    "type": "attraction",
+    "lat": 22.2437425,
+    "lng": 76.1503206,
+    "popularity": 1
+  },
+  {
+    "name": "Khandwa",
+    "type": "bus_station",
+    "lat": 21.8217987,
+    "lng": 76.351169,
+    "popularity": 2
+  },
+  {
+    "name": "Omkareshwar new bus stand",
+    "type": "bus_station",
+    "lat": 22.2391275,
+    "lng": 76.1376688,
+    "popularity": 2
+  },
+  {
+    "name": "Shree Dadaji Dham Bus Stand",
+    "type": "bus_station",
+    "lat": 21.8210253,
+    "lng": 76.3349284,
+    "popularity": 2
+  },
+  {
+    "name": "Khandwa Junction",
+    "type": "station",
+    "lat": 21.8237021,
+    "lng": 76.3532291,
+    "popularity": 2
+  },
+  {
+    "name": "Omkareshwar Road",
+    "type": "station",
+    "lat": 22.2149369,
+    "lng": 76.0464568,
+    "popularity": 2
+  },
+  {
+    "name": "Bir",
+    "type": "station",
+    "lat": 22.0528708,
+    "lng": 76.5471648,
+    "popularity": 2
+  },
+  {
+    "name": "Khaigaon",
+    "type": "station",
+    "lat": 22.0062137,
+    "lng": 76.4778113,
+    "popularity": 2
+  },
+  {
+    "name": "Nimar Kheri",
+    "type": "station",
+    "lat": 22.1110214,
+    "lng": 76.1509643,
+    "popularity": 2
+  },
+  {
+    "name": "Omkareshwar Mahadev Temple",
+    "type": "place_of_worship",
+    "lat": 22.2456635,
+    "lng": 76.150782,
+    "popularity": 3
+  },
+  {
+    "name": "Shri Dadaji Darbar Khandwa",
+    "type": "place_of_worship",
+    "lat": 21.818526,
+    "lng": 76.3337707,
+    "popularity": 2
+  },
+  {
+    "name": "Chaubis Avatar Temple, Panthia Omkareshwar",
+    "type": "place_of_worship",
+    "lat": 22.2536667,
+    "lng": 76.1653056,
+    "popularity": 2
+  },
+  {
+    "name": "Gauri Somnath Temple, Omkareshwar",
+    "type": "place_of_worship",
+    "lat": 22.2504444,
+    "lng": 76.1480833,
+    "popularity": 2
+  },
+  {
+    "name": "Mamaleshwar",
+    "type": "place_of_worship",
+    "lat": 22.2422047,
+    "lng": 76.150529,
+    "popularity": 2
+  }
+]

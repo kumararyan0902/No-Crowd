@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   getDistrictSlug,
+  slugifySegment,
+  getStateDistrictKey,
   getCurrentHourTimeString,
   parseTime24To12,
   formatTime12To24,
@@ -18,6 +20,17 @@ import {
 test('getCurrentHourTimeString returns current local hour with :00 minutes', () => {
   assert.equal(getDistrictSlug('Puri'), 'puri');
   assert.equal(getDistrictSlug('North Goa'), 'north-goa');
+  assert.equal(slugifySegment('NCT of Delhi'), 'delhi');
+  assert.equal(slugifySegment('Jammu & Kashmir'), 'jammu-and-kashmir');
+  assert.equal(slugifySegment('Andaman & Nicobar Islands'), 'andaman-and-nicobar-islands');
+  assert.equal(slugifySegment('Mahé District'), 'mahe');
+  assert.equal(slugifySegment('District Aurangabad'), 'aurangabad');
+  assert.equal(getStateDistrictKey('Bihar', 'Aurangabad'), 'bihar/aurangabad');
+  assert.equal(getStateDistrictKey('Maharashtra', 'Aurangabad'), 'maharashtra/aurangabad');
+  assert.notEqual(
+    getStateDistrictKey('Bihar', 'Aurangabad'),
+    getStateDistrictKey('Maharashtra', 'Aurangabad')
+  );
   assert.equal(getCurrentHourTimeString(new Date(2026, 11, 12, 7, 45)), '07:00');
   assert.equal(getCurrentHourTimeString(new Date(2026, 11, 12, 0, 15)), '00:00');
   assert.equal(getCurrentHourTimeString(new Date(2026, 11, 12, 22, 55)), '22:00');

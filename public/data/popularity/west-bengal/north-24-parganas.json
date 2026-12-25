@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Netaji Subhash Chandra Bose International Airport",
+    "type": "airport",
+    "lat": 22.6564623,
+    "lng": 88.4467245,
+    "popularity": 3
+  },
+  {
+    "name": "Barrackpore Air Force Station",
+    "type": "airport",
+    "lat": 22.7817266,
+    "lng": 88.3632547,
+    "popularity": 2
+  },
+  {
+    "name": "Chandraketugarh",
+    "type": "attraction",
+    "lat": 22.6811504,
+    "lng": 88.6898804,
+    "popularity": 2
+  },
+  {
+    "name": "Baraha Mihirer Dhipi",
+    "type": "attraction",
+    "lat": 22.6974972,
+    "lng": 88.6884583,
+    "popularity": 2
+  },
+  {
+    "name": "Ramprasad Sen vita",
+    "type": "attraction",
+    "lat": 22.937409,
+    "lng": 88.42247,
+    "popularity": 2
+  },
+  {
+    "name": "Lake Town Clock Tower",
+    "type": "attraction",
+    "lat": 22.6001077,
+    "lng": 88.4066981,
+    "popularity": 1
+  },
+  {
+    "name": "Musical Fountain",
+    "type": "attraction",
+    "lat": 22.6023992,
+    "lng": 88.4683083,
+    "popularity": 1
+  },
+  {
+    "name": "Salt Lake Bus Depot",
+    "type": "bus_station",
+    "lat": 22.5800325,
+    "lng": 88.4295441,
+    "popularity": 2
+  },
+  {
+    "name": "30D Bus Stop",
+    "type": "bus_station",
+    "lat": 22.6367514,
+    "lng": 88.4126906,
+    "popularity": 2
+  },
+  {
+    "name": "Balaka Bus Terminus",
+    "type": "bus_station",
+    "lat": 22.5743093,
+    "lng": 88.4558557,
+    "popularity": 2
+  },
+  {
+    "name": "New Chakdha bus stand",
+    "type": "bus_station",
+    "lat": 23.0490589,
+    "lng": 88.8319463,
+    "popularity": 2
+  },
+  {
+    "name": "Rahara bazar bus depot",
+    "type": "bus_station",
+    "lat": 22.72388,
+    "lng": 88.3868275,
+    "popularity": 2
+  },
+  {
+    "name": "City Centre 1, Salt Lake",
+    "type": "market",
+    "lat": 22.5882088,
+    "lng": 88.4084341,
+    "popularity": 1
+  },
+  {
+    "name": "City Centre 2",
+    "type": "market",
+    "lat": 22.6232796,
+    "lng": 88.4503983,
+    "popularity": 1
+  },
+  {
+    "name": "Diamond Plaza",
+    "type": "market",
+    "lat": 22.6154935,
+    "lng": 88.4124662,
+    "popularity": 1
+  },
+  {
+    "name": "Downtown Mall Block A",
+    "type": "market",
+    "lat": 22.5589568,
+    "lng": 88.496034,
+    "popularity": 1
+  },
+  {
+    "name": "O-Zone Mall",
+    "type": "market",
+    "lat": 22.6172736,
+    "lng": 88.4312848,
+    "popularity": 1
+  },
+  {
+    "name": "Kolkata Museum of Modern Art",
+    "type": "museum",
+    "lat": 22.5989,
+    "lng": 88.4669,
+    "popularity": 2
+  },
+  {
+    "name": "Mother's Wax Museum",
+    "type": "museum",
+    "lat": 22.5994556,
+    "lng": 88.4722454,
+    "popularity": 2
+  },
+  {
+    "name": "Naval Aircraft Museum",
+    "type": "museum",
+    "lat": 22.57704,
+    "lng": 88.47818,
+    "popularity": 2
+  },
+  {
+    "name": "Fanattic Sports Museum",
+    "type": "museum",
+    "lat": 22.5853465,
+    "lng": 88.4897903,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Memorial Museum",
+    "type": "museum",
+    "lat": 22.7665081,
+    "lng": 88.3435078,
+    "popularity": 2
+  },
+  {
+    "name": "Baranagar Road",
+    "type": "station",
+    "lat": 22.6534856,
+    "lng": 88.3788583,
+    "popularity": 2
+  },
+  {
+    "name": "Dum Dum Junction",
+    "type": "station",
+    "lat": 22.6207188,
+    "lng": 88.3932746,
+    "popularity": 2
+  },
+  {
+    "name": "Kankinara",
+    "type": "station",
+    "lat": 22.8667532,
+    "lng": 88.405593,
+    "popularity": 2
+  },
+  {
+    "name": "Dum Dum Cantonment",
+    "type": "station",
+    "lat": 22.6364899,
+    "lng": 88.4120228,
+    "popularity": 2
+  },
+  {
+    "name": "Jai Hind",
+    "type": "station",
+    "lat": 22.6473058,
+    "lng": 88.4373029,
+    "popularity": 2
+  },
+  {
+    "name": "Dakshineswar Kali Hindu Temple",
+    "type": "place_of_worship",
+    "lat": 22.654827,
+    "lng": 88.3575776,
+    "popularity": 3
+  },
+  {
+    "name": "Boro Maa Kali Temple, Naihati",
+    "type": "place_of_worship",
+    "lat": 22.89,
+    "lng": 88.42,
+    "popularity": 2
+  },
+  {
+    "name": "Baranagar Math",
+    "type": "place_of_worship",
+    "lat": 22.6466667,
+    "lng": 88.3683333,
+    "popularity": 2
+  },
+  {
+    "name": "Annapurna Mandir",
+    "type": "place_of_worship",
+    "lat": 22.7492102,
+    "lng": 88.3661049,
+    "popularity": 2
+  },
+  {
+    "name": "Brahmamoyee Kali temple",
+    "type": "place_of_worship",
+    "lat": 22.8302222,
+    "lng": 88.3789667,
+    "popularity": 2
+  }
+]

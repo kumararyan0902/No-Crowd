@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Deoghar International Airport",
+    "type": "airport",
+    "lat": 24.4462688,
+    "lon": 86.7009191,
+    "wikidata": "Q29641454",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vishal Mega Mart",
+    "type": "market",
+    "lat": 24.4905858,
+    "lon": 86.7034118,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Baidyanathdham",
+    "type": "station",
+    "lat": 24.4889571,
+    "lon": 86.6927224,
+    "wikidata": "Q25549082",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Deoghar Junction",
+    "type": "station",
+    "lat": 24.5117352,
+    "lon": 86.6971625,
+    "wikidata": "Q31293111",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jasidih Junction",
+    "type": "station",
+    "lat": 24.5152477,
+    "lon": 86.6441571,
+    "wikidata": "Q6161469",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Madhupur Junction",
+    "type": "station",
+    "lat": 24.2709577,
+    "lon": 86.6421996,
+    "wikidata": "Q16894433",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ghormara",
+    "type": "station",
+    "lat": 24.4426528,
+    "lon": 86.864274,
+    "wikidata": "Q63356335",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Baidyanathdham",
+    "type": "worship",
+    "lat": 24.4927519,
+    "lon": 86.6999647,
+    "wikidata": "Q1089897",
+    "sitelinks": 18,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Karneshwar Dham",
+    "lat": 24.1272222,
+    "lon": 86.7447222,
+    "wikidata": "Q38251027",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Naulakha Temple, Deoghar",
+    "lat": 24.4830556,
+    "lon": 86.7,
+    "wikidata": "Q120644044",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "durga mandir",
+    "type": "worship",
+    "lat": 24.4988797,
+    "lon": 86.6860216,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "hanuman mandir",
+    "type": "worship",
+    "lat": 24.4986029,
+    "lon": 86.6894106,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

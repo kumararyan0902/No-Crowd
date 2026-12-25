@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Sonprayag Parking",
+    "type": "bus_station",
+    "lat": 30.6253616,
+    "lon": 78.9993802,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kedarnath Mandir",
+    "type": "worship",
+    "lat": 30.7351836,
+    "lon": 79.0668727,
+    "wikidata": "Q866014",
+    "sitelinks": 28,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Triyuginarayan Temple",
+    "lat": 30.6523611,
+    "lon": 78.9823611,
+    "wikidata": "Q7844729",
+    "sitelinks": 16,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Tunganath",
+    "type": "worship",
+    "lat": 30.4883109,
+    "lon": 79.2167271,
+    "wikidata": "Q123987347",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Basukedar Group of Temples, Uttarakhand",
+    "lat": 30.4379444,
+    "lon": 79.0565833,
+    "wikidata": "Q123964550",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Narayankoti Group of Temples, Uttarakhand",
+    "lat": 30.5441944,
+    "lon": 79.0728333,
+    "wikidata": "Q97063004",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

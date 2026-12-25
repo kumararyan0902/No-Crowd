@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Rajkot International Airport",
+    "type": "airport",
+    "lat": 22.3823288,
+    "lng": 71.0380962,
+    "popularity": 2
+  },
+  {
+    "name": "Rangpur",
+    "type": "attraction",
+    "lat": 22.4333333,
+    "lng": 71.9166667,
+    "popularity": 2
+  },
+  {
+    "name": "Desert Coursers Ecolodge and Tours",
+    "type": "attraction",
+    "lat": 23.2837475,
+    "lng": 71.7611391,
+    "popularity": 1
+  },
+  {
+    "name": "Salt Piles",
+    "type": "attraction",
+    "lat": 23.3437436,
+    "lng": 71.6477456,
+    "popularity": 1
+  },
+  {
+    "name": "vadod",
+    "type": "attraction",
+    "lat": 22.5626281,
+    "lng": 71.6501921,
+    "popularity": 1
+  },
+  {
+    "name": "vermi compost",
+    "type": "attraction",
+    "lat": 22.5676396,
+    "lng": 71.7752019,
+    "popularity": 1
+  },
+  {
+    "name": "Dhrangadhra Bus Stand",
+    "type": "bus_station",
+    "lat": 22.9895151,
+    "lng": 71.4602496,
+    "popularity": 2
+  },
+  {
+    "name": "Lakhtar Bus Stand",
+    "type": "bus_station",
+    "lat": 22.8522752,
+    "lng": 71.786936,
+    "popularity": 2
+  },
+  {
+    "name": "Limbdi",
+    "type": "bus_station",
+    "lat": 22.5704162,
+    "lng": 71.8077522,
+    "popularity": 2
+  },
+  {
+    "name": "Dhrangadhra Junction",
+    "type": "station",
+    "lat": 22.9880615,
+    "lng": 71.4777529,
+    "popularity": 2
+  },
+  {
+    "name": "Surendranagar Junction",
+    "type": "station",
+    "lat": 22.7443837,
+    "lng": 71.6289059,
+    "popularity": 2
+  },
+  {
+    "name": "Joravar Nagar",
+    "type": "station",
+    "lat": 22.7128963,
+    "lng": 71.64099,
+    "popularity": 2
+  },
+  {
+    "name": "Lakhtar",
+    "type": "station",
+    "lat": 22.8724876,
+    "lng": 71.7763542,
+    "popularity": 2
+  },
+  {
+    "name": "Limbdi",
+    "type": "station",
+    "lat": 22.5660006,
+    "lng": 71.7899425,
+    "popularity": 2
+  },
+  {
+    "name": "Trinetreshwar Temple",
+    "type": "place_of_worship",
+    "lat": 22.645604,
+    "lng": 71.211118,
+    "popularity": 2
+  },
+  {
+    "name": "Ranak Devi's Temple",
+    "type": "place_of_worship",
+    "lat": 22.7136111,
+    "lng": 71.6761111,
+    "popularity": 2
+  },
+  {
+    "name": "Ananteshwar Temple, Anandpur Bhadla",
+    "type": "place_of_worship",
+    "lat": 22.2244722,
+    "lng": 71.1681667,
+    "popularity": 2
+  },
+  {
+    "name": "Navlakha temple, Sejakpar",
+    "type": "place_of_worship",
+    "lat": 22.4572222,
+    "lng": 71.4125,
+    "popularity": 2
+  },
+  {
+    "name": "Sun temple, Thangadh",
+    "type": "place_of_worship",
+    "lat": 22.5972222,
+    "lng": 71.2147222,
+    "popularity": 2
+  }
+]

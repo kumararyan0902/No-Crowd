@@ -1,0 +1,281 @@
+[
+  {
+    "name": "Unchalli Falls",
+    "type": "attraction",
+    "lat": 14.409973,
+    "lon": 74.7481079,
+    "wikidata": "Q37303",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mirjana Fort",
+    "type": "attraction",
+    "lat": 14.4890572,
+    "lon": 74.4174838,
+    "wikidata": "Q6873592",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Attiveri Bird Sanctuary",
+    "lat": 15.0788889,
+    "lon": 75.0413889,
+    "wikidata": "Q4818551",
+    "sitelinks": 5,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Aakalagavi",
+    "type": "attraction",
+    "lat": 14.9973227,
+    "lon": 74.5264097,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vibhuti falls",
+    "type": "attraction",
+    "lat": 14.5983501,
+    "lon": 74.551366,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Apsara Konda Beach",
+    "type": "beach",
+    "lat": 14.2317153,
+    "lon": 74.4418768,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gangavali beach",
+    "type": "beach",
+    "lat": 14.6029576,
+    "lon": 74.2895258,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gokarna Beach",
+    "type": "beach",
+    "lat": 14.5518522,
+    "lon": 74.3109446,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kudle Beach",
+    "type": "beach",
+    "lat": 14.5284471,
+    "lon": 74.3158565,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rabindranath Tagore Beach",
+    "type": "beach",
+    "lat": 14.8163513,
+    "lon": 74.1262408,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bare Last Stop",
+    "type": "bus_station",
+    "lat": 14.8192511,
+    "lon": 74.4885493,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gokarna Bus Station",
+    "type": "bus_station",
+    "lat": 14.5461529,
+    "lon": 74.3191748,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Haliyal KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 15.3323757,
+    "lon": 74.7650698,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KSRTC Bus Stand Honnavar",
+    "type": "bus_station",
+    "lat": 14.2795011,
+    "lon": 74.443799,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Siddapur Bus Stand",
+    "type": "bus_station",
+    "lat": 14.3467617,
+    "lon": 74.8933531,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dandeli New Market",
+    "type": "market",
+    "lat": 15.2456738,
+    "lon": 74.6236268,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 14.2760292,
+    "lon": 74.4417033,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fish market",
+    "type": "market",
+    "lat": 14.5477017,
+    "lon": 74.317967,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 14.3454715,
+    "lon": 74.8941758,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Thursday vegetable market",
+    "type": "market",
+    "lat": 14.5569255,
+    "lon": 74.3277541,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Warship And Aircraft Museum",
+    "type": "museum",
+    "lat": 14.8146732,
+    "lon": 74.1269616,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gokarna Road",
+    "type": "station",
+    "lat": 14.5838472,
+    "lon": 74.3677286,
+    "wikidata": "Q25573811",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Murdeshwar",
+    "type": "station",
+    "lat": 14.1008191,
+    "lon": 74.505423,
+    "wikidata": "Q25573824",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhatkal",
+    "type": "station",
+    "lat": 13.9893566,
+    "lon": 74.5656301,
+    "wikidata": "Q25549324",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chitrapur",
+    "type": "station",
+    "lat": 14.0356398,
+    "lon": 74.5360431,
+    "wikidata": "Q25573827",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Karwar",
+    "type": "station",
+    "lat": 14.8202478,
+    "lon": 74.1825906,
+    "wikidata": "Q24948095",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Roman Catholic Diocese of Karwar",
+    "lat": 14.8178149,
+    "lon": 74.1789853,
+    "wikidata": "Q870376",
+    "sitelinks": 13,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Sirsi Marikamba Temple",
+    "type": "worship",
+    "lat": 14.612194,
+    "lon": 74.8395315,
+    "wikidata": "Q14624911",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chitrapur Math",
+    "lat": 14.031071,
+    "lon": 74.534871,
+    "wikidata": "Q5102354",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Madhukeshwara Temple",
+    "type": "worship",
+    "lat": 14.5352632,
+    "lon": 75.0171155,
+    "wikidata": "Q97440616",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shree Siddheshwar Mandir, Balni Karwar",
+    "lat": 14.8981956,
+    "lon": 74.2828254,
+    "wikidata": "Q24913112",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

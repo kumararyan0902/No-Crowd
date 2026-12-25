@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Bazar",
+    "type": "market",
+    "lat": 28.0647203,
+    "lon": 80.1061628,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shahjahanpur",
+    "type": "station",
+    "lat": 27.8934038,
+    "lon": 79.9048982,
+    "wikidata": "Q63357651",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bahadurpur",
+    "type": "station",
+    "lat": 27.9446182,
+    "lon": 79.7971913,
+    "wikidata": "Q25549158",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Banthra",
+    "type": "station",
+    "lat": 27.9289167,
+    "lon": 79.8277822,
+    "wikidata": "Q25549158",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tilhar",
+    "type": "station",
+    "lat": 27.9728281,
+    "lon": 79.7420096,
+    "wikidata": "Q63354797",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Areli",
+    "type": "station",
+    "lat": 28.0190183,
+    "lon": 79.885622,
+    "wikidata": "Q104527386",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ahmadiyya Mosque",
+    "type": "worship",
+    "lat": 27.9851735,
+    "lon": 79.8655768,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hindu Temple",
+    "type": "worship",
+    "lat": 27.8980301,
+    "lon": 79.918769,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mahakaleshwar temple",
+    "type": "worship",
+    "lat": 28.0643233,
+    "lon": 80.1041423,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pannu Farm Gurudwara",
+    "type": "worship",
+    "lat": 28.1223043,
+    "lon": 80.135191,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shiv Temple",
+    "type": "worship",
+    "lat": 28.0654917,
+    "lon": 80.0962854,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

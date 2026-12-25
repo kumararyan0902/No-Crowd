@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Jodhpur Airport",
+    "type": "airport",
+    "lat": 26.262838,
+    "lng": 73.0524368,
+    "popularity": 3
+  },
+  {
+    "name": "Jodhpur Airbase",
+    "type": "airport",
+    "lat": 26.2514367,
+    "lng": 73.050324,
+    "popularity": 2
+  },
+  {
+    "name": "Chand bawri",
+    "type": "attraction",
+    "lat": 26.2978176,
+    "lng": 73.0152739,
+    "popularity": 3
+  },
+  {
+    "name": "Mehrangarh",
+    "type": "attraction",
+    "lat": 26.2980001,
+    "lng": 73.0183674,
+    "popularity": 3
+  },
+  {
+    "name": "Osiyan",
+    "type": "attraction",
+    "lat": 26.725492,
+    "lng": 72.9087974,
+    "popularity": 2
+  },
+  {
+    "name": "Kaylana Lake",
+    "type": "attraction",
+    "lat": 26.2854778,
+    "lng": 72.9661863,
+    "popularity": 2
+  },
+  {
+    "name": "Mandore Fort",
+    "type": "attraction",
+    "lat": 26.3538889,
+    "lng": 73.0319444,
+    "popularity": 2
+  },
+  {
+    "name": "Bhadwasiya bus stand",
+    "type": "bus_station",
+    "lat": 26.3130219,
+    "lng": 73.0433632,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stop Osian",
+    "type": "bus_station",
+    "lat": 26.7301998,
+    "lng": 72.9061736,
+    "popularity": 2
+  },
+  {
+    "name": "Jodhpur Bus Stand",
+    "type": "bus_station",
+    "lat": 26.29299,
+    "lng": 73.0400025,
+    "popularity": 2
+  },
+  {
+    "name": "Mathania Bus Station",
+    "type": "bus_station",
+    "lat": 26.5296422,
+    "lng": 72.9805648,
+    "popularity": 2
+  },
+  {
+    "name": "main bus station Bucheti",
+    "type": "bus_station",
+    "lat": 26.5270955,
+    "lng": 73.3042532,
+    "popularity": 2
+  },
+  {
+    "name": "Blue City Mall",
+    "type": "market",
+    "lat": 26.2837492,
+    "lng": 73.0379767,
+    "popularity": 1
+  },
+  {
+    "name": "Kapda Bazaar",
+    "type": "market",
+    "lat": 26.293698,
+    "lng": 73.0174761,
+    "popularity": 1
+  },
+  {
+    "name": "Mohanlal Verhomal (MV) Spices",
+    "type": "market",
+    "lat": 26.2952242,
+    "lng": 73.02329,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar market",
+    "type": "market",
+    "lat": 26.2948104,
+    "lng": 73.0238553,
+    "popularity": 1
+  },
+  {
+    "name": "inox building",
+    "type": "market",
+    "lat": 26.2894096,
+    "lng": 73.0287736,
+    "popularity": 1
+  },
+  {
+    "name": "Arna Jharna Museum",
+    "type": "museum",
+    "lat": 26.2964941,
+    "lng": 72.8951428,
+    "popularity": 2
+  },
+  {
+    "name": "Devtaon Ki Sal and Hall of Heroes",
+    "type": "museum",
+    "lat": 26.3522227,
+    "lng": 73.0329223,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Government Museum",
+    "type": "museum",
+    "lat": 26.2918318,
+    "lng": 73.032263,
+    "popularity": 1
+  },
+  {
+    "name": "State Museum Mandor",
+    "type": "museum",
+    "lat": 26.3527405,
+    "lng": 73.0326026,
+    "popularity": 1
+  },
+  {
+    "name": "Umaid Bhawan Palace",
+    "type": "museum",
+    "lat": 26.2807207,
+    "lng": 73.0477046,
+    "popularity": 1
+  },
+  {
+    "name": "Jodhpur",
+    "type": "station",
+    "lat": 26.2838568,
+    "lng": 73.0226947,
+    "popularity": 3
+  },
+  {
+    "name": "Basni",
+    "type": "station",
+    "lat": 26.2230285,
+    "lng": 73.0108387,
+    "popularity": 2
+  },
+  {
+    "name": "Banar",
+    "type": "station",
+    "lat": 26.3395264,
+    "lng": 73.1470625,
+    "popularity": 2
+  },
+  {
+    "name": "Bilara",
+    "type": "station",
+    "lat": 26.1861475,
+    "lng": 73.7000078,
+    "popularity": 2
+  },
+  {
+    "name": "Bhagat Ki Kothi",
+    "type": "station",
+    "lat": 26.2507959,
+    "lng": 73.0145331,
+    "popularity": 2
+  },
+  {
+    "name": "Sahay Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 26.7260972,
+    "lng": 72.9122892,
+    "popularity": 2
+  },
+  {
+    "name": "Mahavari",
+    "type": "place_of_worship",
+    "lat": 26.7240344,
+    "lng": 72.9094506,
+    "popularity": 2
+  },
+  {
+    "name": "Hari-Har Temple-1",
+    "type": "place_of_worship",
+    "lat": 26.7230556,
+    "lng": 72.9144444,
+    "popularity": 2
+  },
+  {
+    "name": "Surya Temple",
+    "type": "place_of_worship",
+    "lat": 26.7238889,
+    "lng": 72.9119444,
+    "popularity": 2
+  },
+  {
+    "name": "Bhesad Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 26.3237644,
+    "lng": 73.6714508,
+    "popularity": 1
+  }
+]

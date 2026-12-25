@@ -1,0 +1,688 @@
+[
+  {
+    "lat": 28.5554221,
+    "lng": 77.0848066,
+    "type": "airport",
+    "name": "Indira Gandhi International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 28.5244616,
+    "lng": 77.0844847,
+    "type": "attraction",
+    "name": "Fun and Food Village",
+    "name_en": null
+  },
+  {
+    "lat": 28.6085273,
+    "lng": 77.0661699,
+    "type": "bus_station",
+    "name": "Bindapur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.598686,
+    "lng": 77.0650907,
+    "type": "bus_station",
+    "name": "DTC Bus Depot Sector 2",
+    "name_en": null
+  },
+  {
+    "lat": 28.628775,
+    "lng": 76.9984037,
+    "type": "bus_station",
+    "name": "Dichaun Kalan DTC Depot",
+    "name_en": null
+  },
+  {
+    "lat": 28.5904144,
+    "lng": 77.0869115,
+    "type": "bus_station",
+    "name": "Manglapuri Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 28.607815,
+    "lng": 76.8924941,
+    "type": "bus_station",
+    "name": "Mundhela Kalan Bus terminal",
+    "name_en": null
+  },
+  {
+    "lat": 28.5954816,
+    "lng": 77.0649285,
+    "type": "market",
+    "name": "DDA Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5526381,
+    "lng": 77.0583823,
+    "type": "market",
+    "name": "Pacific D21 Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.5981777,
+    "lng": 77.0333367,
+    "type": "market",
+    "name": "Reliance Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.5963005,
+    "lng": 77.036563,
+    "type": "market",
+    "name": "Soul Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6010845,
+    "lng": 77.0296006,
+    "type": "market",
+    "name": "Vegas Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.596977,
+    "lng": 77.0806365,
+    "type": "museum",
+    "name": "Sulabh International Museum of Toilets",
+    "name_en": null
+  },
+  {
+    "lat": 28.6022218,
+    "lng": 77.0259765,
+    "type": "station",
+    "name": "Dwarka Sector 14",
+    "name_en": null
+  },
+  {
+    "lat": 28.6149362,
+    "lng": 77.0227628,
+    "type": "station",
+    "name": "Dwarka - Kakrola (Blue Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.5810577,
+    "lng": 77.0574996,
+    "type": "station",
+    "name": "Dwarka Sector 10",
+    "name_en": null
+  },
+  {
+    "lat": 28.586443,
+    "lng": 77.0494433,
+    "type": "station",
+    "name": "Dwarka Sector 11",
+    "name_en": null
+  },
+  {
+    "lat": 28.5519218,
+    "lng": 77.0585605,
+    "type": "station",
+    "name": "Dwarka Sector 21",
+    "name_en": null
+  },
+  {
+    "lat": 28.6117378,
+    "lng": 77.0504313,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5983536,
+    "lng": 77.0781744,
+    "type": "place_of_worship",
+    "name": "Kali Bari",
+    "name_en": null
+  },
+  {
+    "lat": 28.5907685,
+    "lng": 77.0608343,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5333745,
+    "lng": 77.1370628,
+    "type": "place_of_worship",
+    "name": "Sultan Garhi Tomb",
+    "name_en": null
+  },
+  {
+    "lat": 28.5780859,
+    "lng": 77.0484167,
+    "type": "place_of_worship",
+    "name": "The Church of our Lady of Lourdes",
+    "name_en": null
+  },
+  {
+    "lat": 28.574272,
+    "lng": 77.0653316,
+    "type": "station",
+    "name": "Dwarka Sector 9",
+    "name_en": null
+  },
+  {
+    "lat": 28.5922362,
+    "lng": 77.0407315,
+    "type": "station",
+    "name": "Dwarka Sector 12",
+    "name_en": null
+  },
+  {
+    "lat": 28.597009,
+    "lng": 77.0335407,
+    "type": "station",
+    "name": "Dwarka Sector 13",
+    "name_en": null
+  },
+  {
+    "lat": 28.5889102,
+    "lng": 77.0830764,
+    "type": "station",
+    "name": "Palam",
+    "name_en": null
+  },
+  {
+    "lat": 28.5656109,
+    "lng": 77.0670366,
+    "type": "station",
+    "name": "Dwarka Sector 8",
+    "name_en": null
+  },
+  {
+    "lat": 28.5487786,
+    "lng": 77.1207949,
+    "type": "station",
+    "name": "Delhi Aerocity",
+    "name_en": null
+  },
+  {
+    "lat": 28.60185,
+    "lng": 77.0823751,
+    "type": "station",
+    "name": "Dashrath Puri",
+    "name_en": null
+  },
+  {
+    "lat": 28.6124504,
+    "lng": 76.9865067,
+    "type": "station",
+    "name": "Najafgarh",
+    "name_en": null
+  },
+  {
+    "lat": 28.6173003,
+    "lng": 77.0104375,
+    "type": "station",
+    "name": "Nangli",
+    "name_en": null
+  },
+  {
+    "lat": 28.585353,
+    "lng": 77.0924713,
+    "type": "station",
+    "name": "Palam",
+    "name_en": null
+  },
+  {
+    "lat": 28.5369587,
+    "lng": 77.0512889,
+    "type": "station",
+    "name": "Bijwasan",
+    "name_en": null
+  },
+  {
+    "lat": 28.5508323,
+    "lng": 77.0453073,
+    "type": "station",
+    "name": "Yashobhoomi Dwarka Sector 25",
+    "name_en": null
+  },
+  {
+    "lat": 28.6119086,
+    "lng": 76.9785264,
+    "type": "station",
+    "name": "Dhansa Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.5603258,
+    "lng": 77.0715537,
+    "type": "station",
+    "name": "Shahbad Muhammadpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.6028727,
+    "lng": 77.1076284,
+    "type": "station",
+    "name": "Nasirpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.5379362,
+    "lng": 77.1346219,
+    "type": "station",
+    "name": "Mahipalpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.599859,
+    "lng": 77.0104764,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6164099,
+    "lng": 77.0096218,
+    "type": "place_of_worship",
+    "name": "Arya samaj mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5827562,
+    "lng": 77.0889147,
+    "type": "place_of_worship",
+    "name": "Gurdwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6148233,
+    "lng": 76.9818325,
+    "type": "place_of_worship",
+    "name": "Church of Sts Peter and Paul",
+    "name_en": null
+  },
+  {
+    "lat": 28.5902475,
+    "lng": 77.0715454,
+    "type": "place_of_worship",
+    "name": "Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6203743,
+    "lng": 77.0184423,
+    "type": "place_of_worship",
+    "name": "जय जय पार्श्वनाथ दिगंबर जैन मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 28.6099747,
+    "lng": 76.9796458,
+    "type": "place_of_worship",
+    "name": "Bharat Kshter",
+    "name_en": null
+  },
+  {
+    "lat": 28.6252103,
+    "lng": 76.9842962,
+    "type": "place_of_worship",
+    "name": "Congregation of Sacred Heart",
+    "name_en": null
+  },
+  {
+    "lat": 28.6272241,
+    "lng": 76.8970511,
+    "type": "place_of_worship",
+    "name": "Dada Khera",
+    "name_en": null
+  },
+  {
+    "lat": 28.6212497,
+    "lng": 76.9883187,
+    "type": "place_of_worship",
+    "name": "Ishwar Dham",
+    "name_en": null
+  },
+  {
+    "lat": 28.6006841,
+    "lng": 77.0365926,
+    "type": "place_of_worship",
+    "name": "Iskcon Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6148393,
+    "lng": 76.9835885,
+    "type": "place_of_worship",
+    "name": "Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6151691,
+    "lng": 76.9827118,
+    "type": "place_of_worship",
+    "name": "Methodist Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.5898542,
+    "lng": 77.0854897,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 28.590091,
+    "lng": 77.0681921,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5901614,
+    "lng": 77.0727113,
+    "type": "place_of_worship",
+    "name": "Sri Satyanarayan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6070869,
+    "lng": 77.0346835,
+    "type": "place_of_worship",
+    "name": "Sulahkul Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5771123,
+    "lng": 77.0425938,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.613301,
+    "lng": 77.0327734,
+    "type": "place_of_worship",
+    "name": "प्राचीन शिव मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 28.6170649,
+    "lng": 77.0295384,
+    "type": "place_of_worship",
+    "name": "राधा कृष्ण मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 28.6202076,
+    "lng": 76.9744109,
+    "type": "market",
+    "name": "Anaj Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 28.6293311,
+    "lng": 76.9979463,
+    "type": "bus_station",
+    "name": "DTC Bus Depot, Dichaon Kalan",
+    "name_en": null
+  },
+  {
+    "lat": 28.5772027,
+    "lng": 76.8627175,
+    "type": "place_of_worship",
+    "name": "Dada Bhude Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5602327,
+    "lng": 76.8655177,
+    "type": "place_of_worship",
+    "name": "Dada bhudha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5501587,
+    "lng": 76.9298267,
+    "type": "place_of_worship",
+    "name": "Devta Wala Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5761642,
+    "lng": 77.0702284,
+    "type": "bus_station",
+    "name": "Dwarka Bus Depot",
+    "name_en": null
+  },
+  {
+    "lat": 28.6098533,
+    "lng": 76.9854129,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5912564,
+    "lng": 77.0927352,
+    "type": "place_of_worship",
+    "name": "Hanumanji Mandir Sadh nagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6158072,
+    "lng": 76.9754514,
+    "type": "place_of_worship",
+    "name": "Idgah",
+    "name_en": null
+  },
+  {
+    "lat": 28.6150181,
+    "lng": 76.9776966,
+    "type": "bus_station",
+    "name": "Najafgarh Main Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.630055,
+    "lng": 76.9832891,
+    "type": "place_of_worship",
+    "name": "Order of Discalced Carmelites",
+    "name_en": null
+  },
+  {
+    "lat": 28.5842328,
+    "lng": 77.0912854,
+    "type": "place_of_worship",
+    "name": "Palam Shiv mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6278784,
+    "lng": 76.9834017,
+    "type": "place_of_worship",
+    "name": "Radha Saomi",
+    "name_en": null
+  },
+  {
+    "lat": 28.5934973,
+    "lng": 76.9910415,
+    "type": "place_of_worship",
+    "name": "Radha Saomi Satsang",
+    "name_en": null
+  },
+  {
+    "lat": 28.5946324,
+    "lng": 77.0778713,
+    "type": "place_of_worship",
+    "name": "Ram Johdi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6139475,
+    "lng": 76.9999538,
+    "type": "place_of_worship",
+    "name": "Sai Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5563996,
+    "lng": 77.0568107,
+    "type": "place_of_worship",
+    "name": "Sai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6053609,
+    "lng": 76.9983541,
+    "type": "place_of_worship",
+    "name": "Satsang Bhawan",
+    "name_en": null
+  },
+  {
+    "lat": 28.5807189,
+    "lng": 77.0639326,
+    "type": "market",
+    "name": "Sector 9 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.624458,
+    "lng": 76.9869402,
+    "type": "place_of_worship",
+    "name": "Sisters of Destitute",
+    "name_en": null
+  },
+  {
+    "lat": 28.6269443,
+    "lng": 76.9838648,
+    "type": "place_of_worship",
+    "name": "Society of Missionaries of Saint Francis Xavier",
+    "name_en": null
+  },
+  {
+    "lat": 28.6161638,
+    "lng": 77.0339482,
+    "type": "place_of_worship",
+    "name": "St. Thomas Malakara Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.6154138,
+    "lng": 76.9755213,
+    "type": "market",
+    "name": "Attar Singh Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6008834,
+    "lng": 77.0466899,
+    "type": "market",
+    "name": "Commercial Area, Sec 4",
+    "name_en": null
+  },
+  {
+    "lat": 28.5862318,
+    "lng": 77.057073,
+    "type": "place_of_worship",
+    "name": "Golok Dham",
+    "name_en": null
+  },
+  {
+    "lat": 28.5624309,
+    "lng": 77.0533592,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5959261,
+    "lng": 76.9650266,
+    "type": "place_of_worship",
+    "name": "Krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6157804,
+    "lng": 76.9831616,
+    "type": "market",
+    "name": "Market Place",
+    "name_en": null
+  },
+  {
+    "lat": 28.5930228,
+    "lng": 77.0464096,
+    "type": "market",
+    "name": "Pocket 5 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.590879,
+    "lng": 77.0432904,
+    "type": "market",
+    "name": "Pocket 7 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5877996,
+    "lng": 77.0666315,
+    "type": "bus_station",
+    "name": "Princess Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.5976651,
+    "lng": 77.0490392,
+    "type": "market",
+    "name": "Sec 4, Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5872513,
+    "lng": 77.0432485,
+    "type": "market",
+    "name": "Sector - 11 market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5901175,
+    "lng": 77.0570468,
+    "type": "market",
+    "name": "Sector 10 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5951877,
+    "lng": 77.0482354,
+    "type": "market",
+    "name": "Sector 12 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.605538,
+    "lng": 77.0526847,
+    "type": "market",
+    "name": "Sector 3 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5956033,
+    "lng": 77.0521115,
+    "type": "market",
+    "name": "Sector 5 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5645197,
+    "lng": 77.0544042,
+    "type": "market",
+    "name": "Vardhaman Shopping Complex (D.D.A. Market)",
+    "name_en": null
+  },
+  {
+    "lat": 28.5988299,
+    "lng": 77.0702132,
+    "type": "market",
+    "name": "Vardhman Market",
+    "name_en": null
+  }
+]

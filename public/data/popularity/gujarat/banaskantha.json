@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Deesa Airport",
+    "type": "airport",
+    "lat": 24.2683495,
+    "lng": 72.2043684,
+    "popularity": 2
+  },
+  {
+    "name": "Ambaji Bus Station",
+    "type": "bus_station",
+    "lat": 24.3327359,
+    "lng": 72.8487015,
+    "popularity": 2
+  },
+  {
+    "name": "GSRTC Bus Depot",
+    "type": "bus_station",
+    "lat": 24.1726007,
+    "lng": 72.4190033,
+    "popularity": 2
+  },
+  {
+    "name": "Palanpur Bus Station",
+    "type": "bus_station",
+    "lat": 24.1728834,
+    "lng": 72.4313236,
+    "popularity": 2
+  },
+  {
+    "name": "New Ganj",
+    "type": "market",
+    "lat": 24.1538152,
+    "lng": 72.4349417,
+    "popularity": 1
+  },
+  {
+    "name": "Palanpur Junction",
+    "type": "station",
+    "lat": 24.1745399,
+    "lng": 72.4307208,
+    "popularity": 2
+  },
+  {
+    "name": "Chhapi",
+    "type": "station",
+    "lat": 24.033491,
+    "lng": 72.3999742,
+    "popularity": 2
+  },
+  {
+    "name": "Dhanera",
+    "type": "station",
+    "lat": 24.5036694,
+    "lng": 72.0325116,
+    "popularity": 2
+  },
+  {
+    "name": "Disa",
+    "type": "station",
+    "lat": 24.2373511,
+    "lng": 72.1794023,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Amirgadh",
+    "type": "station",
+    "lat": 24.4043946,
+    "lng": 72.6413665,
+    "popularity": 2
+  },
+  {
+    "name": "Kumbharia Jain Temples",
+    "type": "place_of_worship",
+    "lat": 24.3240411,
+    "lng": 72.8627546,
+    "popularity": 2
+  },
+  {
+    "name": "51 Shakteepeeth Arasuri Ambaji Gabbar Tirth",
+    "type": "place_of_worship",
+    "lat": 24.338085,
+    "lng": 72.8263539,
+    "popularity": 2
+  },
+  {
+    "name": "Kumbheshwar Mahadev Temple",
+    "type": "place_of_worship",
+    "lat": 24.3244309,
+    "lng": 72.8609374,
+    "popularity": 2
+  },
+  {
+    "name": "Manibhadra Vir Tirth",
+    "type": "place_of_worship",
+    "lat": 24.0591929,
+    "lng": 72.4568815,
+    "popularity": 2
+  },
+  {
+    "name": "Tridev Temple",
+    "type": "place_of_worship",
+    "lat": 23.911457,
+    "lng": 71.9133726,
+    "popularity": 2
+  }
+]

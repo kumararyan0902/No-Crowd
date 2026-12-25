@@ -1,0 +1,119 @@
+[
+  {
+    "name": "Saifai Airstrip",
+    "type": "airport",
+    "lat": 26.9228837,
+    "lon": 79.0610206,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Etawah Safari Park",
+    "type": "attraction",
+    "lat": 26.7703728,
+    "lon": 78.98966,
+    "wikidata": "Q93969065",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sarsai Nawar Wetland",
+    "lat": 26.966667,
+    "lon": 79.246666,
+    "wikidata": "Q56277554",
+    "sitelinks": 4,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Etawah bus adda",
+    "type": "bus_station",
+    "lat": 26.7799315,
+    "lon": 79.0287313,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Etawah Junction",
+    "type": "station",
+    "lat": 26.7869304,
+    "lon": 79.0209359,
+    "wikidata": "Q15217008",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Saifai",
+    "type": "station",
+    "lat": 26.9639485,
+    "lon": 78.9516065,
+    "wikidata": "Q39050629",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhartana",
+    "type": "station",
+    "lat": 26.7507313,
+    "lon": 79.2171107,
+    "wikidata": "Q25549315",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jaswantnagar",
+    "type": "station",
+    "lat": 26.872978,
+    "lon": 78.893731,
+    "wikidata": "Q30593467",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jaitpura",
+    "type": "station",
+    "lat": 26.7493271,
+    "lon": 78.8883956,
+    "wikidata": "Q104630898",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kalibaah Mandir",
+    "lat": 26.7533333,
+    "lon": 79.0038889,
+    "wikidata": "Q137382473",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Pilua Mahaveer Mandir",
+    "lat": 26.7966734,
+    "lon": 78.9216248,
+    "wikidata": "Q137506846",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kaali Vahan Temple",
+    "type": "worship",
+    "lat": 26.7540653,
+    "lon": 79.0013233,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Tixi temple",
+    "type": "worship",
+    "lat": 26.7642312,
+    "lon": 79.0109802,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

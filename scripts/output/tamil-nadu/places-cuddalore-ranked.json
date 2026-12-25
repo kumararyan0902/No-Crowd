@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Neyveli Airport",
+    "type": "airport",
+    "lat": 11.6131558,
+    "lon": 79.5273978,
+    "wikidata": "Q26794330",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Veeranam Lake",
+    "lat": 11.3361111,
+    "lon": 79.5444444,
+    "wikidata": "Q7348359",
+    "sitelinks": 7,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Gandhi park",
+    "type": "attraction",
+    "lat": 11.7147879,
+    "lon": 79.7682248,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pichavaram Boathouse",
+    "type": "attraction",
+    "lat": 11.4314962,
+    "lon": 79.7808703,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Singarathoppu bridge",
+    "type": "attraction",
+    "lat": 11.718009,
+    "lon": 79.7758528,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Watch Tower",
+    "type": "attraction",
+    "lat": 11.4319138,
+    "lon": 79.7820988,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Alapakkam Beach",
+    "type": "beach",
+    "lat": 11.5982565,
+    "lon": 79.7582418,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Alapakkam Private Beach",
+    "type": "beach",
+    "lat": 11.6098779,
+    "lon": 79.7590188,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Annapan Pettai Beach",
+    "type": "beach",
+    "lat": 11.5735297,
+    "lon": 79.7575874,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ayyampettai Beach",
+    "type": "beach",
+    "lat": 11.5881871,
+    "lon": 79.75752,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Silver Beach - Cuddalore",
+    "type": "beach",
+    "lat": 11.7353559,
+    "lon": 79.7862113,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stand, Neyveli-2",
+    "type": "bus_station",
+    "lat": 11.5406431,
+    "lon": 79.4640516,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chidambaram Bus Stand",
+    "type": "bus_station",
+    "lat": 11.3968705,
+    "lon": 79.7006526,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Cuddalore",
+    "type": "bus_station",
+    "lat": 11.7462161,
+    "lon": 79.7555239,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "NLC Central Bus Stand",
+    "type": "bus_station",
+    "lat": 11.6053297,
+    "lon": 79.507189,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vadalur Bus Stand",
+    "type": "bus_station",
+    "lat": 11.555689,
+    "lon": 79.5554041,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Banbury market",
+    "type": "market",
+    "lat": 11.7463324,
+    "lon": 79.7536529,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Thiruppapuliyur Market",
+    "type": "market",
+    "lat": 11.7457415,
+    "lon": 79.7533767,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Thursday Marketplace",
+    "type": "market",
+    "lat": 11.6260636,
+    "lon": 79.5103318,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Tuesday Marketplace",
+    "type": "market",
+    "lat": 11.6131517,
+    "lon": 79.4805839,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "V Square Mall",
+    "type": "market",
+    "lat": 11.7539288,
+    "lon": 79.7618296,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Cuddalore Museum",
+    "type": "museum",
+    "lat": 11.757363,
+    "lon": 79.7612601,
+    "wikidata": "Q5192483",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Cuddalore Port Junction",
+    "type": "station",
+    "lat": 11.7159501,
+    "lon": 79.7670526,
+    "wikidata": "Q17065711",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Parangipettai",
+    "type": "station",
+    "lat": 11.4770472,
+    "lon": 79.7368465,
+    "wikidata": "Q63358164",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tiruppadirippuliyur",
+    "type": "station",
+    "lat": 11.748206,
+    "lon": 79.7540567,
+    "wikidata": "Q24938021",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vriddhachalam Junction",
+    "type": "station",
+    "lat": 11.5333359,
+    "lon": 79.3165229,
+    "wikidata": "Q15616178",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chidambaram",
+    "type": "station",
+    "lat": 11.3920706,
+    "lon": 79.703025,
+    "wikidata": "Q18111143",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sri Sabhanayagar Temple",
+    "type": "worship",
+    "lat": 11.4007433,
+    "lon": 79.6936148,
+    "wikidata": "Q1966341",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sri Padaleeswarar Temple",
+    "type": "worship",
+    "lat": 11.7484175,
+    "lon": 79.7483572,
+    "wikidata": "Q7144202",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Thiruvadigai Temple, Panruti",
+    "lat": 11.46,
+    "lon": 79.33,
+    "wikidata": "Q10972778",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bhuvaraha Swamy",
+    "type": "worship",
+    "lat": 11.4018596,
+    "lon": 79.4059622,
+    "wikidata": "Q18357903",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sri Devanadha Swamy Koil",
+    "type": "worship",
+    "lat": 11.7450855,
+    "lon": 79.7091476,
+    "wikidata": "Q7785520",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  }
+]

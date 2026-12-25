@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Sri Surya Pahar",
+    "type": "attraction",
+    "lat": 26.1126567,
+    "lng": 90.6892583,
+    "popularity": 2
+  },
+  {
+    "name": "Poitari Bazar",
+    "type": "market",
+    "lat": 26.1035002,
+    "lng": 90.3736937,
+    "popularity": 1
+  },
+  {
+    "name": "Sowari Poitari Bazar",
+    "type": "market",
+    "lat": 26.1033758,
+    "lng": 90.3738902,
+    "popularity": 1
+  },
+  {
+    "name": "Dudhnai",
+    "type": "station",
+    "lat": 26.0014891,
+    "lng": 90.7618909,
+    "popularity": 2
+  },
+  {
+    "name": "Nolbari",
+    "type": "station",
+    "lat": 25.9533226,
+    "lng": 90.7132852,
+    "popularity": 2
+  },
+  {
+    "name": "Dhupdhara",
+    "type": "station",
+    "lat": 25.9810637,
+    "lng": 91.0479766,
+    "popularity": 2
+  },
+  {
+    "name": "Goalpara Town",
+    "type": "station",
+    "lat": 26.1270795,
+    "lng": 90.6211111,
+    "popularity": 2
+  },
+  {
+    "name": "Amronga",
+    "type": "station",
+    "lat": 25.9819801,
+    "lng": 90.8540009,
+    "popularity": 2
+  },
+  {
+    "name": "Joybhum Kamakhya Mandir",
+    "type": "place_of_worship",
+    "lat": 26.1110434,
+    "lng": 90.3529641,
+    "popularity": 1
+  },
+  {
+    "name": "SSG Shiva Temple",
+    "type": "place_of_worship",
+    "lat": 26.0849015,
+    "lng": 90.7352262,
+    "popularity": 1
+  },
+  {
+    "name": "Sowari Poitari Masjid",
+    "type": "place_of_worship",
+    "lat": 26.1079901,
+    "lng": 90.3635451,
+    "popularity": 1
+  }
+]

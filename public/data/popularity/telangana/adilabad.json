@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Adilabad Airfield",
+    "type": "airport",
+    "lat": 19.6633603,
+    "lng": 78.5493912,
+    "popularity": 2
+  },
+  {
+    "name": "Fort & Idgah Utnur",
+    "type": "attraction",
+    "lat": 19.3781428,
+    "lng": 78.7688842,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC Bus Station , Adilabad",
+    "type": "bus_station",
+    "lat": 19.6694219,
+    "lng": 78.5274431,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC Bus Station , Utnur",
+    "type": "bus_station",
+    "lat": 19.3716954,
+    "lng": 78.7797583,
+    "popularity": 2
+  },
+  {
+    "name": "Abdullah Chowk",
+    "type": "market",
+    "lat": 19.6701447,
+    "lng": 78.543956,
+    "popularity": 1
+  },
+  {
+    "name": "Rythu Bazar",
+    "type": "market",
+    "lat": 19.6699182,
+    "lng": 78.5347705,
+    "popularity": 1
+  },
+  {
+    "name": "Siraj khan",
+    "type": "market",
+    "lat": 19.50197,
+    "lng": 78.853134,
+    "popularity": 1
+  },
+  {
+    "name": "fish market",
+    "type": "market",
+    "lat": 19.6751754,
+    "lng": 78.5326159,
+    "popularity": 1
+  },
+  {
+    "name": "Adilabad",
+    "type": "station",
+    "lat": 19.6807668,
+    "lng": 78.5360794,
+    "popularity": 2
+  },
+  {
+    "name": "Kosai",
+    "type": "station",
+    "lat": 19.6385058,
+    "lng": 78.3349671,
+    "popularity": 2
+  },
+  {
+    "name": "Talmadugu",
+    "type": "station",
+    "lat": 19.6414743,
+    "lng": 78.3961542,
+    "popularity": 2
+  },
+  {
+    "name": "Umram",
+    "type": "station",
+    "lat": 19.6619334,
+    "lng": 78.437735,
+    "popularity": 2
+  },
+  {
+    "name": "Lakshmi Narayan Temple Jainad",
+    "type": "place_of_worship",
+    "lat": 19.7352778,
+    "lng": 78.6438889,
+    "popularity": 2
+  },
+  {
+    "name": "Mahadev Temple Gudihathinur",
+    "type": "place_of_worship",
+    "lat": 19.5305556,
+    "lng": 78.515,
+    "popularity": 2
+  },
+  {
+    "name": "Mahadev Temple Sadarpur",
+    "type": "place_of_worship",
+    "lat": 19.6733333,
+    "lng": 78.7930556,
+    "popularity": 2
+  },
+  {
+    "name": "Masjid-e-Bilal",
+    "type": "place_of_worship",
+    "lat": 19.6786718,
+    "lng": 78.5372129,
+    "popularity": 1
+  },
+  {
+    "name": "Rani satiji Temple",
+    "type": "place_of_worship",
+    "lat": 19.6743016,
+    "lng": 78.536772,
+    "popularity": 1
+  }
+]

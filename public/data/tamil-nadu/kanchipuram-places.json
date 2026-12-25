@@ -1,0 +1,4440 @@
+[
+  {
+    "lat": 12.9607993,
+    "lng": 79.9452959,
+    "type": "attraction",
+    "name": "Rajiv Gandhi Memorial",
+    "name_en": null
+  },
+  {
+    "lat": 13.0088622,
+    "lng": 80.0807679,
+    "type": "attraction",
+    "name": "Chembarambakkam Lake Balcony Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 12.997913,
+    "lng": 80.0789873,
+    "type": "attraction",
+    "name": "Chembarambakkam Lake Step Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 13.0104706,
+    "lng": 80.0068825,
+    "type": "attraction",
+    "name": "Chokkidhani",
+    "name_en": null
+  },
+  {
+    "lat": 13.0377933,
+    "lng": 80.1349425,
+    "type": "bus_station",
+    "name": "Ayyapanthangal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8356447,
+    "lng": 79.7052414,
+    "type": "bus_station",
+    "name": "Kanchipuram Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.9872165,
+    "lng": 80.0932375,
+    "type": "bus_station",
+    "name": "Kundrathur Temple MTC Terminus",
+    "name_en": null
+  },
+  {
+    "lat": 13.0231848,
+    "lng": 80.1185112,
+    "type": "bus_station",
+    "name": "Pattur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.9664972,
+    "lng": 79.9450508,
+    "type": "bus_station",
+    "name": "Sriperumbudur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.9474528,
+    "lng": 79.858671,
+    "type": "market",
+    "name": "Matha Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 12.8398352,
+    "lng": 79.6960597,
+    "type": "museum",
+    "name": "Kanchi Kudil",
+    "name_en": null
+  },
+  {
+    "lat": 12.8483461,
+    "lng": 79.7051157,
+    "type": "station",
+    "name": "Kanchipuram",
+    "name_en": null
+  },
+  {
+    "lat": 13.0382836,
+    "lng": 80.1347206,
+    "type": "station",
+    "name": "Iyappanthangal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8408612,
+    "lng": 79.7121979,
+    "type": "station",
+    "name": "Kanchipuram East",
+    "name_en": null
+  },
+  {
+    "lat": 13.0369123,
+    "lng": 80.1415293,
+    "type": "station",
+    "name": "Thelliyaragaram",
+    "name_en": null
+  },
+  {
+    "lat": 12.7767003,
+    "lng": 79.8778257,
+    "type": "station",
+    "name": "Pazhaya Seevaram",
+    "name_en": null
+  },
+  {
+    "lat": 12.8421655,
+    "lng": 79.6895512,
+    "type": "place_of_worship",
+    "name": "Kailasanathar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8405896,
+    "lng": 79.703254,
+    "type": "place_of_worship",
+    "name": "Kamakshi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8196927,
+    "lng": 79.7255709,
+    "type": "place_of_worship",
+    "name": "Kanchi Varadharaja Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8472879,
+    "lng": 79.6997904,
+    "type": "place_of_worship",
+    "name": "Ekambaranathar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8416242,
+    "lng": 79.701668,
+    "type": "place_of_worship",
+    "name": "Kumarakottam Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8390957,
+    "lng": 79.7051469,
+    "type": "place_of_worship",
+    "name": "Ulagalantha Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8356129,
+    "lng": 79.7083122,
+    "type": "place_of_worship",
+    "name": "Mathangeeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8427105,
+    "lng": 79.6968613,
+    "type": "place_of_worship",
+    "name": "Pandava Dooda Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8422222,
+    "lng": 79.6986111,
+    "type": "place_of_worship",
+    "name": "Jvaraharesvara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.6147222,
+    "lng": 79.755,
+    "type": "place_of_worship",
+    "name": "Sundaravarada Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.6152552,
+    "lng": 79.7582666,
+    "type": "place_of_worship",
+    "name": "Vaikunda Perumal Temple, Uthiramerur",
+    "name_en": null
+  },
+  {
+    "lat": 12.8372341,
+    "lng": 79.7047331,
+    "type": "place_of_worship",
+    "name": "Chitragupta Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8283017,
+    "lng": 79.707731,
+    "type": "place_of_worship",
+    "name": "Mutheeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.7184916,
+    "lng": 79.7548616,
+    "type": "place_of_worship",
+    "name": "Thirumagaraleeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84083,
+    "lng": 79.69111,
+    "type": "place_of_worship",
+    "name": "Anegathangavatheeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9683333,
+    "lng": 79.9486111,
+    "type": "place_of_worship",
+    "name": "Adikesava Perumal temple, Sriperumpudur",
+    "name_en": null
+  },
+  {
+    "lat": 12.840699,
+    "lng": 79.704061,
+    "type": "place_of_worship",
+    "name": "Chokkeeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8302778,
+    "lng": 79.6808333,
+    "type": "place_of_worship",
+    "name": "Trilokyanatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8836111,
+    "lng": 79.9333333,
+    "type": "place_of_worship",
+    "name": "Vallakottai Subramaniyaswami temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9850064,
+    "lng": 80.0929198,
+    "type": "place_of_worship",
+    "name": "Kundrathur Murugan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8371226,
+    "lng": 79.7099119,
+    "type": "place_of_worship",
+    "name": "Vaikuntha Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8724198,
+    "lng": 79.6187526,
+    "type": "place_of_worship",
+    "name": "Vijayaraghava Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8454426,
+    "lng": 79.7062173,
+    "type": "place_of_worship",
+    "name": "Piravathaneeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 13.0215598,
+    "lng": 79.7932753,
+    "type": "place_of_worship",
+    "name": "Sivankoil (Raja Raja Choleshwar Mahadevar Temple)",
+    "name_en": null
+  },
+  {
+    "lat": 12.838935,
+    "lng": 79.705115,
+    "type": "place_of_worship",
+    "name": "Thirukaragam Ulagalandha Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8281289,
+    "lng": 79.6960625,
+    "type": "place_of_worship",
+    "name": "Kayarohaneswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8471335,
+    "lng": 79.6946261,
+    "type": "place_of_worship",
+    "name": "Dhavaleswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84676,
+    "lng": 79.69399,
+    "type": "place_of_worship",
+    "name": "Kasi Viswanathar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8459686,
+    "lng": 79.6939018,
+    "type": "place_of_worship",
+    "name": "Mallikarjunesvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8901946,
+    "lng": 79.5926903,
+    "type": "place_of_worship",
+    "name": "Narasingeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8172958,
+    "lng": 79.7203113,
+    "type": "place_of_worship",
+    "name": "Punyakoteeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8351926,
+    "lng": 79.6882134,
+    "type": "place_of_worship",
+    "name": "Thakkeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84581,
+    "lng": 79.70031,
+    "type": "place_of_worship",
+    "name": "Ekambareswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8448383,
+    "lng": 79.70684,
+    "type": "place_of_worship",
+    "name": "Mahalingeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8367288,
+    "lng": 79.6979427,
+    "type": "place_of_worship",
+    "name": "Mandukanneeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8438837,
+    "lng": 79.7009595,
+    "type": "place_of_worship",
+    "name": "Mangaleswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9083878,
+    "lng": 79.6575818,
+    "type": "place_of_worship",
+    "name": "Vithya Vanitha Pallava Parameswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.835009,
+    "lng": 79.6935668,
+    "type": "place_of_worship",
+    "name": "Tirugnana sambandar temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8024628,
+    "lng": 79.7046441,
+    "type": "place_of_worship",
+    "name": "Anagaputhur Agatheeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.773265,
+    "lng": 79.8351956,
+    "type": "place_of_worship",
+    "name": "Angambakkam Ambalavaneshvarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8310932,
+    "lng": 79.6808047,
+    "type": "place_of_worship",
+    "name": "Chandraprabha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8099185,
+    "lng": 79.7299606,
+    "type": "place_of_worship",
+    "name": "Chinnak Kanchipuram Brahmapureswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8354,
+    "lng": 79.6857,
+    "type": "place_of_worship",
+    "name": "Choliswarar Temple Kanchipuram",
+    "name_en": null
+  },
+  {
+    "lat": 12.9155556,
+    "lng": 80.0433333,
+    "type": "place_of_worship",
+    "name": "Dharmeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8407733,
+    "lng": 79.6809745,
+    "type": "place_of_worship",
+    "name": "Kachi Anegathangavatham",
+    "name_en": null
+  },
+  {
+    "lat": 12.84353,
+    "lng": 79.70428,
+    "type": "place_of_worship",
+    "name": "Kadateshwar Temple Kanchipuram",
+    "name_en": null
+  },
+  {
+    "lat": 12.7660042,
+    "lng": 79.7086081,
+    "type": "place_of_worship",
+    "name": "Kalakattur Agneeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8385894,
+    "lng": 79.6693395,
+    "type": "place_of_worship",
+    "name": "Kanchipuram Vanmeega Nathar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8374992,
+    "lng": 79.6964094,
+    "type": "place_of_worship",
+    "name": "Kanchipuram Viduvakseneswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8465112,
+    "lng": 79.6974901,
+    "type": "place_of_worship",
+    "name": "Kanchipuram ayirateṭu Sivalingam",
+    "name_en": null
+  },
+  {
+    "lat": 12.988096,
+    "lng": 80.093681,
+    "type": "place_of_worship",
+    "name": "Kandhazheeswarar Temple, Kundrathur",
+    "name_en": null
+  },
+  {
+    "lat": 12.65175,
+    "lng": 79.660567,
+    "type": "place_of_worship",
+    "name": "Mahanagar Brahmapuriswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.915608,
+    "lng": 80.043502,
+    "type": "place_of_worship",
+    "name": "Manimangalam Dharmeshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8367889,
+    "lng": 79.7094136,
+    "type": "place_of_worship",
+    "name": "Navab Sadaqathul Khan Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 12.7440487,
+    "lng": 79.9046658,
+    "type": "place_of_worship",
+    "name": "Seetanjary Kaliswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8474228,
+    "lng": 79.7005425,
+    "type": "place_of_worship",
+    "name": "Sri Ekambaranathar Temple South Pond",
+    "name_en": null
+  },
+  {
+    "lat": 12.798596,
+    "lng": 79.7818103,
+    "type": "place_of_worship",
+    "name": "Thimmarajambettai Ramalingeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8290795,
+    "lng": 79.7179115,
+    "type": "place_of_worship",
+    "name": "Thirukaalimedu Sathyanatheswarar temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8466181,
+    "lng": 79.7027422,
+    "type": "place_of_worship",
+    "name": "Thirunila Periyandavar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.791986,
+    "lng": 79.8271751,
+    "type": "place_of_worship",
+    "name": "Ullavur Agatheeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83495,
+    "lng": 79.69301,
+    "type": "place_of_worship",
+    "name": "Utthukeda Mutteesar Temple Kanchipuram",
+    "name_en": null
+  },
+  {
+    "lat": 12.8437867,
+    "lng": 79.7037367,
+    "type": "place_of_worship",
+    "name": "Kanganeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7968265,
+    "lng": 79.8185833,
+    "type": "station",
+    "name": "Walajabad",
+    "name_en": null
+  },
+  {
+    "lat": 12.8397437,
+    "lng": 79.7049912,
+    "type": "place_of_worship",
+    "name": "Eleela Cinka Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9729944,
+    "lng": 80.0599971,
+    "type": "place_of_worship",
+    "name": "Infant Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.84868,
+    "lng": 79.69968,
+    "type": "place_of_worship",
+    "name": "Jai Anjineyer Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8424382,
+    "lng": 79.7000317,
+    "type": "place_of_worship",
+    "name": "Meykantesvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.82446,
+    "lng": 79.7051702,
+    "type": "place_of_worship",
+    "name": "Vilakoli Perumal Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 12.84222,
+    "lng": 79.7,
+    "type": "place_of_worship",
+    "name": "Eashwaran Koil And Madam",
+    "name_en": null
+  },
+  {
+    "lat": 12.7050095,
+    "lng": 79.7475904,
+    "type": "place_of_worship",
+    "name": "Kadambanatha Swami",
+    "name_en": null
+  },
+  {
+    "lat": 12.8345464,
+    "lng": 79.6932085,
+    "type": "place_of_worship",
+    "name": "Kalatteeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8325036,
+    "lng": 79.6923612,
+    "type": "place_of_worship",
+    "name": "Maha Ananda Ruthiresar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84176,
+    "lng": 79.70416,
+    "type": "place_of_worship",
+    "name": "Muktesvara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8238608,
+    "lng": 79.7558256,
+    "type": "station",
+    "name": "Nathapettai",
+    "name_en": null
+  },
+  {
+    "lat": 13.004245,
+    "lng": 80.1471332,
+    "type": "place_of_worship",
+    "name": "Neo Vedanta Mission, Vivekananda Ashrama. Vivekananda Charity Foundation",
+    "name_en": null
+  },
+  {
+    "lat": 12.9414297,
+    "lng": 80.0693505,
+    "type": "place_of_worship",
+    "name": "Our Lady of the Assumption Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8444683,
+    "lng": 79.7045208,
+    "type": "place_of_worship",
+    "name": "Pachaivanna Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8418535,
+    "lng": 79.7055075,
+    "type": "place_of_worship",
+    "name": "Shakthi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84102,
+    "lng": 79.70558,
+    "type": "place_of_worship",
+    "name": "Sri Naagobhasha Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8425,
+    "lng": 79.7,
+    "type": "place_of_worship",
+    "name": "Suyambu Karka Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8408084,
+    "lng": 79.6985671,
+    "type": "place_of_worship",
+    "name": "Thanthonreeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8303796,
+    "lng": 79.6806968,
+    "type": "place_of_worship",
+    "name": "Trailokyanatha Jain temple, Thiruparuthikundram Sri Digambar Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83832,
+    "lng": 79.70467,
+    "type": "place_of_worship",
+    "name": "Abhirameeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8419209,
+    "lng": 79.7022193,
+    "type": "place_of_worship",
+    "name": "Adi Kamakshi",
+    "name_en": null
+  },
+  {
+    "lat": 12.8349135,
+    "lng": 79.6930734,
+    "type": "place_of_worship",
+    "name": "Adikanniyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.9549105,
+    "lng": 79.9900648,
+    "type": "place_of_worship",
+    "name": "Advent Christian Church Vengadu",
+    "name_en": null
+  },
+  {
+    "lat": 12.8413081,
+    "lng": 79.6941244,
+    "type": "place_of_worship",
+    "name": "Akattisvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8219001,
+    "lng": 79.7039597,
+    "type": "place_of_worship",
+    "name": "Aladi Pillaiyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8399622,
+    "lng": 79.7004922,
+    "type": "place_of_worship",
+    "name": "Amareswarar, Tripuranthakeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.846319,
+    "lng": 79.6953739,
+    "type": "place_of_worship",
+    "name": "Anumanteesvarar, Yogalingeshvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8433675,
+    "lng": 79.6995425,
+    "type": "place_of_worship",
+    "name": "Arasukatha Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.83715,
+    "lng": 79.70339,
+    "type": "place_of_worship",
+    "name": "Arisabam Theertheswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84532,
+    "lng": 79.70837,
+    "type": "place_of_worship",
+    "name": "Arulmigu Sundhara Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84194,
+    "lng": 79.7,
+    "type": "place_of_worship",
+    "name": "Arumukha",
+    "name_en": null
+  },
+  {
+    "lat": 12.8221541,
+    "lng": 79.706736,
+    "type": "place_of_worship",
+    "name": "Azhgiya Singa Perumal Kovil/Tiruvelukkai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8376308,
+    "lng": 79.6942183,
+    "type": "place_of_worship",
+    "name": "Bala Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8167808,
+    "lng": 79.7068685,
+    "type": "place_of_worship",
+    "name": "Bhageeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8165269,
+    "lng": 79.7386903,
+    "type": "place_of_worship",
+    "name": "Bhuvanagiri Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8103023,
+    "lng": 79.7304596,
+    "type": "place_of_worship",
+    "name": "Brahmapureeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8473503,
+    "lng": 80.0178941,
+    "type": "place_of_worship",
+    "name": "C.S.I Good Shepherd Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8298131,
+    "lng": 80.0082842,
+    "type": "place_of_worship",
+    "name": "C.S.I St. Stephen's Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8889364,
+    "lng": 79.8952194,
+    "type": "place_of_worship",
+    "name": "C.S.I Wesley Church Echoor",
+    "name_en": null
+  },
+  {
+    "lat": 12.9678656,
+    "lng": 79.9425758,
+    "type": "place_of_worship",
+    "name": "CSI Bishop Newbigin Memorial Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8395698,
+    "lng": 79.7041463,
+    "type": "place_of_worship",
+    "name": "Caturbhuja Anjaneyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8414212,
+    "lng": 79.6975821,
+    "type": "place_of_worship",
+    "name": "Celva Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8205668,
+    "lng": 79.7211722,
+    "type": "place_of_worship",
+    "name": "Celva Vinayakar Siva Vishnu",
+    "name_en": null
+  },
+  {
+    "lat": 12.83011,
+    "lng": 79.70354,
+    "type": "place_of_worship",
+    "name": "Celvar Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8258377,
+    "lng": 79.6952768,
+    "type": "place_of_worship",
+    "name": "Dharmalingeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84083,
+    "lng": 79.69861,
+    "type": "place_of_worship",
+    "name": "Eashwaran Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82861,
+    "lng": 79.69444,
+    "type": "place_of_worship",
+    "name": "Gangai Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.81864,
+    "lng": 79.72114,
+    "type": "place_of_worship",
+    "name": "Haribhajanai Koyil",
+    "name_en": null
+  },
+  {
+    "lat": 12.82443,
+    "lng": 79.70489,
+    "type": "place_of_worship",
+    "name": "Hayagriva Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8281735,
+    "lng": 79.7037388,
+    "type": "place_of_worship",
+    "name": "Ishtha Siddhi Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8328434,
+    "lng": 79.6910908,
+    "type": "place_of_worship",
+    "name": "Kadukali Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.841738,
+    "lng": 79.6957022,
+    "type": "place_of_worship",
+    "name": "Kaliyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8237511,
+    "lng": 79.7081512,
+    "type": "place_of_worship",
+    "name": "Kamala Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84672,
+    "lng": 79.69396,
+    "type": "place_of_worship",
+    "name": "Kameswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.82639,
+    "lng": 79.7,
+    "type": "place_of_worship",
+    "name": "Kanigandisvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8342959,
+    "lng": 79.6848168,
+    "type": "place_of_worship",
+    "name": "Kanni Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81558,
+    "lng": 79.71898,
+    "type": "place_of_worship",
+    "name": "Kanniyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8293202,
+    "lng": 79.6934091,
+    "type": "place_of_worship",
+    "name": "Karukinil Amarinta Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8392626,
+    "lng": 79.7067915,
+    "type": "place_of_worship",
+    "name": "Karukkinil Amarnthaval Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8210878,
+    "lng": 79.7132571,
+    "type": "place_of_worship",
+    "name": "Kasibeswarar & Atrankarai Mariyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.82583,
+    "lng": 79.70861,
+    "type": "place_of_worship",
+    "name": "Kasiviswanathar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8419943,
+    "lng": 79.6999866,
+    "type": "place_of_worship",
+    "name": "Katuvetti Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84077,
+    "lng": 79.70405,
+    "type": "place_of_worship",
+    "name": "Kausikeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8218157,
+    "lng": 79.7155436,
+    "type": "place_of_worship",
+    "name": "Koorath thaazhvan Sannidhi",
+    "name_en": null
+  },
+  {
+    "lat": 12.84264,
+    "lng": 79.70106,
+    "type": "place_of_worship",
+    "name": "Kothanda Ramar Bajanai",
+    "name_en": null
+  },
+  {
+    "lat": 12.808615,
+    "lng": 79.717875,
+    "type": "place_of_worship",
+    "name": "Kulakarai Mariamman Koil",
+    "name_en": null
+  },
+  {
+    "lat": 12.7711069,
+    "lng": 79.8675049,
+    "type": "place_of_worship",
+    "name": "Lakshmi Narasimhar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8384038,
+    "lng": 79.7067383,
+    "type": "place_of_worship",
+    "name": "Macheswarar & Macheca Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8416541,
+    "lng": 79.7027535,
+    "type": "place_of_worship",
+    "name": "Makaleeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8216643,
+    "lng": 79.716138,
+    "type": "place_of_worship",
+    "name": "Manikanteeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83083,
+    "lng": 79.69346,
+    "type": "place_of_worship",
+    "name": "Mutheeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83928,
+    "lng": 79.71213,
+    "type": "place_of_worship",
+    "name": "Muthumari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8267702,
+    "lng": 79.7004956,
+    "type": "place_of_worship",
+    "name": "Nallattar Vali Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.811416,
+    "lng": 79.741079,
+    "type": "place_of_worship",
+    "name": "Nalvazhi Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.85021,
+    "lng": 79.69455,
+    "type": "place_of_worship",
+    "name": "Onagandeeshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8884818,
+    "lng": 79.8953979,
+    "type": "place_of_worship",
+    "name": "Our Lady of Immaculate Conception Church Echoor",
+    "name_en": null
+  },
+  {
+    "lat": 12.8412329,
+    "lng": 79.700118,
+    "type": "place_of_worship",
+    "name": "Palani Antavar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8411281,
+    "lng": 79.7029088,
+    "type": "place_of_worship",
+    "name": "Panca Ganga Theertham",
+    "name_en": null
+  },
+  {
+    "lat": 12.8320969,
+    "lng": 79.7072871,
+    "type": "place_of_worship",
+    "name": "Pandurangasvami",
+    "name_en": null
+  },
+  {
+    "lat": 12.83766,
+    "lng": 79.71221,
+    "type": "place_of_worship",
+    "name": "Paranjothi Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8543,
+    "lng": 79.69834,
+    "type": "place_of_worship",
+    "name": "Parutheeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.847055,
+    "lng": 79.70663,
+    "type": "place_of_worship",
+    "name": "Periyandavar Arulmigu Gurunatha Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84267,
+    "lng": 79.69802,
+    "type": "place_of_worship",
+    "name": "Poyyamuti Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8397906,
+    "lng": 79.6997616,
+    "type": "place_of_worship",
+    "name": "Renuka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8374535,
+    "lng": 79.7042244,
+    "type": "place_of_worship",
+    "name": "Renuka Devi",
+    "name_en": null
+  },
+  {
+    "lat": 12.8479909,
+    "lng": 79.7102576,
+    "type": "place_of_worship",
+    "name": "Rudrakotisvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.830912,
+    "lng": 79.694198,
+    "type": "place_of_worship",
+    "name": "Ruttirakotisvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8153352,
+    "lng": 79.7207866,
+    "type": "place_of_worship",
+    "name": "Sakti Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.83828,
+    "lng": 79.70477,
+    "type": "place_of_worship",
+    "name": "Sangupani Vinayagar, Shankupani Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84639,
+    "lng": 79.69139,
+    "type": "place_of_worship",
+    "name": "Sarguru Sri Sivasami Sithar, Thatha Siddhar Samadhi",
+    "name_en": null
+  },
+  {
+    "lat": 12.80715,
+    "lng": 79.68258,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8457345,
+    "lng": 79.6946157,
+    "type": "place_of_worship",
+    "name": "Sitesvara & Laksmanesvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.846045,
+    "lng": 79.70476,
+    "type": "place_of_worship",
+    "name": "Sri Angala Parameswari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8389184,
+    "lng": 79.7113127,
+    "type": "place_of_worship",
+    "name": "Sri Sithi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84724,
+    "lng": 79.69767,
+    "type": "place_of_worship",
+    "name": "Sri Sundara Vinayagar/Balasubramaniyar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84934,
+    "lng": 79.69833,
+    "type": "place_of_worship",
+    "name": "Sundaramoorthy Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.798342,
+    "lng": 79.7094751,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8466769,
+    "lng": 79.6939405,
+    "type": "place_of_worship",
+    "name": "Theertheeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8350811,
+    "lng": 79.6936492,
+    "type": "place_of_worship",
+    "name": "Thirujnana Sambandhar shrine",
+    "name_en": null
+  },
+  {
+    "lat": 12.8138235,
+    "lng": 79.7162364,
+    "type": "place_of_worship",
+    "name": "Thumbavana Mariamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8173052,
+    "lng": 79.7286075,
+    "type": "place_of_worship",
+    "name": "Tiraupati Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.82198,
+    "lng": 79.71426,
+    "type": "place_of_worship",
+    "name": "Tirukkacchi Nampi",
+    "name_en": null
+  },
+  {
+    "lat": 12.8349153,
+    "lng": 79.6930338,
+    "type": "place_of_worship",
+    "name": "Uthuketta Muktheeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8311855,
+    "lng": 79.6921737,
+    "type": "place_of_worship",
+    "name": "Vanneeshvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8895438,
+    "lng": 79.5932112,
+    "type": "place_of_worship",
+    "name": "Varaheeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81804,
+    "lng": 79.71327,
+    "type": "place_of_worship",
+    "name": "Vasitteswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.82944,
+    "lng": 79.70472,
+    "type": "place_of_worship",
+    "name": "Vazhakkarutheeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8140937,
+    "lng": 79.7204283,
+    "type": "place_of_worship",
+    "name": "Vedavaneswarar Sadhavaram",
+    "name_en": null
+  },
+  {
+    "lat": 12.8347423,
+    "lng": 79.6889579,
+    "type": "place_of_worship",
+    "name": "Veeramakaliamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82389,
+    "lng": 79.70056,
+    "type": "place_of_worship",
+    "name": "VegavatheeswararTemple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82417,
+    "lng": 79.70369,
+    "type": "place_of_worship",
+    "name": "Vikata Chakkara Vinayakar, Keerai Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8244444,
+    "lng": 79.7056513,
+    "type": "place_of_worship",
+    "name": "Vilakkoli Perumal, Dipaprakasha",
+    "name_en": null
+  },
+  {
+    "lat": 13.0280338,
+    "lng": 80.13088,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8242,
+    "lng": 79.70326,
+    "type": "place_of_worship",
+    "name": "Viruppatcisvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8183529,
+    "lng": 79.7129235,
+    "type": "place_of_worship",
+    "name": "Vyasa Santhaleeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8239488,
+    "lng": 79.7121314,
+    "type": "place_of_worship",
+    "name": "Yathoktakari Perumal;Sonnavannam Seytha Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.835,
+    "lng": 79.69889,
+    "type": "place_of_worship",
+    "name": "Aagaya Kaniamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81649,
+    "lng": 79.72306,
+    "type": "place_of_worship",
+    "name": "Aanjanayer Swami Thiru Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82444,
+    "lng": 79.70361,
+    "type": "place_of_worship",
+    "name": "Adhipatheeshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8389299,
+    "lng": 79.701883,
+    "type": "place_of_worship",
+    "name": "Airavatheeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8376801,
+    "lng": 79.6942312,
+    "type": "place_of_worship",
+    "name": "Aiyyanarappan",
+    "name_en": null
+  },
+  {
+    "lat": 12.80804,
+    "lng": 79.71814,
+    "type": "place_of_worship",
+    "name": "Amman Tample",
+    "name_en": null
+  },
+  {
+    "lat": 12.82806,
+    "lng": 79.70861,
+    "type": "place_of_worship",
+    "name": "Amman Temple Inside Rajaji Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.8245175,
+    "lng": 79.7195906,
+    "type": "place_of_worship",
+    "name": "Amudaval",
+    "name_en": null
+  },
+  {
+    "lat": 12.8342467,
+    "lng": 79.6914771,
+    "type": "place_of_worship",
+    "name": "Anadirudreswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81872,
+    "lng": 79.72967,
+    "type": "place_of_worship",
+    "name": "Anandapadmanaba Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.83366,
+    "lng": 79.68932,
+    "type": "place_of_worship",
+    "name": "Anandha Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8204772,
+    "lng": 79.7254832,
+    "type": "place_of_worship",
+    "name": "Anantalvar Sannati",
+    "name_en": null
+  },
+  {
+    "lat": 12.8448246,
+    "lng": 79.698649,
+    "type": "place_of_worship",
+    "name": "Ananthapadmanabheswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8225507,
+    "lng": 79.7130199,
+    "type": "place_of_worship",
+    "name": "Angaala Parameswari Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.84365,
+    "lng": 79.70285,
+    "type": "place_of_worship",
+    "name": "Angala Parameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83327,
+    "lng": 79.68715,
+    "type": "place_of_worship",
+    "name": "Angalaparameswari / Draupathi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8186275,
+    "lng": 79.7132375,
+    "type": "place_of_worship",
+    "name": "Angeeraseeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8181728,
+    "lng": 79.7254038,
+    "type": "place_of_worship",
+    "name": "Anjaneyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8191806,
+    "lng": 79.7212765,
+    "type": "place_of_worship",
+    "name": "Anjaneyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83278,
+    "lng": 79.70722,
+    "type": "place_of_worship",
+    "name": "Anjaneyar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84361,
+    "lng": 79.69778,
+    "type": "place_of_worship",
+    "name": "Anjeneyar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9652623,
+    "lng": 79.9505412,
+    "type": "place_of_worship",
+    "name": "Annai Velankanni Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8326556,
+    "lng": 79.7239693,
+    "type": "place_of_worship",
+    "name": "Anpicar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8705398,
+    "lng": 79.6210241,
+    "type": "place_of_worship",
+    "name": "Anthakeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.82444,
+    "lng": 79.7017,
+    "type": "place_of_worship",
+    "name": "Aramvalatheswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8391,
+    "lng": 79.70894,
+    "type": "place_of_worship",
+    "name": "Arulmigu Deepanjali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81753,
+    "lng": 79.73423,
+    "type": "place_of_worship",
+    "name": "Arulmigu Mavadiamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.83522,
+    "lng": 79.7114,
+    "type": "place_of_worship",
+    "name": "Arulmigu Sri Karummari Amman Alayam",
+    "name_en": null
+  },
+  {
+    "lat": 12.83944,
+    "lng": 79.69861,
+    "type": "place_of_worship",
+    "name": "Arulmigu Thabasu Vinayagar Aalayam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8453936,
+    "lng": 79.7071779,
+    "type": "place_of_worship",
+    "name": "Arunacaleeswara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8225528,
+    "lng": 79.7107703,
+    "type": "place_of_worship",
+    "name": "Ashtabhuja Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8202856,
+    "lng": 79.7135943,
+    "type": "place_of_worship",
+    "name": "Athireeswarar and Kucheswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8204361,
+    "lng": 79.7293291,
+    "type": "place_of_worship",
+    "name": "Attigiri Arulala Bhajanai Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8206483,
+    "lng": 79.7235988,
+    "type": "place_of_worship",
+    "name": "Avatara Utsava Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.7920277,
+    "lng": 79.6611516,
+    "type": "place_of_worship",
+    "name": "Ayyangar Kulam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8078085,
+    "lng": 79.7509749,
+    "type": "place_of_worship",
+    "name": "Azhagiya Manavala Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.83437,
+    "lng": 79.68657,
+    "type": "place_of_worship",
+    "name": "Bairavar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84363,
+    "lng": 79.70108,
+    "type": "place_of_worship",
+    "name": "Baktha Anjeneyar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8357982,
+    "lng": 79.6926492,
+    "type": "place_of_worship",
+    "name": "Balabhadra Rameswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81037,
+    "lng": 79.74095,
+    "type": "place_of_worship",
+    "name": "Balalokeshwari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.845437,
+    "lng": 79.7454364,
+    "type": "place_of_worship",
+    "name": "Bama Rukmani Sri Venugopala Swamy",
+    "name_en": null
+  },
+  {
+    "lat": 12.9471394,
+    "lng": 80.0652181,
+    "type": "place_of_worship",
+    "name": "Bethel House of Worship",
+    "name_en": null
+  },
+  {
+    "lat": 12.8320782,
+    "lng": 79.708902,
+    "type": "place_of_worship",
+    "name": "Bhagiradeeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8149205,
+    "lng": 79.7275298,
+    "type": "place_of_worship",
+    "name": "Bhakta Anjaneyar Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8181461,
+    "lng": 79.7274537,
+    "type": "place_of_worship",
+    "name": "Bhakta Anjaneyar Svami",
+    "name_en": null
+  },
+  {
+    "lat": 12.83556,
+    "lng": 79.70056,
+    "type": "place_of_worship",
+    "name": "Bhathrakali Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9672575,
+    "lng": 79.9524678,
+    "type": "place_of_worship",
+    "name": "Bhootapureeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8478589,
+    "lng": 79.7114585,
+    "type": "place_of_worship",
+    "name": "Bodhi Dharma Buddha Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 12.837845,
+    "lng": 79.7221373,
+    "type": "place_of_worship",
+    "name": "Bodhidharma Buddhist Worship Center",
+    "name_en": null
+  },
+  {
+    "lat": 12.8442972,
+    "lng": 79.7052098,
+    "type": "place_of_worship",
+    "name": "Celva Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.820074,
+    "lng": 79.7089201,
+    "type": "place_of_worship",
+    "name": "Celvar Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8364922,
+    "lng": 79.706486,
+    "type": "place_of_worship",
+    "name": "Chakrapani Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.831037,
+    "lng": 79.6808053,
+    "type": "place_of_worship",
+    "name": "Chandraprabha Temple, Tiruparuthikunram",
+    "name_en": null
+  },
+  {
+    "lat": 12.8442393,
+    "lng": 79.6944295,
+    "type": "place_of_worship",
+    "name": "Chandreswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83897,
+    "lng": 79.69786,
+    "type": "place_of_worship",
+    "name": "Chennakeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8309756,
+    "lng": 79.6944808,
+    "type": "place_of_worship",
+    "name": "Chidambareswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81562,
+    "lng": 79.72727,
+    "type": "place_of_worship",
+    "name": "Chinna Muthu Maariyamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9431246,
+    "lng": 80.0745044,
+    "type": "place_of_worship",
+    "name": "Christ the King Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.9543174,
+    "lng": 80.0426119,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8436135,
+    "lng": 79.7042418,
+    "type": "place_of_worship",
+    "name": "Cintamani Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9451864,
+    "lng": 79.6664746,
+    "type": "place_of_worship",
+    "name": "Dakshinamoorthy, Kailasanatha Daksinamurti Govindavadi",
+    "name_en": null
+  },
+  {
+    "lat": 12.835,
+    "lng": 79.69806,
+    "type": "place_of_worship",
+    "name": "Devi Karumari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82278,
+    "lng": 79.69917,
+    "type": "place_of_worship",
+    "name": "Devi Karumariamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83194,
+    "lng": 79.70583,
+    "type": "place_of_worship",
+    "name": "Draupathi Amman Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 12.80603,
+    "lng": 79.68415,
+    "type": "place_of_worship",
+    "name": "Draupathi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.85132,
+    "lng": 79.69414,
+    "type": "place_of_worship",
+    "name": "Draupathi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8112315,
+    "lng": 79.7349336,
+    "type": "place_of_worship",
+    "name": "Gangadeeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8143023,
+    "lng": 79.7265736,
+    "type": "place_of_worship",
+    "name": "Gangai Amman, Gangatamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.81825,
+    "lng": 79.72032,
+    "type": "place_of_worship",
+    "name": "Gangaiamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8453295,
+    "lng": 79.7072776,
+    "type": "place_of_worship",
+    "name": "Gangamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8437479,
+    "lng": 79.7011704,
+    "type": "place_of_worship",
+    "name": "Ganganna Mandapam, Gangaikondan mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8463632,
+    "lng": 79.6954071,
+    "type": "place_of_worship",
+    "name": "Gangavareswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8174972,
+    "lng": 79.704593,
+    "type": "place_of_worship",
+    "name": "Gautameswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.85066,
+    "lng": 79.695,
+    "type": "place_of_worship",
+    "name": "Gengai Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84528,
+    "lng": 79.69361,
+    "type": "place_of_worship",
+    "name": "Gengai Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8451914,
+    "lng": 79.7075787,
+    "type": "place_of_worship",
+    "name": "Gengai Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8416661,
+    "lng": 79.7457248,
+    "type": "place_of_worship",
+    "name": "Gommathamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.829264,
+    "lng": 79.8930755,
+    "type": "place_of_worship",
+    "name": "Grace and Truth Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8446652,
+    "lng": 79.7022536,
+    "type": "place_of_worship",
+    "name": "Hazarath Syed Shah Hameed Auliya Badusha (rah) Darga Sherieff",
+    "name_en": null
+  },
+  {
+    "lat": 12.8466748,
+    "lng": 79.6939221,
+    "type": "place_of_worship",
+    "name": "Hiranyeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8474085,
+    "lng": 79.700298,
+    "type": "place_of_worship",
+    "name": "Idabeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8408522,
+    "lng": 79.6830873,
+    "type": "place_of_worship",
+    "name": "Indireshwarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9285439,
+    "lng": 79.9310698,
+    "type": "place_of_worship",
+    "name": "Infant Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.864617,
+    "lng": 79.7405398,
+    "type": "place_of_worship",
+    "name": "Irangumathesvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8453711,
+    "lng": 79.7049519,
+    "type": "place_of_worship",
+    "name": "Iravathaneswarar & Mrutunjayeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8374865,
+    "lng": 79.7041612,
+    "type": "place_of_worship",
+    "name": "Irettai Mantapam, left",
+    "name_en": null
+  },
+  {
+    "lat": 12.8371176,
+    "lng": 79.7042629,
+    "type": "place_of_worship",
+    "name": "Ishta Siddhi Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84066,
+    "lng": 79.70875,
+    "type": "place_of_worship",
+    "name": "Ishtasithi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8387085,
+    "lng": 79.7012541,
+    "type": "place_of_worship",
+    "name": "Isthasiddheeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83732,
+    "lng": 79.70917,
+    "type": "place_of_worship",
+    "name": "Iyappan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83083,
+    "lng": 79.70472,
+    "type": "place_of_worship",
+    "name": "Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8503491,
+    "lng": 79.6942509,
+    "type": "place_of_worship",
+    "name": "Jalandhareswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8722157,
+    "lng": 79.6190464,
+    "type": "place_of_worship",
+    "name": "Jatayu Theertham",
+    "name_en": null
+  },
+  {
+    "lat": 12.83389,
+    "lng": 79.70444,
+    "type": "place_of_worship",
+    "name": "Jaya Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84205,
+    "lng": 79.69911,
+    "type": "place_of_worship",
+    "name": "Juragareshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81595,
+    "lng": 79.72781,
+    "type": "place_of_worship",
+    "name": "Kaali Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81738,
+    "lng": 79.72521,
+    "type": "place_of_worship",
+    "name": "Kaalikaambal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83864,
+    "lng": 79.70148,
+    "type": "place_of_worship",
+    "name": "Kachabareeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8435028,
+    "lng": 79.7009764,
+    "type": "place_of_worship",
+    "name": "Kamakoti Peetham",
+    "name_en": null
+  },
+  {
+    "lat": 12.8370101,
+    "lng": 79.6980776,
+    "type": "place_of_worship",
+    "name": "Kamakshi Pandal",
+    "name_en": null
+  },
+  {
+    "lat": 12.85082,
+    "lng": 79.69491,
+    "type": "place_of_worship",
+    "name": "Kamalakannan Vinayakar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8506638,
+    "lng": 79.7180627,
+    "type": "place_of_worship",
+    "name": "Kanaga Durga Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.82556,
+    "lng": 79.70333,
+    "type": "place_of_worship",
+    "name": "Kanniamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.835296,
+    "lng": 79.7019251,
+    "type": "place_of_worship",
+    "name": "Kannikaliyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8245234,
+    "lng": 79.7101325,
+    "type": "place_of_worship",
+    "name": "Kanniyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8249789,
+    "lng": 79.7165286,
+    "type": "place_of_worship",
+    "name": "Kanniyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8381643,
+    "lng": 79.7277148,
+    "type": "place_of_worship",
+    "name": "Kanniyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8314414,
+    "lng": 79.7035717,
+    "type": "place_of_worship",
+    "name": "Kanniyamman Adiparashakti",
+    "name_en": null
+  },
+  {
+    "lat": 12.8095124,
+    "lng": 79.757167,
+    "type": "place_of_worship",
+    "name": "Kantakottam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8373506,
+    "lng": 79.6947317,
+    "type": "place_of_worship",
+    "name": "Karkeeswarar, Laksmiswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.82306,
+    "lng": 79.71611,
+    "type": "place_of_worship",
+    "name": "Karpaga Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8252782,
+    "lng": 79.7037055,
+    "type": "place_of_worship",
+    "name": "Karpaka Pillaiyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8276148,
+    "lng": 79.6994253,
+    "type": "place_of_worship",
+    "name": "Karukinil Amarnthaval Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8707379,
+    "lng": 80.0607767,
+    "type": "place_of_worship",
+    "name": "Karumari Amman Koil",
+    "name_en": null
+  },
+  {
+    "lat": 12.8287982,
+    "lng": 79.7188911,
+    "type": "place_of_worship",
+    "name": "Karumariyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8389366,
+    "lng": 79.7050946,
+    "type": "place_of_worship",
+    "name": "Karunagara Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8301,
+    "lng": 79.70373,
+    "type": "place_of_worship",
+    "name": "Karunai Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8384047,
+    "lng": 79.7019628,
+    "type": "place_of_worship",
+    "name": "Kavi Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8407128,
+    "lng": 79.6891638,
+    "type": "place_of_worship",
+    "name": "Kesavesvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.80841,
+    "lng": 79.68982,
+    "type": "place_of_worship",
+    "name": "Kizhaku Kailasanathar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8364403,
+    "lng": 79.7063473,
+    "type": "place_of_worship",
+    "name": "Koyilattamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.83556,
+    "lng": 79.70806,
+    "type": "place_of_worship",
+    "name": "Krishnan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8204737,
+    "lng": 79.726949,
+    "type": "place_of_worship",
+    "name": "Krishnapremi Pathasalai",
+    "name_en": null
+  },
+  {
+    "lat": 12.80938,
+    "lng": 79.71151,
+    "type": "place_of_worship",
+    "name": "Kuberavinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.845,
+    "lng": 79.69639,
+    "type": "place_of_worship",
+    "name": "Kulakarai Mariamman Thiru Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 12.839137,
+    "lng": 79.6962571,
+    "type": "place_of_worship",
+    "name": "Lakshmaneswarar, Veeraraghaveswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.80819,
+    "lng": 79.68674,
+    "type": "place_of_worship",
+    "name": "Lakshmi Narasimha Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8404465,
+    "lng": 79.7435564,
+    "type": "place_of_worship",
+    "name": "Lakshmi Narayana",
+    "name_en": null
+  },
+  {
+    "lat": 12.81577,
+    "lng": 79.72744,
+    "type": "place_of_worship",
+    "name": "Maariyamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8391174,
+    "lng": 79.6949145,
+    "type": "place_of_worship",
+    "name": "Maduvadi Kanniyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8337835,
+    "lng": 79.6924747,
+    "type": "place_of_worship",
+    "name": "Maha Rudreshwara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8524803,
+    "lng": 79.7215518,
+    "type": "place_of_worship",
+    "name": "Mahakaleshwar, Koyilathamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.83395,
+    "lng": 79.68559,
+    "type": "place_of_worship",
+    "name": "Mahamari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8244052,
+    "lng": 79.7143107,
+    "type": "place_of_worship",
+    "name": "Makali Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8445727,
+    "lng": 79.7101148,
+    "type": "place_of_worship",
+    "name": "Mallikarjunesvar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8438669,
+    "lng": 79.7114509,
+    "type": "place_of_worship",
+    "name": "Mallikavanecvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83806,
+    "lng": 79.69972,
+    "type": "place_of_worship",
+    "name": "Mandaleshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83278,
+    "lng": 79.7075,
+    "type": "place_of_worship",
+    "name": "Mandapa Selva Vinayakar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9375071,
+    "lng": 79.6404948,
+    "type": "place_of_worship",
+    "name": "Manikanteeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8399732,
+    "lng": 79.7011137,
+    "type": "place_of_worship",
+    "name": "Masathanthaleeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8386997,
+    "lng": 79.6945583,
+    "type": "place_of_worship",
+    "name": "Meenakshi",
+    "name_en": null
+  },
+  {
+    "lat": 12.84444,
+    "lng": 79.70841,
+    "type": "place_of_worship",
+    "name": "Melmaruvathur Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8236778,
+    "lng": 79.7110935,
+    "type": "place_of_worship",
+    "name": "Melmaruvatur Adiparasakti",
+    "name_en": null
+  },
+  {
+    "lat": 12.84558,
+    "lng": 79.70588,
+    "type": "place_of_worship",
+    "name": "Mrithundheshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8313067,
+    "lng": 79.7093403,
+    "type": "place_of_worship",
+    "name": "Muktheeswara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.838934,
+    "lng": 79.7076955,
+    "type": "place_of_worship",
+    "name": "Muktisvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.84175,
+    "lng": 79.70434,
+    "type": "place_of_worship",
+    "name": "Muni Suvrata Svami Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8515682,
+    "lng": 79.6669205,
+    "type": "place_of_worship",
+    "name": "Muppurareeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81266,
+    "lng": 79.74226,
+    "type": "place_of_worship",
+    "name": "Murugan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84094,
+    "lng": 79.71026,
+    "type": "place_of_worship",
+    "name": "Musuguntha Ganapathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81582,
+    "lng": 79.72764,
+    "type": "place_of_worship",
+    "name": "Muthaalamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8407626,
+    "lng": 79.7304275,
+    "type": "place_of_worship",
+    "name": "Muthumari Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8368558,
+    "lng": 79.7310235,
+    "type": "place_of_worship",
+    "name": "Muthumari Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8231984,
+    "lng": 79.712159,
+    "type": "place_of_worship",
+    "name": "Muttu Rajakula Palayakara Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8442537,
+    "lng": 79.7047282,
+    "type": "place_of_worship",
+    "name": "Muttu Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83139,
+    "lng": 79.70972,
+    "type": "place_of_worship",
+    "name": "Nagakanni Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8367805,
+    "lng": 79.7067316,
+    "type": "place_of_worship",
+    "name": "Nagareeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8244381,
+    "lng": 79.7036389,
+    "type": "place_of_worship",
+    "name": "Nagareeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83803,
+    "lng": 79.70178,
+    "type": "place_of_worship",
+    "name": "Nagatha Amman,Valithunai Vinaygar,Bhaktha Anjineyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.849613,
+    "lng": 79.7326823,
+    "type": "place_of_worship",
+    "name": "Nagathamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.81732,
+    "lng": 79.72341,
+    "type": "place_of_worship",
+    "name": "Nagathamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.02161,
+    "lng": 80.1382161,
+    "type": "place_of_worship",
+    "name": "Nagathamman koil",
+    "name_en": null
+  },
+  {
+    "lat": 12.8263056,
+    "lng": 79.703617,
+    "type": "place_of_worship",
+    "name": "Nakaricvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8396963,
+    "lng": 79.6998009,
+    "type": "place_of_worship",
+    "name": "Nallakampa Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.81972,
+    "lng": 79.70944,
+    "type": "place_of_worship",
+    "name": "Nataraja Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8089605,
+    "lng": 79.7138544,
+    "type": "place_of_worship",
+    "name": "Navadurgai Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8226149,
+    "lng": 79.7155124,
+    "type": "place_of_worship",
+    "name": "Nityananda Ganapati",
+    "name_en": null
+  },
+  {
+    "lat": 12.81576,
+    "lng": 79.68263,
+    "type": "place_of_worship",
+    "name": "North (Utrayana) Kailasanathar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9237456,
+    "lng": 79.9796386,
+    "type": "place_of_worship",
+    "name": "Old St. Paul's Church Gunduperumpedu",
+    "name_en": null
+  },
+  {
+    "lat": 12.7980422,
+    "lng": 79.7141904,
+    "type": "place_of_worship",
+    "name": "Orikkai Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8917846,
+    "lng": 79.9135773,
+    "type": "place_of_worship",
+    "name": "Our Lady of Good Health Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.8071791,
+    "lng": 79.7271161,
+    "type": "place_of_worship",
+    "name": "Pachai Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.84084,
+    "lng": 79.69492,
+    "type": "place_of_worship",
+    "name": "Padavettaman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8143589,
+    "lng": 79.717076,
+    "type": "place_of_worship",
+    "name": "Padavettamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.824068,
+    "lng": 79.714377,
+    "type": "place_of_worship",
+    "name": "Panamaneeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8221616,
+    "lng": 79.7036011,
+    "type": "place_of_worship",
+    "name": "Panamudeeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84669,
+    "lng": 79.70719,
+    "type": "place_of_worship",
+    "name": "Panjamukeshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84936,
+    "lng": 79.6967,
+    "type": "place_of_worship",
+    "name": "Pasuveswaraswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8212405,
+    "lng": 79.6961954,
+    "type": "place_of_worship",
+    "name": "Patavetamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8264826,
+    "lng": 79.7001449,
+    "type": "place_of_worship",
+    "name": "Patavettamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8112497,
+    "lng": 79.7181785,
+    "type": "place_of_worship",
+    "name": "Patavettamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8426126,
+    "lng": 79.6889002,
+    "type": "place_of_worship",
+    "name": "Patavettamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8436498,
+    "lng": 79.7077879,
+    "type": "place_of_worship",
+    "name": "Pavalavanna Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8273758,
+    "lng": 79.7175215,
+    "type": "place_of_worship",
+    "name": "Periyapalaiyattamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.80629,
+    "lng": 79.68646,
+    "type": "place_of_worship",
+    "name": "Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.80521,
+    "lng": 79.71928,
+    "type": "place_of_worship",
+    "name": "Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.825,
+    "lng": 79.71222,
+    "type": "place_of_worship",
+    "name": "Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81605,
+    "lng": 79.72388,
+    "type": "place_of_worship",
+    "name": "Pilayar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81969,
+    "lng": 79.72808,
+    "type": "place_of_worship",
+    "name": "Pilayar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82,
+    "lng": 79.70889,
+    "type": "place_of_worship",
+    "name": "Pilayar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81686,
+    "lng": 79.72837,
+    "type": "place_of_worship",
+    "name": "Pilayar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.80874,
+    "lng": 79.7169,
+    "type": "place_of_worship",
+    "name": "Pillaiyar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8398,
+    "lng": 79.7101,
+    "type": "place_of_worship",
+    "name": "Pillayar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82006,
+    "lng": 79.71398,
+    "type": "place_of_worship",
+    "name": "Pillayar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83444,
+    "lng": 79.69169,
+    "type": "place_of_worship",
+    "name": "Poiyamozhi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8465969,
+    "lng": 79.7051861,
+    "type": "place_of_worship",
+    "name": "Ponneri Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8899979,
+    "lng": 79.5931796,
+    "type": "place_of_worship",
+    "name": "Ponniyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.6708268,
+    "lng": 79.8897756,
+    "type": "place_of_worship",
+    "name": "Prasanna Venkatesa Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8192702,
+    "lng": 79.7221414,
+    "type": "place_of_worship",
+    "name": "Prativadi Bhayankar Gadi Swami Thirumaligai (Sri Kanchi PB Mutt)",
+    "name_en": null
+  },
+  {
+    "lat": 12.8371156,
+    "lng": 79.7042702,
+    "type": "place_of_worship",
+    "name": "Ramalinga Adikalar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8206322,
+    "lng": 79.7212457,
+    "type": "place_of_worship",
+    "name": "Ramalinga Satyajnana Sabhai",
+    "name_en": null
+  },
+  {
+    "lat": 12.8442068,
+    "lng": 79.6999083,
+    "type": "place_of_worship",
+    "name": "Ramanatheswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8219651,
+    "lng": 79.7143958,
+    "type": "place_of_worship",
+    "name": "Ramarbhajanai",
+    "name_en": null
+  },
+  {
+    "lat": 12.81277,
+    "lng": 79.73997,
+    "type": "place_of_worship",
+    "name": "Renuga Parameswari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81667,
+    "lng": 79.7,
+    "type": "place_of_worship",
+    "name": "Renuka Parameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8416935,
+    "lng": 79.703056,
+    "type": "place_of_worship",
+    "name": "Renukampal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8339432,
+    "lng": 79.7204937,
+    "type": "place_of_worship",
+    "name": "Romesvarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8464668,
+    "lng": 79.7083449,
+    "type": "place_of_worship",
+    "name": "Sakthi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8289578,
+    "lng": 79.7100824,
+    "type": "place_of_worship",
+    "name": "Saktisar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8440836,
+    "lng": 79.695178,
+    "type": "place_of_worship",
+    "name": "Sandha Veli Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84417,
+    "lng": 79.69639,
+    "type": "place_of_worship",
+    "name": "Sandhiapaa Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81579,
+    "lng": 79.72766,
+    "type": "place_of_worship",
+    "name": "Sanjeevaraaya Aanjanayer Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7838449,
+    "lng": 79.6616866,
+    "type": "place_of_worship",
+    "name": "Sanjeevi Rayar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8242623,
+    "lng": 79.7108337,
+    "type": "place_of_worship",
+    "name": "Sanjivi Rayar Anuman Vahana Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.84114,
+    "lng": 79.70744,
+    "type": "place_of_worship",
+    "name": "Sapatha Kani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.818246,
+    "lng": 79.7229495,
+    "type": "place_of_worship",
+    "name": "Saptavarnamandapa Anjaneyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8372746,
+    "lng": 79.6982094,
+    "type": "place_of_worship",
+    "name": "Sara Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8136638,
+    "lng": 79.7192376,
+    "type": "place_of_worship",
+    "name": "Sarvashakti Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81884,
+    "lng": 79.70723,
+    "type": "place_of_worship",
+    "name": "Sarvasithi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8291592,
+    "lng": 79.7175832,
+    "type": "place_of_worship",
+    "name": "Sathyanatha Swami, Sathyanatheswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81742,
+    "lng": 79.7257,
+    "type": "place_of_worship",
+    "name": "Seeni Vaasa Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8117389,
+    "lng": 79.742437,
+    "type": "place_of_worship",
+    "name": "Sellaiamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82778,
+    "lng": 79.69667,
+    "type": "place_of_worship",
+    "name": "Selva Jothi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83382,
+    "lng": 79.69052,
+    "type": "place_of_worship",
+    "name": "Selva Manika Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.80868,
+    "lng": 79.71744,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83222,
+    "lng": 79.69361,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8379653,
+    "lng": 79.7112383,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82417,
+    "lng": 79.7,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.817,
+    "lng": 79.7238,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82472,
+    "lng": 79.71083,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple / Rajarajaeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81897,
+    "lng": 79.71442,
+    "type": "place_of_worship",
+    "name": "Selvavinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8417493,
+    "lng": 79.7041085,
+    "type": "place_of_worship",
+    "name": "Sengazha Nir Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8461334,
+    "lng": 79.705379,
+    "type": "place_of_worship",
+    "name": "Seven Kanni Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8081775,
+    "lng": 79.6863159,
+    "type": "place_of_worship",
+    "name": "Sevilimedu Narasimha",
+    "name_en": null
+  },
+  {
+    "lat": 12.8509723,
+    "lng": 79.6989331,
+    "type": "place_of_worship",
+    "name": "Sevvantheeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8505782,
+    "lng": 79.7326256,
+    "type": "place_of_worship",
+    "name": "Shakti Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8430485,
+    "lng": 79.7442738,
+    "type": "place_of_worship",
+    "name": "Shakti Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8244562,
+    "lng": 79.7144411,
+    "type": "place_of_worship",
+    "name": "Shankarlingam Swamy Jeeva Samadhi",
+    "name_en": null
+  },
+  {
+    "lat": 12.8127068,
+    "lng": 79.7307264,
+    "type": "place_of_worship",
+    "name": "Shiva Sudalai Maharaja",
+    "name_en": null
+  },
+  {
+    "lat": 12.82275,
+    "lng": 79.71085,
+    "type": "place_of_worship",
+    "name": "Shri Ashtavujakaram Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8392286,
+    "lng": 79.701301,
+    "type": "place_of_worship",
+    "name": "Shuklayajurveda Pathasala, Suklayajurveda Sastrapatasala",
+    "name_en": null
+  },
+  {
+    "lat": 12.8315495,
+    "lng": 79.7031973,
+    "type": "place_of_worship",
+    "name": "Siddheswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84519,
+    "lng": 79.70759,
+    "type": "place_of_worship",
+    "name": "Siddhi Vinayagrar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83278,
+    "lng": 79.70583,
+    "type": "place_of_worship",
+    "name": "Sidhi Vinayagar Temle",
+    "name_en": null
+  },
+  {
+    "lat": 12.81014,
+    "lng": 79.69149,
+    "type": "place_of_worship",
+    "name": "Sidhi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8395494,
+    "lng": 79.7148032,
+    "type": "place_of_worship",
+    "name": "Sigandeeswarar, Mayaneswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83167,
+    "lng": 79.69278,
+    "type": "place_of_worship",
+    "name": "Sinthamani Vinayagar Vagaiyara Thirutemple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83611,
+    "lng": 79.69583,
+    "type": "place_of_worship",
+    "name": "Sithi Puthi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81469,
+    "lng": 79.72044,
+    "type": "place_of_worship",
+    "name": "Siva Durgai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8353753,
+    "lng": 79.6857781,
+    "type": "place_of_worship",
+    "name": "Soleeswarar, Bhairaveswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.82167,
+    "lng": 79.70583,
+    "type": "place_of_worship",
+    "name": "Sree Selva Vinayakar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8649469,
+    "lng": 79.7401661,
+    "type": "place_of_worship",
+    "name": "Sri 1008 Vardhaman Mahaveer Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9681224,
+    "lng": 79.9483335,
+    "type": "place_of_worship",
+    "name": "Sri Adhikesava Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7628619,
+    "lng": 79.8606406,
+    "type": "place_of_worship",
+    "name": "Sri Appan Venkatesa Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.81015,
+    "lng": 79.73358,
+    "type": "place_of_worship",
+    "name": "Sri Bajanai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8138045,
+    "lng": 79.7275445,
+    "type": "place_of_worship",
+    "name": "Sri Gadi Swami Padasala",
+    "name_en": null
+  },
+  {
+    "lat": 12.84108,
+    "lng": 79.70421,
+    "type": "place_of_worship",
+    "name": "Sri Kanneshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84139,
+    "lng": 79.69889,
+    "type": "place_of_worship",
+    "name": "Sri Karpaga Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83219,
+    "lng": 79.68698,
+    "type": "place_of_worship",
+    "name": "Sri Karpaga Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.0054389,
+    "lng": 79.9862796,
+    "type": "place_of_worship",
+    "name": "Sri Karpaga Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81547,
+    "lng": 79.72709,
+    "type": "place_of_worship",
+    "name": "Sri Mangalanayagi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84551,
+    "lng": 79.70498,
+    "type": "place_of_worship",
+    "name": "Sri Mrithingayeshwarar(Irava Streethanam)",
+    "name_en": null
+  },
+  {
+    "lat": 12.82,
+    "lng": 79.70667,
+    "type": "place_of_worship",
+    "name": "Sri Muthu Vinayakar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81901,
+    "lng": 79.71979,
+    "type": "place_of_worship",
+    "name": "Sri Padavettamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8130708,
+    "lng": 79.74106,
+    "type": "place_of_worship",
+    "name": "Sri Ramapaktha Aanjanayer Thiru Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83967,
+    "lng": 79.70706,
+    "type": "place_of_worship",
+    "name": "Sri Ramar Bajana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81756,
+    "lng": 79.72588,
+    "type": "place_of_worship",
+    "name": "Sri Sakkarath Aalvar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81131,
+    "lng": 79.72877,
+    "type": "place_of_worship",
+    "name": "Sri Sanjeevaraya Anjeneyar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81768,
+    "lng": 79.72242,
+    "type": "place_of_worship",
+    "name": "Sri Selva Ganapathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84528,
+    "lng": 79.69167,
+    "type": "place_of_worship",
+    "name": "Sri Selva Vinayagar Sandhaveli Aalayam",
+    "name_en": null
+  },
+  {
+    "lat": 12.84501,
+    "lng": 79.70411,
+    "type": "place_of_worship",
+    "name": "Sri Sidhi Vinayakar Aalayam",
+    "name_en": null
+  },
+  {
+    "lat": 12.81531,
+    "lng": 79.72698,
+    "type": "place_of_worship",
+    "name": "Sri Siva Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81943,
+    "lng": 79.71784,
+    "type": "place_of_worship",
+    "name": "Sri Sudhandhiravinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8412547,
+    "lng": 79.6938805,
+    "type": "place_of_worship",
+    "name": "Sri Upanishad Brahmendra Mutt",
+    "name_en": null
+  },
+  {
+    "lat": 12.81726,
+    "lng": 79.72375,
+    "type": "place_of_worship",
+    "name": "Sri Uttarad Matha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8106,
+    "lng": 79.73349,
+    "type": "place_of_worship",
+    "name": "Sri Varaga Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.81847,
+    "lng": 79.71818,
+    "type": "place_of_worship",
+    "name": "Sri Varasidhi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82722,
+    "lng": 79.70611,
+    "type": "place_of_worship",
+    "name": "Sri Vardhaman Mahaveer Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8445921,
+    "lng": 79.7069307,
+    "type": "place_of_worship",
+    "name": "Sri Venugopalswami Bajanai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8671717,
+    "lng": 80.0624695,
+    "type": "place_of_worship",
+    "name": "Sridevi Amman Koil",
+    "name_en": null
+  },
+  {
+    "lat": 12.9266616,
+    "lng": 79.9151569,
+    "type": "place_of_worship",
+    "name": "St. Anthony's Church Araneri",
+    "name_en": null
+  },
+  {
+    "lat": 12.8801753,
+    "lng": 79.9485645,
+    "type": "place_of_worship",
+    "name": "St. Anthony's Church Eraiyur",
+    "name_en": null
+  },
+  {
+    "lat": 12.9436697,
+    "lng": 80.0702718,
+    "type": "place_of_worship",
+    "name": "St. Anthony's Shrine",
+    "name_en": null
+  },
+  {
+    "lat": 12.9346133,
+    "lng": 79.8752304,
+    "type": "place_of_worship",
+    "name": "St. Joseph's Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.9165534,
+    "lng": 79.9334082,
+    "type": "place_of_worship",
+    "name": "St. Theresa's Church Theresapuram",
+    "name_en": null
+  },
+  {
+    "lat": 12.82194,
+    "lng": 79.71111,
+    "type": "place_of_worship",
+    "name": "Subramani Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8401752,
+    "lng": 79.6962307,
+    "type": "place_of_worship",
+    "name": "Subramania Swamy",
+    "name_en": null
+  },
+  {
+    "lat": 12.8604106,
+    "lng": 79.6940525,
+    "type": "place_of_worship",
+    "name": "Sukresvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8419,
+    "lng": 79.70765,
+    "type": "place_of_worship",
+    "name": "Sundara Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.814472,
+    "lng": 79.7176994,
+    "type": "place_of_worship",
+    "name": "Sundara Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8437278,
+    "lng": 79.700488,
+    "type": "place_of_worship",
+    "name": "Sunnah Jamaat Jumuah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 12.825286,
+    "lng": 79.7084898,
+    "type": "place_of_worship",
+    "name": "Sunnat Jama'ath Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 12.8395134,
+    "lng": 79.6988317,
+    "type": "place_of_worship",
+    "name": "Tapas Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8142388,
+    "lng": 79.7302908,
+    "type": "place_of_worship",
+    "name": "Thambiran Ishvaran",
+    "name_en": null
+  },
+  {
+    "lat": 12.82806,
+    "lng": 79.70833,
+    "type": "place_of_worship",
+    "name": "Thandu Maari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8359273,
+    "lng": 79.6937621,
+    "type": "place_of_worship",
+    "name": "Thavazha Kurandai Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8391918,
+    "lng": 79.7085043,
+    "type": "place_of_worship",
+    "name": "Theepanji Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82472,
+    "lng": 79.70139,
+    "type": "place_of_worship",
+    "name": "Thillai Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8357433,
+    "lng": 79.7052242,
+    "type": "place_of_worship",
+    "name": "Thirikalagnaneswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.835,
+    "lng": 79.69167,
+    "type": "place_of_worship",
+    "name": "Thirmetrailinathar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81743,
+    "lng": 79.72527,
+    "type": "place_of_worship",
+    "name": "Thiru Neelakanda Naayanar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8238008,
+    "lng": 79.7110459,
+    "type": "place_of_worship",
+    "name": "Thirukachchi Nambi Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8352043,
+    "lng": 79.691165,
+    "type": "place_of_worship",
+    "name": "Thirumetraleeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8393187,
+    "lng": 79.708356,
+    "type": "place_of_worship",
+    "name": "Tippanci Amman & Atipurisvara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8302817,
+    "lng": 79.6938991,
+    "type": "place_of_worship",
+    "name": "Tiruvavaduthurai Adheenam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8461303,
+    "lng": 79.6953425,
+    "type": "place_of_worship",
+    "name": "Upanistha Pirammentiral Atisthanam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8189212,
+    "lng": 79.7281362,
+    "type": "place_of_worship",
+    "name": "Uttaradhi Srivaishnava Mutt",
+    "name_en": null
+  },
+  {
+    "lat": 12.83806,
+    "lng": 79.69167,
+    "type": "place_of_worship",
+    "name": "Valampuri Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8468558,
+    "lng": 79.7007327,
+    "type": "place_of_worship",
+    "name": "Valeeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83528,
+    "lng": 79.70167,
+    "type": "place_of_worship",
+    "name": "Vallaba Vinaygar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8387575,
+    "lng": 79.7058483,
+    "type": "place_of_worship",
+    "name": "Vamanatirtha",
+    "name_en": null
+  },
+  {
+    "lat": 12.8547052,
+    "lng": 79.6911541,
+    "type": "place_of_worship",
+    "name": "Vaneswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8386652,
+    "lng": 79.6871745,
+    "type": "place_of_worship",
+    "name": "Vanmeeganathar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8372888,
+    "lng": 79.6975225,
+    "type": "place_of_worship",
+    "name": "Vanneeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.84111,
+    "lng": 79.69333,
+    "type": "place_of_worship",
+    "name": "Vanni Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.82898,
+    "lng": 79.69572,
+    "type": "place_of_worship",
+    "name": "Varasakthi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83444,
+    "lng": 79.70361,
+    "type": "place_of_worship",
+    "name": "Varasakthi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8299342,
+    "lng": 79.7035178,
+    "type": "place_of_worship",
+    "name": "Varashakti Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8347608,
+    "lng": 79.703675,
+    "type": "place_of_worship",
+    "name": "Varasiddhi VInayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.83361,
+    "lng": 79.7075,
+    "type": "place_of_worship",
+    "name": "Varasidhi Kalyana Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82361,
+    "lng": 79.71667,
+    "type": "place_of_worship",
+    "name": "Varasidhi Vinayagar / Parameshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82057,
+    "lng": 79.71589,
+    "type": "place_of_worship",
+    "name": "Varasidhi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.82167,
+    "lng": 79.71278,
+    "type": "place_of_worship",
+    "name": "Varasidhi Vinayakar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8157145,
+    "lng": 79.7318574,
+    "type": "place_of_worship",
+    "name": "Varasithi Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83105,
+    "lng": 79.70346,
+    "type": "place_of_worship",
+    "name": "Varasithi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8517773,
+    "lng": 79.7324397,
+    "type": "place_of_worship",
+    "name": "Veera Anchaneyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.83731,
+    "lng": 79.71196,
+    "type": "place_of_worship",
+    "name": "Veera Anjineyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8364441,
+    "lng": 79.7061884,
+    "type": "place_of_worship",
+    "name": "Veerabhadra",
+    "name_en": null
+  },
+  {
+    "lat": 12.83437,
+    "lng": 79.68588,
+    "type": "place_of_worship",
+    "name": "Veerakalli Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8460528,
+    "lng": 79.708527,
+    "type": "place_of_worship",
+    "name": "Veerattaneswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.7188384,
+    "lng": 79.7521709,
+    "type": "place_of_worship",
+    "name": "Veetrintha Perumal",
+    "name_en": null
+  },
+  {
+    "lat": 12.83032,
+    "lng": 79.68878,
+    "type": "place_of_worship",
+    "name": "Vegavathieeshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8217863,
+    "lng": 79.7262,
+    "type": "place_of_worship",
+    "name": "Velathamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8246112,
+    "lng": 79.7214985,
+    "type": "place_of_worship",
+    "name": "Velathamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.82119,
+    "lng": 79.71828,
+    "type": "place_of_worship",
+    "name": "Venkatesa Perumal Street",
+    "name_en": null
+  },
+  {
+    "lat": 12.83108,
+    "lng": 79.68994,
+    "type": "place_of_worship",
+    "name": "Vijaya Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8242164,
+    "lng": 79.7051055,
+    "type": "place_of_worship",
+    "name": "Vilakoli Valampuri Vinayaka Nagammal",
+    "name_en": null
+  },
+  {
+    "lat": 12.8347072,
+    "lng": 79.6944387,
+    "type": "place_of_worship",
+    "name": "Vilvanatheeshwarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84837,
+    "lng": 79.69746,
+    "type": "place_of_worship",
+    "name": "Vinaitheerkum Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84053,
+    "lng": 79.70713,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83611,
+    "lng": 79.69917,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81947,
+    "lng": 79.71021,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.80877,
+    "lng": 79.71747,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.817625,
+    "lng": 79.72815,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81736,
+    "lng": 79.73568,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83814,
+    "lng": 79.70986,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.84549,
+    "lng": 79.70765,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.83563,
+    "lng": 79.70551,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.80872,
+    "lng": 79.68694,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.81307,
+    "lng": 79.74111,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8376825,
+    "lng": 79.7032502,
+    "type": "place_of_worship",
+    "name": "Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8238045,
+    "lng": 79.7127973,
+    "type": "place_of_worship",
+    "name": "Vira Anjaneyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8404972,
+    "lng": 79.7011716,
+    "type": "place_of_worship",
+    "name": "Vishnudurgai Amman, Prasanna Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8389873,
+    "lng": 79.7005376,
+    "type": "place_of_worship",
+    "name": "Walaja Dharshini Ramanaiah Dharma Paripalana Chathiram",
+    "name_en": null
+  },
+  {
+    "lat": 12.8209432,
+    "lng": 79.7179593,
+    "type": "place_of_worship",
+    "name": "Yadava Chattra",
+    "name_en": null
+  },
+  {
+    "lat": 12.8192882,
+    "lng": 79.7168469,
+    "type": "place_of_worship",
+    "name": "Yagasalai Mandapam, Yagasalamandapa",
+    "name_en": null
+  },
+  {
+    "lat": 12.8458945,
+    "lng": 79.6953042,
+    "type": "place_of_worship",
+    "name": "Yogeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.0116268,
+    "lng": 80.1509733,
+    "type": "place_of_worship",
+    "name": "Agatheeswarar Temple - Surian Stalam (Kolapakkam)",
+    "name_en": null
+  },
+  {
+    "lat": 12.7768275,
+    "lng": 79.8783564,
+    "type": "place_of_worship",
+    "name": "Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8114432,
+    "lng": 79.7532672,
+    "type": "place_of_worship",
+    "name": "Anjenaya temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8017366,
+    "lng": 79.7094394,
+    "type": "place_of_worship",
+    "name": "Atikarivaratar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8394471,
+    "lng": 79.7032446,
+    "type": "place_of_worship",
+    "name": "Buddha statue",
+    "name_en": null
+  },
+  {
+    "lat": 12.8159436,
+    "lng": 79.7283784,
+    "type": "place_of_worship",
+    "name": "Celva Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8272912,
+    "lng": 79.7076977,
+    "type": "place_of_worship",
+    "name": "Celvar Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8439065,
+    "lng": 79.7250385,
+    "type": "place_of_worship",
+    "name": "Chelli Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8393695,
+    "lng": 79.7013256,
+    "type": "place_of_worship",
+    "name": "Dipali Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8330404,
+    "lng": 79.6891951,
+    "type": "place_of_worship",
+    "name": "Durgai Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8370857,
+    "lng": 79.6982789,
+    "type": "place_of_worship",
+    "name": "Elavarkulali Mandapa",
+    "name_en": null
+  },
+  {
+    "lat": 12.8443878,
+    "lng": 79.6978285,
+    "type": "place_of_worship",
+    "name": "Ganga Bai Chattram",
+    "name_en": null
+  },
+  {
+    "lat": 13.0299021,
+    "lng": 80.1101897,
+    "type": "place_of_worship",
+    "name": "Kamakashi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8411622,
+    "lng": 79.7055234,
+    "type": "place_of_worship",
+    "name": "Kamalakannan Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8393484,
+    "lng": 79.7031562,
+    "type": "place_of_worship",
+    "name": "Kumarakottam Old Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8284949,
+    "lng": 79.7068357,
+    "type": "place_of_worship",
+    "name": "Mamu Sugani Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 12.8208036,
+    "lng": 79.71795,
+    "type": "place_of_worship",
+    "name": "Mandapa",
+    "name_en": null
+  },
+  {
+    "lat": 12.8237432,
+    "lng": 79.7111265,
+    "type": "place_of_worship",
+    "name": "Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8189664,
+    "lng": 79.7284246,
+    "type": "place_of_worship",
+    "name": "Mavatiyamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8145292,
+    "lng": 79.7236409,
+    "type": "place_of_worship",
+    "name": "Nagatamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.998064,
+    "lng": 80.0933359,
+    "type": "place_of_worship",
+    "name": "Nageswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8389634,
+    "lng": 79.7012596,
+    "type": "place_of_worship",
+    "name": "Nalli Mandapa",
+    "name_en": null
+  },
+  {
+    "lat": 13.0121971,
+    "lng": 80.1370181,
+    "type": "place_of_worship",
+    "name": "Neelakandeswarar Temple Gerugambakkam - Kethu Stalam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8252468,
+    "lng": 79.7122184,
+    "type": "place_of_worship",
+    "name": "Old Anjaneyar from Sanjivi Rayar Anuman Vahana Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8307424,
+    "lng": 79.7196956,
+    "type": "place_of_worship",
+    "name": "Old Ganesha temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8108698,
+    "lng": 79.7155251,
+    "type": "place_of_worship",
+    "name": "Pachai Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.838135,
+    "lng": 79.7014692,
+    "type": "place_of_worship",
+    "name": "Pancha Sandi Vinayagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8252975,
+    "lng": 79.7121211,
+    "type": "place_of_worship",
+    "name": "Periyapalayattamman",
+    "name_en": null
+  },
+  {
+    "lat": 12.9162123,
+    "lng": 80.0376539,
+    "type": "place_of_worship",
+    "name": "Perumal Koil",
+    "name_en": null
+  },
+  {
+    "lat": 13.0107975,
+    "lng": 79.77677,
+    "type": "place_of_worship",
+    "name": "Perummal Koil",
+    "name_en": null
+  },
+  {
+    "lat": 12.8191111,
+    "lng": 79.7281442,
+    "type": "place_of_worship",
+    "name": "Ramanuja Tirumalikai",
+    "name_en": null
+  },
+  {
+    "lat": 12.8041282,
+    "lng": 79.7713046,
+    "type": "place_of_worship",
+    "name": "Rani Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8309266,
+    "lng": 79.6941123,
+    "type": "place_of_worship",
+    "name": "Rudreswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9872633,
+    "lng": 79.9719689,
+    "type": "place_of_worship",
+    "name": "SVCE Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8241376,
+    "lng": 79.7061892,
+    "type": "place_of_worship",
+    "name": "Sadayanti Mandapa",
+    "name_en": null
+  },
+  {
+    "lat": 12.8363553,
+    "lng": 79.7062347,
+    "type": "place_of_worship",
+    "name": "Sai Baba",
+    "name_en": null
+  },
+  {
+    "lat": 12.8409117,
+    "lng": 79.6988369,
+    "type": "place_of_worship",
+    "name": "Sara Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8239691,
+    "lng": 79.7096933,
+    "type": "place_of_worship",
+    "name": "Sarasvati Mandapa",
+    "name_en": null
+  },
+  {
+    "lat": 12.8459193,
+    "lng": 79.6942683,
+    "type": "place_of_worship",
+    "name": "Sarvatirtha Linga",
+    "name_en": null
+  },
+  {
+    "lat": 12.8343943,
+    "lng": 79.6858249,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8444301,
+    "lng": 79.7012088,
+    "type": "place_of_worship",
+    "name": "Shiva Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8321342,
+    "lng": 79.7030305,
+    "type": "place_of_worship",
+    "name": "Shiva temple ruin",
+    "name_en": null
+  },
+  {
+    "lat": 12.8067232,
+    "lng": 79.7352619,
+    "type": "place_of_worship",
+    "name": "Shivasthanam Lingam",
+    "name_en": null
+  },
+  {
+    "lat": 12.9670158,
+    "lng": 79.8071659,
+    "type": "place_of_worship",
+    "name": "Shree Swarna Kamakshi Devi temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8209248,
+    "lng": 79.707857,
+    "type": "place_of_worship",
+    "name": "Siddhi Vinayakar & Renuka Parameshwari Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8219012,
+    "lng": 79.7039232,
+    "type": "place_of_worship",
+    "name": "Sippeeswarar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9317554,
+    "lng": 79.8079133,
+    "type": "place_of_worship",
+    "name": "Sivakozhuntheeswarar Koil, Sivankoodal",
+    "name_en": null
+  },
+  {
+    "lat": 12.9450327,
+    "lng": 80.0377612,
+    "type": "place_of_worship",
+    "name": "Somanatheeswarar Temple - Chandra Stalam",
+    "name_en": null
+  },
+  {
+    "lat": 12.9073699,
+    "lng": 79.6557244,
+    "type": "place_of_worship",
+    "name": "Sri Adhikesava Perumal temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9855576,
+    "lng": 79.7812283,
+    "type": "place_of_worship",
+    "name": "Sri Mahadevarkoil, Edayarpakkam",
+    "name_en": null
+  },
+  {
+    "lat": 12.831672,
+    "lng": 79.6929854,
+    "type": "place_of_worship",
+    "name": "Subramanian",
+    "name_en": null
+  },
+  {
+    "lat": 12.8220567,
+    "lng": 79.7094174,
+    "type": "place_of_worship",
+    "name": "Sundara Vinayaka",
+    "name_en": null
+  },
+  {
+    "lat": 12.8419912,
+    "lng": 79.7077268,
+    "type": "place_of_worship",
+    "name": "Suryesvara Devasthanam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8492095,
+    "lng": 79.851379,
+    "type": "place_of_worship",
+    "name": "Tenneri",
+    "name_en": null
+  },
+  {
+    "lat": 12.8255405,
+    "lng": 79.7089455,
+    "type": "place_of_worship",
+    "name": "Theradi Bhakta Anjaneyar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8235083,
+    "lng": 79.7115713,
+    "type": "place_of_worship",
+    "name": "Thirukachchi Nambi Manimandapam",
+    "name_en": null
+  },
+  {
+    "lat": 13.0125315,
+    "lng": 80.1211467,
+    "type": "place_of_worship",
+    "name": "Thirumeneeswarar Temple Kovur - Bhudhan Stalam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8465295,
+    "lng": 79.7097416,
+    "type": "place_of_worship",
+    "name": "Tree Amman",
+    "name_en": null
+  },
+  {
+    "lat": 12.8245372,
+    "lng": 79.7048142,
+    "type": "place_of_worship",
+    "name": "Tuppul Desikar Birthplace",
+    "name_en": null
+  },
+  {
+    "lat": 12.8393388,
+    "lng": 79.7048475,
+    "type": "place_of_worship",
+    "name": "Ulagalantha Vahana Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 13.0363504,
+    "lng": 80.1118875,
+    "type": "place_of_worship",
+    "name": "Vaikundavasa Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8317648,
+    "lng": 79.6979753,
+    "type": "place_of_worship",
+    "name": "Varaaithi Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8143187,
+    "lng": 79.7263709,
+    "type": "place_of_worship",
+    "name": "Varada Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.7727454,
+    "lng": 79.8684669,
+    "type": "place_of_worship",
+    "name": "Varadharaja Swamy Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8361644,
+    "lng": 79.738886,
+    "type": "place_of_worship",
+    "name": "Varasakti Vinayakar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8246457,
+    "lng": 79.7050842,
+    "type": "place_of_worship",
+    "name": "Vedanta Desikar Shrine",
+    "name_en": null
+  },
+  {
+    "lat": 13.0290291,
+    "lng": 80.1067583,
+    "type": "place_of_worship",
+    "name": "Velleeswarar Temple - Mangadu",
+    "name_en": null
+  },
+  {
+    "lat": 12.8225112,
+    "lng": 79.7155702,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8321401,
+    "lng": 79.6938352,
+    "type": "place_of_worship",
+    "name": "Vinayagar temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8351088,
+    "lng": 79.6870416,
+    "type": "place_of_worship",
+    "name": "Vinayagar temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8344662,
+    "lng": 79.691623,
+    "type": "place_of_worship",
+    "name": "Vinayagar temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8304096,
+    "lng": 79.6923295,
+    "type": "place_of_worship",
+    "name": "Vinayaka Mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 12.8520149,
+    "lng": 80.0560997,
+    "type": "place_of_worship",
+    "name": "Vinayanagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8065922,
+    "lng": 79.7603305,
+    "type": "place_of_worship",
+    "name": "Yogambari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7925522,
+    "lng": 79.8172932,
+    "type": "bus_station",
+    "name": "Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.8867242,
+    "lng": 80.0215006,
+    "type": "bus_station",
+    "name": "Padappai Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.7962573,
+    "lng": 79.8050162,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7979278,
+    "lng": 79.7870034,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8033437,
+    "lng": 79.7760441,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7986227,
+    "lng": 79.7842892,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8088499,
+    "lng": 79.7565902,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7996919,
+    "lng": 79.7813169,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  }
+]

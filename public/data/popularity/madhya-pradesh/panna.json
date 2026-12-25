@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Falcon airway",
+    "type": "airport",
+    "lat": 24.6612865,
+    "lng": 80.2591925,
+    "popularity": 2
+  },
+  {
+    "name": "Gatha Falls",
+    "type": "attraction",
+    "lat": 24.71398,
+    "lng": 80.094999,
+    "popularity": 2
+  },
+  {
+    "name": "Ajaigarh Fort",
+    "type": "attraction",
+    "lat": 24.8885417,
+    "lng": 80.2712444,
+    "popularity": 2
+  },
+  {
+    "name": "Pawai Waterfalls, Panna",
+    "type": "attraction",
+    "lat": 24.2094667,
+    "lng": 80.1907667,
+    "popularity": 2
+  },
+  {
+    "name": "Pandav Falls",
+    "type": "attraction",
+    "lat": 24.730074,
+    "lng": 80.0676377,
+    "popularity": 1
+  },
+  {
+    "name": "Raj Mandir Palace",
+    "type": "attraction",
+    "lat": 24.7206228,
+    "lng": 80.1875477,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 24.7169507,
+    "lng": 80.1896349,
+    "popularity": 1
+  },
+  {
+    "name": "Ratangaon",
+    "type": "station",
+    "lat": 23.8366822,
+    "lng": 79.902137,
+    "popularity": 2
+  },
+  {
+    "name": "Devendra Nagar",
+    "type": "station",
+    "lat": 24.6027634,
+    "lng": 80.3664072,
+    "popularity": 2
+  },
+  {
+    "name": "Phulwari",
+    "type": "station",
+    "lat": 24.5944374,
+    "lng": 80.4317325,
+    "popularity": 2
+  },
+  {
+    "name": "Nachna-Kuthara",
+    "type": "place_of_worship",
+    "lat": 24.3989444,
+    "lng": 80.44775,
+    "popularity": 2
+  },
+  {
+    "name": "Nand Chand, Madhya Pradesh",
+    "type": "place_of_worship",
+    "lat": 23.9933889,
+    "lng": 80.0715,
+    "popularity": 2
+  },
+  {
+    "name": "Parvati Temple",
+    "type": "place_of_worship",
+    "lat": 24.3989444,
+    "lng": 80.4474722,
+    "popularity": 2
+  },
+  {
+    "name": "Chaumukhnath Mahadeva temple, Nachna",
+    "type": "place_of_worship",
+    "lat": 24.3992444,
+    "lng": 80.4473,
+    "popularity": 2
+  },
+  {
+    "name": "Kumra matha, Nachna",
+    "type": "place_of_worship",
+    "lat": 24.3928056,
+    "lng": 80.4450556,
+    "popularity": 2
+  }
+]

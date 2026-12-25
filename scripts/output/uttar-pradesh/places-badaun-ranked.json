@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Budaun",
+    "type": "station",
+    "lat": 28.0286498,
+    "lon": 79.137005,
+    "wikidata": "Q25549476",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sheikhupur",
+    "type": "station",
+    "lat": 28.0031816,
+    "lon": 79.0976378,
+    "wikidata": "Q30593360",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ujhani",
+    "type": "station",
+    "lat": 27.9951096,
+    "lon": 79.0153138,
+    "wikidata": "Q30593371",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dabtara",
+    "type": "station",
+    "lat": 28.3645956,
+    "lon": 79.0007836,
+    "wikidata": "Q31292541",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Asafpur",
+    "type": "station",
+    "lat": 28.4052913,
+    "lon": 78.9056184,
+    "wikidata": "Q63357285",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Great Mosque, Budaun",
+    "lat": 28.0387,
+    "lon": 79.1219,
+    "wikidata": "Q24936264",
+    "sitelinks": 8,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Ziarat Shareef",
+    "lat": 27.9214,
+    "lon": 79.1942,
+    "wikidata": "Q3906388",
+    "sitelinks": 8,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Ekri Mosque",
+    "type": "worship",
+    "lat": 27.9376476,
+    "lon": 79.2006535,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gamadet Mata Mandir",
+    "type": "worship",
+    "lat": 28.1025548,
+    "lon": 79.1170822,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kali Mata Mandir",
+    "type": "worship",
+    "lat": 28.1049613,
+    "lon": 79.1196411,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

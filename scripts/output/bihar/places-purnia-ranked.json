@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Purnea Airport",
+    "type": "airport",
+    "lat": 25.7642567,
+    "lon": 87.4150996,
+    "wikidata": "Q7261339",
+    "sitelinks": 15,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jalalgarh Fort",
+    "lat": 25.941,
+    "lon": 87.545,
+    "wikidata": "Q6125948",
+    "sitelinks": 7,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Purnia Bus Station",
+    "type": "bus_station",
+    "lat": 25.7677489,
+    "lon": 87.4715273,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "K.P. Market Area",
+    "type": "market",
+    "lat": 25.7594779,
+    "lon": 87.4740512,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Polytechnic chowk",
+    "type": "market",
+    "lat": 25.7609878,
+    "lon": 87.4681537,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Purniya Junction",
+    "type": "station",
+    "lat": 25.7893922,
+    "lon": 87.5189486,
+    "wikidata": "Q16898942",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Purnia Court",
+    "type": "station",
+    "lat": 25.7953846,
+    "lon": 87.4751921,
+    "wikidata": "Q24894698",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Banmankhi Junction",
+    "type": "station",
+    "lat": 25.8851478,
+    "lon": 87.193332,
+    "wikidata": "Q25549147",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Barhara Kothi",
+    "type": "station",
+    "lat": 25.776942,
+    "lon": 87.096319,
+    "wikidata": "Q63355733",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Janakinagar",
+    "type": "station",
+    "lat": 25.8820536,
+    "lon": 87.1194682,
+    "wikidata": "Q63356410",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Catholic Church Purnia",
+    "type": "worship",
+    "lat": 25.7736133,
+    "lon": 87.4673169,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ghat Shiv Mandir",
+    "type": "worship",
+    "lat": 25.7704333,
+    "lon": 87.4301448,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "worship",
+    "lat": 25.7655716,
+    "lon": 87.4633602,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mata Sthan",
+    "type": "worship",
+    "lat": 25.766305,
+    "lon": 87.4636221,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Saarvajanik Durga Mata Mandir",
+    "type": "worship",
+    "lat": 25.7708734,
+    "lon": 87.4567468,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "name": "JK Airport",
+    "type": "airport",
+    "lat": 25.0206124,
+    "lng": 73.8985052,
+    "popularity": 2
+  },
+  {
+    "name": "Kumbhalgarh",
+    "type": "attraction",
+    "lat": 25.1480528,
+    "lng": 73.5827479,
+    "popularity": 3
+  },
+  {
+    "name": "Deogarh",
+    "type": "attraction",
+    "lat": 25.5295393,
+    "lng": 73.9089328,
+    "popularity": 3
+  },
+  {
+    "name": "Rajsamand Lake",
+    "type": "attraction",
+    "lat": 25.07,
+    "lng": 73.88,
+    "popularity": 2
+  },
+  {
+    "name": "Piplantri",
+    "type": "attraction",
+    "lat": 25.1126233,
+    "lng": 73.7884986,
+    "popularity": 1
+  },
+  {
+    "name": "World of Ganesha",
+    "type": "attraction",
+    "lat": 24.920166,
+    "lng": 73.8166428,
+    "popularity": 1
+  },
+  {
+    "name": "Kankroli Bus Stand",
+    "type": "bus_station",
+    "lat": 25.0557167,
+    "lng": 73.8902379,
+    "popularity": 2
+  },
+  {
+    "name": "Rajsamand Depot Bus Stand",
+    "type": "bus_station",
+    "lat": 25.0428543,
+    "lng": 73.8749844,
+    "popularity": 2
+  },
+  {
+    "name": "Kankroli Sabji Mandi",
+    "type": "market",
+    "lat": 25.0566081,
+    "lng": 73.8906578,
+    "popularity": 1
+  },
+  {
+    "name": "Reliance Mart",
+    "type": "market",
+    "lat": 25.0525766,
+    "lng": 73.884583,
+    "popularity": 1
+  },
+  {
+    "name": "Maharana Pratap Museum",
+    "type": "museum",
+    "lat": 24.8843788,
+    "lng": 73.6912193,
+    "popularity": 2
+  },
+  {
+    "name": "Manoranjan Kendra JK",
+    "type": "museum",
+    "lat": 25.0251784,
+    "lng": 73.9057902,
+    "popularity": 1
+  },
+  {
+    "name": "Nathdwara",
+    "type": "station",
+    "lat": 24.9121863,
+    "lng": 73.9137489,
+    "popularity": 2
+  },
+  {
+    "name": "Bejnal",
+    "type": "station",
+    "lat": 24.9668716,
+    "lng": 73.9119243,
+    "popularity": 2
+  },
+  {
+    "name": "Charbhuja Road",
+    "type": "station",
+    "lat": 25.300731,
+    "lng": 73.9215281,
+    "popularity": 2
+  },
+  {
+    "name": "Devgarh Madriya",
+    "type": "station",
+    "lat": 25.5246379,
+    "lng": 73.9006586,
+    "popularity": 2
+  },
+  {
+    "name": "Goram Ghat",
+    "type": "station",
+    "lat": 25.6415015,
+    "lng": 73.8672815,
+    "popularity": 2
+  },
+  {
+    "name": "Shrinathji Temple",
+    "type": "place_of_worship",
+    "lat": 24.9282619,
+    "lng": 73.8159968,
+    "popularity": 2
+  },
+  {
+    "name": "Amba Mata-Gevar Mata Ji Mandir",
+    "type": "place_of_worship",
+    "lat": 25.0678756,
+    "lng": 73.8772432,
+    "popularity": 1
+  },
+  {
+    "name": "Annapurna Mata Ka Mandir",
+    "type": "place_of_worship",
+    "lat": 25.0716131,
+    "lng": 73.8719788,
+    "popularity": 1
+  },
+  {
+    "name": "Bheruji Mandir",
+    "type": "place_of_worship",
+    "lat": 24.9944688,
+    "lng": 73.8811771,
+    "popularity": 1
+  },
+  {
+    "name": "Bherunath Mandir Jawad",
+    "type": "place_of_worship",
+    "lat": 25.0451188,
+    "lng": 73.869739,
+    "popularity": 1
+  }
+]

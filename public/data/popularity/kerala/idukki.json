@@ -1,0 +1,184 @@
+[
+  {
+    "name": "NCC Airstrip",
+    "type": "airport",
+    "lat": 9.5218547,
+    "lng": 77.0959392,
+    "popularity": 2
+  },
+  {
+    "name": "Cheeyappara Waterfalls",
+    "type": "attraction",
+    "lat": 10.0537437,
+    "lng": 76.8293853,
+    "popularity": 2
+  },
+  {
+    "name": "Mullaperiyar Dam",
+    "type": "attraction",
+    "lat": 9.5286308,
+    "lng": 77.1441077,
+    "popularity": 2
+  },
+  {
+    "name": "Anchuruli Tunnel",
+    "type": "attraction",
+    "lat": 9.771356,
+    "lng": 77.074781,
+    "popularity": 2
+  },
+  {
+    "name": "Anachadikuthu Waterfalls",
+    "type": "attraction",
+    "lat": 9.9644444,
+    "lng": 76.8233333,
+    "popularity": 2
+  },
+  {
+    "name": "Lakkam Waterfalls",
+    "type": "attraction",
+    "lat": 10.1888889,
+    "lng": 77.1111111,
+    "popularity": 2
+  },
+  {
+    "name": "Karimban",
+    "type": "bus_station",
+    "lat": 9.8935319,
+    "lng": 76.9718079,
+    "popularity": 2
+  },
+  {
+    "name": "Kattappana Municipal Bus Stand",
+    "type": "bus_station",
+    "lat": 9.7535951,
+    "lng": 77.1182611,
+    "popularity": 2
+  },
+  {
+    "name": "Kerala State Road Transport Corporation Bus Depot",
+    "type": "bus_station",
+    "lat": 9.6074623,
+    "lng": 77.1646959,
+    "popularity": 2
+  },
+  {
+    "name": "Local bus stand",
+    "type": "bus_station",
+    "lat": 10.0863247,
+    "lng": 77.061182,
+    "popularity": 2
+  },
+  {
+    "name": "Nedumkandam Bus Stand",
+    "type": "bus_station",
+    "lat": 9.8438024,
+    "lng": 77.151931,
+    "popularity": 2
+  },
+  {
+    "name": "Karshaka Open Market",
+    "type": "market",
+    "lat": 9.9369534,
+    "lng": 76.7560527,
+    "popularity": 1
+  },
+  {
+    "name": "Kattappana market",
+    "type": "market",
+    "lat": 9.7561634,
+    "lng": 77.1155381,
+    "popularity": 1
+  },
+  {
+    "name": "Main market, Vandiperiyar",
+    "type": "market",
+    "lat": 9.5728772,
+    "lng": 77.0926125,
+    "popularity": 1
+  },
+  {
+    "name": "Pasumala jn. Market",
+    "type": "market",
+    "lat": 9.5718523,
+    "lng": 77.0899382,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable and Fruit Promotion Council Keralam Vegitable Market Thopramkudy",
+    "type": "market",
+    "lat": 9.8756402,
+    "lng": 77.0560097,
+    "popularity": 1
+  },
+  {
+    "name": "KDHP Tea Museum",
+    "type": "museum",
+    "lat": 10.0942253,
+    "lng": 77.0506535,
+    "popularity": 2
+  },
+  {
+    "name": "Green Park Ayurvedic Spices and Plantation",
+    "type": "museum",
+    "lat": 9.6211044,
+    "lng": 77.1488961,
+    "popularity": 1
+  },
+  {
+    "name": "Idukki Heritage Museum",
+    "type": "museum",
+    "lat": 9.8505194,
+    "lng": 76.9420718,
+    "popularity": 1
+  },
+  {
+    "name": "Lockhart Tea Museum",
+    "type": "museum",
+    "lat": 10.054277,
+    "lng": 77.1090699,
+    "popularity": 1
+  },
+  {
+    "name": "Spice garden",
+    "type": "museum",
+    "lat": 9.6186018,
+    "lng": 77.159308,
+    "popularity": 1
+  },
+  {
+    "name": "Amaramkavu",
+    "type": "place_of_worship",
+    "lat": 9.9,
+    "lng": 76.72,
+    "popularity": 2
+  },
+  {
+    "name": "Kanjiramattam Mahadeva temple",
+    "type": "place_of_worship",
+    "lat": 9.8868618,
+    "lng": 76.7200971,
+    "popularity": 2
+  },
+  {
+    "name": "Karikkode Bhagavathy Temple",
+    "type": "place_of_worship",
+    "lat": 9.8997778,
+    "lng": 76.7279444,
+    "popularity": 2
+  },
+  {
+    "name": "Thodupuzha Sree Krishna Swami Temple",
+    "type": "place_of_worship",
+    "lat": 9.8992762,
+    "lng": 76.7117319,
+    "popularity": 2
+  },
+  {
+    "name": "Uravappara Temple",
+    "type": "place_of_worship",
+    "lat": 9.9177778,
+    "lng": 76.7997222,
+    "popularity": 2
+  }
+]

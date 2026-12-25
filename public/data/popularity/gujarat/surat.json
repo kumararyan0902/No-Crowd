@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Surat Airport",
+    "type": "airport",
+    "lat": 21.1162883,
+    "lng": 72.7417269,
+    "popularity": 3
+  },
+  {
+    "name": "ARISTRON INSTRUMENTION",
+    "type": "attraction",
+    "lat": 21.2098332,
+    "lng": 72.8445614,
+    "popularity": 1
+  },
+  {
+    "name": "Jahangirpura SMC Garden",
+    "type": "attraction",
+    "lat": 21.2345515,
+    "lng": 72.7881897,
+    "popularity": 1
+  },
+  {
+    "name": "Raaj Hotel",
+    "type": "attraction",
+    "lat": 21.0812809,
+    "lng": 72.7157264,
+    "popularity": 1
+  },
+  {
+    "name": "SHREENIKETAN",
+    "type": "attraction",
+    "lat": 21.2127026,
+    "lng": 72.8556562,
+    "popularity": 1
+  },
+  {
+    "name": "Vasanjipark",
+    "type": "attraction",
+    "lat": 21.2267483,
+    "lng": 72.8299567,
+    "popularity": 1
+  },
+  {
+    "name": "Dumas Beach",
+    "type": "beach",
+    "lat": 21.0791667,
+    "lng": 72.7152778,
+    "popularity": 2
+  },
+  {
+    "name": "custom",
+    "type": "beach",
+    "lat": 21.2017711,
+    "lng": 72.8388582,
+    "popularity": 1
+  },
+  {
+    "name": "Surat Central Bus Station (GSRTC)",
+    "type": "bus_station",
+    "lat": 21.2038344,
+    "lng": 72.8396626,
+    "popularity": 2
+  },
+  {
+    "name": "Surat City Bus Station (Sitilink)",
+    "type": "bus_station",
+    "lat": 21.2035652,
+    "lng": 72.8391345,
+    "popularity": 2
+  },
+  {
+    "name": "\"Shanivari\" Saturday Market",
+    "type": "market",
+    "lat": 21.1948624,
+    "lng": 72.8165691,
+    "popularity": 1
+  },
+  {
+    "name": "D-Mart",
+    "type": "market",
+    "lat": 21.195421,
+    "lng": 72.792736,
+    "popularity": 1
+  },
+  {
+    "name": "Geeta Mandir Textile",
+    "type": "market",
+    "lat": 21.1778093,
+    "lng": 72.8304622,
+    "popularity": 1
+  },
+  {
+    "name": "Homeland City",
+    "type": "market",
+    "lat": 21.1530535,
+    "lng": 72.7755017,
+    "popularity": 1
+  },
+  {
+    "name": "Prime Shoppers",
+    "type": "market",
+    "lat": 21.1473113,
+    "lng": 72.7658518,
+    "popularity": 1
+  },
+  {
+    "name": "Surat",
+    "type": "station",
+    "lat": 21.2050293,
+    "lng": 72.8407427,
+    "popularity": 2
+  },
+  {
+    "name": "Kosamba Junction",
+    "type": "station",
+    "lat": 21.4647981,
+    "lng": 72.9549409,
+    "popularity": 2
+  },
+  {
+    "name": "Bardoli",
+    "type": "station",
+    "lat": 21.1338291,
+    "lng": 73.1053896,
+    "popularity": 2
+  },
+  {
+    "name": "Sachin",
+    "type": "station",
+    "lat": 21.0778781,
+    "lng": 72.8744643,
+    "popularity": 2
+  },
+  {
+    "name": "Sayan",
+    "type": "station",
+    "lat": 21.3174619,
+    "lng": 72.8900005,
+    "popularity": 2
+  },
+  {
+    "name": "Cremio1",
+    "type": "place_of_worship",
+    "lat": 21.2096367,
+    "lng": 72.8501527,
+    "popularity": 1
+  },
+  {
+    "name": "Karuna Sagar Mandir",
+    "type": "place_of_worship",
+    "lat": 21.1905408,
+    "lng": 72.8607853,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid e Aarifiya (Maslak e Ahle Sunnat Wal Jama'at)",
+    "type": "place_of_worship",
+    "lat": 21.2030082,
+    "lng": 72.8065581,
+    "popularity": 1
+  },
+  {
+    "name": "Perrian.com",
+    "type": "place_of_worship",
+    "lat": 21.2041296,
+    "lng": 72.830902,
+    "popularity": 1
+  },
+  {
+    "name": "Tinyten",
+    "type": "place_of_worship",
+    "lat": 21.2644087,
+    "lng": 72.8318784,
+    "popularity": 1
+  }
+]

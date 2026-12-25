@@ -1,0 +1,299 @@
+[
+  {
+    "name": "HAL Airport",
+    "type": "airport",
+    "lat": 12.9514658,
+    "lon": 77.6706175,
+    "wikidata": "Q4520104",
+    "sitelinks": 16,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Yelahanka Air Force Station",
+    "type": "airport",
+    "lat": 13.1376801,
+    "lon": 77.6040581,
+    "wikidata": "Q8051448",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jakkur Aerodrome",
+    "type": "airport",
+    "lat": 13.0776745,
+    "lon": 77.5976822,
+    "wikidata": "Q2903005",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lalbagh Botanical Gardens",
+    "type": "attraction",
+    "lat": 12.948857,
+    "lon": 77.5869093,
+    "wikidata": "Q200711",
+    "sitelinks": 18,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bangalore Palace",
+    "type": "attraction",
+    "lat": 12.9985954,
+    "lon": 77.5920086,
+    "wikidata": "Q3520057",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vidhana Soudha",
+    "type": "attraction",
+    "lat": 12.9797454,
+    "lon": 77.5906167,
+    "wikidata": "Q283257",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tippu's Summer Palace",
+    "type": "attraction",
+    "lat": 12.9596466,
+    "lon": 77.5736842,
+    "wikidata": "Q7809034",
+    "sitelinks": 9,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ulsoor Lake",
+    "lat": 12.9814722,
+    "lon": 77.6192139,
+    "wikidata": "Q30587793",
+    "sitelinks": 9,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kempegowda Bus Station",
+    "type": "bus_station",
+    "lat": 12.9781846,
+    "lon": 77.5721851,
+    "wikidata": "Q15235446",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Electronic City Wipro Main Gate",
+    "type": "bus_station",
+    "lat": 12.8359981,
+    "lon": 77.6571688,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Malleswaram 18th Cross",
+    "type": "bus_station",
+    "lat": 13.0098511,
+    "lon": 77.5691769,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sarjapura Bus Stand",
+    "type": "bus_station",
+    "lat": 12.8613835,
+    "lon": 77.7855737,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "hennagara bus stop",
+    "type": "bus_station",
+    "lat": 12.7891283,
+    "lon": 77.6745985,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "City Market",
+    "type": "market",
+    "lat": 12.965707,
+    "lon": 77.5762654,
+    "wikidata": "Q18386400",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Krishna Rajendra City Market",
+    "type": "market",
+    "lat": 12.965673,
+    "lon": 77.5762712,
+    "wikidata": "Q18386400",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Garuda Mall",
+    "type": "market",
+    "lat": 12.970027,
+    "lon": 77.6096659,
+    "wikidata": "Q3811237",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nexus Koramangala",
+    "type": "market",
+    "lat": 12.9348254,
+    "lon": 77.6113428,
+    "wikidata": "Q7734919",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "UB City",
+    "type": "market",
+    "lat": 12.9723304,
+    "lon": 77.5961063,
+    "wikidata": "Q3595524",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Government Museum, Bengaluru",
+    "lat": 12.9747,
+    "lon": 77.5958,
+    "wikidata": "Q372869",
+    "sitelinks": 7,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Karnataka Chitrakala Parishath College of Fine Arts",
+    "lat": 12.9891667,
+    "lon": 77.5783669,
+    "wikidata": "Q6372843",
+    "sitelinks": 6,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "National Gallery of Modern Art",
+    "type": "museum",
+    "lat": 12.9895185,
+    "lon": 77.5881044,
+    "wikidata": "Q17077814",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Visvesvaraya Industrial and Technological Museum",
+    "type": "museum",
+    "lat": 12.9752028,
+    "lon": 77.5964268,
+    "wikidata": "Q3537014",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kempegowda Museum",
+    "type": "museum",
+    "lat": 12.9741606,
+    "lon": 77.6107368,
+    "wikidata": "Q6387055",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Krantivira Sangolli Rayanna (Bengaluru)",
+    "type": "station",
+    "lat": 12.9781739,
+    "lon": 77.5695603,
+    "wikidata": "Q3633970",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Yesvantpur Junction",
+    "type": "station",
+    "lat": 13.0237734,
+    "lon": 77.5507701,
+    "wikidata": "Q8052904",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bangalore Cantonment",
+    "type": "station",
+    "lat": 12.9936865,
+    "lon": 77.5980003,
+    "wikidata": "Q17049564",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Krishnarajapuram",
+    "type": "station",
+    "lat": 13.0005461,
+    "lon": 77.6754561,
+    "wikidata": "Q6437604",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mahatma Gandhi Road",
+    "type": "station",
+    "lat": 12.9755264,
+    "lon": 77.6067902,
+    "wikidata": "Q5539354",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dharmaraya Swamy Temple",
+    "type": "worship",
+    "lat": 12.9654714,
+    "lon": 77.5832768,
+    "wikidata": "Q2065042",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "St. Francis Xavier's Cathedral",
+    "type": "worship",
+    "lat": 12.992622,
+    "lon": 77.6112882,
+    "wikidata": "Q7588004",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Halasuru Someshwara Temple, Bangalore",
+    "lat": 12.9755028,
+    "lon": 77.6238917,
+    "wikidata": "Q5641096",
+    "sitelinks": 9,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "St Mary's Basilica",
+    "type": "worship",
+    "lat": 12.9844027,
+    "lon": 77.6042729,
+    "wikidata": "Q7590089",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "ISKCON Sri Radha Krishna-Chandra Temple",
+    "type": "worship",
+    "lat": 13.0099396,
+    "lon": 77.5511364,
+    "wikidata": "Q4500903",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  }
+]

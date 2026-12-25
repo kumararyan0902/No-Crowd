@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Night sky viewing spot",
+    "type": "attraction",
+    "lat": 28.2581141,
+    "lng": 77.0215261,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 28.1028879,
+    "lng": 77.0097012,
+    "popularity": 2
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 28.2095604,
+    "lng": 76.9570529,
+    "popularity": 1
+  },
+  {
+    "name": "Heritage Transport Museum",
+    "type": "museum",
+    "lat": 28.2529848,
+    "lng": 76.9243709,
+    "popularity": 2
+  },
+  {
+    "name": "Dargah Sheikh Musa",
+    "type": "place_of_worship",
+    "lat": 28.1086067,
+    "lng": 76.9830277,
+    "popularity": 2
+  },
+  {
+    "name": "PARSIDH SHIV MANDIR JAURASI",
+    "type": "place_of_worship",
+    "lat": 28.2336388,
+    "lng": 76.9105188,
+    "popularity": 1
+  },
+  {
+    "name": "RADHA KRISHAN JI MANDIR",
+    "type": "place_of_worship",
+    "lat": 28.2348203,
+    "lng": 76.9105089,
+    "popularity": 1
+  }
+]

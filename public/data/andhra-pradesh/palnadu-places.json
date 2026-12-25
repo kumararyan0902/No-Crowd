@@ -1,0 +1,1353 @@
+[
+  {
+    "lat": 16.5416772,
+    "lng": 79.3183154,
+    "type": "airport",
+    "name": "Nagarjuna Sagar",
+    "name_en": null
+  },
+  {
+    "lat": 16.5757027,
+    "lng": 80.3565181,
+    "type": "attraction",
+    "name": "Mahachaitya stupa",
+    "name_en": null
+  },
+  {
+    "lat": 16.53714,
+    "lng": 79.40664,
+    "type": "attraction",
+    "name": "Ethipothala Falls",
+    "name_en": null
+  },
+  {
+    "lat": 16.2597,
+    "lng": 80.2653,
+    "type": "attraction",
+    "name": "Kondaveedu Fort",
+    "name_en": null
+  },
+  {
+    "lat": 16.395,
+    "lng": 79.8275,
+    "type": "attraction",
+    "name": "Guttikonda Bilam",
+    "name_en": null
+  },
+  {
+    "lat": 16.5745576,
+    "lng": 80.3582576,
+    "type": "attraction",
+    "name": "Amaravathi New Museum",
+    "name_en": null
+  },
+  {
+    "lat": 16.0983561,
+    "lng": 80.1682886,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Chilakaluripeta",
+    "name_en": null
+  },
+  {
+    "lat": 16.2275541,
+    "lng": 80.0503683,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Narasaraopeta",
+    "name_en": null
+  },
+  {
+    "lat": 16.4817373,
+    "lng": 79.8776239,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Piduguralla",
+    "name_en": null
+  },
+  {
+    "lat": 16.0863621,
+    "lng": 80.1617512,
+    "type": "bus_station",
+    "name": "Adda Road",
+    "name_en": null
+  },
+  {
+    "lat": 16.5918076,
+    "lng": 79.7433902,
+    "type": "bus_station",
+    "name": "Dachepalli",
+    "name_en": null
+  },
+  {
+    "lat": 16.2354479,
+    "lng": 80.0519984,
+    "type": "market",
+    "name": "Murthys Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 16.0940757,
+    "lng": 80.1648813,
+    "type": "market",
+    "name": "Vishal Mega Mart",
+    "name_en": null
+  },
+  {
+    "lat": 16.5699303,
+    "lng": 80.3579613,
+    "type": "museum",
+    "name": "Kalachakra Museum",
+    "name_en": null
+  },
+  {
+    "lat": 16.5236625,
+    "lng": 79.2448075,
+    "type": "museum",
+    "name": "Nagarjunakonda museum",
+    "name_en": null
+  },
+  {
+    "lat": 16.4049995,
+    "lng": 80.1529972,
+    "type": "station",
+    "name": "Sattenapalli",
+    "name_en": null
+  },
+  {
+    "lat": 16.4705238,
+    "lng": 79.4387746,
+    "type": "station",
+    "name": "Macherla",
+    "name_en": null
+  },
+  {
+    "lat": 16.2301301,
+    "lng": 80.0403823,
+    "type": "station",
+    "name": "Narasaraopet",
+    "name_en": null
+  },
+  {
+    "lat": 16.4594807,
+    "lng": 80.2541681,
+    "type": "station",
+    "name": "Pedakurapadu",
+    "name_en": null
+  },
+  {
+    "lat": 16.0506568,
+    "lng": 79.7477201,
+    "type": "station",
+    "name": "Vinukonda",
+    "name_en": null
+  },
+  {
+    "lat": 16.5809647,
+    "lng": 80.3592041,
+    "type": "place_of_worship",
+    "name": "Amareswaraswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1469667,
+    "lng": 80.0354224,
+    "type": "place_of_worship",
+    "name": "Kotappakonda Sri Trikoteswara Swami Temple , Kotappakonda",
+    "name_en": null
+  },
+  {
+    "lat": 16.48,
+    "lng": 79.43,
+    "type": "place_of_worship",
+    "name": "Sri Lakashmi Chennakesava Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.245061,
+    "lng": 80.0528677,
+    "type": "place_of_worship",
+    "name": "ISKCON TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 16.1619315,
+    "lng": 79.9806328,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4339232,
+    "lng": 80.2050346,
+    "type": "station",
+    "name": "Gudipudi",
+    "name_en": null
+  },
+  {
+    "lat": 16.4782303,
+    "lng": 79.8768661,
+    "type": "station",
+    "name": "Piduguralla",
+    "name_en": null
+  },
+  {
+    "lat": 16.1028846,
+    "lng": 79.8201794,
+    "type": "station",
+    "name": "Savalyapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.5908336,
+    "lng": 79.7248035,
+    "type": "station",
+    "name": "Nadikudi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.6433075,
+    "lng": 79.6779881,
+    "type": "station",
+    "name": "Pondugula",
+    "name_en": null
+  },
+  {
+    "lat": 16.47479,
+    "lng": 79.9217833,
+    "type": "station",
+    "name": "Sitaramapuram",
+    "name_en": null
+  },
+  {
+    "lat": 16.2542099,
+    "lng": 80.1772373,
+    "type": "place_of_worship",
+    "name": "VINAYAKA TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 16.2535777,
+    "lng": 80.0574839,
+    "type": "place_of_worship",
+    "name": "Ayyapa swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4706184,
+    "lng": 80.0015125,
+    "type": "station",
+    "name": "Bellamkonda",
+    "name_en": null
+  },
+  {
+    "lat": 15.9845819,
+    "lng": 79.6448771,
+    "type": "station",
+    "name": "Gundlakamma Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.4627226,
+    "lng": 79.9204476,
+    "type": "place_of_worship",
+    "name": "Masjid E Abu Baker",
+    "name_en": null
+  },
+  {
+    "lat": 16.1898978,
+    "lng": 79.9808181,
+    "type": "station",
+    "name": "Munumaka",
+    "name_en": null
+  },
+  {
+    "lat": 16.4418765,
+    "lng": 80.0505114,
+    "type": "station",
+    "name": "Reddigudem",
+    "name_en": null
+  },
+  {
+    "lat": 16.5458821,
+    "lng": 79.5525659,
+    "type": "station",
+    "name": "Rentachintala",
+    "name_en": null
+  },
+  {
+    "lat": 16.2544829,
+    "lng": 80.1387752,
+    "type": "station",
+    "name": "Satulur",
+    "name_en": null
+  },
+  {
+    "lat": 16.5287743,
+    "lng": 79.8015898,
+    "type": "station",
+    "name": "Tummalacheruvu",
+    "name_en": null
+  },
+  {
+    "lat": 16.0170382,
+    "lng": 79.6932726,
+    "type": "station",
+    "name": "Cheekategalapalem",
+    "name_en": null
+  },
+  {
+    "lat": 16.5590618,
+    "lng": 79.6343711,
+    "type": "place_of_worship",
+    "name": "Lincoln House",
+    "name_en": null
+  },
+  {
+    "lat": 16.1466474,
+    "lng": 79.915455,
+    "type": "station",
+    "name": "Santamagulur",
+    "name_en": null
+  },
+  {
+    "lat": 16.4185017,
+    "lng": 80.2183315,
+    "type": "place_of_worship",
+    "name": "acchamaba temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.558617,
+    "lng": 79.6332323,
+    "type": "place_of_worship",
+    "name": "Ankalamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.469491,
+    "lng": 79.9536682,
+    "type": "station",
+    "name": "Anupalem",
+    "name_en": null
+  },
+  {
+    "lat": 16.5587443,
+    "lng": 79.6343278,
+    "type": "place_of_worship",
+    "name": "Bethulu Prayer Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.4246034,
+    "lng": 80.0864817,
+    "type": "station",
+    "name": "Dhulipalla",
+    "name_en": null
+  },
+  {
+    "lat": 16.5484238,
+    "lng": 79.638698,
+    "type": "station",
+    "name": "Gurujala",
+    "name_en": null
+  },
+  {
+    "lat": 16.5568488,
+    "lng": 79.6368046,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid,Gurazala",
+    "name_en": null
+  },
+  {
+    "lat": 16.5090152,
+    "lng": 79.8265655,
+    "type": "station",
+    "name": "Kamepalli",
+    "name_en": null
+  },
+  {
+    "lat": 16.2938337,
+    "lng": 79.9051837,
+    "type": "station",
+    "name": "Kungalagunta",
+    "name_en": null
+  },
+  {
+    "lat": 16.4403349,
+    "lng": 80.2745641,
+    "type": "station",
+    "name": "Lingamguntla",
+    "name_en": null
+  },
+  {
+    "lat": 16.5565494,
+    "lng": 79.6277062,
+    "type": "place_of_worship",
+    "name": "Neelampati Ammavaari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4257135,
+    "lng": 79.9335656,
+    "type": "station",
+    "name": "Nemalipuri",
+    "name_en": null
+  },
+  {
+    "lat": 16.5206265,
+    "lng": 79.5047831,
+    "type": "station",
+    "name": "Paluvayi",
+    "name_en": null
+  },
+  {
+    "lat": 16.5555589,
+    "lng": 79.6351765,
+    "type": "place_of_worship",
+    "name": "Prasannanjaneyaswami temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2390469,
+    "lng": 79.8956224,
+    "type": "station",
+    "name": "Rompicherla",
+    "name_en": null
+  },
+  {
+    "lat": 16.5520467,
+    "lng": 79.6375615,
+    "type": "place_of_worship",
+    "name": "Shri Shirdi Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5581086,
+    "lng": 79.6341448,
+    "type": "place_of_worship",
+    "name": "Siyon Dwani Ministries",
+    "name_en": null
+  },
+  {
+    "lat": 16.5562644,
+    "lng": 79.6266793,
+    "type": "place_of_worship",
+    "name": "Sri Rajarajeswari ammavari temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5551412,
+    "lng": 79.6345647,
+    "type": "place_of_worship",
+    "name": "Sri Vasavi Kanyaka Parameswari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5572783,
+    "lng": 79.6271092,
+    "type": "place_of_worship",
+    "name": "Sri Venkateswara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5560909,
+    "lng": 79.6302198,
+    "type": "place_of_worship",
+    "name": "Veera Bhadra Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1406035,
+    "lng": 79.8533209,
+    "type": "station",
+    "name": "Velpuru",
+    "name_en": null
+  },
+  {
+    "lat": 16.5560808,
+    "lng": 79.630693,
+    "type": "place_of_worship",
+    "name": "Vinayaka Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2454866,
+    "lng": 79.9794032,
+    "type": "place_of_worship",
+    "name": "ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.5597075,
+    "lng": 79.4575719,
+    "type": "place_of_worship",
+    "name": "Durgamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2170211,
+    "lng": 80.0451317,
+    "type": "place_of_worship",
+    "name": "Hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5620697,
+    "lng": 79.3111586,
+    "type": "bus_station",
+    "name": "Vijayapuri South Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.2377481,
+    "lng": 80.0228877,
+    "type": "place_of_worship",
+    "name": "ayyapaswami",
+    "name_en": null
+  },
+  {
+    "lat": 16.5141953,
+    "lng": 80.2907801,
+    "type": "bus_station",
+    "name": "75 - Thallur Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5694979,
+    "lng": 80.3585137,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Amaravathi",
+    "name_en": null
+  },
+  {
+    "lat": 16.2296744,
+    "lng": 79.7772293,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Epuru",
+    "name_en": null
+  },
+  {
+    "lat": 16.5590242,
+    "lng": 79.6384122,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Gurazala",
+    "name_en": null
+  },
+  {
+    "lat": 16.4763253,
+    "lng": 79.439265,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Macherla",
+    "name_en": null
+  },
+  {
+    "lat": 16.4674592,
+    "lng": 80.2580643,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Peddakurapadu",
+    "name_en": null
+  },
+  {
+    "lat": 16.3930835,
+    "lng": 80.1564378,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Sattenapally",
+    "name_en": null
+  },
+  {
+    "lat": 16.0553733,
+    "lng": 79.7398786,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Vinukonda",
+    "name_en": null
+  },
+  {
+    "lat": 16.4963871,
+    "lng": 80.2774015,
+    "type": "bus_station",
+    "name": "Abbarajupalem Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.58043,
+    "lng": 80.3588995,
+    "type": "bus_station",
+    "name": "Amaravathi (Amareswara) Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1464854,
+    "lng": 80.0360402,
+    "type": "place_of_worship",
+    "name": "Anandavalli temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5322057,
+    "lng": 80.3192612,
+    "type": "bus_station",
+    "name": "Balusupadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.55183,
+    "lng": 80.2105491,
+    "type": "bus_station",
+    "name": "Bayyavaram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.4763669,
+    "lng": 79.9143174,
+    "type": "place_of_worship",
+    "name": "Bethany Covenant Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.6781537,
+    "lng": 79.7334327,
+    "type": "bus_station",
+    "name": "Bhatrapalem Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.2327088,
+    "lng": 80.0531701,
+    "type": "bus_station",
+    "name": "Chilakaluripeta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.0862125,
+    "lng": 80.161079,
+    "type": "bus_station",
+    "name": "Chilakaluripeta Four Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.5536917,
+    "lng": 79.5515213,
+    "type": "place_of_worship",
+    "name": "Chruch",
+    "name_en": null
+  },
+  {
+    "lat": 16.5789173,
+    "lng": 80.3530265,
+    "type": "attraction",
+    "name": "Dhanya Statue",
+    "name_en": null
+  },
+  {
+    "lat": 16.5776468,
+    "lng": 80.3475634,
+    "type": "bus_station",
+    "name": "Dharanikota Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5798724,
+    "lng": 80.2993669,
+    "type": "bus_station",
+    "name": "Didugu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5142621,
+    "lng": 80.3765694,
+    "type": "bus_station",
+    "name": "Endroyi  Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5414497,
+    "lng": 79.4065711,
+    "type": "place_of_worship",
+    "name": "Ettipotala Madhumati Sametha Dattatreya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5659823,
+    "lng": 79.3345453,
+    "type": "place_of_worship",
+    "name": "Ettipotala Madhumati Sametha Dattatreya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.480078,
+    "lng": 79.5598743,
+    "type": "place_of_worship",
+    "name": "Gangamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4182358,
+    "lng": 80.2178447,
+    "type": "bus_station",
+    "name": "Gudipudi Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.566072,
+    "lng": 80.2574087,
+    "type": "bus_station",
+    "name": "Jupudi Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5274349,
+    "lng": 80.3076526,
+    "type": "bus_station",
+    "name": "Kasipadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.7137439,
+    "lng": 79.7556245,
+    "type": "bus_station",
+    "name": "Katrapadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5748206,
+    "lng": 80.0673367,
+    "type": "bus_station",
+    "name": "Konduru Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5472082,
+    "lng": 80.1368626,
+    "type": "bus_station",
+    "name": "Krosuru Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5368922,
+    "lng": 80.3256242,
+    "type": "bus_station",
+    "name": "Lingapuram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5735363,
+    "lng": 80.2784755,
+    "type": "bus_station",
+    "name": "Malladi Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.3908336,
+    "lng": 79.7232026,
+    "type": "place_of_worship",
+    "name": "Mantralamma Temple , Karempudi",
+    "name_en": null
+  },
+  {
+    "lat": 16.5811625,
+    "lng": 80.3194844,
+    "type": "bus_station",
+    "name": "Muttayapalem Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.3546325,
+    "lng": 79.9195569,
+    "type": "station",
+    "name": "Nakarikallu",
+    "name_en": null
+  },
+  {
+    "lat": 16.4024363,
+    "lng": 80.1966374,
+    "type": "bus_station",
+    "name": "Nandigam Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5318672,
+    "lng": 80.3666057,
+    "type": "bus_station",
+    "name": "Narukullapadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.6245059,
+    "lng": 80.08705,
+    "type": "place_of_worship",
+    "name": "Neelakanteswara swami",
+    "name_en": null
+  },
+  {
+    "lat": 16.4740266,
+    "lng": 79.9242749,
+    "type": "station",
+    "name": "New Piduguralla Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.5161735,
+    "lng": 80.3024787,
+    "type": "bus_station",
+    "name": "Parasa Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.4349443,
+    "lng": 80.2441296,
+    "type": "bus_station",
+    "name": "Pedamakkena Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.3818488,
+    "lng": 80.1871657,
+    "type": "bus_station",
+    "name": "Ramakrishanapuram / Nandigam X Roads Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5568588,
+    "lng": 79.3010151,
+    "type": "place_of_worship",
+    "name": "Sagarmatha Aalayamu",
+    "name_en": null
+  },
+  {
+    "lat": 16.5808072,
+    "lng": 80.357015,
+    "type": "place_of_worship",
+    "name": "Sai baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.6285133,
+    "lng": 79.7307997,
+    "type": "bus_station",
+    "name": "Sankarpuram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.3873767,
+    "lng": 79.7234043,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.2266364,
+    "lng": 79.2996874,
+    "type": "place_of_worship",
+    "name": "Sivalayam Bavi",
+    "name_en": null
+  },
+  {
+    "lat": 16.4800394,
+    "lng": 79.4326699,
+    "type": "place_of_worship",
+    "name": "Sri Lakshmi Chennakesava Swami Devastanam , Macherla",
+    "name_en": null
+  },
+  {
+    "lat": 16.381436,
+    "lng": 79.4677687,
+    "type": "place_of_worship",
+    "name": "Sri Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.3826646,
+    "lng": 79.4652284,
+    "type": "place_of_worship",
+    "name": "Sri Thalupulamma Ammavari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3836018,
+    "lng": 79.4643253,
+    "type": "place_of_worship",
+    "name": "Sri Veerabrahmendra Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3836621,
+    "lng": 79.7256447,
+    "type": "place_of_worship",
+    "name": "Sri Venkateswara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5749288,
+    "lng": 80.2868034,
+    "type": "bus_station",
+    "name": "Tammavaram  Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.2414181,
+    "lng": 80.0425496,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1469347,
+    "lng": 80.0359767,
+    "type": "place_of_worship",
+    "name": "Trimukha Siva Statue",
+    "name_en": null
+  },
+  {
+    "lat": 16.5663554,
+    "lng": 80.2018921,
+    "type": "bus_station",
+    "name": "Utukuru Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.2021175,
+    "lng": 79.8694456,
+    "type": "place_of_worship",
+    "name": "Venugopala swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1448526,
+    "lng": 80.0338853,
+    "type": "place_of_worship",
+    "name": "Vinayaka Statue",
+    "name_en": null
+  },
+  {
+    "lat": 16.2321917,
+    "lng": 80.0530638,
+    "type": "bus_station",
+    "name": "Vinkonda Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5552234,
+    "lng": 80.1758234,
+    "type": "bus_station",
+    "name": "Vipparla Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.5677625,
+    "lng": 80.2397197,
+    "type": "bus_station",
+    "name": "mUNUGODU bUS sTOP",
+    "name_en": null
+  },
+  {
+    "lat": 16.4707483,
+    "lng": 79.4386701,
+    "type": "station",
+    "name": "railway station",
+    "name_en": null
+  },
+  {
+    "lat": 16.2403565,
+    "lng": 80.0384855,
+    "type": "place_of_worship",
+    "name": "Abhaya Anjaneya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2270051,
+    "lng": 80.0418041,
+    "type": "place_of_worship",
+    "name": "Ali Murtaza Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.6566899,
+    "lng": 79.6341138,
+    "type": "place_of_worship",
+    "name": "Amaralingeswara Temple, Daida",
+    "name_en": null
+  },
+  {
+    "lat": 16.5384655,
+    "lng": 79.9043897,
+    "type": "place_of_worship",
+    "name": "Amma vari temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4775097,
+    "lng": 79.8991478,
+    "type": "place_of_worship",
+    "name": "Anjaneya Swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3380998,
+    "lng": 79.949016,
+    "type": "place_of_worship",
+    "name": "Anjaneya swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0796108,
+    "lng": 80.1571868,
+    "type": "place_of_worship",
+    "name": "Ayyappa temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0830992,
+    "lng": 80.2057268,
+    "type": "place_of_worship",
+    "name": "Brahmmam Gaari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5402378,
+    "lng": 79.9064728,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.4328406,
+    "lng": 79.7120027,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.5373342,
+    "lng": 79.4061166,
+    "type": "attraction",
+    "name": "Etthipothala Waterfalls view point",
+    "name_en": null
+  },
+  {
+    "lat": 16.4763072,
+    "lng": 79.3980813,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5441465,
+    "lng": 79.5158204,
+    "type": "place_of_worship",
+    "name": "Kanakadurga Temple ,Paluvai Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.5371183,
+    "lng": 79.9042829,
+    "type": "place_of_worship",
+    "name": "Krupa Ministries",
+    "name_en": null
+  },
+  {
+    "lat": 16.6869795,
+    "lng": 79.726715,
+    "type": "place_of_worship",
+    "name": "Lakshminarasmiha Swamy Temple , Bhatrupalem",
+    "name_en": null
+  },
+  {
+    "lat": 16.5695541,
+    "lng": 79.4178173,
+    "type": "place_of_worship",
+    "name": "Narayanareddypuram",
+    "name_en": null
+  },
+  {
+    "lat": 16.625086,
+    "lng": 80.0866046,
+    "type": "place_of_worship",
+    "name": "Neelakanteswara swami holy water flowing",
+    "name_en": null
+  },
+  {
+    "lat": 16.4383123,
+    "lng": 79.6191591,
+    "type": "place_of_worship",
+    "name": "Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.4770744,
+    "lng": 79.884334,
+    "type": "place_of_worship",
+    "name": "Sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4800872,
+    "lng": 79.8858782,
+    "type": "place_of_worship",
+    "name": "Sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.6320475,
+    "lng": 79.4971624,
+    "type": "place_of_worship",
+    "name": "Sastrala Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2373256,
+    "lng": 80.0520776,
+    "type": "place_of_worship",
+    "name": "Sivudi bomma",
+    "name_en": null
+  },
+  {
+    "lat": 16.6325921,
+    "lng": 79.4968137,
+    "type": "place_of_worship",
+    "name": "Sri Mallikarjuna Swamy Temple , Satrasaala",
+    "name_en": null
+  },
+  {
+    "lat": 16.083439,
+    "lng": 80.2076958,
+    "type": "place_of_worship",
+    "name": "Sri Rama Lingeswara Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5031516,
+    "lng": 79.2744935,
+    "type": "place_of_worship",
+    "name": "Sri Ranganayaka Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0826545,
+    "lng": 80.20728,
+    "type": "place_of_worship",
+    "name": "Sri Shiridi Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4822276,
+    "lng": 79.8827497,
+    "type": "place_of_worship",
+    "name": "Sri Veera Brahmendra Swami Vaari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4609557,
+    "lng": 79.9186215,
+    "type": "place_of_worship",
+    "name": "Sri anjaneya swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4401897,
+    "lng": 79.6196661,
+    "type": "place_of_worship",
+    "name": "Veera Brahmam Swamy",
+    "name_en": null
+  },
+  {
+    "lat": 16.2230329,
+    "lng": 80.0527828,
+    "type": "place_of_worship",
+    "name": "Venkataswami temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4372424,
+    "lng": 79.6186712,
+    "type": "place_of_worship",
+    "name": "Venkatesawara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3389024,
+    "lng": 80.0213,
+    "type": "place_of_worship",
+    "name": "channakasara swamy",
+    "name_en": null
+  },
+  {
+    "lat": 16.3397657,
+    "lng": 80.0214622,
+    "type": "place_of_worship",
+    "name": "ram",
+    "name_en": null
+  },
+  {
+    "lat": 16.2576752,
+    "lng": 80.0551516,
+    "type": "place_of_worship",
+    "name": "sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.556335,
+    "lng": 79.6369326,
+    "type": "place_of_worship",
+    "name": "sri patha pateshwari amma vari temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4358886,
+    "lng": 79.6046492,
+    "type": "place_of_worship",
+    "name": "Abhaya Anjaneya Swamy",
+    "name_en": null
+  },
+  {
+    "lat": 16.4396853,
+    "lng": 79.6198544,
+    "type": "place_of_worship",
+    "name": "Anjaneya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5438539,
+    "lng": 79.9119019,
+    "type": "place_of_worship",
+    "name": "Anjaneya swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.4398577,
+    "lng": 79.6196488,
+    "type": "place_of_worship",
+    "name": "Ayyapa Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2003735,
+    "lng": 80.055705,
+    "type": "bus_station",
+    "name": "Bus Parking",
+    "name_en": null
+  },
+  {
+    "lat": 16.4806459,
+    "lng": 79.886217,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.5421945,
+    "lng": 79.9033953,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.5202972,
+    "lng": 79.9084514,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.2324974,
+    "lng": 80.0580303,
+    "type": "place_of_worship",
+    "name": "Islampet mosque",
+    "name_en": null
+  },
+  {
+    "lat": 16.2240172,
+    "lng": 80.0491468,
+    "type": "attraction",
+    "name": "Jupalli Center",
+    "name_en": null
+  },
+  {
+    "lat": 16.5392979,
+    "lng": 79.9051435,
+    "type": "place_of_worship",
+    "name": "Lutheran church",
+    "name_en": null
+  },
+  {
+    "lat": 16.2432597,
+    "lng": 80.0532644,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.4400047,
+    "lng": 79.6198484,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.2306245,
+    "lng": 80.0622649,
+    "type": "place_of_worship",
+    "name": "Moti masjead",
+    "name_en": null
+  },
+  {
+    "lat": 16.2253203,
+    "lng": 80.065488,
+    "type": "bus_station",
+    "name": "Narasaraopet bus station",
+    "name_en": null
+  },
+  {
+    "lat": 16.4393608,
+    "lng": 79.6181985,
+    "type": "place_of_worship",
+    "name": "Polleramma Talli Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2396224,
+    "lng": 80.0383261,
+    "type": "bus_station",
+    "name": "Reddy Nagar Busstop",
+    "name_en": null
+  },
+  {
+    "lat": 16.4405774,
+    "lng": 79.619904,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.406753,
+    "lng": 79.5903795,
+    "type": "place_of_worship",
+    "name": "Sri Nidanampati Sri Lakshmi Ammavaru",
+    "name_en": null
+  },
+  {
+    "lat": 16.2260545,
+    "lng": 80.0501442,
+    "type": "attraction",
+    "name": "Sri Srinivasa Cement",
+    "name_en": null
+  },
+  {
+    "lat": 16.2365683,
+    "lng": 80.051613,
+    "type": "attraction",
+    "name": "Statue",
+    "name_en": null
+  },
+  {
+    "lat": 16.5454862,
+    "lng": 79.9043393,
+    "type": "place_of_worship",
+    "name": "Telugu baptist church",
+    "name_en": null
+  },
+  {
+    "lat": 16.3384226,
+    "lng": 80.0189352,
+    "type": "place_of_worship",
+    "name": "polaru  amma",
+    "name_en": null
+  }
+]

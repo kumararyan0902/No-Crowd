@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Agatti Airport",
+    "type": "airport",
+    "lat": 10.8230396,
+    "lng": 72.1751757,
+    "popularity": 3
+  },
+  {
+    "name": "Lagoon Beach",
+    "type": "beach",
+    "lat": 10.8780741,
+    "lng": 72.2016795,
+    "popularity": 1
+  },
+  {
+    "name": "sport's beach",
+    "type": "beach",
+    "lat": 10.8333115,
+    "lng": 72.18063,
+    "popularity": 1
+  },
+  {
+    "name": "Jumma Masjid",
+    "type": "place_of_worship",
+    "lat": 11.6910299,
+    "lng": 72.7125779,
+    "popularity": 1
+  },
+  {
+    "name": "Mosque",
+    "type": "place_of_worship",
+    "lat": 10.8678947,
+    "lng": 72.1979677,
+    "popularity": 1
+  }
+]

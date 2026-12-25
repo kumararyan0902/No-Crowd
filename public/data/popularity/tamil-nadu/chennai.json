@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Chennai International Airport",
+    "type": "airport",
+    "lat": 12.993374,
+    "lng": 80.1725867,
+    "popularity": 3
+  },
+  {
+    "name": "Fort St. George",
+    "type": "attraction",
+    "lat": 13.0798616,
+    "lng": 80.2846692,
+    "popularity": 3
+  },
+  {
+    "name": "Guindy National Park",
+    "type": "attraction",
+    "lat": 13.000005,
+    "lng": 80.2280448,
+    "popularity": 3
+  },
+  {
+    "name": "Valluvar Kottam",
+    "type": "attraction",
+    "lat": 13.0540762,
+    "lng": 80.2418275,
+    "popularity": 2
+  },
+  {
+    "name": "Birla Planetarium",
+    "type": "attraction",
+    "lat": 13.0119591,
+    "lng": 80.2440161,
+    "popularity": 2
+  },
+  {
+    "name": "Vivekanandar Illam",
+    "type": "attraction",
+    "lat": 13.0495712,
+    "lng": 80.2802712,
+    "popularity": 2
+  },
+  {
+    "name": "Elliots Beach",
+    "type": "beach",
+    "lat": 12.9978811,
+    "lng": 80.2718515,
+    "popularity": 2
+  },
+  {
+    "name": "Arupadaiveedu Temple Beach",
+    "type": "beach",
+    "lat": 12.9890268,
+    "lng": 80.269678,
+    "popularity": 1
+  },
+  {
+    "name": "Neelangarai Beach",
+    "type": "beach",
+    "lat": 12.947597,
+    "lng": 80.2614998,
+    "popularity": 1
+  },
+  {
+    "name": "Tiruvottiyur Beach",
+    "type": "beach",
+    "lat": 13.1622037,
+    "lng": 80.3086289,
+    "popularity": 1
+  },
+  {
+    "name": "Chennai Mofussil Bus Terminus",
+    "type": "bus_station",
+    "lat": 13.0659961,
+    "lng": 80.205634,
+    "popularity": 2
+  },
+  {
+    "name": "Ambattur Estate Bus Terminus",
+    "type": "bus_station",
+    "lat": 13.0994793,
+    "lng": 80.1696344,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Shed",
+    "type": "bus_station",
+    "lat": 12.9880994,
+    "lng": 80.22373,
+    "popularity": 2
+  },
+  {
+    "name": "Mogappair West Bus Terminus",
+    "type": "bus_station",
+    "lat": 13.0822086,
+    "lng": 80.1704109,
+    "popularity": 2
+  },
+  {
+    "name": "Taramani",
+    "type": "bus_station",
+    "lat": 12.9855115,
+    "lng": 80.2405569,
+    "popularity": 2
+  },
+  {
+    "name": "Ampa Skywalk",
+    "type": "market",
+    "lat": 13.0735534,
+    "lng": 80.2214987,
+    "popularity": 2
+  },
+  {
+    "name": "Burma Bazaar",
+    "type": "market",
+    "lat": 13.0920888,
+    "lng": 80.2917198,
+    "popularity": 2
+  },
+  {
+    "name": "Chennai Citi Center Mall",
+    "type": "market",
+    "lat": 13.0430246,
+    "lng": 80.2738705,
+    "popularity": 2
+  },
+  {
+    "name": "Express Avenue Mall",
+    "type": "market",
+    "lat": 13.0586461,
+    "lng": 80.2641867,
+    "popularity": 2
+  },
+  {
+    "name": "Alsa Mall Shopping Complex",
+    "type": "market",
+    "lat": 13.0686635,
+    "lng": 80.2572129,
+    "popularity": 2
+  },
+  {
+    "name": "Chennai Government Museum",
+    "type": "museum",
+    "lat": 13.0712808,
+    "lng": 80.2570433,
+    "popularity": 3
+  },
+  {
+    "name": "Chennai Railway Museum",
+    "type": "museum",
+    "lat": 13.1004324,
+    "lng": 80.2087325,
+    "popularity": 2
+  },
+  {
+    "name": "Tamilnadu Police Museum",
+    "type": "museum",
+    "lat": 13.0739125,
+    "lng": 80.2628321,
+    "popularity": 2
+  },
+  {
+    "name": "National Art Gallery, Chennai",
+    "type": "museum",
+    "lat": 13.069444,
+    "lng": 80.255833,
+    "popularity": 2
+  },
+  {
+    "name": "Chennai Lighthouse Museum",
+    "type": "museum",
+    "lat": 13.0396588,
+    "lng": 80.2794742,
+    "popularity": 1
+  },
+  {
+    "name": "Puratchi Thalaivar Dr. M. G. Ramachandran Central",
+    "type": "station",
+    "lat": 13.0824232,
+    "lng": 80.2759622,
+    "popularity": 3
+  },
+  {
+    "name": "Chennai Egmore",
+    "type": "station",
+    "lat": 13.0777493,
+    "lng": 80.2612572,
+    "popularity": 3
+  },
+  {
+    "name": "Alandur",
+    "type": "station",
+    "lat": 13.0042558,
+    "lng": 80.2014525,
+    "popularity": 2
+  },
+  {
+    "name": "Guindy",
+    "type": "station",
+    "lat": 13.0086685,
+    "lng": 80.2126063,
+    "popularity": 2
+  },
+  {
+    "name": "St. Thomas Mount MRTS",
+    "type": "station",
+    "lat": 12.9952572,
+    "lng": 80.1989299,
+    "popularity": 2
+  },
+  {
+    "name": "St. Thomas Cathedral Basilica",
+    "type": "place_of_worship",
+    "lat": 13.0335889,
+    "lng": 80.2777851,
+    "popularity": 3
+  },
+  {
+    "name": "Kapaleeshwarar Temple",
+    "type": "place_of_worship",
+    "lat": 13.0334336,
+    "lng": 80.268696,
+    "popularity": 3
+  },
+  {
+    "name": "St. Thomas Mount",
+    "type": "place_of_worship",
+    "lat": 13.0051152,
+    "lng": 80.1934952,
+    "popularity": 3
+  },
+  {
+    "name": "Sri Parthasarathy Koil",
+    "type": "place_of_worship",
+    "lat": 13.053974,
+    "lng": 80.2764613,
+    "popularity": 3
+  },
+  {
+    "name": "Thousand Lights Mosque",
+    "type": "place_of_worship",
+    "lat": 13.0550988,
+    "lng": 80.255239,
+    "popularity": 3
+  }
+]

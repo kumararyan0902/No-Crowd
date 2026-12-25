@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Ondwa Airport",
+    "type": "airport",
+    "lat": 25.1427315,
+    "lng": 74.6119255,
+    "popularity": 2
+  },
+  {
+    "name": "Roadways Bus Stop",
+    "type": "bus_station",
+    "lat": 25.3528107,
+    "lng": 74.6403939,
+    "popularity": 2
+  },
+  {
+    "name": "Cloth Market",
+    "type": "market",
+    "lat": 25.3429768,
+    "lng": 74.6295046,
+    "popularity": 1
+  },
+  {
+    "name": "Shaam Ki Sabji Mandi",
+    "type": "market",
+    "lat": 25.3495859,
+    "lng": 74.6333364,
+    "popularity": 1
+  },
+  {
+    "name": "maru complex",
+    "type": "market",
+    "lat": 25.6208061,
+    "lng": 74.9247968,
+    "popularity": 1
+  },
+  {
+    "name": "Bhilwara",
+    "type": "station",
+    "lat": 25.3451794,
+    "lng": 74.6314997,
+    "popularity": 2
+  },
+  {
+    "name": "Gulabpura",
+    "type": "station",
+    "lat": 25.9025321,
+    "lng": 74.6555833,
+    "popularity": 2
+  },
+  {
+    "name": "Hamirgarh",
+    "type": "station",
+    "lat": 25.1874787,
+    "lng": 74.6175833,
+    "popularity": 2
+  },
+  {
+    "name": "Mandalgarh",
+    "type": "station",
+    "lat": 25.1942551,
+    "lng": 75.0811226,
+    "popularity": 2
+  },
+  {
+    "name": "Bhojaras",
+    "type": "station",
+    "lat": 25.78885,
+    "lng": 74.6344667,
+    "popularity": 2
+  },
+  {
+    "name": "Mahakal and two other temples",
+    "type": "place_of_worship",
+    "lat": 25.1566583,
+    "lng": 75.3280194,
+    "popularity": 2
+  },
+  {
+    "name": "Dadidham",
+    "type": "place_of_worship",
+    "lat": 25.3218374,
+    "lng": 74.6405368,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir Tunguch Ka Kheda",
+    "type": "place_of_worship",
+    "lat": 25.3319387,
+    "lng": 74.0649253,
+    "popularity": 1
+  },
+  {
+    "name": "Majar",
+    "type": "place_of_worship",
+    "lat": 25.3435232,
+    "lng": 74.6364819,
+    "popularity": 1
+  },
+  {
+    "name": "Shyam Mandir",
+    "type": "place_of_worship",
+    "lat": 25.331654,
+    "lng": 74.6407041,
+    "popularity": 1
+  }
+]

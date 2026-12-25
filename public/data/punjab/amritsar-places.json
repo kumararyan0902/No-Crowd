@@ -1,0 +1,709 @@
+[
+  {
+    "lat": 31.7085852,
+    "lng": 74.8004474,
+    "type": "airport",
+    "name": "Sri Guru Ram Dass Jee International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 31.5604173,
+    "lng": 75.341191,
+    "type": "airport",
+    "name": "Beas Jallowal Airport",
+    "name_en": null
+  },
+  {
+    "lat": 31.6208537,
+    "lng": 74.8801304,
+    "type": "attraction",
+    "name": "Jallianwala Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 31.6271122,
+    "lng": 74.8604078,
+    "type": "attraction",
+    "name": "Gobindgarh Fort",
+    "name_en": null
+  },
+  {
+    "lat": 31.6388204,
+    "lng": 74.8792493,
+    "type": "attraction",
+    "name": "Company Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 31.6057432,
+    "lng": 74.9331628,
+    "type": "attraction",
+    "name": "Golden Gate",
+    "name_en": null
+  },
+  {
+    "lat": 31.6437328,
+    "lng": 74.8128239,
+    "type": "attraction",
+    "name": "Sadda Pind",
+    "name_en": null
+  },
+  {
+    "lat": 31.6301309,
+    "lng": 74.8839284,
+    "type": "bus_station",
+    "name": "Amritsar Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 31.5539607,
+    "lng": 75.2682686,
+    "type": "bus_station",
+    "name": "Baba Bakala",
+    "name_en": null
+  },
+  {
+    "lat": 31.6459463,
+    "lng": 74.8233323,
+    "type": "bus_station",
+    "name": "RAM TIRTH ROAD BYPASS",
+    "name_en": null
+  },
+  {
+    "lat": 31.67081,
+    "lng": 74.7557286,
+    "type": "bus_station",
+    "name": "RAM TIRTH ROAD BYPASS",
+    "name_en": null
+  },
+  {
+    "lat": 31.6390521,
+    "lng": 74.8909631,
+    "type": "market",
+    "name": "Celebration Mall",
+    "name_en": null
+  },
+  {
+    "lat": 31.623247,
+    "lng": 74.8792556,
+    "type": "market",
+    "name": "Dharam Singh Market",
+    "name_en": null
+  },
+  {
+    "lat": 31.6420684,
+    "lng": 74.8762429,
+    "type": "market",
+    "name": "Nehru Complex",
+    "name_en": null
+  },
+  {
+    "lat": 31.6992094,
+    "lng": 74.8221211,
+    "type": "market",
+    "name": "OMAX mall",
+    "name_en": null
+  },
+  {
+    "lat": 31.6257024,
+    "lng": 74.87905,
+    "type": "museum",
+    "name": "Partition Museum",
+    "name_en": null
+  },
+  {
+    "lat": 31.64394,
+    "lng": 74.8755813,
+    "type": "museum",
+    "name": "Bhai Vir Singh Memorial House",
+    "name_en": null
+  },
+  {
+    "lat": 31.6206274,
+    "lng": 74.8771665,
+    "type": "museum",
+    "name": "Central Sikh Museum",
+    "name_en": null
+  },
+  {
+    "lat": 31.5945497,
+    "lng": 74.6066213,
+    "type": "station",
+    "name": "Attari",
+    "name_en": null
+  },
+  {
+    "lat": 31.5202811,
+    "lng": 75.2913365,
+    "type": "station",
+    "name": "Beas Junction",
+    "name_en": null
+  },
+  {
+    "lat": 31.5560058,
+    "lng": 75.1833663,
+    "type": "station",
+    "name": "Butari",
+    "name_en": null
+  },
+  {
+    "lat": 31.5892298,
+    "lng": 75.0568715,
+    "type": "station",
+    "name": "Jandiala",
+    "name_en": null
+  },
+  {
+    "lat": 31.6126164,
+    "lng": 74.9665763,
+    "type": "station",
+    "name": "Manawala",
+    "name_en": null
+  },
+  {
+    "lat": 31.6199787,
+    "lng": 74.8765281,
+    "type": "place_of_worship",
+    "name": "Shri Harmandir Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.620716,
+    "lng": 74.8753916,
+    "type": "place_of_worship",
+    "name": "Sri Akal Takht Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6272239,
+    "lng": 74.8674139,
+    "type": "place_of_worship",
+    "name": "Shri Durgiana Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6173056,
+    "lng": 74.8771111,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Atal",
+    "name_en": null
+  },
+  {
+    "lat": 31.6769661,
+    "lng": 74.7547304,
+    "type": "place_of_worship",
+    "name": "Shri Ram Tirath",
+    "name_en": null
+  },
+  {
+    "lat": 31.555438,
+    "lng": 75.264062,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Bakala Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.5724973,
+    "lng": 75.1219312,
+    "type": "station",
+    "name": "Tangra",
+    "name_en": null
+  },
+  {
+    "lat": 31.6661832,
+    "lng": 74.9325069,
+    "type": "station",
+    "name": "Verka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 31.6222109,
+    "lng": 74.7947718,
+    "type": "station",
+    "name": "Chheharta",
+    "name_en": null
+  },
+  {
+    "lat": 31.619109,
+    "lng": 74.87644,
+    "type": "place_of_worship",
+    "name": "Asthan Baba Deep Singh Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.6371065,
+    "lng": 74.8610011,
+    "type": "place_of_worship",
+    "name": "Mata Lal Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6086,
+    "lng": 74.8925,
+    "type": "place_of_worship",
+    "name": "Toot Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.8112076,
+    "lng": 74.9433527,
+    "type": "station",
+    "name": "Kotla Gujran",
+    "name_en": null
+  },
+  {
+    "lat": 31.9632364,
+    "lng": 74.9269213,
+    "type": "station",
+    "name": "Ramdas",
+    "name_en": null
+  },
+  {
+    "lat": 31.8596356,
+    "lng": 74.8695741,
+    "type": "place_of_worship",
+    "name": "Gurdwara Bakhshish Dham",
+    "name_en": null
+  },
+  {
+    "lat": 31.728871,
+    "lng": 75.0157735,
+    "type": "station",
+    "name": "Kathunangal",
+    "name_en": null
+  },
+  {
+    "lat": 31.758469,
+    "lng": 74.9490841,
+    "type": "station",
+    "name": "Majitha",
+    "name_en": null
+  },
+  {
+    "lat": 31.6332129,
+    "lng": 74.8671432,
+    "type": "station",
+    "name": "Amritsar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 31.6089352,
+    "lng": 74.8643374,
+    "type": "station",
+    "name": "Bhagtanwala",
+    "name_en": null
+  },
+  {
+    "lat": 31.8636479,
+    "lng": 74.9414924,
+    "type": "station",
+    "name": "Fatehgarh Churian",
+    "name_en": null
+  },
+  {
+    "lat": 31.613137,
+    "lng": 74.639863,
+    "type": "place_of_worship",
+    "name": "Gurdwara Bakhshish Dham",
+    "name_en": null
+  },
+  {
+    "lat": 31.6060176,
+    "lng": 74.6840888,
+    "type": "station",
+    "name": "Gurusar Sutlani",
+    "name_en": null
+  },
+  {
+    "lat": 31.5327389,
+    "lng": 74.8993808,
+    "type": "station",
+    "name": "Gohlwar Varpal",
+    "name_en": null
+  },
+  {
+    "lat": 31.7728969,
+    "lng": 75.1027684,
+    "type": "station",
+    "name": "Jaintipura",
+    "name_en": null
+  },
+  {
+    "lat": 31.6124026,
+    "lng": 74.7285104,
+    "type": "station",
+    "name": "Khasa",
+    "name_en": null
+  },
+  {
+    "lat": 31.5701336,
+    "lng": 74.8904243,
+    "type": "station",
+    "name": "Sangrana Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6191598,
+    "lng": 74.7930049,
+    "type": "place_of_worship",
+    "name": "Gurdwara Chheharta Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6496091,
+    "lng": 74.8863179,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Har Rai Sahib Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.5413031,
+    "lng": 75.2396127,
+    "type": "station",
+    "name": "Baba Bakala Raiya",
+    "name_en": null
+  },
+  {
+    "lat": 31.6449649,
+    "lng": 74.8889159,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Kalgidhar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6203774,
+    "lng": 74.8758493,
+    "type": "place_of_worship",
+    "name": "Darshani Deohari",
+    "name_en": null
+  },
+  {
+    "lat": 31.6197265,
+    "lng": 74.8773324,
+    "type": "place_of_worship",
+    "name": "DukhBhanjni Beri Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6363541,
+    "lng": 74.8271331,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.7844267,
+    "lng": 74.8379342,
+    "type": "place_of_worship",
+    "name": "Guru Ka Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 31.6108548,
+    "lng": 75.2882215,
+    "type": "place_of_worship",
+    "name": "Gurudwara Baba Janda Wala sahib ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.6173279,
+    "lng": 74.8771427,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Atal Rai Sahib Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.6243124,
+    "lng": 74.8768712,
+    "type": "place_of_worship",
+    "name": "Gurudwara Santokh Sar",
+    "name_en": null
+  },
+  {
+    "lat": 31.555186,
+    "lng": 75.2644088,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shri Guru Teg Bahadur Ji, Baba Bakala Sahib ਗੁਰੂਦੁਆਰਾ ਸ਼੍ਰੀ ਗੁਰੂ ਤੇਗ ਬਹਾਦੁਰ ਜੀ, ਬਾਬਾ ਬਕਾਲਾ ਸਾਹਿਬ",
+    "name_en": null
+  },
+  {
+    "lat": 31.7032096,
+    "lng": 75.2053863,
+    "type": "place_of_worship",
+    "name": "Baba Marhana Sahib Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.620826,
+    "lng": 74.87659,
+    "type": "place_of_worship",
+    "name": "Ber Baba Buddha Sahib Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.6218427,
+    "lng": 74.8742612,
+    "type": "place_of_worship",
+    "name": "Crazy tree",
+    "name_en": null
+  },
+  {
+    "lat": 31.7268981,
+    "lng": 75.0397007,
+    "type": "place_of_worship",
+    "name": "Baba Buda Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6615006,
+    "lng": 74.8262112,
+    "type": "place_of_worship",
+    "name": "Gurdwara Adalat Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6127966,
+    "lng": 74.7994469,
+    "type": "place_of_worship",
+    "name": "Gurdwara Guru Ki Wadali",
+    "name_en": null
+  },
+  {
+    "lat": 31.7331875,
+    "lng": 75.0583364,
+    "type": "place_of_worship",
+    "name": "Gurudawara",
+    "name_en": null
+  },
+  {
+    "lat": 31.6980748,
+    "lng": 75.2086459,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.6673514,
+    "lng": 74.6587871,
+    "type": "place_of_worship",
+    "name": "Gurudwara Baba Sadhu Sikh Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.6152277,
+    "lng": 74.8810417,
+    "type": "place_of_worship",
+    "name": "Gurudwara Bibeksar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6129579,
+    "lng": 74.8802298,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shahidan",
+    "name_en": null
+  },
+  {
+    "lat": 31.5985699,
+    "lng": 74.605517,
+    "type": "place_of_worship",
+    "name": "Neeldhari Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.6005781,
+    "lng": 74.6061046,
+    "type": "place_of_worship",
+    "name": "Panchayati Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.6049357,
+    "lng": 74.5777199,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6012236,
+    "lng": 74.6060974,
+    "type": "place_of_worship",
+    "name": "Shivala Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6369926,
+    "lng": 74.867192,
+    "type": "place_of_worship",
+    "name": "St Paul's church",
+    "name_en": null
+  },
+  {
+    "lat": 31.6484346,
+    "lng": 74.8988378,
+    "type": "place_of_worship",
+    "name": "Baba Sher Singh Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.6669012,
+    "lng": 75.2478828,
+    "type": "place_of_worship",
+    "name": "Damdami Taksal",
+    "name_en": null
+  },
+  {
+    "lat": 31.6469243,
+    "lng": 74.8896299,
+    "type": "place_of_worship",
+    "name": "Gopal Mandir-Sri Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.6182295,
+    "lng": 74.8759206,
+    "type": "place_of_worship",
+    "name": "Gurdwara Kaulsar Sahib Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.6241123,
+    "lng": 74.8789199,
+    "type": "place_of_worship",
+    "name": "Gurdwara Saragarhi Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6668821,
+    "lng": 74.6829079,
+    "type": "place_of_worship",
+    "name": "Guru Hargobind Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6602843,
+    "lng": 75.0825197,
+    "type": "place_of_worship",
+    "name": "Gurudiwara Jiwan pandher",
+    "name_en": null
+  },
+  {
+    "lat": 31.6472818,
+    "lng": 74.8953895,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sadh Sangat",
+    "name_en": null
+  },
+  {
+    "lat": 31.6278562,
+    "lng": 74.8667674,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6704632,
+    "lng": 74.8756934,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.6266241,
+    "lng": 74.8783515,
+    "type": "place_of_worship",
+    "name": "Jama Masjid Jaan Mohammad",
+    "name_en": null
+  },
+  {
+    "lat": 31.6238514,
+    "lng": 74.8795652,
+    "type": "attraction",
+    "name": "Maharaja Ranjit Singh",
+    "name_en": null
+  },
+  {
+    "lat": 31.5652098,
+    "lng": 75.0746899,
+    "type": "place_of_worship",
+    "name": "Phalah Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.6427447,
+    "lng": 74.8977493,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6466702,
+    "lng": 74.8775498,
+    "type": "place_of_worship",
+    "name": "Shri Bijli Pehelwan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6893622,
+    "lng": 74.7058041,
+    "type": "place_of_worship",
+    "name": "baba jago sahib gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.5246686,
+    "lng": 75.2437946,
+    "type": "place_of_worship",
+    "name": "ਗੁਰੂਦਵਾਰਾ ਬਾਬਾ ਰੂੜਾ ਸਾਹਿਬ ਜੀ, ਚੀਮਾਂ ਬਾਠ। Gurudwara Baba Ruda Ji, Cheema Bath",
+    "name_en": null
+  },
+  {
+    "lat": 31.6312509,
+    "lng": 74.8784982,
+    "type": "place_of_worship",
+    "name": "Christ Church Cathedral",
+    "name_en": null
+  },
+  {
+    "lat": 31.8787227,
+    "lng": 74.8699872,
+    "type": "attraction",
+    "name": "Gurdev singh sandhu niwas",
+    "name_en": null
+  },
+  {
+    "lat": 31.6490895,
+    "lng": 74.8696021,
+    "type": "attraction",
+    "name": "Maqbool house",
+    "name_en": null
+  },
+  {
+    "lat": 31.6372886,
+    "lng": 74.5549613,
+    "type": "attraction",
+    "name": "Pul Kanjri War Memorial",
+    "name_en": null
+  },
+  {
+    "lat": 31.8406083,
+    "lng": 74.7629369,
+    "type": "attraction",
+    "name": "Tehsil Office",
+    "name_en": null
+  },
+  {
+    "lat": 31.6087122,
+    "lng": 74.892781,
+    "type": "place_of_worship",
+    "name": "Toot Sahib Gurdwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.5400093,
+    "lng": 75.2315286,
+    "type": "place_of_worship",
+    "name": "vadha gurdwara",
+    "name_en": null
+  }
+]

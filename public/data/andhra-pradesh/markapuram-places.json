@@ -1,0 +1,940 @@
+[
+  {
+    "lat": 15.4475642,
+    "lng": 79.131675,
+    "type": "bus_station",
+    "name": "1.32 Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.155186,
+    "lng": 79.4300182,
+    "type": "bus_station",
+    "name": "APSRTC BUS STATION , PULLALACHERUVU",
+    "name_en": null
+  },
+  {
+    "lat": 15.4000852,
+    "lng": 79.5098849,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Kanigiri",
+    "name_en": null
+  },
+  {
+    "lat": 15.4461124,
+    "lng": 79.1303602,
+    "type": "bus_station",
+    "name": "Bus",
+    "name_en": null
+  },
+  {
+    "lat": 15.4475657,
+    "lng": 79.1316606,
+    "type": "bus_station",
+    "name": "English",
+    "name_en": null
+  },
+  {
+    "lat": 15.5928238,
+    "lng": 79.1126718,
+    "type": "station",
+    "name": "Cumbum",
+    "name_en": null
+  },
+  {
+    "lat": 15.7152836,
+    "lng": 79.3036478,
+    "type": "station",
+    "name": "Markapur Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.3950601,
+    "lng": 78.8265802,
+    "type": "station",
+    "name": "Diguvametta",
+    "name_en": null
+  },
+  {
+    "lat": 15.379383,
+    "lng": 78.926331,
+    "type": "station",
+    "name": "Giddalur",
+    "name_en": null
+  },
+  {
+    "lat": 15.4081185,
+    "lng": 78.9903521,
+    "type": "station",
+    "name": "Yadavalli",
+    "name_en": null
+  },
+  {
+    "lat": 15.0889489,
+    "lng": 79.2014665,
+    "type": "place_of_worship",
+    "name": "Bhairavakona",
+    "name_en": null
+  },
+  {
+    "lat": 16.0069892,
+    "lng": 79.4332639,
+    "type": "place_of_worship",
+    "name": "Thiripurantakesvararar Temple, Tripuranthakam",
+    "name_en": null
+  },
+  {
+    "lat": 15.7388892,
+    "lng": 79.2716228,
+    "type": "place_of_worship",
+    "name": "Chennakesava Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.369833,
+    "lng": 79.4874688,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.6210915,
+    "lng": 79.3740529,
+    "type": "place_of_worship",
+    "name": "Velugonda Venkateswara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.5520279,
+    "lng": 79.0721054,
+    "type": "station",
+    "name": "Jaggambhotla Krishnapuram",
+    "name_en": null
+  },
+  {
+    "lat": 15.453136,
+    "lng": 79.038153,
+    "type": "station",
+    "name": "Somidevipalle",
+    "name_en": null
+  },
+  {
+    "lat": 15.6563567,
+    "lng": 79.2090491,
+    "type": "station",
+    "name": "Tarlupadu",
+    "name_en": null
+  },
+  {
+    "lat": 15.4247308,
+    "lng": 79.011311,
+    "type": "station",
+    "name": "Gudimetta",
+    "name_en": null
+  },
+  {
+    "lat": 15.3725561,
+    "lng": 78.8824727,
+    "type": "station",
+    "name": "Kistamasettipalli",
+    "name_en": null
+  },
+  {
+    "lat": 15.8164945,
+    "lng": 79.2234224,
+    "type": "bus_station",
+    "name": "APSRTC BUS STOP , PEDDA ARAVEEDU",
+    "name_en": null
+  },
+  {
+    "lat": 15.5795795,
+    "lng": 79.1092874,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Cumbum",
+    "name_en": null
+  },
+  {
+    "lat": 15.9080893,
+    "lng": 79.0938152,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Dornala",
+    "name_en": null
+  },
+  {
+    "lat": 15.3788253,
+    "lng": 78.9338564,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Giddalur",
+    "name_en": null
+  },
+  {
+    "lat": 15.7335367,
+    "lng": 79.2682476,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Markapuram",
+    "name_en": null
+  },
+  {
+    "lat": 15.1003153,
+    "lng": 79.4122446,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Pamuru",
+    "name_en": null
+  },
+  {
+    "lat": 15.6024402,
+    "lng": 79.6066029,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Podili",
+    "name_en": null
+  },
+  {
+    "lat": 16.0020568,
+    "lng": 79.4563922,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Tripuranthakam",
+    "name_en": null
+  },
+  {
+    "lat": 16.0399631,
+    "lng": 79.3048912,
+    "type": "bus_station",
+    "name": "APSRTC Bus Station , Yerragondapalem",
+    "name_en": null
+  },
+  {
+    "lat": 15.0500274,
+    "lng": 79.6114127,
+    "type": "bus_station",
+    "name": "Akkampeta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.0641782,
+    "lng": 79.5443412,
+    "type": "bus_station",
+    "name": "Appamambhapuram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.1058009,
+    "lng": 79.5760041,
+    "type": "bus_station",
+    "name": "Ayyavaripalle Junction  Road Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.551384,
+    "lng": 79.1026244,
+    "type": "bus_station",
+    "name": "Bestavaripeta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5408509,
+    "lng": 79.0990031,
+    "type": "bus_station",
+    "name": "Bestawaripeta Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2599328,
+    "lng": 78.982472,
+    "type": "bus_station",
+    "name": "Bhavapuram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2017385,
+    "lng": 79.4520533,
+    "type": "bus_station",
+    "name": "Bhumireddipalle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.0745806,
+    "lng": 79.6090889,
+    "type": "bus_station",
+    "name": "Bodavada Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.0865892,
+    "lng": 79.5221594,
+    "type": "bus_station",
+    "name": "Botla Gudur Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.1832124,
+    "lng": 79.2786847,
+    "type": "bus_station",
+    "name": "Chandrasekharapuram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.0422651,
+    "lng": 78.9555972,
+    "type": "bus_station",
+    "name": "China Arutla Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3847852,
+    "lng": 79.5417876,
+    "type": "bus_station",
+    "name": "China Irlapadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.961502,
+    "lng": 78.9998492,
+    "type": "bus_station",
+    "name": "Chintala Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5820493,
+    "lng": 79.1136113,
+    "type": "bus_station",
+    "name": "Cumbum X Roads Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.7958814,
+    "lng": 79.2568882,
+    "type": "bus_station",
+    "name": "Devarajugattu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.1714528,
+    "lng": 79.3769591,
+    "type": "bus_station",
+    "name": "Doddavenkatapalle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.514097,
+    "lng": 79.3571309,
+    "type": "bus_station",
+    "name": "Gayamvaripalle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.6077841,
+    "lng": 79.2244318,
+    "type": "bus_station",
+    "name": "Gollapalle / Rollamadugu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5683059,
+    "lng": 79.2085712,
+    "type": "bus_station",
+    "name": "Gollapalli / Rolugampadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2283451,
+    "lng": 79.3987218,
+    "type": "bus_station",
+    "name": "Guravajipeta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.397832,
+    "lng": 78.9428687,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4607292,
+    "lng": 79.407311,
+    "type": "bus_station",
+    "name": "Hanumathunipadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3623619,
+    "lng": 79.5781797,
+    "type": "bus_station",
+    "name": "Hazis Puram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.0904313,
+    "lng": 79.4576098,
+    "type": "bus_station",
+    "name": "Inimerla Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.0856307,
+    "lng": 79.5053593,
+    "type": "bus_station",
+    "name": "Isukatripuravaram Village Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5454718,
+    "lng": 79.1268917,
+    "type": "bus_station",
+    "name": "Kalagotla Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.0495166,
+    "lng": 79.5499096,
+    "type": "bus_station",
+    "name": "Kambaladinne Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3074174,
+    "lng": 79.4679553,
+    "type": "bus_station",
+    "name": "Kancharlavaripalli Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.1617437,
+    "lng": 79.3806335,
+    "type": "bus_station",
+    "name": "Kattakinda Palli BuS Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2690477,
+    "lng": 79.0005698,
+    "type": "bus_station",
+    "name": "Komarolu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.1775365,
+    "lng": 79.3375824,
+    "type": "bus_station",
+    "name": "Komatigunta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.0186186,
+    "lng": 79.5374292,
+    "type": "bus_station",
+    "name": "Kotta Mudivemula Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2242804,
+    "lng": 79.3715314,
+    "type": "bus_station",
+    "name": "Krishnapuram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3230483,
+    "lng": 79.4717335,
+    "type": "bus_station",
+    "name": "Lingareddy Palli Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3694235,
+    "lng": 79.4867779,
+    "type": "bus_station",
+    "name": "Machavaram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.1392168,
+    "lng": 79.3340099,
+    "type": "bus_station",
+    "name": "Mallapalem Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.1288968,
+    "lng": 79.4188102,
+    "type": "bus_station",
+    "name": "Manneru Brg Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2894133,
+    "lng": 79.5974685,
+    "type": "bus_station",
+    "name": "Marella Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.2353674,
+    "lng": 79.5537163,
+    "type": "bus_station",
+    "name": "Marrivemula Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.6190348,
+    "lng": 79.2065664,
+    "type": "bus_station",
+    "name": "Meerja Peta Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.4669079,
+    "lng": 79.3967697,
+    "type": "bus_station",
+    "name": "Moramvaripalle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.8058825,
+    "lng": 79.2617317,
+    "type": "bus_station",
+    "name": "N.S Agricultural College Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3547231,
+    "lng": 78.9600716,
+    "type": "place_of_worship",
+    "name": "Narasimha Swamy Temple , Podili Konda Palle",
+    "name_en": null
+  },
+  {
+    "lat": 16.0444153,
+    "lng": 78.9404887,
+    "type": "bus_station",
+    "name": "Nekkanti Jungle Ride Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.4069616,
+    "lng": 79.5012713,
+    "type": "bus_station",
+    "name": "Ongole Bus Stand, Kanigiri",
+    "name_en": null
+  },
+  {
+    "lat": 15.4037924,
+    "lng": 79.5042693,
+    "type": "bus_station",
+    "name": "Pamuru Bus Stand, Kanigiri",
+    "name_en": null
+  },
+  {
+    "lat": 15.2640926,
+    "lng": 79.4215229,
+    "type": "bus_station",
+    "name": "Pathapadu ( Kanigiri ) Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.329583,
+    "lng": 79.6247504,
+    "type": "bus_station",
+    "name": "Peda Alavala Padu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2031633,
+    "lng": 79.5820404,
+    "type": "bus_station",
+    "name": "Peda Irla Padu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2772931,
+    "lng": 79.5712076,
+    "type": "bus_station",
+    "name": "Pedacherlopalle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2488561,
+    "lng": 79.5848214,
+    "type": "bus_station",
+    "name": "Pedda Varimudugu  Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5594847,
+    "lng": 79.3223863,
+    "type": "bus_station",
+    "name": "Podili  X Roads",
+    "name_en": null
+  },
+  {
+    "lat": 15.5356627,
+    "lng": 79.5004194,
+    "type": "place_of_worship",
+    "name": "Poleramma Ammvari Temple , Irasalagundam",
+    "name_en": null
+  },
+  {
+    "lat": 15.5800431,
+    "lng": 79.5655636,
+    "type": "place_of_worship",
+    "name": "Poleramma Temple, Kambhalapadu",
+    "name_en": null
+  },
+  {
+    "lat": 15.4282342,
+    "lng": 79.5745814,
+    "type": "place_of_worship",
+    "name": "Punugodu Sri Parvathi Sametha Siddheswara Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3608551,
+    "lng": 79.6566836,
+    "type": "place_of_worship",
+    "name": "Ramalayam Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.6534931,
+    "lng": 79.2984072,
+    "type": "place_of_worship",
+    "name": "Ramalayam temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2290963,
+    "lng": 79.4603491,
+    "type": "bus_station",
+    "name": "Raviguntapalle  Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5596276,
+    "lng": 79.1663587,
+    "type": "bus_station",
+    "name": "Ravipadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5561702,
+    "lng": 79.1574065,
+    "type": "bus_station",
+    "name": "Salakalaveedu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.6885222,
+    "lng": 79.2425622,
+    "type": "bus_station",
+    "name": "Seetanagulavaram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.1882128,
+    "lng": 79.5410475,
+    "type": "bus_station",
+    "name": "Singupallli Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5229999,
+    "lng": 79.5272774,
+    "type": "place_of_worship",
+    "name": "Sivalayam , Peddarikatla",
+    "name_en": null
+  },
+  {
+    "lat": 15.4829766,
+    "lng": 79.5180067,
+    "type": "place_of_worship",
+    "name": "Sri  Sri Sri Bala Koteswara Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0018315,
+    "lng": 79.4455205,
+    "type": "place_of_worship",
+    "name": "Sri Anjaneya swamy and Nagendra Swamy temple, tripuranthakam",
+    "name_en": null
+  },
+  {
+    "lat": 15.9077574,
+    "lng": 79.2715144,
+    "type": "place_of_worship",
+    "name": "Sri Godralikonda Tirumalanatha Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.5148497,
+    "lng": 78.8686487,
+    "type": "place_of_worship",
+    "name": "Sri Nemali Gundla Ranganayakaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.6581962,
+    "lng": 79.2230867,
+    "type": "place_of_worship",
+    "name": "Sri Venugopla Swamy Devalayamu , Tarlupadu",
+    "name_en": null
+  },
+  {
+    "lat": 15.4265681,
+    "lng": 79.4543419,
+    "type": "bus_station",
+    "name": "Sriranga Puram Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.6576417,
+    "lng": 79.2227799,
+    "type": "bus_station",
+    "name": "Tarlupadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3810625,
+    "lng": 79.0331955,
+    "type": "bus_station",
+    "name": "Taticherla X Roads Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.1563847,
+    "lng": 79.4936156,
+    "type": "bus_station",
+    "name": "Tellagatla Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.4842382,
+    "lng": 79.3706804,
+    "type": "bus_station",
+    "name": "Thimmareddypalli Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.8788233,
+    "lng": 79.2875003,
+    "type": "bus_station",
+    "name": "Tokapalle Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.0072925,
+    "lng": 79.4354403,
+    "type": "place_of_worship",
+    "name": "Tripuranthakam Siva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1645489,
+    "lng": 79.4412246,
+    "type": "bus_station",
+    "name": "Vaggampalle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2390113,
+    "lng": 79.3759282,
+    "type": "bus_station",
+    "name": "Vangapadu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2760273,
+    "lng": 79.4679381,
+    "type": "bus_station",
+    "name": "Vangapadu X Roads Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.5301568,
+    "lng": 79.3394723,
+    "type": "bus_station",
+    "name": "Vemula Padu Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.3848367,
+    "lng": 78.9338721,
+    "type": "place_of_worship",
+    "name": "Venkateswara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3723656,
+    "lng": 78.9237027,
+    "type": "place_of_worship",
+    "name": "Vinaya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.6003767,
+    "lng": 79.605703,
+    "type": "place_of_worship",
+    "name": "sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0341211,
+    "lng": 78.9509091,
+    "type": "place_of_worship",
+    "name": "v",
+    "name_en": null
+  },
+  {
+    "lat": 16.0054024,
+    "lng": 79.4393118,
+    "type": "place_of_worship",
+    "name": "Aarya Vysya Annadana Satram",
+    "name_en": null
+  },
+  {
+    "lat": 15.4490294,
+    "lng": 79.0434857,
+    "type": "place_of_worship",
+    "name": "Amjemeya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.202468,
+    "lng": 79.203681,
+    "type": "place_of_worship",
+    "name": "Ankallamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3787442,
+    "lng": 79.2738395,
+    "type": "place_of_worship",
+    "name": "Bramham Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.621752,
+    "lng": 79.373674,
+    "type": "place_of_worship",
+    "name": "Gangamma Talli Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4445307,
+    "lng": 79.0867532,
+    "type": "place_of_worship",
+    "name": "Kasinayana Ashramam",
+    "name_en": null
+  },
+  {
+    "lat": 15.1754879,
+    "lng": 79.1823693,
+    "type": "place_of_worship",
+    "name": "Poleramma Thalli Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 15.4493665,
+    "lng": 79.0437578,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 15.909766,
+    "lng": 79.3122054,
+    "type": "place_of_worship",
+    "name": "Shivalayam , Bodireddipalle",
+    "name_en": null
+  },
+  {
+    "lat": 16.0887004,
+    "lng": 78.9749504,
+    "type": "place_of_worship",
+    "name": "Sri Istakameswari Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3716327,
+    "lng": 79.4875501,
+    "type": "place_of_worship",
+    "name": "Sri Kamakshidevi samaeta Ekambareswara Swami Devasthanam",
+    "name_en": null
+  },
+  {
+    "lat": 15.8963112,
+    "lng": 79.0880068,
+    "type": "place_of_worship",
+    "name": "Sri MahaLingeswara Swamy Vari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4429246,
+    "lng": 79.0850252,
+    "type": "place_of_worship",
+    "name": "Sri Mukteswara swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3780829,
+    "lng": 79.2735744,
+    "type": "place_of_worship",
+    "name": "Sri Ram Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4487713,
+    "lng": 79.0450016,
+    "type": "place_of_worship",
+    "name": "Sri Siddi Bramareswara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.185181,
+    "lng": 78.9943292,
+    "type": "place_of_worship",
+    "name": "Thirumalanadha Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.6226294,
+    "lng": 79.3735779,
+    "type": "place_of_worship",
+    "name": "Velugonda Brahmana Satram",
+    "name_en": null
+  },
+  {
+    "lat": 15.243758,
+    "lng": 79.0065004,
+    "type": "place_of_worship",
+    "name": "Yerrapalli Sri Ram nagar pattabhi Rama Swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1845119,
+    "lng": 78.9962239,
+    "type": "place_of_worship",
+    "name": "shivayya statue",
+    "name_en": null
+  },
+  {
+    "lat": 15.6539516,
+    "lng": 79.2979667,
+    "type": "place_of_worship",
+    "name": "sri anjaneya temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.6409939,
+    "lng": 79.3151336,
+    "type": "place_of_worship",
+    "name": "sri veerabhadra swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.5970037,
+    "lng": 79.6064931,
+    "type": "place_of_worship",
+    "name": "mazjeed",
+    "name_en": null
+  }
+]

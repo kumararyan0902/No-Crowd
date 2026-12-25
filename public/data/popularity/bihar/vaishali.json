@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Vaishali",
+    "type": "attraction",
+    "lat": 25.9865944,
+    "lng": 85.1255917,
+    "popularity": 3
+  },
+  {
+    "name": "Basarh",
+    "type": "attraction",
+    "lat": 25.983333,
+    "lng": 85.133333,
+    "popularity": 2
+  },
+  {
+    "name": "Raja Vishal ka Garh",
+    "type": "attraction",
+    "lat": 25.987126,
+    "lng": 85.126932,
+    "popularity": 2
+  },
+  {
+    "name": "Hajipur Bus Stop",
+    "type": "bus_station",
+    "lat": 25.7050933,
+    "lng": 85.2193176,
+    "popularity": 2
+  },
+  {
+    "name": "Cinekrishna Mall",
+    "type": "market",
+    "lat": 25.6941262,
+    "lng": 85.2116396,
+    "popularity": 1
+  },
+  {
+    "name": "Gopal Market",
+    "type": "market",
+    "lat": 25.6913544,
+    "lng": 85.210934,
+    "popularity": 1
+  },
+  {
+    "name": "Madaarpur Haat (pethiya)",
+    "type": "market",
+    "lat": 25.7364977,
+    "lng": 85.2019168,
+    "popularity": 1
+  },
+  {
+    "name": "Ranjan Market",
+    "type": "market",
+    "lat": 25.6584195,
+    "lng": 85.35517,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 25.6883493,
+    "lng": 85.2087144,
+    "popularity": 1
+  },
+  {
+    "name": "Vaishali Museum",
+    "type": "museum",
+    "lat": 25.9947377,
+    "lng": 85.115402,
+    "popularity": 1
+  },
+  {
+    "name": "Hajipur Junction",
+    "type": "station",
+    "lat": 25.7019167,
+    "lng": 85.2149445,
+    "popularity": 2
+  },
+  {
+    "name": "Bhagwanpur",
+    "type": "station",
+    "lat": 25.8583409,
+    "lng": 85.3012023,
+    "popularity": 2
+  },
+  {
+    "name": "Chak Sikandar",
+    "type": "station",
+    "lat": 25.6766597,
+    "lng": 85.364445,
+    "popularity": 2
+  },
+  {
+    "name": "Desari",
+    "type": "station",
+    "lat": 25.6678427,
+    "lng": 85.4085831,
+    "popularity": 2
+  },
+  {
+    "name": "Akshaywat Rai Nagar",
+    "type": "station",
+    "lat": 25.6887441,
+    "lng": 85.3140566,
+    "popularity": 2
+  },
+  {
+    "name": "Pataleshwar Mandir",
+    "type": "place_of_worship",
+    "lat": 25.6666667,
+    "lng": 85.2166667,
+    "popularity": 2
+  },
+  {
+    "name": "Bari Sangat Bihar",
+    "type": "place_of_worship",
+    "lat": 25.6667,
+    "lng": 85.2167,
+    "popularity": 2
+  },
+  {
+    "name": "Ramchaura Mandir",
+    "type": "place_of_worship",
+    "lat": 25.6666667,
+    "lng": 85.2166667,
+    "popularity": 2
+  },
+  {
+    "name": "Lal Keshwar Shiv Temple",
+    "type": "place_of_worship",
+    "lat": 25.7,
+    "lng": 85.2,
+    "popularity": 2
+  },
+  {
+    "name": "Paval Pagoda (Buddha's Relics stupa in Vaishali)",
+    "type": "place_of_worship",
+    "lat": 25.995824,
+    "lng": 85.1178713,
+    "popularity": 1
+  }
+]

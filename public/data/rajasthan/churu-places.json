@@ -1,0 +1,534 @@
+[
+  {
+    "lat": 28.6320792,
+    "lng": 75.3818448,
+    "type": "bus_station",
+    "name": "Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.2888373,
+    "lng": 74.9650125,
+    "type": "bus_station",
+    "name": "Churu Old Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.4432465,
+    "lng": 74.5059087,
+    "type": "bus_station",
+    "name": "Kachha/ Private Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.3751494,
+    "lng": 75.4547845,
+    "type": "bus_station",
+    "name": "Norangpura Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.4441115,
+    "lng": 74.5029924,
+    "type": "bus_station",
+    "name": "Roadways Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.4394464,
+    "lng": 74.4918841,
+    "type": "market",
+    "name": "Ladies Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.0689589,
+    "lng": 74.6246438,
+    "type": "station",
+    "name": "Ratangarh Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.2888645,
+    "lng": 74.9664018,
+    "type": "station",
+    "name": "Churu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.0335422,
+    "lng": 74.4779737,
+    "type": "station",
+    "name": "Rajaldesar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6315918,
+    "lng": 75.3863689,
+    "type": "station",
+    "name": "Sadulpur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.4378881,
+    "lng": 74.4785103,
+    "type": "station",
+    "name": "Sardarshahr",
+    "name_en": null
+  },
+  {
+    "lat": 27.7258499,
+    "lng": 74.7242568,
+    "type": "place_of_worship",
+    "name": "Salasar Balaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.2980556,
+    "lng": 74.9275,
+    "type": "place_of_worship",
+    "name": "Sethani ka Jhohara Churu",
+    "name_en": null
+  },
+  {
+    "lat": 28.6422249,
+    "lng": 75.3909226,
+    "type": "place_of_worship",
+    "name": "Maakka Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 28.0363939,
+    "lng": 74.3706443,
+    "type": "place_of_worship",
+    "name": "Parsneu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.2932984,
+    "lng": 74.9661912,
+    "type": "place_of_worship",
+    "name": "Tauhid Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 27.709355,
+    "lng": 74.4642899,
+    "type": "station",
+    "name": "Sujangarh",
+    "name_en": null
+  },
+  {
+    "lat": 28.2367588,
+    "lng": 74.920777,
+    "type": "station",
+    "name": "Depalsar",
+    "name_en": null
+  },
+  {
+    "lat": 28.4598386,
+    "lng": 75.1661594,
+    "type": "station",
+    "name": "Dudhwakhara",
+    "name_en": null
+  },
+  {
+    "lat": 28.7658417,
+    "lng": 75.513767,
+    "type": "station",
+    "name": "Jhunpa",
+    "name_en": null
+  },
+  {
+    "lat": 28.8935136,
+    "lng": 75.290577,
+    "type": "station",
+    "name": "Sidmukh",
+    "name_en": null
+  },
+  {
+    "lat": 28.3685157,
+    "lng": 75.0751602,
+    "type": "station",
+    "name": "Aslu",
+    "name_en": null
+  },
+  {
+    "lat": 28.5800647,
+    "lng": 75.3232841,
+    "type": "station",
+    "name": "Dokwa",
+    "name_en": null
+  },
+  {
+    "lat": 28.1537822,
+    "lng": 74.5467853,
+    "type": "station",
+    "name": "Golsar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5317616,
+    "lng": 75.2679792,
+    "type": "station",
+    "name": "Hadyal",
+    "name_en": null
+  },
+  {
+    "lat": 28.569187,
+    "lng": 75.4911001,
+    "type": "station",
+    "name": "Harpalu",
+    "name_en": null
+  },
+  {
+    "lat": 28.1957887,
+    "lng": 74.8405698,
+    "type": "station",
+    "name": "Juharpura",
+    "name_en": null
+  },
+  {
+    "lat": 28.7132352,
+    "lng": 75.4799028,
+    "type": "station",
+    "name": "Laseri",
+    "name_en": null
+  },
+  {
+    "lat": 28.2100127,
+    "lng": 74.5346194,
+    "type": "station",
+    "name": "Melusar",
+    "name_en": null
+  },
+  {
+    "lat": 28.1448007,
+    "lng": 74.7666138,
+    "type": "station",
+    "name": "Molisar",
+    "name_en": null
+  },
+  {
+    "lat": 28.7647907,
+    "lng": 75.4097689,
+    "type": "station",
+    "name": "Narwasi",
+    "name_en": null
+  },
+  {
+    "lat": 27.9214219,
+    "lng": 74.5497574,
+    "type": "station",
+    "name": "Parhihara",
+    "name_en": null
+  },
+  {
+    "lat": 28.038536,
+    "lng": 74.3694732,
+    "type": "station",
+    "name": "Parsneu",
+    "name_en": null
+  },
+  {
+    "lat": 28.0606213,
+    "lng": 74.5640217,
+    "type": "station",
+    "name": "Payli",
+    "name_en": null
+  },
+  {
+    "lat": 28.529856,
+    "lng": 75.6459919,
+    "type": "station",
+    "name": "Rampura Beri",
+    "name_en": null
+  },
+  {
+    "lat": 28.1707829,
+    "lng": 74.8083066,
+    "type": "station",
+    "name": "Shri Makrinath Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.4267346,
+    "lng": 75.1293851,
+    "type": "station",
+    "name": "Sirsala",
+    "name_en": null
+  },
+  {
+    "lat": 28.6620566,
+    "lng": 75.4070367,
+    "type": "station",
+    "name": "Suratpura Junction",
+    "name_en": null
+  },
+  {
+    "lat": 27.8261121,
+    "lng": 74.4872042,
+    "type": "station",
+    "name": "Talchhapar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5499451,
+    "lng": 75.5613826,
+    "type": "station",
+    "name": "Bewar Bhoja",
+    "name_en": null
+  },
+  {
+    "lat": 28.2998022,
+    "lng": 74.5103853,
+    "type": "station",
+    "name": "Dulrasar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5408425,
+    "lng": 75.6005717,
+    "type": "station",
+    "name": "Gugulwa Kirtan",
+    "name_en": null
+  },
+  {
+    "lat": 28.8388904,
+    "lng": 75.3521787,
+    "type": "station",
+    "name": "Hansiawas",
+    "name_en": null
+  },
+  {
+    "lat": 28.5915673,
+    "lng": 75.4591049,
+    "type": "station",
+    "name": "Kandhran",
+    "name_en": null
+  },
+  {
+    "lat": 28.2567382,
+    "lng": 74.5225284,
+    "type": "station",
+    "name": "Khileriyan",
+    "name_en": null
+  },
+  {
+    "lat": 28.0002089,
+    "lng": 74.6187559,
+    "type": "station",
+    "name": "Loha",
+    "name_en": null
+  },
+  {
+    "lat": 28.1213452,
+    "lng": 74.5607031,
+    "type": "station",
+    "name": "Nosaria",
+    "name_en": null
+  },
+  {
+    "lat": 28.7227371,
+    "lng": 75.4247867,
+    "type": "station",
+    "name": "Paharsar",
+    "name_en": null
+  },
+  {
+    "lat": 28.3599979,
+    "lng": 74.4909373,
+    "type": "station",
+    "name": "Udasar",
+    "name_en": null
+  },
+  {
+    "lat": 28.632185,
+    "lng": 75.3819007,
+    "type": "bus_station",
+    "name": "Bus Stand Rajgarh",
+    "name_en": null
+  },
+  {
+    "lat": 28.6409739,
+    "lng": 75.3958287,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 28.6375825,
+    "lng": 75.3799524,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Aqsa",
+    "name_en": null
+  },
+  {
+    "lat": 28.6470299,
+    "lng": 75.38744,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.439036,
+    "lng": 74.4912672,
+    "type": "place_of_worship",
+    "name": "Shani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6400625,
+    "lng": 75.3806291,
+    "type": "place_of_worship",
+    "name": "Ayesha Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 28.441069,
+    "lng": 74.5113623,
+    "type": "place_of_worship",
+    "name": "Beehad Bungli Balaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6352038,
+    "lng": 75.3902813,
+    "type": "place_of_worship",
+    "name": "Gorishankar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.3935676,
+    "lng": 74.5348158,
+    "type": "place_of_worship",
+    "name": "Ichhapurna Balaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6285613,
+    "lng": 75.3896787,
+    "type": "place_of_worship",
+    "name": "Loko Balaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6372031,
+    "lng": 75.3886526,
+    "type": "place_of_worship",
+    "name": "Luhariwala temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.4463566,
+    "lng": 74.4914227,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 28.6379245,
+    "lng": 75.3886074,
+    "type": "place_of_worship",
+    "name": "Saraswati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6374237,
+    "lng": 75.3889575,
+    "type": "place_of_worship",
+    "name": "Shani Dev temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.4406586,
+    "lng": 74.4965297,
+    "type": "place_of_worship",
+    "name": "Shani temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.640922,
+    "lng": 75.3773759,
+    "type": "place_of_worship",
+    "name": "Sheetla Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.4413813,
+    "lng": 74.4926504,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6353684,
+    "lng": 75.3820193,
+    "type": "place_of_worship",
+    "name": "Shree Shyam Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4395077,
+    "lng": 74.509297,
+    "type": "place_of_worship",
+    "name": "Somnath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6825551,
+    "lng": 74.6287422,
+    "type": "place_of_worship",
+    "name": "Bhomiya ji Than, Dhani Tetarwal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6854605,
+    "lng": 74.6246747,
+    "type": "place_of_worship",
+    "name": "GOGA JI than",
+    "name_en": null
+  },
+  {
+    "lat": 28.6822537,
+    "lng": 74.6326784,
+    "type": "place_of_worship",
+    "name": "Goga ji mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6830347,
+    "lng": 74.6321513,
+    "type": "place_of_worship",
+    "name": "Hanuman mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.8084767,
+    "lng": 74.5149723,
+    "type": "place_of_worship",
+    "name": "Ramdev mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6820742,
+    "lng": 74.6291979,
+    "type": "place_of_worship",
+    "name": "Ramdev mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6821629,
+    "lng": 74.6298237,
+    "type": "place_of_worship",
+    "name": "Shiv mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.684078,
+    "lng": 74.6282257,
+    "type": "place_of_worship",
+    "name": "खेत्रपाल than",
+    "name_en": null
+  }
+]

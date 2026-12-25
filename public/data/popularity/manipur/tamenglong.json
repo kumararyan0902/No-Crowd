@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Barak Falls",
+    "type": "attraction",
+    "lat": 24.8858915,
+    "lng": 93.3927946,
+    "popularity": 1
+  },
+  {
+    "name": "Leishabithol waterfalls",
+    "type": "attraction",
+    "lat": 24.7272588,
+    "lng": 93.1646229,
+    "popularity": 1
+  },
+  {
+    "name": "Khongsang",
+    "type": "station",
+    "lat": 24.8358361,
+    "lng": 93.4882544,
+    "popularity": 2
+  },
+  {
+    "name": "Rani Gaidinliu station",
+    "type": "station",
+    "lat": 24.7423346,
+    "lng": 93.2370957,
+    "popularity": 2
+  },
+  {
+    "name": "Vangaichungpao",
+    "type": "station",
+    "lat": 24.757964,
+    "lng": 93.1797527,
+    "popularity": 2
+  },
+  {
+    "name": "Haipo Jadonang",
+    "type": "station",
+    "lat": 24.7358566,
+    "lng": 93.3061318,
+    "popularity": 2
+  }
+]

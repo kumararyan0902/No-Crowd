@@ -1,0 +1,506 @@
+[
+  {
+    "lat": 30.2499869,
+    "lng": 75.8462163,
+    "type": "attraction",
+    "name": "BSNL Park",
+    "name_en": null
+  },
+  {
+    "lat": 30.2441729,
+    "lng": 75.8468099,
+    "type": "attraction",
+    "name": "Banasar Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 30.1330954,
+    "lng": 75.8029638,
+    "type": "attraction",
+    "name": "Mata Modi Park",
+    "name_en": null
+  },
+  {
+    "lat": 30.2648112,
+    "lng": 76.0414178,
+    "type": "bus_station",
+    "name": "Bhawanigarh Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 30.2481562,
+    "lng": 75.8398413,
+    "type": "bus_station",
+    "name": "Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 30.2641339,
+    "lng": 76.0640548,
+    "type": "bus_station",
+    "name": "Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 30.2647835,
+    "lng": 76.0444938,
+    "type": "bus_station",
+    "name": "New Bus Stand Bhawanigarh",
+    "name_en": null
+  },
+  {
+    "lat": 30.1338516,
+    "lng": 75.8077036,
+    "type": "bus_station",
+    "name": "Shaheed Udham Singh Municipal Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 30.123131,
+    "lng": 75.8125139,
+    "type": "market",
+    "name": "Grain Market",
+    "name_en": null
+  },
+  {
+    "lat": 30.2387991,
+    "lng": 75.8341354,
+    "type": "market",
+    "name": "Grain Market",
+    "name_en": null
+  },
+  {
+    "lat": 30.1598083,
+    "lng": 75.895133,
+    "type": "market",
+    "name": "Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 30.2459405,
+    "lng": 75.8468478,
+    "type": "museum",
+    "name": "Museum",
+    "name_en": null
+  },
+  {
+    "lat": 30.372977,
+    "lng": 75.8662154,
+    "type": "station",
+    "name": "Dhuri Junction",
+    "name_en": null
+  },
+  {
+    "lat": 30.2424006,
+    "lng": 75.8303715,
+    "type": "station",
+    "name": "Sangrur",
+    "name_en": null
+  },
+  {
+    "lat": 30.3771622,
+    "lng": 75.7319403,
+    "type": "station",
+    "name": "Alal",
+    "name_en": null
+  },
+  {
+    "lat": 30.3654791,
+    "lng": 76.0068512,
+    "type": "station",
+    "name": "Chhintanwala",
+    "name_en": null
+  },
+  {
+    "lat": 30.3693597,
+    "lng": 75.9391373,
+    "type": "station",
+    "name": "Kaulseri",
+    "name_en": null
+  },
+  {
+    "lat": 30.2686179,
+    "lng": 76.0385216,
+    "type": "place_of_worship",
+    "name": "Bhawani Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.9613646,
+    "lng": 75.7089318,
+    "type": "place_of_worship",
+    "name": "Gurudwara Dukh Niwaran Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 30.2693708,
+    "lng": 76.0374352,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib Patshahi Nauvi",
+    "name_en": null
+  },
+  {
+    "lat": 30.2632478,
+    "lng": 76.0612753,
+    "type": "place_of_worship",
+    "name": "Karsewa Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 29.9611101,
+    "lng": 75.7085879,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.3085642,
+    "lng": 75.8547833,
+    "type": "station",
+    "name": "Bahadursinghwala",
+    "name_en": null
+  },
+  {
+    "lat": 30.1299974,
+    "lng": 75.8082921,
+    "type": "station",
+    "name": "Sunam Udham Singh Wala",
+    "name_en": null
+  },
+  {
+    "lat": 30.1804328,
+    "lng": 75.8193452,
+    "type": "station",
+    "name": "Bharur",
+    "name_en": null
+  },
+  {
+    "lat": 30.0431222,
+    "lng": 75.8129451,
+    "type": "station",
+    "name": "Chajli",
+    "name_en": null
+  },
+  {
+    "lat": 29.9920501,
+    "lng": 75.8086784,
+    "type": "station",
+    "name": "Govindgarh Khokhar",
+    "name_en": null
+  },
+  {
+    "lat": 29.8587059,
+    "lng": 75.803867,
+    "type": "station",
+    "name": "Gurney",
+    "name_en": null
+  },
+  {
+    "lat": 29.9381957,
+    "lng": 75.8102026,
+    "type": "station",
+    "name": "Lehra Gaga",
+    "name_en": null
+  },
+  {
+    "lat": 30.3750067,
+    "lng": 75.8051229,
+    "type": "station",
+    "name": "Rajomajra",
+    "name_en": null
+  },
+  {
+    "lat": 29.9660607,
+    "lng": 75.7063337,
+    "type": "place_of_worship",
+    "name": "Gurudwara Nanaksar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 29.8778903,
+    "lng": 75.9796241,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 30.2150768,
+    "lng": 75.9565453,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib Gharachon",
+    "name_en": null
+  },
+  {
+    "lat": 29.9634459,
+    "lng": 75.708643,
+    "type": "place_of_worship",
+    "name": "Gurudwara Singh Sabha",
+    "name_en": null
+  },
+  {
+    "lat": 30.2775243,
+    "lng": 76.0686825,
+    "type": "place_of_worship",
+    "name": "Gurudwara Todar Mal",
+    "name_en": null
+  },
+  {
+    "lat": 29.9632861,
+    "lng": 75.7111264,
+    "type": "place_of_worship",
+    "name": "Masjid Haryau",
+    "name_en": null
+  },
+  {
+    "lat": 30.2653796,
+    "lng": 76.0509398,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1211387,
+    "lng": 75.8082477,
+    "type": "place_of_worship",
+    "name": "Baba Bhai Mool Chand Ji",
+    "name_en": null
+  },
+  {
+    "lat": 30.0556683,
+    "lng": 75.9303388,
+    "type": "place_of_worship",
+    "name": "Baba Dulobaan Dera",
+    "name_en": null
+  },
+  {
+    "lat": 30.05513,
+    "lng": 75.9284245,
+    "type": "place_of_worship",
+    "name": "Babe di marhi",
+    "name_en": null
+  },
+  {
+    "lat": 30.2658541,
+    "lng": 75.8671468,
+    "type": "place_of_worship",
+    "name": "Guru Nanak Darbar Sagruru",
+    "name_en": null
+  },
+  {
+    "lat": 30.0890596,
+    "lng": 75.9332294,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.1286722,
+    "lng": 75.9206359,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.0411563,
+    "lng": 75.9287045,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.237783,
+    "lng": 75.9324032,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.0753942,
+    "lng": 75.9819169,
+    "type": "place_of_worship",
+    "name": "Gurudwara Baba Bairsiana Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 30.0601506,
+    "lng": 75.9301183,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 30.0724309,
+    "lng": 75.9905257,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shri Guru Teg Bahadur Ji",
+    "name_en": null
+  },
+  {
+    "lat": 30.2446064,
+    "lng": 75.9167093,
+    "type": "place_of_worship",
+    "name": "Joti Saroop Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.0572805,
+    "lng": 75.927632,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.2377737,
+    "lng": 75.9327469,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1880328,
+    "lng": 75.8800209,
+    "type": "place_of_worship",
+    "name": "Sant Baba Daler Singh , Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.2417617,
+    "lng": 75.9305349,
+    "type": "place_of_worship",
+    "name": "Sato Varan (Sato peer)",
+    "name_en": null
+  },
+  {
+    "lat": 30.2402589,
+    "lng": 75.8517538,
+    "type": "place_of_worship",
+    "name": "Shiv Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.0669407,
+    "lng": 75.9928198,
+    "type": "place_of_worship",
+    "name": "Shri Krishan Geeta Bhawan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.2205626,
+    "lng": 75.8567357,
+    "type": "place_of_worship",
+    "name": "Aasharm",
+    "name_en": null
+  },
+  {
+    "lat": 30.1871424,
+    "lng": 75.7687503,
+    "type": "place_of_worship",
+    "name": "DudhaDhari Dera",
+    "name_en": null
+  },
+  {
+    "lat": 30.2430038,
+    "lng": 75.8422708,
+    "type": "place_of_worship",
+    "name": "Guru Nanaksar Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.1240135,
+    "lng": 75.7999926,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.1297691,
+    "lng": 75.7939148,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.2470126,
+    "lng": 76.0025423,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib Phaguwala",
+    "name_en": null
+  },
+  {
+    "lat": 30.2440805,
+    "lng": 75.8343078,
+    "type": "place_of_worship",
+    "name": "Hanuman ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1338192,
+    "lng": 75.8106996,
+    "type": "place_of_worship",
+    "name": "Imli Sahib Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.1335338,
+    "lng": 75.7956765,
+    "type": "place_of_worship",
+    "name": "Mandir Mohini Podiyan",
+    "name_en": null
+  },
+  {
+    "lat": 30.2469366,
+    "lng": 75.8481419,
+    "type": "place_of_worship",
+    "name": "Mandir and Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.1327157,
+    "lng": 75.8033918,
+    "type": "place_of_worship",
+    "name": "Mata Naina Devi Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1293891,
+    "lng": 75.8014365,
+    "type": "place_of_worship",
+    "name": "Peer Baba Chirangi Shah Ji",
+    "name_en": null
+  },
+  {
+    "lat": 30.1258068,
+    "lng": 75.8008268,
+    "type": "place_of_worship",
+    "name": "Samadh",
+    "name_en": null
+  },
+  {
+    "lat": 30.2190959,
+    "lng": 75.9640619,
+    "type": "place_of_worship",
+    "name": "Samadh Baba Nagan Dass ji",
+    "name_en": null
+  },
+  {
+    "lat": 30.1312329,
+    "lng": 75.7934266,
+    "type": "place_of_worship",
+    "name": "Shri Shani Dev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.2381516,
+    "lng": 75.8376618,
+    "type": "place_of_worship",
+    "name": "Shri Shani Dev ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1324601,
+    "lng": 75.7932461,
+    "type": "place_of_worship",
+    "name": "Sita Sar Mandir",
+    "name_en": null
+  }
+]

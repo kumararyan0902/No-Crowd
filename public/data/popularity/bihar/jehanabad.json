@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Barabar Caves",
+    "type": "attraction",
+    "lat": 25.0055762,
+    "lng": 85.0633024,
+    "popularity": 3
+  },
+  {
+    "name": "Lomas Rishi Cave",
+    "type": "attraction",
+    "lat": 25.005582,
+    "lng": 85.065522,
+    "popularity": 2
+  },
+  {
+    "name": "Nagarjuni Caves",
+    "type": "attraction",
+    "lat": 25.005,
+    "lng": 85.063,
+    "popularity": 2
+  },
+  {
+    "name": "Sudama Cave",
+    "type": "attraction",
+    "lat": 25.01,
+    "lng": 85.06,
+    "popularity": 2
+  },
+  {
+    "name": "Vadathika Cave",
+    "type": "attraction",
+    "lat": 25.01,
+    "lng": 85.08,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Depot",
+    "type": "bus_station",
+    "lat": 25.2229649,
+    "lng": 84.9963303,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 25.2255946,
+    "lng": 84.9923025,
+    "popularity": 2
+  },
+  {
+    "name": "Jehanabad Market and fruit Bazaar",
+    "type": "market",
+    "lat": 25.2113137,
+    "lng": 84.9879808,
+    "popularity": 1
+  },
+  {
+    "name": "Jehanabad",
+    "type": "station",
+    "lat": 25.2265291,
+    "lng": 84.9910577,
+    "popularity": 2
+  },
+  {
+    "name": "Jehanabad Court",
+    "type": "station",
+    "lat": 25.200279,
+    "lng": 84.9845519,
+    "popularity": 2
+  },
+  {
+    "name": "Ner Halt",
+    "type": "station",
+    "lat": 25.0392959,
+    "lng": 84.9723115,
+    "popularity": 2
+  },
+  {
+    "name": "Makhdumpur Gaya",
+    "type": "station",
+    "lat": 25.0775422,
+    "lng": 84.9787473,
+    "popularity": 2
+  },
+  {
+    "name": "Wanabar Halt",
+    "type": "station",
+    "lat": 25.0557763,
+    "lng": 84.9745342,
+    "popularity": 2
+  },
+  {
+    "name": "Catholic Church",
+    "type": "place_of_worship",
+    "lat": 25.2198346,
+    "lng": 85.0003811,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 25.2103782,
+    "lng": 84.9875354,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Jehanabad",
+    "type": "place_of_worship",
+    "lat": 25.2107381,
+    "lng": 84.9847885,
+    "popularity": 1
+  },
+  {
+    "name": "Sai Mandir",
+    "type": "place_of_worship",
+    "lat": 25.2146799,
+    "lng": 85.0032046,
+    "popularity": 1
+  }
+]

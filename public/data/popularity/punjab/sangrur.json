@@ -1,0 +1,156 @@
+[
+  {
+    "name": "BSNL Park",
+    "type": "attraction",
+    "lat": 30.2499869,
+    "lng": 75.8462163,
+    "popularity": 1
+  },
+  {
+    "name": "Banasar Bagh",
+    "type": "attraction",
+    "lat": 30.2441729,
+    "lng": 75.8468099,
+    "popularity": 1
+  },
+  {
+    "name": "Mata Modi Park",
+    "type": "attraction",
+    "lat": 30.1330954,
+    "lng": 75.8029638,
+    "popularity": 1
+  },
+  {
+    "name": "Bhawanigarh Bus Stand",
+    "type": "bus_station",
+    "lat": 30.2648112,
+    "lng": 76.0414178,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 30.2481562,
+    "lng": 75.8398413,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 30.2641339,
+    "lng": 76.0640548,
+    "popularity": 2
+  },
+  {
+    "name": "New Bus Stand Bhawanigarh",
+    "type": "bus_station",
+    "lat": 30.2647835,
+    "lng": 76.0444938,
+    "popularity": 2
+  },
+  {
+    "name": "Shaheed Udham Singh Municipal Bus Stand",
+    "type": "bus_station",
+    "lat": 30.1338516,
+    "lng": 75.8077036,
+    "popularity": 2
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 30.123131,
+    "lng": 75.8125139,
+    "popularity": 1
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 30.2387991,
+    "lng": 75.8341354,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi",
+    "type": "market",
+    "lat": 30.1598083,
+    "lng": 75.895133,
+    "popularity": 1
+  },
+  {
+    "name": "Museum",
+    "type": "museum",
+    "lat": 30.2459405,
+    "lng": 75.8468478,
+    "popularity": 1
+  },
+  {
+    "name": "Dhuri Junction",
+    "type": "station",
+    "lat": 30.372977,
+    "lng": 75.8662154,
+    "popularity": 2
+  },
+  {
+    "name": "Sangrur",
+    "type": "station",
+    "lat": 30.2424006,
+    "lng": 75.8303715,
+    "popularity": 2
+  },
+  {
+    "name": "Alal",
+    "type": "station",
+    "lat": 30.3771622,
+    "lng": 75.7319403,
+    "popularity": 2
+  },
+  {
+    "name": "Chhintanwala",
+    "type": "station",
+    "lat": 30.3654791,
+    "lng": 76.0068512,
+    "popularity": 2
+  },
+  {
+    "name": "Kaulseri",
+    "type": "station",
+    "lat": 30.3693597,
+    "lng": 75.9391373,
+    "popularity": 2
+  },
+  {
+    "name": "Bhawani Mata Temple",
+    "type": "place_of_worship",
+    "lat": 30.2686179,
+    "lng": 76.0385216,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Dukh Niwaran Sahib",
+    "type": "place_of_worship",
+    "lat": 29.9613646,
+    "lng": 75.7089318,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Sahib Patshahi Nauvi",
+    "type": "place_of_worship",
+    "lat": 30.2693708,
+    "lng": 76.0374352,
+    "popularity": 1
+  },
+  {
+    "name": "Karsewa Gurudwara",
+    "type": "place_of_worship",
+    "lat": 30.2632478,
+    "lng": 76.0612753,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Temple",
+    "type": "place_of_worship",
+    "lat": 29.9611101,
+    "lng": 75.7085879,
+    "popularity": 1
+  }
+]

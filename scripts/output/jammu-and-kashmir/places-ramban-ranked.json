@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Nathatop",
+    "type": "attraction",
+    "lat": 33.0921187,
+    "lon": 75.2768876,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Banihal",
+    "type": "station",
+    "lat": 33.450759,
+    "lon": 75.1891375,
+    "wikidata": "Q18110209",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sangaldan",
+    "type": "station",
+    "lat": 33.2444471,
+    "lon": 75.0876729,
+    "wikidata": "Q29026346",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khari",
+    "type": "station",
+    "lat": 33.3877995,
+    "lon": 75.1404573,
+    "wikidata": "Q133252223",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sumber",
+    "type": "station",
+    "lat": 33.2983934,
+    "lon": 75.1169406,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jamia Masjid Chanderkote",
+    "type": "worship",
+    "lat": 33.2034602,
+    "lon": 75.2902156,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jamia Masjid Salfia Upper Maitra",
+    "type": "worship",
+    "lat": 33.2237359,
+    "lon": 75.2406482,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

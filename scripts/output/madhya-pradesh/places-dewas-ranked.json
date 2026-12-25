@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Bus Stand, Udainagar",
+    "type": "bus_station",
+    "lat": 22.5400839,
+    "lon": 76.2031137,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dewas Bus Stand",
+    "type": "bus_station",
+    "lat": 22.9668753,
+    "lon": 76.0591938,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sonkatch Grain Market",
+    "type": "market",
+    "lat": 22.9755371,
+    "lon": 76.3534,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dewas Junction",
+    "type": "station",
+    "lat": 22.9780228,
+    "lon": 76.0519637,
+    "wikidata": "Q5268095",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Binjana",
+    "type": "station",
+    "lat": 22.9345169,
+    "lon": 75.993645,
+    "wikidata": "Q63361272",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Naranjipur",
+    "type": "station",
+    "lat": 23.046644,
+    "lon": 76.0088735,
+    "wikidata": "Q30589643",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ranayal Jasmia",
+    "type": "station",
+    "lat": 23.1615711,
+    "lon": 76.0724561,
+    "wikidata": "Q63369402",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Silakheri",
+    "type": "station",
+    "lat": 23.0959885,
+    "lon": 76.0582082,
+    "wikidata": "Q63369400",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Siddhanath Temple, Nemawar",
+    "lat": 22.4931389,
+    "lon": 76.9779167,
+    "wikidata": "Q116182801",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Eidgah Masjid (Junior)",
+    "type": "worship",
+    "lat": 22.9665276,
+    "lon": 76.0537079,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hanuman Temple",
+    "type": "worship",
+    "lat": 22.7656212,
+    "lon": 76.3002928,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sanwer Temple",
+    "type": "worship",
+    "lat": 22.9749679,
+    "lon": 76.3523705,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

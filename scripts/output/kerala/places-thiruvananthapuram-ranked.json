@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Thiruvananthapuram International Airport",
+    "type": "airport",
+    "lat": 8.4820416,
+    "lon": 76.919059,
+    "wikidata": "Q1466205",
+    "sitelinks": 34,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vellayani Lake",
+    "lat": 8.4,
+    "lon": 76.9833333,
+    "wikidata": "Q3595322",
+    "sitelinks": 10,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Anchuthengu Fort",
+    "lat": 8.6626751,
+    "lon": 76.7644861,
+    "wikidata": "Q4752774",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Maharaja Swathi Thirunal's Palace",
+    "type": "attraction",
+    "lat": 8.4823373,
+    "lon": 76.9454464,
+    "wikidata": "Q3525397",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Thiruvananthapuram Zoo",
+    "type": "attraction",
+    "lat": 8.5112503,
+    "lon": 76.9551985,
+    "wikidata": "Q7785508",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Crocodile Rehabilitation and Research Centre",
+    "type": "attraction",
+    "lat": 8.5341694,
+    "lon": 77.1495696,
+    "wikidata": "Q5187389",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Varkala Beach",
+    "type": "beach",
+    "lat": 8.7332572,
+    "lon": 76.7053144,
+    "wikidata": "Q7915960",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shankhumugham Beach",
+    "type": "beach",
+    "lat": 8.4829467,
+    "lon": 76.908238,
+    "wikidata": "Q3525242",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Puthenthope Beach",
+    "lat": 8.5730556,
+    "lon": 76.8366667,
+    "wikidata": "Q24950035",
+    "sitelinks": 4,
+    "type": "beach",
+    "source": "wikidata"
+  },
+  {
+    "name": "Papanasam Beach",
+    "type": "beach",
+    "lat": 8.7360774,
+    "lon": 76.7029692,
+    "wikidata": "Q26794344",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "St.Andrews Beach",
+    "type": "beach",
+    "lat": 8.5615591,
+    "lon": 76.8438687,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Parking Area",
+    "type": "bus_station",
+    "lat": 8.6716691,
+    "lon": 76.8169982,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Terminal Varkala",
+    "type": "bus_station",
+    "lat": 8.7404049,
+    "lon": 76.7214023,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 8.7747647,
+    "lon": 76.8805894,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Palode Ksrtc Depot",
+    "type": "bus_station",
+    "lat": 8.7236056,
+    "lon": 77.0303131,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pulimood Bus Stop",
+    "type": "bus_station",
+    "lat": 8.6486354,
+    "lon": 77.0594588,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mall Of Travancore",
+    "type": "market",
+    "lat": 8.4872408,
+    "lon": 76.9259163,
+    "wikidata": "Q48731786",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Connemara Market",
+    "type": "market",
+    "lat": 8.5031404,
+    "lon": 76.9515321,
+    "wikidata": "Q5161763",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lulu Mall",
+    "type": "market",
+    "lat": 8.5152288,
+    "lon": 76.8978603,
+    "wikidata": "Q55621396",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Idappazhinjin market",
+    "type": "market",
+    "lat": 8.5049387,
+    "lon": 76.9696065,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Margin Free Super Market",
+    "type": "market",
+    "lat": 8.6192841,
+    "lon": 76.8990172,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Napier Museum",
+    "type": "museum",
+    "lat": 8.5089307,
+    "lon": 76.9551433,
+    "wikidata": "Q3530048",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kerala Soil Museum",
+    "type": "museum",
+    "lat": 8.5376059,
+    "lon": 76.9380804,
+    "wikidata": "Q17064628",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Koyikkal Palace",
+    "type": "museum",
+    "lat": 8.6091941,
+    "lon": 77.0029277,
+    "wikidata": "Q18353132",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Museum of History and Heritage",
+    "type": "museum",
+    "lat": 8.5081757,
+    "lon": 76.953793,
+    "wikidata": "Q48727497",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Palm-leaf Manuscript Museum",
+    "type": "museum",
+    "lat": 8.4862628,
+    "lon": 76.9402699,
+    "wikidata": "Q131546107",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Thiruvananthapuram Central",
+    "type": "station",
+    "lat": 8.4870167,
+    "lon": 76.9526408,
+    "wikidata": "Q3531123",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Neyyattinkara",
+    "type": "station",
+    "lat": 8.4100639,
+    "lon": 77.0816275,
+    "wikidata": "Q15262230",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kadakavur",
+    "type": "station",
+    "lat": 8.6786987,
+    "lon": 76.7676427,
+    "wikidata": "Q20717527",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Parassala",
+    "type": "station",
+    "lat": 8.3397236,
+    "lon": 77.165665,
+    "wikidata": "Q20718094",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Thiruvananthapuram North",
+    "type": "station",
+    "lat": 8.5103341,
+    "lon": 76.8970471,
+    "wikidata": "Q6424917",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sri Padmanabhaswamy Temple",
+    "type": "worship",
+    "lat": 8.4827027,
+    "lon": 76.9438872,
+    "wikidata": "Q1473969",
+    "sitelinks": 27,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Palayam Juma Masjid",
+    "type": "worship",
+    "lat": 8.5035726,
+    "lon": 76.9505568,
+    "wikidata": "Q3595886",
+    "sitelinks": 9,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "St. Mary's Malankara Syrian Catholic Cathedral",
+    "type": "worship",
+    "lat": 8.5260583,
+    "lon": 76.9380631,
+    "wikidata": "Q7590101",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Attukal Devi Temple",
+    "type": "worship",
+    "lat": 8.4697972,
+    "lon": 76.9555129,
+    "wikidata": "Q4818741",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "St. Mary Queen of Peace Basilica",
+    "type": "worship",
+    "lat": 8.5029501,
+    "lon": 76.9497654,
+    "wikidata": "Q7590460",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  }
+]

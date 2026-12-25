@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Lauria Nandangarh",
+    "type": "attraction",
+    "lat": 26.9984778,
+    "lng": 84.4084778,
+    "popularity": 3
+  },
+  {
+    "name": "Rampurva",
+    "type": "attraction",
+    "lat": 27.2699306,
+    "lng": 84.4994667,
+    "popularity": 2
+  },
+  {
+    "name": "9RD, Tirhut Canal",
+    "type": "attraction",
+    "lat": 27.4101349,
+    "lng": 83.9134672,
+    "popularity": 1
+  },
+  {
+    "name": "Bhitiharwa (Champaran) Gandhi Ashram",
+    "type": "attraction",
+    "lat": 27.2387138,
+    "lng": 84.4894632,
+    "popularity": 1
+  },
+  {
+    "name": "Dhanaha Chawk",
+    "type": "market",
+    "lat": 26.9509906,
+    "lng": 84.1574083,
+    "popularity": 1
+  },
+  {
+    "name": "Gol Chowk",
+    "type": "market",
+    "lat": 27.429277,
+    "lng": 83.9172165,
+    "popularity": 1
+  },
+  {
+    "name": "Hajarimal Shopping Complex",
+    "type": "market",
+    "lat": 26.8006563,
+    "lng": 84.505225,
+    "popularity": 1
+  },
+  {
+    "name": "Meena Bazar",
+    "type": "market",
+    "lat": 26.798809,
+    "lng": 84.5028743,
+    "popularity": 1
+  },
+  {
+    "name": "Tanki Bazaar",
+    "type": "market",
+    "lat": 27.4274175,
+    "lng": 83.9054854,
+    "popularity": 1
+  },
+  {
+    "name": "Narkatyaganj",
+    "type": "station",
+    "lat": 27.1050087,
+    "lng": 84.4629764,
+    "popularity": 2
+  },
+  {
+    "name": "Amolwa",
+    "type": "station",
+    "lat": 27.2118399,
+    "lng": 84.4779485,
+    "popularity": 2
+  },
+  {
+    "name": "Bhikhna Thori",
+    "type": "station",
+    "lat": 27.3331208,
+    "lng": 84.6144484,
+    "popularity": 2
+  },
+  {
+    "name": "Bhitiharwa Ashram",
+    "type": "station",
+    "lat": 27.2445096,
+    "lng": 84.4839728,
+    "popularity": 2
+  },
+  {
+    "name": "Gaunaha",
+    "type": "station",
+    "lat": 27.2898921,
+    "lng": 84.5189059,
+    "popularity": 2
+  },
+  {
+    "name": "Birla Mandir",
+    "type": "place_of_worship",
+    "lat": 27.1148549,
+    "lng": 84.4626341,
+    "popularity": 1
+  },
+  {
+    "name": "Catholic Church",
+    "type": "place_of_worship",
+    "lat": 26.8031116,
+    "lng": 84.5031038,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Mandir",
+    "type": "place_of_worship",
+    "lat": 27.4272904,
+    "lng": 83.9053817,
+    "popularity": 1
+  }
+]

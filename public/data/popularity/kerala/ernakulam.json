@@ -1,0 +1,261 @@
+[
+  {
+    "name": "Cochin International Airport",
+    "type": "airport",
+    "lat": 10.1544859,
+    "lng": 76.3924889,
+    "popularity": 3
+  },
+  {
+    "name": "Kochi Naval Airport",
+    "type": "airport",
+    "lat": 9.9473013,
+    "lng": 76.2722649,
+    "popularity": 2
+  },
+  {
+    "name": "Jawaharlal Nehru International Stadium",
+    "type": "attraction",
+    "lat": 9.9971904,
+    "lng": 76.3008356,
+    "popularity": 3
+  },
+  {
+    "name": "Athirappilly Falls",
+    "type": "attraction",
+    "lat": 10.2847989,
+    "lng": 76.5691181,
+    "popularity": 3
+  },
+  {
+    "name": "Mattancherry Dutch Palace Complex",
+    "type": "attraction",
+    "lat": 9.9583507,
+    "lng": 76.2591812,
+    "popularity": 3
+  },
+  {
+    "name": "Marine Drive, Kochi",
+    "type": "attraction",
+    "lat": 9.9784782,
+    "lng": 76.2757727,
+    "popularity": 2
+  },
+  {
+    "name": "Pizhala",
+    "type": "attraction",
+    "lat": 10.0487,
+    "lng": 76.2582,
+    "popularity": 2
+  },
+  {
+    "name": "Cherai Beach",
+    "type": "beach",
+    "lat": 10.1437528,
+    "lng": 76.1776012,
+    "popularity": 2
+  },
+  {
+    "name": "Fort Kochi Beach",
+    "type": "beach",
+    "lat": 9.9672115,
+    "lng": 76.2399161,
+    "popularity": 1
+  },
+  {
+    "name": "Munambam Beach",
+    "type": "beach",
+    "lat": 10.1759937,
+    "lng": 76.1660291,
+    "popularity": 1
+  },
+  {
+    "name": "Puthanthodu Beach",
+    "type": "beach",
+    "lat": 9.8694186,
+    "lng": 76.2633026,
+    "popularity": 1
+  },
+  {
+    "name": "Valappu Beach",
+    "type": "beach",
+    "lat": 10.0083368,
+    "lng": 76.2161422,
+    "popularity": 1
+  },
+  {
+    "name": "Airport Feeder Bus Stop",
+    "type": "bus_station",
+    "lat": 10.1094731,
+    "lng": 76.3496575,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC",
+    "type": "bus_station",
+    "lat": 9.977111,
+    "lng": 76.5797924,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station Ernakulam",
+    "type": "bus_station",
+    "lat": 9.9775522,
+    "lng": 76.2889828,
+    "popularity": 2
+  },
+  {
+    "name": "Muvattupuzha Private Bus Terminal",
+    "type": "bus_station",
+    "lat": 9.9797798,
+    "lng": 76.5861562,
+    "popularity": 2
+  },
+  {
+    "name": "കേരള സ്റ്റേറ്റ് റോഡ് ട്രാൻസ്‌പോർട് കോർപറേഷൻ",
+    "type": "bus_station",
+    "lat": 9.977345,
+    "lng": 76.5800314,
+    "popularity": 2
+  },
+  {
+    "name": "LuLu International Shopping Mall, Kochi",
+    "type": "market",
+    "lat": 10.0272184,
+    "lng": 76.3078873,
+    "popularity": 2
+  },
+  {
+    "name": "Nucleus Mall",
+    "type": "market",
+    "lat": 9.9398209,
+    "lng": 76.3311045,
+    "popularity": 2
+  },
+  {
+    "name": "Gold Souk Grande Mall",
+    "type": "market",
+    "lat": 9.9775784,
+    "lng": 76.3163536,
+    "popularity": 2
+  },
+  {
+    "name": "Oberon Mall",
+    "type": "market",
+    "lat": 10.0144569,
+    "lng": 76.3123139,
+    "popularity": 2
+  },
+  {
+    "name": "Forum Thomsun Mall",
+    "type": "market",
+    "lat": 9.9440607,
+    "lng": 76.3167851,
+    "popularity": 1
+  },
+  {
+    "name": "Hill Palace Complex",
+    "type": "museum",
+    "lat": 9.953759,
+    "lng": 76.3638344,
+    "popularity": 2
+  },
+  {
+    "name": "Kerala Museum",
+    "type": "museum",
+    "lat": 10.0379856,
+    "lng": 76.3147418,
+    "popularity": 2
+  },
+  {
+    "name": "Indo-Portuguese Museum",
+    "type": "museum",
+    "lat": 9.9623143,
+    "lng": 76.2402724,
+    "popularity": 2
+  },
+  {
+    "name": "Kerala Folklore Museum",
+    "type": "museum",
+    "lat": 9.93302,
+    "lng": 76.2991691,
+    "popularity": 1
+  },
+  {
+    "name": "Mahakavi G Memorial",
+    "type": "museum",
+    "lat": 9.9920444,
+    "lng": 76.2719487,
+    "popularity": 1
+  },
+  {
+    "name": "Ernakulam Junction",
+    "type": "station",
+    "lat": 9.9690003,
+    "lng": 76.2909524,
+    "popularity": 3
+  },
+  {
+    "name": "Ernakulam Town",
+    "type": "station",
+    "lat": 9.9916561,
+    "lng": 76.2863559,
+    "popularity": 2
+  },
+  {
+    "name": "Aluva",
+    "type": "station",
+    "lat": 10.1082525,
+    "lng": 76.3566989,
+    "popularity": 2
+  },
+  {
+    "name": "Cochin Harbour Terminus",
+    "type": "station",
+    "lat": 9.9602949,
+    "lng": 76.2676188,
+    "popularity": 2
+  },
+  {
+    "name": "Tripunittura",
+    "type": "station",
+    "lat": 9.9497664,
+    "lng": 76.3526309,
+    "popularity": 2
+  },
+  {
+    "name": "St Francis Church",
+    "type": "place_of_worship",
+    "lat": 9.965947,
+    "lng": 76.2410658,
+    "popularity": 3
+  },
+  {
+    "name": "Santa Cruz Cathedral Basilica",
+    "type": "place_of_worship",
+    "lat": 9.9648102,
+    "lng": 76.2427674,
+    "popularity": 3
+  },
+  {
+    "name": "Mattancherry Paradesi Synagogue",
+    "type": "place_of_worship",
+    "lat": 9.9574826,
+    "lng": 76.2593017,
+    "popularity": 3
+  },
+  {
+    "name": "Chottanikkara Devi temple",
+    "type": "place_of_worship",
+    "lat": 9.9333161,
+    "lng": 76.3911605,
+    "popularity": 2
+  },
+  {
+    "name": "The Basilica of Our Lady of Ransom",
+    "type": "place_of_worship",
+    "lat": 9.9901316,
+    "lng": 76.249998,
+    "popularity": 2
+  }
+]

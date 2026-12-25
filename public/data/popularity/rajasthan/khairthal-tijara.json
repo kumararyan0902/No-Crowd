@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Chickencoops",
+    "type": "attraction",
+    "lat": 27.7204472,
+    "lng": 76.5571555,
+    "popularity": 1
+  },
+  {
+    "name": "Déchetterie",
+    "type": "attraction",
+    "lat": 27.7313057,
+    "lng": 76.5570215,
+    "popularity": 1
+  },
+  {
+    "name": "Khairthal",
+    "type": "station",
+    "lat": 27.7978292,
+    "lng": 76.6417499,
+    "popularity": 2
+  },
+  {
+    "name": "Harsauli",
+    "type": "station",
+    "lat": 27.865249,
+    "lng": 76.6150035,
+    "popularity": 2
+  },
+  {
+    "name": "Khanpur Ahir",
+    "type": "station",
+    "lat": 27.9092325,
+    "lng": 76.5914423,
+    "popularity": 2
+  },
+  {
+    "name": "Ajaraka",
+    "type": "station",
+    "lat": 27.9602207,
+    "lng": 76.5637967,
+    "popularity": 2
+  },
+  {
+    "name": "Baba Pahadiwala Temple",
+    "type": "place_of_worship",
+    "lat": 27.8790337,
+    "lng": 76.5183391,
+    "popularity": 1
+  },
+  {
+    "name": "Chandaprabhu Digamber Jain Mandir",
+    "type": "place_of_worship",
+    "lat": 27.9327701,
+    "lng": 76.8534423,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 27.9312086,
+    "lng": 76.5643696,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 27.9273465,
+    "lng": 76.5815153,
+    "popularity": 1
+  },
+  {
+    "name": "Johad wala mandir",
+    "type": "place_of_worship",
+    "lat": 28.1101684,
+    "lng": 76.8369649,
+    "popularity": 1
+  }
+]

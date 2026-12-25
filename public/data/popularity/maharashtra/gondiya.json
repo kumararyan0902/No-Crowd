@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Gondia Airport",
+    "type": "airport",
+    "lat": 21.5292191,
+    "lng": 80.2933013,
+    "popularity": 2
+  },
+  {
+    "name": "Hazara Falls",
+    "type": "attraction",
+    "lat": 21.2791717,
+    "lng": 80.5720238,
+    "popularity": 2
+  },
+  {
+    "name": "Chorkhamara Reservoir",
+    "type": "attraction",
+    "lat": 21.2845603,
+    "lng": 79.9533669,
+    "popularity": 1
+  },
+  {
+    "name": "Chulbandh Reservoir",
+    "type": "attraction",
+    "lat": 21.2331423,
+    "lng": 80.2206022,
+    "popularity": 1
+  },
+  {
+    "name": "BUS STOP JAISTAMBH CHOWK GONDIA",
+    "type": "bus_station",
+    "lat": 21.4549416,
+    "lng": 80.1967745,
+    "popularity": 2
+  },
+  {
+    "name": "Gondia Bus Stand",
+    "type": "bus_station",
+    "lat": 21.4700153,
+    "lng": 80.201126,
+    "popularity": 2
+  },
+  {
+    "name": "Gondia Junction",
+    "type": "station",
+    "lat": 21.4611517,
+    "lng": 80.1931894,
+    "popularity": 2
+  },
+  {
+    "name": "Darekasa",
+    "type": "station",
+    "lat": 21.2707992,
+    "lng": 80.5806017,
+    "popularity": 2
+  },
+  {
+    "name": "Gangajhari",
+    "type": "station",
+    "lat": 21.4429196,
+    "lng": 80.0588134,
+    "popularity": 2
+  },
+  {
+    "name": "Kachewani",
+    "type": "station",
+    "lat": 21.4299404,
+    "lng": 79.981327,
+    "popularity": 2
+  },
+  {
+    "name": "Mundikota",
+    "type": "station",
+    "lat": 21.3730178,
+    "lng": 79.835152,
+    "popularity": 2
+  },
+  {
+    "name": "Nagra Brick Temple, Chandanitola Gondia",
+    "type": "place_of_worship",
+    "lat": 21.497468,
+    "lng": 80.199872,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 21.3116062,
+    "lng": 80.2040093,
+    "popularity": 1
+  },
+  {
+    "name": "Sarvajanik Hamuman Temple",
+    "type": "place_of_worship",
+    "lat": 20.9367091,
+    "lng": 80.0352337,
+    "popularity": 1
+  },
+  {
+    "name": "The Shia Imami Ismaili Jamatkhana",
+    "type": "place_of_worship",
+    "lat": 21.4581802,
+    "lng": 80.19459,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Toranmal",
+    "type": "attraction",
+    "lat": 21.88,
+    "lng": 74.46,
+    "popularity": 2
+  },
+  {
+    "name": "Jain mandir",
+    "type": "attraction",
+    "lat": 21.5614364,
+    "lng": 74.2119064,
+    "popularity": 1
+  },
+  {
+    "name": "Nandurbar ST Stand",
+    "type": "bus_station",
+    "lat": 21.3709833,
+    "lng": 74.2434413,
+    "popularity": 2
+  },
+  {
+    "name": "Nandurbar",
+    "type": "station",
+    "lat": 21.3737635,
+    "lng": 74.2445558,
+    "popularity": 2
+  },
+  {
+    "name": "Chinchpada",
+    "type": "station",
+    "lat": 21.1910192,
+    "lng": 73.9202535,
+    "popularity": 2
+  },
+  {
+    "name": "Bhadwad",
+    "type": "station",
+    "lat": 21.3248283,
+    "lng": 74.1036308,
+    "popularity": 2
+  },
+  {
+    "name": "Dhekvad",
+    "type": "station",
+    "lat": 21.353579,
+    "lng": 74.1622424,
+    "popularity": 2
+  },
+  {
+    "name": "Khandbara",
+    "type": "station",
+    "lat": 21.3047756,
+    "lng": 74.0450599,
+    "popularity": 2
+  },
+  {
+    "name": "Kanakeshvar Mahadev Mandir",
+    "type": "place_of_worship",
+    "lat": 21.5655478,
+    "lng": 74.2314426,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid -e- Siddiqiya",
+    "type": "place_of_worship",
+    "lat": 21.5636823,
+    "lng": 74.2156978,
+    "popularity": 1
+  },
+  {
+    "name": "Shoolpaneshwar",
+    "type": "place_of_worship",
+    "lat": 21.9506182,
+    "lng": 74.3400571,
+    "popularity": 1
+  }
+]

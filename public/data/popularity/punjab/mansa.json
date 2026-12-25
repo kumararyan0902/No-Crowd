@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Spicejet Route to DHM",
+    "type": "attraction",
+    "lat": 29.7411544,
+    "lng": 75.3313799,
+    "popularity": 1
+  },
+  {
+    "name": "BUS STAND",
+    "type": "bus_station",
+    "lat": 29.9965196,
+    "lng": 75.4022159,
+    "popularity": 2
+  },
+  {
+    "name": "Budhlada Bus Stand",
+    "type": "bus_station",
+    "lat": 29.9293833,
+    "lng": 75.5581012,
+    "popularity": 2
+  },
+  {
+    "name": "PRTC Depot",
+    "type": "bus_station",
+    "lat": 29.9294296,
+    "lng": 75.556993,
+    "popularity": 2
+  },
+  {
+    "name": "Budhlada Grain Market",
+    "type": "market",
+    "lat": 29.9243614,
+    "lng": 75.5482303,
+    "popularity": 1
+  },
+  {
+    "name": "Grand Mall",
+    "type": "market",
+    "lat": 30.0205189,
+    "lng": 75.3979085,
+    "popularity": 1
+  },
+  {
+    "name": "New Grain Market",
+    "type": "market",
+    "lat": 29.9808768,
+    "lng": 75.3863171,
+    "popularity": 1
+  },
+  {
+    "name": "Mansa",
+    "type": "station",
+    "lat": 29.988294,
+    "lng": 75.4041125,
+    "popularity": 2
+  },
+  {
+    "name": "Bareta",
+    "type": "station",
+    "lat": 29.8597039,
+    "lng": 75.6924398,
+    "popularity": 2
+  },
+  {
+    "name": "Budhlada",
+    "type": "station",
+    "lat": 29.9218535,
+    "lng": 75.5498608,
+    "popularity": 2
+  },
+  {
+    "name": "Datewas",
+    "type": "station",
+    "lat": 29.8909868,
+    "lng": 75.6205313,
+    "popularity": 2
+  },
+  {
+    "name": "Kahangarh",
+    "type": "station",
+    "lat": 29.8359198,
+    "lng": 75.7456861,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Patshahi Dasvin",
+    "type": "place_of_worship",
+    "lat": 29.636083,
+    "lng": 75.221306,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara",
+    "type": "place_of_worship",
+    "lat": 29.8427437,
+    "lng": 75.2756631,
+    "popularity": 1
+  },
+  {
+    "name": "Gurdwara Sahib Singh Sabha",
+    "type": "place_of_worship",
+    "lat": 29.9877701,
+    "lng": 75.4020949,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara",
+    "type": "place_of_worship",
+    "lat": 29.8512736,
+    "lng": 75.208557,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Gian Sagar",
+    "type": "place_of_worship",
+    "lat": 29.7706205,
+    "lng": 75.3034582,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Umaria Airstrip",
+    "type": "airport",
+    "lat": 23.5335148,
+    "lng": 80.807419,
+    "popularity": 2
+  },
+  {
+    "name": "purana bus stand",
+    "type": "bus_station",
+    "lat": 23.5238848,
+    "lng": 80.830658,
+    "popularity": 2
+  },
+  {
+    "name": "Anil Barman",
+    "type": "market",
+    "lat": 23.3405482,
+    "lng": 80.7998998,
+    "popularity": 1
+  },
+  {
+    "name": "Ashish Genral Store",
+    "type": "market",
+    "lat": 23.7228789,
+    "lng": 81.0210919,
+    "popularity": 1
+  },
+  {
+    "name": "Chotu Kirana Store",
+    "type": "market",
+    "lat": 23.2840137,
+    "lng": 80.7838123,
+    "popularity": 1
+  },
+  {
+    "name": "Rai Kirana General Store",
+    "type": "market",
+    "lat": 23.61793,
+    "lng": 80.9152594,
+    "popularity": 1
+  },
+  {
+    "name": "Rajeev Kirana Store",
+    "type": "market",
+    "lat": 23.28324,
+    "lng": 80.7425204,
+    "popularity": 1
+  },
+  {
+    "name": "Bandhavgarh museum",
+    "type": "museum",
+    "lat": 23.7205156,
+    "lng": 81.0176087,
+    "popularity": 1
+  },
+  {
+    "name": "Ghunghuti",
+    "type": "station",
+    "lat": 23.3436694,
+    "lng": 81.1859339,
+    "popularity": 2
+  },
+  {
+    "name": "Birsinghpur",
+    "type": "station",
+    "lat": 23.3668093,
+    "lng": 81.0434772,
+    "popularity": 2
+  },
+  {
+    "name": "Chandia Road",
+    "type": "station",
+    "lat": 23.6460426,
+    "lng": 80.7014036,
+    "popularity": 2
+  },
+  {
+    "name": "Mudaria",
+    "type": "station",
+    "lat": 23.3580396,
+    "lng": 81.0951704,
+    "popularity": 2
+  },
+  {
+    "name": "Umaria",
+    "type": "station",
+    "lat": 23.5230597,
+    "lng": 80.8226567,
+    "popularity": 2
+  },
+  {
+    "name": "Vishwanath Temple",
+    "type": "place_of_worship",
+    "lat": 23.4852778,
+    "lng": 80.8,
+    "popularity": 2
+  },
+  {
+    "name": "Bandhavgarh Laxman Temple",
+    "type": "place_of_worship",
+    "lat": 23.6851607,
+    "lng": 81.0377373,
+    "popularity": 1
+  },
+  {
+    "name": "Big Shankar Ji Temple",
+    "type": "place_of_worship",
+    "lat": 23.5195822,
+    "lng": 80.8335686,
+    "popularity": 1
+  },
+  {
+    "name": "Gausia maszaid",
+    "type": "place_of_worship",
+    "lat": 23.5231068,
+    "lng": 80.8361676,
+    "popularity": 1
+  },
+  {
+    "name": "Kabir Gufa Mandir",
+    "type": "place_of_worship",
+    "lat": 23.6794851,
+    "lng": 81.0416434,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Hari Nagar DTC Depot",
+    "type": "bus_station",
+    "lat": 28.6231262,
+    "lng": 77.101083,
+    "popularity": 2
+  },
+  {
+    "name": "Uttam Nagar Terminal",
+    "type": "bus_station",
+    "lat": 28.6256131,
+    "lng": 77.0654586,
+    "popularity": 2
+  },
+  {
+    "name": "Dilli Haat",
+    "type": "market",
+    "lat": 28.6222936,
+    "lng": 77.0968526,
+    "popularity": 2
+  },
+  {
+    "name": "Kadimi Market",
+    "type": "market",
+    "lat": 28.6157063,
+    "lng": 77.0945218,
+    "popularity": 1
+  },
+  {
+    "name": "Keshavpur Sabzi Mandi",
+    "type": "market",
+    "lat": 28.6507435,
+    "lng": 77.0898409,
+    "popularity": 1
+  },
+  {
+    "name": "Reliance Mall",
+    "type": "market",
+    "lat": 28.631909,
+    "lng": 77.0680735,
+    "popularity": 1
+  },
+  {
+    "name": "Unity One Mall",
+    "type": "market",
+    "lat": 28.6284108,
+    "lng": 77.0761172,
+    "popularity": 1
+  },
+  {
+    "name": "Dwarka Mor",
+    "type": "station",
+    "lat": 28.61931,
+    "lng": 77.0332792,
+    "popularity": 2
+  },
+  {
+    "name": "Nawada",
+    "type": "station",
+    "lat": 28.6202758,
+    "lng": 77.0450787,
+    "popularity": 2
+  },
+  {
+    "name": "Rajouri Garden (Blue Line)",
+    "type": "station",
+    "lat": 28.6490563,
+    "lng": 77.1227198,
+    "popularity": 2
+  },
+  {
+    "name": "Tagore Garden",
+    "type": "station",
+    "lat": 28.6437265,
+    "lng": 77.11282,
+    "popularity": 2
+  },
+  {
+    "name": "Tilak Nagar",
+    "type": "station",
+    "lat": 28.6365482,
+    "lng": 77.0964961,
+    "popularity": 2
+  },
+  {
+    "name": "Arya Samaj Mandir",
+    "type": "place_of_worship",
+    "lat": 28.6282874,
+    "lng": 77.0919301,
+    "popularity": 1
+  },
+  {
+    "name": "Mar Gregorios Orthodox",
+    "type": "place_of_worship",
+    "lat": 28.6278442,
+    "lng": 77.0920034,
+    "popularity": 1
+  },
+  {
+    "name": "Peer Baba Dham",
+    "type": "place_of_worship",
+    "lat": 28.6100036,
+    "lng": 77.0665146,
+    "popularity": 1
+  },
+  {
+    "name": "SHIV TEMPLE",
+    "type": "place_of_worship",
+    "lat": 28.6191927,
+    "lng": 77.0410235,
+    "popularity": 1
+  },
+  {
+    "name": "Shree Sanatan Dharm Mandir",
+    "type": "place_of_worship",
+    "lat": 28.6188952,
+    "lng": 77.0666034,
+    "popularity": 1
+  }
+]

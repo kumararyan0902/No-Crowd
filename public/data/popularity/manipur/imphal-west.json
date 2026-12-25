@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Bir Tikendrajit International Airport",
+    "type": "airport",
+    "lat": 24.757604,
+    "lng": 93.8927774,
+    "popularity": 3
+  },
+  {
+    "name": "Bus to Churachandpur",
+    "type": "bus_station",
+    "lat": 24.7987581,
+    "lng": 93.9343991,
+    "popularity": 2
+  },
+  {
+    "name": "Bus to Moirang (Loktak)",
+    "type": "bus_station",
+    "lat": 24.8065339,
+    "lng": 93.9332922,
+    "popularity": 2
+  },
+  {
+    "name": "Jeeps to Nungba",
+    "type": "bus_station",
+    "lat": 24.8066509,
+    "lng": 93.9324152,
+    "popularity": 2
+  },
+  {
+    "name": "Jeeps to Silchar",
+    "type": "bus_station",
+    "lat": 24.8067525,
+    "lng": 93.9327504,
+    "popularity": 2
+  },
+  {
+    "name": "Manipur State Transport - Bus to Moreh",
+    "type": "bus_station",
+    "lat": 24.7955653,
+    "lng": 93.9403237,
+    "popularity": 2
+  },
+  {
+    "name": "Manipur Science Museum",
+    "type": "museum",
+    "lat": 24.8033909,
+    "lng": 93.9071467,
+    "popularity": 1
+  },
+  {
+    "name": "Rkcs Art Gallery And Museum",
+    "type": "museum",
+    "lat": 24.7960475,
+    "lng": 93.9358263,
+    "popularity": 1
+  },
+  {
+    "name": "Imphal",
+    "type": "station",
+    "lat": 24.7639447,
+    "lng": 93.8654977,
+    "popularity": 2
+  },
+  {
+    "name": "Phayeng",
+    "type": "station",
+    "lat": 24.8195117,
+    "lng": 93.8205385,
+    "popularity": 2
+  },
+  {
+    "name": "Ebudhou Luwangpokpa Temple",
+    "type": "place_of_worship",
+    "lat": 24.779223,
+    "lng": 93.9346568,
+    "popularity": 1
+  },
+  {
+    "name": "Lanthungching Baptist Church",
+    "type": "place_of_worship",
+    "lat": 24.8361663,
+    "lng": 93.9134354,
+    "popularity": 1
+  },
+  {
+    "name": "Sanamahi Laishang",
+    "type": "place_of_worship",
+    "lat": 24.7986102,
+    "lng": 93.9392304,
+    "popularity": 1
+  },
+  {
+    "name": "Spirit Of Faith Church",
+    "type": "place_of_worship",
+    "lat": 24.8189761,
+    "lng": 93.9277918,
+    "popularity": 1
+  },
+  {
+    "name": "Takhelchangbam Bamon Laishang",
+    "type": "place_of_worship",
+    "lat": 24.7659214,
+    "lng": 93.8920918,
+    "popularity": 1
+  }
+]

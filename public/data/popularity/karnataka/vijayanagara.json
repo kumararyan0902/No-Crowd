@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Group of Monuments at Hampi",
+    "type": "attraction",
+    "lat": 15.3294088,
+    "lng": 76.4755382,
+    "popularity": 3
+  },
+  {
+    "name": "Vijayanagara",
+    "type": "attraction",
+    "lat": 15.325,
+    "lng": 76.465,
+    "popularity": 3
+  },
+  {
+    "name": "Mahanavami Dibba",
+    "type": "attraction",
+    "lat": 15.315957,
+    "lng": 76.4708534,
+    "popularity": 1
+  },
+  {
+    "name": "Pushkarini - Queen's Bath",
+    "type": "attraction",
+    "lat": 15.313416,
+    "lng": 76.4727776,
+    "popularity": 1
+  },
+  {
+    "name": "Stepwell",
+    "type": "attraction",
+    "lat": 15.3150168,
+    "lng": 76.4703347,
+    "popularity": 1
+  },
+  {
+    "name": "Hampi Bus Stand",
+    "type": "bus_station",
+    "lat": 15.3343399,
+    "lng": 76.4622112,
+    "popularity": 2
+  },
+  {
+    "name": "Hosapete Bus Stand",
+    "type": "bus_station",
+    "lat": 15.2751874,
+    "lng": 76.3892617,
+    "popularity": 2
+  },
+  {
+    "name": "JSW Vijayaganar Bus Terminal",
+    "type": "bus_station",
+    "lat": 15.275068,
+    "lng": 76.3889683,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 14.785742,
+    "lng": 75.9857315,
+    "popularity": 2
+  },
+  {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 15.0179329,
+    "lng": 75.9363865,
+    "popularity": 2
+  },
+  {
+    "name": "APMC",
+    "type": "market",
+    "lat": 15.2611957,
+    "lng": 76.3780955,
+    "popularity": 1
+  },
+  {
+    "name": "Parwaz Plaza",
+    "type": "market",
+    "lat": 15.2752398,
+    "lng": 76.3831837,
+    "popularity": 1
+  },
+  {
+    "name": "Archaelogical Museum",
+    "type": "museum",
+    "lat": 15.3073753,
+    "lng": 76.4772089,
+    "popularity": 1
+  },
+  {
+    "name": "Open Air Sculpture Museum",
+    "type": "museum",
+    "lat": 15.3196025,
+    "lng": 76.4697289,
+    "popularity": 1
+  },
+  {
+    "name": "Photo Museum",
+    "type": "museum",
+    "lat": 15.3340708,
+    "lng": 76.4663566,
+    "popularity": 1
+  },
+  {
+    "name": "Sculpture museum",
+    "type": "museum",
+    "lat": 15.321674,
+    "lng": 76.4722527,
+    "popularity": 1
+  },
+  {
+    "name": "Taluk Museum",
+    "type": "museum",
+    "lat": 15.0307254,
+    "lng": 75.9214522,
+    "popularity": 1
+  },
+  {
+    "name": "Hosapete Junction",
+    "type": "station",
+    "lat": 15.2865355,
+    "lng": 76.3865828,
+    "popularity": 2
+  },
+  {
+    "name": "Bayaluvaddigeri",
+    "type": "station",
+    "lat": 15.2299894,
+    "lng": 76.535912,
+    "popularity": 2
+  },
+  {
+    "name": "Harapanahalli",
+    "type": "station",
+    "lat": 14.7737676,
+    "lng": 75.9852467,
+    "popularity": 2
+  },
+  {
+    "name": "Kariganuru",
+    "type": "station",
+    "lat": 15.2515098,
+    "lng": 76.4333246,
+    "popularity": 2
+  },
+  {
+    "name": "Papinayaknahalli",
+    "type": "station",
+    "lat": 15.2356817,
+    "lng": 76.4907833,
+    "popularity": 2
+  },
+  {
+    "name": "Virupaksha Temple",
+    "type": "place_of_worship",
+    "lat": 15.3351651,
+    "lng": 76.4586825,
+    "popularity": 3
+  },
+  {
+    "name": "Ananthasayana temple",
+    "type": "place_of_worship",
+    "lat": 15.2780556,
+    "lng": 76.4072222,
+    "popularity": 2
+  },
+  {
+    "name": "Vijaya Vitthala Temple",
+    "type": "place_of_worship",
+    "lat": 15.3422906,
+    "lng": 76.4754669,
+    "popularity": 2
+  },
+  {
+    "name": "Achyutaraya Temple",
+    "type": "place_of_worship",
+    "lat": 15.3319603,
+    "lng": 76.4700879,
+    "popularity": 2
+  },
+  {
+    "name": "Hazara Rama Temple",
+    "type": "place_of_worship",
+    "lat": 15.3177967,
+    "lng": 76.4688676,
+    "popularity": 2
+  }
+]

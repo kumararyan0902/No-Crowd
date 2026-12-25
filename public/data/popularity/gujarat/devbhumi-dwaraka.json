@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Khambhaliya Airstrip",
+    "type": "airport",
+    "lat": 22.2438518,
+    "lng": 69.6600802,
+    "popularity": 2
+  },
+  {
+    "name": "Mithapur Airstrip",
+    "type": "airport",
+    "lat": 22.4113165,
+    "lng": 68.9963805,
+    "popularity": 2
+  },
+  {
+    "name": "Bet Dwarka",
+    "type": "attraction",
+    "lat": 22.4555,
+    "lng": 69.10068,
+    "popularity": 3
+  },
+  {
+    "name": "Modpar Fort",
+    "type": "attraction",
+    "lat": 21.8538889,
+    "lng": 69.8086111,
+    "popularity": 2
+  },
+  {
+    "name": "Dwarka Scenic Point",
+    "type": "attraction",
+    "lat": 22.2349859,
+    "lng": 68.9653167,
+    "popularity": 1
+  },
+  {
+    "name": "Gomti Ghat Dwarka",
+    "type": "attraction",
+    "lat": 22.2368149,
+    "lng": 68.9677224,
+    "popularity": 1
+  },
+  {
+    "name": "Gomti River Viewpoint",
+    "type": "attraction",
+    "lat": 22.2361501,
+    "lng": 68.9682408,
+    "popularity": 1
+  },
+  {
+    "name": "Shivrajpur Beach",
+    "type": "beach",
+    "lat": 22.3436708,
+    "lng": 68.9564048,
+    "popularity": 2
+  },
+  {
+    "name": "Dwarka Beach",
+    "type": "beach",
+    "lat": 22.237475,
+    "lng": 68.9625617,
+    "popularity": 1
+  },
+  {
+    "name": "Dwarka Beach",
+    "type": "beach",
+    "lat": 22.2346361,
+    "lng": 68.9664007,
+    "popularity": 1
+  },
+  {
+    "name": "Mulvel Beach",
+    "type": "beach",
+    "lat": 22.3380735,
+    "lng": 69.1681252,
+    "popularity": 1
+  },
+  {
+    "name": "Nandana Roc Beach",
+    "type": "beach",
+    "lat": 22.1296585,
+    "lng": 69.2924967,
+    "popularity": 1
+  },
+  {
+    "name": "Bhatiya bus station relay",
+    "type": "bus_station",
+    "lat": 22.0896065,
+    "lng": 69.278583,
+    "popularity": 2
+  },
+  {
+    "name": "Dwarka Bus Station",
+    "type": "bus_station",
+    "lat": 22.2455022,
+    "lng": 68.9637644,
+    "popularity": 2
+  },
+  {
+    "name": "Suzlon Equipment Yard",
+    "type": "bus_station",
+    "lat": 22.1473072,
+    "lng": 69.3172902,
+    "popularity": 2
+  },
+  {
+    "name": "Tata quartiers",
+    "type": "bus_station",
+    "lat": 22.4186689,
+    "lng": 69.0059098,
+    "popularity": 2
+  },
+  {
+    "name": "MARUTI MALL",
+    "type": "market",
+    "lat": 22.2414528,
+    "lng": 68.9668696,
+    "popularity": 1
+  },
+  {
+    "name": "Param Pawan Mini Shopping Mall",
+    "type": "market",
+    "lat": 22.2379733,
+    "lng": 68.9686466,
+    "popularity": 1
+  },
+  {
+    "name": "Parmar Handicraft",
+    "type": "market",
+    "lat": 22.2386329,
+    "lng": 68.9682188,
+    "popularity": 1
+  },
+  {
+    "name": "Pratik",
+    "type": "market",
+    "lat": 22.0917696,
+    "lng": 69.2715679,
+    "popularity": 1
+  },
+  {
+    "name": "Radhe",
+    "type": "market",
+    "lat": 22.0919218,
+    "lng": 69.2721922,
+    "popularity": 1
+  },
+  {
+    "name": "ગોરીંજા ગૌ-શાળા",
+    "type": "museum",
+    "lat": 22.1622207,
+    "lng": 69.0603908,
+    "popularity": 1
+  },
+  {
+    "name": "રામજી આશ્રમ રામજી મંદિર",
+    "type": "museum",
+    "lat": 22.2358047,
+    "lng": 68.9656105,
+    "popularity": 1
+  },
+  {
+    "name": "Okha",
+    "type": "station",
+    "lat": 22.4716083,
+    "lng": 69.0765418,
+    "popularity": 2
+  },
+  {
+    "name": "Dwarka",
+    "type": "station",
+    "lat": 22.250487,
+    "lng": 68.980161,
+    "popularity": 2
+  },
+  {
+    "name": "Bhanvad",
+    "type": "station",
+    "lat": 21.9333303,
+    "lng": 69.7984765,
+    "popularity": 2
+  },
+  {
+    "name": "Khambhaliya",
+    "type": "station",
+    "lat": 22.2176085,
+    "lng": 69.6578939,
+    "popularity": 2
+  },
+  {
+    "name": "Mithapur",
+    "type": "station",
+    "lat": 22.4117955,
+    "lng": 69.0089392,
+    "popularity": 2
+  },
+  {
+    "name": "Nageshvar Jyotirling",
+    "type": "place_of_worship",
+    "lat": 22.3359352,
+    "lng": 69.0869712,
+    "popularity": 3
+  },
+  {
+    "name": "Shree Dwarkadhish Temple",
+    "type": "place_of_worship",
+    "lat": 22.2376506,
+    "lng": 68.9673981,
+    "popularity": 3
+  },
+  {
+    "name": "Rukmini Devi Temple",
+    "type": "place_of_worship",
+    "lat": 22.2573308,
+    "lng": 68.9643978,
+    "popularity": 3
+  },
+  {
+    "name": "Navlakha Temple",
+    "type": "place_of_worship",
+    "lat": 21.8836442,
+    "lng": 69.7616776,
+    "popularity": 2
+  },
+  {
+    "name": "Rama Lakshamana Temples",
+    "type": "place_of_worship",
+    "lat": 22.1963784,
+    "lng": 69.0200597,
+    "popularity": 2
+  }
+]

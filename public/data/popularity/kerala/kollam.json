@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Ashtamudi Seaplane Port",
+    "type": "airport",
+    "lat": 8.9008893,
+    "lng": 76.5870208,
+    "popularity": 2
+  },
+  {
+    "name": "Palaruvi Falls",
+    "type": "attraction",
+    "lat": 8.980262,
+    "lng": 77.164089,
+    "popularity": 3
+  },
+  {
+    "name": "Munroe Island",
+    "type": "attraction",
+    "lat": 9.0,
+    "lng": 76.6166667,
+    "popularity": 2
+  },
+  {
+    "name": "Manalar Waterfalls",
+    "type": "attraction",
+    "lat": 9.0672222,
+    "lng": 77.1813889,
+    "popularity": 2
+  },
+  {
+    "name": "Punalur Suspension Bridge",
+    "type": "attraction",
+    "lat": 9.0180464,
+    "lng": 76.9275876,
+    "popularity": 2
+  },
+  {
+    "name": "Thirteenth Arch Bridge",
+    "type": "attraction",
+    "lat": 8.9672513,
+    "lng": 77.0909685,
+    "popularity": 2
+  },
+  {
+    "name": "Kollam Beach",
+    "type": "beach",
+    "lat": 8.8744478,
+    "lng": 76.5914515,
+    "popularity": 3
+  },
+  {
+    "name": "Maruthadi Beach",
+    "type": "beach",
+    "lat": 8.9174389,
+    "lng": 76.5417892,
+    "popularity": 1
+  },
+  {
+    "name": "Marutthadi Old Lighthouse Beach",
+    "type": "beach",
+    "lat": 8.912719,
+    "lng": 76.5427499,
+    "popularity": 1
+  },
+  {
+    "name": "Mundakkal Beach",
+    "type": "beach",
+    "lat": 8.8690279,
+    "lng": 76.5989091,
+    "popularity": 1
+  },
+  {
+    "name": "Thirumullavaram Beach",
+    "type": "beach",
+    "lat": 8.8947282,
+    "lng": 76.5536878,
+    "popularity": 1
+  },
+  {
+    "name": "Kollam KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 8.8912184,
+    "lng": 76.5852085,
+    "popularity": 2
+  },
+  {
+    "name": "Thangassery Bus Station",
+    "type": "bus_station",
+    "lat": 8.8825221,
+    "lng": 76.5694202,
+    "popularity": 2
+  },
+  {
+    "name": "Kadakkal",
+    "type": "bus_station",
+    "lat": 8.8251434,
+    "lng": 76.9172737,
+    "popularity": 2
+  },
+  {
+    "name": "Karunagapally KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 9.0517701,
+    "lng": 76.5361059,
+    "popularity": 2
+  },
+  {
+    "name": "Madathara Bus Stand",
+    "type": "bus_station",
+    "lat": 8.8185526,
+    "lng": 77.0145764,
+    "popularity": 2
+  },
+  {
+    "name": "RP Mall",
+    "type": "market",
+    "lat": 8.8895983,
+    "lng": 76.5858819,
+    "popularity": 2
+  },
+  {
+    "name": "H&J Mall",
+    "type": "market",
+    "lat": 9.0493835,
+    "lng": 76.53549,
+    "popularity": 2
+  },
+  {
+    "name": "Cinimaparampu Market",
+    "type": "market",
+    "lat": 9.0656095,
+    "lng": 76.6469785,
+    "popularity": 1
+  },
+  {
+    "name": "Dreams Mall",
+    "type": "market",
+    "lat": 8.8652102,
+    "lng": 76.6693301,
+    "popularity": 1
+  },
+  {
+    "name": "iMall Anchalammoodu",
+    "type": "market",
+    "lat": 8.9329019,
+    "lng": 76.6045216,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Vallabhai Patel Police Museum",
+    "type": "museum",
+    "lat": 8.8844072,
+    "lng": 76.5935437,
+    "popularity": 2
+  },
+  {
+    "name": "Kulathupuzha Forest Museum",
+    "type": "museum",
+    "lat": 8.9055613,
+    "lng": 77.0571574,
+    "popularity": 2
+  },
+  {
+    "name": "Kottarakkara Thampuran Memorial Museum of Classical Arts",
+    "type": "museum",
+    "lat": 9.00157,
+    "lng": 76.770056,
+    "popularity": 2
+  },
+  {
+    "name": "Kottarakara Thampuram Kathakali Museum",
+    "type": "museum",
+    "lat": 9.0015976,
+    "lng": 76.7700393,
+    "popularity": 1
+  },
+  {
+    "name": "Museum of A Ramachandran",
+    "type": "museum",
+    "lat": 8.8969761,
+    "lng": 76.5886166,
+    "popularity": 1
+  },
+  {
+    "name": "Paravur",
+    "type": "station",
+    "lat": 8.8151309,
+    "lng": 76.6693434,
+    "popularity": 3
+  },
+  {
+    "name": "Eravipuram",
+    "type": "station",
+    "lat": 8.8667939,
+    "lng": 76.6247345,
+    "popularity": 2
+  },
+  {
+    "name": "Sasthamkotta",
+    "type": "station",
+    "lat": 9.0314647,
+    "lng": 76.6009828,
+    "popularity": 2
+  },
+  {
+    "name": "Munroe Thuruttu",
+    "type": "station",
+    "lat": 8.9945309,
+    "lng": 76.6115842,
+    "popularity": 2
+  },
+  {
+    "name": "Ochira",
+    "type": "station",
+    "lat": 9.1318373,
+    "lng": 76.5251596,
+    "popularity": 2
+  },
+  {
+    "name": "Kottukkal Cave Temple",
+    "type": "place_of_worship",
+    "lat": 8.8895195,
+    "lng": 76.9051659,
+    "popularity": 2
+  },
+  {
+    "name": "Valiya Koonambayikkulam Devi Temple",
+    "type": "place_of_worship",
+    "lat": 8.8791353,
+    "lng": 76.6320073,
+    "popularity": 2
+  },
+  {
+    "name": "Puttingal Devi Temple",
+    "type": "place_of_worship",
+    "lat": 8.8126863,
+    "lng": 76.6644109,
+    "popularity": 2
+  },
+  {
+    "name": "Infant Jesus Church",
+    "type": "place_of_worship",
+    "lat": 8.8845932,
+    "lng": 76.5660332,
+    "popularity": 2
+  },
+  {
+    "name": "Oachira Parabrahma Temple",
+    "type": "place_of_worship",
+    "lat": 9.1357571,
+    "lng": 76.5105165,
+    "popularity": 2
+  }
+]

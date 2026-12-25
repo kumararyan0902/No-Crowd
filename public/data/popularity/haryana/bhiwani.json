@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Bhiwani Airport",
+    "type": "airport",
+    "lat": 28.8372219,
+    "lng": 76.1773255,
+    "popularity": 2
+  },
+  {
+    "name": "Bhiwani Zoo",
+    "type": "attraction",
+    "lat": 28.8079658,
+    "lng": 76.1444849,
+    "popularity": 1
+  },
+  {
+    "name": "Bhiwani Bus Stand",
+    "type": "bus_station",
+    "lat": 28.7969265,
+    "lng": 76.1595272,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Depot Tosham",
+    "type": "bus_station",
+    "lat": 28.872678,
+    "lng": 75.9154821,
+    "popularity": 2
+  },
+  {
+    "name": "Loharu Bus Station",
+    "type": "bus_station",
+    "lat": 28.4311363,
+    "lng": 75.8053701,
+    "popularity": 2
+  },
+  {
+    "name": "Tosham Bus Stand",
+    "type": "bus_station",
+    "lat": 28.8726386,
+    "lng": 75.9166249,
+    "popularity": 2
+  },
+  {
+    "name": "Crown Plaza",
+    "type": "market",
+    "lat": 28.8002053,
+    "lng": 76.1404383,
+    "popularity": 1
+  },
+  {
+    "name": "HUDA Market Sector 13",
+    "type": "market",
+    "lat": 28.8145013,
+    "lng": 76.1386854,
+    "popularity": 1
+  },
+  {
+    "name": "Halwasiya Mall",
+    "type": "market",
+    "lat": 28.8015847,
+    "lng": 76.1341811,
+    "popularity": 1
+  },
+  {
+    "name": "New Grain Market",
+    "type": "market",
+    "lat": 28.7881623,
+    "lng": 76.1236485,
+    "popularity": 1
+  },
+  {
+    "name": "Spiti Center Mall",
+    "type": "market",
+    "lat": 28.8053212,
+    "lng": 76.1356086,
+    "popularity": 1
+  },
+  {
+    "name": "Bhiwani City",
+    "type": "station",
+    "lat": 28.8253906,
+    "lng": 76.1440049,
+    "popularity": 2
+  },
+  {
+    "name": "Bhiwani Junction",
+    "type": "station",
+    "lat": 28.8005705,
+    "lng": 76.1244933,
+    "popularity": 2
+  },
+  {
+    "name": "Loharu Junction",
+    "type": "station",
+    "lat": 28.4271303,
+    "lng": 75.803209,
+    "popularity": 2
+  },
+  {
+    "name": "Bamla",
+    "type": "station",
+    "lat": 28.8311876,
+    "lng": 76.2293928,
+    "popularity": 2
+  },
+  {
+    "name": "Bawani Khera",
+    "type": "station",
+    "lat": 28.9389613,
+    "lng": 76.0330143,
+    "popularity": 2
+  },
+  {
+    "name": "Balaji Mandir, Siwani",
+    "type": "place_of_worship",
+    "lat": 28.9210478,
+    "lng": 75.6079498,
+    "popularity": 1
+  },
+  {
+    "name": "Hari Har Temple",
+    "type": "place_of_worship",
+    "lat": 28.7987882,
+    "lng": 76.1831872,
+    "popularity": 1
+  },
+  {
+    "name": "Jogi Wala Mandir",
+    "type": "place_of_worship",
+    "lat": 28.7896249,
+    "lng": 76.1308991,
+    "popularity": 1
+  },
+  {
+    "name": "Omkareshwar Mahadev Temple",
+    "type": "place_of_worship",
+    "lat": 28.782433,
+    "lng": 76.1117248,
+    "popularity": 1
+  },
+  {
+    "name": "Radha Krishan Mandir",
+    "type": "place_of_worship",
+    "lat": 28.9114543,
+    "lng": 75.6098541,
+    "popularity": 1
+  }
+]

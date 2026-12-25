@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Kishanganj Airport",
+    "type": "airport",
+    "lat": 26.0761348,
+    "lon": 87.9399044,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kishanganj Bus Station aka Bihar Bus Adda (Vir Kunwar Singh)",
+    "type": "bus_station",
+    "lat": 26.0944049,
+    "lon": 87.9430473,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kishanganj",
+    "type": "station",
+    "lat": 26.0983336,
+    "lon": 87.9504424,
+    "wikidata": "Q6416546",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhulabari",
+    "type": "station",
+    "lat": 26.3103712,
+    "lon": 88.2058794,
+    "wikidata": "Q60178706",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mangurjan",
+    "type": "station",
+    "lat": 26.3616494,
+    "lon": 88.231473,
+    "wikidata": "Q60179053",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tauheed",
+    "type": "station",
+    "lat": 26.0831793,
+    "lon": 87.9295545,
+    "wikidata": "Q63370550",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Thakurganj",
+    "type": "station",
+    "lat": 26.4274675,
+    "lon": 88.1289535,
+    "wikidata": "Q7709434",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Banktoli Mosque",
+    "type": "worship",
+    "lat": 26.2165498,
+    "lon": 87.8985751,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Darul Uloom Mosque",
+    "type": "worship",
+    "lat": 26.263389,
+    "lon": 87.8354124,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jama Masjid Darnia Hat",
+    "type": "worship",
+    "lat": 26.2401001,
+    "lon": 87.905576,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jama Masjid Rashid Pur Altabari",
+    "type": "worship",
+    "lat": 26.2363925,
+    "lon": 87.9035521,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Masjid-e-Umar",
+    "type": "worship",
+    "lat": 26.1092606,
+    "lon": 87.9475772,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

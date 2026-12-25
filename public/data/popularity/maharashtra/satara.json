@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Karad Airport",
+    "type": "airport",
+    "lat": 17.2857985,
+    "lng": 74.1577707,
+    "popularity": 2
+  },
+  {
+    "name": "Phaltan Airfield",
+    "type": "airport",
+    "lat": 17.9754267,
+    "lng": 74.4241747,
+    "popularity": 2
+  },
+  {
+    "name": "Koyna Dam",
+    "type": "attraction",
+    "lat": 17.4022795,
+    "lng": 73.7509708,
+    "popularity": 3
+  },
+  {
+    "name": "Ajinkyatara Fort",
+    "type": "attraction",
+    "lat": 17.6723611,
+    "lng": 73.9953889,
+    "popularity": 2
+  },
+  {
+    "name": "Karad Caves",
+    "type": "attraction",
+    "lat": 17.2352778,
+    "lng": 74.1522222,
+    "popularity": 2
+  },
+  {
+    "name": "Kamalgad",
+    "type": "attraction",
+    "lat": 17.9672778,
+    "lng": 73.7451944,
+    "popularity": 2
+  },
+  {
+    "name": "Sajjangad",
+    "type": "attraction",
+    "lat": 17.649563,
+    "lng": 73.9121681,
+    "popularity": 2
+  },
+  {
+    "name": "Koyananagar ST Stand",
+    "type": "bus_station",
+    "lat": 17.3931159,
+    "lng": 73.7421451,
+    "popularity": 2
+  },
+  {
+    "name": "Phaltan ST Stand",
+    "type": "bus_station",
+    "lat": 17.9909049,
+    "lng": 74.4374738,
+    "popularity": 2
+  },
+  {
+    "name": "Atit ST Stand",
+    "type": "bus_station",
+    "lat": 17.52685,
+    "lng": 74.0689212,
+    "popularity": 2
+  },
+  {
+    "name": "Rajwada Bustand",
+    "type": "bus_station",
+    "lat": 17.6832811,
+    "lng": 73.98878,
+    "popularity": 2
+  },
+  {
+    "name": "Tarale ST Stand",
+    "type": "bus_station",
+    "lat": 17.4984552,
+    "lng": 73.9806531,
+    "popularity": 2
+  },
+  {
+    "name": "Bajar tal",
+    "type": "market",
+    "lat": 17.2337152,
+    "lng": 74.230033,
+    "popularity": 1
+  },
+  {
+    "name": "Mohi Sunday Market",
+    "type": "market",
+    "lat": 17.7970353,
+    "lng": 74.6772989,
+    "popularity": 1
+  },
+  {
+    "name": "Panchgani Market",
+    "type": "market",
+    "lat": 17.9242,
+    "lng": 73.79929,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Mall",
+    "type": "market",
+    "lat": 17.9526357,
+    "lng": 73.8867421,
+    "popularity": 1
+  },
+  {
+    "name": "Swapnpurti Shopping Center",
+    "type": "market",
+    "lat": 17.8186514,
+    "lng": 74.092377,
+    "popularity": 1
+  },
+  {
+    "name": "Bhavani Museum",
+    "type": "museum",
+    "lat": 17.532711,
+    "lng": 74.3225812,
+    "popularity": 2
+  },
+  {
+    "name": "Chhatrapati Shivaji Museum",
+    "type": "museum",
+    "lat": 17.6874373,
+    "lng": 73.9943857,
+    "popularity": 1
+  },
+  {
+    "name": "Hollywood Wax Museum",
+    "type": "museum",
+    "lat": 17.9261917,
+    "lng": 73.6588269,
+    "popularity": 1
+  },
+  {
+    "name": "MInarals",
+    "type": "museum",
+    "lat": 17.9319881,
+    "lng": 73.8119388,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Museum Satara",
+    "type": "museum",
+    "lat": 17.6942439,
+    "lng": 74.0043915,
+    "popularity": 1
+  },
+  {
+    "name": "Karad",
+    "type": "station",
+    "lat": 17.3096343,
+    "lng": 74.2168653,
+    "popularity": 2
+  },
+  {
+    "name": "Koregaon",
+    "type": "station",
+    "lat": 17.6919946,
+    "lng": 74.1490683,
+    "popularity": 2
+  },
+  {
+    "name": "Satara",
+    "type": "station",
+    "lat": 17.6883359,
+    "lng": 74.0631835,
+    "popularity": 2
+  },
+  {
+    "name": "Taradgaon",
+    "type": "station",
+    "lat": 18.0364462,
+    "lng": 74.2540182,
+    "popularity": 2
+  },
+  {
+    "name": "Adarki",
+    "type": "station",
+    "lat": 17.9222092,
+    "lng": 74.1927629,
+    "popularity": 2
+  },
+  {
+    "name": "Yamai Temple",
+    "type": "place_of_worship",
+    "lat": 17.5280726,
+    "lng": 74.3213808,
+    "popularity": 2
+  },
+  {
+    "name": "Mandhardevi Kalubai temple",
+    "type": "place_of_worship",
+    "lat": 18.0467235,
+    "lng": 73.8754768,
+    "popularity": 2
+  },
+  {
+    "name": "Siddhanath Temple, Mhaswad",
+    "type": "place_of_worship",
+    "lat": 17.6311111,
+    "lng": 74.7875,
+    "popularity": 2
+  },
+  {
+    "name": "Dakshin Kashi Shiv Temple",
+    "type": "place_of_worship",
+    "lat": 17.6918187,
+    "lng": 74.0488666,
+    "popularity": 2
+  },
+  {
+    "name": "Old Temple of the River Krishna",
+    "type": "place_of_worship",
+    "lat": 17.9643092,
+    "lng": 73.6653893,
+    "popularity": 2
+  }
+]

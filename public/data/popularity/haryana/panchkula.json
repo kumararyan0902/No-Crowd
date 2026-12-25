@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Kalka",
+    "type": "airport",
+    "lat": 30.8249757,
+    "lng": 76.8826281,
+    "popularity": 2
+  },
+  {
+    "name": "Yadavindra Gardens",
+    "type": "attraction",
+    "lat": 30.7923402,
+    "lng": 76.9117525,
+    "popularity": 2
+  },
+  {
+    "name": "Kalka Bus Stand",
+    "type": "bus_station",
+    "lat": 30.8288678,
+    "lng": 76.9319782,
+    "popularity": 2
+  },
+  {
+    "name": "Mansa Devi Bus Stand",
+    "type": "bus_station",
+    "lat": 30.7248317,
+    "lng": 76.8590072,
+    "popularity": 2
+  },
+  {
+    "name": "Panchkula Interstate Bus Stand",
+    "type": "bus_station",
+    "lat": 30.6918235,
+    "lng": 76.8530909,
+    "popularity": 2
+  },
+  {
+    "name": "Pinjore",
+    "type": "bus_station",
+    "lat": 30.8027124,
+    "lng": 76.9143479,
+    "popularity": 2
+  },
+  {
+    "name": "Apple Fruit and Vegetables Market",
+    "type": "market",
+    "lat": 30.7869238,
+    "lng": 76.9112679,
+    "popularity": 1
+  },
+  {
+    "name": "Market sector 2",
+    "type": "market",
+    "lat": 30.6963083,
+    "lng": 76.8662785,
+    "popularity": 1
+  },
+  {
+    "name": "Shalimaar Mall",
+    "type": "market",
+    "lat": 30.7023921,
+    "lng": 76.8511148,
+    "popularity": 1
+  },
+  {
+    "name": "Chandi Mandir",
+    "type": "station",
+    "lat": 30.7270873,
+    "lng": 76.8872227,
+    "popularity": 2
+  },
+  {
+    "name": "Kalka",
+    "type": "station",
+    "lat": 30.8392295,
+    "lng": 76.9315647,
+    "popularity": 2
+  },
+  {
+    "name": "Surajpur",
+    "type": "station",
+    "lat": 30.7805716,
+    "lng": 76.8900137,
+    "popularity": 2
+  },
+  {
+    "name": "Chandi Mata Temple",
+    "type": "place_of_worship",
+    "lat": 30.7443278,
+    "lng": 76.9006004,
+    "popularity": 2
+  },
+  {
+    "name": "Nada Sahib",
+    "type": "place_of_worship",
+    "lat": 30.6941974,
+    "lng": 76.8808968,
+    "popularity": 2
+  },
+  {
+    "name": "Radha Soami Satsang Ghar",
+    "type": "place_of_worship",
+    "lat": 30.6730518,
+    "lng": 76.8829783,
+    "popularity": 2
+  },
+  {
+    "name": "Saketri Shiv Temple",
+    "type": "place_of_worship",
+    "lat": 30.7518791,
+    "lng": 76.841043,
+    "popularity": 2
+  },
+  {
+    "name": "Nagar Khera -Dolla",
+    "type": "place_of_worship",
+    "lat": 30.8794649,
+    "lng": 76.9080118,
+    "popularity": 1
+  }
+]

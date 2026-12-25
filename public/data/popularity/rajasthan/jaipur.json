@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Jaipur International Airport",
+    "type": "airport",
+    "lat": 26.8281087,
+    "lng": 75.8079888,
+    "popularity": 3
+  },
+  {
+    "name": "Hawa Mahal",
+    "type": "attraction",
+    "lat": 26.923932,
+    "lng": 75.8268652,
+    "popularity": 3
+  },
+  {
+    "name": "Jantar Mantar",
+    "type": "attraction",
+    "lat": 26.9247693,
+    "lng": 75.8245002,
+    "popularity": 3
+  },
+  {
+    "name": "Lake Palace",
+    "type": "attraction",
+    "lat": 26.9534672,
+    "lng": 75.8461309,
+    "popularity": 3
+  },
+  {
+    "name": "Jaighar Fort",
+    "type": "attraction",
+    "lat": 26.9846903,
+    "lng": 75.8453997,
+    "popularity": 3
+  },
+  {
+    "name": "City Palace",
+    "type": "attraction",
+    "lat": 26.9262096,
+    "lng": 75.8238346,
+    "popularity": 3
+  },
+  {
+    "name": "JCTSL Vidhyadhar Nagar Bus Depot",
+    "type": "bus_station",
+    "lat": 26.9626226,
+    "lng": 75.7723631,
+    "popularity": 2
+  },
+  {
+    "name": "Jaipur Main Bus station",
+    "type": "bus_station",
+    "lat": 26.9238469,
+    "lng": 75.8006551,
+    "popularity": 2
+  },
+  {
+    "name": "Kalpana Chembar, near Hasanapura Puliya railway st.",
+    "type": "bus_station",
+    "lat": 26.917631,
+    "lng": 75.7902938,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Parking",
+    "type": "bus_station",
+    "lat": 26.9401532,
+    "lng": 75.7799154,
+    "popularity": 2
+  },
+  {
+    "name": "Sanganer Bus Depot",
+    "type": "bus_station",
+    "lat": 26.7965418,
+    "lng": 75.8151226,
+    "popularity": 2
+  },
+  {
+    "name": "Big Bazar",
+    "type": "market",
+    "lat": 26.8645463,
+    "lng": 75.7958423,
+    "popularity": 1
+  },
+  {
+    "name": "City Plaza Mall",
+    "type": "market",
+    "lat": 26.9354289,
+    "lng": 75.791764,
+    "popularity": 1
+  },
+  {
+    "name": "Friday Farmers Market",
+    "type": "market",
+    "lat": 26.9114235,
+    "lng": 75.7140911,
+    "popularity": 1
+  },
+  {
+    "name": "National Handloom - Vaishali Nagar",
+    "type": "market",
+    "lat": 26.9141322,
+    "lng": 75.7379587,
+    "popularity": 1
+  },
+  {
+    "name": "Thursday Farmers Market",
+    "type": "market",
+    "lat": 26.9016649,
+    "lng": 75.7342198,
+    "popularity": 1
+  },
+  {
+    "name": "Albert Hall",
+    "type": "museum",
+    "lat": 26.9117053,
+    "lng": 75.8194973,
+    "popularity": 3
+  },
+  {
+    "name": "Jawahar Kala Kendra",
+    "type": "museum",
+    "lat": 26.8763478,
+    "lng": 75.809091,
+    "popularity": 2
+  },
+  {
+    "name": "amrapali museum",
+    "type": "museum",
+    "lat": 26.9150439,
+    "lng": 75.8019015,
+    "popularity": 2
+  },
+  {
+    "name": "Anokhi Museum of Hand Printing",
+    "type": "museum",
+    "lat": 26.993934,
+    "lng": 75.850776,
+    "popularity": 2
+  },
+  {
+    "name": "Albert Hall Museum",
+    "type": "museum",
+    "lat": 26.9116926,
+    "lng": 75.8195024,
+    "popularity": 1
+  },
+  {
+    "name": "Jaipur Junction",
+    "type": "station",
+    "lat": 26.9207888,
+    "lng": 75.7866539,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Nagar Jaipur",
+    "type": "station",
+    "lat": 26.8728017,
+    "lng": 75.7992199,
+    "popularity": 2
+  },
+  {
+    "name": "Badi Chaupar",
+    "type": "station",
+    "lat": 26.9229585,
+    "lng": 75.8268223,
+    "popularity": 2
+  },
+  {
+    "name": "Manasarovar",
+    "type": "station",
+    "lat": 26.8794402,
+    "lng": 75.7502389,
+    "popularity": 2
+  },
+  {
+    "name": "New Aatish Market",
+    "type": "station",
+    "lat": 26.880154,
+    "lng": 75.764466,
+    "popularity": 2
+  },
+  {
+    "name": "Birla Mandir",
+    "type": "place_of_worship",
+    "lat": 26.8921583,
+    "lng": 75.8154896,
+    "popularity": 2
+  },
+  {
+    "name": "Govind Dev Ji Ka Mandir",
+    "type": "place_of_worship",
+    "lat": 26.9287662,
+    "lng": 75.8239003,
+    "popularity": 2
+  },
+  {
+    "name": "Garh Ganesh Temple",
+    "type": "place_of_worship",
+    "lat": 26.9453466,
+    "lng": 75.8269604,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Jagat Siromaniji Temple",
+    "type": "place_of_worship",
+    "lat": 26.9889808,
+    "lng": 75.8511558,
+    "popularity": 2
+  },
+  {
+    "name": "Kalki Mandir",
+    "type": "place_of_worship",
+    "lat": 26.9262837,
+    "lng": 75.8268671,
+    "popularity": 2
+  }
+]

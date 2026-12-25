@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Phaphund",
+    "type": "station",
+    "lat": 26.6324444,
+    "lng": 79.5545165,
+    "popularity": 2
+  },
+  {
+    "name": "Achhalda",
+    "type": "station",
+    "lat": 26.7021451,
+    "lng": 79.4042337,
+    "popularity": 2
+  },
+  {
+    "name": "Kanchausi",
+    "type": "station",
+    "lat": 26.5978203,
+    "lng": 79.6347691,
+    "popularity": 2
+  },
+  {
+    "name": "Devi Kali Temple",
+    "type": "place_of_worship",
+    "lat": 26.4315752,
+    "lng": 79.4933927,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 26.7214382,
+    "lng": 79.4029096,
+    "popularity": 1
+  }
+]

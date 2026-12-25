@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Deoghar International Airport",
+    "type": "airport",
+    "lat": 24.4462688,
+    "lng": 86.7009191,
+    "popularity": 2
+  },
+  {
+    "name": "Vishal Mega Mart",
+    "type": "market",
+    "lat": 24.4905858,
+    "lng": 86.7034118,
+    "popularity": 1
+  },
+  {
+    "name": "Baidyanathdham",
+    "type": "station",
+    "lat": 24.4889571,
+    "lng": 86.6927224,
+    "popularity": 2
+  },
+  {
+    "name": "Deoghar Junction",
+    "type": "station",
+    "lat": 24.5117352,
+    "lng": 86.6971625,
+    "popularity": 2
+  },
+  {
+    "name": "Jasidih Junction",
+    "type": "station",
+    "lat": 24.5152477,
+    "lng": 86.6441571,
+    "popularity": 2
+  },
+  {
+    "name": "Madhupur Junction",
+    "type": "station",
+    "lat": 24.2709577,
+    "lng": 86.6421996,
+    "popularity": 2
+  },
+  {
+    "name": "Ghormara",
+    "type": "station",
+    "lat": 24.4426528,
+    "lng": 86.864274,
+    "popularity": 2
+  },
+  {
+    "name": "Baidyanathdham",
+    "type": "place_of_worship",
+    "lat": 24.4927519,
+    "lng": 86.6999647,
+    "popularity": 3
+  },
+  {
+    "name": "Karneshwar Dham",
+    "type": "place_of_worship",
+    "lat": 24.1272222,
+    "lng": 86.7447222,
+    "popularity": 2
+  },
+  {
+    "name": "Naulakha Temple, Deoghar",
+    "type": "place_of_worship",
+    "lat": 24.4830556,
+    "lng": 86.7,
+    "popularity": 2
+  },
+  {
+    "name": "durga mandir",
+    "type": "place_of_worship",
+    "lat": 24.4988797,
+    "lng": 86.6860216,
+    "popularity": 1
+  },
+  {
+    "name": "hanuman mandir",
+    "type": "place_of_worship",
+    "lat": 24.4986029,
+    "lng": 86.6894106,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Night sky viewing spot",
+    "type": "attraction",
+    "lat": 28.2581141,
+    "lon": 77.0215261,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 28.1028879,
+    "lon": 77.0097012,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 28.2095604,
+    "lon": 76.9570529,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Heritage Transport Museum",
+    "type": "museum",
+    "lat": 28.2529848,
+    "lon": 76.9243709,
+    "wikidata": "Q85766350",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dargah Sheikh Musa",
+    "lat": 28.1086067,
+    "lon": 76.9830277,
+    "wikidata": "Q131222263",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "PARSIDH SHIV MANDIR JAURASI",
+    "type": "worship",
+    "lat": 28.2336388,
+    "lon": 76.9105188,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "RADHA KRISHAN JI MANDIR",
+    "type": "worship",
+    "lat": 28.2348203,
+    "lon": 76.9105089,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

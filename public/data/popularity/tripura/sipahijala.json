@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Sepahijala Zoological Park",
+    "type": "attraction",
+    "lat": 23.6728689,
+    "lng": 91.3200669,
+    "popularity": 1
+  },
+  {
+    "name": "Bishalgarh",
+    "type": "station",
+    "lat": 23.6766774,
+    "lng": 91.2728164,
+    "popularity": 2
+  },
+  {
+    "name": "Bishramganj",
+    "type": "station",
+    "lat": 23.5984072,
+    "lng": 91.3591951,
+    "popularity": 2
+  },
+  {
+    "name": "Baitus-Sala Jam-E Mosque",
+    "type": "place_of_worship",
+    "lat": 23.4713995,
+    "lng": 91.258219,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Mandir",
+    "type": "place_of_worship",
+    "lat": 23.7224542,
+    "lng": 91.2672765,
+    "popularity": 1
+  },
+  {
+    "name": "Shyamamayee Kali Mandir",
+    "type": "place_of_worship",
+    "lat": 23.4904484,
+    "lng": 91.2796483,
+    "popularity": 1
+  },
+  {
+    "name": "Sonamura Town Masjid",
+    "type": "place_of_worship",
+    "lat": 23.47543,
+    "lng": 91.2623242,
+    "popularity": 1
+  }
+]

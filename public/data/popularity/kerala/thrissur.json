@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Vazhachal Falls",
+    "type": "attraction",
+    "lat": 10.300502,
+    "lng": 76.5919031,
+    "popularity": 2
+  },
+  {
+    "name": "Punnathur Kotta",
+    "type": "attraction",
+    "lat": 10.6143268,
+    "lng": 76.0302997,
+    "popularity": 2
+  },
+  {
+    "name": "Charpa Waterfall",
+    "type": "attraction",
+    "lat": 10.3039578,
+    "lng": 76.5796239,
+    "popularity": 2
+  },
+  {
+    "name": "Enamakkal Lake",
+    "type": "attraction",
+    "lat": 10.5038889,
+    "lng": 76.1077778,
+    "popularity": 2
+  },
+  {
+    "name": "Thrissur Zoo",
+    "type": "attraction",
+    "lat": 10.529994,
+    "lng": 76.2237786,
+    "popularity": 2
+  },
+  {
+    "name": "Chavakkad Beach",
+    "type": "beach",
+    "lat": 10.5693197,
+    "lng": 76.0091211,
+    "popularity": 2
+  },
+  {
+    "name": "Mannalamkunnu Beach",
+    "type": "beach",
+    "lat": 10.65777,
+    "lng": 75.9692985,
+    "popularity": 2
+  },
+  {
+    "name": "Kothakulam Beach",
+    "type": "beach",
+    "lat": 10.3856054,
+    "lng": 76.0960345,
+    "popularity": 1
+  },
+  {
+    "name": "Nattika Beach",
+    "type": "beach",
+    "lat": 10.4117968,
+    "lng": 76.085453,
+    "popularity": 1
+  },
+  {
+    "name": "valapad beach",
+    "type": "beach",
+    "lat": 10.4008169,
+    "lng": 76.0898758,
+    "popularity": 1
+  },
+  {
+    "name": "Shaktan Thampuran Private Bus Stand",
+    "type": "bus_station",
+    "lat": 10.5151383,
+    "lng": 76.2147515,
+    "popularity": 2
+  },
+  {
+    "name": "Thrissur KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 10.5178071,
+    "lng": 76.2104467,
+    "popularity": 2
+  },
+  {
+    "name": "Aashramum Bus Stop;Ashramam bustop",
+    "type": "bus_station",
+    "lat": 10.5528251,
+    "lng": 76.1612683,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvilwamala Grama Panchayath Bus Stand",
+    "type": "bus_station",
+    "lat": 10.7326089,
+    "lng": 76.4286768,
+    "popularity": 2
+  },
+  {
+    "name": "ksrtc bus stand irinjakuda",
+    "type": "bus_station",
+    "lat": 10.3460758,
+    "lng": 76.1949673,
+    "popularity": 2
+  },
+  {
+    "name": "Sobha City Mall",
+    "type": "market",
+    "lat": 10.5500687,
+    "lng": 76.1833306,
+    "popularity": 2
+  },
+  {
+    "name": "Govt.Ration Shop",
+    "type": "market",
+    "lat": 10.2228869,
+    "lng": 76.3278317,
+    "popularity": 1
+  },
+  {
+    "name": "HiLITE Mall",
+    "type": "market",
+    "lat": 10.495772,
+    "lng": 76.2571404,
+    "popularity": 1
+  },
+  {
+    "name": "Polytech Trading",
+    "type": "market",
+    "lat": 10.3072684,
+    "lng": 76.2183109,
+    "popularity": 1
+  },
+  {
+    "name": "Y MALL",
+    "type": "market",
+    "lat": 10.4126718,
+    "lng": 76.1087413,
+    "popularity": 1
+  },
+  {
+    "name": "Thrissur Museum",
+    "type": "museum",
+    "lat": 10.5297659,
+    "lng": 76.2231074,
+    "popularity": 2
+  },
+  {
+    "name": "Vallathol Museum",
+    "type": "museum",
+    "lat": 10.7494557,
+    "lng": 76.2746155,
+    "popularity": 2
+  },
+  {
+    "name": "Arnos Academy",
+    "type": "museum",
+    "lat": 10.6411139,
+    "lng": 76.1667611,
+    "popularity": 1
+  },
+  {
+    "name": "Mar Thoma Smruthi Tharangam",
+    "type": "museum",
+    "lat": 10.1914033,
+    "lng": 76.1785945,
+    "popularity": 1
+  },
+  {
+    "name": "The State Museum Thrissur",
+    "type": "museum",
+    "lat": 10.5300207,
+    "lng": 76.222187,
+    "popularity": 1
+  },
+  {
+    "name": "Canara Bank",
+    "type": "station",
+    "lat": 10.5161402,
+    "lng": 76.2084616,
+    "popularity": 2
+  },
+  {
+    "name": "Guruvayur",
+    "type": "station",
+    "lat": 10.5972429,
+    "lng": 76.0459148,
+    "popularity": 2
+  },
+  {
+    "name": "Punkunnam",
+    "type": "station",
+    "lat": 10.5341403,
+    "lng": 76.2089873,
+    "popularity": 2
+  },
+  {
+    "name": "Wadakancheri",
+    "type": "station",
+    "lat": 10.6513451,
+    "lng": 76.2396882,
+    "popularity": 2
+  },
+  {
+    "name": "Pudukad",
+    "type": "station",
+    "lat": 10.4207845,
+    "lng": 76.2609953,
+    "popularity": 2
+  },
+  {
+    "name": "Cheraman Juma Masjid",
+    "type": "place_of_worship",
+    "lat": 10.2128607,
+    "lng": 76.2020884,
+    "popularity": 3
+  },
+  {
+    "name": "Guruvayur Sree Krishna Temple",
+    "type": "place_of_worship",
+    "lat": 10.5942942,
+    "lng": 76.0394112,
+    "popularity": 3
+  },
+  {
+    "name": "Sree Vadakkumnathan Temple",
+    "type": "place_of_worship",
+    "lat": 10.5243568,
+    "lng": 76.2144829,
+    "popularity": 3
+  },
+  {
+    "name": "Our Lady of Lourdes Cathedral",
+    "type": "place_of_worship",
+    "lat": 10.5228735,
+    "lng": 76.2277683,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvambady sree krishna temple",
+    "type": "place_of_worship",
+    "lat": 10.533429,
+    "lng": 76.211569,
+    "popularity": 2
+  }
+]

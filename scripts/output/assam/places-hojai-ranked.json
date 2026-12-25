@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Lumding Bus Stand",
+    "type": "bus_station",
+    "lat": 25.7586701,
+    "lon": 93.1744036,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 26.1063715,
+    "lon": 93.0292751,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Lumding Junction",
+    "type": "station",
+    "lat": 25.7502262,
+    "lon": 93.1766047,
+    "wikidata": "Q15243096",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hojai",
+    "type": "station",
+    "lat": 26.0019592,
+    "lon": 92.8516602,
+    "wikidata": "Q31296625",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhalpukhuri",
+    "type": "station",
+    "lat": 25.9598593,
+    "lon": 92.90648,
+    "wikidata": "Q31293290",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Habaipur",
+    "type": "station",
+    "lat": 25.8714739,
+    "lon": 92.985367,
+    "wikidata": "Q31295906",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jamunamukh",
+    "type": "station",
+    "lat": 26.1094687,
+    "lon": 92.7405312,
+    "wikidata": "Q31297381",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Govinda Temple, Hojai",
+    "lat": 25.965395,
+    "lon": 92.8724224,
+    "wikidata": "Q48724833",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Anchalik Jame Masjid",
+    "type": "worship",
+    "lat": 26.1069834,
+    "lon": 93.0299737,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kali bari",
+    "type": "worship",
+    "lat": 25.759277,
+    "lon": 93.1746251,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Maa Sitala Mandir",
+    "type": "worship",
+    "lat": 25.7510332,
+    "lon": 93.1852095,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Maddha Lumding Sitala Mandir",
+    "type": "worship",
+    "lat": 25.7527537,
+    "lon": 93.1795325,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

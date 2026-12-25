@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Andhau Airfield",
+    "type": "airport",
+    "lat": 25.6146846,
+    "lng": 83.5580746,
+    "popularity": 2
+  },
+  {
+    "name": "Lucknow",
+    "type": "bus_station",
+    "lat": 25.4047533,
+    "lng": 83.6165903,
+    "popularity": 2
+  },
+  {
+    "name": "hauli",
+    "type": "bus_station",
+    "lat": 25.428858,
+    "lng": 83.6205055,
+    "popularity": 2
+  },
+  {
+    "name": "Fashion M clothing store",
+    "type": "market",
+    "lat": 25.6237587,
+    "lng": 83.7584651,
+    "popularity": 1
+  },
+  {
+    "name": "Royal India shopping store..",
+    "type": "market",
+    "lat": 25.6212063,
+    "lng": 83.7539032,
+    "popularity": 1
+  },
+  {
+    "name": "Dildarnagar Junction",
+    "type": "station",
+    "lat": 25.418716,
+    "lng": 83.6668861,
+    "popularity": 2
+  },
+  {
+    "name": "Ghazipur City",
+    "type": "station",
+    "lat": 25.5835078,
+    "lng": 83.567926,
+    "popularity": 2
+  },
+  {
+    "name": "Gahmar",
+    "type": "station",
+    "lat": 25.4888026,
+    "lng": 83.8040727,
+    "popularity": 2
+  },
+  {
+    "name": "Ghazipur Ghat",
+    "type": "station",
+    "lat": 25.6030936,
+    "lng": 83.6098221,
+    "popularity": 2
+  },
+  {
+    "name": "Zamania",
+    "type": "station",
+    "lat": 25.3741645,
+    "lng": 83.5439641,
+    "popularity": 2
+  },
+  {
+    "name": "Purani Masjid, Dewaitha",
+    "type": "place_of_worship",
+    "lat": 25.364,
+    "lng": 83.644,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 25.6283045,
+    "lng": 83.7612304,
+    "popularity": 1
+  },
+  {
+    "name": "Jama masjid",
+    "type": "place_of_worship",
+    "lat": 25.4214875,
+    "lng": 83.6708829,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Arabia Makhjunul Uloom",
+    "type": "place_of_worship",
+    "lat": 25.4174191,
+    "lng": 83.6802131,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 25.4193152,
+    "lng": 83.672969,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Sahnewal Airport - Ludhiana",
+    "type": "airport",
+    "lat": 30.8530308,
+    "lng": 75.9544237,
+    "popularity": 3
+  },
+  {
+    "name": "Halwara Airport",
+    "type": "airport",
+    "lat": 30.7464532,
+    "lng": 75.6341507,
+    "popularity": 2
+  },
+  {
+    "name": "Mughal Serai",
+    "type": "attraction",
+    "lat": 30.7983333,
+    "lng": 76.0216667,
+    "popularity": 2
+  },
+  {
+    "name": "Serai Lashkari Khan",
+    "type": "attraction",
+    "lat": 30.755,
+    "lng": 76.09,
+    "popularity": 2
+  },
+  {
+    "name": "Clock Tower",
+    "type": "attraction",
+    "lat": 30.9165224,
+    "lng": 75.8483118,
+    "popularity": 1
+  },
+  {
+    "name": "Guga Mari",
+    "type": "attraction",
+    "lat": 30.8410166,
+    "lng": 75.9432392,
+    "popularity": 1
+  },
+  {
+    "name": "Hardy's World",
+    "type": "attraction",
+    "lat": 30.9768903,
+    "lng": 75.8007596,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 30.8387764,
+    "lng": 76.180711,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Station Doraha",
+    "type": "bus_station",
+    "lat": 30.780543,
+    "lng": 76.0602809,
+    "popularity": 2
+  },
+  {
+    "name": "ISBT Ludhiana",
+    "type": "bus_station",
+    "lat": 30.8969098,
+    "lng": 75.8463956,
+    "popularity": 2
+  },
+  {
+    "name": "Khanna Bus Stand",
+    "type": "bus_station",
+    "lat": 30.700473,
+    "lng": 76.2295935,
+    "popularity": 2
+  },
+  {
+    "name": "Raikot Bus Stop",
+    "type": "bus_station",
+    "lat": 30.6552187,
+    "lng": 75.5956366,
+    "popularity": 2
+  },
+  {
+    "name": "Decathlon Ludhiana",
+    "type": "market",
+    "lat": 30.9521488,
+    "lng": 75.8275629,
+    "popularity": 1
+  },
+  {
+    "name": "Goldust Township",
+    "type": "market",
+    "lat": 30.8162076,
+    "lng": 75.866678,
+    "popularity": 1
+  },
+  {
+    "name": "Grand Walk",
+    "type": "market",
+    "lat": 30.886845,
+    "lng": 75.791007,
+    "popularity": 1
+  },
+  {
+    "name": "Palm Walk",
+    "type": "market",
+    "lat": 30.8338196,
+    "lng": 75.893527,
+    "popularity": 1
+  },
+  {
+    "name": "Pavilion Mall, Ludhiana",
+    "type": "market",
+    "lat": 30.9157764,
+    "lng": 75.8407503,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. Uppal Museum of Water & Power Resources of Northern India",
+    "type": "museum",
+    "lat": 30.9004635,
+    "lng": 75.8134678,
+    "popularity": 1
+  },
+  {
+    "name": "Library Museum",
+    "type": "museum",
+    "lat": 30.8997555,
+    "lng": 75.8135586,
+    "popularity": 1
+  },
+  {
+    "name": "Maharaja Ranjit Singh War Museum",
+    "type": "museum",
+    "lat": 30.9576446,
+    "lng": 75.8228704,
+    "popularity": 1
+  },
+  {
+    "name": "Museum of Social History and Rural Life of Punjab",
+    "type": "museum",
+    "lat": 30.8999181,
+    "lng": 75.8050511,
+    "popularity": 1
+  },
+  {
+    "name": "Museum of Soil Science",
+    "type": "museum",
+    "lat": 30.9010474,
+    "lng": 75.8102408,
+    "popularity": 1
+  },
+  {
+    "name": "Ludhiana",
+    "type": "station",
+    "lat": 30.9122517,
+    "lng": 75.8493757,
+    "popularity": 2
+  },
+  {
+    "name": "Dhandarikalan",
+    "type": "station",
+    "lat": 30.8743684,
+    "lng": 75.9094602,
+    "popularity": 2
+  },
+  {
+    "name": "Chawapail",
+    "type": "station",
+    "lat": 30.7596395,
+    "lng": 76.1274187,
+    "popularity": 2
+  },
+  {
+    "name": "Khanna",
+    "type": "station",
+    "lat": 30.708775,
+    "lng": 76.223487,
+    "popularity": 2
+  },
+  {
+    "name": "Sanehwal",
+    "type": "station",
+    "lat": 30.8379918,
+    "lng": 75.9790542,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Manji Sahib",
+    "type": "place_of_worship",
+    "lat": 30.8107,
+    "lng": 75.8622,
+    "popularity": 2
+  },
+  {
+    "name": "Jamia Masjid, Nathowal",
+    "type": "place_of_worship",
+    "lat": 30.6116667,
+    "lng": 75.5116667,
+    "popularity": 2
+  },
+  {
+    "name": "Gurudwara Karamsar RARA SAHIB",
+    "type": "place_of_worship",
+    "lat": 30.7275663,
+    "lng": 75.9471074,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Gau Ghat Patshahi Pehli",
+    "type": "place_of_worship",
+    "lat": 30.917937,
+    "lng": 75.867188,
+    "popularity": 2
+  },
+  {
+    "name": "( FXHTW ) Forex Heaven Trading World",
+    "type": "place_of_worship",
+    "lat": 30.8571597,
+    "lng": 75.8955908,
+    "popularity": 1
+  }
+]

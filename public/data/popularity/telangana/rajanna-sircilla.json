@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Kancharla Bus Stand",
+    "type": "bus_station",
+    "lat": 18.4634832,
+    "lng": 78.6359423,
+    "popularity": 2
+  },
+  {
+    "name": "Konaraopet Bus Stand",
+    "type": "bus_station",
+    "lat": 18.4818759,
+    "lng": 78.6935282,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC Bus Station , Vemulavada",
+    "type": "bus_station",
+    "lat": 18.461325,
+    "lng": 78.868019,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC New Bus Station , Sircilla",
+    "type": "bus_station",
+    "lat": 18.3840164,
+    "lng": 78.8001515,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC Old Bus Station , Sircilla",
+    "type": "bus_station",
+    "lat": 18.3914339,
+    "lng": 78.8102657,
+    "popularity": 2
+  },
+  {
+    "name": "Lalithakala Shopping Mall",
+    "type": "market",
+    "lat": 18.3913186,
+    "lng": 78.8094769,
+    "popularity": 1
+  },
+  {
+    "name": "Nayva Ladies Emporium",
+    "type": "market",
+    "lat": 18.467737,
+    "lng": 78.868382,
+    "popularity": 1
+  },
+  {
+    "name": "Radhamadhav shopping mall",
+    "type": "market",
+    "lat": 18.3882334,
+    "lng": 78.8101107,
+    "popularity": 1
+  },
+  {
+    "name": "vishala selections",
+    "type": "market",
+    "lat": 18.38807,
+    "lng": 78.8104152,
+    "popularity": 1
+  },
+  {
+    "name": "Sircilla railway station",
+    "type": "station",
+    "lat": 18.3744605,
+    "lng": 78.8507512,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Raja Rajeshwara Swamy Devasthanam",
+    "type": "place_of_worship",
+    "lat": 18.467487,
+    "lng": 78.8712189,
+    "popularity": 2
+  },
+  {
+    "name": "AnanthaGiri Pochamma Temple",
+    "type": "place_of_worship",
+    "lat": 18.2673176,
+    "lng": 78.9107481,
+    "popularity": 1
+  },
+  {
+    "name": "Good News Baptist Church",
+    "type": "place_of_worship",
+    "lat": 18.5075761,
+    "lng": 78.7067753,
+    "popularity": 1
+  },
+  {
+    "name": "Jama E Masjid",
+    "type": "place_of_worship",
+    "lat": 18.3083887,
+    "lng": 78.5719456,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid-E-Aalamgir",
+    "type": "place_of_worship",
+    "lat": 18.3107061,
+    "lng": 78.5545406,
+    "popularity": 1
+  }
+]

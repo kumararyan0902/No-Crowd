@@ -1,0 +1,597 @@
+[
+  {
+    "lat": 11.6409478,
+    "lng": 92.7305067,
+    "type": "airport",
+    "name": "Veer Savarkar International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 11.7833333,
+    "lng": 92.65,
+    "type": "attraction",
+    "name": "South Andaman Island",
+    "name_en": null
+  },
+  {
+    "lat": 11.6755,
+    "lng": 92.7626,
+    "type": "attraction",
+    "name": "Netaji Subhash Chandra Bose Island",
+    "name_en": null
+  },
+  {
+    "lat": 11.688,
+    "lng": 92.724,
+    "type": "attraction",
+    "name": "Chatham Island",
+    "name_en": null
+  },
+  {
+    "lat": 12.23,
+    "lng": 93.09,
+    "type": "attraction",
+    "name": "Outram Island",
+    "name_en": null
+  },
+  {
+    "lat": 11.688,
+    "lng": 92.724,
+    "type": "attraction",
+    "name": "Port Blair Islands",
+    "name_en": null
+  },
+  {
+    "lat": 12.0297396,
+    "lng": 93.002124,
+    "type": "beach",
+    "name": "Govind Nagar Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.8262869,
+    "lng": 93.0301456,
+    "type": "beach",
+    "name": "Lakshmanpur Beach 3",
+    "name_en": null
+  },
+  {
+    "lat": 11.5987009,
+    "lng": 92.6086693,
+    "type": "beach",
+    "name": "New Wandoor beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.9826676,
+    "lng": 92.9570783,
+    "type": "beach",
+    "name": "Radhanagar Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.8189674,
+    "lng": 93.062827,
+    "type": "beach",
+    "name": "Sitapur Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.66634,
+    "lng": 92.74135,
+    "type": "bus_station",
+    "name": "Aberdeen Bazaar Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 11.6716974,
+    "lng": 92.738929,
+    "type": "bus_station",
+    "name": "Bus stand private buses",
+    "name_en": null
+  },
+  {
+    "lat": 11.6698455,
+    "lng": 92.7396694,
+    "type": "bus_station",
+    "name": "Central Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 11.61326,
+    "lng": 92.70298,
+    "type": "bus_station",
+    "name": "Garacharma Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 11.9860795,
+    "lng": 92.9535981,
+    "type": "bus_station",
+    "name": "Radhanagar beach",
+    "name_en": null
+  },
+  {
+    "lat": 12.0302804,
+    "lng": 92.9956997,
+    "type": "market",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.832909,
+    "lng": 93.029738,
+    "type": "market",
+    "name": "Fish market",
+    "name_en": null
+  },
+  {
+    "lat": 12.0304361,
+    "lng": 92.9948968,
+    "type": "market",
+    "name": "Main Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.6691633,
+    "lng": 92.7407266,
+    "type": "market",
+    "name": "Rathnam market",
+    "name_en": null
+  },
+  {
+    "lat": 11.8336007,
+    "lng": 93.0285671,
+    "type": "market",
+    "name": "Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.6773956,
+    "lng": 92.7240092,
+    "type": "museum",
+    "name": "Forest Museum",
+    "name_en": null
+  },
+  {
+    "lat": 11.6718287,
+    "lng": 92.7259811,
+    "type": "museum",
+    "name": "Samudrika marine museum",
+    "name_en": null
+  },
+  {
+    "lat": 11.6547385,
+    "lng": 92.7561587,
+    "type": "museum",
+    "name": "Science Centre",
+    "name_en": null
+  },
+  {
+    "lat": 11.6738884,
+    "lng": 92.7613796,
+    "type": "museum",
+    "name": "Smrutika",
+    "name_en": null
+  },
+  {
+    "lat": 11.66438,
+    "lng": 92.7402326,
+    "type": "museum",
+    "name": "Zonal Anthropological Museum",
+    "name_en": null
+  },
+  {
+    "lat": 11.6745042,
+    "lng": 92.721254,
+    "type": "place_of_worship",
+    "name": "Ayyappa",
+    "name_en": null
+  },
+  {
+    "lat": 11.6760794,
+    "lng": 92.7476586,
+    "type": "place_of_worship",
+    "name": "Baba Lokenath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 11.6710338,
+    "lng": 92.7432361,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 11.839018,
+    "lng": 92.6544935,
+    "type": "place_of_worship",
+    "name": "Mariamman Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.66763,
+    "lng": 92.7424,
+    "type": "place_of_worship",
+    "name": "Shri Veer Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.268636,
+    "lng": 92.700303,
+    "type": "attraction",
+    "name": "South Cinque Island",
+    "name_en": null
+  },
+  {
+    "lat": 10.932883,
+    "lng": 92.612862,
+    "type": "attraction",
+    "name": "South Brother Island, India",
+    "name_en": null
+  },
+  {
+    "lat": 11.5029948,
+    "lng": 92.7022487,
+    "type": "attraction",
+    "name": "Biological Park",
+    "name_en": null
+  },
+  {
+    "lat": 11.8397971,
+    "lng": 93.0239123,
+    "type": "attraction",
+    "name": "Scubalov Dive Center",
+    "name_en": null
+  },
+  {
+    "lat": 11.6738914,
+    "lng": 92.7483222,
+    "type": "attraction",
+    "name": "Veer Savarkar Prison Cell",
+    "name_en": null
+  },
+  {
+    "lat": 11.8379008,
+    "lng": 93.0296445,
+    "type": "beach",
+    "name": "Bharatpur Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.66124,
+    "lng": 92.7324,
+    "type": "bus_station",
+    "name": "Julglighat Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 11.8478631,
+    "lng": 93.0127339,
+    "type": "beach",
+    "name": "Lakshmanpur Beach 1",
+    "name_en": null
+  },
+  {
+    "lat": 11.8296288,
+    "lng": 93.0155311,
+    "type": "beach",
+    "name": "Lakshmanpur Beach 2",
+    "name_en": null
+  },
+  {
+    "lat": 11.8167287,
+    "lng": 93.042141,
+    "type": "beach",
+    "name": "Ramnagar Beach",
+    "name_en": null
+  },
+  {
+    "lat": 12.0378523,
+    "lng": 92.9872501,
+    "type": "beach",
+    "name": "Beach #2",
+    "name_en": null
+  },
+  {
+    "lat": 12.0230457,
+    "lng": 93.0064679,
+    "type": "beach",
+    "name": "Beach #5",
+    "name_en": null
+  },
+  {
+    "lat": 12.010103,
+    "lng": 92.947992,
+    "type": "beach",
+    "name": "Elephant Beach",
+    "name_en": null
+  },
+  {
+    "lat": 12.0085162,
+    "lng": 92.9665391,
+    "type": "place_of_worship",
+    "name": "Mary help of christians",
+    "name_en": null
+  },
+  {
+    "lat": 11.6688266,
+    "lng": 92.7367006,
+    "type": "place_of_worship",
+    "name": "Masjidun Moor",
+    "name_en": null
+  },
+  {
+    "lat": 12.040437,
+    "lng": 92.9802665,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 11.828526,
+    "lng": 93.0150888,
+    "type": "attraction",
+    "name": "Natural bridge #2",
+    "name_en": null
+  },
+  {
+    "lat": 11.8497207,
+    "lng": 93.0127078,
+    "type": "attraction",
+    "name": "Panoramic view point",
+    "name_en": null
+  },
+  {
+    "lat": 12.0095505,
+    "lng": 92.9779217,
+    "type": "place_of_worship",
+    "name": "Radha Krishna",
+    "name_en": null
+  },
+  {
+    "lat": 11.66345,
+    "lng": 92.74826,
+    "type": "place_of_worship",
+    "name": "Radhakrishna",
+    "name_en": null
+  },
+  {
+    "lat": 11.66134,
+    "lng": 92.74478,
+    "type": "place_of_worship",
+    "name": "Rajastan",
+    "name_en": null
+  },
+  {
+    "lat": 11.6665758,
+    "lng": 92.7495817,
+    "type": "place_of_worship",
+    "name": "Ramakrishna Mission",
+    "name_en": null
+  },
+  {
+    "lat": 11.6387872,
+    "lng": 92.7241551,
+    "type": "place_of_worship",
+    "name": "Sarveshwara Mahadeva mandir",
+    "name_en": null
+  },
+  {
+    "lat": 12.0413557,
+    "lng": 92.9824086,
+    "type": "place_of_worship",
+    "name": "Shri Shri radha krishna",
+    "name_en": null
+  },
+  {
+    "lat": 11.5023048,
+    "lng": 92.7009201,
+    "type": "attraction",
+    "name": "Sunset Point",
+    "name_en": null
+  },
+  {
+    "lat": 11.9834073,
+    "lng": 92.9551754,
+    "type": "beach",
+    "name": "Taj Resort Private Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.62806,
+    "lng": 92.73077,
+    "type": "bus_station",
+    "name": "Austinabad Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 11.5117331,
+    "lng": 92.6802434,
+    "type": "attraction",
+    "name": "Bada Balu beach",
+    "name_en": null
+  },
+  {
+    "lat": 10.6705294,
+    "lng": 92.5756878,
+    "type": "attraction",
+    "name": "Butler Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.6427974,
+    "lng": 92.7467859,
+    "type": "beach",
+    "name": "Corbyns Cove Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.65252,
+    "lng": 92.74373,
+    "type": "place_of_worship",
+    "name": "Durge",
+    "name_en": null
+  },
+  {
+    "lat": 11.6751029,
+    "lng": 92.7639532,
+    "type": "beach",
+    "name": "Ferrar Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.62328,
+    "lng": 92.71927,
+    "type": "place_of_worship",
+    "name": "Ganesh",
+    "name_en": null
+  },
+  {
+    "lat": 11.6565539,
+    "lng": 92.741258,
+    "type": "attraction",
+    "name": "Joggers park",
+    "name_en": null
+  },
+  {
+    "lat": 11.6147888,
+    "lng": 92.7040928,
+    "type": "museum",
+    "name": "Kala Pani",
+    "name_en": null
+  },
+  {
+    "lat": 11.9761672,
+    "lng": 93.0188753,
+    "type": "beach",
+    "name": "Kalapathar Beach",
+    "name_en": null
+  },
+  {
+    "lat": 10.6583351,
+    "lng": 92.581727,
+    "type": "beach",
+    "name": "Kalapathar Beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.66325,
+    "lng": 92.72706,
+    "type": "place_of_worship",
+    "name": "Kali",
+    "name_en": null
+  },
+  {
+    "lat": 11.61384,
+    "lng": 92.70558,
+    "type": "place_of_worship",
+    "name": "Kali",
+    "name_en": null
+  },
+  {
+    "lat": 12.0415539,
+    "lng": 92.9813728,
+    "type": "place_of_worship",
+    "name": "Kali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.62922,
+    "lng": 92.72875,
+    "type": "place_of_worship",
+    "name": "Mariamma",
+    "name_en": null
+  },
+  {
+    "lat": 11.6651,
+    "lng": 92.73266,
+    "type": "attraction",
+    "name": "Mathoma Church Complex",
+    "name_en": null
+  },
+  {
+    "lat": 11.67744,
+    "lng": 92.72536,
+    "type": "attraction",
+    "name": "Mini Zoo",
+    "name_en": null
+  },
+  {
+    "lat": 11.7208014,
+    "lng": 92.7337095,
+    "type": "attraction",
+    "name": "Mount Manipur",
+    "name_en": null
+  },
+  {
+    "lat": 11.4912865,
+    "lng": 92.7088906,
+    "type": "beach",
+    "name": "Munda Pahar beach",
+    "name_en": null
+  },
+  {
+    "lat": 11.4797063,
+    "lng": 92.7107947,
+    "type": "attraction",
+    "name": "Munda Pahar viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 12.1812157,
+    "lng": 92.7203404,
+    "type": "attraction",
+    "name": "Parrot island",
+    "name_en": null
+  },
+  {
+    "lat": 11.66076,
+    "lng": 92.73195,
+    "type": "place_of_worship",
+    "name": "Radhakrisna",
+    "name_en": null
+  },
+  {
+    "lat": 11.6396176,
+    "lng": 92.7224584,
+    "type": "market",
+    "name": "Raksha Vihar market",
+    "name_en": null
+  },
+  {
+    "lat": 10.5590832,
+    "lng": 92.5514588,
+    "type": "place_of_worship",
+    "name": "Ruin Church",
+    "name_en": null
+  },
+  {
+    "lat": 11.63225,
+    "lng": 92.72532,
+    "type": "place_of_worship",
+    "name": "Shiva",
+    "name_en": null
+  },
+  {
+    "lat": 11.820347,
+    "lng": 93.061697,
+    "type": "attraction",
+    "name": "Sitapur Beach sunrise point",
+    "name_en": null
+  },
+  {
+    "lat": 11.9830145,
+    "lng": 92.9577585,
+    "type": "place_of_worship",
+    "name": "Small Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.697091,
+    "lng": 92.4963033,
+    "type": "attraction",
+    "name": "Whisper Wave Waterfall",
+    "name_en": null
+  }
+]

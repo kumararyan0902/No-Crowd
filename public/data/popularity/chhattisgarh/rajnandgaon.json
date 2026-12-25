@@ -1,0 +1,107 @@
+[
+  {
+    "name": "MA BAMLESHWARI TEMPLE",
+    "type": "attraction",
+    "lat": 21.1791234,
+    "lng": 80.7428435,
+    "popularity": 1
+  },
+  {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 21.0976472,
+    "lng": 81.0281557,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bus Stand",
+    "type": "bus_station",
+    "lat": 21.0957862,
+    "lng": 81.0394265,
+    "popularity": 2
+  },
+  {
+    "name": "Haat Baazar (Sabzi market)",
+    "type": "market",
+    "lat": 21.0911469,
+    "lng": 81.0382488,
+    "popularity": 1
+  },
+  {
+    "name": "Meat market",
+    "type": "market",
+    "lat": 21.0896828,
+    "lng": 81.038372,
+    "popularity": 1
+  },
+  {
+    "name": "Dongargarh",
+    "type": "station",
+    "lat": 21.1851921,
+    "lng": 80.7612115,
+    "popularity": 2
+  },
+  {
+    "name": "Rajnandgaon",
+    "type": "station",
+    "lat": 21.1014629,
+    "lng": 81.0379824,
+    "popularity": 2
+  },
+  {
+    "name": "Musra",
+    "type": "station",
+    "lat": 21.1539631,
+    "lng": 80.8783518,
+    "popularity": 2
+  },
+  {
+    "name": "Bakal",
+    "type": "station",
+    "lat": 21.1241261,
+    "lng": 80.9420965,
+    "popularity": 2
+  },
+  {
+    "name": "Bortalao",
+    "type": "station",
+    "lat": 21.2181057,
+    "lng": 80.6261194,
+    "popularity": 2
+  },
+  {
+    "name": "Barfani dham",
+    "type": "place_of_worship",
+    "lat": 21.0927778,
+    "lng": 81.0061111,
+    "popularity": 2
+  },
+  {
+    "name": "Dargah",
+    "type": "place_of_worship",
+    "lat": 21.0992116,
+    "lng": 81.0291006,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara",
+    "type": "place_of_worship",
+    "lat": 21.096643,
+    "lng": 81.0301827,
+    "popularity": 1
+  },
+  {
+    "name": "Vishwakarma Mandir, Rajnandgaon",
+    "type": "place_of_worship",
+    "lat": 21.0952555,
+    "lng": 81.0520539,
+    "popularity": 1
+  },
+  {
+    "name": "Wesleyan Church",
+    "type": "place_of_worship",
+    "lat": 21.0994957,
+    "lng": 81.0376333,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Silchar Airport",
+    "type": "airport",
+    "lat": 24.9125353,
+    "lng": 92.9808322,
+    "popularity": 3
+  },
+  {
+    "name": "Bus to Guwahati and others cities (550rup)",
+    "type": "bus_station",
+    "lat": 24.8315811,
+    "lng": 92.8000844,
+    "popularity": 2
+  },
+  {
+    "name": "Difficult to find with works;)",
+    "type": "bus_station",
+    "lat": 24.828049,
+    "lng": 92.7997144,
+    "popularity": 2
+  },
+  {
+    "name": "Inter State Bus Terminus (ISBT)",
+    "type": "bus_station",
+    "lat": 24.8292592,
+    "lng": 92.7515196,
+    "popularity": 2
+  },
+  {
+    "name": "Birbal Bazaar",
+    "type": "market",
+    "lat": 24.7900403,
+    "lng": 92.7933525,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 24.7923792,
+    "lng": 93.0018645,
+    "popularity": 1
+  },
+  {
+    "name": "Fulertal Vag & Fish Market",
+    "type": "market",
+    "lat": 24.7901718,
+    "lng": 93.0180347,
+    "popularity": 1
+  },
+  {
+    "name": "Pailapool Market",
+    "type": "market",
+    "lat": 24.8280946,
+    "lng": 93.0213805,
+    "popularity": 1
+  },
+  {
+    "name": "Bhasha Shahid",
+    "type": "station",
+    "lat": 24.830302,
+    "lng": 92.7875689,
+    "popularity": 2
+  },
+  {
+    "name": "Arunachal Junction",
+    "type": "station",
+    "lat": 24.8557762,
+    "lng": 92.7429584,
+    "popularity": 2
+  },
+  {
+    "name": "Bandarkhal",
+    "type": "station",
+    "lat": 25.0584956,
+    "lng": 92.8012197,
+    "popularity": 2
+  },
+  {
+    "name": "Bihara",
+    "type": "station",
+    "lat": 24.9528855,
+    "lng": 92.644809,
+    "popularity": 2
+  },
+  {
+    "name": "Damchara",
+    "type": "station",
+    "lat": 25.0112027,
+    "lng": 92.7437023,
+    "popularity": 2
+  },
+  {
+    "name": "Kali Mandir",
+    "type": "place_of_worship",
+    "lat": 24.7929132,
+    "lng": 93.0027587,
+    "popularity": 1
+  },
+  {
+    "name": "Loknath Baba Mandir",
+    "type": "place_of_worship",
+    "lat": 24.79384,
+    "lng": 93.0192048,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Mandir",
+    "type": "place_of_worship",
+    "lat": 24.7923828,
+    "lng": 93.0022283,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Mandir",
+    "type": "place_of_worship",
+    "lat": 24.7906345,
+    "lng": 93.0188142,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 24.7883088,
+    "lng": 93.0245268,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Howrah Bridge",
+    "type": "attraction",
+    "lat": 22.5850914,
+    "lng": 88.346825,
+    "popularity": 3
+  },
+  {
+    "name": "The Great Banyan Tree",
+    "type": "attraction",
+    "lat": 22.5608404,
+    "lng": 88.2866657,
+    "popularity": 3
+  },
+  {
+    "name": "Sarat Chandra Kuthi",
+    "type": "attraction",
+    "lat": 22.4752092,
+    "lng": 87.906948,
+    "popularity": 2
+  },
+  {
+    "name": "Howrah Junction Railway Station",
+    "type": "attraction",
+    "lat": 22.5827943,
+    "lng": 88.3423933,
+    "popularity": 1
+  },
+  {
+    "name": "Large palm house",
+    "type": "attraction",
+    "lat": 22.559186,
+    "lng": 88.2905571,
+    "popularity": 1
+  },
+  {
+    "name": "Belur Math Bus stop",
+    "type": "bus_station",
+    "lat": 22.6314049,
+    "lng": 88.3520589,
+    "popularity": 2
+  },
+  {
+    "name": "Howrah Bus Station",
+    "type": "bus_station",
+    "lat": 22.5861787,
+    "lng": 88.3429845,
+    "popularity": 2
+  },
+  {
+    "name": "Howrah CSTC",
+    "type": "bus_station",
+    "lat": 22.5773465,
+    "lng": 88.3342436,
+    "popularity": 2
+  },
+  {
+    "name": "Nabanna Bus Stand",
+    "type": "bus_station",
+    "lat": 22.5659628,
+    "lng": 88.3131508,
+    "popularity": 2
+  },
+  {
+    "name": "Avani Riverside",
+    "type": "market",
+    "lat": 22.5631999,
+    "lng": 88.323604,
+    "popularity": 1
+  },
+  {
+    "name": "Cosmo Bazar",
+    "type": "market",
+    "lat": 22.4648749,
+    "lng": 87.9679929,
+    "popularity": 1
+  },
+  {
+    "name": "Regional Railway Museum",
+    "type": "museum",
+    "lat": 22.5786933,
+    "lng": 88.3404447,
+    "popularity": 2
+  },
+  {
+    "name": "Bagnan Ananda Niketan Kirtishala",
+    "type": "museum",
+    "lat": 22.4630587,
+    "lng": 87.9426438,
+    "popularity": 2
+  },
+  {
+    "name": "Eastern Railway Museum",
+    "type": "museum",
+    "lat": 22.5784928,
+    "lng": 88.3401376,
+    "popularity": 1
+  },
+  {
+    "name": "Howrah Junction",
+    "type": "station",
+    "lat": 22.5828709,
+    "lng": 88.3428112,
+    "popularity": 3
+  },
+  {
+    "name": "Shalimar",
+    "type": "station",
+    "lat": 22.5551538,
+    "lng": 88.3153898,
+    "popularity": 2
+  },
+  {
+    "name": "Abada",
+    "type": "station",
+    "lat": 22.5478712,
+    "lng": 88.1995212,
+    "popularity": 2
+  },
+  {
+    "name": "Howrah",
+    "type": "station",
+    "lat": 22.5830476,
+    "lng": 88.3407284,
+    "popularity": 2
+  },
+  {
+    "name": "Santragachi Junction",
+    "type": "station",
+    "lat": 22.5846995,
+    "lng": 88.2830722,
+    "popularity": 2
+  },
+  {
+    "name": "Belur Math",
+    "type": "place_of_worship",
+    "lat": 22.6326095,
+    "lng": 88.3559855,
+    "popularity": 3
+  },
+  {
+    "name": "Madangopal-jiu Temple",
+    "type": "place_of_worship",
+    "lat": 22.4655556,
+    "lng": 87.9033333,
+    "popularity": 2
+  },
+  {
+    "name": "Anandamoyee Kali temple",
+    "type": "place_of_worship",
+    "lat": 22.4672222,
+    "lng": 88.1138889,
+    "popularity": 2
+  },
+  {
+    "name": "Aatchala Shiva temple of Pal family",
+    "type": "place_of_worship",
+    "lat": 22.7361583,
+    "lng": 87.9827333,
+    "popularity": 2
+  },
+  {
+    "name": "Hajarhat Kali Mandir",
+    "type": "place_of_worship",
+    "lat": 22.5746218,
+    "lng": 88.3146492,
+    "popularity": 2
+  }
+]

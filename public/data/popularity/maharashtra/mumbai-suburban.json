@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Chhatrapati Shivaji Maharaj International Airport",
+    "type": "airport",
+    "lat": 19.0901376,
+    "lng": 72.8638223,
+    "popularity": 3
+  },
+  {
+    "name": "Juhu Aerodrome",
+    "type": "airport",
+    "lat": 19.0977728,
+    "lng": 72.833223,
+    "popularity": 3
+  },
+  {
+    "name": "Kanheri Cave Complex",
+    "type": "attraction",
+    "lat": 19.2066049,
+    "lng": 72.906515,
+    "popularity": 3
+  },
+  {
+    "name": "Mahakali Caves",
+    "type": "attraction",
+    "lat": 19.130436,
+    "lng": 72.874133,
+    "popularity": 3
+  },
+  {
+    "name": "Dadasaheb Phalke Film City",
+    "type": "attraction",
+    "lat": 19.1582019,
+    "lng": 72.8903556,
+    "popularity": 3
+  },
+  {
+    "name": "Mandapeshwar Caves",
+    "type": "attraction",
+    "lat": 19.2451114,
+    "lng": 72.853225,
+    "popularity": 3
+  },
+  {
+    "name": "Gilbert Hill",
+    "type": "attraction",
+    "lat": 19.1205799,
+    "lng": 72.8398474,
+    "popularity": 2
+  },
+  {
+    "name": "Marvé Beach",
+    "type": "beach",
+    "lat": 19.1973,
+    "lng": 72.7968,
+    "popularity": 2
+  },
+  {
+    "name": "Carter Road Beach",
+    "type": "beach",
+    "lat": 19.0690945,
+    "lng": 72.8225727,
+    "popularity": 1
+  },
+  {
+    "name": "Chimbai Beach",
+    "type": "beach",
+    "lat": 19.0562212,
+    "lng": 72.8237183,
+    "popularity": 1
+  },
+  {
+    "name": "Juhu Beach",
+    "type": "beach",
+    "lat": 19.1026521,
+    "lng": 72.8246792,
+    "popularity": 1
+  },
+  {
+    "name": "Madh Chowpatty",
+    "type": "beach",
+    "lat": 19.1512491,
+    "lng": 72.7882781,
+    "popularity": 1
+  },
+  {
+    "name": "Anushakti Nagar Bus Stand",
+    "type": "bus_station",
+    "lat": 19.0426149,
+    "lng": 72.926397,
+    "popularity": 2
+  },
+  {
+    "name": "Bandra Bus Station (W)",
+    "type": "bus_station",
+    "lat": 19.05398,
+    "lng": 72.8397257,
+    "popularity": 2
+  },
+  {
+    "name": "Bandra Reclamation Bus Station",
+    "type": "bus_station",
+    "lat": 19.0479978,
+    "lng": 72.8267112,
+    "popularity": 2
+  },
+  {
+    "name": "Goregaon Bus Station East",
+    "type": "bus_station",
+    "lat": 19.1659235,
+    "lng": 72.850336,
+    "popularity": 2
+  },
+  {
+    "name": "JVPD Bus Station",
+    "type": "bus_station",
+    "lat": 19.1163753,
+    "lng": 72.8292327,
+    "popularity": 2
+  },
+  {
+    "name": "Phoenix Marketcity Kurla",
+    "type": "market",
+    "lat": 19.0862777,
+    "lng": 72.8892153,
+    "popularity": 2
+  },
+  {
+    "name": "Raghuleela Mega Mall",
+    "type": "market",
+    "lat": 19.2133211,
+    "lng": 72.8491409,
+    "popularity": 2
+  },
+  {
+    "name": "Citi Mall",
+    "type": "market",
+    "lat": 19.138773,
+    "lng": 72.8313117,
+    "popularity": 1
+  },
+  {
+    "name": "InOrbit Mall",
+    "type": "market",
+    "lat": 19.1732242,
+    "lng": 72.8357713,
+    "popularity": 1
+  },
+  {
+    "name": "Jio World Drive",
+    "type": "market",
+    "lat": 19.0535413,
+    "lng": 72.8508353,
+    "popularity": 1
+  },
+  {
+    "name": "Archdiocesan Heritage Museum",
+    "type": "museum",
+    "lat": 19.1681335,
+    "lng": 72.8572673,
+    "popularity": 1
+  },
+  {
+    "name": "Nature Education Centre",
+    "type": "museum",
+    "lat": 19.0524841,
+    "lng": 72.8626505,
+    "popularity": 1
+  },
+  {
+    "name": "Lokmanya Tilak Terminus",
+    "type": "station",
+    "lat": 19.0694658,
+    "lng": 72.8919779,
+    "popularity": 3
+  },
+  {
+    "name": "Jogeshwari (East)",
+    "type": "station",
+    "lat": 19.1429455,
+    "lng": 72.855185,
+    "popularity": 3
+  },
+  {
+    "name": "Bandra Terminus",
+    "type": "station",
+    "lat": 19.0623883,
+    "lng": 72.8409178,
+    "popularity": 2
+  },
+  {
+    "name": "Ram Mandir",
+    "type": "station",
+    "lat": 19.151023,
+    "lng": 72.8501467,
+    "popularity": 2
+  },
+  {
+    "name": "Kurla",
+    "type": "station",
+    "lat": 19.0652797,
+    "lng": 72.8793805,
+    "popularity": 2
+  },
+  {
+    "name": "Global Pagoda",
+    "type": "place_of_worship",
+    "lat": 19.2282464,
+    "lng": 72.8059518,
+    "popularity": 3
+  },
+  {
+    "name": "Mount Mary Church",
+    "type": "place_of_worship",
+    "lat": 19.0465767,
+    "lng": 72.8226396,
+    "popularity": 3
+  },
+  {
+    "name": "Saint Andrew's",
+    "type": "place_of_worship",
+    "lat": 19.0550717,
+    "lng": 72.8245885,
+    "popularity": 2
+  },
+  {
+    "name": "St. John the Baptist Church",
+    "type": "place_of_worship",
+    "lat": 19.121741,
+    "lng": 72.8744012,
+    "popularity": 2
+  },
+  {
+    "name": "Holy Cross Church",
+    "type": "place_of_worship",
+    "lat": 19.0832598,
+    "lng": 72.887311,
+    "popularity": 2
+  }
+]

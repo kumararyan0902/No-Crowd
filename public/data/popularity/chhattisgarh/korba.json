@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Korba Airstrip",
+    "type": "airport",
+    "lat": 22.414152,
+    "lng": 82.7195845,
+    "popularity": 2
+  },
+  {
+    "name": "Chaiturgarh Fort",
+    "type": "attraction",
+    "lat": 22.5103,
+    "lng": 82.2714,
+    "popularity": 2
+  },
+  {
+    "name": "Mahadev Temple",
+    "type": "attraction",
+    "lat": 22.3733384,
+    "lng": 82.3234764,
+    "popularity": 1
+  },
+  {
+    "name": "Budhwari bazar",
+    "type": "market",
+    "lat": 22.351667,
+    "lng": 82.5501949,
+    "popularity": 1
+  },
+  {
+    "name": "Somvari Bazaar, Dipka",
+    "type": "market",
+    "lat": 22.3534432,
+    "lng": 82.5448166,
+    "popularity": 1
+  },
+  {
+    "name": "Gevra Road",
+    "type": "station",
+    "lat": 22.3491933,
+    "lng": 82.6462063,
+    "popularity": 2
+  },
+  {
+    "name": "Korba",
+    "type": "station",
+    "lat": 22.3375749,
+    "lng": 82.7131033,
+    "popularity": 2
+  },
+  {
+    "name": "Balpur Halt",
+    "type": "station",
+    "lat": 22.0932152,
+    "lng": 82.6901865,
+    "popularity": 2
+  },
+  {
+    "name": "Saragbundia",
+    "type": "station",
+    "lat": 22.2137774,
+    "lng": 82.7328694,
+    "popularity": 2
+  },
+  {
+    "name": "Urga",
+    "type": "station",
+    "lat": 22.2688918,
+    "lng": 82.7363852,
+    "popularity": 2
+  },
+  {
+    "name": "Mahadev Temple, Tuman",
+    "type": "place_of_worship",
+    "lat": 22.5749917,
+    "lng": 82.4223267,
+    "popularity": 2
+  },
+  {
+    "name": "Mahisasur Mardini Temple, Chaiturgarh Korba",
+    "type": "place_of_worship",
+    "lat": 22.510397,
+    "lng": 82.271351,
+    "popularity": 2
+  },
+  {
+    "name": "Pali Mahadev temple, Korba",
+    "type": "place_of_worship",
+    "lat": 22.3729167,
+    "lng": 82.3235,
+    "popularity": 2
+  },
+  {
+    "name": "GURUDWARA",
+    "type": "place_of_worship",
+    "lat": 22.3510257,
+    "lng": 82.5498399,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv mandir",
+    "type": "place_of_worship",
+    "lat": 22.4075537,
+    "lng": 82.5535874,
+    "popularity": 1
+  }
+]

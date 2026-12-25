@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Vellore Airport",
+    "type": "airport",
+    "lat": 12.9082371,
+    "lng": 79.0647072,
+    "popularity": 2
+  },
+  {
+    "name": "Vinnampalli Heliport",
+    "type": "airport",
+    "lat": 13.0375733,
+    "lng": 79.2035824,
+    "popularity": 2
+  },
+  {
+    "name": "Vellore Fort",
+    "type": "attraction",
+    "lat": 12.9204669,
+    "lng": 79.1281816,
+    "popularity": 3
+  },
+  {
+    "name": "Amirthi Zoological Park",
+    "type": "attraction",
+    "lat": 12.7319212,
+    "lng": 79.0561275,
+    "popularity": 2
+  },
+  {
+    "name": "BR bungalow",
+    "type": "attraction",
+    "lat": 12.9521471,
+    "lng": 78.8888202,
+    "popularity": 1
+  },
+  {
+    "name": "Kamarajar bridge",
+    "type": "attraction",
+    "lat": 12.941996,
+    "lng": 78.8676046,
+    "popularity": 1
+  },
+  {
+    "name": "Maya Bazaar",
+    "type": "attraction",
+    "lat": 12.9276741,
+    "lng": 79.1335784,
+    "popularity": 1
+  },
+  {
+    "name": "Gudiyattam New Bus Stand",
+    "type": "bus_station",
+    "lat": 12.9453643,
+    "lng": 78.8715003,
+    "popularity": 2
+  },
+  {
+    "name": "KV Kuppam",
+    "type": "bus_station",
+    "lat": 12.9557646,
+    "lng": 78.9873416,
+    "popularity": 2
+  },
+  {
+    "name": "Melmonavoor Bus stop",
+    "type": "bus_station",
+    "lat": 12.9195812,
+    "lng": 79.093986,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvalam",
+    "type": "bus_station",
+    "lat": 12.9849564,
+    "lng": 79.265486,
+    "popularity": 2
+  },
+  {
+    "name": "Vellore New Bus Stand",
+    "type": "bus_station",
+    "lat": 12.9346933,
+    "lng": 79.1369774,
+    "popularity": 2
+  },
+  {
+    "name": "Anna Bazaar",
+    "type": "market",
+    "lat": 12.9189104,
+    "lng": 79.132397,
+    "popularity": 1
+  },
+  {
+    "name": "Karpagam co-op stores",
+    "type": "market",
+    "lat": 12.9080014,
+    "lng": 79.1317904,
+    "popularity": 1
+  },
+  {
+    "name": "Nethajimarket",
+    "type": "market",
+    "lat": 12.9199344,
+    "lng": 79.1327613,
+    "popularity": 1
+  },
+  {
+    "name": "Organic market, TN gov.",
+    "type": "market",
+    "lat": 12.9497078,
+    "lng": 79.1414177,
+    "popularity": 1
+  },
+  {
+    "name": "Ramanas mall",
+    "type": "market",
+    "lat": 12.950148,
+    "lng": 79.1382085,
+    "popularity": 1
+  },
+  {
+    "name": "Vellore Cantonment",
+    "type": "station",
+    "lat": 12.910651,
+    "lng": 79.1278469,
+    "popularity": 2
+  },
+  {
+    "name": "Gudiyattam",
+    "type": "station",
+    "lat": 12.9372959,
+    "lng": 78.9143466,
+    "popularity": 2
+  },
+  {
+    "name": "Kavanur",
+    "type": "station",
+    "lat": 12.949054,
+    "lng": 78.9697816,
+    "popularity": 2
+  },
+  {
+    "name": "Latteri",
+    "type": "station",
+    "lat": 12.967043,
+    "lng": 79.0662384,
+    "popularity": 2
+  },
+  {
+    "name": "Sevur",
+    "type": "station",
+    "lat": 12.9718001,
+    "lng": 79.1901017,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Lakshmi Narayani Golden Temple, Sripuram",
+    "type": "place_of_worship",
+    "lat": 12.8738498,
+    "lng": 79.088265,
+    "popularity": 3
+  },
+  {
+    "name": "Vilwanatheswarar temple",
+    "type": "place_of_worship",
+    "lat": 12.9847222,
+    "lng": 79.2663889,
+    "popularity": 2
+  },
+  {
+    "name": "Vallimalai Murugan temple (Subramanya Temple)",
+    "type": "place_of_worship",
+    "lat": 13.0738889,
+    "lng": 79.2597222,
+    "popularity": 2
+  },
+  {
+    "name": "Choleswara Temple",
+    "type": "place_of_worship",
+    "lat": 13.0638889,
+    "lng": 79.2844444,
+    "popularity": 2
+  },
+  {
+    "name": "Ranganatha Temple",
+    "type": "place_of_worship",
+    "lat": 13.09,
+    "lng": 79.2625,
+    "popularity": 2
+  }
+]

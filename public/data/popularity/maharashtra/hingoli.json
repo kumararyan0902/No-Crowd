@@ -1,0 +1,107 @@
+[
+  {
+    "name": "MSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 19.7112758,
+    "lng": 77.1434411,
+    "popularity": 2
+  },
+  {
+    "name": "ST Bus Stand",
+    "type": "bus_station",
+    "lat": 19.321777,
+    "lng": 77.1606683,
+    "popularity": 2
+  },
+  {
+    "name": "ST Bus Stand Aundha Nagnath",
+    "type": "bus_station",
+    "lat": 19.537661,
+    "lng": 77.0384744,
+    "popularity": 2
+  },
+  {
+    "name": "APMC Hingoli",
+    "type": "market",
+    "lat": 19.7248322,
+    "lng": 77.144485,
+    "popularity": 1
+  },
+  {
+    "name": "Agriculture Market",
+    "type": "market",
+    "lat": 19.5440014,
+    "lng": 77.045445,
+    "popularity": 1
+  },
+  {
+    "name": "Hingoli Deccan",
+    "type": "station",
+    "lat": 19.7267119,
+    "lng": 77.1477651,
+    "popularity": 2
+  },
+  {
+    "name": "Basmat",
+    "type": "station",
+    "lat": 19.3328602,
+    "lng": 77.1515752,
+    "popularity": 2
+  },
+  {
+    "name": "Chondi",
+    "type": "station",
+    "lat": 19.4307588,
+    "lng": 77.1557383,
+    "popularity": 2
+  },
+  {
+    "name": "Dhamni",
+    "type": "station",
+    "lat": 19.6490289,
+    "lng": 77.1783399,
+    "popularity": 2
+  },
+  {
+    "name": "Bolda",
+    "type": "station",
+    "lat": 19.5517469,
+    "lng": 77.2731456,
+    "popularity": 2
+  },
+  {
+    "name": "Aundha Nagnath Temple",
+    "type": "place_of_worship",
+    "lat": 19.537087,
+    "lng": 77.041508,
+    "popularity": 2
+  },
+  {
+    "name": "Baliraja",
+    "type": "place_of_worship",
+    "lat": 19.5406513,
+    "lng": 77.0365313,
+    "popularity": 1
+  },
+  {
+    "name": "Chirag Shah Darga",
+    "type": "place_of_worship",
+    "lat": 19.7194077,
+    "lng": 77.1579827,
+    "popularity": 1
+  },
+  {
+    "name": "Khatkali Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 19.7026516,
+    "lng": 77.1628089,
+    "popularity": 1
+  },
+  {
+    "name": "Nageshwar Jyotirling",
+    "type": "place_of_worship",
+    "lat": 19.5374107,
+    "lng": 77.0402734,
+    "popularity": 1
+  }
+]

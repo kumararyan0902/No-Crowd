@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Turial",
+    "type": "airport",
+    "lat": 23.7458436,
+    "lng": 92.8030161,
+    "popularity": 2
+  },
+  {
+    "name": "Chalfil Road",
+    "type": "attraction",
+    "lat": 23.8831265,
+    "lng": 92.9203965,
+    "popularity": 1
+  },
+  {
+    "name": "Sumo Stand (To Reiek)",
+    "type": "bus_station",
+    "lat": 23.7211265,
+    "lng": 92.7069764,
+    "popularity": 2
+  },
+  {
+    "name": "Mizoram State Museum",
+    "type": "museum",
+    "lat": 23.7380398,
+    "lng": 92.7157935,
+    "popularity": 2
+  },
+  {
+    "name": "Sairang",
+    "type": "station",
+    "lat": 23.7981904,
+    "lng": 92.6512294,
+    "popularity": 2
+  },
+  {
+    "name": "Aizwal Mosque",
+    "type": "place_of_worship",
+    "lat": 23.7312435,
+    "lng": 92.7173248,
+    "popularity": 2
+  },
+  {
+    "name": "Solomon's Temple",
+    "type": "place_of_worship",
+    "lat": 23.7477908,
+    "lng": 92.6884298,
+    "popularity": 2
+  },
+  {
+    "name": "Helen Lowry Higher Secondary School",
+    "type": "place_of_worship",
+    "lat": 23.7378478,
+    "lng": 92.7092998,
+    "popularity": 2
+  },
+  {
+    "name": "Kohhran Thianghlim",
+    "type": "place_of_worship",
+    "lat": 23.7461,
+    "lng": 92.6917,
+    "popularity": 2
+  },
+  {
+    "name": "Chaltlang Salvation Church",
+    "type": "place_of_worship",
+    "lat": 23.7515596,
+    "lng": 92.7232313,
+    "popularity": 1
+  }
+]

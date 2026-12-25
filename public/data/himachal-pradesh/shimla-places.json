@@ -1,0 +1,464 @@
+[
+  {
+    "lat": 31.1061523,
+    "lng": 77.1695597,
+    "type": "attraction",
+    "name": "Bantony Castle",
+    "name_en": null
+  },
+  {
+    "lat": 30.9943394,
+    "lng": 77.2126006,
+    "type": "attraction",
+    "name": "Cave of Nightmares",
+    "name_en": null
+  },
+  {
+    "lat": 31.1054254,
+    "lng": 77.1683782,
+    "type": "attraction",
+    "name": "Hamberg 40rp",
+    "name_en": null
+  },
+  {
+    "lat": 31.102903,
+    "lng": 77.1475157,
+    "type": "attraction",
+    "name": "Himalayan Bird Park",
+    "name_en": null
+  },
+  {
+    "lat": 31.0056597,
+    "lng": 77.2771921,
+    "type": "attraction",
+    "name": "village NEEN",
+    "name_en": null
+  },
+  {
+    "lat": 31.1148591,
+    "lng": 77.5415488,
+    "type": "bus_station",
+    "name": "Bus Station Kotkhai",
+    "name_en": null
+  },
+  {
+    "lat": 31.1050923,
+    "lng": 77.1859054,
+    "type": "bus_station",
+    "name": "IGMC Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 31.2010132,
+    "lng": 77.7510277,
+    "type": "bus_station",
+    "name": "ISBT Rohru",
+    "name_en": null
+  },
+  {
+    "lat": 31.0981406,
+    "lng": 77.1508082,
+    "type": "bus_station",
+    "name": "ISBT Shimla (New Bus Stand)",
+    "name_en": null
+  },
+  {
+    "lat": 31.4502638,
+    "lng": 77.6314576,
+    "type": "bus_station",
+    "name": "Old Bus S tand Rampur",
+    "name_en": null
+  },
+  {
+    "lat": 31.4501512,
+    "lng": 77.6305402,
+    "type": "market",
+    "name": "Bushahr Market",
+    "name_en": null
+  },
+  {
+    "lat": 31.0773348,
+    "lng": 77.1831242,
+    "type": "market",
+    "name": "Kasumpti market",
+    "name_en": null
+  },
+  {
+    "lat": 31.1036998,
+    "lng": 77.1763775,
+    "type": "market",
+    "name": "MALL ROAD",
+    "name_en": null
+  },
+  {
+    "lat": 31.1033365,
+    "lng": 77.1927119,
+    "type": "market",
+    "name": "Sanjauli Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 31.0411597,
+    "lng": 77.1257739,
+    "type": "market",
+    "name": "Shoghi Market",
+    "name_en": null
+  },
+  {
+    "lat": 31.1031447,
+    "lng": 77.1508283,
+    "type": "museum",
+    "name": "Himachal Pradesh State Museum",
+    "name_en": null
+  },
+  {
+    "lat": 31.109506,
+    "lng": 77.1591381,
+    "type": "museum",
+    "name": "The Army Heritage Museum",
+    "name_en": null
+  },
+  {
+    "lat": 31.1024672,
+    "lng": 77.1600593,
+    "type": "station",
+    "name": "Shimla",
+    "name_en": null
+  },
+  {
+    "lat": 31.0761952,
+    "lng": 77.1396526,
+    "type": "station",
+    "name": "Taradevi",
+    "name_en": null
+  },
+  {
+    "lat": 31.101442,
+    "lng": 77.1223602,
+    "type": "station",
+    "name": "Jutogh",
+    "name_en": null
+  },
+  {
+    "lat": 31.0390358,
+    "lng": 77.1247482,
+    "type": "station",
+    "name": "Shoghi railway station",
+    "name_en": null
+  },
+  {
+    "lat": 31.1084158,
+    "lng": 77.1390403,
+    "type": "station",
+    "name": "Summer Hill",
+    "name_en": null
+  },
+  {
+    "lat": 31.1011207,
+    "lng": 77.1839799,
+    "type": "place_of_worship",
+    "name": "Jakhoo Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.5103707,
+    "lng": 77.7951984,
+    "type": "place_of_worship",
+    "name": "Shri Bhima Kali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.1043094,
+    "lng": 77.1760156,
+    "type": "place_of_worship",
+    "name": "Christ Church",
+    "name_en": null
+  },
+  {
+    "lat": 31.1060192,
+    "lng": 77.1668262,
+    "type": "place_of_worship",
+    "name": "Kali Bari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.1023833,
+    "lng": 77.192625,
+    "type": "place_of_worship",
+    "name": "Sanjauli Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 31.0961111,
+    "lng": 77.1341667,
+    "type": "place_of_worship",
+    "name": "Kamna Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.191433,
+    "lng": 77.274613,
+    "type": "place_of_worship",
+    "name": "Shali Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.052556,
+    "lng": 77.114563,
+    "type": "place_of_worship",
+    "name": "Shri Mahaveer Hanuman Mandir Khushala",
+    "name_en": null
+  },
+  {
+    "lat": 30.9038382,
+    "lng": 77.514164,
+    "type": "place_of_worship",
+    "name": "Bijat Maharaj Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.2818056,
+    "lng": 77.69775,
+    "type": "place_of_worship",
+    "name": "Lankra Veer temple, Summerkot",
+    "name_en": null
+  },
+  {
+    "lat": 31.0335278,
+    "lng": 77.3720556,
+    "type": "place_of_worship",
+    "name": "Mangleshwar Devata Temple, Balag Himachal Pradesh",
+    "name_en": null
+  },
+  {
+    "lat": 31.3702778,
+    "lng": 77.5425,
+    "type": "place_of_worship",
+    "name": "Surya Narayan Temple, Nirath",
+    "name_en": null
+  },
+  {
+    "lat": 30.9941994,
+    "lng": 77.2125864,
+    "type": "place_of_worship",
+    "name": "Stone Kumbh",
+    "name_en": null
+  },
+  {
+    "lat": 31.0928758,
+    "lng": 77.1721676,
+    "type": "place_of_worship",
+    "name": "Gurudwara Kalgidhar Sabha",
+    "name_en": null
+  },
+  {
+    "lat": 31.658907,
+    "lng": 77.6466325,
+    "type": "place_of_worship",
+    "name": "Shrikhand Mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 31.1311346,
+    "lng": 77.7451574,
+    "type": "place_of_worship",
+    "name": "Hateshwari Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.1207307,
+    "lng": 77.6260242,
+    "type": "place_of_worship",
+    "name": "Khara Pathhar temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.0999239,
+    "lng": 77.1827594,
+    "type": "place_of_worship",
+    "name": "Sidh Shri Baba Balak Nath Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.6554811,
+    "lng": 77.6510491,
+    "type": "place_of_worship",
+    "name": "Bheem Salai (Stairs)",
+    "name_en": null
+  },
+  {
+    "lat": 31.0763433,
+    "lng": 77.2060775,
+    "type": "place_of_worship",
+    "name": "Deothi",
+    "name_en": null
+  },
+  {
+    "lat": 31.1054523,
+    "lng": 77.20028,
+    "type": "place_of_worship",
+    "name": "Dhingu Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.2258682,
+    "lng": 77.9195168,
+    "type": "place_of_worship",
+    "name": "Durga Mata  Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.0829362,
+    "lng": 77.6362881,
+    "type": "place_of_worship",
+    "name": "Giri Ganga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.4357644,
+    "lng": 77.624079,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.2425696,
+    "lng": 77.500257,
+    "type": "place_of_worship",
+    "name": "Hatu Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.0544347,
+    "lng": 77.7682726,
+    "type": "place_of_worship",
+    "name": "Kaali Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.1036638,
+    "lng": 77.1967956,
+    "type": "place_of_worship",
+    "name": "Lakshmi Narayan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.3044968,
+    "lng": 77.3872232,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.3178887,
+    "lng": 77.3855066,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.2673268,
+    "lng": 77.4053657,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.2461956,
+    "lng": 77.539916,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.2494977,
+    "lng": 77.5849342,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.8719532,
+    "lng": 77.485912,
+    "type": "place_of_worship",
+    "name": "Shirgul Maharaj Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.6590983,
+    "lng": 77.6470478,
+    "type": "place_of_worship",
+    "name": "Sirikhand (Shrikhand) Kailash Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.9953137,
+    "lng": 77.4369511,
+    "type": "place_of_worship",
+    "name": "Kali Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.0945296,
+    "lng": 77.2760123,
+    "type": "attraction",
+    "name": "Kufri",
+    "name_en": null
+  },
+  {
+    "lat": 31.4540383,
+    "lng": 77.6486832,
+    "type": "bus_station",
+    "name": "New Busstand Rampur",
+    "name_en": null
+  },
+  {
+    "lat": 31.1037539,
+    "lng": 77.1686259,
+    "type": "bus_station",
+    "name": "Old ISBT",
+    "name_en": null
+  },
+  {
+    "lat": 31.1053166,
+    "lng": 77.1648594,
+    "type": "attraction",
+    "name": "Railway Board Building",
+    "name_en": null
+  },
+  {
+    "lat": 31.2033114,
+    "lng": 77.7503767,
+    "type": "bus_station",
+    "name": "Rohru Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 31.354091,
+    "lng": 78.1544996,
+    "type": "attraction",
+    "name": "Rupin Pass",
+    "name_en": null
+  },
+  {
+    "lat": 31.4551339,
+    "lng": 77.7357947,
+    "type": "place_of_worship",
+    "name": "Shrai Koti Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.1230018,
+    "lng": 77.3562815,
+    "type": "bus_station",
+    "name": "Theog Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 31.0908677,
+    "lng": 77.1723038,
+    "type": "bus_station",
+    "name": "khalini busstation",
+    "name_en": null
+  }
+]

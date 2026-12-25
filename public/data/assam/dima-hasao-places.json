@@ -1,0 +1,436 @@
+[
+  {
+    "lat": 25.14751,
+    "lng": 93.026581,
+    "type": "attraction",
+    "name": "Abraham View Point",
+    "name_en": null
+  },
+  {
+    "lat": 25.1639981,
+    "lng": 93.0215558,
+    "type": "attraction",
+    "name": "Circuit house gallery",
+    "name_en": null
+  },
+  {
+    "lat": 25.1596738,
+    "lng": 93.0138563,
+    "type": "attraction",
+    "name": "Demalik View Point",
+    "name_en": null
+  },
+  {
+    "lat": 25.1446982,
+    "lng": 92.9692743,
+    "type": "attraction",
+    "name": "Duiring View point",
+    "name_en": null
+  },
+  {
+    "lat": 25.1908661,
+    "lng": 93.0544729,
+    "type": "attraction",
+    "name": "Izzing view point",
+    "name_en": null
+  },
+  {
+    "lat": 25.1678096,
+    "lng": 93.0182116,
+    "type": "market",
+    "name": "Besheng Mart",
+    "name_en": null
+  },
+  {
+    "lat": 25.173043,
+    "lng": 93.0150161,
+    "type": "market",
+    "name": "Family Mart India",
+    "name_en": null
+  },
+  {
+    "lat": 25.168776,
+    "lng": 93.0165275,
+    "type": "market",
+    "name": "Haflong Town Fish and Meat Market",
+    "name_en": null
+  },
+  {
+    "lat": 25.1561556,
+    "lng": 93.0213342,
+    "type": "market",
+    "name": "Mahadev tilla",
+    "name_en": null
+  },
+  {
+    "lat": 25.2154663,
+    "lng": 93.0175847,
+    "type": "market",
+    "name": "Sontila Market",
+    "name_en": null
+  },
+  {
+    "lat": 25.1647677,
+    "lng": 93.0181035,
+    "type": "museum",
+    "name": "District Museum",
+    "name_en": null
+  },
+  {
+    "lat": 25.1480102,
+    "lng": 93.0320565,
+    "type": "station",
+    "name": "New Haflong",
+    "name_en": null
+  },
+  {
+    "lat": 25.7196912,
+    "lng": 93.1275255,
+    "type": "station",
+    "name": "Manderdisa",
+    "name_en": null
+  },
+  {
+    "lat": 25.4307228,
+    "lng": 93.1264767,
+    "type": "station",
+    "name": "Dihakho",
+    "name_en": null
+  },
+  {
+    "lat": 25.3436168,
+    "lng": 93.1333256,
+    "type": "station",
+    "name": "Kalachand",
+    "name_en": null
+  },
+  {
+    "lat": 25.1109302,
+    "lng": 92.9496194,
+    "type": "station",
+    "name": "Jatinga Lampur",
+    "name_en": null
+  },
+  {
+    "lat": 25.1788342,
+    "lng": 93.0129751,
+    "type": "place_of_worship",
+    "name": "Boildura Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1845051,
+    "lng": 93.0011883,
+    "type": "place_of_worship",
+    "name": "Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.2009023,
+    "lng": 93.0226593,
+    "type": "place_of_worship",
+    "name": "Diyung Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.2149627,
+    "lng": 93.0318815,
+    "type": "place_of_worship",
+    "name": "Mabao Heraka sub centre",
+    "name_en": null
+  },
+  {
+    "lat": 25.1495041,
+    "lng": 93.1482906,
+    "type": "place_of_worship",
+    "name": "Mahādeo Tila",
+    "name_en": null
+  },
+  {
+    "lat": 25.4971872,
+    "lng": 93.1105601,
+    "type": "station",
+    "name": "Langting",
+    "name_en": null
+  },
+  {
+    "lat": 25.1856262,
+    "lng": 93.1050391,
+    "type": "station",
+    "name": "Mahur",
+    "name_en": null
+  },
+  {
+    "lat": 25.373568,
+    "lng": 93.1229772,
+    "type": "station",
+    "name": "Mupa",
+    "name_en": null
+  },
+  {
+    "lat": 25.2052554,
+    "lng": 93.1447144,
+    "type": "station",
+    "name": "Phiding",
+    "name_en": null
+  },
+  {
+    "lat": 25.2393544,
+    "lng": 93.1702832,
+    "type": "station",
+    "name": "Daotuhaja",
+    "name_en": null
+  },
+  {
+    "lat": 25.5951762,
+    "lng": 93.0855886,
+    "type": "station",
+    "name": "Dibolong",
+    "name_en": null
+  },
+  {
+    "lat": 25.0924066,
+    "lng": 92.8044064,
+    "type": "station",
+    "name": "Ditokcherra",
+    "name_en": null
+  },
+  {
+    "lat": 25.3048267,
+    "lng": 93.1358671,
+    "type": "station",
+    "name": "Maibang",
+    "name_en": null
+  },
+  {
+    "lat": 25.1751762,
+    "lng": 93.0658254,
+    "type": "station",
+    "name": "Migrendisa",
+    "name_en": null
+  },
+  {
+    "lat": 25.1126333,
+    "lng": 92.868281,
+    "type": "station",
+    "name": "New Harangajao",
+    "name_en": null
+  },
+  {
+    "lat": 25.5580278,
+    "lng": 93.0934048,
+    "type": "station",
+    "name": "Dijaobra",
+    "name_en": null
+  },
+  {
+    "lat": 25.6401191,
+    "lng": 93.1015107,
+    "type": "station",
+    "name": "Hathikali",
+    "name_en": null
+  },
+  {
+    "lat": 25.2639726,
+    "lng": 93.1780159,
+    "type": "station",
+    "name": "Wadrengdisa",
+    "name_en": null
+  },
+  {
+    "lat": 25.1656695,
+    "lng": 93.0185511,
+    "type": "place_of_worship",
+    "name": "Don Bosco Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1741504,
+    "lng": 93.0027709,
+    "type": "place_of_worship",
+    "name": "Fiangpui Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1628635,
+    "lng": 93.0163575,
+    "type": "place_of_worship",
+    "name": "Hari Om Mandali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.1903033,
+    "lng": 93.0073136,
+    "type": "place_of_worship",
+    "name": "Heraka Khelumki Lodi",
+    "name_en": null
+  },
+  {
+    "lat": 25.1786584,
+    "lng": 93.0102426,
+    "type": "place_of_worship",
+    "name": "Herimdi Madaiko",
+    "name_en": null
+  },
+  {
+    "lat": 25.1698205,
+    "lng": 93.0160822,
+    "type": "place_of_worship",
+    "name": "Jagganath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1313667,
+    "lng": 93.0249685,
+    "type": "place_of_worship",
+    "name": "Jatinga Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1304891,
+    "lng": 93.02229,
+    "type": "place_of_worship",
+    "name": "Jatinga Presbyterian Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1795029,
+    "lng": 93.0117924,
+    "type": "place_of_worship",
+    "name": "Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1740793,
+    "lng": 93.0173039,
+    "type": "place_of_worship",
+    "name": "Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 25.1726759,
+    "lng": 93.0150578,
+    "type": "place_of_worship",
+    "name": "Keshav Smarak Niwas",
+    "name_en": null
+  },
+  {
+    "lat": 25.1869072,
+    "lng": 93.0065162,
+    "type": "place_of_worship",
+    "name": "Lodi Presbyterian Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1810738,
+    "lng": 93.0091065,
+    "type": "place_of_worship",
+    "name": "Longmang Presbyterian Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1709898,
+    "lng": 93.0162012,
+    "type": "place_of_worship",
+    "name": "Majid",
+    "name_en": null
+  },
+  {
+    "lat": 25.1778793,
+    "lng": 93.0178385,
+    "type": "place_of_worship",
+    "name": "Mulhoi Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1753982,
+    "lng": 93.0175632,
+    "type": "place_of_worship",
+    "name": "Pentecostal Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1644564,
+    "lng": 93.0125766,
+    "type": "place_of_worship",
+    "name": "RamKrishna Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1844969,
+    "lng": 93.0140875,
+    "type": "place_of_worship",
+    "name": "Shani Mandir,",
+    "name_en": null
+  },
+  {
+    "lat": 25.1714702,
+    "lng": 93.0091901,
+    "type": "place_of_worship",
+    "name": "Shibarai Madaiko",
+    "name_en": null
+  },
+  {
+    "lat": 25.1701112,
+    "lng": 93.015716,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.2174274,
+    "lng": 93.0229187,
+    "type": "place_of_worship",
+    "name": "Sontila Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1756406,
+    "lng": 93.0156267,
+    "type": "place_of_worship",
+    "name": "Synod Presbyterian Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.1808582,
+    "lng": 93.0041019,
+    "type": "place_of_worship",
+    "name": "Tingao Khelum ki",
+    "name_en": null
+  },
+  {
+    "lat": 25.1294788,
+    "lng": 93.0242107,
+    "type": "attraction",
+    "name": "Jatinga Bird Watching Centre",
+    "name_en": null
+  },
+  {
+    "lat": 25.1837207,
+    "lng": 93.014171,
+    "type": "market",
+    "name": "Sarkari Bagan Market",
+    "name_en": null
+  },
+  {
+    "lat": 25.1759986,
+    "lng": 93.0162087,
+    "type": "attraction",
+    "name": "Synod View Point",
+    "name_en": null
+  },
+  {
+    "lat": 25.1705348,
+    "lng": 93.0159663,
+    "type": "market",
+    "name": "Tribal Market",
+    "name_en": null
+  },
+  {
+    "lat": 25.4421023,
+    "lng": 92.7331683,
+    "type": "attraction",
+    "name": "9 kilo",
+    "name_en": null
+  }
+]
