@@ -133,6 +133,16 @@ export function formatTopBarDate(dateStr, currentYear = new Date().getFullYear()
 }
 
 /**
+ * Compact mobile top-bar date readout: "{D} {Mon}" (e.g. "25 Dec") for current year,
+ * or "{D} {Mon} {YYYY}" for another year.
+ */
+export function formatTopBarDateShort(dateStr, currentYear = new Date().getFullYear()) {
+  const { year, month, day } = parseDateParts(dateStr);
+  const mon = SHORT_MONTHS[month] || SHORT_MONTHS[0];
+  return year === currentYear ? `${day} ${mon}` : `${day} ${mon} ${year}`;
+}
+
+/**
  * Top-bar time button readout: "{h} {AM/PM}" (e.g. "7 PM").
  */
 export function formatTopBarTime(time24) {

@@ -3,6 +3,7 @@ import CrowdMap from './components/CrowdMap';
 import CommandPill from './components/CommandPill';
 import CategoryChips from './components/CategoryChips';
 import PlacesPanel from './components/PlacesPanel';
+import PlaceSearch from './components/PlaceSearch';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
@@ -374,6 +375,17 @@ export default function App() {
     });
   }, []);
 
+  const handleSearchSelectPlace = useCallback(
+    (spot) => {
+      if (!spot) return;
+      if (activeChip !== ALL_FILTER && spot.chipGroup !== activeChip) {
+        setActiveChip(ALL_FILTER);
+      }
+      handlePanelSelectPlace(spot);
+    },
+    [activeChip, handlePanelSelectPlace]
+  );
+
   const handleFlyToArrived = useCallback((flyTarget) => {
     if (!flyTarget?.mobileFly || !flyTarget?.spot) return;
     if (pendingMobileFlyNonceRef.current !== flyTarget.nonce) return;
@@ -531,6 +543,8 @@ export default function App() {
         onSelectChip={handleSelectChip}
         districtCatalog={districtCatalog}
         activeDistrictLabel={activeDistrictLabel}
+        timeScoredHotspots={timeScoredHotspots}
+        onSelectPlace={handleSearchSelectPlace}
       />
 
       {/* Screen 1 Footer & About Modal */}
@@ -558,6 +572,12 @@ export default function App() {
           />
 
           <CrowdLegend />
+
+          <PlaceSearch
+            timeScoredHotspots={timeScoredHotspots}
+            onSelectPlace={handleSearchSelectPlace}
+            districtKey={activeDistrictLabel}
+          />
 
           <ThemeSlider placement="district" />
 
