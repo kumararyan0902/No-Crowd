@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   LocateFixed,
   CornerDownLeft,
@@ -7,16 +7,21 @@ import {
   Clock,
   ChevronDown,
   Check,
+  Search,
+  X,
 } from 'lucide-react';
 import DateTimePicker from './DateTimePicker';
+import DistrictSuggestions from './DistrictSuggestions';
+import { PlaceSearchDropdown } from './PlaceSearch';
 import {
   formatTopBarDate,
+  formatTopBarDateShort,
   formatTopBarTime,
 } from '../utils/dateTimeHelpers';
-import { CHIP_GROUPS } from '../utils/timeProfiles';
+import { getMultiStateExactMatches, searchDistricts } from '../utils/districtSearch';
+import { searchPlaces } from '../utils/placeSearch';
+import { ALL_FILTER, FILTER_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
-
-const POPULAR_DISTRICTS = ['Puri', 'Cuttack', 'Khordha', 'Ganjam'];
 
 function prefersReducedMotion() {
   return (
@@ -70,9 +75,6 @@ const STYLES = {
       'flex-1 min-w-0 bg-transparent border-none outline-none text-[0.84375rem] font-normal text-[var(--min-text)] placeholder:text-[var(--min-text-3)] pr-2',
     homeEnterClass:
       'min-home-enter h-[2.375rem] px-[0.875rem] rounded-[1.1875rem] flex items-center gap-[0.3125rem] text-[0.78125rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
-    homeChipsRowClass: 'mt-[1.125rem] flex items-center justify-center gap-[0.5rem] flex-wrap',
-    homeChipClass:
-      'min-home-chip inline-flex items-center justify-center cursor-pointer disabled:opacity-60',
     homeErrorClass:
       'mt-4 text-[0.78125rem] text-red-400 bg-[var(--min-surface)] border border-[var(--min-border)] px-[0.875rem] py-[0.375rem] rounded-[1rem]',
     mobileBarStyle: {
@@ -253,9 +255,6 @@ const STYLES = {
     homeInputClass: 'nc-box nc-home-input',
     homeEnterClass:
       'nc-font-button nc-press nc-home-enter flex items-center justify-center gap-[0.3125rem] leading-none cursor-pointer disabled:opacity-60',
-    homeChipsRowClass: 'mt-[1.75rem] flex items-center justify-center gap-[0.75rem] flex-wrap',
-    homeChipClass:
-      'nc-popular-chip inline-flex items-center justify-center cursor-pointer disabled:opacity-60',
     homeErrorClass: 'mt-4',
     mobileBarStyle: {
       position: 'relative',
@@ -381,7 +380,6 @@ export default function CommandPill({
   query,
   onQueryChange,
   onSubmitSearch,
-  onQuickSelect,
   onDetectGps,
   selectedDate,
   selectedTime,
@@ -391,8 +389,12 @@ export default function CommandPill({
   onResetToLanding,
   isLoading,
   errorMessage,
-  activeChip = CHIP_GROUPS[0],
+  activeChip = ALL_FILTER,
   onSelectChip,
+  districtCatalog = [],
+  activeDistrictLabel = '',
+  timeScoredHotspots = [],
+  onSelectPlace,
 }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
@@ -402,6 +404,12 @@ export default function CommandPill({
   const [isCategoryOpen, setIsCategoryOpen] = useState(false);
   const [isCategoryMounted, setIsCategoryMounted] = useState(false);
   const [isCategoryRevealed, setIsCategoryRevealed] = useState(false);
+  const [isDistrictMenuOpen, setIsDistrictMenuOpen] = useState(false);
+  const [districtActiveIndex, setDistrictActiveIndex] = useState(-1);
+  const [districtHint, setDistrictHint] = useState('');
+  const [isPlaceSearchOpen, setIsPlaceSearchOpen] = useState(false);
+  const [placeSearchQuery, setPlaceSearchQuery] = useState('');
+  const [placeActiveIndex, setPlaceActiveIndex] = useState(-1);
   const [viewportInfo, setViewportInfo] = useState(() =>
     typeof window === 'undefined'
       ? { width: 1280, height: 720 }
@@ -415,6 +423,27 @@ export default function CommandPill({
   const topBarRef = useRef(null);
   const backBtnRef = useRef(null);
   const locationInputRef = useRef(null);
+  const districtContainerRef = useRef(null);
+  const placeSearchContainerRef = useRef(null);
+  const placeSearchInputRef = useRef(null);
+  const placeSearchTriggerRef = useRef(null);
+
+  const districtListboxId = 'district-suggestions-listbox';
+  const mobilePlaceListboxId = 'mobile-place-search-listbox';
+  const districtSuggestions = useMemo(
+    () => searchDistricts(query, districtCatalog),
+    [query, districtCatalog]
+  );
+  const multiStateConflicts = useMemo(
+    () => getMultiStateExactMatches(query, districtCatalog),
+    [query, districtCatalog]
+  );
+  const mobilePlaceResults = useMemo(
+    () => searchPlaces(placeSearchQuery, timeScoredHotspots),
+    [placeSearchQuery, timeScoredHotspots]
+  );
+  const showDistrictMenu = isDistrictMenuOpen && districtSuggestions.length > 0;
+  const showMobilePlaceMenu = isPlaceSearchOpen && Boolean(placeSearchQuery.trim());
 
   useEffect(() => {
     const onResize = () => {
@@ -544,17 +573,225 @@ export default function CommandPill({
   }, [isDistrictView, isMobileBar, isShortLandscape, theme]);
 
   useEffect(() => {
+    setIsDistrictMenuOpen(false);
+    setDistrictActiveIndex(-1);
+    setDistrictHint('');
+    setIsPlaceSearchOpen(false);
+    setPlaceSearchQuery('');
+    setPlaceActiveIndex(-1);
+  }, [isDistrictView, activeDistrictLabel]);
+
+  useEffect(() => {
+    if (!isMobileBar && isPlaceSearchOpen) {
+      setIsPlaceSearchOpen(false);
+      setPlaceSearchQuery('');
+      setPlaceActiveIndex(-1);
+    }
+  }, [isMobileBar, isPlaceSearchOpen]);
+
+  useEffect(() => {
+    if (!isPlaceSearchOpen) return undefined;
+    const raf = requestAnimationFrame(() => {
+      placeSearchInputRef.current?.focus();
+    });
+    const handlePointerDownOutside = (e) => {
+      if (placeSearchContainerRef.current?.contains(e.target)) return;
+      setIsPlaceSearchOpen(false);
+      setPlaceActiveIndex(-1);
+    };
+    document.addEventListener('pointerdown', handlePointerDownOutside);
+    return () => {
+      cancelAnimationFrame(raf);
+      document.removeEventListener('pointerdown', handlePointerDownOutside);
+    };
+  }, [isPlaceSearchOpen]);
+
+  useEffect(() => {
+    if (!showDistrictMenu) return undefined;
+    const handlePointerDownOutside = (e) => {
+      if (districtContainerRef.current?.contains(e.target)) return;
+      setIsDistrictMenuOpen(false);
+      setDistrictActiveIndex(-1);
+      setDistrictHint('');
+    };
+    document.addEventListener('pointerdown', handlePointerDownOutside);
+    return () => document.removeEventListener('pointerdown', handlePointerDownOutside);
+  }, [showDistrictMenu]);
+
+  useEffect(() => {
     const el = locationInputRef.current;
     if (!el || document.activeElement === el) return;
     el.scrollLeft = 0;
   }, [query, isDistrictView, isMobileBar, theme, isLoading]);
 
-  const handleFormSubmit = (e) => {
-    e.preventDefault();
-    if (!query.trim() || isLoading) return;
+  const closeDistrictMenu = () => {
+    setIsDistrictMenuOpen(false);
+    setDistrictActiveIndex(-1);
+    setDistrictHint('');
+  };
+
+  const closeMobilePlaceSearch = ({ restoreFocus = false, clearQuery = false } = {}) => {
+    setIsPlaceSearchOpen(false);
+    setPlaceActiveIndex(-1);
+    if (clearQuery) setPlaceSearchQuery('');
+    if (restoreFocus) {
+      requestAnimationFrame(() => placeSearchTriggerRef.current?.focus());
+    }
+  };
+
+  const openMobilePlaceSearch = () => {
+    closeDistrictMenu();
     setIsPickerOpen(false);
     setIsCategoryOpen(false);
-    onSubmitSearch(query.trim());
+    setPlaceActiveIndex(-1);
+    setIsPlaceSearchOpen(true);
+  };
+
+  const handleMobilePlaceSelect = (spot) => {
+    if (!spot) return;
+    closeMobilePlaceSearch({ clearQuery: true });
+    placeSearchInputRef.current?.blur();
+    onSelectPlace?.(spot);
+  };
+
+  const handleMobilePlaceKeyDown = (e) => {
+    if (e.key === 'ArrowDown') {
+      if (!placeSearchQuery.trim() || mobilePlaceResults.length === 0) return;
+      e.preventDefault();
+      setPlaceActiveIndex((prev) => (prev + 1) % mobilePlaceResults.length);
+      return;
+    }
+    if (e.key === 'ArrowUp') {
+      if (!placeSearchQuery.trim() || mobilePlaceResults.length === 0) return;
+      e.preventDefault();
+      setPlaceActiveIndex((prev) =>
+        prev <= 0 ? mobilePlaceResults.length - 1 : prev - 1
+      );
+      return;
+    }
+    if (e.key === 'Enter') {
+      if (placeActiveIndex >= 0 && mobilePlaceResults[placeActiveIndex]) {
+        e.preventDefault();
+        handleMobilePlaceSelect(mobilePlaceResults[placeActiveIndex].spot);
+      } else if (mobilePlaceResults.length === 1) {
+        e.preventDefault();
+        handleMobilePlaceSelect(mobilePlaceResults[0].spot);
+      }
+      return;
+    }
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      e.stopPropagation();
+      closeMobilePlaceSearch({ restoreFocus: true });
+    }
+  };
+
+  const handleDistrictInputChange = (nextValue) => {
+    onQueryChange(nextValue);
+    setDistrictHint('');
+    setDistrictActiveIndex(-1);
+    setIsDistrictMenuOpen(Boolean(nextValue.trim()));
+  };
+
+  const handleDistrictInputFocus = () => {
+    if (isPlaceSearchOpen) {
+      closeMobilePlaceSearch();
+    }
+    const trimmed = String(query || '').trim();
+    if (!trimmed) return;
+    if (isDistrictView && activeDistrictLabel && trimmed === activeDistrictLabel.trim()) {
+      return;
+    }
+    setIsDistrictMenuOpen(true);
+  };
+
+  const handleDistrictSuggestionSelect = (entry) => {
+    if (!entry) return;
+    closeDistrictMenu();
+    setIsPickerOpen(false);
+    setIsCategoryOpen(false);
+    onQueryChange(entry.displayLabel);
+    locationInputRef.current?.blur();
+    onSubmitSearch(entry.district, entry.state);
+  };
+
+  const handleDistrictKeyDown = (e) => {
+    if (e.key === 'ArrowDown') {
+      if (districtSuggestions.length === 0) return;
+      e.preventDefault();
+      if (!isDistrictMenuOpen) {
+        setIsDistrictMenuOpen(true);
+        setDistrictActiveIndex(0);
+      } else {
+        setDistrictActiveIndex((prev) => (prev + 1) % districtSuggestions.length);
+      }
+      return;
+    }
+    if (e.key === 'ArrowUp') {
+      if (districtSuggestions.length === 0) return;
+      e.preventDefault();
+      if (!isDistrictMenuOpen) {
+        setIsDistrictMenuOpen(true);
+        setDistrictActiveIndex(districtSuggestions.length - 1);
+      } else {
+        setDistrictActiveIndex((prev) =>
+          prev <= 0 ? districtSuggestions.length - 1 : prev - 1
+        );
+      }
+      return;
+    }
+    if (e.key === 'Escape') {
+      if (!showDistrictMenu) return;
+      e.preventDefault();
+      e.stopPropagation();
+      closeDistrictMenu();
+      return;
+    }
+    if (e.key === 'Enter') {
+      if (showDistrictMenu && districtActiveIndex >= 0 && districtSuggestions[districtActiveIndex]) {
+        e.preventDefault();
+        handleDistrictSuggestionSelect(districtSuggestions[districtActiveIndex]);
+        return;
+      }
+      if (multiStateConflicts.length > 1) {
+        e.preventDefault();
+        setIsDistrictMenuOpen(true);
+        setDistrictActiveIndex(-1);
+        setDistrictHint(`Choose a state for ${multiStateConflicts[0].district}`);
+      }
+    }
+  };
+
+  const handleFormSubmit = (e) => {
+    e.preventDefault();
+    const trimmed = query.trim();
+    if (!trimmed || isLoading) return;
+    if (showDistrictMenu && districtActiveIndex >= 0 && districtSuggestions[districtActiveIndex]) {
+      handleDistrictSuggestionSelect(districtSuggestions[districtActiveIndex]);
+      return;
+    }
+    if (multiStateConflicts.length > 1) {
+      setIsDistrictMenuOpen(true);
+      setDistrictActiveIndex(-1);
+      setDistrictHint(`Choose a state for ${multiStateConflicts[0].district}`);
+      return;
+    }
+    closeDistrictMenu();
+    setIsPickerOpen(false);
+    setIsCategoryOpen(false);
+    locationInputRef.current?.blur();
+    onSubmitSearch(trimmed);
+  };
+
+  const districtInputAriaProps = {
+    role: 'combobox',
+    'aria-autocomplete': 'list',
+    'aria-expanded': showDistrictMenu,
+    'aria-controls': showDistrictMenu ? districtListboxId : undefined,
+    'aria-activedescendant':
+      showDistrictMenu && districtActiveIndex >= 0
+        ? `${districtListboxId}-option-${districtActiveIndex}`
+        : undefined,
   };
 
   if (!isDistrictView) {
@@ -564,59 +801,68 @@ export default function CommandPill({
           className="flex flex-col items-center pointer-events-auto"
           style={s.homeInnerStyle}
         >
-          <form onSubmit={handleFormSubmit} className={s.homeFormClass}>
-            <button
-              type="button"
-              data-surface=""
-              style={{ '--i': 1 }}
-              onClick={onDetectGps}
-              disabled={isLoading}
-              title="Detect my current district via GPS"
-              aria-label="Detect"
-              className={s.homeDetectClass}
-            >
-              <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
-              <span>Detect</span>
-            </button>
-
-            <input
-              type="text"
-              data-surface=""
-              style={{ '--i': 1 }}
-              value={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
-              aria-label="Search district, city or region"
-              disabled={isLoading}
-              className={s.homeInputClass}
-            />
-
-            <button
-              type="submit"
-              data-surface=""
-              style={{ '--i': 1 }}
-              disabled={isLoading}
-              className={s.homeEnterClass}
-            >
-              <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
-              <span>Enter</span>
-            </button>
-          </form>
-
-          <div className={s.homeChipsRowClass}>
-            {POPULAR_DISTRICTS.map((city) => (
+          <div ref={districtContainerRef} className="relative w-full">
+            <form onSubmit={handleFormSubmit} className={s.homeFormClass}>
               <button
-                key={city}
                 type="button"
                 data-surface=""
                 style={{ '--i': 1 }}
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
                 disabled={isLoading}
-                onClick={() => onQuickSelect(city)}
-                className={s.homeChipClass}
+                title="Detect my current district via GPS"
+                aria-label="Detect"
+                className={s.homeDetectClass}
               >
-                {city}
+                <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
+                <span>Detect</span>
               </button>
-            ))}
+
+              <input
+                ref={locationInputRef}
+                type="text"
+                data-surface=""
+                style={{ '--i': 1 }}
+                value={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
+                aria-label="Search district, city or region"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                className={s.homeInputClass}
+              />
+
+              <button
+                type="submit"
+                data-surface=""
+                style={{ '--i': 1 }}
+                disabled={isLoading}
+                className={s.homeEnterClass}
+              >
+                <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
+                <span>Enter</span>
+              </button>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 right-0 z-50"
+              style={{
+                top: 'calc(100% + 0.5rem)',
+                maxHeight: 'min(16rem, calc(45dvh - 1.5rem))',
+              }}
+            />
           </div>
 
           <ErrorBanner message={errorMessage} className={s.homeErrorClass} />
@@ -628,72 +874,72 @@ export default function CommandPill({
           className="flex flex-col items-center pointer-events-auto"
           style={s.homeInnerStyle}
         >
-          <form
-            onSubmit={handleFormSubmit}
-            data-surface=""
-            style={s.homeFormStyle}
-            className={s.homeFormClass}
-          >
-            <button
-              type="button"
-              onClick={onDetectGps}
-              disabled={isLoading}
-              title="Detect my current district via GPS"
-              aria-label="Detect"
-              className={s.homeDetectClass}
+          <div ref={districtContainerRef} className="relative">
+            <form
+              onSubmit={handleFormSubmit}
+              data-surface=""
+              style={s.homeFormStyle}
+              className={s.homeFormClass}
             >
-              <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
-              <span>Detect</span>
-            </button>
+              <button
+                type="button"
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
+                disabled={isLoading}
+                title="Detect my current district via GPS"
+                aria-label="Detect"
+                className={s.homeDetectClass}
+              >
+                <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
+                <span>Detect</span>
+              </button>
 
-            <div
-              className="w-[1px] h-[1.375rem] bg-[rgba(255,255,255,0.07)] mx-[0.75rem] shrink-0"
-              aria-hidden="true"
+              <div
+                className="w-[1px] h-[1.375rem] bg-[rgba(255,255,255,0.07)] mx-[0.75rem] shrink-0"
+                aria-hidden="true"
+              />
+
+              <input
+                ref={locationInputRef}
+                type="text"
+                value={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
+                aria-label="Search district, city or region"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                className={s.homeInputClass}
+              />
+
+              <button
+                type="submit"
+                disabled={isLoading}
+                className={s.homeEnterClass}
+              >
+                <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
+                <span>Enter</span>
+              </button>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 right-0 z-50"
+              style={{
+                top: 'calc(100% + 0.5rem)',
+                maxHeight: 'min(16rem, calc(45dvh - 1.5rem))',
+              }}
             />
-
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
-              aria-label="Search district, city or region"
-              disabled={isLoading}
-              className={s.homeInputClass}
-            />
-
-            <button
-              type="submit"
-              disabled={isLoading}
-              className={s.homeEnterClass}
-            >
-              <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
-              <span>Enter</span>
-            </button>
-          </form>
-
-          <div className={s.homeChipsRowClass}>
-            {POPULAR_DISTRICTS.map((city, idx) => (
-              <Fragment key={city}>
-                {idx > 0 && (
-                  <span
-                    aria-hidden="true"
-                    className="text-[0.625rem] text-[#3A3D45] select-none"
-                  >
-                    •
-                  </span>
-                )}
-                <button
-                  type="button"
-                  data-surface=""
-                  style={{ '--i': 1 }}
-                  disabled={isLoading}
-                  onClick={() => onQuickSelect(city)}
-                  className={s.homeChipClass}
-                >
-                  {city}
-                </button>
-              </Fragment>
-            ))}
           </div>
 
           {errorMessage && <p className={s.homeErrorClass}>{errorMessage}</p>}
@@ -721,7 +967,7 @@ export default function CommandPill({
             className={s.mobileBarClass}
           >
             {/* Row 1: Back | Location | GPS */}
-            <div className="flex items-center gap-[0.5rem] w-full">
+            <div ref={districtContainerRef} className="relative flex items-center gap-[0.5rem] w-full">
               <button
                 ref={backBtnRef}
                 data-topbar-back="true"
@@ -743,12 +989,16 @@ export default function CommandPill({
                   type="text"
                   value={query}
                   title={query}
-                  onChange={(e) => onQueryChange(e.target.value)}
+                  onChange={(e) => handleDistrictInputChange(e.target.value)}
+                  onFocus={handleDistrictInputFocus}
+                  onKeyDown={handleDistrictKeyDown}
                   onBlur={(e) => {
                     e.currentTarget.scrollLeft = 0;
                   }}
                   placeholder="Search district..."
                   aria-label="Active district search"
+                  autoComplete="off"
+                  {...districtInputAriaProps}
                   disabled={isLoading}
                   data-clickable="true"
                   data-surface=""
@@ -764,7 +1014,10 @@ export default function CommandPill({
 
               <button
                 type="button"
-                onClick={onDetectGps}
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
                 disabled={isLoading}
                 data-clickable="true"
                 data-surface=""
@@ -775,177 +1028,295 @@ export default function CommandPill({
               >
                 <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
               </button>
+
+              <DistrictSuggestions
+                id={districtListboxId}
+                items={districtSuggestions}
+                isOpen={showDistrictMenu}
+                activeIndex={districtActiveIndex}
+                onActiveIndexChange={setDistrictActiveIndex}
+                onSelect={handleDistrictSuggestionSelect}
+                helperMessage={districtHint}
+                className="absolute left-0 right-0 z-[60]"
+                style={{
+                  top: 'calc(100% + 0.375rem)',
+                  maxHeight: 'min(17rem, calc(100dvh - 6.5rem))',
+                }}
+              />
             </div>
 
-            {/* Row 2: Date & Time | Category Dropdown */}
-            <div className="flex items-center gap-[0.625rem] w-full">
-              <button
-                ref={dateTimeTriggerRef}
-                type="button"
-                data-clickable="true"
-                data-surface=""
-                data-open={isPickerOpen ? 'true' : 'false'}
-                aria-expanded={isPickerOpen}
-                aria-haspopup="dialog"
-                aria-label="Select prediction date and time"
-                onClick={() => {
-                  setIsCategoryOpen(false);
-                  setIsPickerOpen((prev) => !prev);
-                }}
-                className={s.mobileDtBtnClass}
-                style={{ ...s.mobileDtBtnStyle, '--i': 0 }}
-              >
-                <Calendar
-                  size={16}
-                  strokeWidth={1.75}
-                  color="var(--cream)"
-                  style={{ width: '1rem', height: '1rem' }}
-                  className="shrink-0"
-                  aria-hidden="true"
-                />
-                <span
-                  className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
-                  style={{ gap: '0.25rem', whiteSpace: 'nowrap' }}
-                >
-                  <span style={s.mobileDatetimeTextStyle}>
-                    {formatTopBarDate(selectedDate)}
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      ...s.mobileDatetimeTextStyle,
-                      color: 'var(--muted)',
-                    }}
-                  >
-                    ·
-                  </span>
-                  <span style={s.mobileDatetimeTextStyle}>
-                    {formatTopBarTime(selectedTime)}
-                  </span>
-                </span>
-                <ChevronDown
-                  size={15}
-                  strokeWidth={2}
-                  color="var(--cream)"
-                  className="shrink-0"
-                  aria-hidden="true"
+            {/* Row 2: Date & Time | Category Dropdown | Place Search */}
+            <div
+              ref={placeSearchContainerRef}
+              className="relative flex items-center gap-[0.5rem] w-full"
+            >
+              {isPlaceSearchOpen ? (
+                <div
+                  data-mobile-place-search="true"
+                  data-surface=""
+                  className="nc-lift flex items-center flex-1 min-w-0"
                   style={{
-                    width: '0.9375rem',
-                    height: '0.9375rem',
-                    marginLeft: 'auto',
-                    transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                    transition: 'transform 150ms ease',
+                    '--i': 0,
+                    height: 'var(--row-h)',
+                    padding: '0 0.25rem 0 0.75rem',
+                    gap: '0.5rem',
+                    color: 'var(--cream)',
                   }}
-                />
-              </button>
-
-              {theme === 'brutalist' && (
-                <div className="relative shrink-0">
+                >
+                  <Search
+                    size={16}
+                    strokeWidth={1.75}
+                    color="var(--cream)"
+                    style={{ width: '1rem', height: '1rem' }}
+                    className="shrink-0"
+                    aria-hidden="true"
+                  />
+                  <input
+                    ref={placeSearchInputRef}
+                    type="text"
+                    value={placeSearchQuery}
+                    onChange={(e) => {
+                      setPlaceSearchQuery(e.target.value);
+                      setPlaceActiveIndex(-1);
+                    }}
+                    onKeyDown={handleMobilePlaceKeyDown}
+                    placeholder="Search places..."
+                    aria-label="Search places in current district"
+                    autoComplete="off"
+                    role="combobox"
+                    aria-autocomplete="list"
+                    aria-expanded={showMobilePlaceMenu}
+                    aria-controls={showMobilePlaceMenu ? mobilePlaceListboxId : undefined}
+                    aria-activedescendant={
+                      showMobilePlaceMenu && placeActiveIndex >= 0
+                        ? `${mobilePlaceListboxId}-option-${placeActiveIndex}`
+                        : undefined
+                    }
+                    className="flex-1 min-w-0 bg-transparent border-none outline-none placeholder:text-[var(--muted)]"
+                    style={{
+                      fontFamily: 'var(--font-body)',
+                      fontSize: '0.9375rem',
+                      color: 'var(--cream)',
+                    }}
+                  />
                   <button
-                    ref={categoryTriggerRef}
+                    type="button"
+                    aria-label="Close place search"
+                    onClick={() => closeMobilePlaceSearch({ restoreFocus: true, clearQuery: true })}
+                    className="flex items-center justify-center shrink-0 bg-transparent border-none cursor-pointer p-0 text-[var(--cream)]"
+                    style={{ width: '2.75rem', height: '2.75rem' }}
+                  >
+                    <X size={17} strokeWidth={2} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
+                  </button>
+                </div>
+              ) : (
+                <>
+                  <button
+                    ref={dateTimeTriggerRef}
                     type="button"
                     data-clickable="true"
                     data-surface=""
-                    data-open={isCategoryOpen ? 'true' : 'false'}
-                    aria-haspopup="listbox"
-                    aria-expanded={isCategoryOpen}
-                    aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
-                    aria-label={`Category: ${activeChip}`}
+                    data-open={isPickerOpen ? 'true' : 'false'}
+                    aria-expanded={isPickerOpen}
+                    aria-haspopup="dialog"
+                    aria-label="Select prediction date and time"
                     onClick={() => {
-                      setIsPickerOpen(false);
-                      setIsCategoryOpen((prev) => !prev);
+                      closeDistrictMenu();
+                      setIsCategoryOpen(false);
+                      setIsPickerOpen((prev) => !prev);
                     }}
-                    className="nc-lift shrink-0"
-                    style={{
-                      '--i': 0,
-                      position: 'relative',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between',
-                      gap: '0.25rem',
-                      width: '7.25rem',
-                      height: '3rem',
-                      padding: '0 0.625rem',
-                      cursor: 'pointer',
-                      color: 'var(--cream)',
-                      ...s.mobileCategoryTextStyle,
-                    }}
+                    className={s.mobileDtBtnClass}
+                    style={{ ...s.mobileDtBtnStyle, padding: '0 0.5rem', '--i': 0 }}
                   >
-                    <span className="truncate">{activeChip}</span>
-                    <ChevronDown
+                    <Calendar
                       size={15}
+                      strokeWidth={1.75}
+                      color="var(--cream)"
+                      style={{ width: '0.9375rem', height: '0.9375rem' }}
+                      className="shrink-0"
+                      aria-hidden="true"
+                    />
+                    <span
+                      className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
+                      style={{ gap: '0.25rem', whiteSpace: 'nowrap' }}
+                    >
+                      <span style={s.mobileDatetimeTextStyle}>
+                        {formatTopBarDateShort(selectedDate)}
+                      </span>
+                      <span
+                        aria-hidden="true"
+                        style={{
+                          ...s.mobileDatetimeTextStyle,
+                          color: 'var(--muted)',
+                        }}
+                      >
+                        ·
+                      </span>
+                      <span style={s.mobileDatetimeTextStyle}>
+                        {formatTopBarTime(selectedTime)}
+                      </span>
+                    </span>
+                    <ChevronDown
+                      size={14}
                       strokeWidth={2}
                       color="var(--cream)"
                       className="shrink-0"
                       aria-hidden="true"
                       style={{
-                        width: '0.9375rem',
-                        height: '0.9375rem',
-                        transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        width: '0.875rem',
+                        height: '0.875rem',
+                        marginLeft: 'auto',
+                        transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
                         transition: 'transform 150ms ease',
                       }}
                     />
                   </button>
 
-                  {isCategoryMounted && (
-                    <div
-                      ref={categoryMenuRef}
-                      id="mobile-category-listbox"
-                      role="listbox"
-                      aria-label="Place categories"
-                      inert={!isCategoryOpen}
-                      className="nc-lift nc-cat-menu"
-                      style={{
-                        position: 'absolute',
-                        top: '100%',
-                        right: 0,
-                        width: '9.25rem',
-                        zIndex: 50,
-                        '--lift-shadow': '0.25rem',
-                        pointerEvents: isCategoryOpen ? 'auto' : 'none',
-                        clipPath: isCategoryRevealed
-                          ? 'inset(0 -0.5rem -0.5rem 0)'
-                          : 'inset(0 0 100% 0)',
-                        transition: prefersReducedMotion()
-                          ? 'none'
-                          : 'clip-path 160ms ease-out',
-                      }}
-                    >
-                      {CHIP_GROUPS.map((group, idx) => {
-                        const isSelected = activeChip === group;
-                        return (
-                          <button
-                            key={group}
-                            type="button"
-                            role="option"
-                            aria-selected={isSelected}
-                            onClick={() => {
-                              onSelectChip?.(group);
-                              categoryTriggerRef.current?.focus();
-                              setIsCategoryOpen(false);
-                            }}
-                            className="nc-cat-menu-item w-full cursor-pointer"
-                            style={{
-                              display: 'flex',
-                              alignItems: 'center',
-                              justifyContent: 'flex-start',
-                              height: '2.625rem',
-                              padding: '0 0.75rem',
-                              border: 'none',
-                              borderTop: idx > 0 ? '1px solid var(--line)' : 'none',
-                              borderRadius: 0,
-                              textAlign: 'left',
-                              ...s.mobileCategoryTextStyle,
-                            }}
-                          >
-                            {group}
-                          </button>
-                        );
-                      })}
+                  {theme === 'brutalist' && (
+                    <div className="relative shrink-0">
+                      <button
+                        ref={categoryTriggerRef}
+                        type="button"
+                        data-clickable="true"
+                        data-surface=""
+                        data-open={isCategoryOpen ? 'true' : 'false'}
+                        aria-haspopup="listbox"
+                        aria-expanded={isCategoryOpen}
+                        aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
+                        aria-label={`Category: ${activeChip}`}
+                        onClick={() => {
+                          closeDistrictMenu();
+                          setIsPickerOpen(false);
+                          setIsCategoryOpen((prev) => !prev);
+                        }}
+                        className="nc-lift shrink-0"
+                        style={{
+                          '--i': 0,
+                          position: 'relative',
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'space-between',
+                          gap: '0.25rem',
+                          width: '6.625rem',
+                          height: '3rem',
+                          padding: '0 0.5625rem',
+                          cursor: 'pointer',
+                          color: 'var(--cream)',
+                          ...s.mobileCategoryTextStyle,
+                        }}
+                      >
+                        <span className="truncate">{activeChip}</span>
+                        <ChevronDown
+                          size={14}
+                          strokeWidth={2}
+                          color="var(--cream)"
+                          className="shrink-0"
+                          aria-hidden="true"
+                          style={{
+                            width: '0.875rem',
+                            height: '0.875rem',
+                            transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                            transition: 'transform 150ms ease',
+                          }}
+                        />
+                      </button>
+
+                      {isCategoryMounted && (
+                        <div
+                          ref={categoryMenuRef}
+                          id="mobile-category-listbox"
+                          role="listbox"
+                          aria-label="Place categories"
+                          inert={!isCategoryOpen}
+                          className="nc-lift nc-cat-menu"
+                          style={{
+                            position: 'absolute',
+                            top: '100%',
+                            right: 0,
+                            width: '9.25rem',
+                            zIndex: 50,
+                            '--lift-shadow': '0.25rem',
+                            pointerEvents: isCategoryOpen ? 'auto' : 'none',
+                            clipPath: isCategoryRevealed
+                              ? 'inset(0 -0.5rem -0.5rem 0)'
+                              : 'inset(0 0 100% 0)',
+                            transition: prefersReducedMotion()
+                              ? 'none'
+                              : 'clip-path 160ms ease-out',
+                          }}
+                        >
+                          {FILTER_GROUPS.map((group, idx) => {
+                            const isSelected = activeChip === group;
+                            return (
+                              <button
+                                key={group}
+                                type="button"
+                                role="option"
+                                aria-selected={isSelected}
+                                onClick={() => {
+                                  onSelectChip?.(group);
+                                  categoryTriggerRef.current?.focus();
+                                  setIsCategoryOpen(false);
+                                }}
+                                className="nc-cat-menu-item w-full cursor-pointer"
+                                style={{
+                                  display: 'flex',
+                                  alignItems: 'center',
+                                  justifyContent: 'flex-start',
+                                  height: '2.625rem',
+                                  padding: '0 0.75rem',
+                                  border: 'none',
+                                  borderTop: idx > 0 ? '1px solid var(--line)' : 'none',
+                                  borderRadius: 0,
+                                  textAlign: 'left',
+                                  ...s.mobileCategoryTextStyle,
+                                }}
+                              >
+                                {group}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
                     </div>
                   )}
-                </div>
+
+                  <button
+                    ref={placeSearchTriggerRef}
+                    type="button"
+                    data-clickable="true"
+                    data-surface=""
+                    data-mobile-place-search-trigger="true"
+                    aria-expanded="false"
+                    aria-label="Search places in district"
+                    title="Search places in district"
+                    onClick={openMobilePlaceSearch}
+                    className="nc-lift flex items-center justify-center shrink-0 cursor-pointer p-0 text-[var(--cream)]"
+                    style={{
+                      '--i': 0,
+                      width: 'var(--row-h)',
+                      height: 'var(--row-h)',
+                    }}
+                  >
+                    <Search size={17} strokeWidth={2} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
+                  </button>
+                </>
               )}
+
+              <PlaceSearchDropdown
+                id={mobilePlaceListboxId}
+                items={mobilePlaceResults}
+                isOpen={showMobilePlaceMenu}
+                activeIndex={placeActiveIndex}
+                onActiveIndexChange={setPlaceActiveIndex}
+                onSelect={handleMobilePlaceSelect}
+                direction="down"
+                className="absolute left-0 right-0 z-[60]"
+                style={{
+                  top: 'calc(100% + 0.375rem)',
+                  maxHeight: 'min(18rem, calc(100dvh - var(--topbar-bottom, 7.5rem) - 1.5rem))',
+                }}
+              />
             </div>
           </div>
 
@@ -988,57 +1359,81 @@ export default function CommandPill({
           className={s.mobileBarClass}
         >
           {/* Row 1: Back | District | GPS */}
-          <form
-            onSubmit={handleFormSubmit}
-            className="flex items-center"
-            style={{
-              height: 'var(--row-h)',
-              margin: '-1px -1px 0 -1px',
-              width: 'calc(100% + 2px)',
-              gap: '0.25rem',
-            }}
-          >
-            <button
-              ref={backBtnRef}
-              data-topbar-back="true"
-              type="button"
-              onClick={onResetToLanding}
-              title="Back to landing view"
-              aria-label="Back to landing view"
-              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
-              className={s.mobileBackBtnClass}
-            >
-              <ArrowLeft size={18} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
-            </button>
-
-            <input
-              ref={locationInputRef}
-              type="text"
-              value={query}
-              title={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              onBlur={(e) => {
-                e.currentTarget.scrollLeft = 0;
+          <div ref={districtContainerRef} className="relative">
+            <form
+              onSubmit={handleFormSubmit}
+              className="flex items-center"
+              style={{
+                height: 'var(--row-h)',
+                margin: '-1px -1px 0 -1px',
+                width: 'calc(100% + 2px)',
+                gap: '0.25rem',
               }}
-              placeholder="Search district..."
-              aria-label="Active district search"
-              disabled={isLoading}
-              style={s.mobileInputStyle}
-              className={s.mobileInputClass}
-            />
-
-            <button
-              type="button"
-              onClick={onDetectGps}
-              disabled={isLoading}
-              title="Detect my current district via GPS"
-              aria-label="Detect my current district via GPS"
-              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
-              className={s.mobileGpsBtnClass}
             >
-              <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
-            </button>
-          </form>
+              <button
+                ref={backBtnRef}
+                data-topbar-back="true"
+                type="button"
+                onClick={onResetToLanding}
+                title="Back to landing view"
+                aria-label="Back to landing view"
+                style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
+                className={s.mobileBackBtnClass}
+              >
+                <ArrowLeft size={18} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
+              </button>
+
+              <input
+                ref={locationInputRef}
+                type="text"
+                value={query}
+                title={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                onBlur={(e) => {
+                  e.currentTarget.scrollLeft = 0;
+                }}
+                placeholder="Search district..."
+                aria-label="Active district search"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                style={s.mobileInputStyle}
+                className={s.mobileInputClass}
+              />
+
+              <button
+                type="button"
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
+                disabled={isLoading}
+                title="Detect my current district via GPS"
+                aria-label="Detect my current district via GPS"
+                style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
+                className={s.mobileGpsBtnClass}
+              >
+                <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
+              </button>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 right-0 z-[60]"
+              style={{
+                top: 'calc(100% + 0.375rem)',
+                maxHeight: 'min(17rem, calc(100dvh - 6.5rem))',
+              }}
+            />
+          </div>
 
           <div
             aria-hidden="true"
@@ -1053,209 +1448,313 @@ export default function CommandPill({
             }}
           />
 
-          {/* Row 2: Merged Date & Time | Category Dropdown */}
+          {/* Row 2: Merged Date & Time | Category Dropdown | Place Search */}
           <div
-            className="flex items-center"
+            ref={placeSearchContainerRef}
+            className="relative flex items-center"
             style={{
               height: 'var(--row-h)',
               margin: '0 -1px -1px -1px',
               width: 'calc(100% + 2px)',
             }}
           >
-            <button
-              ref={dateTimeTriggerRef}
-              type="button"
-              data-surface=""
-              data-open={isPickerOpen ? 'true' : 'false'}
-              aria-expanded={isPickerOpen}
-              aria-haspopup="dialog"
-              aria-label="Select prediction date and time"
-              onClick={() => {
-                setIsCategoryOpen(false);
-                setIsPickerOpen((prev) => !prev);
-              }}
-              className={s.mobileDtBtnClass}
-              style={s.mobileDtBtnStyle}
-            >
-              <Calendar
-                size={16}
-                strokeWidth={1.75}
-                style={{ width: '1rem', height: '1rem' }}
-                color={isPickerOpen ? '#FFFFFF' : '#A3A7B0'}
-                className="shrink-0"
-                aria-hidden="true"
-              />
-              <span
-                className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
-                style={{ gap: '0.25rem', whiteSpace: 'nowrap' }}
-              >
-                <span style={s.mobileDatetimeTextStyle}>
-                  {formatTopBarDate(selectedDate)}
-                </span>
-                <span
-                  aria-hidden="true"
-                  style={{
-                    ...s.mobileDatetimeTextStyle,
-                    color: 'var(--min-text-2)',
-                  }}
-                >
-                  ·
-                </span>
-                <span style={s.mobileDatetimeTextStyle}>
-                  {formatTopBarTime(selectedTime)}
-                </span>
-              </span>
-              <ChevronDown
-                size={15}
-                strokeWidth={2}
-                color="#A3A7B0"
-                className="shrink-0"
-                aria-hidden="true"
+            {isPlaceSearchOpen ? (
+              <div
+                data-mobile-place-search="true"
+                className="flex items-center flex-1 min-w-0 h-full"
                 style={{
-                  width: '0.9375rem',
-                  height: '0.9375rem',
-                  marginLeft: 'auto',
-                  transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                  transition: 'transform 150ms ease',
-                }}
-              />
-            </button>
-
-            <div
-              style={{
-                width: '1px',
-                height: '1.25rem',
-                backgroundColor: 'var(--min-border)',
-                flexShrink: 0,
-              }}
-              aria-hidden="true"
-            />
-
-            <div className="relative shrink-0" style={{ width: '7.25rem' }}>
-              <button
-                ref={categoryTriggerRef}
-                type="button"
-                data-surface=""
-                data-open={isCategoryOpen ? 'true' : 'false'}
-                aria-haspopup="listbox"
-                aria-expanded={isCategoryOpen}
-                aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
-                aria-label={`Category: ${activeChip}`}
-                onClick={() => {
-                  setIsPickerOpen(false);
-                  setIsCategoryOpen((prev) => !prev);
-                }}
-                className="w-full shrink-0"
-                style={{
-                  '--i': 1,
-                  position: 'relative',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  gap: '0.25rem',
-                  width: '100%',
-                  height: 'var(--row-h)',
-                  padding: '0 0.75rem',
-                  background: 'transparent',
-                  border: 'none',
-                  boxShadow: 'var(--min-shadow-none)',
-                  cursor: 'pointer',
-                  ...s.mobileCategoryTextStyle,
+                  padding: '0 0.25rem 0 0.875rem',
+                  gap: '0.5rem',
                 }}
               >
-                <span className="truncate">{activeChip}</span>
-                <ChevronDown
-                  size={15}
-                  strokeWidth={2}
+                <Search
+                  size={16}
+                  strokeWidth={1.75}
                   color="#A3A7B0"
+                  style={{ width: '1rem', height: '1rem' }}
                   className="shrink-0"
                   aria-hidden="true"
+                />
+                <input
+                  ref={placeSearchInputRef}
+                  type="text"
+                  value={placeSearchQuery}
+                  onChange={(e) => {
+                    setPlaceSearchQuery(e.target.value);
+                    setPlaceActiveIndex(-1);
+                  }}
+                  onKeyDown={handleMobilePlaceKeyDown}
+                  placeholder="Search places..."
+                  aria-label="Search places in current district"
+                  autoComplete="off"
+                  role="combobox"
+                  aria-autocomplete="list"
+                  aria-expanded={showMobilePlaceMenu}
+                  aria-controls={showMobilePlaceMenu ? mobilePlaceListboxId : undefined}
+                  aria-activedescendant={
+                    showMobilePlaceMenu && placeActiveIndex >= 0
+                      ? `${mobilePlaceListboxId}-option-${placeActiveIndex}`
+                      : undefined
+                  }
+                  className="flex-1 min-w-0 bg-transparent border-none outline-none placeholder:text-[var(--min-text-3)]"
                   style={{
-                    width: '0.9375rem',
-                    height: '0.9375rem',
-                    transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                    transition: 'transform 150ms ease',
+                    fontFamily: 'var(--min-font-ui)',
+                    fontSize: '0.9375rem',
+                    color: 'var(--min-text)',
                   }}
                 />
-              </button>
+                <button
+                  type="button"
+                  aria-label="Close place search"
+                  onClick={() => closeMobilePlaceSearch({ restoreFocus: true, clearQuery: true })}
+                  className="flex items-center justify-center shrink-0 bg-transparent border-none cursor-pointer p-0 text-[var(--min-text-2)] active:text-[var(--min-text)]"
+                  style={{ width: '2.75rem', height: '2.75rem' }}
+                >
+                  <X size={17} strokeWidth={2} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
+                </button>
+              </div>
+            ) : (
+              <>
+                <button
+                  ref={dateTimeTriggerRef}
+                  type="button"
+                  data-surface=""
+                  data-open={isPickerOpen ? 'true' : 'false'}
+                  aria-expanded={isPickerOpen}
+                  aria-haspopup="dialog"
+                  aria-label="Select prediction date and time"
+                  onClick={() => {
+                    closeDistrictMenu();
+                    setIsCategoryOpen(false);
+                    setIsPickerOpen((prev) => !prev);
+                  }}
+                  className={s.mobileDtBtnClass}
+                  style={{ ...s.mobileDtBtnStyle, padding: '0 0.625rem' }}
+                >
+                  <Calendar
+                    size={15}
+                    strokeWidth={1.75}
+                    style={{ width: '0.9375rem', height: '0.9375rem' }}
+                    color={isPickerOpen ? '#FFFFFF' : '#A3A7B0'}
+                    className="shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span
+                    className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
+                    style={{ gap: '0.25rem', whiteSpace: 'nowrap' }}
+                  >
+                    <span style={s.mobileDatetimeTextStyle}>
+                      {formatTopBarDateShort(selectedDate)}
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        ...s.mobileDatetimeTextStyle,
+                        color: 'var(--min-text-2)',
+                      }}
+                    >
+                      ·
+                    </span>
+                    <span style={s.mobileDatetimeTextStyle}>
+                      {formatTopBarTime(selectedTime)}
+                    </span>
+                  </span>
+                  <ChevronDown
+                    size={14}
+                    strokeWidth={2}
+                    color="#A3A7B0"
+                    className="shrink-0"
+                    aria-hidden="true"
+                    style={{
+                      width: '0.875rem',
+                      height: '0.875rem',
+                      marginLeft: 'auto',
+                      transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                      transition: 'transform 150ms ease',
+                    }}
+                  />
+                </button>
 
-              {isCategoryMounted && (
                 <div
-                  ref={categoryMenuRef}
-                  id="mobile-category-listbox"
-                  role="listbox"
-                  aria-label="Place categories"
-                  inert={!isCategoryOpen}
                   style={{
-                    position: 'absolute',
-                    top: 'calc(100% + 0.375rem)',
-                    right: 0,
-                    minWidth: '10rem',
-                    width: '100%',
-                    zIndex: 50,
-                    padding: '0.25rem',
-                    borderRadius: '0.75rem',
-                    background: '#121317',
-                    border: '1px solid rgba(255, 255, 255, 0.09)',
-                    boxShadow: '0 1rem 2.5rem rgba(0, 0, 0, 0.5)',
-                    pointerEvents: isCategoryOpen ? 'auto' : 'none',
-                    clipPath: isCategoryRevealed
-                      ? 'inset(0 -2.5rem -2.5rem -2.5rem round 0.75rem)'
-                      : 'inset(0 0 100% 0 round 0.75rem)',
-                    transition: prefersReducedMotion()
-                      ? 'none'
-                      : 'clip-path 160ms ease-out',
+                    width: '1px',
+                    height: '1.25rem',
+                    backgroundColor: 'var(--min-border)',
+                    flexShrink: 0,
+                  }}
+                  aria-hidden="true"
+                />
+
+                <div className="relative shrink-0" style={{ width: '6.5rem' }}>
+                  <button
+                    ref={categoryTriggerRef}
+                    type="button"
+                    data-surface=""
+                    data-open={isCategoryOpen ? 'true' : 'false'}
+                    aria-haspopup="listbox"
+                    aria-expanded={isCategoryOpen}
+                    aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
+                    aria-label={`Category: ${activeChip}`}
+                    onClick={() => {
+                      closeDistrictMenu();
+                      setIsPickerOpen(false);
+                      setIsCategoryOpen((prev) => !prev);
+                    }}
+                    className="w-full shrink-0"
+                    style={{
+                      '--i': 1,
+                      position: 'relative',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: '0.25rem',
+                      width: '100%',
+                      height: 'var(--row-h)',
+                      padding: '0 0.625rem',
+                      background: 'transparent',
+                      border: 'none',
+                      boxShadow: 'var(--min-shadow-none)',
+                      cursor: 'pointer',
+                      ...s.mobileCategoryTextStyle,
+                    }}
+                  >
+                    <span className="truncate">{activeChip}</span>
+                    <ChevronDown
+                      size={14}
+                      strokeWidth={2}
+                      color="#A3A7B0"
+                      className="shrink-0"
+                      aria-hidden="true"
+                      style={{
+                        width: '0.875rem',
+                        height: '0.875rem',
+                        transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        transition: 'transform 150ms ease',
+                      }}
+                    />
+                  </button>
+
+                  {isCategoryMounted && (
+                    <div
+                      ref={categoryMenuRef}
+                      id="mobile-category-listbox"
+                      role="listbox"
+                      aria-label="Place categories"
+                      inert={!isCategoryOpen}
+                      style={{
+                        position: 'absolute',
+                        top: 'calc(100% + 0.375rem)',
+                        right: 0,
+                        minWidth: '10rem',
+                        width: '100%',
+                        zIndex: 50,
+                        padding: '0.25rem',
+                        borderRadius: '0.75rem',
+                        background: '#121317',
+                        border: '1px solid rgba(255, 255, 255, 0.09)',
+                        boxShadow: '0 1rem 2.5rem rgba(0, 0, 0, 0.5)',
+                        pointerEvents: isCategoryOpen ? 'auto' : 'none',
+                        clipPath: isCategoryRevealed
+                          ? 'inset(0 -2.5rem -2.5rem -2.5rem round 0.75rem)'
+                          : 'inset(0 0 100% 0 round 0.75rem)',
+                        transition: prefersReducedMotion()
+                          ? 'none'
+                          : 'clip-path 160ms ease-out',
+                      }}
+                    >
+                      {FILTER_GROUPS.map((group) => {
+                        const isSelected = activeChip === group;
+                        return (
+                          <button
+                            key={group}
+                            type="button"
+                            role="option"
+                            aria-selected={isSelected}
+                            onClick={() => {
+                              onSelectChip?.(group);
+                              categoryTriggerRef.current?.focus();
+                              setIsCategoryOpen(false);
+                            }}
+                            className="w-full cursor-pointer"
+                            style={{
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'space-between',
+                              height: '2.5rem',
+                              padding: '0 0.75rem',
+                              border: 'none',
+                              borderRadius: '0.5rem',
+                              background: isSelected
+                                ? 'rgba(255, 255, 255, 0.06)'
+                                : 'transparent',
+                              color: '#E8E9EC',
+                              fontFamily: 'var(--min-font-ui)',
+                              fontSize: '0.9375rem',
+                              fontWeight: 500,
+                              lineHeight: 1,
+                              textAlign: 'left',
+                            }}
+                          >
+                            <span>{group}</span>
+                            {isSelected && (
+                              <Check
+                                size={16}
+                                strokeWidth={2}
+                                color="#E8E9EC"
+                                style={{ width: '1rem', height: '1rem', flexShrink: 0 }}
+                                aria-hidden="true"
+                              />
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                </div>
+
+                <div
+                  style={{
+                    width: '1px',
+                    height: '1.25rem',
+                    backgroundColor: 'var(--min-border)',
+                    flexShrink: 0,
+                  }}
+                  aria-hidden="true"
+                />
+
+                <button
+                  ref={placeSearchTriggerRef}
+                  type="button"
+                  data-mobile-place-search-trigger="true"
+                  aria-expanded="false"
+                  aria-label="Search places in district"
+                  title="Search places in district"
+                  onClick={openMobilePlaceSearch}
+                  className="flex items-center justify-center shrink-0 bg-transparent border-none cursor-pointer p-0 text-[var(--min-text-2)] active:text-[var(--min-text)]"
+                  style={{
+                    width: 'var(--row-h)',
+                    height: 'var(--row-h)',
                   }}
                 >
-                  {CHIP_GROUPS.map((group) => {
-                    const isSelected = activeChip === group;
-                    return (
-                      <button
-                        key={group}
-                        type="button"
-                        role="option"
-                        aria-selected={isSelected}
-                        onClick={() => {
-                          onSelectChip?.(group);
-                          categoryTriggerRef.current?.focus();
-                          setIsCategoryOpen(false);
-                        }}
-                        className="w-full cursor-pointer"
-                        style={{
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'space-between',
-                          height: '2.5rem',
-                          padding: '0 0.75rem',
-                          border: 'none',
-                          borderRadius: '0.5rem',
-                          background: isSelected
-                            ? 'rgba(255, 255, 255, 0.06)'
-                            : 'transparent',
-                          color: '#E8E9EC',
-                          fontFamily: 'var(--min-font-ui)',
-                          fontSize: '0.9375rem',
-                          fontWeight: 500,
-                          lineHeight: 1,
-                          textAlign: 'left',
-                        }}
-                      >
-                        <span>{group}</span>
-                        {isSelected && (
-                          <Check
-                            size={16}
-                            strokeWidth={2}
-                            color="#E8E9EC"
-                            style={{ width: '1rem', height: '1rem', flexShrink: 0 }}
-                            aria-hidden="true"
-                          />
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
+                  <Search size={17} strokeWidth={1.85} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
+                </button>
+              </>
+            )}
+
+            <PlaceSearchDropdown
+              id={mobilePlaceListboxId}
+              items={mobilePlaceResults}
+              isOpen={showMobilePlaceMenu}
+              activeIndex={placeActiveIndex}
+              onActiveIndexChange={setPlaceActiveIndex}
+              onSelect={handleMobilePlaceSelect}
+              direction="down"
+              className="absolute left-0 right-0 z-[60]"
+              style={{
+                top: 'calc(100% + 0.375rem)',
+                maxHeight: 'min(18rem, calc(100dvh - var(--topbar-bottom, 7.5rem) - 1.5rem))',
+              }}
+            />
           </div>
         </div>
 
@@ -1327,52 +1826,76 @@ export default function CommandPill({
             <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
           </button>
 
-          <form onSubmit={handleFormSubmit} className="min-w-0 shrink">
-            <div
-              className="relative inline-grid items-center align-middle"
-              style={{
-                minWidth: 'var(--bar-loc-w)',
-                maxWidth:
-                  'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 4 * var(--pill-gap))',
-                width: 'fit-content',
-              }}
-            >
-              <span
-                aria-hidden="true"
-                className="invisible whitespace-pre pointer-events-none select-none"
+          <div ref={districtContainerRef} className="relative min-w-0 shrink">
+            <form onSubmit={handleFormSubmit} className="min-w-0">
+              <div
+                className="relative inline-grid items-center align-middle"
                 style={{
-                  ...s.topbarLocationStyle,
-                  gridArea: '1 / 1',
-                  display: 'flex',
-                  alignItems: 'center',
-                  paddingRight: '1.25rem',
+                  minWidth: 'var(--bar-loc-w)',
+                  maxWidth:
+                    'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 4 * var(--pill-gap))',
+                  width: 'fit-content',
                 }}
               >
-                {query || 'Search district...'}
-              </span>
-              <input
-                type="text"
-                value={query}
-                title={query}
-                onChange={(e) => onQueryChange(e.target.value)}
-                onBlur={(e) => {
-                  e.currentTarget.scrollLeft = 0;
-                }}
-                placeholder="Search district..."
-                aria-label="Active district search"
-                disabled={isLoading}
-                data-clickable="true"
-                data-surface=""
-                style={{
-                  ...s.topbarLocationStyle,
-                  gridArea: '1 / 1',
-                  width: '100%',
-                  '--i': 0,
-                }}
-                className={s.desktopInputClass}
-              />
-            </div>
-          </form>
+                <span
+                  aria-hidden="true"
+                  className="invisible whitespace-pre pointer-events-none select-none"
+                  style={{
+                    ...s.topbarLocationStyle,
+                    gridArea: '1 / 1',
+                    display: 'flex',
+                    alignItems: 'center',
+                    paddingRight: '1.25rem',
+                  }}
+                >
+                  {query || 'Search district...'}
+                </span>
+                <input
+                  ref={locationInputRef}
+                  type="text"
+                  value={query}
+                  title={query}
+                  onChange={(e) => handleDistrictInputChange(e.target.value)}
+                  onFocus={handleDistrictInputFocus}
+                  onKeyDown={handleDistrictKeyDown}
+                  onBlur={(e) => {
+                    e.currentTarget.scrollLeft = 0;
+                  }}
+                  placeholder="Search district..."
+                  aria-label="Active district search"
+                  autoComplete="off"
+                  {...districtInputAriaProps}
+                  disabled={isLoading}
+                  data-clickable="true"
+                  data-surface=""
+                  style={{
+                    ...s.topbarLocationStyle,
+                    gridArea: '1 / 1',
+                    width: '100%',
+                    '--i': 0,
+                  }}
+                  className={s.desktopInputClass}
+                />
+              </div>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 z-[60]"
+              style={{
+                top: 'calc(100% + 0.5rem)',
+                width: 'max(100%, 19rem)',
+                maxWidth: 'min(24rem, calc(100vw - 2 * var(--edge)))',
+                maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
+              }}
+            />
+          </div>
 
           <button
             ref={dateTriggerRef}
@@ -1383,7 +1906,10 @@ export default function CommandPill({
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction date"
-            onClick={() => setIsPickerOpen((prev) => !prev)}
+            onClick={() => {
+              closeDistrictMenu();
+              setIsPickerOpen((prev) => !prev);
+            }}
             className="nc-lift cmd-dt-trigger shrink-0"
             style={{ ...s.desktopDateBtnStyle, '--i': 0 }}
           >
@@ -1408,7 +1934,10 @@ export default function CommandPill({
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction hour"
-            onClick={() => setIsPickerOpen((prev) => !prev)}
+            onClick={() => {
+              closeDistrictMenu();
+              setIsPickerOpen((prev) => !prev);
+            }}
             className="nc-lift cmd-dt-trigger shrink-0"
             style={{ ...s.desktopTimeBtnStyle, '--i': 0 }}
           >
@@ -1502,73 +2031,100 @@ export default function CommandPill({
           aria-hidden="true"
         />
 
-        <form
-          onSubmit={handleFormSubmit}
-          className="flex items-center min-w-0 shrink"
-          style={{
-            height: 'var(--row-h)',
-            paddingRight: '0.5rem',
-          }}
-        >
-          <button
-            type="button"
-            onClick={onDetectGps}
-            disabled={isLoading}
-            title="Detect my current district via GPS"
-            aria-label="Detect my current district via GPS"
-            style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
-            className={s.desktopGpsBtnClass}
-          >
-            <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
-          </button>
-
-          <div
-            className="relative inline-grid items-center min-w-0"
+        <div ref={districtContainerRef} className="relative flex items-center min-w-0 shrink">
+          <form
+            onSubmit={handleFormSubmit}
+            className="flex items-center min-w-0 shrink"
             style={{
-              minWidth: 'var(--bar-loc-w)',
-              maxWidth:
-                'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 1.5rem)',
+              height: 'var(--row-h)',
+              paddingRight: '0.5rem',
             }}
           >
-            <span
-              aria-hidden="true"
-              className="invisible whitespace-pre pointer-events-none select-none"
+            <button
+              type="button"
+              onClick={() => {
+                closeDistrictMenu();
+                onDetectGps();
+              }}
+              disabled={isLoading}
+              title="Detect my current district via GPS"
+              aria-label="Detect my current district via GPS"
+              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
+              className={s.desktopGpsBtnClass}
+            >
+              <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
+            </button>
+
+            <div
+              className="relative inline-grid items-center min-w-0"
               style={{
-                ...s.desktopInputStyle,
-                gridArea: '1 / 1',
-                height: 'var(--row-h)',
-                display: 'flex',
-                alignItems: 'center',
-                paddingLeft: '0.25rem',
-                paddingRight: '0.75rem',
+                minWidth: 'var(--bar-loc-w)',
+                maxWidth:
+                  'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 1.5rem)',
               }}
             >
-              {query || 'Search district...'}
-            </span>
-            <input
-              type="text"
-              value={query}
-              title={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              onBlur={(e) => {
-                e.currentTarget.scrollLeft = 0;
-              }}
-              placeholder="Search district..."
-              aria-label="Active district search"
-              disabled={isLoading}
-              style={{
-                ...s.desktopInputStyle,
-                gridArea: '1 / 1',
-                width: '100%',
-                minWidth: 0,
-                height: 'var(--row-h)',
-                paddingLeft: '0.25rem',
-                paddingRight: '0.5rem',
-              }}
-              className={s.desktopInputClass}
-            />
-          </div>
-        </form>
+              <span
+                aria-hidden="true"
+                className="invisible whitespace-pre pointer-events-none select-none"
+                style={{
+                  ...s.desktopInputStyle,
+                  gridArea: '1 / 1',
+                  height: 'var(--row-h)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  paddingLeft: '0.25rem',
+                  paddingRight: '0.75rem',
+                }}
+              >
+                {query || 'Search district...'}
+              </span>
+              <input
+                ref={locationInputRef}
+                type="text"
+                value={query}
+                title={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                onBlur={(e) => {
+                  e.currentTarget.scrollLeft = 0;
+                }}
+                placeholder="Search district..."
+                aria-label="Active district search"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                style={{
+                  ...s.desktopInputStyle,
+                  gridArea: '1 / 1',
+                  width: '100%',
+                  minWidth: 0,
+                  height: 'var(--row-h)',
+                  paddingLeft: '0.25rem',
+                  paddingRight: '0.5rem',
+                }}
+                className={s.desktopInputClass}
+              />
+            </div>
+          </form>
+
+          <DistrictSuggestions
+            id={districtListboxId}
+            items={districtSuggestions}
+            isOpen={showDistrictMenu}
+            activeIndex={districtActiveIndex}
+            onActiveIndexChange={setDistrictActiveIndex}
+            onSelect={handleDistrictSuggestionSelect}
+            helperMessage={districtHint}
+            className="absolute left-0 z-[60]"
+            style={{
+              top: 'calc(100% + 0.5rem)',
+              width: 'max(100%, 19rem)',
+              maxWidth: 'min(24rem, calc(100vw - 2 * var(--edge)))',
+              maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
+            }}
+          />
+        </div>
 
         <div
           style={{
@@ -1588,7 +2144,10 @@ export default function CommandPill({
           aria-expanded={isPickerOpen}
           aria-haspopup="dialog"
           aria-label="Select prediction date"
-          onClick={() => setIsPickerOpen((prev) => !prev)}
+          onClick={() => {
+            closeDistrictMenu();
+            setIsPickerOpen((prev) => !prev);
+          }}
           className="cmd-dt-trigger shrink-0"
           style={s.desktopDateBtnStyle}
         >
@@ -1637,7 +2196,10 @@ export default function CommandPill({
           aria-expanded={isPickerOpen}
           aria-haspopup="dialog"
           aria-label="Select prediction hour"
-          onClick={() => setIsPickerOpen((prev) => !prev)}
+          onClick={() => {
+            closeDistrictMenu();
+            setIsPickerOpen((prev) => !prev);
+          }}
           className="cmd-dt-trigger shrink-0"
           style={s.desktopTimeBtnStyle}
         >

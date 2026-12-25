@@ -8,6 +8,7 @@ import {
   parseTime24To12,
   formatTime12To24,
   formatTopBarDate,
+  formatTopBarDateShort,
   formatTopBarTime,
   formatCommandPillDateTime,
   formatCommandPillDateTimeShort,
@@ -52,6 +53,8 @@ test('command pill date-time formatters output exact desktop and <480px short st
   assert.equal(formatTopBarDate('2026-12-12', 2026), 'Sat, 12 Dec');
   assert.equal(formatTopBarDate('2026-12-13', 2026), 'Sun, 13 Dec');
   assert.equal(formatTopBarDate('2027-01-05', 2026), 'Tue, 5 Jan 2027');
+  assert.equal(formatTopBarDateShort('2026-12-25', 2026), '25 Dec');
+  assert.equal(formatTopBarDateShort('2027-01-05', 2026), '5 Jan 2027');
   assert.equal(formatTopBarTime('19:00'), '7 PM');
   assert.equal(formatTopBarTime('00:00'), '12 AM');
   assert.equal(formatTopBarTime('12:00'), '12 PM');

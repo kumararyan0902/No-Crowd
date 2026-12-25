@@ -5,6 +5,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { scoreHotspots } from '../src/utils/crowdScoring.js';
 import {
+  ALL_FILTER,
+  CHIP_GROUPS,
+  FILTER_GROUPS,
   TIME_MULTIPLIERS,
   mapSourceTypeToCategory,
   getProfileType,
@@ -784,4 +787,54 @@ test('buildPanelSections keeps Calm now when calm exists, replaces with Go later
   assert.equal(puriPanel.hideCalmSection, false);
   assert.ok(puriPanel.calmRows.length > 0);
   assert.ok(puriPanel.calmRows.every((r) => r.level === 'Calm'));
+});
+
+test('CHIP_GROUPS stays unchanged and All filter ranks across all categories with ~40 glows', () => {
+  assert.deepEqual(CHIP_GROUPS, ['Sights', 'Markets', 'Travel']);
+  assert.equal(ALL_FILTER, 'All');
+  assert.deepEqual(FILTER_GROUPS, ['All', 'Sights', 'Markets', 'Travel']);
+
+  const crossCategory = [
+    { id: 's1', place_name: 'Alpha Sight', chipGroup: 'Sights', category: 'sight', isListed: true, isNamed: true, popularity: 3, timeScore: 72, level: 'Busy' },
+    { id: 'm1', place_name: 'Beta Market', chipGroup: 'Markets', category: 'market', isListed: true, isNamed: true, popularity: 3, timeScore: 90, level: 'Busy' },
+    { id: 't1', place_name: 'Gamma Station', chipGroup: 'Travel', category: 'transit', isListed: true, isNamed: true, popularity: 2, timeScore: 61, level: 'Busy' },
+    { id: 's2', place_name: 'Delta Park', chipGroup: 'Sights', category: 'sight', isListed: true, isNamed: true, popularity: 1, timeScore: 20, level: 'Calm' },
+    { id: 'm2', place_name: 'Echo Mall', chipGroup: 'Markets', category: 'market', isListed: true, isNamed: true, popularity: 3, timeScore: 25, level: 'Calm' },
+    { id: 't2', place_name: 'Foxtrot Stop', chipGroup: 'Travel', category: 'transit', isListed: true, isNamed: true, popularity: 2, timeScore: 18, level: 'Calm' },
+  ];
+
+  const allPanel = buildPanelSections({
+    timeScoredHotspots: crossCategory,
+    activeChip: ALL_FILTER,
+    hasPopularityData: true,
+    selectedDate: '2026-12-23',
+    selectedTime: '17:00',
+    todayStr: '2026-12-25',
+    currentHour: 17,
+  });
+
+  assert.equal(allPanel.mode, 'ready');
+  assert.deepEqual(
+    allPanel.busiestRows.map((r) => r.id),
+    ['m1', 's1', 't1']
+  );
+  // Calm sorted by popularity desc (m2: 3, t2: 2), across categories
+  assert.deepEqual(
+    allPanel.calmRows.map((r) => r.id),
+    ['m2', 't2']
+  );
+
+  // Real Khordha across all categories keeps all crowd hubs and caps glow at 40
+  const khPlaces = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'odisha', 'khordha-places.json'), 'utf8')
+  );
+  const khPop = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'odisha', 'khordha.json'), 'utf8')
+  );
+  const khPrep = prepareDistrictPlaces(khPlaces, khPop);
+  const khGlowAll = selectHeatmapGlowPlaces(khPrep.places, MAX_GLOW_PLACES_PER_CATEGORY);
+  assert.equal(khGlowAll.length, 40);
+  const khGlowIds = new Set(khGlowAll.map((p) => p.id));
+  const khHubs = khPrep.places.filter(isCrowdHub);
+  assert.ok(khHubs.every((hub) => khGlowIds.has(hub.id)));
 });
