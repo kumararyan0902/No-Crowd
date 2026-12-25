@@ -492,7 +492,6 @@ export default function App() {
         <CrowdMap
           viewMode={viewMode}
           district={district}
-          hasRichPlaces={hasRichPlaces}
           scoredHotspots={scoredHotspots}
           activeHotspot={activeScoredHotspot}
           isHotspotPinned={isHotspotPinned}

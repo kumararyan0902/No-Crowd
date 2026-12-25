@@ -100,7 +100,7 @@ const STYLES = {
       letterSpacing: '-0.01em',
       color: 'var(--min-text)',
       height: 'var(--row-h)',
-      padding: '0 1rem',
+      padding: '0 0.5rem',
       minWidth: 0,
       flex: 1,
       overflow: 'hidden',
@@ -140,8 +140,11 @@ const STYLES = {
     desktopBarStyle: {
       '--i': 0,
       position: 'relative',
+      display: 'flex',
+      alignItems: 'center',
       height: 'var(--row-h)',
-      width: 'var(--bar-total-w)',
+      width: 'auto',
+      maxWidth: 'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap))',
       borderRadius: 'calc(var(--row-h) / 2)',
       background: 'var(--min-surface)',
       border: '1px solid var(--min-border)',
@@ -162,11 +165,10 @@ const STYLES = {
       color: 'var(--min-text)',
     },
     desktopInputClass:
-      'flex-1 min-w-0 bg-transparent border-none placeholder:text-[var(--min-text-3)] focus:outline-none truncate pr-[0.75rem]',
+      'bg-transparent border-none placeholder:text-[var(--min-text-3)] focus:outline-none truncate',
     desktopDateBtnStyle: {
-      position: 'absolute',
-      top: '-1px',
-      left: 'calc(2 * var(--row-h) + 3 * var(--pill-gap) + var(--bar-loc-w) - 1px)',
+      position: 'relative',
+      flexShrink: 0,
       width: 'var(--bar-date-w)',
       height: 'var(--row-h)',
       display: 'inline-flex',
@@ -181,9 +183,8 @@ const STYLES = {
       fontFamily: 'var(--min-font-ui)',
     },
     desktopTimeBtnStyle: {
-      position: 'absolute',
-      top: '-1px',
-      left: 'calc(2 * var(--row-h) + 4 * var(--pill-gap) + var(--bar-loc-w) + var(--bar-date-w) - 1px)',
+      position: 'relative',
+      flexShrink: 0,
       width: 'var(--bar-time-w)',
       height: 'var(--row-h)',
       display: 'inline-flex',
@@ -287,7 +288,8 @@ const STYLES = {
       display: 'flex',
       alignItems: 'center',
       height: 'var(--row-h)',
-      width: 'var(--bar-total-w)',
+      width: 'auto',
+      maxWidth: 'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap))',
       gap: 'var(--pill-gap)',
       fontFamily: 'var(--font-body)',
     },
@@ -296,7 +298,7 @@ const STYLES = {
     desktopGpsBtnClass:
       'nc-lift flex items-center justify-center w-[var(--row-h)] h-[var(--row-h)] text-[var(--cream)] shrink-0 disabled:opacity-50 cursor-pointer p-0',
     desktopInputStyle: {},
-    desktopInputClass: 'nc-lift nc-topbar-input nc-font-button w-[var(--bar-loc-w)] min-w-[4.5rem] truncate',
+    desktopInputClass: 'nc-lift nc-topbar-input nc-font-button min-w-0 truncate',
     desktopDateBtnStyle: {
       position: 'relative',
       display: 'inline-flex',
@@ -719,7 +721,7 @@ export default function CommandPill({
             className={s.mobileBarClass}
           >
             {/* Row 1: Back | Location | GPS */}
-            <div className="flex items-center gap-[0.625rem] w-full">
+            <div className="flex items-center gap-[0.5rem] w-full">
               <button
                 ref={backBtnRef}
                 data-topbar-back="true"
@@ -740,6 +742,7 @@ export default function CommandPill({
                   ref={locationInputRef}
                   type="text"
                   value={query}
+                  title={query}
                   onChange={(e) => onQueryChange(e.target.value)}
                   onBlur={(e) => {
                     e.currentTarget.scrollLeft = 0;
@@ -749,7 +752,12 @@ export default function CommandPill({
                   disabled={isLoading}
                   data-clickable="true"
                   data-surface=""
-                  style={{ ...s.topbarLocationStyle, '--i': 0 }}
+                  style={{
+                    ...s.topbarLocationStyle,
+                    padding: '0 0.5625rem',
+                    letterSpacing: '0.03em',
+                    '--i': 0,
+                  }}
                   className={s.mobileInputClass}
                 />
               </form>
@@ -987,7 +995,7 @@ export default function CommandPill({
               height: 'var(--row-h)',
               margin: '-1px -1px 0 -1px',
               width: 'calc(100% + 2px)',
-              gap: 'var(--mobile-bar-gap)',
+              gap: '0.25rem',
             }}
           >
             <button
@@ -1007,6 +1015,7 @@ export default function CommandPill({
               ref={locationInputRef}
               type="text"
               value={query}
+              title={query}
               onChange={(e) => onQueryChange(e.target.value)}
               onBlur={(e) => {
                 e.currentTarget.scrollLeft = 0;
@@ -1318,19 +1327,51 @@ export default function CommandPill({
             <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
           </button>
 
-          <form onSubmit={handleFormSubmit} className="min-w-0">
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              placeholder="Search district..."
-              aria-label="Active district search"
-              disabled={isLoading}
-              data-clickable="true"
-              data-surface=""
-              style={{ ...s.topbarLocationStyle, '--i': 0 }}
-              className={s.desktopInputClass}
-            />
+          <form onSubmit={handleFormSubmit} className="min-w-0 shrink">
+            <div
+              className="relative inline-grid items-center align-middle"
+              style={{
+                minWidth: 'var(--bar-loc-w)',
+                maxWidth:
+                  'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 4 * var(--pill-gap))',
+                width: 'fit-content',
+              }}
+            >
+              <span
+                aria-hidden="true"
+                className="invisible whitespace-pre pointer-events-none select-none"
+                style={{
+                  ...s.topbarLocationStyle,
+                  gridArea: '1 / 1',
+                  display: 'flex',
+                  alignItems: 'center',
+                  paddingRight: '1.25rem',
+                }}
+              >
+                {query || 'Search district...'}
+              </span>
+              <input
+                type="text"
+                value={query}
+                title={query}
+                onChange={(e) => onQueryChange(e.target.value)}
+                onBlur={(e) => {
+                  e.currentTarget.scrollLeft = 0;
+                }}
+                placeholder="Search district..."
+                aria-label="Active district search"
+                disabled={isLoading}
+                data-clickable="true"
+                data-surface=""
+                style={{
+                  ...s.topbarLocationStyle,
+                  gridArea: '1 / 1',
+                  width: '100%',
+                  '--i': 0,
+                }}
+                className={s.desktopInputClass}
+              />
+            </div>
           </form>
 
           <button
@@ -1441,11 +1482,9 @@ export default function CommandPill({
           title="Back to landing view"
           aria-label="Back to landing view"
           style={{
-            position: 'absolute',
-            top: '-1px',
-            left: '-1px',
             width: 'var(--row-h)',
             height: 'var(--row-h)',
+            flexShrink: 0,
           }}
           className={s.desktopBackBtnClass}
         >
@@ -1454,13 +1493,10 @@ export default function CommandPill({
 
         <div
           style={{
-            position: 'absolute',
-            top: '50%',
-            transform: 'translateY(-50%)',
-            left: 'calc(var(--row-h) + var(--pill-gap) / 2 - 1px)',
             width: '1px',
             height: '1.125rem',
             backgroundColor: 'rgba(255, 255, 255, 0.12)',
+            flexShrink: 0,
             pointerEvents: 'none',
           }}
           aria-hidden="true"
@@ -1468,13 +1504,10 @@ export default function CommandPill({
 
         <form
           onSubmit={handleFormSubmit}
-          className="flex items-center min-w-0"
+          className="flex items-center min-w-0 shrink"
           style={{
-            position: 'absolute',
-            top: '-1px',
-            left: 'calc(var(--row-h) + var(--pill-gap) - 1px)',
-            width: 'calc(var(--row-h) + var(--pill-gap) + var(--bar-loc-w))',
             height: 'var(--row-h)',
+            paddingRight: '0.5rem',
           }}
         >
           <button
@@ -1489,31 +1522,60 @@ export default function CommandPill({
             <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
           </button>
 
-          <input
-            type="text"
-            value={query}
-            onChange={(e) => onQueryChange(e.target.value)}
-            placeholder="Search district..."
-            aria-label="Active district search"
-            disabled={isLoading}
+          <div
+            className="relative inline-grid items-center min-w-0"
             style={{
-              ...s.desktopInputStyle,
-              height: 'var(--row-h)',
-              paddingLeft: 'var(--pill-gap)',
+              minWidth: 'var(--bar-loc-w)',
+              maxWidth:
+                'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 1.5rem)',
             }}
-            className={s.desktopInputClass}
-          />
+          >
+            <span
+              aria-hidden="true"
+              className="invisible whitespace-pre pointer-events-none select-none"
+              style={{
+                ...s.desktopInputStyle,
+                gridArea: '1 / 1',
+                height: 'var(--row-h)',
+                display: 'flex',
+                alignItems: 'center',
+                paddingLeft: '0.25rem',
+                paddingRight: '0.75rem',
+              }}
+            >
+              {query || 'Search district...'}
+            </span>
+            <input
+              type="text"
+              value={query}
+              title={query}
+              onChange={(e) => onQueryChange(e.target.value)}
+              onBlur={(e) => {
+                e.currentTarget.scrollLeft = 0;
+              }}
+              placeholder="Search district..."
+              aria-label="Active district search"
+              disabled={isLoading}
+              style={{
+                ...s.desktopInputStyle,
+                gridArea: '1 / 1',
+                width: '100%',
+                minWidth: 0,
+                height: 'var(--row-h)',
+                paddingLeft: '0.25rem',
+                paddingRight: '0.5rem',
+              }}
+              className={s.desktopInputClass}
+            />
+          </div>
         </form>
 
         <div
           style={{
-            position: 'absolute',
-            top: '50%',
-            transform: 'translateY(-50%)',
-            left: 'calc(2 * var(--row-h) + 2.5 * var(--pill-gap) + var(--bar-loc-w) - 1px)',
             width: '1px',
             height: '1.125rem',
             backgroundColor: 'rgba(255, 255, 255, 0.12)',
+            flexShrink: 0,
             pointerEvents: 'none',
           }}
           aria-hidden="true"
@@ -1559,13 +1621,10 @@ export default function CommandPill({
 
         <div
           style={{
-            position: 'absolute',
-            top: '50%',
-            transform: 'translateY(-50%)',
-            left: 'calc(2 * var(--row-h) + 3.5 * var(--pill-gap) + var(--bar-loc-w) + var(--bar-date-w) - 1px)',
             width: '1px',
             height: '1.125rem',
             backgroundColor: 'var(--min-border)',
+            flexShrink: 0,
             pointerEvents: 'none',
           }}
           aria-hidden="true"

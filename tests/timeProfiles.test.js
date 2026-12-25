@@ -16,7 +16,9 @@ import {
   computeBestTime,
   findCalmerOption,
   buildPanelSections,
-  computeHeatmapIntensityScale,
+  isCrowdHub,
+  MAX_GLOW_PLACES_PER_CATEGORY,
+  selectHeatmapGlowPlaces,
 } from '../src/utils/timeProfiles.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -374,8 +376,8 @@ test('buildPanelSections handles now/at headings, late-night message, no-popular
     { id: '3', place_name: 'Konark Sun Temple', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 3, timeScore: 72, level: 'Busy' },
     { id: '4', place_name: 'Model Beach', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 1, timeScore: 33, level: 'Calm' },
     { id: '5', place_name: 'Chandrabhaga Beach', chipGroup: 'Sights', isListed: true, isNamed: true, popularity: 1, timeScore: 33, level: 'Calm' },
-    { id: '6', place_name: 'Grand Road', chipGroup: 'Markets', isListed: true, isNamed: true, popularity: 2, timeScore: 55, level: 'Moderate' },
-    { id: '7', place_name: 'Swargadwar Market', chipGroup: 'Markets', isListed: true, isNamed: true, popularity: 2, timeScore: 55, level: 'Moderate' },
+    { id: '6', place_name: 'Grand Road', chipGroup: 'Markets', category: 'market', isListed: true, isNamed: true, popularity: 2, timeScore: 55, level: 'Moderate' },
+    { id: '7', place_name: 'Swargadwar Market', chipGroup: 'Markets', category: 'market', isListed: true, isNamed: true, popularity: 2, timeScore: 55, level: 'Moderate' },
   ];
 
   // No popularity file -> only no_popularity mode
@@ -459,7 +461,7 @@ test('buildPanelSections handles now/at headings, late-night message, no-popular
     'Model Beach',
   ]);
 
-  // Markets at Sat 7 PM -> 2 busiest rows, no calm places -> "Nothing calm at this hour"
+  // Markets at Sat 7 PM -> 2 busiest rows, no calm places -> "Go later" (market drops at 8 PM)
   const markets = buildPanelSections({
     timeScoredHotspots: sample,
     activeChip: 'Markets',
@@ -470,8 +472,27 @@ test('buildPanelSections handles now/at headings, late-night message, no-popular
     currentHour: 23,
   });
   assert.equal(markets.busiestRows.length, 2);
-  assert.equal(markets.calmRows.length, 0);
-  assert.equal(markets.calmEmptyText, 'Nothing calm at this hour');
+  assert.equal(markets.calmHeading, 'Go later');
+  assert.equal(markets.isGoLaterFallback, true);
+  assert.equal(markets.hideCalmSection, false);
+  assert.deepEqual(markets.calmRows.map((r) => r.place_name), [
+    'Grand Road',
+    'Swargadwar Market',
+  ]);
+  assert.ok(markets.calmRows.every((r) => r.nextCalmerTime === 'After 8 PM'));
+
+  // Markets at Sat 9 PM -> no later calmer window left -> hide section completely
+  const marketsLate = buildPanelSections({
+    timeScoredHotspots: sample,
+    activeChip: 'Markets',
+    hasPopularityData: true,
+    selectedDate: '2026-12-19',
+    selectedTime: '21:00',
+    todayStr: '2026-12-13',
+    currentHour: 21,
+  });
+  assert.equal(marketsLate.hideCalmSection, true);
+  assert.equal(marketsLate.calmRows.length, 0);
 
   // Empty group -> empty_group mode
   const empty = buildPanelSections({
@@ -495,11 +516,272 @@ test('prepareDistrictPlaces treats empty popularity array as no popularity data'
   assert.equal(places[0].popularity, null);
 });
 
-test('computeHeatmapIntensityScale clamps max listed timeScore / 85 into [0.1, 1] and defaults to 1', () => {
-  assert.equal(computeHeatmapIntensityScale([]), 1);
-  assert.equal(computeHeatmapIntensityScale([{ isListed: false, timeScore: 10 }]), 1);
-  assert.equal(computeHeatmapIntensityScale([{ isListed: true, timeScore: 85 }]), 1);
-  assert.equal(computeHeatmapIntensityScale([{ isListed: true, timeScore: 100 }]), 1);
-  assert.equal(computeHeatmapIntensityScale([{ isListed: true, timeScore: 7 }]), 0.1);
-  assert.ok(Math.abs(computeHeatmapIntensityScale([{ isListed: true, timeScore: 42.5 }]) - 0.5) < 1e-9);
+test('selectHeatmapGlowPlaces caps at 40, keeps hubs and selected place everywhere', () => {
+  assert.equal(MAX_GLOW_PLACES_PER_CATEGORY, 40);
+  assert.deepEqual(selectHeatmapGlowPlaces([]), []);
+  assert.deepEqual(selectHeatmapGlowPlaces([{ lat: NaN, lng: 77, isListed: true }]), []);
+
+  // 60 listed places + 100 unlisted places -> returns top 40 listed by popularity then score then name
+  const synthetic = [];
+  for (let i = 0; i < 100; i++) {
+    synthetic.push({
+      id: `unlisted-${i}`,
+      place_name: `Unlisted ${i}`,
+      sourceType: 'place_of_worship',
+      lat: 12.9 + i * 0.001,
+      lng: 77.5,
+      isListed: false,
+      isNamed: true,
+      popularity: 1,
+      timeScore: 90,
+    });
+  }
+  for (let i = 0; i < 60; i++) {
+    synthetic.push({
+      id: `listed-${i}`,
+      place_name: `Listed ${String(i).padStart(2, '0')}`,
+      sourceType: 'attraction',
+      lat: 12.9 + i * 0.001,
+      lng: 77.6,
+      isListed: true,
+      isNamed: true,
+      popularity: i < 10 ? 3 : i < 35 ? 2 : 1,
+      timeScore: i < 10 ? 80 : i < 35 ? 50 : 20,
+    });
+  }
+  const glow = selectHeatmapGlowPlaces(synthetic);
+  assert.equal(glow.length, 40);
+  assert.equal(glow.every((p) => p.isListed), true);
+  assert.equal(glow.filter((p) => p.popularity === 3).length, 10);
+  assert.equal(glow.filter((p) => p.popularity === 2).length, 25);
+  assert.equal(glow.filter((p) => p.popularity === 1).length, 5);
+  // Original array is untouched
+  assert.equal(synthetic.length, 160);
+
+  // Selected place outside top 40 is always added to glow set
+  const withSelected = selectHeatmapGlowPlaces(synthetic, 40, { selectedId: 'unlisted-99' });
+  assert.equal(withSelected.length, 41);
+  assert.ok(withSelected.some((p) => p.id === 'unlisted-99'));
+
+  // Crowd hubs (isHub or highway) are always included
+  assert.equal(isCrowdHub({ sourceType: 'highway', isListed: false }), true);
+  assert.equal(isCrowdHub({ isHub: true, isListed: false }), true);
+  assert.equal(isCrowdHub({ isListed: true, popularity: 3 }), true);
+  assert.equal(isCrowdHub({ isListed: false, popularity: 1, sourceType: 'place_of_worship' }), false);
+
+  const hubExtra = [
+    ...synthetic,
+    {
+      id: 'hub-hw',
+      place_name: 'NH Hub',
+      sourceType: 'highway',
+      lat: 12.99,
+      lng: 77.7,
+      isListed: false,
+      isNamed: true,
+      popularity: 1,
+      timeScore: 10,
+    },
+  ];
+  const withHub = selectHeatmapGlowPlaces(hubExtra, 40);
+  assert.equal(withHub.length, 40);
+  assert.ok(withHub.some((p) => p.id === 'hub-hw'));
+
+  // No popularity data (no listed places) -> still caps at 40, preferring named over unnamed
+  const noPopSpots = [];
+  for (let i = 0; i < 30; i++) {
+    noPopSpots.push({
+      id: `unnamed-${i}`,
+      place_name: `Unnamed ${i}`,
+      sourceType: 'place_of_worship',
+      lat: 12.9 + i * 0.001,
+      lng: 77.5,
+      isListed: false,
+      isNamed: false,
+      popularity: null,
+      timeScore: 50,
+    });
+  }
+  for (let i = 0; i < 25; i++) {
+    noPopSpots.push({
+      id: `named-${i}`,
+      place_name: `Named ${i}`,
+      sourceType: 'place_of_worship',
+      lat: 12.9 + i * 0.001,
+      lng: 77.6,
+      isListed: false,
+      isNamed: true,
+      popularity: null,
+      timeScore: 30,
+    });
+  }
+  const noPopGlow = selectHeatmapGlowPlaces(noPopSpots);
+  assert.equal(noPopGlow.length, 40);
+  assert.equal(noPopGlow.filter((p) => p.isNamed).length, 25);
+  assert.equal(noPopGlow.filter((p) => !p.isNamed).length, 15);
+
+  // Real Bengaluru Urban Sights (>400): 40 glows including all 15 listed; all 1,515 stay in data
+  const buPlaces = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'karnataka', 'bengaluru-urban-places.json'), 'utf8')
+  );
+  const buPop = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'karnataka', 'bengaluru-urban.json'), 'utf8')
+  );
+  const buPrep = prepareDistrictPlaces(buPlaces, buPop);
+  const buSights = buPrep.places.filter((p) => p.chipGroup === 'Sights');
+  assert.equal(buSights.length, 1515);
+  const buGlow = selectHeatmapGlowPlaces(buSights);
+  assert.equal(buGlow.length, 40);
+  assert.equal(buGlow.filter((p) => p.isListed).length, 15);
+
+  // Real Mumbai Suburban Sights: 40 glows including all 17 listed
+  const msPlaces = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'maharashtra', 'mumbai-suburban-places.json'), 'utf8')
+  );
+  const msPop = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'maharashtra', 'mumbai-suburban.json'), 'utf8')
+  );
+  const msPrep = prepareDistrictPlaces(msPlaces, msPop);
+  const msSights = msPrep.places.filter((p) => p.chipGroup === 'Sights');
+  const msGlow = selectHeatmapGlowPlaces(msSights);
+  assert.equal(msGlow.length, 40);
+  assert.equal(msGlow.filter((p) => p.isListed).length, 17);
+
+  // Real Khordha, Cuttack, Puri keep all listed crowd hubs in the glow set
+  for (const [slug, chip, expectedListed] of [
+    ['khordha', 'Sights', 15],
+    ['khordha', 'Markets', 6],
+    ['khordha', 'Travel', 21],
+    ['cuttack', 'Sights', 14],
+    ['cuttack', 'Markets', 5],
+    ['cuttack', 'Travel', 16],
+    ['puri', 'Sights', 9],
+    ['puri', 'Markets', 2],
+    ['puri', 'Travel', 2],
+  ]) {
+    const places = JSON.parse(
+      fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'odisha', `${slug}-places.json`), 'utf8')
+    );
+    const pop = JSON.parse(
+      fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'odisha', `${slug}.json`), 'utf8')
+    );
+    const prep = prepareDistrictPlaces(places, pop);
+    const chipSpots = prep.places.filter((p) => p.chipGroup === chip);
+    const chipGlow = selectHeatmapGlowPlaces(chipSpots);
+    const listedInChip = chipSpots.filter((p) => p.isListed);
+    assert.equal(listedInChip.length, expectedListed, `${slug} ${chip} listed count`);
+    assert.ok(chipGlow.length <= MAX_GLOW_PLACES_PER_CATEGORY);
+    const glowIds = new Set(chipGlow.map((p) => p.id));
+    assert.ok(
+      listedInChip.every((p) => glowIds.has(p.id)),
+      `${slug} ${chip} keeps all listed hubs in glow set`
+    );
+  }
+});
+
+test('buildPanelSections keeps Calm now when calm exists, replaces with Go later when none calm, and hides if no later window', () => {
+  const buPlaces = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'karnataka', 'bengaluru-urban-places.json'), 'utf8')
+  );
+  const buPop = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'karnataka', 'bengaluru-urban.json'), 'utf8')
+  );
+  const buPrep = prepareDistrictPlaces(buPlaces, buPop);
+
+  // Normal weekday: Wed 23 Dec 2026, 4 PM -> genuinely Calm sights exist
+  const weekdayDay = scoreHotspots({
+    hotspots: buPrep.places,
+    holidays: [],
+    liveAlerts: null,
+    selectedDate: '2026-12-23',
+    districtName: 'Bengaluru Urban',
+    todayStr: '2026-12-25',
+  }).scoredHotspots;
+  const weekdayTime = applyTimeProfile(weekdayDay, '16:00');
+  const weekdayPanel = buildPanelSections({
+    timeScoredHotspots: weekdayTime,
+    activeChip: 'Sights',
+    hasPopularityData: true,
+    selectedDate: '2026-12-23',
+    selectedTime: '16:00',
+    todayStr: '2026-12-25',
+    currentHour: 16,
+  });
+  assert.equal(weekdayPanel.calmHeading, 'Calm at 4 PM');
+  assert.equal(weekdayPanel.isGoLaterFallback, false);
+  assert.equal(weekdayPanel.hideCalmSection, false);
+  assert.equal(weekdayPanel.calmRows.length, 2);
+  assert.ok(weekdayPanel.calmRows.every((r) => r.level === 'Calm' && r.timeScore < 35));
+
+  // Weekend Fri 25 Dec 2026, 4 PM -> 0 truly calm -> "Go later" with up to 3 well-known places + next calmer time
+  const friDay = scoreHotspots({
+    hotspots: buPrep.places,
+    holidays: [],
+    liveAlerts: null,
+    selectedDate: '2026-12-25',
+    districtName: 'Bengaluru Urban',
+    todayStr: '2026-12-25',
+  }).scoredHotspots;
+  const friTime = applyTimeProfile(friDay, '16:00');
+  const friPanel = buildPanelSections({
+    timeScoredHotspots: friTime,
+    activeChip: 'Sights',
+    hasPopularityData: true,
+    selectedDate: '2026-12-25',
+    selectedTime: '16:00',
+    todayStr: '2026-12-25',
+    currentHour: 16,
+  });
+  assert.equal(friPanel.calmHeading, 'Go later');
+  assert.equal(friPanel.isGoLaterFallback, true);
+  assert.equal(friPanel.hideCalmSection, false);
+  assert.equal(friPanel.calmRows.length, 3);
+  assert.ok(friPanel.calmRows.every((r) => r.popularity === 3));
+  assert.ok(friPanel.calmRows.every((r) => r.nextCalmerTime === 'After 8 PM'));
+
+  // Weekend Markets at 9 PM (all Moderate/Busy, no later calmer window before 10 PM) -> hide section
+  const friMarkets9pmTime = applyTimeProfile(friDay, '21:00');
+  const friMarkets9pmPanel = buildPanelSections({
+    timeScoredHotspots: friMarkets9pmTime,
+    activeChip: 'Markets',
+    hasPopularityData: true,
+    selectedDate: '2026-12-25',
+    selectedTime: '21:00',
+    todayStr: '2026-12-25',
+    currentHour: 21,
+  });
+  assert.equal(friMarkets9pmPanel.hideCalmSection, true);
+  assert.equal(friMarkets9pmPanel.calmRows.length, 0);
+
+  // Real Puri on Fri 25 Dec 4 PM still has true Calm places (scores unchanged)
+  const puriPlaces = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'odisha', 'puri-places.json'), 'utf8')
+  );
+  const puriPop = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'odisha', 'puri.json'), 'utf8')
+  );
+  const puriPrep = prepareDistrictPlaces(puriPlaces, puriPop);
+  const puriDay = scoreHotspots({
+    hotspots: puriPrep.places,
+    holidays: [],
+    liveAlerts: null,
+    selectedDate: '2026-12-25',
+    districtName: 'Puri',
+    todayStr: '2026-12-25',
+  }).scoredHotspots;
+  const puriTime = applyTimeProfile(puriDay, '16:00');
+  const puriPanel = buildPanelSections({
+    timeScoredHotspots: puriTime,
+    activeChip: 'Sights',
+    hasPopularityData: true,
+    selectedDate: '2026-12-25',
+    selectedTime: '16:00',
+    todayStr: '2026-12-25',
+    currentHour: 16,
+  });
+  assert.equal(puriPanel.calmHeading, 'Calm now');
+  assert.equal(puriPanel.isGoLaterFallback, false);
+  assert.equal(puriPanel.hideCalmSection, false);
+  assert.ok(puriPanel.calmRows.length > 0);
+  assert.ok(puriPanel.calmRows.every((r) => r.level === 'Calm'));
 });

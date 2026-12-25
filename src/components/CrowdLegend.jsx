@@ -65,34 +65,22 @@ export default function CrowdLegend() {
           aria-label="Crowd level legend"
           data-surface=""
           className={s.containerClass}
-          style={s.containerStyle}
+          style={{ ...s.containerStyle, gap: '0.5rem' }}
         >
-          <span className="inline-flex items-center gap-[0.375rem]">
-            <span
-              aria-hidden="true"
-              style={{
-                width: '10px',
-                height: '10px',
-                borderRadius: '5px',
-                backgroundColor: '#86EFAC',
-                flexShrink: 0,
-              }}
-            />
-            <span>Calm</span>
-          </span>
-          <span className="inline-flex items-center gap-[0.375rem]">
-            <span>Busy</span>
-            <span
-              aria-hidden="true"
-              style={{
-                width: '10px',
-                height: '10px',
-                borderRadius: '5px',
-                backgroundColor: '#E879F9',
-                flexShrink: 0,
-              }}
-            />
-          </span>
+          <span>Calm</span>
+          <span
+            aria-hidden="true"
+            style={{
+              display: 'inline-block',
+              width: '3.75rem',
+              height: '0.5rem',
+              borderRadius: '0.25rem',
+              background:
+                'linear-gradient(90deg, #5EDDA8 0%, #EAB93A 50%, #FF6B86 100%)',
+              flexShrink: 0,
+            }}
+          />
+          <span>Busy</span>
         </div>
       )}
 
