@@ -130,6 +130,8 @@ export default function App() {
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
   const [dataIndex, setDataIndex] = useState(null);
+  const loadTokenRef = useRef(0);
+  const holidayYearTokenRef = useRef(0);
 
   useEffect(() => {
     let active = true;
@@ -197,12 +199,15 @@ export default function App() {
   }, [activeHotspot, timeScoredHotspots]);
 
   const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate) => {
+    const loadToken = ++loadTokenRef.current;
+    holidayYearTokenRef.current += 1;
     const targetYear = Number((targetDate || todayStr).slice(0, 4)) || new Date().getFullYear();
 
     const stateSlug = slugifySegment(resolvedDistrict.state_name);
     const districtSlug = slugifySegment(resolvedDistrict.district_name);
     const locKey = getStateDistrictKey(resolvedDistrict.state_name, resolvedDistrict.district_name);
     const dataIndex = await getDataIndex();
+    if (loadTokenRef.current !== loadToken) return;
     const indexEntry = dataIndex && locKey ? dataIndex.districts?.[locKey] ?? null : null;
     const shouldFetchBoundary = Boolean(stateSlug && districtSlug) && (!dataIndex || indexEntry?.hasBoundary);
     const outlineFile = shouldFetchBoundary
@@ -210,12 +215,16 @@ export default function App() {
           `${import.meta.env.BASE_URL || '/'}data/boundaries/${stateSlug}/${districtSlug}.json`
         )
       : null;
+    if (loadTokenRef.current !== loadToken) return;
     setDistrict(outlineFile?.[0] ? { ...resolvedDistrict, boundary_geojson: outlineFile[0] } : resolvedDistrict);
     setQuery(
       resolvedDistrict.state_name
         ? `${resolvedDistrict.district_name}, ${resolvedDistrict.state_name}`
         : resolvedDistrict.district_name
     );
+    // Clear previous district alerts/holidays so stale data never bleeds across districts.
+    setHolidays([]);
+    setLiveAlerts(null);
     setActiveHotspot(null);
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
@@ -224,10 +233,35 @@ export default function App() {
     setFlyToTarget(null);
     setViewMode('district');
 
-    const [spots, stateHolidays, alerts, staticData] = await Promise.all([
+    // Hydrate optional Edge Functions independently so slow or failing functions never block the map.
+    Promise.resolve()
+      .then(() => getStateHolidays(resolvedDistrict.state_name, targetYear))
+      .then((stateHolidays) => {
+        if (loadTokenRef.current === loadToken) {
+          setHolidays(Array.isArray(stateHolidays) ? stateHolidays : []);
+        }
+      })
+      .catch(() => {
+        if (loadTokenRef.current === loadToken) {
+          setHolidays([]);
+        }
+      });
+
+    Promise.resolve()
+      .then(() => getLiveAlerts(resolvedDistrict))
+      .then((alerts) => {
+        if (loadTokenRef.current === loadToken) {
+          setLiveAlerts(alerts || null);
+        }
+      })
+      .catch(() => {
+        if (loadTokenRef.current === loadToken) {
+          setLiveAlerts(null);
+        }
+      });
+
+    const [spotsResult, staticResult] = await Promise.allSettled([
       getDistrictHotspots(resolvedDistrict),
-      getStateHolidays(resolvedDistrict.state_name, targetYear),
-      getLiveAlerts(resolvedDistrict),
       loadDistrictStaticData(
         resolvedDistrict.state_name,
         resolvedDistrict.district_name,
@@ -235,9 +269,16 @@ export default function App() {
       ),
     ]);
 
-    setRawHotspots(spots);
-    setHolidays(stateHolidays);
-    setLiveAlerts(alerts);
+    if (loadTokenRef.current !== loadToken) return;
+    setRawHotspots(
+      spotsResult.status === 'fulfilled' && Array.isArray(spotsResult.value)
+        ? spotsResult.value
+        : []
+    );
+    const staticData =
+      staticResult.status === 'fulfilled' && staticResult.value
+        ? staticResult.value
+        : { richPlaces: null, popularityEntries: null };
     setRichPlaces(staticData.richPlaces);
     setPopularityEntries(staticData.popularityEntries);
   }, [todayStr]);
@@ -307,8 +348,24 @@ export default function App() {
       setSelectedDate(nextDate);
 
       if (district && nextYear !== prevYear) {
-        const yearHolidays = await getStateHolidays(district.state_name, Number(nextYear));
-        setHolidays(yearHolidays);
+        const expectedLoadToken = loadTokenRef.current;
+        const yearToken = ++holidayYearTokenRef.current;
+        try {
+          const yearHolidays = await getStateHolidays(district.state_name, Number(nextYear));
+          if (
+            loadTokenRef.current === expectedLoadToken &&
+            holidayYearTokenRef.current === yearToken
+          ) {
+            setHolidays(Array.isArray(yearHolidays) ? yearHolidays : []);
+          }
+        } catch {
+          if (
+            loadTokenRef.current === expectedLoadToken &&
+            holidayYearTokenRef.current === yearToken
+          ) {
+            setHolidays([]);
+          }
+        }
       }
     }
     if (nextTime) {
@@ -317,12 +374,16 @@ export default function App() {
   };
 
   const handleResetToLanding = () => {
+    loadTokenRef.current += 1;
+    holidayYearTokenRef.current += 1;
     setViewMode('landing');
     setIsLoading(false);
     setDistrict(null);
     setRawHotspots([]);
     setRichPlaces(null);
     setPopularityEntries(null);
+    setHolidays([]);
+    setLiveAlerts(null);
     setActiveChip(ALL_FILTER);
     setFlyToTarget(null);
     setActiveHotspot(null);

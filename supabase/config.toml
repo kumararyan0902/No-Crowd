@@ -1,2 +1,5 @@
 [functions.live-alerts]
 verify_jwt = false
+
+[functions.holidays]
+verify_jwt = false

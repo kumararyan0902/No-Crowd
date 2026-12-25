@@ -1,71 +1,32 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.120.0';
-import { corsHeaders } from 'npm:@supabase/supabase-js@2.120.0/cors';
+import {
+  buildCorsHeaders,
+  isValidPublishableApiKey,
+  jsonResponse,
+  parseAllowedOrigins,
+  parseIntEnv,
+  parseKeyDict,
+  readJsonObject,
+} from '../_shared/guard.ts';
+import {
+  clearCooldown,
+  computeCooldownMs,
+  consumeDailyQuota,
+  getCooldownState,
+  setCooldown,
+  SEVERE_NEWSDATA_COOLDOWN_MS,
+  TRANSIENT_NEWSDATA_COOLDOWN_MS,
+  type QuotaAdminLike,
+} from '../_shared/quota.ts';
 
-const THREE_HOURS_MS = 3 * 60 * 60 * 1000;
-const NEWSDATA_RETRY_MS = 15 * 60 * 1000;
+const DEFAULT_TTL_HOURS = 3;
+const DEFAULT_NEWSDATA_DAILY_LIMIT = 150;
 const UPSTREAM_TIMEOUT_MS = 4000;
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const EXPOSE_HEADERS = ['X-Cache', 'X-News-Fallback'] as const;
 
-const RESPONSE_HEADERS: Record<string, string> = {
-  ...corsHeaders,
-  'Content-Type': 'application/json',
-  'Access-Control-Expose-Headers': 'X-Cache, X-News-Fallback',
-};
-
-function jsonResponse(
-  body: unknown,
-  status = 200,
-  extraHeaders: Record<string, string> = {}
-): Response {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: {
-      ...RESPONSE_HEADERS,
-      ...extraHeaders,
-    },
-  });
-}
-
-function parseKeyDict(raw: string | undefined): Record<string, string> {
-  if (!raw) return {};
-  try {
-    const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
-    return parsed as Record<string, string>;
-  } catch {
-    return {};
-  }
-}
-
-function timingSafeEqual(a: string, b: string): boolean {
-  const enc = new TextEncoder();
-  const aBytes = enc.encode(a);
-  const bBytes = enc.encode(b);
-  const maxLen = Math.max(aBytes.length, bBytes.length);
-  let diff = aBytes.length ^ bBytes.length;
-  for (let i = 0; i < maxLen; i++) {
-    diff |= (aBytes[i] ?? 0) ^ (bBytes[i] ?? 0);
-  }
-  return diff === 0;
-}
-
-function isValidPublishableApiKey(req: Request, publishableKeys: Record<string, string>): boolean {
-  const validValues = Object.values(publishableKeys).filter(
-    (v): v is string => typeof v === 'string' && v.trim().length > 0
-  );
-  const provided = req.headers.get('apikey')?.trim() || '';
-  if (!provided || validValues.length === 0) return false;
-
-  let matched = false;
-  for (const candidate of validValues) {
-    if (timingSafeEqual(provided, candidate.trim())) {
-      matched = true;
-    }
-  }
-  return matched;
-}
-
-// Intentionally matches src/services/liveAlertsService.js verbatim (WMO 80..81 shadowing fix is a separate commit).
+// Intentionally matches src/services/liveAlertsService.js on main verbatim
+// (WMO 80..81 shadowing fix is deferred to a separate commit).
 function classifyWeather(weatherCode: unknown, precipSum: unknown) {
   const code = Number(weatherCode ?? 0);
   const rain = Number(precipSum ?? 0);
@@ -146,38 +107,77 @@ interface NewsHeadline {
 interface NewsResult {
   ok: boolean;
   headlines: NewsHeadline[];
+  status: number | null;
+  retryAfter: string | null;
+  skipped: boolean;
 }
 
-async function fetchLocalNews(districtName: unknown): Promise<NewsResult> {
+async function fetchLocalNews(
+  admin: QuotaAdminLike,
+  districtId: string,
+  districtName: unknown,
+  dailyLimit: number
+): Promise<NewsResult> {
   const apiKey = Deno.env.get('NEWSDATA_API_KEY')?.trim() || '';
   const name = typeof districtName === 'string' ? districtName.trim() : '';
 
   if (!apiKey) {
     console.warn('live-alerts: NEWSDATA_API_KEY is not configured');
-    return { ok: false, headlines: [] };
+    return { ok: false, headlines: [], status: null, retryAfter: null, skipped: true };
   }
   if (!name) {
-    return { ok: false, headlines: [] };
+    return { ok: false, headlines: [], status: null, retryAfter: null, skipped: true };
+  }
+
+  const cooldownKey = `newsdata:${districtId}`;
+  const cooldown = await getCooldownState(admin, cooldownKey);
+  if (cooldown.active) {
+    return { ok: false, headlines: [], status: null, retryAfter: cooldown.retryAfter, skipped: true };
+  }
+
+  const allowed = await consumeDailyQuota(admin, 'newsdata', dailyLimit, 1);
+  if (!allowed) {
+    console.warn('live-alerts: NewsData daily cap reached or unavailable');
+    return { ok: false, headlines: [], status: null, retryAfter: null, skipped: true };
   }
 
   try {
     const query = `"${name}" (traffic OR festival OR roadblock OR protest)`;
-    const url = `https://newsdata.io/api/1/news?apikey=${encodeURIComponent(
-      apiKey
-    )}&q=${encodeURIComponent(query)}&country=in`;
+    // Keep the API key in the X-ACCESS-KEY header instead of the URL query string.
+    const url = `https://newsdata.io/api/1/news?q=${encodeURIComponent(query)}&country=in`;
 
-    const res = await fetch(url, { signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS) });
+    const res = await fetch(url, {
+      headers: { 'X-ACCESS-KEY': apiKey },
+      signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
+    });
+
     if (!res.ok) {
+      const retryAfter = res.headers.get('retry-after');
+      const durationMs = computeCooldownMs(
+        res.status,
+        retryAfter,
+        TRANSIENT_NEWSDATA_COOLDOWN_MS,
+        SEVERE_NEWSDATA_COOLDOWN_MS
+      );
+      await setCooldown(admin, cooldownKey, durationMs, res.status, 'newsdata_error');
       console.warn(`live-alerts: NewsData returned ${res.status}`);
-      return { ok: false, headlines: [] };
+      return { ok: false, headlines: [], status: res.status, retryAfter, skipped: false };
     }
+
     const data = await res.json();
-
     if (data?.status === 'error' || !Array.isArray(data?.results)) {
+      await setCooldown(
+        admin,
+        cooldownKey,
+        TRANSIENT_NEWSDATA_COOLDOWN_MS,
+        res.status,
+        'newsdata_bad_payload'
+      );
       console.warn('live-alerts: NewsData returned unexpected payload');
-      return { ok: false, headlines: [] };
+      return { ok: false, headlines: [], status: res.status, retryAfter: null, skipped: false };
     }
 
+    await clearCooldown(admin, cooldownKey);
     const headlines = data.results.slice(0, 5).map((item: Record<string, unknown>) => ({
       title: typeof item?.title === 'string' ? item.title : '',
       link: typeof item?.link === 'string' ? item.link : '',
@@ -185,22 +185,36 @@ async function fetchLocalNews(districtName: unknown): Promise<NewsResult> {
       pubDate: typeof item?.pubDate === 'string' ? item.pubDate : '',
     }));
 
-    return { ok: true, headlines };
+    return { ok: true, headlines, status: res.status, retryAfter: null, skipped: false };
   } catch (err) {
-    // Log only error name so a fetch error message can never expose the request URL/apikey.
+    await setCooldown(
+      admin,
+      cooldownKey,
+      TRANSIENT_NEWSDATA_COOLDOWN_MS,
+      null,
+      'newsdata_fetch_error'
+    );
+    // Log only error name so a fetch error can never expose request URLs or headers.
     console.warn('live-alerts: NewsData fallback:', err instanceof Error ? err.name : 'unknown');
-    return { ok: false, headlines: [] };
+    return { ok: false, headlines: [], status: null, retryAfter: null, skipped: false };
   }
 }
 
 Deno.serve(async (req: Request): Promise<Response> => {
+  const allowedOrigins = parseAllowedOrigins(Deno.env.get('ALLOWED_ORIGINS'));
+  const corsHeaders = buildCorsHeaders(req, allowedOrigins, EXPOSE_HEADERS);
+
+  if (allowedOrigins.size === 0) {
+    console.warn('live-alerts: ALLOWED_ORIGINS is not configured');
+  }
+
   // Handle CORS preflight first (browsers omit apikey and body on OPTIONS).
   if (req.method === 'OPTIONS') {
     return new Response('ok', { status: 200, headers: corsHeaders });
   }
 
   if (req.method !== 'POST') {
-    return jsonResponse({ error: 'Method not allowed' }, 405);
+    return jsonResponse({ error: 'Method not allowed' }, 405, corsHeaders);
   }
 
   const supabaseUrl = Deno.env.get('SUPABASE_URL')?.trim() || '';
@@ -210,33 +224,37 @@ Deno.serve(async (req: Request): Promise<Response> => {
 
   if (!supabaseUrl || !secretKey || Object.keys(publishableKeys).length === 0) {
     console.error('live-alerts: missing server Supabase credentials');
-    return jsonResponse({ error: 'Server configuration error' }, 500);
+    return jsonResponse({ error: 'Server configuration error' }, 500, corsHeaders);
   }
 
   if (!isValidPublishableApiKey(req, publishableKeys)) {
-    return jsonResponse({ error: 'Unauthorized' }, 401);
+    return jsonResponse({ error: 'Unauthorized' }, 401, corsHeaders);
   }
 
-  let rawBody: unknown;
-  try {
-    rawBody = await req.json();
-  } catch {
-    return jsonResponse({ error: 'Invalid JSON body' }, 400);
+  const bodyResult = await readJsonObject(req, ['district_id']);
+  if (!bodyResult.ok) {
+    return jsonResponse({ error: bodyResult.error }, bodyResult.status, corsHeaders);
   }
 
-  if (!rawBody || typeof rawBody !== 'object' || Array.isArray(rawBody)) {
-    return jsonResponse({ error: 'Invalid request body' }, 400);
-  }
-
-  const rawDistrictId = (rawBody as Record<string, unknown>).district_id;
+  const rawDistrictId = bodyResult.data.district_id;
   const districtId = typeof rawDistrictId === 'string' ? rawDistrictId.trim() : '';
   if (!UUID_REGEX.test(districtId)) {
-    return jsonResponse({ error: 'Invalid district_id' }, 400);
+    return jsonResponse({ error: 'Invalid district_id' }, 400, corsHeaders);
   }
+
+  const ttlHours = parseIntEnv(Deno.env.get('LIVE_ALERTS_TTL_HOURS'), DEFAULT_TTL_HOURS, 1, 72);
+  const ttlMs = ttlHours * 60 * 60 * 1000;
+  const dailyLimit = parseIntEnv(
+    Deno.env.get('NEWSDATA_DAILY_LIMIT'),
+    DEFAULT_NEWSDATA_DAILY_LIMIT,
+    0,
+    10000
+  );
 
   const admin = createClient(supabaseUrl, secretKey, {
     auth: { persistSession: false, autoRefreshToken: false },
   });
+  const quotaAdmin = admin as unknown as QuotaAdminLike;
 
   const { data: district, error: districtErr } = await admin
     .from('districts')
@@ -246,15 +264,13 @@ Deno.serve(async (req: Request): Promise<Response> => {
 
   if (districtErr) {
     console.error('live-alerts: district lookup failed:', districtErr.code || 'unknown');
-    return jsonResponse({ error: 'Failed to verify district' }, 500);
+    return jsonResponse({ error: 'Failed to verify district' }, 500, corsHeaders);
   }
   if (!district) {
-    return jsonResponse({ error: 'District not found' }, 404);
+    return jsonResponse({ error: 'District not found' }, 404, corsHeaders);
   }
 
-  const nowMs = Date.now();
-  const cutoffIso = new Date(nowMs - THREE_HOURS_MS).toISOString();
-
+  const cutoffIso = new Date(Date.now() - ttlMs).toISOString();
   const { data: freshRow, error: cacheErr } = await admin
     .from('live_alerts')
     .select('*')
@@ -265,7 +281,7 @@ Deno.serve(async (req: Request): Promise<Response> => {
     .maybeSingle();
 
   if (!cacheErr && freshRow) {
-    return jsonResponse(freshRow, 200, { 'X-Cache': 'HIT' });
+    return jsonResponse(freshRow, 200, corsHeaders, { 'X-Cache': 'HIT' });
   }
   if (cacheErr) {
     console.warn('live-alerts: cache lookup warning:', cacheErr.code || 'unknown');
@@ -273,7 +289,7 @@ Deno.serve(async (req: Request): Promise<Response> => {
 
   const [weatherResult, newsResult, existingRes] = await Promise.all([
     fetchOpenMeteo(district.center_lat, district.center_lng),
-    fetchLocalNews(district.district_name),
+    fetchLocalNews(quotaAdmin, district.id, district.district_name, dailyLimit),
     admin
       .from('live_alerts')
       .select('weather_severity, weather_summary, news_headlines')
@@ -305,14 +321,12 @@ Deno.serve(async (req: Request): Promise<Response> => {
 
   const newsFailed = !newsResult.ok;
   const newsHeadlines = newsFailed ? oldHeadlines : newsResult.headlines;
-  // Backdate fetched_at on NewsData failure so existing 3h TTL check retries after 15 minutes.
-  const fetchedAtIso = newsFailed
-    ? new Date(Date.now() - THREE_HOURS_MS + NEWSDATA_RETRY_MS).toISOString()
-    : new Date(Date.now()).toISOString();
 
+  // Store now() cleanly (no 15-min backdating loop): api_cooldowns controls failure backoff
+  // even across TTL boundaries while protecting the 150/day NewsData free-tier cap.
   const record = {
     district_id: district.id,
-    fetched_at: fetchedAtIso,
+    fetched_at: new Date(Date.now()).toISOString(),
     weather_severity: weather.severity,
     weather_summary: weather.summary,
     news_headlines: newsHeadlines,
@@ -325,13 +339,15 @@ Deno.serve(async (req: Request): Promise<Response> => {
     .single();
 
   if (upsertErr) {
-    console.error('live-alerts: upsert failed:', upsertErr.code || 'unknown');
+    console.error('live-alerts: upsert failed (cache will miss):', upsertErr.code || 'unknown');
   }
 
-  const extraHeaders: Record<string, string> = { 'X-Cache': 'MISS' };
+  const extraHeaders: Record<string, string> = {
+    'X-Cache': newsResult.skipped ? 'COOLDOWN' : 'MISS',
+  };
   if (newsFailed) {
     extraHeaders['X-News-Fallback'] = '1';
   }
 
-  return jsonResponse(savedRow || record, 200, extraHeaders);
+  return jsonResponse(savedRow || record, 200, corsHeaders, extraHeaders);
 });
