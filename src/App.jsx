@@ -252,12 +252,6 @@ export default function App() {
     }
   };
 
-  const handleQuickSelect = (cityName) => {
-    if (isLoading) return;
-    setQuery(cityName);
-    handleSubmitSearch(cityName);
-  };
-
   const handleDetectGps = () => {
     if (!navigator.geolocation) {
       setErrorMessage('Geolocation is not supported by your browser.');
@@ -512,7 +506,6 @@ export default function App() {
         query={query}
         onQueryChange={setQuery}
         onSubmitSearch={handleSubmitSearch}
-        onQuickSelect={handleQuickSelect}
         onDetectGps={handleDetectGps}
         selectedDate={selectedDate}
         selectedTime={selectedTime}

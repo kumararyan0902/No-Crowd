@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
   LocateFixed,
   CornerDownLeft,
@@ -15,8 +15,6 @@ import {
 } from '../utils/dateTimeHelpers';
 import { ALL_FILTER, FILTER_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
-
-const POPULAR_DISTRICTS = ['Puri', 'Cuttack', 'Khordha', 'Ganjam'];
 
 function prefersReducedMotion() {
   return (
@@ -70,9 +68,6 @@ const STYLES = {
       'flex-1 min-w-0 bg-transparent border-none outline-none text-[0.84375rem] font-normal text-[var(--min-text)] placeholder:text-[var(--min-text-3)] pr-2',
     homeEnterClass:
       'min-home-enter h-[2.375rem] px-[0.875rem] rounded-[1.1875rem] flex items-center gap-[0.3125rem] text-[0.78125rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
-    homeChipsRowClass: 'mt-[1.125rem] flex items-center justify-center gap-[0.5rem] flex-wrap',
-    homeChipClass:
-      'min-home-chip inline-flex items-center justify-center cursor-pointer disabled:opacity-60',
     homeErrorClass:
       'mt-4 text-[0.78125rem] text-red-400 bg-[var(--min-surface)] border border-[var(--min-border)] px-[0.875rem] py-[0.375rem] rounded-[1rem]',
     mobileBarStyle: {
@@ -253,9 +248,6 @@ const STYLES = {
     homeInputClass: 'nc-box nc-home-input',
     homeEnterClass:
       'nc-font-button nc-press nc-home-enter flex items-center justify-center gap-[0.3125rem] leading-none cursor-pointer disabled:opacity-60',
-    homeChipsRowClass: 'mt-[1.75rem] flex items-center justify-center gap-[0.75rem] flex-wrap',
-    homeChipClass:
-      'nc-popular-chip inline-flex items-center justify-center cursor-pointer disabled:opacity-60',
     homeErrorClass: 'mt-4',
     mobileBarStyle: {
       position: 'relative',
@@ -381,7 +373,6 @@ export default function CommandPill({
   query,
   onQueryChange,
   onSubmitSearch,
-  onQuickSelect,
   onDetectGps,
   selectedDate,
   selectedTime,
@@ -603,22 +594,6 @@ export default function CommandPill({
             </button>
           </form>
 
-          <div className={s.homeChipsRowClass}>
-            {POPULAR_DISTRICTS.map((city) => (
-              <button
-                key={city}
-                type="button"
-                data-surface=""
-                style={{ '--i': 1 }}
-                disabled={isLoading}
-                onClick={() => onQuickSelect(city)}
-                className={s.homeChipClass}
-              >
-                {city}
-              </button>
-            ))}
-          </div>
-
           <ErrorBanner message={errorMessage} className={s.homeErrorClass} />
         </div>
       </div>
@@ -670,31 +645,6 @@ export default function CommandPill({
               <span>Enter</span>
             </button>
           </form>
-
-          <div className={s.homeChipsRowClass}>
-            {POPULAR_DISTRICTS.map((city, idx) => (
-              <Fragment key={city}>
-                {idx > 0 && (
-                  <span
-                    aria-hidden="true"
-                    className="text-[0.625rem] text-[#3A3D45] select-none"
-                  >
-                    •
-                  </span>
-                )}
-                <button
-                  type="button"
-                  data-surface=""
-                  style={{ '--i': 1 }}
-                  disabled={isLoading}
-                  onClick={() => onQuickSelect(city)}
-                  className={s.homeChipClass}
-                >
-                  {city}
-                </button>
-              </Fragment>
-            ))}
-          </div>
 
           {errorMessage && <p className={s.homeErrorClass}>{errorMessage}</p>}
         </div>
