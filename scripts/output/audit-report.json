@@ -1,0 +1,1042 @@
+{
+  "generated_at": "2026-12-25T09:07:54.585446+00:00",
+  "meta": {
+    "pbf_path": "D:\\Projects\\osm-data\\india-latest.osm.pbf",
+    "pbf_size": 1725961393,
+    "pbf_mtime": 1798188727.9303503,
+    "extracted_at": "2026-12-25T09:00:02.310730+00:00",
+    "scan_seconds": 129.07,
+    "assign_and_export_seconds": 12.8,
+    "total_seconds": 141.88,
+    "memory": {
+      "current_ws_mib": 4722.6,
+      "peak_ws_mib": 6396.3,
+      "peak_commit_mib": 8455.5
+    },
+    "state_count": 36,
+    "district_count": 784,
+    "poi_count_total": 83605,
+    "poi_count_assigned": 82980,
+    "boundaries_exported": 754,
+    "boundaries_preserved": 30
+  },
+  "status_counts": {
+    "done": 5,
+    "pending": 749,
+    "preserved": 30
+  },
+  "state_summary": [
+    {
+      "name": "Andaman and Nicobar Islands",
+      "state_slug": "andaman-and-nicobar-islands",
+      "iso": "IN-AN",
+      "wikidata": "Q40888",
+      "admin5_count": 3,
+      "polygon_ok": true
+    },
+    {
+      "name": "Andhra Pradesh",
+      "state_slug": "andhra-pradesh",
+      "iso": "IN-AP",
+      "wikidata": "Q1159",
+      "admin5_count": 28,
+      "polygon_ok": true
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "state_slug": "arunachal-pradesh",
+      "iso": "IN-AR",
+      "wikidata": "Q1162",
+      "admin5_count": 21,
+      "polygon_ok": false
+    },
+    {
+      "name": "Assam",
+      "state_slug": "assam",
+      "iso": "IN-AS",
+      "wikidata": "Q1164",
+      "admin5_count": 35,
+      "polygon_ok": true
+    },
+    {
+      "name": "Bihar",
+      "state_slug": "bihar",
+      "iso": "IN-BR",
+      "wikidata": "Q1165",
+      "admin5_count": 38,
+      "polygon_ok": true
+    },
+    {
+      "name": "Chandigarh",
+      "state_slug": "chandigarh",
+      "iso": "IN-CH",
+      "wikidata": "Q120971341",
+      "admin5_count": 1,
+      "polygon_ok": true
+    },
+    {
+      "name": "Chhattisgarh",
+      "state_slug": "chhattisgarh",
+      "iso": "IN-CG",
+      "wikidata": "Q1168",
+      "admin5_count": 33,
+      "polygon_ok": true
+    },
+    {
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+      "iso": "IN-DH",
+      "wikidata": "Q77997266",
+      "admin5_count": 3,
+      "polygon_ok": true
+    },
+    {
+      "name": "Delhi",
+      "state_slug": "delhi",
+      "iso": "IN-DL",
+      "wikidata": "Q9357528",
+      "admin5_count": 13,
+      "polygon_ok": true
+    },
+    {
+      "name": "Goa",
+      "state_slug": "goa",
+      "iso": "IN-GA",
+      "wikidata": "Q1171",
+      "admin5_count": 3,
+      "polygon_ok": true
+    },
+    {
+      "name": "Gujarat",
+      "state_slug": "gujarat",
+      "iso": "IN-GJ",
+      "wikidata": "Q1061",
+      "admin5_count": 34,
+      "polygon_ok": true
+    },
+    {
+      "name": "Haryana",
+      "state_slug": "haryana",
+      "iso": "IN-HR",
+      "wikidata": "Q1174",
+      "admin5_count": 22,
+      "polygon_ok": true
+    },
+    {
+      "name": "Himachal Pradesh",
+      "state_slug": "himachal-pradesh",
+      "iso": "IN-HP",
+      "wikidata": "Q1177",
+      "admin5_count": 12,
+      "polygon_ok": true
+    },
+    {
+      "name": "Jammu and Kashmir",
+      "state_slug": "jammu-and-kashmir",
+      "iso": "IN-JK",
+      "wikidata": "Q66278313",
+      "admin5_count": 20,
+      "polygon_ok": true
+    },
+    {
+      "name": "Jharkhand",
+      "state_slug": "jharkhand",
+      "iso": "IN-JH",
+      "wikidata": "Q1184",
+      "admin5_count": 24,
+      "polygon_ok": true
+    },
+    {
+      "name": "Karnataka",
+      "state_slug": "karnataka",
+      "iso": "IN-KA",
+      "wikidata": "Q1185",
+      "admin5_count": 31,
+      "polygon_ok": true
+    },
+    {
+      "name": "Kerala",
+      "state_slug": "kerala",
+      "iso": "IN-KL",
+      "wikidata": "Q1186",
+      "admin5_count": 15,
+      "polygon_ok": true
+    },
+    {
+      "name": "Ladakh",
+      "state_slug": "ladakh",
+      "iso": "IN-LA",
+      "wikidata": "Q200667",
+      "admin5_count": 7,
+      "polygon_ok": true
+    },
+    {
+      "name": "Lakshadweep",
+      "state_slug": "lakshadweep",
+      "iso": "IN-LD",
+      "wikidata": "Q26927",
+      "admin5_count": 1,
+      "polygon_ok": true
+    },
+    {
+      "name": "Madhya Pradesh",
+      "state_slug": "madhya-pradesh",
+      "iso": "IN-MP",
+      "wikidata": "Q1188",
+      "admin5_count": 55,
+      "polygon_ok": true
+    },
+    {
+      "name": "Maharashtra",
+      "state_slug": "maharashtra",
+      "iso": "IN-MH",
+      "wikidata": "Q1191",
+      "admin5_count": 36,
+      "polygon_ok": true
+    },
+    {
+      "name": "Manipur",
+      "state_slug": "manipur",
+      "iso": "IN-MN",
+      "wikidata": "Q1193",
+      "admin5_count": 16,
+      "polygon_ok": true
+    },
+    {
+      "name": "Meghalaya",
+      "state_slug": "meghalaya",
+      "iso": "IN-ML",
+      "wikidata": "Q1195",
+      "admin5_count": 12,
+      "polygon_ok": true
+    },
+    {
+      "name": "Mizoram",
+      "state_slug": "mizoram",
+      "iso": "IN-MZ",
+      "wikidata": "Q1502",
+      "admin5_count": 11,
+      "polygon_ok": true
+    },
+    {
+      "name": "Nagaland",
+      "state_slug": "nagaland",
+      "iso": "IN-NL",
+      "wikidata": "Q1599",
+      "admin5_count": 17,
+      "polygon_ok": true
+    },
+    {
+      "name": "Odisha",
+      "state_slug": "odisha",
+      "iso": "IN-OD",
+      "wikidata": "Q22048",
+      "admin5_count": 30,
+      "polygon_ok": true
+    },
+    {
+      "name": "Puducherry",
+      "state_slug": "puducherry",
+      "iso": "IN-PY",
+      "wikidata": "Q66743",
+      "admin5_count": 2,
+      "polygon_ok": true
+    },
+    {
+      "name": "Punjab",
+      "state_slug": "punjab",
+      "iso": "IN-PB",
+      "wikidata": "Q22424",
+      "admin5_count": 23,
+      "polygon_ok": true
+    },
+    {
+      "name": "Rajasthan",
+      "state_slug": "rajasthan",
+      "iso": "IN-RJ",
+      "wikidata": "Q1437",
+      "admin5_count": 41,
+      "polygon_ok": true
+    },
+    {
+      "name": "Sikkim",
+      "state_slug": "sikkim",
+      "iso": "IN-SK",
+      "wikidata": "Q1505",
+      "admin5_count": 6,
+      "polygon_ok": true
+    },
+    {
+      "name": "Tamil Nadu",
+      "state_slug": "tamil-nadu",
+      "iso": "IN-TN",
+      "wikidata": "Q1445",
+      "admin5_count": 38,
+      "polygon_ok": true
+    },
+    {
+      "name": "Telangana",
+      "state_slug": "telangana",
+      "iso": "IN-TS",
+      "wikidata": "Q677037",
+      "admin5_count": 33,
+      "polygon_ok": true
+    },
+    {
+      "name": "Tripura",
+      "state_slug": "tripura",
+      "iso": "IN-TR",
+      "wikidata": "Q1363",
+      "admin5_count": 8,
+      "polygon_ok": true
+    },
+    {
+      "name": "Uttar Pradesh",
+      "state_slug": "uttar-pradesh",
+      "iso": "IN-UP",
+      "wikidata": "Q1498",
+      "admin5_count": 76,
+      "polygon_ok": true
+    },
+    {
+      "name": "Uttarakhand",
+      "state_slug": "uttarakhand",
+      "iso": "IN-UK",
+      "wikidata": "Q1499",
+      "admin5_count": 13,
+      "polygon_ok": true
+    },
+    {
+      "name": "West Bengal",
+      "state_slug": "west-bengal",
+      "iso": "IN-WB",
+      "wikidata": "Q1356",
+      "admin5_count": 23,
+      "polygon_ok": true
+    }
+  ],
+  "missing_outlines_and_metadata": {
+    "missing_boundary_files": [],
+    "missing_wikidata": [
+      {
+        "key": "kerala/alamkode-grama-panchayath-malappuram",
+        "state_name": "Kerala",
+        "district_name": "Alamkode Grama Panchayath, Malappuram",
+        "wikidata": null
+      },
+      {
+        "key": "uttar-pradesh/security-men-path-way",
+        "state_name": "Uttar Pradesh",
+        "district_name": "Security Men Path Way",
+        "wikidata": null
+      }
+    ],
+    "admin4_single_district_fallbacks": [],
+    "broken_admin4_relations": [
+      {
+        "state_slug": "arunachal-pradesh",
+        "name": "Arunachal Pradesh",
+        "iso": "IN-AR",
+        "wikidata": "Q1162",
+        "subarea_count": 25
+      }
+    ],
+    "missing_subarea_district_outlines": [
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 3841144,
+        "name": "Kurung Kumey",
+        "wikidata": "Q2449506"
+      },
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 3841145,
+        "name": "Tawang district",
+        "wikidata": "Q15449"
+      },
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 2027358,
+        "name": "Upper Subansiri",
+        "wikidata": "Q15464"
+      },
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 9516202,
+        "name": "Longding",
+        "wikidata": "Q5627568"
+      }
+    ],
+    "duplicate_district_slugs": [],
+    "duplicate_admin4_slugs": [],
+    "unmatched_admin5": [
+      {
+        "rel_id": 19969417,
+        "name": "Keyi Panyor",
+        "wikidata": "Q124818540",
+        "area": 0.0771
+      },
+      {
+        "rel_id": 19969401,
+        "name": "Bichom",
+        "wikidata": "Q124811465",
+        "area": 0.151
+      }
+    ],
+    "non_india_admin4_dropped": [
+      {
+        "name": "Kaduvanur (Puducherry)",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0001
+      },
+      {
+        "name": "Nettapakkam (Puducherry)",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0014
+      },
+      {
+        "name": "Karnataka - Maharashtra border",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0014
+      },
+      {
+        "name": "Maghval – Nagar Haveli border",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0005
+      }
+    ],
+    "simplify_fallbacks": []
+  },
+  "few_or_no_places": {
+    "zero_places": [],
+    "ranked_1_to_5": [
+      {
+        "key": "odisha/boudh",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 2
+        }
+      },
+      {
+        "key": "odisha/debagarh",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "odisha/kandhamal",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 3,
+          "Markets": 1,
+          "Travel": 0
+        }
+      }
+    ],
+    "total_lt_10": [
+      {
+        "key": "odisha/boudh",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "odisha/debagarh",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "odisha/kandhamal",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "odisha/malkangiri",
+        "ranked": 9,
+        "total": 9
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "odisha/nuapada",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "odisha/subarnapur",
+        "ranked": 9,
+        "total": 9
+      }
+    ],
+    "empty_chips": [
+      {
+        "key": "himachal-pradesh/bilaspur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 13
+      },
+      {
+        "key": "odisha/bargarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "odisha/boudh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 4
+      },
+      {
+        "key": "odisha/debagarh",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "odisha/kandhamal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 3
+      },
+      {
+        "key": "odisha/kendujhar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 26
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "empty": [
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "odisha/nayagarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "odisha/nuapada",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "odisha/subarnapur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "sikkim/gangtok",
+        "empty": [
+          "Markets"
+        ],
+        "total": 61
+      }
+    ],
+    "low_osm_in_cache_le_5": [
+      {
+        "key": "arunachal-pradesh/east-kameng",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/kamle",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/kra-daadi",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/lepa-rada",
+        "osm_pois": 0
+      },
+      {
+        "key": "assam/south-salmara-mankachar",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/bemetara",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/khairagarh-chhuikhadan-gandai",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/kondagaon",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/mohla-manpur-ambagarh-chowki",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/narayanpur",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/sarangarh-bilaigarh",
+        "osm_pois": 0
+      },
+      {
+        "key": "madhya-pradesh/mauganj",
+        "osm_pois": 0
+      },
+      {
+        "key": "manipur/chandel",
+        "osm_pois": 0
+      },
+      {
+        "key": "manipur/kakching",
+        "osm_pois": 0
+      },
+      {
+        "key": "meghalaya/south-west-garo-hills",
+        "osm_pois": 0
+      },
+      {
+        "key": "mizoram/hnahthial",
+        "osm_pois": 0
+      },
+      {
+        "key": "mizoram/khawzawl",
+        "osm_pois": 0
+      },
+      {
+        "key": "mizoram/lunglei",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/longleng",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/meluri",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/niuland",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/shamator",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/tuensang",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/zunheboto",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/pakke-kessang",
+        "osm_pois": 1
+      },
+      {
+        "key": "assam/west-karbi-anglong",
+        "osm_pois": 1
+      },
+      {
+        "key": "bihar/arwal",
+        "osm_pois": 1
+      },
+      {
+        "key": "chhattisgarh/jashpur",
+        "osm_pois": 1
+      },
+      {
+        "key": "chhattisgarh/kabirdham",
+        "osm_pois": 1
+      },
+      {
+        "key": "ladakh/drass",
+        "osm_pois": 1
+      },
+      {
+        "key": "madhya-pradesh/dindori",
+        "osm_pois": 1
+      },
+      {
+        "key": "manipur/jiribam",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/east-jaintia-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/eastern-west-khasi-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/north-garo-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/south-west-khasi-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/west-khasi-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "mizoram/saitual",
+        "osm_pois": 1
+      },
+      {
+        "key": "nagaland/kiphire",
+        "osm_pois": 1
+      },
+      {
+        "key": "nagaland/peren",
+        "osm_pois": 1
+      },
+      {
+        "key": "nagaland/tseminyu",
+        "osm_pois": 1
+      },
+      {
+        "key": "odisha/debagarh",
+        "osm_pois": 1
+      },
+      {
+        "key": "odisha/kandhamal",
+        "osm_pois": 1
+      },
+      {
+        "key": "rajasthan/pratapgarh",
+        "osm_pois": 1
+      },
+      {
+        "key": "andaman-and-nicobar-islands/nicobar",
+        "osm_pois": 2
+      },
+      {
+        "key": "assam/tamulpur",
+        "osm_pois": 2
+      },
+      {
+        "key": "bihar/sheohar",
+        "osm_pois": 2
+      },
+      {
+        "key": "chhattisgarh/balrampur",
+        "osm_pois": 2
+      },
+      {
+        "key": "chhattisgarh/bijapur",
+        "osm_pois": 2
+      },
+      {
+        "key": "ladakh/sankoo",
+        "osm_pois": 2
+      },
+      {
+        "key": "manipur/thoubal",
+        "osm_pois": 2
+      },
+      {
+        "key": "meghalaya/east-garo-hills",
+        "osm_pois": 2
+      },
+      {
+        "key": "mizoram/serchhip",
+        "osm_pois": 2
+      },
+      {
+        "key": "odisha/boudh",
+        "osm_pois": 2
+      },
+      {
+        "key": "sikkim/soreng",
+        "osm_pois": 2
+      },
+      {
+        "key": "arunachal-pradesh/lohit",
+        "osm_pois": 3
+      },
+      {
+        "key": "arunachal-pradesh/tirap",
+        "osm_pois": 3
+      },
+      {
+        "key": "chhattisgarh/koriya",
+        "osm_pois": 3
+      },
+      {
+        "key": "jharkhand/pakur",
+        "osm_pois": 3
+      },
+      {
+        "key": "madhya-pradesh/agar-malwa",
+        "osm_pois": 3
+      },
+      {
+        "key": "madhya-pradesh/barwani",
+        "osm_pois": 3
+      },
+      {
+        "key": "mizoram/champhai",
+        "osm_pois": 3
+      },
+      {
+        "key": "mizoram/mamit",
+        "osm_pois": 3
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "osm_pois": 3
+      },
+      {
+        "key": "arunachal-pradesh/lower-siang",
+        "osm_pois": 4
+      },
+      {
+        "key": "assam/bajali",
+        "osm_pois": 4
+      },
+      {
+        "key": "chhattisgarh/baloda-bazar",
+        "osm_pois": 4
+      },
+      {
+        "key": "chhattisgarh/surguja",
+        "osm_pois": 4
+      },
+      {
+        "key": "jharkhand/gumla",
+        "osm_pois": 4
+      },
+      {
+        "key": "manipur/senapati",
+        "osm_pois": 4
+      },
+      {
+        "key": "manipur/ukhrul",
+        "osm_pois": 4
+      },
+      {
+        "key": "mizoram/lawngtlai",
+        "osm_pois": 4
+      },
+      {
+        "key": "mizoram/saiha",
+        "osm_pois": 4
+      },
+      {
+        "key": "nagaland/mon",
+        "osm_pois": 4
+      },
+      {
+        "key": "nagaland/noklak",
+        "osm_pois": 4
+      },
+      {
+        "key": "tripura/khowai",
+        "osm_pois": 4
+      },
+      {
+        "key": "arunachal-pradesh/namsai",
+        "osm_pois": 5
+      },
+      {
+        "key": "arunachal-pradesh/siang",
+        "osm_pois": 5
+      },
+      {
+        "key": "assam/darrang",
+        "osm_pois": 5
+      },
+      {
+        "key": "assam/nalbari",
+        "osm_pois": 5
+      },
+      {
+        "key": "chhattisgarh/mungeli",
+        "osm_pois": 5
+      },
+      {
+        "key": "jharkhand/garhwa",
+        "osm_pois": 5
+      },
+      {
+        "key": "jharkhand/khunti",
+        "osm_pois": 5
+      },
+      {
+        "key": "lakshadweep/lakshadweep",
+        "osm_pois": 5
+      },
+      {
+        "key": "madhya-pradesh/alirajpur",
+        "osm_pois": 5
+      },
+      {
+        "key": "manipur/kamjong",
+        "osm_pois": 5
+      },
+      {
+        "key": "manipur/pherzawl",
+        "osm_pois": 5
+      },
+      {
+        "key": "meghalaya/south-garo-hills",
+        "osm_pois": 5
+      },
+      {
+        "key": "nagaland/wokha",
+        "osm_pois": 5
+      },
+      {
+        "key": "uttar-pradesh/auraiya",
+        "osm_pois": 5
+      },
+      {
+        "key": "uttar-pradesh/kannauj",
+        "osm_pois": 5
+      },
+      {
+        "key": "uttar-pradesh/security-men-path-way",
+        "osm_pois": 5
+      }
+    ]
+  },
+  "places_outside_outline": [
+    {
+      "key": "chandigarh/chandigarh",
+      "file": "places",
+      "name": "Kaali Mata Mandir",
+      "type": "place_of_worship",
+      "lat": 30.7332344,
+      "lng": 76.7186937,
+      "distance_m": 13.7
+    },
+    {
+      "key": "chandigarh/chandigarh",
+      "file": "places",
+      "name": "Gurdwara Sahib",
+      "type": "place_of_worship",
+      "lat": 30.7385677,
+      "lng": 76.7148026,
+      "distance_m": 73.6
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Querim beach",
+      "type": "beach",
+      "lat": 15.7127878,
+      "lng": 73.6915996,
+      "distance_m": 3.3
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Arambol Beach",
+      "type": "beach",
+      "lat": 15.6789562,
+      "lng": 73.7050395,
+      "distance_m": 12.9
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Aguada Rocky Beach",
+      "type": "beach",
+      "lat": 15.4918737,
+      "lng": 73.768097,
+      "distance_m": 32.2
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Siddeshwar Devasthan",
+      "type": "place_of_worship",
+      "lat": 15.608287,
+      "lng": 73.735151,
+      "distance_m": 26.6
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Earth Bowl",
+      "type": "attraction",
+      "lat": 15.5942946,
+      "lng": 73.7339229,
+      "distance_m": 28.9
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Odxel",
+      "type": "beach",
+      "lat": 15.4535402,
+      "lng": 73.8306272,
+      "distance_m": 8.1
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Odxel Beach",
+      "type": "beach",
+      "lat": 15.4524055,
+      "lng": 73.8330067,
+      "distance_m": 36.1
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "popularity",
+      "name": "Querim beach",
+      "type": "beach",
+      "lat": 15.7127878,
+      "lng": 73.6915996,
+      "distance_m": 3.3
+    }
+  ]
+}

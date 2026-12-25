@@ -1,0 +1,6333 @@
+{
+  "created_at": "2026-12-25T08:54:41.054636+00:00",
+  "updated_at": "2026-12-25T09:07:45.420570+00:00",
+  "districts": {
+    "odisha/angul": {
+      "state_name": "Odisha",
+      "district_name": "Angul",
+      "wikidata": "Q1772807",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054692+00:00"
+    },
+    "odisha/balangir": {
+      "state_name": "Odisha",
+      "district_name": "Balangir",
+      "wikidata": "Q804642",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054705+00:00"
+    },
+    "odisha/baleshwar": {
+      "state_name": "Odisha",
+      "district_name": "Baleshwar",
+      "wikidata": "Q2022279",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054713+00:00"
+    },
+    "odisha/bargarh": {
+      "state_name": "Odisha",
+      "district_name": "Bargarh",
+      "wikidata": "Q808140",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054720+00:00"
+    },
+    "odisha/bhadrak": {
+      "state_name": "Odisha",
+      "district_name": "Bhadrak",
+      "wikidata": "Q685638",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054727+00:00"
+    },
+    "odisha/boudh": {
+      "state_name": "Odisha",
+      "district_name": "Boudh",
+      "wikidata": "Q2363639",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054734+00:00"
+    },
+    "odisha/cuttack": {
+      "state_name": "Odisha",
+      "district_name": "Cuttack",
+      "wikidata": "Q2022256",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054741+00:00"
+    },
+    "odisha/debagarh": {
+      "state_name": "Odisha",
+      "district_name": "Debagarh",
+      "wikidata": "Q2269639",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054747+00:00"
+    },
+    "odisha/dhenkanal": {
+      "state_name": "Odisha",
+      "district_name": "Dhenkanal",
+      "wikidata": "Q1948389",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054753+00:00"
+    },
+    "odisha/gajapati": {
+      "state_name": "Odisha",
+      "district_name": "Gajapati",
+      "wikidata": "Q1947292",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054759+00:00"
+    },
+    "odisha/ganjam": {
+      "state_name": "Odisha",
+      "district_name": "Ganjam",
+      "wikidata": "Q776213",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054766+00:00"
+    },
+    "odisha/jagatsinghapur": {
+      "state_name": "Odisha",
+      "district_name": "Jagatsinghapur",
+      "wikidata": "Q971581",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054772+00:00"
+    },
+    "odisha/jajpur": {
+      "state_name": "Odisha",
+      "district_name": "Jajpur",
+      "wikidata": "Q2087771",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054778+00:00"
+    },
+    "odisha/jharsuguda": {
+      "state_name": "Odisha",
+      "district_name": "Jharsuguda",
+      "wikidata": "Q569181",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054784+00:00"
+    },
+    "odisha/kalahandi": {
+      "state_name": "Odisha",
+      "district_name": "Kalahandi",
+      "wikidata": "Q1876588",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054790+00:00"
+    },
+    "odisha/kandhamal": {
+      "state_name": "Odisha",
+      "district_name": "Kandhamal",
+      "wikidata": "Q2085500",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054796+00:00"
+    },
+    "odisha/kendrapara": {
+      "state_name": "Odisha",
+      "district_name": "Kendrapara",
+      "wikidata": "Q2299172",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054803+00:00"
+    },
+    "odisha/kendujhar": {
+      "state_name": "Odisha",
+      "district_name": "Kendujhar",
+      "wikidata": "Q2085428",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054811+00:00"
+    },
+    "odisha/khordha": {
+      "state_name": "Odisha",
+      "district_name": "Khordha",
+      "wikidata": "Q662818",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054816+00:00"
+    },
+    "odisha/koraput": {
+      "state_name": "Odisha",
+      "district_name": "Koraput",
+      "wikidata": "Q1947300",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054822+00:00"
+    },
+    "odisha/malkangiri": {
+      "state_name": "Odisha",
+      "district_name": "Malkangiri",
+      "wikidata": "Q5122619",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054827+00:00"
+    },
+    "odisha/mayurbhanj": {
+      "state_name": "Odisha",
+      "district_name": "Mayurbhanj",
+      "wikidata": "Q1914546",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054833+00:00"
+    },
+    "odisha/nabarangapur": {
+      "state_name": "Odisha",
+      "district_name": "Nabarangapur",
+      "wikidata": "Q2396798",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054844+00:00"
+    },
+    "odisha/nayagarh": {
+      "state_name": "Odisha",
+      "district_name": "Nayagarh",
+      "wikidata": "Q2367388",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054850+00:00"
+    },
+    "odisha/nuapada": {
+      "state_name": "Odisha",
+      "district_name": "Nuapada",
+      "wikidata": "Q1810550",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054856+00:00"
+    },
+    "odisha/puri": {
+      "state_name": "Odisha",
+      "district_name": "Puri",
+      "wikidata": "Q1817158",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054862+00:00"
+    },
+    "odisha/rayagada": {
+      "state_name": "Odisha",
+      "district_name": "Rayagada",
+      "wikidata": "Q2577997",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054869+00:00"
+    },
+    "odisha/sambalpur": {
+      "state_name": "Odisha",
+      "district_name": "Sambalpur",
+      "wikidata": "Q1267306",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054875+00:00"
+    },
+    "odisha/subarnapur": {
+      "state_name": "Odisha",
+      "district_name": "Subarnapur",
+      "wikidata": "Q1473957",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054882+00:00"
+    },
+    "odisha/sundargarh": {
+      "state_name": "Odisha",
+      "district_name": "Sundargarh",
+      "wikidata": "Q2296047",
+      "status": "preserved",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054888+00:00"
+    },
+    "andaman-and-nicobar-islands/nicobar": {
+      "state_name": "Andaman and Nicobar Islands",
+      "district_name": "Nicobar",
+      "wikidata": "Q797295",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054907+00:00"
+    },
+    "andaman-and-nicobar-islands/north-and-middle-andaman": {
+      "state_name": "Andaman and Nicobar Islands",
+      "district_name": "North and Middle Andaman",
+      "wikidata": "Q796983",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054913+00:00"
+    },
+    "andaman-and-nicobar-islands/south-andaman": {
+      "state_name": "Andaman and Nicobar Islands",
+      "district_name": "South Andaman",
+      "wikidata": "Q796979",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054919+00:00"
+    },
+    "andhra-pradesh/alluri-sitharama-raju": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Alluri Sitharama Raju",
+      "wikidata": "Q110714850",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054925+00:00"
+    },
+    "andhra-pradesh/anakapalli": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Anakapalli",
+      "wikidata": "Q110714857",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054930+00:00"
+    },
+    "andhra-pradesh/anantapuramu": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Anantapuramu",
+      "wikidata": "Q15212",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054935+00:00"
+    },
+    "andhra-pradesh/annamayya": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Annamayya",
+      "wikidata": "Q110714854",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054940+00:00"
+    },
+    "andhra-pradesh/bapatla": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Bapatla",
+      "wikidata": "Q110876712",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054945+00:00"
+    },
+    "andhra-pradesh/chittoor": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Chittoor",
+      "wikidata": "Q15213",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054950+00:00"
+    },
+    "andhra-pradesh/dr-b-r-ambedkar-konaseema": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "wikidata": "Q110714859",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054955+00:00"
+    },
+    "andhra-pradesh/east-godavari": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "East Godavari",
+      "wikidata": "Q15338",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054960+00:00"
+    },
+    "andhra-pradesh/eluru": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Eluru",
+      "wikidata": "Q110714851",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054965+00:00"
+    },
+    "andhra-pradesh/guntur": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Guntur",
+      "wikidata": "Q15341",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054970+00:00"
+    },
+    "andhra-pradesh/kakinada": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Kakinada",
+      "wikidata": "Q110714860",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054981+00:00"
+    },
+    "andhra-pradesh/krishna": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Krishna",
+      "wikidata": "Q15382",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054986+00:00"
+    },
+    "andhra-pradesh/kurnool": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Kurnool",
+      "wikidata": "Q15381",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054992+00:00"
+    },
+    "andhra-pradesh/markapuram": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Markapuram",
+      "wikidata": "Q137785857",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.054996+00:00"
+    },
+    "andhra-pradesh/nandyal": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Nandyal",
+      "wikidata": "Q110714861",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055002+00:00"
+    },
+    "andhra-pradesh/ntr": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "NTR",
+      "wikidata": "Q110876763",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055008+00:00"
+    },
+    "andhra-pradesh/palnadu": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Palnadu",
+      "wikidata": "Q110714862",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055014+00:00"
+    },
+    "andhra-pradesh/parvathipuram-manyam": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Parvathipuram Manyam",
+      "wikidata": "Q110714856",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055019+00:00"
+    },
+    "andhra-pradesh/polavaram": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Polavaram",
+      "wikidata": "Q137785865",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055025+00:00"
+    },
+    "andhra-pradesh/prakasam": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Prakasam",
+      "wikidata": "Q15390",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055031+00:00"
+    },
+    "andhra-pradesh/sri-potti-sriramulu-nellore": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "wikidata": "Q15383",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055036+00:00"
+    },
+    "andhra-pradesh/sri-sathya-sai": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Sri Sathya Sai",
+      "wikidata": "Q110714863",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055041+00:00"
+    },
+    "andhra-pradesh/srikakulam": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Srikakulam",
+      "wikidata": "Q15395",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055045+00:00"
+    },
+    "andhra-pradesh/tirupati": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Tirupati",
+      "wikidata": "Q110714853",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055051+00:00"
+    },
+    "andhra-pradesh/visakhapatnam": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Visakhapatnam",
+      "wikidata": "Q15394",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055057+00:00"
+    },
+    "andhra-pradesh/vizianagaram": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "Vizianagaram",
+      "wikidata": "Q15392",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055062+00:00"
+    },
+    "andhra-pradesh/west-godavari": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "West Godavari",
+      "wikidata": "Q15404",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055066+00:00"
+    },
+    "andhra-pradesh/ysr-kadapa": {
+      "state_name": "Andhra Pradesh",
+      "district_name": "YSR Kadapa",
+      "wikidata": "Q15342",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055071+00:00"
+    },
+    "assam/bajali": {
+      "state_name": "Assam",
+      "district_name": "Bajali",
+      "wikidata": "Q101088203",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055077+00:00"
+    },
+    "assam/baksa": {
+      "state_name": "Assam",
+      "district_name": "Baksa",
+      "wikidata": "Q2360266",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055082+00:00"
+    },
+    "assam/barpeta": {
+      "state_name": "Assam",
+      "district_name": "Barpeta",
+      "wikidata": "Q41249",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055087+00:00"
+    },
+    "assam/biswanath": {
+      "state_name": "Assam",
+      "district_name": "Biswanath",
+      "wikidata": "Q22079836",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055092+00:00"
+    },
+    "assam/bongaigaon": {
+      "state_name": "Assam",
+      "district_name": "Bongaigaon",
+      "wikidata": "Q42197",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055097+00:00"
+    },
+    "assam/cachar": {
+      "state_name": "Assam",
+      "district_name": "Cachar",
+      "wikidata": "Q42209",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055102+00:00"
+    },
+    "assam/charaideo": {
+      "state_name": "Assam",
+      "district_name": "Charaideo",
+      "wikidata": "Q24039029",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055107+00:00"
+    },
+    "assam/chirang": {
+      "state_name": "Assam",
+      "district_name": "Chirang",
+      "wikidata": "Q2574898",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055111+00:00"
+    },
+    "assam/darrang": {
+      "state_name": "Assam",
+      "district_name": "Darrang",
+      "wikidata": "Q42461",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055116+00:00"
+    },
+    "assam/dhemaji": {
+      "state_name": "Assam",
+      "district_name": "Dhemaji",
+      "wikidata": "Q42473",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055121+00:00"
+    },
+    "assam/dhubri": {
+      "state_name": "Assam",
+      "district_name": "Dhubri",
+      "wikidata": "Q42485",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055126+00:00"
+    },
+    "assam/dibrugarh": {
+      "state_name": "Assam",
+      "district_name": "Dibrugarh",
+      "wikidata": "Q42479",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055131+00:00"
+    },
+    "assam/dima-hasao": {
+      "state_name": "Assam",
+      "district_name": "Dima Hasao",
+      "wikidata": "Q42774",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055136+00:00"
+    },
+    "assam/goalpara": {
+      "state_name": "Assam",
+      "district_name": "Goalpara",
+      "wikidata": "Q42522",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055141+00:00"
+    },
+    "assam/golaghat": {
+      "state_name": "Assam",
+      "district_name": "Golaghat",
+      "wikidata": "Q42517",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055146+00:00"
+    },
+    "assam/hailakandi": {
+      "state_name": "Assam",
+      "district_name": "Hailakandi",
+      "wikidata": "Q42505",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055151+00:00"
+    },
+    "assam/hojai": {
+      "state_name": "Assam",
+      "district_name": "Hojai",
+      "wikidata": "Q24699407",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055156+00:00"
+    },
+    "assam/jorhat": {
+      "state_name": "Assam",
+      "district_name": "Jorhat",
+      "wikidata": "Q42611",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055161+00:00"
+    },
+    "assam/kamrup": {
+      "state_name": "Assam",
+      "district_name": "Kamrup",
+      "wikidata": "Q2247441",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055168+00:00"
+    },
+    "assam/kamrup-metropolitan": {
+      "state_name": "Assam",
+      "district_name": "Kamrup Metropolitan",
+      "wikidata": "Q2464674",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055172+00:00"
+    },
+    "assam/karbi-anglong": {
+      "state_name": "Assam",
+      "district_name": "Karbi Anglong",
+      "wikidata": "Q29025081",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055177+00:00"
+    },
+    "assam/karimganj": {
+      "state_name": "Assam",
+      "district_name": "Karimganj",
+      "wikidata": "Q42542",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055182+00:00"
+    },
+    "assam/kokrajhar": {
+      "state_name": "Assam",
+      "district_name": "Kokrajhar",
+      "wikidata": "Q42618",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055187+00:00"
+    },
+    "assam/lakhimpur": {
+      "state_name": "Assam",
+      "district_name": "Lakhimpur",
+      "wikidata": "Q42743",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055191+00:00"
+    },
+    "assam/majuli": {
+      "state_name": "Assam",
+      "district_name": "Majuli",
+      "wikidata": "Q28110729",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055197+00:00"
+    },
+    "assam/marigaon": {
+      "state_name": "Assam",
+      "district_name": "Marigaon",
+      "wikidata": "Q42737",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055206+00:00"
+    },
+    "assam/nagaon": {
+      "state_name": "Assam",
+      "district_name": "Nagaon",
+      "wikidata": "Q42686",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055211+00:00"
+    },
+    "assam/nalbari": {
+      "state_name": "Assam",
+      "district_name": "Nalbari",
+      "wikidata": "Q42779",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055216+00:00"
+    },
+    "assam/sivasagar": {
+      "state_name": "Assam",
+      "district_name": "Sivasagar",
+      "wikidata": "Q42768",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055221+00:00"
+    },
+    "assam/sonitpur": {
+      "state_name": "Assam",
+      "district_name": "Sonitpur",
+      "wikidata": "Q42765",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055225+00:00"
+    },
+    "assam/south-salmara-mankachar": {
+      "state_name": "Assam",
+      "district_name": "South Salmara-Mankachar",
+      "wikidata": "Q24907599",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055230+00:00"
+    },
+    "assam/tamulpur": {
+      "state_name": "Assam",
+      "district_name": "Tamulpur",
+      "wikidata": "Q110661970",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055234+00:00"
+    },
+    "assam/tinsukia": {
+      "state_name": "Assam",
+      "district_name": "Tinsukia",
+      "wikidata": "Q42756",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055240+00:00"
+    },
+    "assam/udalguri": {
+      "state_name": "Assam",
+      "district_name": "Udalguri",
+      "wikidata": "Q321998",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055246+00:00"
+    },
+    "assam/west-karbi-anglong": {
+      "state_name": "Assam",
+      "district_name": "West Karbi Anglong",
+      "wikidata": "Q24949218",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055252+00:00"
+    },
+    "bihar/araria": {
+      "state_name": "Bihar",
+      "district_name": "Araria",
+      "wikidata": "Q42901",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055258+00:00"
+    },
+    "bihar/arwal": {
+      "state_name": "Bihar",
+      "district_name": "Arwal",
+      "wikidata": "Q42917",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055264+00:00"
+    },
+    "bihar/aurangabad": {
+      "state_name": "Bihar",
+      "district_name": "Aurangabad",
+      "wikidata": "Q43086",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055268+00:00"
+    },
+    "bihar/banka": {
+      "state_name": "Bihar",
+      "district_name": "Banka",
+      "wikidata": "Q43097",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055274+00:00"
+    },
+    "bihar/begusarai": {
+      "state_name": "Bihar",
+      "district_name": "Begusarai",
+      "wikidata": "Q49157",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055279+00:00"
+    },
+    "bihar/bhagalpur": {
+      "state_name": "Bihar",
+      "district_name": "Bhagalpur",
+      "wikidata": "Q49155",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055283+00:00"
+    },
+    "bihar/bhojpur": {
+      "state_name": "Bihar",
+      "district_name": "Bhojpur",
+      "wikidata": "Q49153",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055289+00:00"
+    },
+    "bihar/buxar": {
+      "state_name": "Bihar",
+      "district_name": "Buxar",
+      "wikidata": "Q49161",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055295+00:00"
+    },
+    "bihar/darbhanga": {
+      "state_name": "Bihar",
+      "district_name": "Darbhanga",
+      "wikidata": "Q49160",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055300+00:00"
+    },
+    "bihar/east-champaran": {
+      "state_name": "Bihar",
+      "district_name": "East Champaran",
+      "wikidata": "Q49159",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055305+00:00"
+    },
+    "bihar/gaya": {
+      "state_name": "Bihar",
+      "district_name": "Gaya",
+      "wikidata": "Q49173",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055311+00:00"
+    },
+    "bihar/gopalganj": {
+      "state_name": "Bihar",
+      "district_name": "Gopalganj",
+      "wikidata": "Q49171",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055315+00:00"
+    },
+    "bihar/jamui": {
+      "state_name": "Bihar",
+      "district_name": "Jamui",
+      "wikidata": "Q49168",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055320+00:00"
+    },
+    "bihar/jehanabad": {
+      "state_name": "Bihar",
+      "district_name": "Jehanabad",
+      "wikidata": "Q49176",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055324+00:00"
+    },
+    "bihar/kaimur": {
+      "state_name": "Bihar",
+      "district_name": "Kaimur",
+      "wikidata": "Q77367",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055329+00:00"
+    },
+    "bihar/katihar": {
+      "state_name": "Bihar",
+      "district_name": "Katihar",
+      "wikidata": "Q77568",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055334+00:00"
+    },
+    "bihar/khagaria": {
+      "state_name": "Bihar",
+      "district_name": "Khagaria",
+      "wikidata": "Q49175",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055339+00:00"
+    },
+    "bihar/kishanganj": {
+      "state_name": "Bihar",
+      "district_name": "Kishanganj",
+      "wikidata": "Q77375",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055344+00:00"
+    },
+    "bihar/lakhisarai": {
+      "state_name": "Bihar",
+      "district_name": "Lakhisarai",
+      "wikidata": "Q77505",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055349+00:00"
+    },
+    "bihar/madhepura": {
+      "state_name": "Bihar",
+      "district_name": "Madhepura",
+      "wikidata": "Q77746",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055354+00:00"
+    },
+    "bihar/madhubani": {
+      "state_name": "Bihar",
+      "district_name": "Madhubani",
+      "wikidata": "Q77474",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055359+00:00"
+    },
+    "bihar/munger": {
+      "state_name": "Bihar",
+      "district_name": "Munger",
+      "wikidata": "Q77452",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055364+00:00"
+    },
+    "bihar/muzaffarpur": {
+      "state_name": "Bihar",
+      "district_name": "Muzaffarpur",
+      "wikidata": "Q77731",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055369+00:00"
+    },
+    "bihar/nalanda": {
+      "state_name": "Bihar",
+      "district_name": "Nalanda",
+      "wikidata": "Q77633",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055373+00:00"
+    },
+    "bihar/nawada": {
+      "state_name": "Bihar",
+      "district_name": "Nawada",
+      "wikidata": "Q100067",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055377+00:00"
+    },
+    "bihar/patna": {
+      "state_name": "Bihar",
+      "district_name": "Patna",
+      "wikidata": "Q100077",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055381+00:00"
+    },
+    "bihar/purnia": {
+      "state_name": "Bihar",
+      "district_name": "Purnia",
+      "wikidata": "Q100082",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055386+00:00"
+    },
+    "bihar/rohtas": {
+      "state_name": "Bihar",
+      "district_name": "Rohtas",
+      "wikidata": "Q100085",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055391+00:00"
+    },
+    "bihar/saharsa": {
+      "state_name": "Bihar",
+      "district_name": "Saharsa",
+      "wikidata": "Q100120",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055396+00:00"
+    },
+    "bihar/samastipur": {
+      "state_name": "Bihar",
+      "district_name": "Samastipur",
+      "wikidata": "Q100117",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055402+00:00"
+    },
+    "bihar/saran": {
+      "state_name": "Bihar",
+      "district_name": "Saran",
+      "wikidata": "Q100146",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055406+00:00"
+    },
+    "bihar/sheikhpura": {
+      "state_name": "Bihar",
+      "district_name": "Sheikhpura",
+      "wikidata": "Q100093",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055411+00:00"
+    },
+    "bihar/sheohar": {
+      "state_name": "Bihar",
+      "district_name": "Sheohar",
+      "wikidata": "Q100095",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055415+00:00"
+    },
+    "bihar/sitamarhi": {
+      "state_name": "Bihar",
+      "district_name": "Sitamarhi",
+      "wikidata": "Q100144",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055420+00:00"
+    },
+    "bihar/siwan": {
+      "state_name": "Bihar",
+      "district_name": "Siwan",
+      "wikidata": "Q100131",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055425+00:00"
+    },
+    "bihar/supaul": {
+      "state_name": "Bihar",
+      "district_name": "Supaul",
+      "wikidata": "Q100139",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055430+00:00"
+    },
+    "bihar/vaishali": {
+      "state_name": "Bihar",
+      "district_name": "Vaishali",
+      "wikidata": "Q100130",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055435+00:00"
+    },
+    "bihar/west-champaran": {
+      "state_name": "Bihar",
+      "district_name": "West Champaran",
+      "wikidata": "Q100124",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055440+00:00"
+    },
+    "chandigarh/chandigarh": {
+      "state_name": "Chandigarh",
+      "district_name": "Chandigarh",
+      "wikidata": "Q5071071",
+      "status": "done",
+      "attempts": 2,
+      "updated_at": "2026-12-25T09:07:43.489613+00:00",
+      "error": null,
+      "stats": {
+        "key": "chandigarh/chandigarh",
+        "osm_candidates": 106,
+        "wiki_items": 9,
+        "matched": 0,
+        "absorbed": 1,
+        "ranked_count": 26,
+        "total_places": 104,
+        "popularity_count": 26
+      }
+    },
+    "chhattisgarh/balod": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Balod",
+      "wikidata": "Q16056266",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055451+00:00"
+    },
+    "chhattisgarh/baloda-bazar": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Baloda Bazar",
+      "wikidata": "Q15663455",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055456+00:00"
+    },
+    "chhattisgarh/balrampur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Balrampur",
+      "wikidata": "Q16056268",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055462+00:00"
+    },
+    "chhattisgarh/bastar": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Bastar",
+      "wikidata": "Q100152",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055468+00:00"
+    },
+    "chhattisgarh/bemetara": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Bemetara",
+      "wikidata": "Q16254159",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055472+00:00"
+    },
+    "chhattisgarh/bijapur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Bijapur",
+      "wikidata": "Q100164",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055477+00:00"
+    },
+    "chhattisgarh/bilaspur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Bilaspur",
+      "wikidata": "Q100157",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055482+00:00"
+    },
+    "chhattisgarh/dantewada": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Dantewada",
+      "wikidata": "Q100211",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055486+00:00"
+    },
+    "chhattisgarh/dhamtari": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Dhamtari",
+      "wikidata": "Q100190",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055491+00:00"
+    },
+    "chhattisgarh/durg": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Durg",
+      "wikidata": "Q100182",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055496+00:00"
+    },
+    "chhattisgarh/gariaband": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Gariaband",
+      "wikidata": "Q16961365",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055502+00:00"
+    },
+    "chhattisgarh/gaurela-pendra-marwahi": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Gaurela-Pendra-Marwahi",
+      "wikidata": "Q96584972",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055507+00:00"
+    },
+    "chhattisgarh/janjgir-champa": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Janjgir-Champa",
+      "wikidata": "Q2575633",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055512+00:00"
+    },
+    "chhattisgarh/jashpur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Jashpur",
+      "wikidata": "Q2577551",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055517+00:00"
+    },
+    "chhattisgarh/kabirdham": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Kabirdham",
+      "wikidata": "Q2450255",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055522+00:00"
+    },
+    "chhattisgarh/khairagarh-chhuikhadan-gandai": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Khairagarh-Chhuikhadan-Gandai",
+      "wikidata": "Q113485010",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055526+00:00"
+    },
+    "chhattisgarh/kondagaon": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Kondagaon",
+      "wikidata": "Q12420995",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055530+00:00"
+    },
+    "chhattisgarh/korba": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Korba",
+      "wikidata": "Q2299121",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055536+00:00"
+    },
+    "chhattisgarh/koriya": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Koriya",
+      "wikidata": "Q2295896",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055541+00:00"
+    },
+    "chhattisgarh/mahasamund": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Mahasamund",
+      "wikidata": "Q2450240",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055545+00:00"
+    },
+    "chhattisgarh/manendragarh-chirimiri-bharatpur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Manendragarh-Chirimiri-Bharatpur",
+      "wikidata": "Q108427451",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055550+00:00"
+    },
+    "chhattisgarh/mohla-manpur-ambagarh-chowki": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Mohla-Manpur-Ambagarh Chowki",
+      "wikidata": "Q108569901",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055566+00:00"
+    },
+    "chhattisgarh/mungeli": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Mungeli",
+      "wikidata": "Q13476249",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055571+00:00"
+    },
+    "chhattisgarh/narayanpur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Narayanpur",
+      "wikidata": "Q2322000",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055576+00:00"
+    },
+    "chhattisgarh/raigarh": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Raigarh",
+      "wikidata": "Q2286310",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055581+00:00"
+    },
+    "chhattisgarh/raipur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Raipur",
+      "wikidata": "Q2295914",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055586+00:00"
+    },
+    "chhattisgarh/rajnandgaon": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Rajnandgaon",
+      "wikidata": "Q2341800",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055591+00:00"
+    },
+    "chhattisgarh/sakti": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Sakti",
+      "wikidata": "Q108569905",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055596+00:00"
+    },
+    "chhattisgarh/sarangarh-bilaigarh": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Sarangarh-Bilaigarh",
+      "wikidata": "Q108569900",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055601+00:00"
+    },
+    "chhattisgarh/sukma": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Sukma",
+      "wikidata": "Q16933590",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055606+00:00"
+    },
+    "chhattisgarh/surajpur": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Surajpur",
+      "wikidata": "Q16938031",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055611+00:00"
+    },
+    "chhattisgarh/surguja": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Surguja",
+      "wikidata": "Q1805075",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055616+00:00"
+    },
+    "chhattisgarh/uttar-bastar-kanker": {
+      "state_name": "Chhattisgarh",
+      "district_name": "Uttar Bastar Kanker",
+      "wikidata": "Q2310530",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055621+00:00"
+    },
+    "dadra-and-nagar-haveli-and-daman-and-diu/dadra-and-nagar-haveli": {
+      "state_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "district_name": "Dadra and Nagar Haveli",
+      "wikidata": "Q46107",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055627+00:00"
+    },
+    "dadra-and-nagar-haveli-and-daman-and-diu/daman": {
+      "state_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "district_name": "Daman",
+      "wikidata": "Q1158197",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055632+00:00"
+    },
+    "dadra-and-nagar-haveli-and-daman-and-diu/diu": {
+      "state_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "district_name": "Diu",
+      "wikidata": "Q2552347",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055638+00:00"
+    },
+    "delhi/central-delhi": {
+      "state_name": "Delhi",
+      "district_name": "Central Delhi",
+      "wikidata": "Q107941",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055649+00:00"
+    },
+    "delhi/central-north-delhi": {
+      "state_name": "Delhi",
+      "district_name": "Central North Delhi",
+      "wikidata": "Q140804026",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055655+00:00"
+    },
+    "delhi/east-delhi": {
+      "state_name": "Delhi",
+      "district_name": "East Delhi",
+      "wikidata": "Q107960",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055660+00:00"
+    },
+    "delhi/new-delhi": {
+      "state_name": "Delhi",
+      "district_name": "New Delhi",
+      "wikidata": "Q8560886",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055664+00:00"
+    },
+    "delhi/north-delhi": {
+      "state_name": "Delhi",
+      "district_name": "North Delhi",
+      "wikidata": "Q693367",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055669+00:00"
+    },
+    "delhi/north-east-delhi": {
+      "state_name": "Delhi",
+      "district_name": "North East Delhi",
+      "wikidata": "Q429329",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055673+00:00"
+    },
+    "delhi/north-west-delhi": {
+      "state_name": "Delhi",
+      "district_name": "North West Delhi",
+      "wikidata": "Q766125",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055678+00:00"
+    },
+    "delhi/old-delhi": {
+      "state_name": "Delhi",
+      "district_name": "Old Delhi",
+      "wikidata": "Q140721912",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055682+00:00"
+    },
+    "delhi/outer-north-delhi": {
+      "state_name": "Delhi",
+      "district_name": "Outer North Delhi",
+      "wikidata": "Q140805546",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055687+00:00"
+    },
+    "delhi/south-delhi": {
+      "state_name": "Delhi",
+      "district_name": "South Delhi",
+      "wikidata": "Q2061938",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055692+00:00"
+    },
+    "delhi/south-east-delhi": {
+      "state_name": "Delhi",
+      "district_name": "South East Delhi",
+      "wikidata": "Q25553535",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055697+00:00"
+    },
+    "delhi/south-west-delhi": {
+      "state_name": "Delhi",
+      "district_name": "South West Delhi",
+      "wikidata": "Q2379189",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055702+00:00"
+    },
+    "delhi/west-delhi": {
+      "state_name": "Delhi",
+      "district_name": "West Delhi",
+      "wikidata": "Q549807",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055706+00:00"
+    },
+    "goa/kushavati": {
+      "state_name": "Goa",
+      "district_name": "Kushavati",
+      "wikidata": "Q137802695",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055711+00:00"
+    },
+    "goa/north-goa": {
+      "state_name": "Goa",
+      "district_name": "North Goa",
+      "wikidata": "Q108234",
+      "status": "done",
+      "attempts": 2,
+      "updated_at": "2026-12-25T09:07:45.420522+00:00",
+      "error": null,
+      "stats": {
+        "key": "goa/north-goa",
+        "osm_candidates": 696,
+        "wiki_items": 149,
+        "matched": 27,
+        "absorbed": 5,
+        "ranked_count": 34,
+        "total_places": 697,
+        "popularity_count": 34
+      }
+    },
+    "goa/south-goa": {
+      "state_name": "Goa",
+      "district_name": "South Goa",
+      "wikidata": "Q108244",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055721+00:00"
+    },
+    "gujarat/ahmedabad": {
+      "state_name": "Gujarat",
+      "district_name": "Ahmedabad",
+      "wikidata": "Q401686",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055726+00:00"
+    },
+    "gujarat/amreli": {
+      "state_name": "Gujarat",
+      "district_name": "Amreli",
+      "wikidata": "Q257946",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055730+00:00"
+    },
+    "gujarat/anand": {
+      "state_name": "Gujarat",
+      "district_name": "Anand",
+      "wikidata": "Q485683",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055734+00:00"
+    },
+    "gujarat/aravalli": {
+      "state_name": "Gujarat",
+      "district_name": "Aravalli",
+      "wikidata": "Q12175285",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055739+00:00"
+    },
+    "gujarat/banaskantha": {
+      "state_name": "Gujarat",
+      "district_name": "Banaskantha",
+      "wikidata": "Q806125",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055745+00:00"
+    },
+    "gujarat/bharuch": {
+      "state_name": "Gujarat",
+      "district_name": "Bharuch",
+      "wikidata": "Q854900",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055749+00:00"
+    },
+    "gujarat/bhavnagar": {
+      "state_name": "Gujarat",
+      "district_name": "Bhavnagar",
+      "wikidata": "Q854963",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055754+00:00"
+    },
+    "gujarat/botad": {
+      "state_name": "Gujarat",
+      "district_name": "Botad",
+      "wikidata": "Q14505072",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055759+00:00"
+    },
+    "gujarat/chhota-udaipur": {
+      "state_name": "Gujarat",
+      "district_name": "Chhota Udaipur",
+      "wikidata": "Q5979243",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055764+00:00"
+    },
+    "gujarat/dahod": {
+      "state_name": "Gujarat",
+      "district_name": "Dahod",
+      "wikidata": "Q186518",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055769+00:00"
+    },
+    "gujarat/dang": {
+      "state_name": "Gujarat",
+      "district_name": "Dang",
+      "wikidata": "Q1135616",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055774+00:00"
+    },
+    "gujarat/devbhumi-dwaraka": {
+      "state_name": "Gujarat",
+      "district_name": "Devbhumi Dwaraka",
+      "wikidata": "Q14594717",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055778+00:00"
+    },
+    "gujarat/gandhinagar": {
+      "state_name": "Gujarat",
+      "district_name": "Gandhinagar",
+      "wikidata": "Q1772860",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055783+00:00"
+    },
+    "gujarat/gir-somnath": {
+      "state_name": "Gujarat",
+      "district_name": "Gir Somnath",
+      "wikidata": "Q15244465",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055788+00:00"
+    },
+    "gujarat/jamnagar": {
+      "state_name": "Gujarat",
+      "district_name": "Jamnagar",
+      "wikidata": "Q2982118",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055795+00:00"
+    },
+    "gujarat/junagadh": {
+      "state_name": "Gujarat",
+      "district_name": "Junagadh",
+      "wikidata": "Q1797344",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055800+00:00"
+    },
+    "gujarat/kheda": {
+      "state_name": "Gujarat",
+      "district_name": "Kheda",
+      "wikidata": "Q1755463",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055806+00:00"
+    },
+    "gujarat/kutch": {
+      "state_name": "Gujarat",
+      "district_name": "Kutch",
+      "wikidata": "Q1063417",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055810+00:00"
+    },
+    "gujarat/mahesana": {
+      "state_name": "Gujarat",
+      "district_name": "Mahesana",
+      "wikidata": "Q2019694",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055816+00:00"
+    },
+    "gujarat/mahisagar": {
+      "state_name": "Gujarat",
+      "district_name": "Mahisagar",
+      "wikidata": "Q5706885",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055820+00:00"
+    },
+    "gujarat/morbi": {
+      "state_name": "Gujarat",
+      "district_name": "Morbi",
+      "wikidata": "Q5979727",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055825+00:00"
+    },
+    "gujarat/narmada": {
+      "state_name": "Gujarat",
+      "district_name": "Narmada",
+      "wikidata": "Q1797230",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055830+00:00"
+    },
+    "gujarat/navsari": {
+      "state_name": "Gujarat",
+      "district_name": "Navsari",
+      "wikidata": "Q1797349",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055835+00:00"
+    },
+    "gujarat/panchmahal": {
+      "state_name": "Gujarat",
+      "district_name": "Panchmahal",
+      "wikidata": "Q1781463",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055840+00:00"
+    },
+    "gujarat/patan": {
+      "state_name": "Gujarat",
+      "district_name": "Patan",
+      "wikidata": "Q1815269",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055844+00:00"
+    },
+    "gujarat/porbandar": {
+      "state_name": "Gujarat",
+      "district_name": "Porbandar",
+      "wikidata": "Q1772815",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055849+00:00"
+    },
+    "gujarat/rajkot": {
+      "state_name": "Gujarat",
+      "district_name": "Rajkot",
+      "wikidata": "Q1815245",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055853+00:00"
+    },
+    "gujarat/sabarkantha": {
+      "state_name": "Gujarat",
+      "district_name": "Sabarkantha",
+      "wikidata": "Q1772856",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055857+00:00"
+    },
+    "gujarat/surat": {
+      "state_name": "Gujarat",
+      "district_name": "Surat",
+      "wikidata": "Q1797317",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055863+00:00"
+    },
+    "gujarat/surendranagar": {
+      "state_name": "Gujarat",
+      "district_name": "Surendranagar",
+      "wikidata": "Q237535",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055867+00:00"
+    },
+    "gujarat/tapi": {
+      "state_name": "Gujarat",
+      "district_name": "Tapi",
+      "wikidata": "Q670165",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055872+00:00"
+    },
+    "gujarat/vadodara": {
+      "state_name": "Gujarat",
+      "district_name": "Vadodara",
+      "wikidata": "Q578285",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055876+00:00"
+    },
+    "gujarat/valsad": {
+      "state_name": "Gujarat",
+      "district_name": "Valsad",
+      "wikidata": "Q1946743",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055881+00:00"
+    },
+    "gujarat/vav-tharad": {
+      "state_name": "Gujarat",
+      "district_name": "Vav-Tharad",
+      "wikidata": "Q131621560",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055886+00:00"
+    },
+    "haryana/ambala": {
+      "state_name": "Haryana",
+      "district_name": "Ambala",
+      "wikidata": "Q2086226",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055892+00:00"
+    },
+    "haryana/bhiwani": {
+      "state_name": "Haryana",
+      "district_name": "Bhiwani",
+      "wikidata": "Q1852857",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055898+00:00"
+    },
+    "haryana/charkhi-dadri": {
+      "state_name": "Haryana",
+      "district_name": "Charkhi Dadri",
+      "wikidata": "Q28172110",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055902+00:00"
+    },
+    "haryana/faridabad": {
+      "state_name": "Haryana",
+      "district_name": "Faridabad",
+      "wikidata": "Q2086173",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055908+00:00"
+    },
+    "haryana/fatehabad": {
+      "state_name": "Haryana",
+      "district_name": "Fatehabad",
+      "wikidata": "Q2301753",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055913+00:00"
+    },
+    "haryana/gurgaon": {
+      "state_name": "Haryana",
+      "district_name": "Gurgaon",
+      "wikidata": "Q1815766",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055917+00:00"
+    },
+    "haryana/hisar": {
+      "state_name": "Haryana",
+      "district_name": "Hisar",
+      "wikidata": "Q1815773",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055922+00:00"
+    },
+    "haryana/jhajjar": {
+      "state_name": "Haryana",
+      "district_name": "Jhajjar",
+      "wikidata": "Q1948260",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055928+00:00"
+    },
+    "haryana/jind": {
+      "state_name": "Haryana",
+      "district_name": "Jind",
+      "wikidata": "Q268605",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055932+00:00"
+    },
+    "haryana/kaithal": {
+      "state_name": "Haryana",
+      "district_name": "Kaithal",
+      "wikidata": "Q614037",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055938+00:00"
+    },
+    "haryana/karnal": {
+      "state_name": "Haryana",
+      "district_name": "Karnal",
+      "wikidata": "Q607915",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055943+00:00"
+    },
+    "haryana/kurukshetra": {
+      "state_name": "Haryana",
+      "district_name": "Kurukshetra",
+      "wikidata": "Q980118",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055947+00:00"
+    },
+    "haryana/mahendragarh": {
+      "state_name": "Haryana",
+      "district_name": "Mahendragarh",
+      "wikidata": "Q684019",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055953+00:00"
+    },
+    "haryana/nuh": {
+      "state_name": "Haryana",
+      "district_name": "Nuh",
+      "wikidata": "Q2216696",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055959+00:00"
+    },
+    "haryana/palwal": {
+      "state_name": "Haryana",
+      "district_name": "Palwal",
+      "wikidata": "Q2724926",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055964+00:00"
+    },
+    "haryana/panchkula": {
+      "state_name": "Haryana",
+      "district_name": "Panchkula",
+      "wikidata": "Q1898143",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055968+00:00"
+    },
+    "haryana/panipat": {
+      "state_name": "Haryana",
+      "district_name": "Panipat",
+      "wikidata": "Q2086163",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055973+00:00"
+    },
+    "haryana/rewari": {
+      "state_name": "Haryana",
+      "district_name": "Rewari",
+      "wikidata": "Q2301759",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055978+00:00"
+    },
+    "haryana/rohtak": {
+      "state_name": "Haryana",
+      "district_name": "Rohtak",
+      "wikidata": "Q967388",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055982+00:00"
+    },
+    "haryana/sirsa": {
+      "state_name": "Haryana",
+      "district_name": "Sirsa",
+      "wikidata": "Q526101",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055987+00:00"
+    },
+    "haryana/sonipat": {
+      "state_name": "Haryana",
+      "district_name": "Sonipat",
+      "wikidata": "Q2241746",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055993+00:00"
+    },
+    "haryana/yamunanagar": {
+      "state_name": "Haryana",
+      "district_name": "Yamunanagar",
+      "wikidata": "Q1873644",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.055998+00:00"
+    },
+    "himachal-pradesh/bilaspur": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Bilaspur",
+      "wikidata": "Q1478939",
+      "status": "done",
+      "attempts": 2,
+      "updated_at": "2026-12-25T09:07:43.467007+00:00",
+      "error": null,
+      "stats": {
+        "key": "himachal-pradesh/bilaspur",
+        "osm_candidates": 11,
+        "wiki_items": 12,
+        "matched": 0,
+        "absorbed": 0,
+        "ranked_count": 11,
+        "total_places": 13,
+        "popularity_count": 11
+      }
+    },
+    "himachal-pradesh/chamba": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Chamba",
+      "wikidata": "Q1060614",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056010+00:00"
+    },
+    "himachal-pradesh/hamirpur": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Hamirpur",
+      "wikidata": "Q2086180",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056014+00:00"
+    },
+    "himachal-pradesh/kangra": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Kangra",
+      "wikidata": "Q727232",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056019+00:00"
+    },
+    "himachal-pradesh/kinnaur": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Kinnaur",
+      "wikidata": "Q1862950",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056024+00:00"
+    },
+    "himachal-pradesh/kullu": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Kullu",
+      "wikidata": "Q2980880",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056029+00:00"
+    },
+    "himachal-pradesh/lahaul-and-spiti": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Lahaul and Spiti",
+      "wikidata": "Q837595",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056034+00:00"
+    },
+    "himachal-pradesh/mandi": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Mandi",
+      "wikidata": "Q1892161",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056039+00:00"
+    },
+    "himachal-pradesh/shimla": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Shimla",
+      "wikidata": "Q1921404",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056044+00:00"
+    },
+    "himachal-pradesh/sirmaur": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Sirmaur",
+      "wikidata": "Q654331",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056049+00:00"
+    },
+    "himachal-pradesh/solan": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Solan",
+      "wikidata": "Q2980937",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056053+00:00"
+    },
+    "himachal-pradesh/una": {
+      "state_name": "Himachal Pradesh",
+      "district_name": "Una",
+      "wikidata": "Q2301741",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056058+00:00"
+    },
+    "jammu-and-kashmir/anantnag": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Anantnag",
+      "wikidata": "Q2982349",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056063+00:00"
+    },
+    "jammu-and-kashmir/bandipore": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Bandipore",
+      "wikidata": "Q2983553",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056068+00:00"
+    },
+    "jammu-and-kashmir/baramulla": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Baramulla",
+      "wikidata": "Q1912057",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056073+00:00"
+    },
+    "jammu-and-kashmir/budgam": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Budgam",
+      "wikidata": "Q2594218",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056079+00:00"
+    },
+    "jammu-and-kashmir/doda": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Doda",
+      "wikidata": "Q2298979",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056084+00:00"
+    },
+    "jammu-and-kashmir/ganderbal": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Ganderbal",
+      "wikidata": "Q2556028",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056089+00:00"
+    },
+    "jammu-and-kashmir/jammu": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Jammu",
+      "wikidata": "Q1947371",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056095+00:00"
+    },
+    "jammu-and-kashmir/kathua": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Kathua",
+      "wikidata": "Q2375700",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056101+00:00"
+    },
+    "jammu-and-kashmir/kishtwar": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Kishtwar",
+      "wikidata": "Q2321899",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056106+00:00"
+    },
+    "jammu-and-kashmir/kulgam": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Kulgam",
+      "wikidata": "Q2321867",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056111+00:00"
+    },
+    "jammu-and-kashmir/kupwara": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Kupwara",
+      "wikidata": "Q2297306",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056117+00:00"
+    },
+    "jammu-and-kashmir/poonch": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Poonch",
+      "wikidata": "Q2983134",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056123+00:00"
+    },
+    "jammu-and-kashmir/pulwama": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Pulwama",
+      "wikidata": "Q2085364",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056129+00:00"
+    },
+    "jammu-and-kashmir/rajouri": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Rajouri",
+      "wikidata": "Q544279",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056134+00:00"
+    },
+    "jammu-and-kashmir/ramban": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Ramban",
+      "wikidata": "Q2321939",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056139+00:00"
+    },
+    "jammu-and-kashmir/reasi": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Reasi",
+      "wikidata": "Q2321956",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056144+00:00"
+    },
+    "jammu-and-kashmir/samba": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Samba",
+      "wikidata": "Q1117086",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056151+00:00"
+    },
+    "jammu-and-kashmir/shopian": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Shopian",
+      "wikidata": "Q2073646",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056156+00:00"
+    },
+    "jammu-and-kashmir/srinagar": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Srinagar",
+      "wikidata": "Q1506029",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056161+00:00"
+    },
+    "jammu-and-kashmir/udhampur": {
+      "state_name": "Jammu and Kashmir",
+      "district_name": "Udhampur",
+      "wikidata": "Q1947311",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056167+00:00"
+    },
+    "jharkhand/bokaro": {
+      "state_name": "Jharkhand",
+      "district_name": "Bokaro",
+      "wikidata": "Q2295925",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056173+00:00"
+    },
+    "jharkhand/chatra": {
+      "state_name": "Jharkhand",
+      "district_name": "Chatra",
+      "wikidata": "Q1979499",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056178+00:00"
+    },
+    "jharkhand/deoghar": {
+      "state_name": "Jharkhand",
+      "district_name": "Deoghar",
+      "wikidata": "Q2030017",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056182+00:00"
+    },
+    "jharkhand/dhanbad": {
+      "state_name": "Jharkhand",
+      "district_name": "Dhanbad",
+      "wikidata": "Q2240791",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056187+00:00"
+    },
+    "jharkhand/dumka": {
+      "state_name": "Jharkhand",
+      "district_name": "Dumka",
+      "wikidata": "Q2577657",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056192+00:00"
+    },
+    "jharkhand/east-singhbhum": {
+      "state_name": "Jharkhand",
+      "district_name": "East Singhbhum",
+      "wikidata": "Q2452921",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056197+00:00"
+    },
+    "jharkhand/garhwa": {
+      "state_name": "Jharkhand",
+      "district_name": "Garhwa",
+      "wikidata": "Q2302076",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056202+00:00"
+    },
+    "jharkhand/giridih": {
+      "state_name": "Jharkhand",
+      "district_name": "Giridih",
+      "wikidata": "Q2302065",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056207+00:00"
+    },
+    "jharkhand/godda": {
+      "state_name": "Jharkhand",
+      "district_name": "Godda",
+      "wikidata": "Q638980",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056212+00:00"
+    },
+    "jharkhand/gumla": {
+      "state_name": "Jharkhand",
+      "district_name": "Gumla",
+      "wikidata": "Q2295865",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056217+00:00"
+    },
+    "jharkhand/hazaribagh": {
+      "state_name": "Jharkhand",
+      "district_name": "Hazaribagh",
+      "wikidata": "Q1945416",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056223+00:00"
+    },
+    "jharkhand/jamtara": {
+      "state_name": "Jharkhand",
+      "district_name": "Jamtara",
+      "wikidata": "Q2980986",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056227+00:00"
+    },
+    "jharkhand/khunti": {
+      "state_name": "Jharkhand",
+      "district_name": "Khunti",
+      "wikidata": "Q367344",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056231+00:00"
+    },
+    "jharkhand/kodarma": {
+      "state_name": "Jharkhand",
+      "district_name": "Kodarma",
+      "wikidata": "Q2085480",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056236+00:00"
+    },
+    "jharkhand/latehar": {
+      "state_name": "Jharkhand",
+      "district_name": "Latehar",
+      "wikidata": "Q2244762",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056241+00:00"
+    },
+    "jharkhand/lohardaga": {
+      "state_name": "Jharkhand",
+      "district_name": "Lohardaga",
+      "wikidata": "Q1948301",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056247+00:00"
+    },
+    "jharkhand/pakur": {
+      "state_name": "Jharkhand",
+      "district_name": "Pakur",
+      "wikidata": "Q2295930",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056251+00:00"
+    },
+    "jharkhand/palamu": {
+      "state_name": "Jharkhand",
+      "district_name": "Palamu",
+      "wikidata": "Q1797254",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056256+00:00"
+    },
+    "jharkhand/ramgarh": {
+      "state_name": "Jharkhand",
+      "district_name": "Ramgarh",
+      "wikidata": "Q2663612",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056263+00:00"
+    },
+    "jharkhand/ranchi": {
+      "state_name": "Jharkhand",
+      "district_name": "Ranchi",
+      "wikidata": "Q1947380",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056268+00:00"
+    },
+    "jharkhand/sahibganj": {
+      "state_name": "Jharkhand",
+      "district_name": "Sahibganj",
+      "wikidata": "Q767878",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056273+00:00"
+    },
+    "jharkhand/seraikela-kharsawan": {
+      "state_name": "Jharkhand",
+      "district_name": "Seraikela-Kharsawan",
+      "wikidata": "Q2362658",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056278+00:00"
+    },
+    "jharkhand/simdega": {
+      "state_name": "Jharkhand",
+      "district_name": "Simdega",
+      "wikidata": "Q2597889",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056284+00:00"
+    },
+    "jharkhand/west-singhbhum": {
+      "state_name": "Jharkhand",
+      "district_name": "West Singhbhum",
+      "wikidata": "Q1950527",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056289+00:00"
+    },
+    "karnataka/bagalkote": {
+      "state_name": "Karnataka",
+      "district_name": "Bagalkote",
+      "wikidata": "Q1910231",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056296+00:00"
+    },
+    "karnataka/ballari": {
+      "state_name": "Karnataka",
+      "district_name": "Ballari",
+      "wikidata": "Q1791926",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056301+00:00"
+    },
+    "karnataka/belagavi": {
+      "state_name": "Karnataka",
+      "district_name": "Belagavi",
+      "wikidata": "Q815464",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056307+00:00"
+    },
+    "karnataka/bengaluru-north": {
+      "state_name": "Karnataka",
+      "district_name": "Bengaluru North",
+      "wikidata": "Q806464",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056312+00:00"
+    },
+    "karnataka/bengaluru-south": {
+      "state_name": "Karnataka",
+      "district_name": "Bengaluru South",
+      "wikidata": "Q427679",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056318+00:00"
+    },
+    "karnataka/bengaluru-urban": {
+      "state_name": "Karnataka",
+      "district_name": "Bengaluru Urban",
+      "wikidata": "Q806463",
+      "status": "done",
+      "attempts": 2,
+      "updated_at": "2026-12-25T09:07:43.460722+00:00",
+      "error": null,
+      "stats": {
+        "key": "karnataka/bengaluru-urban",
+        "osm_candidates": 1905,
+        "wiki_items": 455,
+        "matched": 43,
+        "absorbed": 53,
+        "ranked_count": 33,
+        "total_places": 1843,
+        "popularity_count": 33
+      }
+    },
+    "karnataka/bidar": {
+      "state_name": "Karnataka",
+      "district_name": "Bidar",
+      "wikidata": "Q1790568",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056329+00:00"
+    },
+    "karnataka/chamarajanagar": {
+      "state_name": "Karnataka",
+      "district_name": "Chamarajanagar",
+      "wikidata": "Q862912",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056334+00:00"
+    },
+    "karnataka/chikkaballapura": {
+      "state_name": "Karnataka",
+      "district_name": "Chikkaballapura",
+      "wikidata": "Q1072629",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056340+00:00"
+    },
+    "karnataka/chikkamagaluru": {
+      "state_name": "Karnataka",
+      "district_name": "Chikkamagaluru",
+      "wikidata": "Q743077",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056345+00:00"
+    },
+    "karnataka/chitradurga": {
+      "state_name": "Karnataka",
+      "district_name": "Chitradurga",
+      "wikidata": "Q165264",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056349+00:00"
+    },
+    "karnataka/coorg": {
+      "state_name": "Karnataka",
+      "district_name": "Coorg",
+      "wikidata": "Q1553185",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056355+00:00"
+    },
+    "karnataka/dakshina-kannada": {
+      "state_name": "Karnataka",
+      "district_name": "Dakshina Kannada",
+      "wikidata": "Q950571",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056359+00:00"
+    },
+    "karnataka/davanagere": {
+      "state_name": "Karnataka",
+      "district_name": "Davanagere",
+      "wikidata": "Q1863214",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056365+00:00"
+    },
+    "karnataka/dharwad": {
+      "state_name": "Karnataka",
+      "district_name": "Dharwad",
+      "wikidata": "Q1790904",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056370+00:00"
+    },
+    "karnataka/gadag": {
+      "state_name": "Karnataka",
+      "district_name": "Gadag",
+      "wikidata": "Q2353931",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056375+00:00"
+    },
+    "karnataka/hassan": {
+      "state_name": "Karnataka",
+      "district_name": "Hassan",
+      "wikidata": "Q956732",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056380+00:00"
+    },
+    "karnataka/haveri": {
+      "state_name": "Karnataka",
+      "district_name": "Haveri",
+      "wikidata": "Q765481",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056385+00:00"
+    },
+    "karnataka/kalaburagi": {
+      "state_name": "Karnataka",
+      "district_name": "Kalaburagi",
+      "wikidata": "Q2641873",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056391+00:00"
+    },
+    "karnataka/kolar": {
+      "state_name": "Karnataka",
+      "district_name": "Kolar",
+      "wikidata": "Q2509866",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056397+00:00"
+    },
+    "karnataka/koppal": {
+      "state_name": "Karnataka",
+      "district_name": "Koppal",
+      "wikidata": "Q956387",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056403+00:00"
+    },
+    "karnataka/mandya": {
+      "state_name": "Karnataka",
+      "district_name": "Mandya",
+      "wikidata": "Q2768290",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056408+00:00"
+    },
+    "karnataka/mysuru": {
+      "state_name": "Karnataka",
+      "district_name": "Mysuru",
+      "wikidata": "Q591781",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056414+00:00"
+    },
+    "karnataka/raichur": {
+      "state_name": "Karnataka",
+      "district_name": "Raichur",
+      "wikidata": "Q1430830",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056419+00:00"
+    },
+    "karnataka/shimoga": {
+      "state_name": "Karnataka",
+      "district_name": "Shimoga",
+      "wikidata": "Q2981389",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056424+00:00"
+    },
+    "karnataka/tumakuru": {
+      "state_name": "Karnataka",
+      "district_name": "Tumakuru",
+      "wikidata": "Q1301635",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056429+00:00"
+    },
+    "karnataka/udupi": {
+      "state_name": "Karnataka",
+      "district_name": "Udupi",
+      "wikidata": "Q1483337",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056434+00:00"
+    },
+    "karnataka/uttara-kannada": {
+      "state_name": "Karnataka",
+      "district_name": "Uttara Kannada",
+      "wikidata": "Q579205",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056439+00:00"
+    },
+    "karnataka/vijayanagara": {
+      "state_name": "Karnataka",
+      "district_name": "Vijayanagara",
+      "wikidata": "Q104876850",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056444+00:00"
+    },
+    "karnataka/vijayapura": {
+      "state_name": "Karnataka",
+      "district_name": "Vijayapura",
+      "wikidata": "Q83108",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056449+00:00"
+    },
+    "karnataka/yadgir": {
+      "state_name": "Karnataka",
+      "district_name": "Yadgir",
+      "wikidata": "Q1786949",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056454+00:00"
+    },
+    "kerala/alamkode-grama-panchayath-malappuram": {
+      "state_name": "Kerala",
+      "district_name": "Alamkode Grama Panchayath, Malappuram",
+      "wikidata": null,
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056458+00:00"
+    },
+    "kerala/alappuzha": {
+      "state_name": "Kerala",
+      "district_name": "Alappuzha",
+      "wikidata": "Q928959",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056463+00:00"
+    },
+    "kerala/ernakulam": {
+      "state_name": "Kerala",
+      "district_name": "Ernakulam",
+      "wikidata": "Q1356097",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056467+00:00"
+    },
+    "kerala/idukki": {
+      "state_name": "Kerala",
+      "district_name": "Idukki",
+      "wikidata": "Q301821",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056472+00:00"
+    },
+    "kerala/kannur": {
+      "state_name": "Kerala",
+      "district_name": "Kannur",
+      "wikidata": "Q2980652",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056524+00:00"
+    },
+    "kerala/kasaragod": {
+      "state_name": "Kerala",
+      "district_name": "Kasaragod",
+      "wikidata": "Q1419703",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056530+00:00"
+    },
+    "kerala/kollam": {
+      "state_name": "Kerala",
+      "district_name": "Kollam",
+      "wikidata": "Q1356124",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056535+00:00"
+    },
+    "kerala/kottayam": {
+      "state_name": "Kerala",
+      "district_name": "Kottayam",
+      "wikidata": "Q1353354",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056540+00:00"
+    },
+    "kerala/kozhikode": {
+      "state_name": "Kerala",
+      "district_name": "Kozhikode",
+      "wikidata": "Q1142979",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056545+00:00"
+    },
+    "kerala/malappuram": {
+      "state_name": "Kerala",
+      "district_name": "Malappuram",
+      "wikidata": "Q1030918",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056551+00:00"
+    },
+    "kerala/palakkad": {
+      "state_name": "Kerala",
+      "district_name": "Palakkad",
+      "wikidata": "Q1535742",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056555+00:00"
+    },
+    "kerala/pathanamthitta": {
+      "state_name": "Kerala",
+      "district_name": "Pathanamthitta",
+      "wikidata": "Q634935",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056560+00:00"
+    },
+    "kerala/thiruvananthapuram": {
+      "state_name": "Kerala",
+      "district_name": "Thiruvananthapuram",
+      "wikidata": "Q162612",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056579+00:00"
+    },
+    "kerala/thrissur": {
+      "state_name": "Kerala",
+      "district_name": "Thrissur",
+      "wikidata": "Q2429655",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056585+00:00"
+    },
+    "kerala/wayanad": {
+      "state_name": "Kerala",
+      "district_name": "Wayanad",
+      "wikidata": "Q1364427",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056595+00:00"
+    },
+    "ladakh/drass": {
+      "state_name": "Ladakh",
+      "district_name": "Drass",
+      "wikidata": "Q130265763",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056600+00:00"
+    },
+    "ladakh/kargil": {
+      "state_name": "Ladakh",
+      "district_name": "Kargil",
+      "wikidata": "Q1650798",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056605+00:00"
+    },
+    "ladakh/leh": {
+      "state_name": "Ladakh",
+      "district_name": "Leh",
+      "wikidata": "Q1921210",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056609+00:00"
+    },
+    "ladakh/nubra": {
+      "state_name": "Ladakh",
+      "district_name": "Nubra",
+      "wikidata": "Q130265765",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056612+00:00"
+    },
+    "ladakh/sankoo": {
+      "state_name": "Ladakh",
+      "district_name": "Sankoo",
+      "wikidata": "Q141800218",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056617+00:00"
+    },
+    "ladakh/sham": {
+      "state_name": "Ladakh",
+      "district_name": "Sham",
+      "wikidata": "Q130265764",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056621+00:00"
+    },
+    "ladakh/zanskar": {
+      "state_name": "Ladakh",
+      "district_name": "Zanskar",
+      "wikidata": "Q147011",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056625+00:00"
+    },
+    "lakshadweep/lakshadweep": {
+      "state_name": "Lakshadweep",
+      "district_name": "Lakshadweep",
+      "wikidata": "Q10784153",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056632+00:00"
+    },
+    "madhya-pradesh/agar-malwa": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Agar Malwa",
+      "wikidata": "Q15732396",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056640+00:00"
+    },
+    "madhya-pradesh/alirajpur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Alirajpur",
+      "wikidata": "Q2667586",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056645+00:00"
+    },
+    "madhya-pradesh/anuppur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Anuppur",
+      "wikidata": "Q2299093",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056649+00:00"
+    },
+    "madhya-pradesh/ashoknagar": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Ashoknagar",
+      "wikidata": "Q2246416",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056654+00:00"
+    },
+    "madhya-pradesh/balaghat": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Balaghat",
+      "wikidata": "Q641904",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056659+00:00"
+    },
+    "madhya-pradesh/barwani": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Barwani",
+      "wikidata": "Q2126754",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056663+00:00"
+    },
+    "madhya-pradesh/betul": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Betul",
+      "wikidata": "Q1815279",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056667+00:00"
+    },
+    "madhya-pradesh/bhind": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Bhind",
+      "wikidata": "Q2341700",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056671+00:00"
+    },
+    "madhya-pradesh/bhopal": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Bhopal",
+      "wikidata": "Q1797245",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056675+00:00"
+    },
+    "madhya-pradesh/burhanpur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Burhanpur",
+      "wikidata": "Q2125592",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056680+00:00"
+    },
+    "madhya-pradesh/chhatarpur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Chhatarpur",
+      "wikidata": "Q2449785",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056685+00:00"
+    },
+    "madhya-pradesh/chhindwara": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Chhindwara",
+      "wikidata": "Q1986096",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056689+00:00"
+    },
+    "madhya-pradesh/damoh": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Damoh",
+      "wikidata": "Q2479331",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056693+00:00"
+    },
+    "madhya-pradesh/datia": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Datia",
+      "wikidata": "Q2206266",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056697+00:00"
+    },
+    "madhya-pradesh/dewas": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Dewas",
+      "wikidata": "Q2025998",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056702+00:00"
+    },
+    "madhya-pradesh/dhar": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Dhar",
+      "wikidata": "Q2299069",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056706+00:00"
+    },
+    "madhya-pradesh/dindori": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Dindori",
+      "wikidata": "Q2398551",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056710+00:00"
+    },
+    "madhya-pradesh/guna": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Guna",
+      "wikidata": "Q930027",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056714+00:00"
+    },
+    "madhya-pradesh/gwalior": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Gwalior",
+      "wikidata": "Q2085310",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056718+00:00"
+    },
+    "madhya-pradesh/harda": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Harda",
+      "wikidata": "Q2173003",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056723+00:00"
+    },
+    "madhya-pradesh/indore": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Indore",
+      "wikidata": "Q742938",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056727+00:00"
+    },
+    "madhya-pradesh/jabalpur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Jabalpur",
+      "wikidata": "Q632093",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056732+00:00"
+    },
+    "madhya-pradesh/jhabua": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Jhabua",
+      "wikidata": "Q2085336",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056736+00:00"
+    },
+    "madhya-pradesh/katni": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Katni",
+      "wikidata": "Q746441",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056741+00:00"
+    },
+    "madhya-pradesh/khandwa": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Khandwa",
+      "wikidata": "Q2085436",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056745+00:00"
+    },
+    "madhya-pradesh/khargone": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Khargone",
+      "wikidata": "Q2273900",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056750+00:00"
+    },
+    "madhya-pradesh/maihar": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Maihar",
+      "wikidata": "Q111675213",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056755+00:00"
+    },
+    "madhya-pradesh/mandla": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Mandla",
+      "wikidata": "Q2341670",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056759+00:00"
+    },
+    "madhya-pradesh/mandsaur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Mandsaur",
+      "wikidata": "Q1870014",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056764+00:00"
+    },
+    "madhya-pradesh/mauganj": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Mauganj",
+      "wikidata": "Q122417864",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056768+00:00"
+    },
+    "madhya-pradesh/morena": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Morena",
+      "wikidata": "Q2341467",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056771+00:00"
+    },
+    "madhya-pradesh/narmadapuram": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Narmadapuram",
+      "wikidata": "Q620801",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056775+00:00"
+    },
+    "madhya-pradesh/narsinghpur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Narsinghpur",
+      "wikidata": "Q2341616",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056780+00:00"
+    },
+    "madhya-pradesh/neemuch": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Neemuch",
+      "wikidata": "Q2341713",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056783+00:00"
+    },
+    "madhya-pradesh/niwari": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Niwari",
+      "wikidata": "Q63563797",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056788+00:00"
+    },
+    "madhya-pradesh/pandhurna": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Pandhurna",
+      "wikidata": "Q123286184",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056792+00:00"
+    },
+    "madhya-pradesh/panna": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Panna",
+      "wikidata": "Q2341630",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056795+00:00"
+    },
+    "madhya-pradesh/raisen": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Raisen",
+      "wikidata": "Q1815223",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056799+00:00"
+    },
+    "madhya-pradesh/rajgarh": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Rajgarh",
+      "wikidata": "Q1833306",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056803+00:00"
+    },
+    "madhya-pradesh/ratlam": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Ratlam",
+      "wikidata": "Q2299164",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056807+00:00"
+    },
+    "madhya-pradesh/rewa": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Rewa",
+      "wikidata": "Q526862",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056811+00:00"
+    },
+    "madhya-pradesh/sagar": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Sagar",
+      "wikidata": "Q2085421",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056815+00:00"
+    },
+    "madhya-pradesh/satna": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Satna",
+      "wikidata": "Q2577924",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056820+00:00"
+    },
+    "madhya-pradesh/sehore": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Sehore",
+      "wikidata": "Q2299029",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056824+00:00"
+    },
+    "madhya-pradesh/seoni": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Seoni",
+      "wikidata": "Q2221184",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056831+00:00"
+    },
+    "madhya-pradesh/shahdol": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Shahdol",
+      "wikidata": "Q2085464",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056836+00:00"
+    },
+    "madhya-pradesh/shajapur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Shajapur",
+      "wikidata": "Q2449803",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056841+00:00"
+    },
+    "madhya-pradesh/sheopur": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Sheopur",
+      "wikidata": "Q620105",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056845+00:00"
+    },
+    "madhya-pradesh/shivpuri": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Shivpuri",
+      "wikidata": "Q2299042",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056849+00:00"
+    },
+    "madhya-pradesh/sidhi": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Sidhi",
+      "wikidata": "Q2449793",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056854+00:00"
+    },
+    "madhya-pradesh/singrauli": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Singrauli",
+      "wikidata": "Q2668638",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056858+00:00"
+    },
+    "madhya-pradesh/tikamgarh": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Tikamgarh",
+      "wikidata": "Q2449760",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056862+00:00"
+    },
+    "madhya-pradesh/ujjain": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Ujjain",
+      "wikidata": "Q892641",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056866+00:00"
+    },
+    "madhya-pradesh/umaria": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Umaria",
+      "wikidata": "Q620297",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056871+00:00"
+    },
+    "madhya-pradesh/vidisha": {
+      "state_name": "Madhya Pradesh",
+      "district_name": "Vidisha",
+      "wikidata": "Q1815253",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056875+00:00"
+    },
+    "maharashtra/ahilyanagar": {
+      "state_name": "Maharashtra",
+      "district_name": "Ahilyanagar",
+      "wikidata": "Q401744",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056880+00:00"
+    },
+    "maharashtra/akola": {
+      "state_name": "Maharashtra",
+      "district_name": "Akola",
+      "wikidata": "Q520510",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056885+00:00"
+    },
+    "maharashtra/amravati": {
+      "state_name": "Maharashtra",
+      "district_name": "Amravati",
+      "wikidata": "Q1771774",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056890+00:00"
+    },
+    "maharashtra/beed": {
+      "state_name": "Maharashtra",
+      "district_name": "Beed",
+      "wikidata": "Q814037",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056894+00:00"
+    },
+    "maharashtra/bhandara": {
+      "state_name": "Maharashtra",
+      "district_name": "Bhandara",
+      "wikidata": "Q1813857",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056899+00:00"
+    },
+    "maharashtra/buldhana": {
+      "state_name": "Maharashtra",
+      "district_name": "Buldhana",
+      "wikidata": "Q47929",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056905+00:00"
+    },
+    "maharashtra/chandrapur": {
+      "state_name": "Maharashtra",
+      "district_name": "Chandrapur",
+      "wikidata": "Q1797274",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056909+00:00"
+    },
+    "maharashtra/chhatrapati-sambhajinagar": {
+      "state_name": "Maharashtra",
+      "district_name": "Chhatrapati Sambhajinagar",
+      "wikidata": "Q592942",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056913+00:00"
+    },
+    "maharashtra/dharashiv": {
+      "state_name": "Maharashtra",
+      "district_name": "Dharashiv",
+      "wikidata": "Q1647186",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056917+00:00"
+    },
+    "maharashtra/dhule": {
+      "state_name": "Maharashtra",
+      "district_name": "Dhule",
+      "wikidata": "Q1797383",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056922+00:00"
+    },
+    "maharashtra/gadchiroli": {
+      "state_name": "Maharashtra",
+      "district_name": "Gadchiroli",
+      "wikidata": "Q1804847",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056926+00:00"
+    },
+    "maharashtra/gondiya": {
+      "state_name": "Maharashtra",
+      "district_name": "Gondiya",
+      "wikidata": "Q1917227",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056931+00:00"
+    },
+    "maharashtra/hingoli": {
+      "state_name": "Maharashtra",
+      "district_name": "Hingoli",
+      "wikidata": "Q2087615",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056935+00:00"
+    },
+    "maharashtra/jalgaon": {
+      "state_name": "Maharashtra",
+      "district_name": "Jalgaon",
+      "wikidata": "Q1797291",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056939+00:00"
+    },
+    "maharashtra/jalna": {
+      "state_name": "Maharashtra",
+      "district_name": "Jalna",
+      "wikidata": "Q1804863",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056944+00:00"
+    },
+    "maharashtra/kolhapur": {
+      "state_name": "Maharashtra",
+      "district_name": "Kolhapur",
+      "wikidata": "Q1797312",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056949+00:00"
+    },
+    "maharashtra/latur": {
+      "state_name": "Maharashtra",
+      "district_name": "Latur",
+      "wikidata": "Q1948713",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056953+00:00"
+    },
+    "maharashtra/mumbai-city": {
+      "state_name": "Maharashtra",
+      "district_name": "Mumbai City",
+      "wikidata": "Q2341660",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056958+00:00"
+    },
+    "maharashtra/mumbai-suburban": {
+      "state_name": "Maharashtra",
+      "district_name": "Mumbai Suburban",
+      "wikidata": "Q2085374",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056963+00:00"
+    },
+    "maharashtra/nagpur": {
+      "state_name": "Maharashtra",
+      "district_name": "Nagpur",
+      "wikidata": "Q1797367",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056968+00:00"
+    },
+    "maharashtra/nanded": {
+      "state_name": "Maharashtra",
+      "district_name": "Nanded",
+      "wikidata": "Q692389",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056973+00:00"
+    },
+    "maharashtra/nandurbar": {
+      "state_name": "Maharashtra",
+      "district_name": "Nandurbar",
+      "wikidata": "Q1623525",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056978+00:00"
+    },
+    "maharashtra/nashik": {
+      "state_name": "Maharashtra",
+      "district_name": "Nashik",
+      "wikidata": "Q1797269",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056982+00:00"
+    },
+    "maharashtra/palghar": {
+      "state_name": "Maharashtra",
+      "district_name": "Palghar",
+      "wikidata": "Q18003119",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056987+00:00"
+    },
+    "maharashtra/parbhani": {
+      "state_name": "Maharashtra",
+      "district_name": "Parbhani",
+      "wikidata": "Q1797389",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056991+00:00"
+    },
+    "maharashtra/pune": {
+      "state_name": "Maharashtra",
+      "district_name": "Pune",
+      "wikidata": "Q1797336",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.056996+00:00"
+    },
+    "maharashtra/raigad": {
+      "state_name": "Maharashtra",
+      "district_name": "Raigad",
+      "wikidata": "Q2019683",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057001+00:00"
+    },
+    "maharashtra/ratnagiri": {
+      "state_name": "Maharashtra",
+      "district_name": "Ratnagiri",
+      "wikidata": "Q1771768",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057006+00:00"
+    },
+    "maharashtra/sangli": {
+      "state_name": "Maharashtra",
+      "district_name": "Sangli",
+      "wikidata": "Q1425060",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057011+00:00"
+    },
+    "maharashtra/satara": {
+      "state_name": "Maharashtra",
+      "district_name": "Satara",
+      "wikidata": "Q1135612",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057016+00:00"
+    },
+    "maharashtra/sindhudurg": {
+      "state_name": "Maharashtra",
+      "district_name": "Sindhudurg",
+      "wikidata": "Q768332",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057020+00:00"
+    },
+    "maharashtra/solapur": {
+      "state_name": "Maharashtra",
+      "district_name": "Solapur",
+      "wikidata": "Q1797263",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057025+00:00"
+    },
+    "maharashtra/thane": {
+      "state_name": "Maharashtra",
+      "district_name": "Thane",
+      "wikidata": "Q943099",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057030+00:00"
+    },
+    "maharashtra/wardha": {
+      "state_name": "Maharashtra",
+      "district_name": "Wardha",
+      "wikidata": "Q980608",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057034+00:00"
+    },
+    "maharashtra/washim": {
+      "state_name": "Maharashtra",
+      "district_name": "Washim",
+      "wikidata": "Q1804858",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057038+00:00"
+    },
+    "maharashtra/yavatmal": {
+      "state_name": "Maharashtra",
+      "district_name": "Yavatmal",
+      "wikidata": "Q1804852",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057043+00:00"
+    },
+    "manipur/bishnupur": {
+      "state_name": "Manipur",
+      "district_name": "Bishnupur",
+      "wikidata": "Q938190",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057047+00:00"
+    },
+    "manipur/chandel": {
+      "state_name": "Manipur",
+      "district_name": "Chandel",
+      "wikidata": "Q2301769",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057052+00:00"
+    },
+    "manipur/churachandpur": {
+      "state_name": "Manipur",
+      "district_name": "Churachandpur",
+      "wikidata": "Q2577281",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057056+00:00"
+    },
+    "manipur/imphal-east": {
+      "state_name": "Manipur",
+      "district_name": "Imphal East",
+      "wikidata": "Q1916666",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057061+00:00"
+    },
+    "manipur/imphal-west": {
+      "state_name": "Manipur",
+      "district_name": "Imphal West",
+      "wikidata": "Q1822188",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057066+00:00"
+    },
+    "manipur/jiribam": {
+      "state_name": "Manipur",
+      "district_name": "Jiribam",
+      "wikidata": "Q28419387",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057071+00:00"
+    },
+    "manipur/kakching": {
+      "state_name": "Manipur",
+      "district_name": "Kakching",
+      "wikidata": "Q28173825",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057075+00:00"
+    },
+    "manipur/kamjong": {
+      "state_name": "Manipur",
+      "district_name": "Kamjong",
+      "wikidata": "Q28419390",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057079+00:00"
+    },
+    "manipur/kangpokpi": {
+      "state_name": "Manipur",
+      "district_name": "Kangpokpi",
+      "wikidata": "Q28419386",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057084+00:00"
+    },
+    "manipur/noney": {
+      "state_name": "Manipur",
+      "district_name": "Noney",
+      "wikidata": "Q28419389",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057089+00:00"
+    },
+    "manipur/pherzawl": {
+      "state_name": "Manipur",
+      "district_name": "Pherzawl",
+      "wikidata": "Q28173809",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057093+00:00"
+    },
+    "manipur/senapati": {
+      "state_name": "Manipur",
+      "district_name": "Senapati",
+      "wikidata": "Q2301706",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057098+00:00"
+    },
+    "manipur/tamenglong": {
+      "state_name": "Manipur",
+      "district_name": "Tamenglong",
+      "wikidata": "Q2301717",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057102+00:00"
+    },
+    "manipur/tengnoupal": {
+      "state_name": "Manipur",
+      "district_name": "Tengnoupal",
+      "wikidata": "Q28419388",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057107+00:00"
+    },
+    "manipur/thoubal": {
+      "state_name": "Manipur",
+      "district_name": "Thoubal",
+      "wikidata": "Q2086198",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057112+00:00"
+    },
+    "manipur/ukhrul": {
+      "state_name": "Manipur",
+      "district_name": "Ukhrul",
+      "wikidata": "Q735101",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057116+00:00"
+    },
+    "meghalaya/east-garo-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "East Garo Hills",
+      "wikidata": "Q2085455",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057120+00:00"
+    },
+    "meghalaya/east-jaintia-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "East Jaintia Hills",
+      "wikidata": "Q15923776",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057125+00:00"
+    },
+    "meghalaya/east-khasi-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "East Khasi Hills",
+      "wikidata": "Q1945304",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057129+00:00"
+    },
+    "meghalaya/eastern-west-khasi-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "Eastern West Khasi Hills",
+      "wikidata": "Q110442602",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057134+00:00"
+    },
+    "meghalaya/north-garo-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "North Garo Hills",
+      "wikidata": "Q7055466",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057137+00:00"
+    },
+    "meghalaya/ri-bhoi": {
+      "state_name": "Meghalaya",
+      "district_name": "Ri-Bhoi",
+      "wikidata": "Q1884672",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057142+00:00"
+    },
+    "meghalaya/south-garo-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "South Garo Hills",
+      "wikidata": "Q2329228",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057147+00:00"
+    },
+    "meghalaya/south-west-garo-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "South West Garo Hills",
+      "wikidata": "Q15961576",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057152+00:00"
+    },
+    "meghalaya/south-west-khasi-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "South West Khasi Hills",
+      "wikidata": "Q15923741",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057156+00:00"
+    },
+    "meghalaya/west-garo-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "West Garo Hills",
+      "wikidata": "Q2329181",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057160+00:00"
+    },
+    "meghalaya/west-jaintia-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "West Jaintia Hills",
+      "wikidata": "Q13181190",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057165+00:00"
+    },
+    "meghalaya/west-khasi-hills": {
+      "state_name": "Meghalaya",
+      "district_name": "West Khasi Hills",
+      "wikidata": "Q2064752",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057169+00:00"
+    },
+    "mizoram/aizawl": {
+      "state_name": "Mizoram",
+      "district_name": "Aizawl",
+      "wikidata": "Q1947322",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057174+00:00"
+    },
+    "mizoram/champhai": {
+      "state_name": "Mizoram",
+      "district_name": "Champhai",
+      "wikidata": "Q1965256",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057180+00:00"
+    },
+    "mizoram/hnahthial": {
+      "state_name": "Mizoram",
+      "district_name": "Hnahthial",
+      "wikidata": "Q86882590",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057185+00:00"
+    },
+    "mizoram/khawzawl": {
+      "state_name": "Mizoram",
+      "district_name": "Khawzawl",
+      "wikidata": "Q86882591",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057190+00:00"
+    },
+    "mizoram/kolasib": {
+      "state_name": "Mizoram",
+      "district_name": "Kolasib",
+      "wikidata": "Q1947343",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057194+00:00"
+    },
+    "mizoram/lawngtlai": {
+      "state_name": "Mizoram",
+      "district_name": "Lawngtlai",
+      "wikidata": "Q2086209",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057199+00:00"
+    },
+    "mizoram/lunglei": {
+      "state_name": "Mizoram",
+      "district_name": "Lunglei",
+      "wikidata": "Q1947352",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057204+00:00"
+    },
+    "mizoram/mamit": {
+      "state_name": "Mizoram",
+      "district_name": "Mamit",
+      "wikidata": "Q751531",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057208+00:00"
+    },
+    "mizoram/saiha": {
+      "state_name": "Mizoram",
+      "district_name": "Saiha",
+      "wikidata": "Q1821714",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057213+00:00"
+    },
+    "mizoram/saitual": {
+      "state_name": "Mizoram",
+      "district_name": "Saitual",
+      "wikidata": "Q86882593",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057218+00:00"
+    },
+    "mizoram/serchhip": {
+      "state_name": "Mizoram",
+      "district_name": "Serchhip",
+      "wikidata": "Q2086190",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057222+00:00"
+    },
+    "nagaland/chumoukedima": {
+      "state_name": "Nagaland",
+      "district_name": "Chümoukedima",
+      "wikidata": "Q110223837",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057226+00:00"
+    },
+    "nagaland/dimapur": {
+      "state_name": "Nagaland",
+      "district_name": "Dimapur",
+      "wikidata": "Q634262",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057230+00:00"
+    },
+    "nagaland/kiphire": {
+      "state_name": "Nagaland",
+      "district_name": "Kiphire",
+      "wikidata": "Q2597908",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057236+00:00"
+    },
+    "nagaland/kohima": {
+      "state_name": "Nagaland",
+      "district_name": "Kohima",
+      "wikidata": "Q953530",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057240+00:00"
+    },
+    "nagaland/longleng": {
+      "state_name": "Nagaland",
+      "district_name": "Longleng",
+      "wikidata": "Q1426783",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057245+00:00"
+    },
+    "nagaland/meluri": {
+      "state_name": "Nagaland",
+      "district_name": "Meluri",
+      "wikidata": "Q131191793",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057249+00:00"
+    },
+    "nagaland/mokokchung": {
+      "state_name": "Nagaland",
+      "district_name": "Mokokchung",
+      "wikidata": "Q2175311",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057254+00:00"
+    },
+    "nagaland/mon": {
+      "state_name": "Nagaland",
+      "district_name": "Mon",
+      "wikidata": "Q2339648",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057259+00:00"
+    },
+    "nagaland/niuland": {
+      "state_name": "Nagaland",
+      "district_name": "Niuland",
+      "wikidata": "Q110223839",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057265+00:00"
+    },
+    "nagaland/noklak": {
+      "state_name": "Nagaland",
+      "district_name": "Noklak",
+      "wikidata": "Q48731903",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057269+00:00"
+    },
+    "nagaland/peren": {
+      "state_name": "Nagaland",
+      "district_name": "Peren",
+      "wikidata": "Q516294",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057274+00:00"
+    },
+    "nagaland/phek": {
+      "state_name": "Nagaland",
+      "district_name": "Phek",
+      "wikidata": "Q590882",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057279+00:00"
+    },
+    "nagaland/shamator": {
+      "state_name": "Nagaland",
+      "district_name": "Shamator",
+      "wikidata": "Q111529435",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057283+00:00"
+    },
+    "nagaland/tseminyu": {
+      "state_name": "Nagaland",
+      "district_name": "Tseminyü",
+      "wikidata": "Q110223836",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057287+00:00"
+    },
+    "nagaland/tuensang": {
+      "state_name": "Nagaland",
+      "district_name": "Tuensang",
+      "wikidata": "Q2571393",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057292+00:00"
+    },
+    "nagaland/wokha": {
+      "state_name": "Nagaland",
+      "district_name": "Wokha",
+      "wikidata": "Q681821",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057296+00:00"
+    },
+    "nagaland/zunheboto": {
+      "state_name": "Nagaland",
+      "district_name": "Zünheboto",
+      "wikidata": "Q2091461",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057302+00:00"
+    },
+    "puducherry/karaikal": {
+      "state_name": "Puducherry",
+      "district_name": "Karaikal",
+      "wikidata": "Q639264",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057320+00:00"
+    },
+    "puducherry/puducherry": {
+      "state_name": "Puducherry",
+      "district_name": "Puducherry",
+      "wikidata": "Q984035",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057324+00:00"
+    },
+    "punjab/amritsar": {
+      "state_name": "Punjab",
+      "district_name": "Amritsar",
+      "wikidata": "Q202822",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057330+00:00"
+    },
+    "punjab/barnala": {
+      "state_name": "Punjab",
+      "district_name": "Barnala",
+      "wikidata": "Q2353293",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057335+00:00"
+    },
+    "punjab/bathinda": {
+      "state_name": "Punjab",
+      "district_name": "Bathinda",
+      "wikidata": "Q172488",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057340+00:00"
+    },
+    "punjab/faridkot": {
+      "state_name": "Punjab",
+      "district_name": "Faridkot",
+      "wikidata": "Q172494",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057344+00:00"
+    },
+    "punjab/fatehgarh-sahib": {
+      "state_name": "Punjab",
+      "district_name": "Fatehgarh Sahib",
+      "wikidata": "Q172485",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057349+00:00"
+    },
+    "punjab/fazilka": {
+      "state_name": "Punjab",
+      "district_name": "Fazilka",
+      "wikidata": "Q188702",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057353+00:00"
+    },
+    "punjab/firozpur": {
+      "state_name": "Punjab",
+      "district_name": "Firozpur",
+      "wikidata": "Q172385",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057358+00:00"
+    },
+    "punjab/gurdaspur": {
+      "state_name": "Punjab",
+      "district_name": "Gurdaspur",
+      "wikidata": "Q146708",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057363+00:00"
+    },
+    "punjab/hoshiarpur": {
+      "state_name": "Punjab",
+      "district_name": "Hoshiarpur",
+      "wikidata": "Q304800",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057367+00:00"
+    },
+    "punjab/jalandhar": {
+      "state_name": "Punjab",
+      "district_name": "Jalandhar",
+      "wikidata": "Q1817425",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057372+00:00"
+    },
+    "punjab/kapurthala": {
+      "state_name": "Punjab",
+      "district_name": "Kapurthala",
+      "wikidata": "Q172363",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057376+00:00"
+    },
+    "punjab/ludhiana": {
+      "state_name": "Punjab",
+      "district_name": "Ludhiana",
+      "wikidata": "Q172482",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057381+00:00"
+    },
+    "punjab/malerkotla": {
+      "state_name": "Punjab",
+      "district_name": "Malerkotla",
+      "wikidata": "Q107016021",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057386+00:00"
+    },
+    "punjab/mansa": {
+      "state_name": "Punjab",
+      "district_name": "Mansa",
+      "wikidata": "Q172387",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057391+00:00"
+    },
+    "punjab/moga": {
+      "state_name": "Punjab",
+      "district_name": "Moga",
+      "wikidata": "Q1946896",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057396+00:00"
+    },
+    "punjab/pathankot": {
+      "state_name": "Punjab",
+      "district_name": "Pathankot",
+      "wikidata": "Q172269",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057400+00:00"
+    },
+    "punjab/patiala": {
+      "state_name": "Punjab",
+      "district_name": "Patiala",
+      "wikidata": "Q172391",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057405+00:00"
+    },
+    "punjab/rupnagar": {
+      "state_name": "Punjab",
+      "district_name": "Rupnagar",
+      "wikidata": "Q196508",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057410+00:00"
+    },
+    "punjab/sahibzada-ajit-singh-nagar": {
+      "state_name": "Punjab",
+      "district_name": "Sahibzada Ajit Singh Nagar",
+      "wikidata": "Q2037672",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057415+00:00"
+    },
+    "punjab/sangrur": {
+      "state_name": "Punjab",
+      "district_name": "Sangrur",
+      "wikidata": "Q1945515",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057420+00:00"
+    },
+    "punjab/shaheed-bhagat-singh-nagar": {
+      "state_name": "Punjab",
+      "district_name": "Shaheed Bhagat Singh Nagar",
+      "wikidata": "Q202710",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057426+00:00"
+    },
+    "punjab/sri-muktsar-sahib": {
+      "state_name": "Punjab",
+      "district_name": "Sri Muktsar Sahib",
+      "wikidata": "Q1947359",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057432+00:00"
+    },
+    "punjab/tarn-taran": {
+      "state_name": "Punjab",
+      "district_name": "Tarn Taran",
+      "wikidata": "Q2298993",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057437+00:00"
+    },
+    "rajasthan/ajmer": {
+      "state_name": "Rajasthan",
+      "district_name": "Ajmer",
+      "wikidata": "Q413037",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057442+00:00"
+    },
+    "rajasthan/alwar": {
+      "state_name": "Rajasthan",
+      "district_name": "Alwar",
+      "wikidata": "Q449690",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057446+00:00"
+    },
+    "rajasthan/balotra": {
+      "state_name": "Rajasthan",
+      "district_name": "Balotra",
+      "wikidata": "Q121335556",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057450+00:00"
+    },
+    "rajasthan/banswara": {
+      "state_name": "Rajasthan",
+      "district_name": "Banswara",
+      "wikidata": "Q806969",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057454+00:00"
+    },
+    "rajasthan/baran": {
+      "state_name": "Rajasthan",
+      "district_name": "Baran",
+      "wikidata": "Q2329717",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057459+00:00"
+    },
+    "rajasthan/barmer": {
+      "state_name": "Rajasthan",
+      "district_name": "Barmer",
+      "wikidata": "Q42016",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057463+00:00"
+    },
+    "rajasthan/beawar": {
+      "state_name": "Rajasthan",
+      "district_name": "Beawar",
+      "wikidata": "Q122971174",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057467+00:00"
+    },
+    "rajasthan/bharatpur": {
+      "state_name": "Rajasthan",
+      "district_name": "Bharatpur",
+      "wikidata": "Q854861",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057471+00:00"
+    },
+    "rajasthan/bhilwara": {
+      "state_name": "Rajasthan",
+      "district_name": "Bhilwara",
+      "wikidata": "Q41991",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057474+00:00"
+    },
+    "rajasthan/bikaner": {
+      "state_name": "Rajasthan",
+      "district_name": "Bikaner",
+      "wikidata": "Q778996",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057477+00:00"
+    },
+    "rajasthan/bundi": {
+      "state_name": "Rajasthan",
+      "district_name": "Bundi",
+      "wikidata": "Q670405",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057480+00:00"
+    },
+    "rajasthan/chittorgarh": {
+      "state_name": "Rajasthan",
+      "district_name": "Chittorgarh",
+      "wikidata": "Q1075011",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057482+00:00"
+    },
+    "rajasthan/churu": {
+      "state_name": "Rajasthan",
+      "district_name": "Churu",
+      "wikidata": "Q1090006",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057486+00:00"
+    },
+    "rajasthan/dausa": {
+      "state_name": "Rajasthan",
+      "district_name": "Dausa",
+      "wikidata": "Q1173042",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057489+00:00"
+    },
+    "rajasthan/deeg": {
+      "state_name": "Rajasthan",
+      "district_name": "Deeg",
+      "wikidata": "Q122766908",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057492+00:00"
+    },
+    "rajasthan/dhaulpur": {
+      "state_name": "Rajasthan",
+      "district_name": "Dhaulpur",
+      "wikidata": "Q1207709",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057495+00:00"
+    },
+    "rajasthan/didwana-kuchaman": {
+      "state_name": "Rajasthan",
+      "district_name": "Didwana-Kuchaman",
+      "wikidata": "Q122971176",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057498+00:00"
+    },
+    "rajasthan/dungarpur": {
+      "state_name": "Rajasthan",
+      "district_name": "Dungarpur",
+      "wikidata": "Q1265687",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057501+00:00"
+    },
+    "rajasthan/hanumangarh": {
+      "state_name": "Rajasthan",
+      "district_name": "Hanumangarh",
+      "wikidata": "Q1356112",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057504+00:00"
+    },
+    "rajasthan/jaipur": {
+      "state_name": "Rajasthan",
+      "district_name": "Jaipur",
+      "wikidata": "Q1134781",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057506+00:00"
+    },
+    "rajasthan/jaisalmer": {
+      "state_name": "Rajasthan",
+      "district_name": "Jaisalmer",
+      "wikidata": "Q1419708",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057509+00:00"
+    },
+    "rajasthan/jalore": {
+      "state_name": "Rajasthan",
+      "district_name": "Jalore",
+      "wikidata": "Q1460832",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057512+00:00"
+    },
+    "rajasthan/jhalawar": {
+      "state_name": "Rajasthan",
+      "district_name": "Jhalawar",
+      "wikidata": "Q1471417",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057515+00:00"
+    },
+    "rajasthan/jhunjhunu": {
+      "state_name": "Rajasthan",
+      "district_name": "Jhunjhunu",
+      "wikidata": "Q1471427",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057518+00:00"
+    },
+    "rajasthan/jodhpur": {
+      "state_name": "Rajasthan",
+      "district_name": "Jodhpur",
+      "wikidata": "Q1434965",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057520+00:00"
+    },
+    "rajasthan/karauli": {
+      "state_name": "Rajasthan",
+      "district_name": "Karauli",
+      "wikidata": "Q1419668",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057523+00:00"
+    },
+    "rajasthan/khairthal-tijara": {
+      "state_name": "Rajasthan",
+      "district_name": "Khairthal-Tijara",
+      "wikidata": "Q122971175",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057527+00:00"
+    },
+    "rajasthan/kota": {
+      "state_name": "Rajasthan",
+      "district_name": "Kota",
+      "wikidata": "Q999432",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057530+00:00"
+    },
+    "rajasthan/kotputli-behror": {
+      "state_name": "Rajasthan",
+      "district_name": "Kotputli-Behror",
+      "wikidata": "Q117313512",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057532+00:00"
+    },
+    "rajasthan/nagaur": {
+      "state_name": "Rajasthan",
+      "district_name": "Nagaur",
+      "wikidata": "Q1507174",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057535+00:00"
+    },
+    "rajasthan/pali": {
+      "state_name": "Rajasthan",
+      "district_name": "Pali",
+      "wikidata": "Q46925",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057538+00:00"
+    },
+    "rajasthan/phalodi": {
+      "state_name": "Rajasthan",
+      "district_name": "Phalodi",
+      "wikidata": "Q122971167",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057540+00:00"
+    },
+    "rajasthan/pratapgarh": {
+      "state_name": "Rajasthan",
+      "district_name": "Pratapgarh",
+      "wikidata": "Q1585433",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057543+00:00"
+    },
+    "rajasthan/rajsamand": {
+      "state_name": "Rajasthan",
+      "district_name": "Rajsamand",
+      "wikidata": "Q596693",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057546+00:00"
+    },
+    "rajasthan/salumbar": {
+      "state_name": "Rajasthan",
+      "district_name": "Salumbar",
+      "wikidata": "Q122971173",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057548+00:00"
+    },
+    "rajasthan/sawai-madhopur": {
+      "state_name": "Rajasthan",
+      "district_name": "Sawai Madhopur",
+      "wikidata": "Q1507166",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057551+00:00"
+    },
+    "rajasthan/sikar": {
+      "state_name": "Rajasthan",
+      "district_name": "Sikar",
+      "wikidata": "Q12945777",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057554+00:00"
+    },
+    "rajasthan/sirohi": {
+      "state_name": "Rajasthan",
+      "district_name": "Sirohi",
+      "wikidata": "Q205719",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057556+00:00"
+    },
+    "rajasthan/sri-ganganagar": {
+      "state_name": "Rajasthan",
+      "district_name": "Sri Ganganagar",
+      "wikidata": "Q1419696",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057559+00:00"
+    },
+    "rajasthan/tonk": {
+      "state_name": "Rajasthan",
+      "district_name": "Tonk",
+      "wikidata": "Q915880",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057562+00:00"
+    },
+    "rajasthan/udaipur": {
+      "state_name": "Rajasthan",
+      "district_name": "Udaipur",
+      "wikidata": "Q1321577",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057574+00:00"
+    },
+    "sikkim/gangtok": {
+      "state_name": "Sikkim",
+      "district_name": "Gangtok",
+      "wikidata": "Q113956160",
+      "status": "done",
+      "attempts": 2,
+      "updated_at": "2026-12-25T09:07:34.500386+00:00",
+      "error": null,
+      "stats": {
+        "key": "sikkim/gangtok",
+        "osm_candidates": 64,
+        "wiki_items": 14,
+        "matched": 2,
+        "absorbed": 3,
+        "ranked_count": 18,
+        "total_places": 61,
+        "popularity_count": 18
+      }
+    },
+    "sikkim/gyalshing": {
+      "state_name": "Sikkim",
+      "district_name": "Gyalshing",
+      "wikidata": "Q611357",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057580+00:00"
+    },
+    "sikkim/mangan": {
+      "state_name": "Sikkim",
+      "district_name": "Mangan",
+      "wikidata": "Q1784149",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057583+00:00"
+    },
+    "sikkim/namchi": {
+      "state_name": "Sikkim",
+      "district_name": "Namchi",
+      "wikidata": "Q1805051",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057586+00:00"
+    },
+    "sikkim/pakyong": {
+      "state_name": "Sikkim",
+      "district_name": "Pakyong",
+      "wikidata": "Q108803704",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057589+00:00"
+    },
+    "sikkim/soreng": {
+      "state_name": "Sikkim",
+      "district_name": "Soreng",
+      "wikidata": "Q112939132",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057592+00:00"
+    },
+    "tamil-nadu/ariyalur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Ariyalur",
+      "wikidata": "Q15112",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057595+00:00"
+    },
+    "tamil-nadu/chengalpattu": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Chengalpattu",
+      "wikidata": "Q65976177",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057598+00:00"
+    },
+    "tamil-nadu/chennai": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Chennai",
+      "wikidata": "Q15116",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057601+00:00"
+    },
+    "tamil-nadu/coimbatore": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Coimbatore",
+      "wikidata": "Q15136",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057604+00:00"
+    },
+    "tamil-nadu/cuddalore": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Cuddalore",
+      "wikidata": "Q15150",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057606+00:00"
+    },
+    "tamil-nadu/dharmapuri": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Dharmapuri",
+      "wikidata": "Q15152",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057610+00:00"
+    },
+    "tamil-nadu/dindigul": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Dindigul",
+      "wikidata": "Q15154",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057613+00:00"
+    },
+    "tamil-nadu/erode": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Erode",
+      "wikidata": "Q15155",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057615+00:00"
+    },
+    "tamil-nadu/kallakurichi": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Kallakurichi",
+      "wikidata": "Q60493360",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057618+00:00"
+    },
+    "tamil-nadu/kanchipuram": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Kanchipuram",
+      "wikidata": "Q15157",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057621+00:00"
+    },
+    "tamil-nadu/kanniyakumari": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Kanniyakumari",
+      "wikidata": "Q15158",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057624+00:00"
+    },
+    "tamil-nadu/karur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Karur",
+      "wikidata": "Q15182",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057627+00:00"
+    },
+    "tamil-nadu/krishnagiri": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Krishnagiri",
+      "wikidata": "Q15183",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057630+00:00"
+    },
+    "tamil-nadu/madurai": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Madurai",
+      "wikidata": "Q15184",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057633+00:00"
+    },
+    "tamil-nadu/mayiladuthurai": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Mayiladuthurai",
+      "wikidata": "Q89918869",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057635+00:00"
+    },
+    "tamil-nadu/nagapattinam": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Nagapattinam",
+      "wikidata": "Q15185",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057638+00:00"
+    },
+    "tamil-nadu/namakkal": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Namakkal",
+      "wikidata": "Q15187",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057641+00:00"
+    },
+    "tamil-nadu/nilgiris": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Nilgiris",
+      "wikidata": "Q15188",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057644+00:00"
+    },
+    "tamil-nadu/perambalur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Perambalur",
+      "wikidata": "Q15186",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057647+00:00"
+    },
+    "tamil-nadu/pudukkottai": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Pudukkottai",
+      "wikidata": "Q15190",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057649+00:00"
+    },
+    "tamil-nadu/ramanathapuram": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Ramanathapuram",
+      "wikidata": "Q15191",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057652+00:00"
+    },
+    "tamil-nadu/ranipet": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Ranipet",
+      "wikidata": "Q66659623",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057655+00:00"
+    },
+    "tamil-nadu/salem": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Salem",
+      "wikidata": "Q15192",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057658+00:00"
+    },
+    "tamil-nadu/sivagangai": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Sivagangai",
+      "wikidata": "Q15195",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057661+00:00"
+    },
+    "tamil-nadu/tenkasi": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Tenkasi",
+      "wikidata": "Q75094121",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057663+00:00"
+    },
+    "tamil-nadu/thanjavur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Thanjavur",
+      "wikidata": "Q15194",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057666+00:00"
+    },
+    "tamil-nadu/theni": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Theni",
+      "wikidata": "Q15196",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057668+00:00"
+    },
+    "tamil-nadu/thiruvallur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Thiruvallur",
+      "wikidata": "Q15204",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057671+00:00"
+    },
+    "tamil-nadu/thiruvarur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Thiruvarur",
+      "wikidata": "Q15197",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057674+00:00"
+    },
+    "tamil-nadu/thoothukudi": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Thoothukudi",
+      "wikidata": "Q15198",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057677+00:00"
+    },
+    "tamil-nadu/tiruchirappalli": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Tiruchirappalli",
+      "wikidata": "Q15201",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057680+00:00"
+    },
+    "tamil-nadu/tirunelveli": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Tirunelveli",
+      "wikidata": "Q15200",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057683+00:00"
+    },
+    "tamil-nadu/tirupattur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Tirupattur",
+      "wikidata": "Q66659621",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057686+00:00"
+    },
+    "tamil-nadu/tiruppur": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Tiruppur",
+      "wikidata": "Q15202",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057689+00:00"
+    },
+    "tamil-nadu/tiruvannamalai": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Tiruvannamalai",
+      "wikidata": "Q15207",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057692+00:00"
+    },
+    "tamil-nadu/vellore": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Vellore",
+      "wikidata": "Q15206",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057695+00:00"
+    },
+    "tamil-nadu/viluppuram": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Viluppuram",
+      "wikidata": "Q15205",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057697+00:00"
+    },
+    "tamil-nadu/virudhunagar": {
+      "state_name": "Tamil Nadu",
+      "district_name": "Virudhunagar",
+      "wikidata": "Q15209",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057701+00:00"
+    },
+    "telangana/adilabad": {
+      "state_name": "Telangana",
+      "district_name": "Adilabad",
+      "wikidata": "Q15211",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057704+00:00"
+    },
+    "telangana/bhadradri-kothagudem": {
+      "state_name": "Telangana",
+      "district_name": "Bhadradri Kothagudem",
+      "wikidata": "Q28169767",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057706+00:00"
+    },
+    "telangana/hanumakonda": {
+      "state_name": "Telangana",
+      "district_name": "Hanumakonda",
+      "wikidata": "Q213077",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057709+00:00"
+    },
+    "telangana/hyderabad": {
+      "state_name": "Telangana",
+      "district_name": "Hyderabad",
+      "wikidata": "Q15340",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057712+00:00"
+    },
+    "telangana/jagtial": {
+      "state_name": "Telangana",
+      "district_name": "Jagtial",
+      "wikidata": "Q28169780",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057715+00:00"
+    },
+    "telangana/jangaon": {
+      "state_name": "Telangana",
+      "district_name": "Jangaon",
+      "wikidata": "Q28170170",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057718+00:00"
+    },
+    "telangana/jayashankar-bhupalapally": {
+      "state_name": "Telangana",
+      "district_name": "Jayashankar Bhupalapally",
+      "wikidata": "Q28169775",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057721+00:00"
+    },
+    "telangana/jogulamba-gadwal": {
+      "state_name": "Telangana",
+      "district_name": "Jogulamba Gadwal",
+      "wikidata": "Q27897618",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057724+00:00"
+    },
+    "telangana/kamareddy": {
+      "state_name": "Telangana",
+      "district_name": "Kamareddy",
+      "wikidata": "Q27956125",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057727+00:00"
+    },
+    "telangana/karimnagar": {
+      "state_name": "Telangana",
+      "district_name": "Karimnagar",
+      "wikidata": "Q15373",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057730+00:00"
+    },
+    "telangana/khammam": {
+      "state_name": "Telangana",
+      "district_name": "Khammam",
+      "wikidata": "Q15371",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057733+00:00"
+    },
+    "telangana/kumuram-bheem-asifabad": {
+      "state_name": "Telangana",
+      "district_name": "Kumuram Bheem Asifabad",
+      "wikidata": "Q28170184",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057736+00:00"
+    },
+    "telangana/mahabubabad": {
+      "state_name": "Telangana",
+      "district_name": "Mahabubabad",
+      "wikidata": "Q28169761",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057739+00:00"
+    },
+    "telangana/mahabubnagar": {
+      "state_name": "Telangana",
+      "district_name": "Mahabubnagar",
+      "wikidata": "Q15380",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057742+00:00"
+    },
+    "telangana/mancherial": {
+      "state_name": "Telangana",
+      "district_name": "Mancherial",
+      "wikidata": "Q28169747",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057745+00:00"
+    },
+    "telangana/medak": {
+      "state_name": "Telangana",
+      "district_name": "Medak",
+      "wikidata": "Q15386",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057747+00:00"
+    },
+    "telangana/medchal-malkajgiri": {
+      "state_name": "Telangana",
+      "district_name": "Medchal–Malkajgiri",
+      "wikidata": "Q27614841",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057750+00:00"
+    },
+    "telangana/mulugu": {
+      "state_name": "Telangana",
+      "district_name": "Mulugu",
+      "wikidata": "Q61746006",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057753+00:00"
+    },
+    "telangana/nagarkurnool": {
+      "state_name": "Telangana",
+      "district_name": "Nagarkurnool",
+      "wikidata": "Q28169773",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057755+00:00"
+    },
+    "telangana/nalgonda": {
+      "state_name": "Telangana",
+      "district_name": "Nalgonda",
+      "wikidata": "Q15384",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057758+00:00"
+    },
+    "telangana/narayanpet": {
+      "state_name": "Telangana",
+      "district_name": "Narayanpet",
+      "wikidata": "Q61746013",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057761+00:00"
+    },
+    "telangana/nirmal": {
+      "state_name": "Telangana",
+      "district_name": "Nirmal",
+      "wikidata": "Q28169750",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057764+00:00"
+    },
+    "telangana/nizamabad": {
+      "state_name": "Telangana",
+      "district_name": "Nizamabad",
+      "wikidata": "Q15391",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057766+00:00"
+    },
+    "telangana/peddapalli": {
+      "state_name": "Telangana",
+      "district_name": "Peddapalli",
+      "wikidata": "Q27614797",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057769+00:00"
+    },
+    "telangana/rajanna-sircilla": {
+      "state_name": "Telangana",
+      "district_name": "Rajanna Sircilla",
+      "wikidata": "Q28172781",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057772+00:00"
+    },
+    "telangana/ranga-reddy": {
+      "state_name": "Telangana",
+      "district_name": "Ranga Reddy",
+      "wikidata": "Q15388",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057775+00:00"
+    },
+    "telangana/sangareddy": {
+      "state_name": "Telangana",
+      "district_name": "Sangareddy",
+      "wikidata": "Q28169753",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057777+00:00"
+    },
+    "telangana/siddipet": {
+      "state_name": "Telangana",
+      "district_name": "Siddipet",
+      "wikidata": "Q28169756",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057780+00:00"
+    },
+    "telangana/suryapet": {
+      "state_name": "Telangana",
+      "district_name": "Suryapet",
+      "wikidata": "Q28169770",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057783+00:00"
+    },
+    "telangana/vikarabad": {
+      "state_name": "Telangana",
+      "district_name": "Vikarabad",
+      "wikidata": "Q28170173",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057786+00:00"
+    },
+    "telangana/wanaparthy": {
+      "state_name": "Telangana",
+      "district_name": "Wanaparthy",
+      "wikidata": "Q28172504",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057789+00:00"
+    },
+    "telangana/warangal": {
+      "state_name": "Telangana",
+      "district_name": "Warangal",
+      "wikidata": "Q15399",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057792+00:00"
+    },
+    "telangana/yadadri-bhuvanagiri": {
+      "state_name": "Telangana",
+      "district_name": "Yadadri Bhuvanagiri",
+      "wikidata": "Q28169764",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057795+00:00"
+    },
+    "tripura/dhalai": {
+      "state_name": "Tripura",
+      "district_name": "Dhalai",
+      "wikidata": "Q2086546",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057798+00:00"
+    },
+    "tripura/gomati": {
+      "state_name": "Tripura",
+      "district_name": "Gomati",
+      "wikidata": "Q16086497",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057801+00:00"
+    },
+    "tripura/khowai": {
+      "state_name": "Tripura",
+      "district_name": "Khowai",
+      "wikidata": "Q16086680",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057803+00:00"
+    },
+    "tripura/north-tripura": {
+      "state_name": "Tripura",
+      "district_name": "North Tripura",
+      "wikidata": "Q1920978",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057806+00:00"
+    },
+    "tripura/sipahijala": {
+      "state_name": "Tripura",
+      "district_name": "Sipahijala",
+      "wikidata": "Q16086076",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057809+00:00"
+    },
+    "tripura/south-tripura": {
+      "state_name": "Tripura",
+      "district_name": "South Tripura",
+      "wikidata": "Q1822159",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057812+00:00"
+    },
+    "tripura/unakoti": {
+      "state_name": "Tripura",
+      "district_name": "Unakoti",
+      "wikidata": "Q16087996",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057815+00:00"
+    },
+    "tripura/west-tripura": {
+      "state_name": "Tripura",
+      "district_name": "West Tripura",
+      "wikidata": "Q1947570",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057818+00:00"
+    },
+    "uttar-pradesh/agra": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Agra",
+      "wikidata": "Q606343",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057821+00:00"
+    },
+    "uttar-pradesh/aligarh": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Aligarh",
+      "wikidata": "Q766918",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057824+00:00"
+    },
+    "uttar-pradesh/ambedkar-nagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Ambedkar Nagar",
+      "wikidata": "Q456764",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057827+00:00"
+    },
+    "uttar-pradesh/amethi": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Amethi",
+      "wikidata": "Q1071494",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057830+00:00"
+    },
+    "uttar-pradesh/amroha": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Amroha",
+      "wikidata": "Q1891677",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057833+00:00"
+    },
+    "uttar-pradesh/auraiya": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Auraiya",
+      "wikidata": "Q1812533",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057836+00:00"
+    },
+    "uttar-pradesh/ayodhya": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Ayodhya",
+      "wikidata": "Q1814132",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057838+00:00"
+    },
+    "uttar-pradesh/azamgarh": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Azamgarh",
+      "wikidata": "Q793553",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057841+00:00"
+    },
+    "uttar-pradesh/badaun": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Badaun",
+      "wikidata": "Q1815262",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057844+00:00"
+    },
+    "uttar-pradesh/baghpat": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Baghpat",
+      "wikidata": "Q1797363",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057846+00:00"
+    },
+    "uttar-pradesh/bahraich": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Bahraich",
+      "wikidata": "Q1812548",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057850+00:00"
+    },
+    "uttar-pradesh/ballia": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Ballia",
+      "wikidata": "Q584644",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057853+00:00"
+    },
+    "uttar-pradesh/balrampur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Balrampur",
+      "wikidata": "Q1948380",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057856+00:00"
+    },
+    "uttar-pradesh/banda": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Banda",
+      "wikidata": "Q2131759",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057859+00:00"
+    },
+    "uttar-pradesh/barabanki": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Barabanki",
+      "wikidata": "Q633114",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057862+00:00"
+    },
+    "uttar-pradesh/bareilly": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Bareilly",
+      "wikidata": "Q1797378",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057865+00:00"
+    },
+    "uttar-pradesh/basti": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Basti",
+      "wikidata": "Q715267",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057868+00:00"
+    },
+    "uttar-pradesh/bijnor": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Bijnor",
+      "wikidata": "Q1937865",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057871+00:00"
+    },
+    "uttar-pradesh/bulandshahr": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Bulandshahr",
+      "wikidata": "Q1752328",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057873+00:00"
+    },
+    "uttar-pradesh/chandauli": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Chandauli",
+      "wikidata": "Q2733369",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057876+00:00"
+    },
+    "uttar-pradesh/chitrakoot": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Chitrakoot",
+      "wikidata": "Q2089141",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057879+00:00"
+    },
+    "uttar-pradesh/deoria": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Deoria",
+      "wikidata": "Q731746",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057882+00:00"
+    },
+    "uttar-pradesh/etah": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Etah",
+      "wikidata": "Q1773429",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057885+00:00"
+    },
+    "uttar-pradesh/etawah": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Etawah",
+      "wikidata": "Q1815288",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057888+00:00"
+    },
+    "uttar-pradesh/farrukhabad": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Farrukhabad",
+      "wikidata": "Q1897251",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057891+00:00"
+    },
+    "uttar-pradesh/fatehpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Fatehpur",
+      "wikidata": "Q1946829",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057894+00:00"
+    },
+    "uttar-pradesh/firozabad": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Firozabad",
+      "wikidata": "Q1946950",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057896+00:00"
+    },
+    "uttar-pradesh/gautam-buddha-nagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Gautam Buddha Nagar",
+      "wikidata": "Q1785950",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057899+00:00"
+    },
+    "uttar-pradesh/ghaziabad": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Ghaziabad",
+      "wikidata": "Q1773444",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057902+00:00"
+    },
+    "uttar-pradesh/ghazipur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Ghazipur",
+      "wikidata": "Q1287993",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057905+00:00"
+    },
+    "uttar-pradesh/gonda": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Gonda",
+      "wikidata": "Q1937857",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057908+00:00"
+    },
+    "uttar-pradesh/gorakhpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Gorakhpur",
+      "wikidata": "Q1144349",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057910+00:00"
+    },
+    "uttar-pradesh/hamirpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Hamirpur",
+      "wikidata": "Q2019757",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057930+00:00"
+    },
+    "uttar-pradesh/hapur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Hapur",
+      "wikidata": "Q5653340",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057933+00:00"
+    },
+    "uttar-pradesh/hardoi": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Hardoi",
+      "wikidata": "Q1772822",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057936+00:00"
+    },
+    "uttar-pradesh/hathras": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Hathras",
+      "wikidata": "Q1814892",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057938+00:00"
+    },
+    "uttar-pradesh/jalaun": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Jalaun",
+      "wikidata": "Q2089115",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057941+00:00"
+    },
+    "uttar-pradesh/jaunpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Jaunpur",
+      "wikidata": "Q1356060",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057944+00:00"
+    },
+    "uttar-pradesh/jhansi": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Jhansi",
+      "wikidata": "Q1937885",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057947+00:00"
+    },
+    "uttar-pradesh/kannauj": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Kannauj",
+      "wikidata": "Q627979",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057950+00:00"
+    },
+    "uttar-pradesh/kanpur-dehat": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Kanpur Dehat",
+      "wikidata": "Q610612",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057952+00:00"
+    },
+    "uttar-pradesh/kanpur-nagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Kanpur Nagar",
+      "wikidata": "Q2089152",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057955+00:00"
+    },
+    "uttar-pradesh/kasganj": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Kasganj",
+      "wikidata": "Q890800",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057958+00:00"
+    },
+    "uttar-pradesh/kaushambi": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Kaushambi",
+      "wikidata": "Q1946937",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057960+00:00"
+    },
+    "uttar-pradesh/kushinagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Kushinagar",
+      "wikidata": "Q1840355",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057963+00:00"
+    },
+    "uttar-pradesh/lakhimpur-kheri": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Lakhimpur Kheri",
+      "wikidata": "Q1755447",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057966+00:00"
+    },
+    "uttar-pradesh/lalitpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Lalitpur",
+      "wikidata": "Q1947336",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057968+00:00"
+    },
+    "uttar-pradesh/lucknow": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Lucknow",
+      "wikidata": "Q1773416",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057971+00:00"
+    },
+    "uttar-pradesh/mahoba": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Mahoba",
+      "wikidata": "Q1815322",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057974+00:00"
+    },
+    "uttar-pradesh/mahrajganj": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Mahrajganj",
+      "wikidata": "Q1356139",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057977+00:00"
+    },
+    "uttar-pradesh/mainpuri": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Mainpuri",
+      "wikidata": "Q1816657",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057979+00:00"
+    },
+    "uttar-pradesh/mathura": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Mathura",
+      "wikidata": "Q1773422",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057982+00:00"
+    },
+    "uttar-pradesh/mau": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Mau",
+      "wikidata": "Q1518847",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057984+00:00"
+    },
+    "uttar-pradesh/meerut": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Meerut",
+      "wikidata": "Q1764627",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057987+00:00"
+    },
+    "uttar-pradesh/mirzapur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Mirzapur",
+      "wikidata": "Q1143894",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057989+00:00"
+    },
+    "uttar-pradesh/moradabad": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Moradabad",
+      "wikidata": "Q1345006",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057992+00:00"
+    },
+    "uttar-pradesh/muzaffarnagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Muzaffarnagar",
+      "wikidata": "Q2365710",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057995+00:00"
+    },
+    "uttar-pradesh/pilibhit": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Pilibhit",
+      "wikidata": "Q2980705",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.057997+00:00"
+    },
+    "uttar-pradesh/pratapgarh": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Pratapgarh",
+      "wikidata": "Q1473962",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058000+00:00"
+    },
+    "uttar-pradesh/prayagraj": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Prayagraj",
+      "wikidata": "Q1773426",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058002+00:00"
+    },
+    "uttar-pradesh/raebareli": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Raebareli",
+      "wikidata": "Q1321157",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058005+00:00"
+    },
+    "uttar-pradesh/rampur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Rampur",
+      "wikidata": "Q1815331",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058008+00:00"
+    },
+    "uttar-pradesh/saharanpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Saharanpur",
+      "wikidata": "Q1797326",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058011+00:00"
+    },
+    "uttar-pradesh/sambhal": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Sambhal",
+      "wikidata": "Q3000436",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058014+00:00"
+    },
+    "uttar-pradesh/sant-kabir-nagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Sant Kabir Nagar",
+      "wikidata": "Q1945445",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058017+00:00"
+    },
+    "uttar-pradesh/sant-ravidas-nagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Sant Ravidas Nagar",
+      "wikidata": "Q127533",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058019+00:00"
+    },
+    "uttar-pradesh/security-men-path-way": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Security Men Path Way",
+      "wikidata": null,
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058022+00:00"
+    },
+    "uttar-pradesh/shahjahanpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Shahjahanpur",
+      "wikidata": "Q1812557",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058025+00:00"
+    },
+    "uttar-pradesh/shamli": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Shamli",
+      "wikidata": "Q2999938",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058028+00:00"
+    },
+    "uttar-pradesh/sharavasti": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Sharavasti",
+      "wikidata": "Q1945458",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058030+00:00"
+    },
+    "uttar-pradesh/siddharthnagar": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Siddharthnagar",
+      "wikidata": "Q1815339",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058032+00:00"
+    },
+    "uttar-pradesh/sitapur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Sitapur",
+      "wikidata": "Q1812539",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058035+00:00"
+    },
+    "uttar-pradesh/sonbhadra": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Sonbhadra",
+      "wikidata": "Q607798",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058038+00:00"
+    },
+    "uttar-pradesh/sultanpur": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Sultanpur",
+      "wikidata": "Q1356154",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058041+00:00"
+    },
+    "uttar-pradesh/unnao": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Unnao",
+      "wikidata": "Q1937875",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058043+00:00"
+    },
+    "uttar-pradesh/varanasi": {
+      "state_name": "Uttar Pradesh",
+      "district_name": "Varanasi",
+      "wikidata": "Q1321140",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058046+00:00"
+    },
+    "uttarakhand/almora": {
+      "state_name": "Uttarakhand",
+      "district_name": "Almora",
+      "wikidata": "Q1805066",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058050+00:00"
+    },
+    "uttarakhand/bageshwar": {
+      "state_name": "Uttarakhand",
+      "district_name": "Bageshwar",
+      "wikidata": "Q1815313",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058052+00:00"
+    },
+    "uttarakhand/chamoli": {
+      "state_name": "Uttarakhand",
+      "district_name": "Chamoli",
+      "wikidata": "Q1797372",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058056+00:00"
+    },
+    "uttarakhand/champawat": {
+      "state_name": "Uttarakhand",
+      "district_name": "Champawat",
+      "wikidata": "Q288278",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058058+00:00"
+    },
+    "uttarakhand/dehradun": {
+      "state_name": "Uttarakhand",
+      "district_name": "Dehradun",
+      "wikidata": "Q1815740",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058061+00:00"
+    },
+    "uttarakhand/haridwar": {
+      "state_name": "Uttarakhand",
+      "district_name": "Haridwar",
+      "wikidata": "Q2270438",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058064+00:00"
+    },
+    "uttarakhand/nainital": {
+      "state_name": "Uttarakhand",
+      "district_name": "Nainital",
+      "wikidata": "Q1797306",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058067+00:00"
+    },
+    "uttarakhand/pauri-garhwal": {
+      "state_name": "Uttarakhand",
+      "district_name": "Pauri Garhwal",
+      "wikidata": "Q2085474",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058070+00:00"
+    },
+    "uttarakhand/pithoragarh": {
+      "state_name": "Uttarakhand",
+      "district_name": "Pithoragarh",
+      "wikidata": "Q1945425",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058073+00:00"
+    },
+    "uttarakhand/rudraprayag": {
+      "state_name": "Uttarakhand",
+      "district_name": "Rudraprayag",
+      "wikidata": "Q1805059",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058076+00:00"
+    },
+    "uttarakhand/tehri-garhwal": {
+      "state_name": "Uttarakhand",
+      "district_name": "Tehri Garhwal",
+      "wikidata": "Q1357107",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058078+00:00"
+    },
+    "uttarakhand/udham-singh-nagar": {
+      "state_name": "Uttarakhand",
+      "district_name": "Udham Singh Nagar",
+      "wikidata": "Q1805082",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058081+00:00"
+    },
+    "uttarakhand/uttarkashi": {
+      "state_name": "Uttarakhand",
+      "district_name": "Uttarkashi",
+      "wikidata": "Q1773437",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058084+00:00"
+    },
+    "west-bengal/alipurduar": {
+      "state_name": "West Bengal",
+      "district_name": "Alipurduar",
+      "wikidata": "Q4726845",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058086+00:00"
+    },
+    "west-bengal/bankura": {
+      "state_name": "West Bengal",
+      "district_name": "Bankura",
+      "wikidata": "Q2088458",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058089+00:00"
+    },
+    "west-bengal/birbhum": {
+      "state_name": "West Bengal",
+      "district_name": "Birbhum",
+      "wikidata": "Q2088440",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058092+00:00"
+    },
+    "west-bengal/cooch-behar": {
+      "state_name": "West Bengal",
+      "district_name": "Cooch Behar",
+      "wikidata": "Q2728658",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058095+00:00"
+    },
+    "west-bengal/dakshin-dinajpur": {
+      "state_name": "West Bengal",
+      "district_name": "Dakshin Dinajpur",
+      "wikidata": "Q533839",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058098+00:00"
+    },
+    "west-bengal/darjeeling": {
+      "state_name": "West Bengal",
+      "district_name": "Darjeeling",
+      "wikidata": "Q1134759",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058101+00:00"
+    },
+    "west-bengal/hooghly": {
+      "state_name": "West Bengal",
+      "district_name": "Hooghly",
+      "wikidata": "Q548518",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058103+00:00"
+    },
+    "west-bengal/howrah": {
+      "state_name": "West Bengal",
+      "district_name": "Howrah",
+      "wikidata": "Q1478937",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058106+00:00"
+    },
+    "west-bengal/jalpaiguri": {
+      "state_name": "West Bengal",
+      "district_name": "Jalpaiguri",
+      "wikidata": "Q1351487",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058109+00:00"
+    },
+    "west-bengal/jhargram": {
+      "state_name": "West Bengal",
+      "district_name": "Jhargram",
+      "wikidata": "Q29168456",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058111+00:00"
+    },
+    "west-bengal/kalimpong": {
+      "state_name": "West Bengal",
+      "district_name": "Kalimpong",
+      "wikidata": "Q28769140",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058114+00:00"
+    },
+    "west-bengal/kolkata": {
+      "state_name": "West Bengal",
+      "district_name": "Kolkata",
+      "wikidata": "Q2088496",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058117+00:00"
+    },
+    "west-bengal/maldah": {
+      "state_name": "West Bengal",
+      "district_name": "Maldah",
+      "wikidata": "Q2049820",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058119+00:00"
+    },
+    "west-bengal/murshidabad": {
+      "state_name": "West Bengal",
+      "district_name": "Murshidabad",
+      "wikidata": "Q1546240",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058123+00:00"
+    },
+    "west-bengal/nadia": {
+      "state_name": "West Bengal",
+      "district_name": "Nadia",
+      "wikidata": "Q1143880",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058125+00:00"
+    },
+    "west-bengal/north-24-parganas": {
+      "state_name": "West Bengal",
+      "district_name": "North 24 Parganas",
+      "wikidata": "Q338425",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058128+00:00"
+    },
+    "west-bengal/paschim-bardhaman": {
+      "state_name": "West Bengal",
+      "district_name": "Paschim Bardhaman",
+      "wikidata": "Q29215602",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058130+00:00"
+    },
+    "west-bengal/paschim-medinipur": {
+      "state_name": "West Bengal",
+      "district_name": "Paschim Medinipur",
+      "wikidata": "Q1855537",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058133+00:00"
+    },
+    "west-bengal/purba-bardhaman": {
+      "state_name": "West Bengal",
+      "district_name": "Purba Bardhaman",
+      "wikidata": "Q29257278",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058135+00:00"
+    },
+    "west-bengal/purba-medinipur": {
+      "state_name": "West Bengal",
+      "district_name": "Purba Medinipur",
+      "wikidata": "Q1431920",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058138+00:00"
+    },
+    "west-bengal/purulia": {
+      "state_name": "West Bengal",
+      "district_name": "Purulia",
+      "wikidata": "Q307474",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058141+00:00"
+    },
+    "west-bengal/south-24-parganas": {
+      "state_name": "West Bengal",
+      "district_name": "South 24 Parganas",
+      "wikidata": "Q2308319",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058143+00:00"
+    },
+    "west-bengal/uttar-dinajpur": {
+      "state_name": "West Bengal",
+      "district_name": "Uttar Dinajpur",
+      "wikidata": "Q2019766",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T08:54:41.058146+00:00"
+    },
+    "arunachal-pradesh/anjaw": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Anjaw",
+      "wikidata": "Q15413",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106363+00:00"
+    },
+    "arunachal-pradesh/changlang": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Changlang",
+      "wikidata": "Q15427",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106385+00:00"
+    },
+    "arunachal-pradesh/dibang-valley": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Dibang Valley",
+      "wikidata": "Q15446",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106393+00:00"
+    },
+    "arunachal-pradesh/east-kameng": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "East Kameng",
+      "wikidata": "Q15424",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106398+00:00"
+    },
+    "arunachal-pradesh/east-siang": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "East Siang",
+      "wikidata": "Q15419",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106403+00:00"
+    },
+    "arunachal-pradesh/kamle": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Kamle",
+      "wikidata": "Q48731073",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106406+00:00"
+    },
+    "arunachal-pradesh/kra-daadi": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Kra Daadi",
+      "wikidata": "Q21018627",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106410+00:00"
+    },
+    "arunachal-pradesh/lepa-rada": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Lepa Rada",
+      "wikidata": "Q63563632",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106414+00:00"
+    },
+    "arunachal-pradesh/lohit": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Lohit",
+      "wikidata": "Q15438",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106418+00:00"
+    },
+    "arunachal-pradesh/lower-dibang-valley": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Lower Dibang Valley",
+      "wikidata": "Q2373368",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106422+00:00"
+    },
+    "arunachal-pradesh/lower-siang": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Lower Siang",
+      "wikidata": "Q13602925",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106425+00:00"
+    },
+    "arunachal-pradesh/lower-subansiri": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Lower Subansiri",
+      "wikidata": "Q15436",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106432+00:00"
+    },
+    "arunachal-pradesh/namsai": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Namsai",
+      "wikidata": "Q21559824",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106435+00:00"
+    },
+    "arunachal-pradesh/pakke-kessang": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Pakke-Kessang",
+      "wikidata": "Q61439260",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106440+00:00"
+    },
+    "arunachal-pradesh/papum-pare": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Papum Pare",
+      "wikidata": "Q15432",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106444+00:00"
+    },
+    "arunachal-pradesh/shi-yomi": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Shi Yomi",
+      "wikidata": "Q63563625",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106447+00:00"
+    },
+    "arunachal-pradesh/siang": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Siang",
+      "wikidata": "Q18642331",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106451+00:00"
+    },
+    "arunachal-pradesh/tirap": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Tirap",
+      "wikidata": "Q15448",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106455+00:00"
+    },
+    "arunachal-pradesh/upper-siang": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "Upper Siang",
+      "wikidata": "Q15465",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106459+00:00"
+    },
+    "arunachal-pradesh/west-kameng": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "West Kameng",
+      "wikidata": "Q15459",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106462+00:00"
+    },
+    "arunachal-pradesh/west-siang": {
+      "state_name": "Arunachal Pradesh",
+      "district_name": "West Siang",
+      "wikidata": "Q15453",
+      "status": "pending",
+      "attempts": 0,
+      "updated_at": "2026-12-25T09:00:04.106466+00:00"
+    }
+  }
+}

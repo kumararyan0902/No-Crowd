@@ -11,6 +11,33 @@ export function getDistrictSlug(districtName) {
     .replace(/^-|-$/g, '');
 }
 
+/**
+ * Normalizes a state, UT, or district name into a canonical ASCII URL/file slug.
+ * Strips diacritics, converts '&' to 'and', and removes generic admin affixes.
+ */
+export function slugifySegment(value) {
+  const normalized = String(value || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^(?:nct of|union territory of|state of|district)\s+/, '')
+    .replace(/\s+district$/, '');
+
+  return normalized
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+export function getStateDistrictKey(stateName, districtName) {
+  const stateSlug = slugifySegment(stateName);
+  const districtSlug = slugifySegment(districtName);
+  if (!stateSlug || !districtSlug) return '';
+  return `${stateSlug}/${districtSlug}`;
+}
+
 export const SHORT_MONTHS = [
   'Jan',
   'Feb',

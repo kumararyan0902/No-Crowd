@@ -1,0 +1,233 @@
+[
+  {
+    "name": "HAL Airport",
+    "type": "airport",
+    "lat": 12.9514658,
+    "lng": 77.6706175,
+    "popularity": 3
+  },
+  {
+    "name": "Yelahanka Air Force Station",
+    "type": "airport",
+    "lat": 13.1376801,
+    "lng": 77.6040581,
+    "popularity": 3
+  },
+  {
+    "name": "Jakkur Aerodrome",
+    "type": "airport",
+    "lat": 13.0776745,
+    "lng": 77.5976822,
+    "popularity": 2
+  },
+  {
+    "name": "Lalbagh Botanical Gardens",
+    "type": "attraction",
+    "lat": 12.948857,
+    "lng": 77.5869093,
+    "popularity": 3
+  },
+  {
+    "name": "Bangalore Palace",
+    "type": "attraction",
+    "lat": 12.9985954,
+    "lng": 77.5920086,
+    "popularity": 3
+  },
+  {
+    "name": "Vidhana Soudha",
+    "type": "attraction",
+    "lat": 12.9797454,
+    "lng": 77.5906167,
+    "popularity": 3
+  },
+  {
+    "name": "Tippu's Summer Palace",
+    "type": "attraction",
+    "lat": 12.9596466,
+    "lng": 77.5736842,
+    "popularity": 2
+  },
+  {
+    "name": "Ulsoor Lake",
+    "type": "attraction",
+    "lat": 12.9814722,
+    "lng": 77.6192139,
+    "popularity": 2
+  },
+  {
+    "name": "Kempegowda Bus Station",
+    "type": "bus_station",
+    "lat": 12.9781846,
+    "lng": 77.5721851,
+    "popularity": 2
+  },
+  {
+    "name": "Electronic City Wipro Main Gate",
+    "type": "bus_station",
+    "lat": 12.8359981,
+    "lng": 77.6571688,
+    "popularity": 2
+  },
+  {
+    "name": "Malleswaram 18th Cross",
+    "type": "bus_station",
+    "lat": 13.0098511,
+    "lng": 77.5691769,
+    "popularity": 2
+  },
+  {
+    "name": "Sarjapura Bus Stand",
+    "type": "bus_station",
+    "lat": 12.8613835,
+    "lng": 77.7855737,
+    "popularity": 2
+  },
+  {
+    "name": "hennagara bus stop",
+    "type": "bus_station",
+    "lat": 12.7891283,
+    "lng": 77.6745985,
+    "popularity": 2
+  },
+  {
+    "name": "City Market",
+    "type": "market",
+    "lat": 12.965707,
+    "lng": 77.5762654,
+    "popularity": 2
+  },
+  {
+    "name": "Krishna Rajendra City Market",
+    "type": "market",
+    "lat": 12.965673,
+    "lng": 77.5762712,
+    "popularity": 2
+  },
+  {
+    "name": "Garuda Mall",
+    "type": "market",
+    "lat": 12.970027,
+    "lng": 77.6096659,
+    "popularity": 2
+  },
+  {
+    "name": "Nexus Koramangala",
+    "type": "market",
+    "lat": 12.9348254,
+    "lng": 77.6113428,
+    "popularity": 2
+  },
+  {
+    "name": "UB City",
+    "type": "market",
+    "lat": 12.9723304,
+    "lng": 77.5961063,
+    "popularity": 2
+  },
+  {
+    "name": "Government Museum, Bengaluru",
+    "type": "museum",
+    "lat": 12.9747,
+    "lng": 77.5958,
+    "popularity": 2
+  },
+  {
+    "name": "Karnataka Chitrakala Parishath College of Fine Arts",
+    "type": "museum",
+    "lat": 12.9891667,
+    "lng": 77.5783669,
+    "popularity": 2
+  },
+  {
+    "name": "National Gallery of Modern Art",
+    "type": "museum",
+    "lat": 12.9895185,
+    "lng": 77.5881044,
+    "popularity": 2
+  },
+  {
+    "name": "Visvesvaraya Industrial and Technological Museum",
+    "type": "museum",
+    "lat": 12.9752028,
+    "lng": 77.5964268,
+    "popularity": 2
+  },
+  {
+    "name": "Kempegowda Museum",
+    "type": "museum",
+    "lat": 12.9741606,
+    "lng": 77.6107368,
+    "popularity": 2
+  },
+  {
+    "name": "Krantivira Sangolli Rayanna (Bengaluru)",
+    "type": "station",
+    "lat": 12.9781739,
+    "lng": 77.5695603,
+    "popularity": 3
+  },
+  {
+    "name": "Yesvantpur Junction",
+    "type": "station",
+    "lat": 13.0237734,
+    "lng": 77.5507701,
+    "popularity": 2
+  },
+  {
+    "name": "Bangalore Cantonment",
+    "type": "station",
+    "lat": 12.9936865,
+    "lng": 77.5980003,
+    "popularity": 2
+  },
+  {
+    "name": "Krishnarajapuram",
+    "type": "station",
+    "lat": 13.0005461,
+    "lng": 77.6754561,
+    "popularity": 2
+  },
+  {
+    "name": "Mahatma Gandhi Road",
+    "type": "station",
+    "lat": 12.9755264,
+    "lng": 77.6067902,
+    "popularity": 2
+  },
+  {
+    "name": "Dharmaraya Swamy Temple",
+    "type": "place_of_worship",
+    "lat": 12.9654714,
+    "lng": 77.5832768,
+    "popularity": 3
+  },
+  {
+    "name": "St. Francis Xavier's Cathedral",
+    "type": "place_of_worship",
+    "lat": 12.992622,
+    "lng": 77.6112882,
+    "popularity": 3
+  },
+  {
+    "name": "Halasuru Someshwara Temple, Bangalore",
+    "type": "place_of_worship",
+    "lat": 12.9755028,
+    "lng": 77.6238917,
+    "popularity": 2
+  },
+  {
+    "name": "St Mary's Basilica",
+    "type": "place_of_worship",
+    "lat": 12.9844027,
+    "lng": 77.6042729,
+    "popularity": 2
+  },
+  {
+    "name": "ISKCON Sri Radha Krishna-Chandra Temple",
+    "type": "place_of_worship",
+    "lat": 13.0099396,
+    "lng": 77.5511364,
+    "popularity": 2
+  }
+]

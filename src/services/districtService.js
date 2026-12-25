@@ -1,5 +1,6 @@
 import { supabase } from './supabaseClient';
 import { createFallbackPolygon } from '../utils/geoHelpers';
+import { slugifySegment } from '../utils/dateTimeHelpers';
 
 function cleanDistrictName(raw) {
   if (!raw) return '';
@@ -105,14 +106,29 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
 
   // 1. Check Supabase cache first
   if (supabase) {
-    const { data: cachedRows, error: cacheErr } = await supabase
+    let cacheQuery = supabase
       .from('districts')
       .select('*')
-      .ilike('district_name', `%${primary}%`)
-      .limit(5);
+      .ilike('district_name', `%${primary}%`);
+    if (effectiveStateHint) {
+      const cleanedHint = effectiveStateHint
+        .trim()
+        .replace(/^(?:nct of|union territory of|state of)\s+/i, '');
+      cacheQuery = cacheQuery.ilike('state_name', `%${cleanedHint}%`);
+    }
+    const { data: cachedRows, error: cacheErr } = await cacheQuery.limit(
+      effectiveStateHint ? 10 : 20
+    );
 
     if (!cacheErr && Array.isArray(cachedRows) && cachedRows.length > 0) {
       if (effectiveStateHint) {
+        const targetStateSlug = slugifySegment(effectiveStateHint);
+        const exactStateAndDistrict = cachedRows.find(
+          (r) =>
+            slugifySegment(r.state_name) === targetStateSlug &&
+            (r.district_name || '').toLowerCase() === primary.toLowerCase()
+        );
+        if (exactStateAndDistrict) return exactStateAndDistrict;
         const stateMatch = cachedRows.find((r) =>
           (r.state_name || '').toLowerCase().includes(effectiveStateHint.toLowerCase())
         );
@@ -162,11 +178,12 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
       return inserted;
     }
 
-    // Handle race or duplicate key by re-querying
+    // Handle race or duplicate key by re-querying within the same state
     const { data: retry } = await supabase
       .from('districts')
       .select('*')
       .ilike('district_name', canonical.district_name)
+      .ilike('state_name', canonical.state_name)
       .limit(1);
 
     if (retry && retry.length > 0) {
@@ -174,8 +191,10 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
     }
   }
 
+  const stateSlug = slugifySegment(canonical.state_name) || 'india';
+  const districtSlug = slugifySegment(canonical.district_name) || 'district';
   return {
-    id: `local-${canonical.district_name.toLowerCase().replace(/\s+/g, '-')}`,
+    id: `local-${stateSlug}--${districtSlug}`,
     ...canonical,
   };
 }

@@ -96,10 +96,10 @@ test('prepareDistrictPlaces handles no-popularity-file fallback (base 40) and un
 
 test('Real puri-places.json + popularity/puri.json merge cleanly with zero ambiguous matches', () => {
   const puriPlaces = JSON.parse(
-    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'puri-places.json'), 'utf8')
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'odisha', 'puri-places.json'), 'utf8')
   );
   const puriPopularity = JSON.parse(
-    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'puri.json'), 'utf8')
+    fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'popularity', 'odisha', 'puri.json'), 'utf8')
   );
 
   const { places, hasPopularityData, ambiguousMatches } = prepareDistrictPlaces(

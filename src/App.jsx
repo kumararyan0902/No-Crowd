@@ -10,7 +10,11 @@ import HotspotCard from './components/HotspotCard';
 import ThemeSlider from './components/ThemeSlider';
 import { useTheme } from './theme/ThemeContext.jsx';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
-import { getCurrentHourTimeString, getDistrictSlug } from './utils/dateTimeHelpers';
+import {
+  getCurrentHourTimeString,
+  slugifySegment,
+  getStateDistrictKey,
+} from './utils/dateTimeHelpers';
 import { prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
 import { resolveDistrict, resolveDistrictByCoords } from './services/districtService';
 import { getDistrictHotspots } from './services/hotspotService';
@@ -18,6 +22,7 @@ import { getStateHolidays } from './services/holidayService';
 import { getLiveAlerts } from './services/liveAlertsService';
 
 const districtStaticCache = new Map();
+let dataIndexPromise = null;
 
 async function fetchOptionalJsonArray(url) {
   try {
@@ -32,20 +37,44 @@ async function fetchOptionalJsonArray(url) {
   }
 }
 
-async function loadDistrictStaticData(districtName) {
-  const slug = getDistrictSlug(districtName);
-  if (!slug) return { richPlaces: null, popularityEntries: null };
-  if (districtStaticCache.has(slug)) {
-    return districtStaticCache.get(slug);
+function getDataIndex() {
+  if (!dataIndexPromise) {
+    const base = import.meta.env.BASE_URL || '/';
+    dataIndexPromise = fetch(`${base}data/index.json`)
+      .then(async (res) => {
+        if (!res.ok) return null;
+        const contentType = res.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) return null;
+        const parsed = await res.json();
+        return parsed && typeof parsed === 'object' ? parsed : null;
+      })
+      .catch(() => null);
   }
+  return dataIndexPromise;
+}
+
+async function loadDistrictStaticData(stateName, districtName, indexEntry) {
+  const key = getStateDistrictKey(stateName, districtName);
+  if (!key) return { richPlaces: null, popularityEntries: null };
+  if (districtStaticCache.has(key)) {
+    return districtStaticCache.get(key);
+  }
+  const stateSlug = slugifySegment(stateName);
+  const districtSlug = slugifySegment(districtName);
   const base = import.meta.env.BASE_URL || '/';
+  const shouldFetchPlaces = !indexEntry || indexEntry.hasPlaces !== false;
+  const shouldFetchPopularity = !indexEntry || indexEntry.hasPopularity !== false;
   const [richPlaces, popularityEntries] = await Promise.all([
-    fetchOptionalJsonArray(`${base}data/${slug}-places.json`),
-    fetchOptionalJsonArray(`${base}data/popularity/${slug}.json`),
+    shouldFetchPlaces
+      ? fetchOptionalJsonArray(`${base}data/${stateSlug}/${districtSlug}-places.json`)
+      : Promise.resolve(null),
+    shouldFetchPopularity
+      ? fetchOptionalJsonArray(`${base}data/popularity/${stateSlug}/${districtSlug}.json`)
+      : Promise.resolve(null),
   ]);
   const validRich = Array.isArray(richPlaces) && richPlaces.length > 0 ? richPlaces : null;
   const result = { richPlaces: validRich, popularityEntries };
-  districtStaticCache.set(slug, result);
+  districtStaticCache.set(key, result);
   return result;
 }
 
@@ -166,9 +195,16 @@ export default function App() {
   const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate) => {
     const targetYear = Number((targetDate || todayStr).slice(0, 4)) || new Date().getFullYear();
 
-    const outlineSlug = getDistrictSlug(resolvedDistrict.district_name);
-    const outlineFile = resolvedDistrict.state_name === 'Odisha'
-      ? await fetchOptionalJsonArray(`${import.meta.env.BASE_URL || '/'}data/boundaries/${outlineSlug}.json`)
+    const stateSlug = slugifySegment(resolvedDistrict.state_name);
+    const districtSlug = slugifySegment(resolvedDistrict.district_name);
+    const locKey = getStateDistrictKey(resolvedDistrict.state_name, resolvedDistrict.district_name);
+    const dataIndex = await getDataIndex();
+    const indexEntry = dataIndex && locKey ? dataIndex.districts?.[locKey] ?? null : null;
+    const shouldFetchBoundary = Boolean(stateSlug && districtSlug) && (!dataIndex || indexEntry?.hasBoundary);
+    const outlineFile = shouldFetchBoundary
+      ? await fetchOptionalJsonArray(
+          `${import.meta.env.BASE_URL || '/'}data/boundaries/${stateSlug}/${districtSlug}.json`
+        )
       : null;
     setDistrict(outlineFile?.[0] ? { ...resolvedDistrict, boundary_geojson: outlineFile[0] } : resolvedDistrict);
     setQuery(
@@ -188,7 +224,11 @@ export default function App() {
       getDistrictHotspots(resolvedDistrict),
       getStateHolidays(resolvedDistrict.state_name, targetYear),
       getLiveAlerts(resolvedDistrict),
-      loadDistrictStaticData(resolvedDistrict.district_name),
+      loadDistrictStaticData(
+        resolvedDistrict.state_name,
+        resolvedDistrict.district_name,
+        dataIndex ? indexEntry ?? { hasPlaces: false, hasPopularity: false } : null
+      ),
     ]);
 
     setRawHotspots(spots);
