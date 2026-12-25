@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   LocateFixed,
   CornerDownLeft,
@@ -9,10 +9,12 @@ import {
   Check,
 } from 'lucide-react';
 import DateTimePicker from './DateTimePicker';
+import DistrictSuggestions from './DistrictSuggestions';
 import {
   formatTopBarDate,
   formatTopBarTime,
 } from '../utils/dateTimeHelpers';
+import { getMultiStateExactMatches, searchDistricts } from '../utils/districtSearch';
 import { ALL_FILTER, FILTER_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
@@ -384,6 +386,8 @@ export default function CommandPill({
   errorMessage,
   activeChip = ALL_FILTER,
   onSelectChip,
+  districtCatalog = [],
+  activeDistrictLabel = '',
 }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
@@ -393,6 +397,9 @@ export default function CommandPill({
   const [isCategoryOpen, setIsCategoryOpen] = useState(false);
   const [isCategoryMounted, setIsCategoryMounted] = useState(false);
   const [isCategoryRevealed, setIsCategoryRevealed] = useState(false);
+  const [isDistrictMenuOpen, setIsDistrictMenuOpen] = useState(false);
+  const [districtActiveIndex, setDistrictActiveIndex] = useState(-1);
+  const [districtHint, setDistrictHint] = useState('');
   const [viewportInfo, setViewportInfo] = useState(() =>
     typeof window === 'undefined'
       ? { width: 1280, height: 720 }
@@ -406,6 +413,18 @@ export default function CommandPill({
   const topBarRef = useRef(null);
   const backBtnRef = useRef(null);
   const locationInputRef = useRef(null);
+  const districtContainerRef = useRef(null);
+
+  const districtListboxId = 'district-suggestions-listbox';
+  const districtSuggestions = useMemo(
+    () => searchDistricts(query, districtCatalog),
+    [query, districtCatalog]
+  );
+  const multiStateConflicts = useMemo(
+    () => getMultiStateExactMatches(query, districtCatalog),
+    [query, districtCatalog]
+  );
+  const showDistrictMenu = isDistrictMenuOpen && districtSuggestions.length > 0;
 
   useEffect(() => {
     const onResize = () => {
@@ -535,17 +554,138 @@ export default function CommandPill({
   }, [isDistrictView, isMobileBar, isShortLandscape, theme]);
 
   useEffect(() => {
+    setIsDistrictMenuOpen(false);
+    setDistrictActiveIndex(-1);
+    setDistrictHint('');
+  }, [isDistrictView]);
+
+  useEffect(() => {
+    if (!showDistrictMenu) return undefined;
+    const handlePointerDownOutside = (e) => {
+      if (districtContainerRef.current?.contains(e.target)) return;
+      setIsDistrictMenuOpen(false);
+      setDistrictActiveIndex(-1);
+      setDistrictHint('');
+    };
+    document.addEventListener('pointerdown', handlePointerDownOutside);
+    return () => document.removeEventListener('pointerdown', handlePointerDownOutside);
+  }, [showDistrictMenu]);
+
+  useEffect(() => {
     const el = locationInputRef.current;
     if (!el || document.activeElement === el) return;
     el.scrollLeft = 0;
   }, [query, isDistrictView, isMobileBar, theme, isLoading]);
 
-  const handleFormSubmit = (e) => {
-    e.preventDefault();
-    if (!query.trim() || isLoading) return;
+  const closeDistrictMenu = () => {
+    setIsDistrictMenuOpen(false);
+    setDistrictActiveIndex(-1);
+    setDistrictHint('');
+  };
+
+  const handleDistrictInputChange = (nextValue) => {
+    onQueryChange(nextValue);
+    setDistrictHint('');
+    setDistrictActiveIndex(-1);
+    setIsDistrictMenuOpen(Boolean(nextValue.trim()));
+  };
+
+  const handleDistrictInputFocus = () => {
+    const trimmed = String(query || '').trim();
+    if (!trimmed) return;
+    if (isDistrictView && activeDistrictLabel && trimmed === activeDistrictLabel.trim()) {
+      return;
+    }
+    setIsDistrictMenuOpen(true);
+  };
+
+  const handleDistrictSuggestionSelect = (entry) => {
+    if (!entry) return;
+    closeDistrictMenu();
     setIsPickerOpen(false);
     setIsCategoryOpen(false);
-    onSubmitSearch(query.trim());
+    onQueryChange(entry.displayLabel);
+    locationInputRef.current?.blur();
+    onSubmitSearch(entry.district, entry.state);
+  };
+
+  const handleDistrictKeyDown = (e) => {
+    if (e.key === 'ArrowDown') {
+      if (districtSuggestions.length === 0) return;
+      e.preventDefault();
+      if (!isDistrictMenuOpen) {
+        setIsDistrictMenuOpen(true);
+        setDistrictActiveIndex(0);
+      } else {
+        setDistrictActiveIndex((prev) => (prev + 1) % districtSuggestions.length);
+      }
+      return;
+    }
+    if (e.key === 'ArrowUp') {
+      if (districtSuggestions.length === 0) return;
+      e.preventDefault();
+      if (!isDistrictMenuOpen) {
+        setIsDistrictMenuOpen(true);
+        setDistrictActiveIndex(districtSuggestions.length - 1);
+      } else {
+        setDistrictActiveIndex((prev) =>
+          prev <= 0 ? districtSuggestions.length - 1 : prev - 1
+        );
+      }
+      return;
+    }
+    if (e.key === 'Escape') {
+      if (!showDistrictMenu) return;
+      e.preventDefault();
+      e.stopPropagation();
+      closeDistrictMenu();
+      return;
+    }
+    if (e.key === 'Enter') {
+      if (showDistrictMenu && districtActiveIndex >= 0 && districtSuggestions[districtActiveIndex]) {
+        e.preventDefault();
+        handleDistrictSuggestionSelect(districtSuggestions[districtActiveIndex]);
+        return;
+      }
+      if (multiStateConflicts.length > 1) {
+        e.preventDefault();
+        setIsDistrictMenuOpen(true);
+        setDistrictActiveIndex(-1);
+        setDistrictHint(`Choose a state for ${multiStateConflicts[0].district}`);
+      }
+    }
+  };
+
+  const handleFormSubmit = (e) => {
+    e.preventDefault();
+    const trimmed = query.trim();
+    if (!trimmed || isLoading) return;
+    if (showDistrictMenu && districtActiveIndex >= 0 && districtSuggestions[districtActiveIndex]) {
+      handleDistrictSuggestionSelect(districtSuggestions[districtActiveIndex]);
+      return;
+    }
+    if (multiStateConflicts.length > 1) {
+      setIsDistrictMenuOpen(true);
+      setDistrictActiveIndex(-1);
+      setDistrictHint(`Choose a state for ${multiStateConflicts[0].district}`);
+      return;
+    }
+    closeDistrictMenu();
+    setIsPickerOpen(false);
+    setIsCategoryOpen(false);
+    locationInputRef.current?.blur();
+    onSubmitSearch(trimmed);
+  };
+
+  const districtInputAriaProps = {
+    role: 'combobox',
+    'aria-autocomplete': 'list',
+    'aria-expanded': showDistrictMenu,
+    'aria-controls': showDistrictMenu ? districtListboxId : undefined,
+    'aria-activedescendant':
+      showDistrictMenu && districtActiveIndex >= 0
+        ? `${districtListboxId}-option-${districtActiveIndex}`
+        : undefined,
   };
 
   if (!isDistrictView) {
@@ -555,44 +695,69 @@ export default function CommandPill({
           className="flex flex-col items-center pointer-events-auto"
           style={s.homeInnerStyle}
         >
-          <form onSubmit={handleFormSubmit} className={s.homeFormClass}>
-            <button
-              type="button"
-              data-surface=""
-              style={{ '--i': 1 }}
-              onClick={onDetectGps}
-              disabled={isLoading}
-              title="Detect my current district via GPS"
-              aria-label="Detect"
-              className={s.homeDetectClass}
-            >
-              <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
-              <span>Detect</span>
-            </button>
+          <div ref={districtContainerRef} className="relative w-full">
+            <form onSubmit={handleFormSubmit} className={s.homeFormClass}>
+              <button
+                type="button"
+                data-surface=""
+                style={{ '--i': 1 }}
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
+                disabled={isLoading}
+                title="Detect my current district via GPS"
+                aria-label="Detect"
+                className={s.homeDetectClass}
+              >
+                <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
+                <span>Detect</span>
+              </button>
 
-            <input
-              type="text"
-              data-surface=""
-              style={{ '--i': 1 }}
-              value={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
-              aria-label="Search district, city or region"
-              disabled={isLoading}
-              className={s.homeInputClass}
+              <input
+                ref={locationInputRef}
+                type="text"
+                data-surface=""
+                style={{ '--i': 1 }}
+                value={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
+                aria-label="Search district, city or region"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                className={s.homeInputClass}
+              />
+
+              <button
+                type="submit"
+                data-surface=""
+                style={{ '--i': 1 }}
+                disabled={isLoading}
+                className={s.homeEnterClass}
+              >
+                <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
+                <span>Enter</span>
+              </button>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 right-0 z-50"
+              style={{
+                top: 'calc(100% + 0.5rem)',
+                maxHeight: 'min(16rem, calc(45dvh - 1.5rem))',
+              }}
             />
-
-            <button
-              type="submit"
-              data-surface=""
-              style={{ '--i': 1 }}
-              disabled={isLoading}
-              className={s.homeEnterClass}
-            >
-              <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
-              <span>Enter</span>
-            </button>
-          </form>
+          </div>
 
           <ErrorBanner message={errorMessage} className={s.homeErrorClass} />
         </div>
@@ -603,48 +768,73 @@ export default function CommandPill({
           className="flex flex-col items-center pointer-events-auto"
           style={s.homeInnerStyle}
         >
-          <form
-            onSubmit={handleFormSubmit}
-            data-surface=""
-            style={s.homeFormStyle}
-            className={s.homeFormClass}
-          >
-            <button
-              type="button"
-              onClick={onDetectGps}
-              disabled={isLoading}
-              title="Detect my current district via GPS"
-              aria-label="Detect"
-              className={s.homeDetectClass}
+          <div ref={districtContainerRef} className="relative">
+            <form
+              onSubmit={handleFormSubmit}
+              data-surface=""
+              style={s.homeFormStyle}
+              className={s.homeFormClass}
             >
-              <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
-              <span>Detect</span>
-            </button>
+              <button
+                type="button"
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
+                disabled={isLoading}
+                title="Detect my current district via GPS"
+                aria-label="Detect"
+                className={s.homeDetectClass}
+              >
+                <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
+                <span>Detect</span>
+              </button>
 
-            <div
-              className="w-[1px] h-[1.375rem] bg-[rgba(255,255,255,0.07)] mx-[0.75rem] shrink-0"
-              aria-hidden="true"
+              <div
+                className="w-[1px] h-[1.375rem] bg-[rgba(255,255,255,0.07)] mx-[0.75rem] shrink-0"
+                aria-hidden="true"
+              />
+
+              <input
+                ref={locationInputRef}
+                type="text"
+                value={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
+                aria-label="Search district, city or region"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                className={s.homeInputClass}
+              />
+
+              <button
+                type="submit"
+                disabled={isLoading}
+                className={s.homeEnterClass}
+              >
+                <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
+                <span>Enter</span>
+              </button>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 right-0 z-50"
+              style={{
+                top: 'calc(100% + 0.5rem)',
+                maxHeight: 'min(16rem, calc(45dvh - 1.5rem))',
+              }}
             />
-
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
-              aria-label="Search district, city or region"
-              disabled={isLoading}
-              className={s.homeInputClass}
-            />
-
-            <button
-              type="submit"
-              disabled={isLoading}
-              className={s.homeEnterClass}
-            >
-              <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
-              <span>Enter</span>
-            </button>
-          </form>
+          </div>
 
           {errorMessage && <p className={s.homeErrorClass}>{errorMessage}</p>}
         </div>
@@ -671,7 +861,7 @@ export default function CommandPill({
             className={s.mobileBarClass}
           >
             {/* Row 1: Back | Location | GPS */}
-            <div className="flex items-center gap-[0.5rem] w-full">
+            <div ref={districtContainerRef} className="relative flex items-center gap-[0.5rem] w-full">
               <button
                 ref={backBtnRef}
                 data-topbar-back="true"
@@ -693,12 +883,16 @@ export default function CommandPill({
                   type="text"
                   value={query}
                   title={query}
-                  onChange={(e) => onQueryChange(e.target.value)}
+                  onChange={(e) => handleDistrictInputChange(e.target.value)}
+                  onFocus={handleDistrictInputFocus}
+                  onKeyDown={handleDistrictKeyDown}
                   onBlur={(e) => {
                     e.currentTarget.scrollLeft = 0;
                   }}
                   placeholder="Search district..."
                   aria-label="Active district search"
+                  autoComplete="off"
+                  {...districtInputAriaProps}
                   disabled={isLoading}
                   data-clickable="true"
                   data-surface=""
@@ -714,7 +908,10 @@ export default function CommandPill({
 
               <button
                 type="button"
-                onClick={onDetectGps}
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
                 disabled={isLoading}
                 data-clickable="true"
                 data-surface=""
@@ -725,6 +922,21 @@ export default function CommandPill({
               >
                 <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
               </button>
+
+              <DistrictSuggestions
+                id={districtListboxId}
+                items={districtSuggestions}
+                isOpen={showDistrictMenu}
+                activeIndex={districtActiveIndex}
+                onActiveIndexChange={setDistrictActiveIndex}
+                onSelect={handleDistrictSuggestionSelect}
+                helperMessage={districtHint}
+                className="absolute left-0 right-0 z-[60]"
+                style={{
+                  top: 'calc(100% + 0.375rem)',
+                  maxHeight: 'min(17rem, calc(100dvh - 6.5rem))',
+                }}
+              />
             </div>
 
             {/* Row 2: Date & Time | Category Dropdown */}
@@ -739,6 +951,7 @@ export default function CommandPill({
                 aria-haspopup="dialog"
                 aria-label="Select prediction date and time"
                 onClick={() => {
+                  closeDistrictMenu();
                   setIsCategoryOpen(false);
                   setIsPickerOpen((prev) => !prev);
                 }}
@@ -802,6 +1015,7 @@ export default function CommandPill({
                     aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
                     aria-label={`Category: ${activeChip}`}
                     onClick={() => {
+                      closeDistrictMenu();
                       setIsPickerOpen(false);
                       setIsCategoryOpen((prev) => !prev);
                     }}
@@ -938,57 +1152,81 @@ export default function CommandPill({
           className={s.mobileBarClass}
         >
           {/* Row 1: Back | District | GPS */}
-          <form
-            onSubmit={handleFormSubmit}
-            className="flex items-center"
-            style={{
-              height: 'var(--row-h)',
-              margin: '-1px -1px 0 -1px',
-              width: 'calc(100% + 2px)',
-              gap: '0.25rem',
-            }}
-          >
-            <button
-              ref={backBtnRef}
-              data-topbar-back="true"
-              type="button"
-              onClick={onResetToLanding}
-              title="Back to landing view"
-              aria-label="Back to landing view"
-              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
-              className={s.mobileBackBtnClass}
-            >
-              <ArrowLeft size={18} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
-            </button>
-
-            <input
-              ref={locationInputRef}
-              type="text"
-              value={query}
-              title={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              onBlur={(e) => {
-                e.currentTarget.scrollLeft = 0;
+          <div ref={districtContainerRef} className="relative">
+            <form
+              onSubmit={handleFormSubmit}
+              className="flex items-center"
+              style={{
+                height: 'var(--row-h)',
+                margin: '-1px -1px 0 -1px',
+                width: 'calc(100% + 2px)',
+                gap: '0.25rem',
               }}
-              placeholder="Search district..."
-              aria-label="Active district search"
-              disabled={isLoading}
-              style={s.mobileInputStyle}
-              className={s.mobileInputClass}
-            />
-
-            <button
-              type="button"
-              onClick={onDetectGps}
-              disabled={isLoading}
-              title="Detect my current district via GPS"
-              aria-label="Detect my current district via GPS"
-              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
-              className={s.mobileGpsBtnClass}
             >
-              <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
-            </button>
-          </form>
+              <button
+                ref={backBtnRef}
+                data-topbar-back="true"
+                type="button"
+                onClick={onResetToLanding}
+                title="Back to landing view"
+                aria-label="Back to landing view"
+                style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
+                className={s.mobileBackBtnClass}
+              >
+                <ArrowLeft size={18} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
+              </button>
+
+              <input
+                ref={locationInputRef}
+                type="text"
+                value={query}
+                title={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                onBlur={(e) => {
+                  e.currentTarget.scrollLeft = 0;
+                }}
+                placeholder="Search district..."
+                aria-label="Active district search"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                style={s.mobileInputStyle}
+                className={s.mobileInputClass}
+              />
+
+              <button
+                type="button"
+                onClick={() => {
+                  closeDistrictMenu();
+                  onDetectGps();
+                }}
+                disabled={isLoading}
+                title="Detect my current district via GPS"
+                aria-label="Detect my current district via GPS"
+                style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
+                className={s.mobileGpsBtnClass}
+              >
+                <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
+              </button>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 right-0 z-[60]"
+              style={{
+                top: 'calc(100% + 0.375rem)',
+                maxHeight: 'min(17rem, calc(100dvh - 6.5rem))',
+              }}
+            />
+          </div>
 
           <div
             aria-hidden="true"
@@ -1021,6 +1259,7 @@ export default function CommandPill({
               aria-haspopup="dialog"
               aria-label="Select prediction date and time"
               onClick={() => {
+                closeDistrictMenu();
                 setIsCategoryOpen(false);
                 setIsPickerOpen((prev) => !prev);
               }}
@@ -1092,6 +1331,7 @@ export default function CommandPill({
                 aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
                 aria-label={`Category: ${activeChip}`}
                 onClick={() => {
+                  closeDistrictMenu();
                   setIsPickerOpen(false);
                   setIsCategoryOpen((prev) => !prev);
                 }}
@@ -1277,52 +1517,76 @@ export default function CommandPill({
             <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
           </button>
 
-          <form onSubmit={handleFormSubmit} className="min-w-0 shrink">
-            <div
-              className="relative inline-grid items-center align-middle"
-              style={{
-                minWidth: 'var(--bar-loc-w)',
-                maxWidth:
-                  'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 4 * var(--pill-gap))',
-                width: 'fit-content',
-              }}
-            >
-              <span
-                aria-hidden="true"
-                className="invisible whitespace-pre pointer-events-none select-none"
+          <div ref={districtContainerRef} className="relative min-w-0 shrink">
+            <form onSubmit={handleFormSubmit} className="min-w-0">
+              <div
+                className="relative inline-grid items-center align-middle"
                 style={{
-                  ...s.topbarLocationStyle,
-                  gridArea: '1 / 1',
-                  display: 'flex',
-                  alignItems: 'center',
-                  paddingRight: '1.25rem',
+                  minWidth: 'var(--bar-loc-w)',
+                  maxWidth:
+                    'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 4 * var(--pill-gap))',
+                  width: 'fit-content',
                 }}
               >
-                {query || 'Search district...'}
-              </span>
-              <input
-                type="text"
-                value={query}
-                title={query}
-                onChange={(e) => onQueryChange(e.target.value)}
-                onBlur={(e) => {
-                  e.currentTarget.scrollLeft = 0;
-                }}
-                placeholder="Search district..."
-                aria-label="Active district search"
-                disabled={isLoading}
-                data-clickable="true"
-                data-surface=""
-                style={{
-                  ...s.topbarLocationStyle,
-                  gridArea: '1 / 1',
-                  width: '100%',
-                  '--i': 0,
-                }}
-                className={s.desktopInputClass}
-              />
-            </div>
-          </form>
+                <span
+                  aria-hidden="true"
+                  className="invisible whitespace-pre pointer-events-none select-none"
+                  style={{
+                    ...s.topbarLocationStyle,
+                    gridArea: '1 / 1',
+                    display: 'flex',
+                    alignItems: 'center',
+                    paddingRight: '1.25rem',
+                  }}
+                >
+                  {query || 'Search district...'}
+                </span>
+                <input
+                  ref={locationInputRef}
+                  type="text"
+                  value={query}
+                  title={query}
+                  onChange={(e) => handleDistrictInputChange(e.target.value)}
+                  onFocus={handleDistrictInputFocus}
+                  onKeyDown={handleDistrictKeyDown}
+                  onBlur={(e) => {
+                    e.currentTarget.scrollLeft = 0;
+                  }}
+                  placeholder="Search district..."
+                  aria-label="Active district search"
+                  autoComplete="off"
+                  {...districtInputAriaProps}
+                  disabled={isLoading}
+                  data-clickable="true"
+                  data-surface=""
+                  style={{
+                    ...s.topbarLocationStyle,
+                    gridArea: '1 / 1',
+                    width: '100%',
+                    '--i': 0,
+                  }}
+                  className={s.desktopInputClass}
+                />
+              </div>
+            </form>
+
+            <DistrictSuggestions
+              id={districtListboxId}
+              items={districtSuggestions}
+              isOpen={showDistrictMenu}
+              activeIndex={districtActiveIndex}
+              onActiveIndexChange={setDistrictActiveIndex}
+              onSelect={handleDistrictSuggestionSelect}
+              helperMessage={districtHint}
+              className="absolute left-0 z-[60]"
+              style={{
+                top: 'calc(100% + 0.5rem)',
+                width: 'max(100%, 19rem)',
+                maxWidth: 'min(24rem, calc(100vw - 2 * var(--edge)))',
+                maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
+              }}
+            />
+          </div>
 
           <button
             ref={dateTriggerRef}
@@ -1333,7 +1597,10 @@ export default function CommandPill({
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction date"
-            onClick={() => setIsPickerOpen((prev) => !prev)}
+            onClick={() => {
+              closeDistrictMenu();
+              setIsPickerOpen((prev) => !prev);
+            }}
             className="nc-lift cmd-dt-trigger shrink-0"
             style={{ ...s.desktopDateBtnStyle, '--i': 0 }}
           >
@@ -1358,7 +1625,10 @@ export default function CommandPill({
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction hour"
-            onClick={() => setIsPickerOpen((prev) => !prev)}
+            onClick={() => {
+              closeDistrictMenu();
+              setIsPickerOpen((prev) => !prev);
+            }}
             className="nc-lift cmd-dt-trigger shrink-0"
             style={{ ...s.desktopTimeBtnStyle, '--i': 0 }}
           >
@@ -1452,73 +1722,100 @@ export default function CommandPill({
           aria-hidden="true"
         />
 
-        <form
-          onSubmit={handleFormSubmit}
-          className="flex items-center min-w-0 shrink"
-          style={{
-            height: 'var(--row-h)',
-            paddingRight: '0.5rem',
-          }}
-        >
-          <button
-            type="button"
-            onClick={onDetectGps}
-            disabled={isLoading}
-            title="Detect my current district via GPS"
-            aria-label="Detect my current district via GPS"
-            style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
-            className={s.desktopGpsBtnClass}
-          >
-            <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
-          </button>
-
-          <div
-            className="relative inline-grid items-center min-w-0"
+        <div ref={districtContainerRef} className="relative flex items-center min-w-0 shrink">
+          <form
+            onSubmit={handleFormSubmit}
+            className="flex items-center min-w-0 shrink"
             style={{
-              minWidth: 'var(--bar-loc-w)',
-              maxWidth:
-                'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 1.5rem)',
+              height: 'var(--row-h)',
+              paddingRight: '0.5rem',
             }}
           >
-            <span
-              aria-hidden="true"
-              className="invisible whitespace-pre pointer-events-none select-none"
+            <button
+              type="button"
+              onClick={() => {
+                closeDistrictMenu();
+                onDetectGps();
+              }}
+              disabled={isLoading}
+              title="Detect my current district via GPS"
+              aria-label="Detect my current district via GPS"
+              style={{ width: 'var(--row-h)', height: 'var(--row-h)' }}
+              className={s.desktopGpsBtnClass}
+            >
+              <LocateFixed size={15} style={{ width: '0.9375rem', height: '0.9375rem' }} aria-hidden="true" />
+            </button>
+
+            <div
+              className="relative inline-grid items-center min-w-0"
               style={{
-                ...s.desktopInputStyle,
-                gridArea: '1 / 1',
-                height: 'var(--row-h)',
-                display: 'flex',
-                alignItems: 'center',
-                paddingLeft: '0.25rem',
-                paddingRight: '0.75rem',
+                minWidth: 'var(--bar-loc-w)',
+                maxWidth:
+                  'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap) - 2 * var(--row-h) - var(--bar-date-w) - var(--bar-time-w) - 1.5rem)',
               }}
             >
-              {query || 'Search district...'}
-            </span>
-            <input
-              type="text"
-              value={query}
-              title={query}
-              onChange={(e) => onQueryChange(e.target.value)}
-              onBlur={(e) => {
-                e.currentTarget.scrollLeft = 0;
-              }}
-              placeholder="Search district..."
-              aria-label="Active district search"
-              disabled={isLoading}
-              style={{
-                ...s.desktopInputStyle,
-                gridArea: '1 / 1',
-                width: '100%',
-                minWidth: 0,
-                height: 'var(--row-h)',
-                paddingLeft: '0.25rem',
-                paddingRight: '0.5rem',
-              }}
-              className={s.desktopInputClass}
-            />
-          </div>
-        </form>
+              <span
+                aria-hidden="true"
+                className="invisible whitespace-pre pointer-events-none select-none"
+                style={{
+                  ...s.desktopInputStyle,
+                  gridArea: '1 / 1',
+                  height: 'var(--row-h)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  paddingLeft: '0.25rem',
+                  paddingRight: '0.75rem',
+                }}
+              >
+                {query || 'Search district...'}
+              </span>
+              <input
+                ref={locationInputRef}
+                type="text"
+                value={query}
+                title={query}
+                onChange={(e) => handleDistrictInputChange(e.target.value)}
+                onFocus={handleDistrictInputFocus}
+                onKeyDown={handleDistrictKeyDown}
+                onBlur={(e) => {
+                  e.currentTarget.scrollLeft = 0;
+                }}
+                placeholder="Search district..."
+                aria-label="Active district search"
+                autoComplete="off"
+                {...districtInputAriaProps}
+                disabled={isLoading}
+                style={{
+                  ...s.desktopInputStyle,
+                  gridArea: '1 / 1',
+                  width: '100%',
+                  minWidth: 0,
+                  height: 'var(--row-h)',
+                  paddingLeft: '0.25rem',
+                  paddingRight: '0.5rem',
+                }}
+                className={s.desktopInputClass}
+              />
+            </div>
+          </form>
+
+          <DistrictSuggestions
+            id={districtListboxId}
+            items={districtSuggestions}
+            isOpen={showDistrictMenu}
+            activeIndex={districtActiveIndex}
+            onActiveIndexChange={setDistrictActiveIndex}
+            onSelect={handleDistrictSuggestionSelect}
+            helperMessage={districtHint}
+            className="absolute left-0 z-[60]"
+            style={{
+              top: 'calc(100% + 0.5rem)',
+              width: 'max(100%, 19rem)',
+              maxWidth: 'min(24rem, calc(100vw - 2 * var(--edge)))',
+              maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
+            }}
+          />
+        </div>
 
         <div
           style={{
@@ -1538,7 +1835,10 @@ export default function CommandPill({
           aria-expanded={isPickerOpen}
           aria-haspopup="dialog"
           aria-label="Select prediction date"
-          onClick={() => setIsPickerOpen((prev) => !prev)}
+          onClick={() => {
+            closeDistrictMenu();
+            setIsPickerOpen((prev) => !prev);
+          }}
           className="cmd-dt-trigger shrink-0"
           style={s.desktopDateBtnStyle}
         >
@@ -1587,7 +1887,10 @@ export default function CommandPill({
           aria-expanded={isPickerOpen}
           aria-haspopup="dialog"
           aria-label="Select prediction hour"
-          onClick={() => setIsPickerOpen((prev) => !prev)}
+          onClick={() => {
+            closeDistrictMenu();
+            setIsPickerOpen((prev) => !prev);
+          }}
           className="cmd-dt-trigger shrink-0"
           style={s.desktopTimeBtnStyle}
         >

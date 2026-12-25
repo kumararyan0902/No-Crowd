@@ -95,8 +95,15 @@ function extractCanonicalLocation(candidate, fallbackName, fallbackState) {
  * Step 1: Cache-first district resolution (Supabase `districts` -> Nominatim).
  */
 export async function resolveDistrict(rawQuery, stateOverride = '') {
+  const parsedInitial = parseSearchInput(rawQuery);
   const aliases = { sonepur: 'Subarnapur, Odisha', deogarh: 'Debagarh, Odisha' };
-  rawQuery = aliases[String(rawQuery || '').trim().toLowerCase()] || rawQuery;
+  const hasExplicitState = Boolean(String(stateOverride || '').trim() || parsedInitial.stateHint);
+  if (!hasExplicitState) {
+    const mapped = aliases[parsedInitial.primary.toLowerCase()];
+    if (mapped) {
+      rawQuery = mapped;
+    }
+  }
   const { primary, stateHint, fullQuery } = parseSearchInput(rawQuery);
   if (!primary) {
     throw new Error('Please enter a district or city name.');
@@ -123,10 +130,12 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
     if (!cacheErr && Array.isArray(cachedRows) && cachedRows.length > 0) {
       if (effectiveStateHint) {
         const targetStateSlug = slugifySegment(effectiveStateHint);
+        const targetDistrictSlug = slugifySegment(primary);
         const exactStateAndDistrict = cachedRows.find(
           (r) =>
             slugifySegment(r.state_name) === targetStateSlug &&
-            (r.district_name || '').toLowerCase() === primary.toLowerCase()
+            (slugifySegment(r.district_name) === targetDistrictSlug ||
+              (r.district_name || '').toLowerCase() === primary.toLowerCase())
         );
         if (exactStateAndDistrict) return exactStateAndDistrict;
         const stateMatch = cachedRows.find((r) =>

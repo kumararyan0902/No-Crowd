@@ -196,6 +196,10 @@
     animation: none !important;
     will-change: auto !important;
   }
+
+  .nc-dropdown {
+    transition: none !important;
+  }
 }
 
 /* One-shot theme switch surface morph (Step 3) */

@@ -16,13 +16,14 @@ import {
   getStateDistrictKey,
 } from './utils/dateTimeHelpers';
 import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
+import { buildDistrictCatalog, resolveSingleTargetAlias } from './utils/districtSearch';
+import { getDataIndex } from './services/dataIndex';
 import { resolveDistrict, resolveDistrictByCoords } from './services/districtService';
 import { getDistrictHotspots } from './services/hotspotService';
 import { getStateHolidays } from './services/holidayService';
 import { getLiveAlerts } from './services/liveAlertsService';
 
 const districtStaticCache = new Map();
-let dataIndexPromise = null;
 
 async function fetchOptionalJsonArray(url) {
   try {
@@ -35,22 +36,6 @@ async function fetchOptionalJsonArray(url) {
   } catch {
     return null;
   }
-}
-
-function getDataIndex() {
-  if (!dataIndexPromise) {
-    const base = import.meta.env.BASE_URL || '/';
-    dataIndexPromise = fetch(`${base}data/index.json`)
-      .then(async (res) => {
-        if (!res.ok) return null;
-        const contentType = res.headers.get('content-type') || '';
-        if (!contentType.includes('application/json')) return null;
-        const parsed = await res.json();
-        return parsed && typeof parsed === 'object' ? parsed : null;
-      })
-      .catch(() => null);
-  }
-  return dataIndexPromise;
 }
 
 async function loadDistrictStaticData(stateName, districtName, indexEntry) {
@@ -143,6 +128,24 @@ export default function App() {
 
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
+  const [dataIndex, setDataIndex] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    getDataIndex().then((idx) => {
+      if (active && idx) setDataIndex(idx);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const districtCatalog = useMemo(() => buildDistrictCatalog(dataIndex), [dataIndex]);
+  const activeDistrictLabel = district
+    ? district.state_name
+      ? `${district.district_name}, ${district.state_name}`
+      : district.district_name
+    : '';
 
   const hasRichPlaces = Boolean(richPlaces && richPlaces.length > 0);
   const sourcePlaces = hasRichPlaces ? richPlaces : rawHotspots;
@@ -238,12 +241,21 @@ export default function App() {
     setPopularityEntries(staticData.popularityEntries);
   }, [todayStr]);
 
-  const handleSubmitSearch = async (searchText) => {
+  const handleSubmitSearch = async (searchText, stateOverride = '') => {
     setErrorMessage('');
     setIsLoading(true);
 
     try {
-      const resolved = await resolveDistrict(searchText);
+      let resolved;
+      if (stateOverride) {
+        resolved = await resolveDistrict(searchText, stateOverride);
+      } else {
+        const idx = dataIndex || (await getDataIndex());
+        const aliasTarget = resolveSingleTargetAlias(searchText, idx);
+        resolved = aliasTarget
+          ? await resolveDistrict(aliasTarget.district, aliasTarget.state)
+          : await resolveDistrict(searchText);
+      }
       await loadDistrictPipeline(resolved, selectedDate);
     } catch (err) {
       setErrorMessage(err?.message || 'Unable to load district data. Please try again.');
@@ -517,6 +529,8 @@ export default function App() {
         errorMessage={errorMessage}
         activeChip={activeChip}
         onSelectChip={handleSelectChip}
+        districtCatalog={districtCatalog}
+        activeDistrictLabel={activeDistrictLabel}
       />
 
       {/* Screen 1 Footer & About Modal */}
