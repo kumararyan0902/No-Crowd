@@ -13,6 +13,12 @@ const rows = [
   { id: 'br-1', district_name: 'Aurangabad', state_name: 'Bihar', center_lat: 24.75, center_lng: 84.37 },
   { id: 'mh-1', district_name: 'Aurangabad', state_name: 'Maharashtra', center_lat: 19.88, center_lng: 75.34 },
   { id: 'dl-1', district_name: 'New Delhi', state_name: 'Delhi', center_lat: 28.61, center_lng: 77.21 },
+  { id: 'od-sub', district_name: 'Subarnapur', state_name: 'Odisha', center_lat: 20.84, center_lng: 83.92 },
+  { id: 'br-son', district_name: 'Sonepur', state_name: 'Bihar', center_lat: 25.69, center_lng: 85.18 },
+  { id: 'od-deb', district_name: 'Debagarh', state_name: 'Odisha', center_lat: 21.53, center_lng: 84.73 },
+  { id: 'jh-deo', district_name: 'Deogarh', state_name: 'Jharkhand', center_lat: 24.48, center_lng: 86.7 },
+  { id: 'as-kam', district_name: 'Kamrup', state_name: 'Assam', center_lat: 26.2, center_lng: 91.5 },
+  { id: 'as-kam-m', district_name: 'Kamrup Metropolitan', state_name: 'Assam', center_lat: 26.14, center_lng: 91.74 },
 ];
 
 let lastQueries = [];
@@ -120,4 +126,27 @@ test('resolveDistrict uses state-namespaced local fallback ID when Supabase miss
     globalThis.fetch = originalFetch;
     globalThis.__districtTestRows = rows;
   }
+});
+
+test('resolveDistrict never overrides an explicit state with Sonepur/Deogarh remaps and matches exact district', async () => {
+  const sonepurBihar1 = await resolveDistrict('Sonepur', 'Bihar');
+  assert.equal(sonepurBihar1.id, 'br-son');
+
+  const sonepurBihar2 = await resolveDistrict('Sonepur, Bihar');
+  assert.equal(sonepurBihar2.id, 'br-son');
+
+  const deogarhJh1 = await resolveDistrict('Deogarh', 'Jharkhand');
+  assert.equal(deogarhJh1.id, 'jh-deo');
+
+  const deogarhJh2 = await resolveDistrict('Deogarh, Jharkhand');
+  assert.equal(deogarhJh2.id, 'jh-deo');
+
+  const sonepurDefault = await resolveDistrict('Sonepur');
+  assert.equal(sonepurDefault.id, 'od-sub');
+
+  const deogarhDefault = await resolveDistrict('Deogarh');
+  assert.equal(deogarhDefault.id, 'od-deb');
+
+  const kamrupExact = await resolveDistrict('Kamrup', 'Assam');
+  assert.equal(kamrupExact.id, 'as-kam');
 });
