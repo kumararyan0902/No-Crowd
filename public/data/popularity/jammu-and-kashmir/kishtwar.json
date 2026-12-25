@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Paddar Valley",
+    "type": "attraction",
+    "lat": 33.2682251,
+    "lng": 76.1701666,
+    "popularity": 2
+  },
+  {
+    "name": "Devigol",
+    "type": "attraction",
+    "lat": 33.1445892,
+    "lng": 75.965385,
+    "popularity": 2
+  },
+  {
+    "name": "Richgut",
+    "type": "attraction",
+    "lat": 33.1438667,
+    "lng": 75.9940946,
+    "popularity": 1
+  },
+  {
+    "name": "Machail Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 33.417702,
+    "lng": 76.3448209,
+    "popularity": 2
+  },
+  {
+    "name": "Mandir",
+    "type": "place_of_worship",
+    "lat": 33.3781812,
+    "lng": 75.6798109,
+    "popularity": 1
+  },
+  {
+    "name": "Markazi Jamia Masjid Patnazi",
+    "type": "place_of_worship",
+    "lat": 33.1392069,
+    "lng": 75.9527138,
+    "popularity": 1
+  }
+]

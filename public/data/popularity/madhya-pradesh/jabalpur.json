@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Jabalpur Airport",
+    "type": "airport",
+    "lat": 23.1799312,
+    "lng": 80.0539549,
+    "popularity": 3
+  },
+  {
+    "name": "Dhuandhar Falls",
+    "type": "attraction",
+    "lat": 23.125398,
+    "lng": 79.8134415,
+    "popularity": 3
+  },
+  {
+    "name": "Marble Rocks",
+    "type": "attraction",
+    "lat": 23.1298959,
+    "lng": 79.795089,
+    "popularity": 2
+  },
+  {
+    "name": "Canyon viewpoint",
+    "type": "attraction",
+    "lat": 23.1283259,
+    "lng": 79.7964989,
+    "popularity": 1
+  },
+  {
+    "name": "Ghughra Falls",
+    "type": "attraction",
+    "lat": 23.1042051,
+    "lng": 79.8333554,
+    "popularity": 1
+  },
+  {
+    "name": "Narmada Marble Valley",
+    "type": "attraction",
+    "lat": 23.1259498,
+    "lng": 79.7986207,
+    "popularity": 1
+  },
+  {
+    "name": "ISBT Jabalpur",
+    "type": "bus_station",
+    "lat": 23.1951886,
+    "lng": 79.9146908,
+    "popularity": 2
+  },
+  {
+    "name": "old bus stand",
+    "type": "bus_station",
+    "lat": 23.1871314,
+    "lng": 79.9304167,
+    "popularity": 2
+  },
+  {
+    "name": "Dawa Bazar",
+    "type": "market",
+    "lat": 23.166851,
+    "lng": 79.9339068,
+    "popularity": 1
+  },
+  {
+    "name": "Krishi Upaj Mandi",
+    "type": "market",
+    "lat": 23.1889005,
+    "lng": 79.9171625,
+    "popularity": 1
+  },
+  {
+    "name": "SR Mall",
+    "type": "market",
+    "lat": 23.1918396,
+    "lng": 79.9120148,
+    "popularity": 1
+  },
+  {
+    "name": "Samdariya Mall",
+    "type": "market",
+    "lat": 23.168756,
+    "lng": 79.9333685,
+    "popularity": 1
+  },
+  {
+    "name": "Sharma Mall",
+    "type": "market",
+    "lat": 23.1780083,
+    "lng": 79.9546746,
+    "popularity": 1
+  },
+  {
+    "name": "Rani Durgawati Museum",
+    "type": "museum",
+    "lat": 23.163,
+    "lng": 79.934,
+    "popularity": 2
+  },
+  {
+    "name": "Zoological Survey of India",
+    "type": "museum",
+    "lat": 23.1895187,
+    "lng": 79.9139138,
+    "popularity": 1
+  },
+  {
+    "name": "Jabalpur",
+    "type": "station",
+    "lat": 23.1649573,
+    "lng": 79.9512511,
+    "popularity": 2
+  },
+  {
+    "name": "Adhartal",
+    "type": "station",
+    "lat": 23.2279581,
+    "lng": 79.9729185,
+    "popularity": 2
+  },
+  {
+    "name": "Gwarighat",
+    "type": "station",
+    "lat": 23.1099932,
+    "lng": 79.9377557,
+    "popularity": 2
+  },
+  {
+    "name": "Madan Mahal",
+    "type": "station",
+    "lat": 23.160281,
+    "lng": 79.9207952,
+    "popularity": 2
+  },
+  {
+    "name": "Kachhpura",
+    "type": "station",
+    "lat": 23.1707354,
+    "lng": 79.8988817,
+    "popularity": 2
+  },
+  {
+    "name": "Mahakal Mandir",
+    "type": "place_of_worship",
+    "lat": 23.1423549,
+    "lng": 79.9002962,
+    "popularity": 2
+  },
+  {
+    "name": "Chausath Yogini Temple, Bhedaghat",
+    "type": "place_of_worship",
+    "lat": 23.1297,
+    "lng": 79.8013,
+    "popularity": 2
+  },
+  {
+    "name": "Pisanhari ki Madiya",
+    "type": "place_of_worship",
+    "lat": 23.1520506,
+    "lng": 79.8854746,
+    "popularity": 2
+  },
+  {
+    "name": "Hanumantal Bada Jain Mandir",
+    "type": "place_of_worship",
+    "lat": 23.1667,
+    "lng": 79.9333,
+    "popularity": 2
+  },
+  {
+    "name": "Pachmatha Temple",
+    "type": "place_of_worship",
+    "lat": 23.1591667,
+    "lng": 79.9061111,
+    "popularity": 2
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Panipat Bus Stand",
+    "type": "bus_station",
+    "lat": 29.3978576,
+    "lng": 76.9696644,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Mandi",
+    "type": "market",
+    "lat": 29.3774279,
+    "lng": 76.9725125,
+    "popularity": 1
+  },
+  {
+    "name": "New Grain Market",
+    "type": "market",
+    "lat": 29.3664456,
+    "lng": 76.9687391,
+    "popularity": 1
+  },
+  {
+    "name": "Pachranga bazar",
+    "type": "market",
+    "lat": 29.3927698,
+    "lng": 76.9708779,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Bazaar",
+    "type": "market",
+    "lat": 29.3944791,
+    "lng": 76.9737825,
+    "popularity": 1
+  },
+  {
+    "name": "choura bazaar",
+    "type": "market",
+    "lat": 29.3932536,
+    "lng": 76.9698163,
+    "popularity": 1
+  },
+  {
+    "name": "Panipat Museum",
+    "type": "museum",
+    "lat": 29.3566353,
+    "lng": 76.9539824,
+    "popularity": 1
+  },
+  {
+    "name": "Diwana",
+    "type": "station",
+    "lat": 29.3180709,
+    "lng": 76.9801567,
+    "popularity": 2
+  },
+  {
+    "name": "Panipat Junction",
+    "type": "station",
+    "lat": 29.3903294,
+    "lng": 76.964085,
+    "popularity": 2
+  },
+  {
+    "name": "Babarpur",
+    "type": "station",
+    "lat": 29.4499843,
+    "lng": 76.9666194,
+    "popularity": 2
+  },
+  {
+    "name": "Israna",
+    "type": "station",
+    "lat": 29.278363,
+    "lng": 76.8366605,
+    "popularity": 2
+  },
+  {
+    "name": "Samalkha",
+    "type": "station",
+    "lat": 29.2415096,
+    "lng": 77.0032892,
+    "popularity": 2
+  },
+  {
+    "name": "Kabuli Bagh Mosque with enclosure wall",
+    "type": "place_of_worship",
+    "lat": 29.396033,
+    "lng": 76.989366,
+    "popularity": 2
+  },
+  {
+    "name": "Bhuniya Khera of village Mahoti",
+    "type": "place_of_worship",
+    "lat": 29.1956438,
+    "lng": 77.0672185,
+    "popularity": 1
+  },
+  {
+    "name": "Noorani Masjid",
+    "type": "place_of_worship",
+    "lat": 29.3528709,
+    "lng": 76.947124,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 29.1976136,
+    "lng": 77.01416,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Temple Bhisan Shrup colony",
+    "type": "place_of_worship",
+    "lat": 29.3973467,
+    "lng": 76.9645406,
+    "popularity": 1
+  }
+]

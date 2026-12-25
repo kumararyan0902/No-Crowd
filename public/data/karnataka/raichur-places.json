@@ -1,0 +1,968 @@
+[
+  {
+    "lat": 16.2,
+    "lng": 77.37,
+    "type": "attraction",
+    "name": "Raichur Fort",
+    "name_en": null
+  },
+  {
+    "lat": 16.1919221,
+    "lng": 76.6509039,
+    "type": "attraction",
+    "name": "Big Park",
+    "name_en": null
+  },
+  {
+    "lat": 16.0098204,
+    "lng": 76.4358422,
+    "type": "attraction",
+    "name": "Mudagal Fort",
+    "name_en": null
+  },
+  {
+    "lat": 16.0106495,
+    "lng": 76.4394824,
+    "type": "attraction",
+    "name": "Mudgal Fort Eastern Entrance",
+    "name_en": null
+  },
+  {
+    "lat": 16.0141665,
+    "lng": 76.4349768,
+    "type": "attraction",
+    "name": "Mudgal Fort Northern Entrance",
+    "name_en": null
+  },
+  {
+    "lat": 16.2010747,
+    "lng": 76.6663036,
+    "type": "bus_station",
+    "name": "Hutti Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 16.1956206,
+    "lng": 76.6564791,
+    "type": "bus_station",
+    "name": "Hutti Camp Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.1988121,
+    "lng": 76.6602424,
+    "type": "bus_station",
+    "name": "Hutti New Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 16.3649018,
+    "lng": 77.3589492,
+    "type": "bus_station",
+    "name": "KSRTC Shakthinagar Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 15.9972448,
+    "lng": 77.049118,
+    "type": "bus_station",
+    "name": "Manvi Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 15.7666493,
+    "lng": 76.7451032,
+    "type": "market",
+    "name": "APMC",
+    "name_en": null
+  },
+  {
+    "lat": 16.2022029,
+    "lng": 76.6661641,
+    "type": "market",
+    "name": "Hutti Market",
+    "name_en": null
+  },
+  {
+    "lat": 16.2036727,
+    "lng": 77.3554835,
+    "type": "market",
+    "name": "Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 16.1928034,
+    "lng": 77.338997,
+    "type": "station",
+    "name": "Raichur",
+    "name_en": null
+  },
+  {
+    "lat": 16.2365444,
+    "lng": 77.444122,
+    "type": "station",
+    "name": "Chandrabanda",
+    "name_en": null
+  },
+  {
+    "lat": 16.3359279,
+    "lng": 77.3448444,
+    "type": "station",
+    "name": "Chikkasuguru",
+    "name_en": null
+  },
+  {
+    "lat": 15.9726429,
+    "lng": 77.306724,
+    "type": "station",
+    "name": "Hanumapura",
+    "name_en": null
+  },
+  {
+    "lat": 16.109887,
+    "lng": 77.3094389,
+    "type": "station",
+    "name": "Marichethal",
+    "name_en": null
+  },
+  {
+    "lat": 16.203295,
+    "lng": 77.3526662,
+    "type": "place_of_worship",
+    "name": "Ek Minar Mosque, Raichur",
+    "name_en": null
+  },
+  {
+    "lat": 16.2027843,
+    "lng": 77.3607773,
+    "type": "place_of_worship",
+    "name": "Bahauddin Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.208744,
+    "lng": 77.3450042,
+    "type": "place_of_worship",
+    "name": "Fatima Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1999652,
+    "lng": 76.6630871,
+    "type": "place_of_worship",
+    "name": "Methodist Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.2031504,
+    "lng": 77.3542263,
+    "type": "place_of_worship",
+    "name": "Noorani Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0464993,
+    "lng": 77.3024789,
+    "type": "station",
+    "name": "Matmari",
+    "name_en": null
+  },
+  {
+    "lat": 16.3849158,
+    "lng": 77.3274559,
+    "type": "station",
+    "name": "Yadalapur",
+    "name_en": null
+  },
+  {
+    "lat": 16.2726945,
+    "lng": 77.3472568,
+    "type": "station",
+    "name": "Yermaras",
+    "name_en": null
+  },
+  {
+    "lat": 15.7566439,
+    "lng": 76.7684159,
+    "type": "station",
+    "name": "Sindhanur",
+    "name_en": null
+  },
+  {
+    "lat": 16.1948142,
+    "lng": 76.6566739,
+    "type": "place_of_worship",
+    "name": "Chamundeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1883565,
+    "lng": 77.3472442,
+    "type": "place_of_worship",
+    "name": "Darga Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0173051,
+    "lng": 76.4166381,
+    "type": "place_of_worship",
+    "name": "Eidgah",
+    "name_en": null
+  },
+  {
+    "lat": 16.1958856,
+    "lng": 76.6470495,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3695132,
+    "lng": 77.0175831,
+    "type": "place_of_worship",
+    "name": "Hazrat Ali Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.2034313,
+    "lng": 77.3497141,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3607654,
+    "lng": 77.3539692,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3101464,
+    "lng": 77.1552122,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.2765515,
+    "lng": 77.3045516,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.2503992,
+    "lng": 77.3625157,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.2121403,
+    "lng": 76.5641606,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1524799,
+    "lng": 77.3613295,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.7854139,
+    "lng": 76.7682499,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.7742925,
+    "lng": 76.7541485,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.7737189,
+    "lng": 76.7608393,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.7387998,
+    "lng": 76.7059529,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1446992,
+    "lng": 77.4108183,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid Devanpalli",
+    "name_en": null
+  },
+  {
+    "lat": 16.0525431,
+    "lng": 77.2096815,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid Kurdi",
+    "name_en": null
+  },
+  {
+    "lat": 16.0300852,
+    "lng": 77.2966605,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid Matmari",
+    "name_en": null
+  },
+  {
+    "lat": 16.0926585,
+    "lng": 77.0761762,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjeed",
+    "name_en": null
+  },
+  {
+    "lat": 16.3624556,
+    "lng": 76.6607724,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.287042,
+    "lng": 76.6309201,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.2320901,
+    "lng": 76.7151894,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.142726,
+    "lng": 76.9374869,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1121708,
+    "lng": 77.0547443,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0729079,
+    "lng": 77.0187457,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0059903,
+    "lng": 77.4647032,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.9891694,
+    "lng": 77.0486657,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.8038354,
+    "lng": 76.750392,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid Butaladinni",
+    "name_en": null
+  },
+  {
+    "lat": 16.1941883,
+    "lng": 77.3252417,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid Rampur",
+    "name_en": null
+  },
+  {
+    "lat": 16.0516201,
+    "lng": 77.2048226,
+    "type": "place_of_worship",
+    "name": "Kurdi Eidgah",
+    "name_en": null
+  },
+  {
+    "lat": 16.267275,
+    "lng": 77.3544543,
+    "type": "place_of_worship",
+    "name": "Macca Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3629461,
+    "lng": 77.348178,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.206876,
+    "lng": 77.3651801,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1019658,
+    "lng": 76.3109755,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.09446,
+    "lng": 77.07386,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.7706962,
+    "lng": 76.7182374,
+    "type": "place_of_worship",
+    "name": "Makkah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1913764,
+    "lng": 76.665475,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.9964074,
+    "lng": 77.059468,
+    "type": "place_of_worship",
+    "name": "Masjid E Bilal",
+    "name_en": null
+  },
+  {
+    "lat": 15.9521387,
+    "lng": 76.6556973,
+    "type": "place_of_worship",
+    "name": "Masjid E Bilal",
+    "name_en": null
+  },
+  {
+    "lat": 16.20218,
+    "lng": 77.3565427,
+    "type": "place_of_worship",
+    "name": "Masjid E Khuni",
+    "name_en": null
+  },
+  {
+    "lat": 16.2007514,
+    "lng": 77.3560254,
+    "type": "place_of_worship",
+    "name": "Masjid E Mohammadi",
+    "name_en": null
+  },
+  {
+    "lat": 15.9966446,
+    "lng": 77.0465502,
+    "type": "place_of_worship",
+    "name": "Masjid E Mohammediya",
+    "name_en": null
+  },
+  {
+    "lat": 16.1860482,
+    "lng": 77.3418992,
+    "type": "place_of_worship",
+    "name": "Masjid E Muneer",
+    "name_en": null
+  },
+  {
+    "lat": 15.7644856,
+    "lng": 76.7444211,
+    "type": "place_of_worship",
+    "name": "Masjid e Muhammadiya",
+    "name_en": null
+  },
+  {
+    "lat": 16.1904607,
+    "lng": 77.3477975,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Aqsa",
+    "name_en": null
+  },
+  {
+    "lat": 16.2237553,
+    "lng": 77.3588635,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Noor",
+    "name_en": null
+  },
+  {
+    "lat": 16.220654,
+    "lng": 77.369915,
+    "type": "place_of_worship",
+    "name": "Mecca Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.206397,
+    "lng": 77.3483754,
+    "type": "place_of_worship",
+    "name": "Moti Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1640157,
+    "lng": 77.4184713,
+    "type": "place_of_worship",
+    "name": "Sidrampur Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1904906,
+    "lng": 77.3413048,
+    "type": "place_of_worship",
+    "name": "Ｍasjid e Waheedi",
+    "name_en": null
+  },
+  {
+    "lat": 16.1911586,
+    "lng": 76.6602206,
+    "type": "place_of_worship",
+    "name": "Basaveshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3242139,
+    "lng": 77.2321741,
+    "type": "place_of_worship",
+    "name": "Dargah Hazrath Syed Shah Hussaini Peer Hussaini Chishti Al-quadri Al-qumesi",
+    "name_en": null
+  },
+  {
+    "lat": 16.1965491,
+    "lng": 76.6547456,
+    "type": "place_of_worship",
+    "name": "Ganesha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2051362,
+    "lng": 76.6525138,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.763491,
+    "lng": 76.7559253,
+    "type": "place_of_worship",
+    "name": "Holy Family Church Sindhanur",
+    "name_en": null
+  },
+  {
+    "lat": 16.2005309,
+    "lng": 76.6554428,
+    "type": "place_of_worship",
+    "name": "Lingayya Thata Gadduge",
+    "name_en": null
+  },
+  {
+    "lat": 15.9185767,
+    "lng": 76.6698168,
+    "type": "place_of_worship",
+    "name": "Madina Masjid Pwd Camp Maski",
+    "name_en": null
+  },
+  {
+    "lat": 16.152753,
+    "lng": 76.5254553,
+    "type": "place_of_worship",
+    "name": "Masjid -e- Umar Bin",
+    "name_en": null
+  },
+  {
+    "lat": 15.992366,
+    "lng": 77.0462219,
+    "type": "place_of_worship",
+    "name": "Masjid E Mahemoodiya ( America )",
+    "name_en": null
+  },
+  {
+    "lat": 15.988391,
+    "lng": 77.0468247,
+    "type": "place_of_worship",
+    "name": "Masjid E Taqiya",
+    "name_en": null
+  },
+  {
+    "lat": 16.3388316,
+    "lng": 77.3477042,
+    "type": "place_of_worship",
+    "name": "Masjid Roushan",
+    "name_en": null
+  },
+  {
+    "lat": 16.3655236,
+    "lng": 76.7850026,
+    "type": "place_of_worship",
+    "name": "Masjid-e-farooq",
+    "name_en": null
+  },
+  {
+    "lat": 16.3631588,
+    "lng": 77.3585021,
+    "type": "place_of_worship",
+    "name": "Mohammadiya Masjid. Shaktinagar.",
+    "name_en": null
+  },
+  {
+    "lat": 16.009493,
+    "lng": 76.444037,
+    "type": "place_of_worship",
+    "name": "Mohammedia Masjid (markaz)",
+    "name_en": null
+  },
+  {
+    "lat": 15.9925758,
+    "lng": 77.0511794,
+    "type": "place_of_worship",
+    "name": "Neelakantheshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9783396,
+    "lng": 77.4250493,
+    "type": "place_of_worship",
+    "name": "Panchamukhi Anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0003102,
+    "lng": 77.0433581,
+    "type": "place_of_worship",
+    "name": "Shahi Idgah",
+    "name_en": null
+  },
+  {
+    "lat": 16.191076,
+    "lng": 76.6595067,
+    "type": "place_of_worship",
+    "name": "Sri Guru Raghavendra Mutt",
+    "name_en": null
+  },
+  {
+    "lat": 16.1970511,
+    "lng": 77.3699937,
+    "type": "place_of_worship",
+    "name": "Sri Jodu Veeranjineya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.21396,
+    "lng": 76.749961,
+    "type": "place_of_worship",
+    "name": "Wandali Camp Rahmaniya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1993804,
+    "lng": 77.3417112,
+    "type": "place_of_worship",
+    "name": "Aiyappa Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0051947,
+    "lng": 77.0468938,
+    "type": "place_of_worship",
+    "name": "Balaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2918999,
+    "lng": 77.3404872,
+    "type": "station",
+    "name": "Chiksugur",
+    "name_en": null
+  },
+  {
+    "lat": 16.1973425,
+    "lng": 76.6488798,
+    "type": "place_of_worship",
+    "name": "Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9987074,
+    "lng": 77.0353173,
+    "type": "place_of_worship",
+    "name": "Dhyana Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 16.2007201,
+    "lng": 77.3423661,
+    "type": "place_of_worship",
+    "name": "Garden Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0022626,
+    "lng": 77.1802802,
+    "type": "place_of_worship",
+    "name": "Gorkal Venkateshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1927246,
+    "lng": 76.6622944,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2011539,
+    "lng": 77.3405599,
+    "type": "place_of_worship",
+    "name": "Kodandarama Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.6724396,
+    "lng": 76.7505463,
+    "type": "place_of_worship",
+    "name": "Lakshmi Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1566761,
+    "lng": 76.5271242,
+    "type": "bus_station",
+    "name": "Lingasuguru Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 16.1998653,
+    "lng": 76.6613636,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.9953627,
+    "lng": 77.0543792,
+    "type": "place_of_worship",
+    "name": "Masjid e Mustafa",
+    "name_en": null
+  },
+  {
+    "lat": 15.9966482,
+    "lng": 77.0474895,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Quba",
+    "name_en": null
+  },
+  {
+    "lat": 16.2016073,
+    "lng": 77.3461799,
+    "type": "bus_station",
+    "name": "NEKRTC Raichur Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 16.3567706,
+    "lng": 77.5373783,
+    "type": "place_of_worship",
+    "name": "Shri Shripad Shrivallabha Dattatreya Mandir Kuravpur",
+    "name_en": null
+  },
+  {
+    "lat": 16.0264755,
+    "lng": 76.7859707,
+    "type": "place_of_worship",
+    "name": "Sri Rama Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.200213,
+    "lng": 76.6638716,
+    "type": "place_of_worship",
+    "name": "Sri Siddarooda Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9864063,
+    "lng": 77.0558432,
+    "type": "place_of_worship",
+    "name": "St.Mary’s Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.9894935,
+    "lng": 77.0479746,
+    "type": "place_of_worship",
+    "name": "Veerabhadra Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.7641908,
+    "lng": 76.7533766,
+    "type": "place_of_worship",
+    "name": "Baba Ramdev Ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1955166,
+    "lng": 77.3712463,
+    "type": "place_of_worship",
+    "name": "Manik Prabhu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9979862,
+    "lng": 77.0480809,
+    "type": "place_of_worship",
+    "name": "Masjid-E-Umar(RA)",
+    "name_en": null
+  },
+  {
+    "lat": 15.9945342,
+    "lng": 77.0579175,
+    "type": "place_of_worship",
+    "name": "Masjid-e- ahlebait",
+    "name_en": null
+  },
+  {
+    "lat": 15.9974428,
+    "lng": 77.0433867,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Akbari",
+    "name_en": null
+  },
+  {
+    "lat": 16.0058158,
+    "lng": 77.0397349,
+    "type": "place_of_worship",
+    "name": "Shalom Church Manvi",
+    "name_en": null
+  },
+  {
+    "lat": 16.3574387,
+    "lng": 77.5370167,
+    "type": "place_of_worship",
+    "name": "Shiva Marri Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1982918,
+    "lng": 77.3730316,
+    "type": "place_of_worship",
+    "name": "Shiva Parvathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9896171,
+    "lng": 77.046994,
+    "type": "place_of_worship",
+    "name": "Shree Jagannatha Daasara Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 16.3578988,
+    "lng": 77.5360865,
+    "type": "place_of_worship",
+    "name": "Shri Vasudevanand Saraswati Tembe Swami Maharaj Cave Kuravpur",
+    "name_en": null
+  },
+  {
+    "lat": 15.7710203,
+    "lng": 76.7536227,
+    "type": "bus_station",
+    "name": "Sindhanuru State Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 15.9803291,
+    "lng": 77.4249927,
+    "type": "place_of_worship",
+    "name": "Sri Laxmi Yarakalamba Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.989938,
+    "lng": 77.0489704,
+    "type": "place_of_worship",
+    "name": "Sri Nagareshwar & Sri Vasavi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2009073,
+    "lng": 77.3653642,
+    "type": "place_of_worship",
+    "name": "Sri Raghavendra Swami Matha",
+    "name_en": null
+  },
+  {
+    "lat": 15.996265,
+    "lng": 77.0522367,
+    "type": "place_of_worship",
+    "name": "Sri Raghavendra Swamy Matha",
+    "name_en": null
+  },
+  {
+    "lat": 15.9447819,
+    "lng": 76.8396228,
+    "type": "place_of_worship",
+    "name": "Tadkal Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2004784,
+    "lng": 77.3420432,
+    "type": "place_of_worship",
+    "name": "Temple Venkateshwara",
+    "name_en": null
+  },
+  {
+    "lat": 16.2012376,
+    "lng": 77.3616719,
+    "type": "place_of_worship",
+    "name": "Vaikuntha Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1997485,
+    "lng": 77.3523412,
+    "type": "place_of_worship",
+    "name": "Mungli Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1922746,
+    "lng": 77.3747406,
+    "type": "place_of_worship",
+    "name": "Usukina Pranadevara Devastana",
+    "name_en": null
+  }
+]

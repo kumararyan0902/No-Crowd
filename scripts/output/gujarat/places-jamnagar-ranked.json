@@ -1,0 +1,245 @@
+[
+  {
+    "name": "Jamnagar Airport",
+    "type": "airport",
+    "lat": 22.4668353,
+    "lon": 70.0070808,
+    "wikidata": "Q1595059",
+    "sitelinks": 18,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Pirotan Island",
+    "lat": 22.5999167,
+    "lon": 69.9557778,
+    "wikidata": "Q1383305",
+    "sitelinks": 11,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Khijadiya Bird Sanctuary",
+    "lat": 22.51,
+    "lon": 70.14,
+    "wikidata": "Q2730580",
+    "sitelinks": 6,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Lakhota Lake",
+    "lat": 22.4656,
+    "lon": 70.0645,
+    "wikidata": "Q107241441",
+    "sitelinks": 6,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kotho (Bhujio)/Rampart",
+    "lat": 22.4625,
+    "lon": 70.0691667,
+    "wikidata": "Q98871098",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "lights of lakhota view point",
+    "type": "attraction",
+    "lat": 22.4632212,
+    "lon": 70.0700212,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dhrol Bus Station",
+    "type": "bus_station",
+    "lat": 22.5631787,
+    "lon": 70.4146052,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jamnagar ST Bus Depot",
+    "type": "bus_station",
+    "lat": 22.4682972,
+    "lon": 70.0593894,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kalavad Bus Depot",
+    "type": "bus_station",
+    "lat": 22.2071828,
+    "lon": 70.3819431,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "ZAKHAR PATIYA",
+    "type": "bus_station",
+    "lat": 22.3314784,
+    "lon": 69.7751841,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Crystal mall",
+    "type": "market",
+    "lat": 22.4715078,
+    "lon": 70.0490357,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dhrol Agriculture Produce Market Committee",
+    "type": "market",
+    "lat": 22.5602904,
+    "lon": 70.4122585,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gandhi Chock Market",
+    "type": "market",
+    "lat": 22.7384087,
+    "lon": 70.4260744,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 22.4691525,
+    "lon": 70.0772096,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Relince Mall",
+    "type": "market",
+    "lat": 22.4758185,
+    "lon": 70.0650968,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jam Ranjitsinh Fort",
+    "type": "museum",
+    "lat": 22.4647081,
+    "lon": 70.0695717,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "lakhota lake museum enterance",
+    "type": "museum",
+    "lat": 22.4626536,
+    "lon": 70.0701311,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jamnagar",
+    "type": "station",
+    "lat": 22.4930279,
+    "lon": 70.0535096,
+    "wikidata": "Q15229297",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gop Jam",
+    "type": "station",
+    "lat": 22.0537266,
+    "lon": 69.9085011,
+    "wikidata": "Q31295476",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hapa",
+    "type": "station",
+    "lat": 22.4685763,
+    "lon": 70.1178364,
+    "wikidata": "Q13116857",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jam Jodhpur",
+    "type": "station",
+    "lat": 21.9066858,
+    "lon": 70.0312555,
+    "wikidata": "Q24948441",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jam Wanthali",
+    "type": "station",
+    "lat": 22.4293233,
+    "lon": 70.3224346,
+    "wikidata": "Q31297304",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gop Temple",
+    "type": "worship",
+    "lat": 22.0288533,
+    "lon": 69.9291298,
+    "wikidata": "Q26708817",
+    "sitelinks": 9,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shri Nathjidada Ni Jagya",
+    "lat": 22.086,
+    "lon": 70.415,
+    "wikidata": "Q2723247",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bala Hanuman Temple",
+    "type": "worship",
+    "lat": 22.4626086,
+    "lon": 70.0713656,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dandiya Hanumanji Mandir",
+    "type": "worship",
+    "lat": 22.4770561,
+    "lon": 70.0641198,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hanumanji Tample",
+    "type": "worship",
+    "lat": 22.4804055,
+    "lon": 70.0605426,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

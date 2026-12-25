@@ -1,0 +1,415 @@
+[
+  {
+    "lat": 25.0099,
+    "lng": 88.1251341,
+    "type": "airport",
+    "name": "Malda Airport",
+    "name_en": null
+  },
+  {
+    "lat": 25.13,
+    "lng": 88.16,
+    "type": "attraction",
+    "name": "Pandua",
+    "name_en": null
+  },
+  {
+    "lat": 25.130714,
+    "lng": 87.870934,
+    "type": "attraction",
+    "name": "Bhutni Island",
+    "name_en": null
+  },
+  {
+    "lat": 25.04,
+    "lng": 88.3744444,
+    "type": "attraction",
+    "name": "Jagjivanpur",
+    "name_en": null
+  },
+  {
+    "lat": 25.0206,
+    "lng": 88.1516,
+    "type": "attraction",
+    "name": "Baish Gazi Wall",
+    "name_en": null
+  },
+  {
+    "lat": 24.8664722,
+    "lng": 88.1423694,
+    "type": "attraction",
+    "name": "Bhita of Chand Sadagar",
+    "name_en": null
+  },
+  {
+    "lat": 25.0055252,
+    "lng": 88.1365326,
+    "type": "market",
+    "name": "Bazaar Kolkata",
+    "name_en": null
+  },
+  {
+    "lat": 25.0010401,
+    "lng": 88.1391829,
+    "type": "market",
+    "name": "Style Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 24.9969441,
+    "lng": 88.1463193,
+    "type": "museum",
+    "name": "Malda Museum",
+    "name_en": null
+  },
+  {
+    "lat": 25.0159641,
+    "lng": 88.1305759,
+    "type": "station",
+    "name": "Malda Town",
+    "name_en": null
+  },
+  {
+    "lat": 25.3315296,
+    "lng": 87.9226515,
+    "type": "station",
+    "name": "Bhaluka Road",
+    "name_en": null
+  },
+  {
+    "lat": 25.4037586,
+    "lng": 87.8685152,
+    "type": "station",
+    "name": "Harishchandrapur",
+    "name_en": null
+  },
+  {
+    "lat": 24.8750732,
+    "lng": 88.0212969,
+    "type": "station",
+    "name": "Khaltipur",
+    "name_en": null
+  },
+  {
+    "lat": 25.4280163,
+    "lng": 87.8067067,
+    "type": "station",
+    "name": "Kumedpur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 24.8828812,
+    "lng": 88.1280289,
+    "type": "place_of_worship",
+    "name": "Baro Shona Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 24.8690758,
+    "lng": 88.1316071,
+    "type": "place_of_worship",
+    "name": "Qadam Rasul Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 24.8894498,
+    "lng": 88.1287061,
+    "type": "place_of_worship",
+    "name": "Ramkeli Madanmohan Jiu temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.8676548,
+    "lng": 88.1313495,
+    "type": "place_of_worship",
+    "name": "Cicka Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 24.8549699,
+    "lng": 88.1396703,
+    "type": "place_of_worship",
+    "name": "Lotan Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 24.9149513,
+    "lng": 88.2918629,
+    "type": "station",
+    "name": "Singhabad",
+    "name_en": null
+  },
+  {
+    "lat": 24.9167012,
+    "lng": 88.0678654,
+    "type": "station",
+    "name": "Jamirghata",
+    "name_en": null
+  },
+  {
+    "lat": 25.2183449,
+    "lng": 88.0658382,
+    "type": "station",
+    "name": "Kumarganj",
+    "name_en": null
+  },
+  {
+    "lat": 24.9482473,
+    "lng": 88.1108929,
+    "type": "station",
+    "name": "Gour Malda",
+    "name_en": null
+  },
+  {
+    "lat": 25.0530602,
+    "lng": 88.1436351,
+    "type": "station",
+    "name": "Old Malda Junction",
+    "name_en": null
+  },
+  {
+    "lat": 25.2564102,
+    "lng": 88.0441724,
+    "type": "station",
+    "name": "Sripur Halt",
+    "name_en": null
+  },
+  {
+    "lat": 25.114633,
+    "lng": 88.1229855,
+    "type": "station",
+    "name": "Adina",
+    "name_en": null
+  },
+  {
+    "lat": 25.2741661,
+    "lng": 88.2942257,
+    "type": "station",
+    "name": "Deotala",
+    "name_en": null
+  },
+  {
+    "lat": 25.3031192,
+    "lng": 87.960914,
+    "type": "station",
+    "name": "Malahar",
+    "name_en": null
+  },
+  {
+    "lat": 25.2475097,
+    "lng": 88.2518744,
+    "type": "station",
+    "name": "Mahanagar",
+    "name_en": null
+  },
+  {
+    "lat": 25.1680829,
+    "lng": 88.0988866,
+    "type": "station",
+    "name": "Eklakhi",
+    "name_en": null
+  },
+  {
+    "lat": 25.2248498,
+    "lng": 88.1979859,
+    "type": "station",
+    "name": "Gazole",
+    "name_en": null
+  },
+  {
+    "lat": 25.3694539,
+    "lng": 87.8966,
+    "type": "station",
+    "name": "Milangarh",
+    "name_en": null
+  },
+  {
+    "lat": 25.276269,
+    "lng": 88.0101183,
+    "type": "station",
+    "name": "Samsi",
+    "name_en": null
+  },
+  {
+    "lat": 25.0113527,
+    "lng": 88.1628321,
+    "type": "station",
+    "name": "Malda Court",
+    "name_en": null
+  },
+  {
+    "lat": 24.9710778,
+    "lng": 88.2430842,
+    "type": "station",
+    "name": "Bulbulchandi",
+    "name_en": null
+  },
+  {
+    "lat": 24.821334,
+    "lng": 87.963345,
+    "type": "station",
+    "name": "Chamagram",
+    "name_en": null
+  },
+  {
+    "lat": 24.8702528,
+    "lng": 88.1356889,
+    "type": "place_of_worship",
+    "name": "Chamkati Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 24.8511194,
+    "lng": 88.1321056,
+    "type": "place_of_worship",
+    "name": "Gunmant Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 24.9966667,
+    "lng": 88.1397222,
+    "type": "place_of_worship",
+    "name": "Jahura Kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0394444,
+    "lng": 88.1361111,
+    "type": "place_of_worship",
+    "name": "Old Malda Jami mosque",
+    "name_en": null
+  },
+  {
+    "lat": 24.97462,
+    "lng": 88.09471,
+    "type": "place_of_worship",
+    "name": "Pirana Pir Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 25.1385956,
+    "lng": 88.1534042,
+    "type": "place_of_worship",
+    "name": "Qutub Shahi Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 24.8607178,
+    "lng": 88.137146,
+    "type": "place_of_worship",
+    "name": "Tantipara Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 25.0208299,
+    "lng": 88.1827063,
+    "type": "place_of_worship",
+    "name": "Rup Sanatan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0110033,
+    "lng": 88.1380654,
+    "type": "place_of_worship",
+    "name": "Manaskamana Kali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0107077,
+    "lng": 88.1401503,
+    "type": "place_of_worship",
+    "name": "Northern Evangelical Lutheran Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.0025937,
+    "lng": 88.1327815,
+    "type": "place_of_worship",
+    "name": "Buraburi Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0008656,
+    "lng": 88.147553,
+    "type": "place_of_worship",
+    "name": "Iskcon Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.8692669,
+    "lng": 88.1316605,
+    "type": "place_of_worship",
+    "name": "Kadam Rasul Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 24.8803504,
+    "lng": 87.9980805,
+    "type": "place_of_worship",
+    "name": "Khanganj Jame Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.3255406,
+    "lng": 87.9459527,
+    "type": "place_of_worship",
+    "name": "Mohanpur Jame Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 24.845223,
+    "lng": 87.9746169,
+    "type": "place_of_worship",
+    "name": "Rameshwar tola Kirtan field",
+    "name_en": null
+  },
+  {
+    "lat": 24.8607194,
+    "lng": 88.1371265,
+    "type": "place_of_worship",
+    "name": "Tantipara Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.1140013,
+    "lng": 88.0126539,
+    "type": "place_of_worship",
+    "name": "Chakla Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1140501,
+    "lng": 88.0171159,
+    "type": "place_of_worship",
+    "name": "Chakla Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.8415932,
+    "lng": 87.9819954,
+    "type": "place_of_worship",
+    "name": "DURGA MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 24.8838615,
+    "lng": 88.0026963,
+    "type": "place_of_worship",
+    "name": "Darbarpur Eidgah",
+    "name_en": null
+  },
+  {
+    "lat": 25.0260911,
+    "lng": 87.9827655,
+    "type": "place_of_worship",
+    "name": "Pagli Kali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.8451226,
+    "lng": 87.9749262,
+    "type": "place_of_worship",
+    "name": "SIV MANDIR",
+    "name_en": null
+  }
+]

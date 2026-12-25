@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Banasthali Airfield",
+    "type": "airport",
+    "lat": 26.4081106,
+    "lng": 75.8694298,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 25.7581505,
+    "lng": 75.3769252,
+    "popularity": 2
+  },
+  {
+    "name": "aadhaar",
+    "type": "market",
+    "lat": 25.7562796,
+    "lng": 75.3767739,
+    "popularity": 1
+  },
+  {
+    "name": "vishvakrma mall",
+    "type": "market",
+    "lat": 25.7561133,
+    "lng": 75.3769649,
+    "popularity": 1
+  },
+  {
+    "name": "Banasthali Niwai",
+    "type": "station",
+    "lat": 26.3838949,
+    "lng": 75.9353151,
+    "popularity": 2
+  },
+  {
+    "name": "Amli",
+    "type": "station",
+    "lat": 25.8281255,
+    "lng": 76.2859431,
+    "popularity": 2
+  },
+  {
+    "name": "Channani",
+    "type": "station",
+    "lat": 26.4993117,
+    "lng": 75.9200169,
+    "popularity": 2
+  },
+  {
+    "name": "Siras",
+    "type": "station",
+    "lat": 26.2569561,
+    "lng": 76.0008282,
+    "popularity": 2
+  },
+  {
+    "name": "Bisaldeo temple",
+    "type": "place_of_worship",
+    "lat": 25.92705,
+    "lng": 75.457125,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Kalyan Temple",
+    "type": "place_of_worship",
+    "lat": 26.3781443,
+    "lng": 75.4372723,
+    "popularity": 2
+  },
+  {
+    "name": "balaji temple",
+    "type": "place_of_worship",
+    "lat": 25.7579614,
+    "lng": 75.3786699,
+    "popularity": 1
+  },
+  {
+    "name": "goswami  mhat baba",
+    "type": "place_of_worship",
+    "lat": 25.8519555,
+    "lng": 75.5362465,
+    "popularity": 1
+  },
+  {
+    "name": "sankari mata ji ka mandir",
+    "type": "place_of_worship",
+    "lat": 25.8531801,
+    "lng": 75.5369343,
+    "popularity": 1
+  }
+]

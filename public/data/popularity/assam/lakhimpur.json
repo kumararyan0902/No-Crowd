@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Lilabari Airport",
+    "type": "airport",
+    "lat": 27.2961368,
+    "lng": 94.0973464,
+    "popularity": 3
+  },
+  {
+    "name": "Jengraimukh hand-sewing village",
+    "type": "attraction",
+    "lat": 27.0927399,
+    "lng": 94.2836772,
+    "popularity": 1
+  },
+  {
+    "name": "ASTC Lakhimpur bus station",
+    "type": "bus_station",
+    "lat": 27.2383122,
+    "lng": 94.1057007,
+    "popularity": 2
+  },
+  {
+    "name": "Inter State Bus Terminal - ISBT North Lakhimpur",
+    "type": "bus_station",
+    "lat": 27.2709922,
+    "lng": 94.0882769,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 27.2374557,
+    "lng": 94.1076254,
+    "popularity": 2
+  },
+  {
+    "name": "Tatibahar",
+    "type": "station",
+    "lat": 26.980337,
+    "lng": 93.819799,
+    "popularity": 2
+  },
+  {
+    "name": "North Lakhimpur",
+    "type": "station",
+    "lat": 27.254431,
+    "lng": 94.1120339,
+    "popularity": 2
+  },
+  {
+    "name": "Harmuti Junction",
+    "type": "station",
+    "lat": 27.1190192,
+    "lng": 93.8606073,
+    "popularity": 2
+  },
+  {
+    "name": "Kathalpukhari",
+    "type": "station",
+    "lat": 27.176593,
+    "lng": 93.9711292,
+    "popularity": 2
+  },
+  {
+    "name": "Lilabari",
+    "type": "station",
+    "lat": 27.2983121,
+    "lng": 94.0751195,
+    "popularity": 2
+  },
+  {
+    "name": "Maghnowa Doul",
+    "type": "place_of_worship",
+    "lat": 26.9584679,
+    "lng": 93.7984577,
+    "popularity": 2
+  },
+  {
+    "name": "Podumoni Than",
+    "type": "place_of_worship",
+    "lat": 27.410707,
+    "lng": 94.19512,
+    "popularity": 2
+  },
+  {
+    "name": "Bormoria Ghar Namghar",
+    "type": "place_of_worship",
+    "lat": 27.2239391,
+    "lng": 94.1063181,
+    "popularity": 1
+  },
+  {
+    "name": "Radha Krishna Mandir",
+    "type": "place_of_worship",
+    "lat": 27.2643956,
+    "lng": 94.0237415,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 27.2644719,
+    "lng": 94.0223145,
+    "popularity": 1
+  }
+]

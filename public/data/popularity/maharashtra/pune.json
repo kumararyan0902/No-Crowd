@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Pune International Airport",
+    "type": "airport",
+    "lat": 18.5803749,
+    "lng": 73.9182265,
+    "popularity": 3
+  },
+  {
+    "name": "NDA Gliderdrome",
+    "type": "airport",
+    "lat": 18.4733927,
+    "lng": 73.7823777,
+    "popularity": 2
+  },
+  {
+    "name": "Aamby Valley Airfield",
+    "type": "airport",
+    "lat": 18.6101404,
+    "lng": 73.3783327,
+    "popularity": 2
+  },
+  {
+    "name": "Baramati Airport",
+    "type": "airport",
+    "lat": 18.2274636,
+    "lng": 74.5892465,
+    "popularity": 2
+  },
+  {
+    "name": "Hadapsar Gliding Centre",
+    "type": "airport",
+    "lat": 18.4929397,
+    "lng": 73.9421011,
+    "popularity": 2
+  },
+  {
+    "name": "Karla Caves",
+    "type": "attraction",
+    "lat": 18.7833333,
+    "lng": 73.4705556,
+    "popularity": 3
+  },
+  {
+    "name": "Shivneri Fort",
+    "type": "attraction",
+    "lat": 19.1966428,
+    "lng": 73.8590009,
+    "popularity": 3
+  },
+  {
+    "name": "Bhaje Caves",
+    "type": "attraction",
+    "lat": 18.7289136,
+    "lng": 73.4813091,
+    "popularity": 3
+  },
+  {
+    "name": "Lenyadri",
+    "type": "attraction",
+    "lat": 19.2427778,
+    "lng": 73.8855556,
+    "popularity": 3
+  },
+  {
+    "name": "Lohagad",
+    "type": "attraction",
+    "lat": 18.7098611,
+    "lng": 73.4764083,
+    "popularity": 3
+  },
+  {
+    "name": "PMPML Ashok Leyland Workshop",
+    "type": "bus_station",
+    "lat": 18.6799276,
+    "lng": 73.7861324,
+    "popularity": 3
+  },
+  {
+    "name": "Bhakti Shakti Pmpml Terminal",
+    "type": "bus_station",
+    "lat": 18.6655262,
+    "lng": 73.7723503,
+    "popularity": 2
+  },
+  {
+    "name": "Bhosari Terminal",
+    "type": "bus_station",
+    "lat": 18.6243553,
+    "lng": 73.851421,
+    "popularity": 2
+  },
+  {
+    "name": "Saswad Pmpml Stand",
+    "type": "bus_station",
+    "lat": 18.3449775,
+    "lng": 74.0314414,
+    "popularity": 2
+  },
+  {
+    "name": "Swargate MSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 18.4999417,
+    "lng": 73.8589051,
+    "popularity": 2
+  },
+  {
+    "name": "Mahatma Phule Mandai",
+    "type": "market",
+    "lat": 18.5129178,
+    "lng": 73.8562952,
+    "popularity": 2
+  },
+  {
+    "name": "Phoenix Avenue of Stars",
+    "type": "market",
+    "lat": 18.5620429,
+    "lng": 73.916663,
+    "popularity": 2
+  },
+  {
+    "name": "The Pavillion",
+    "type": "market",
+    "lat": 18.5337227,
+    "lng": 73.8296242,
+    "popularity": 2
+  },
+  {
+    "name": "Grand highstreet",
+    "type": "market",
+    "lat": 18.5937966,
+    "lng": 73.7255295,
+    "popularity": 1
+  },
+  {
+    "name": "Westend Mall",
+    "type": "market",
+    "lat": 18.5616546,
+    "lng": 73.8068193,
+    "popularity": 1
+  },
+  {
+    "name": "Raja Dinkar Kelkar Museum",
+    "type": "museum",
+    "lat": 18.5107669,
+    "lng": 73.854442,
+    "popularity": 2
+  },
+  {
+    "name": "Bharat Itihas Sanshodhak Mandal",
+    "type": "museum",
+    "lat": 18.5106663,
+    "lng": 73.8495104,
+    "popularity": 2
+  },
+  {
+    "name": "Mahatma Phule Museum",
+    "type": "museum",
+    "lat": 18.5235481,
+    "lng": 73.8451712,
+    "popularity": 2
+  },
+  {
+    "name": "Blades of Glory Cricket Museum",
+    "type": "museum",
+    "lat": 18.4860099,
+    "lng": 73.8434282,
+    "popularity": 2
+  },
+  {
+    "name": "Joshi's Museum of Miniature Railways",
+    "type": "museum",
+    "lat": 18.5014117,
+    "lng": 73.822364,
+    "popularity": 2
+  },
+  {
+    "name": "Pune Junction",
+    "type": "station",
+    "lat": 18.5288773,
+    "lng": 73.8744146,
+    "popularity": 3
+  },
+  {
+    "name": "Chinchwad",
+    "type": "station",
+    "lat": 18.6403548,
+    "lng": 73.7917128,
+    "popularity": 2
+  },
+  {
+    "name": "Pimpri",
+    "type": "station",
+    "lat": 18.6229526,
+    "lng": 73.8025117,
+    "popularity": 2
+  },
+  {
+    "name": "Shivajinagar",
+    "type": "station",
+    "lat": 18.5325915,
+    "lng": 73.8513115,
+    "popularity": 2
+  },
+  {
+    "name": "Akurdi",
+    "type": "station",
+    "lat": 18.6486364,
+    "lng": 73.764716,
+    "popularity": 2
+  },
+  {
+    "name": "Bhimashankar Temple",
+    "type": "place_of_worship",
+    "lat": 19.0719964,
+    "lng": 73.5360388,
+    "popularity": 3
+  },
+  {
+    "name": "Bedse caves",
+    "type": "place_of_worship",
+    "lat": 18.7213372,
+    "lng": 73.5350224,
+    "popularity": 3
+  },
+  {
+    "name": "Shri Moreshwar Temple",
+    "type": "place_of_worship",
+    "lat": 18.2781417,
+    "lng": 74.3174717,
+    "popularity": 3
+  },
+  {
+    "name": "Shreemant Dagdusheth Halwai Ganpati Mandir",
+    "type": "place_of_worship",
+    "lat": 18.5164305,
+    "lng": 73.8561092,
+    "popularity": 2
+  },
+  {
+    "name": "St. Patrick's Cathedral",
+    "type": "place_of_worship",
+    "lat": 18.5088409,
+    "lng": 73.8982144,
+    "popularity": 2
+  }
+]

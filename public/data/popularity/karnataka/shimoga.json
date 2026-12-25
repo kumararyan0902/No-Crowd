@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Shivamogga Airport",
+    "type": "airport",
+    "lat": 13.8578189,
+    "lng": 75.6196332,
+    "popularity": 2
+  },
+  {
+    "name": "Jog Falls",
+    "type": "attraction",
+    "lat": 14.23,
+    "lng": 74.8127778,
+    "popularity": 3
+  },
+  {
+    "name": "Kunchikal Falls",
+    "type": "attraction",
+    "lat": 13.6952414,
+    "lng": 75.0275534,
+    "popularity": 3
+  },
+  {
+    "name": "Honnemaradu",
+    "type": "attraction",
+    "lat": 14.1781,
+    "lng": 74.8763,
+    "popularity": 2
+  },
+  {
+    "name": "Gudavi Bird Sanctuary",
+    "type": "attraction",
+    "lat": 14.4397222,
+    "lng": 75.0125,
+    "popularity": 2
+  },
+  {
+    "name": "Mandagadde Bird Sanctuary",
+    "type": "attraction",
+    "lat": 13.7406,
+    "lng": 75.4603,
+    "popularity": 2
+  },
+  {
+    "name": "Bhadravati KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 13.8430708,
+    "lng": 75.6962165,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 14.1673567,
+    "lng": 75.0229892,
+    "popularity": 2
+  },
+  {
+    "name": "Sagara Government Bus Station",
+    "type": "bus_station",
+    "lat": 14.1698288,
+    "lng": 75.0211104,
+    "popularity": 2
+  },
+  {
+    "name": "Shimoga KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 13.9289881,
+    "lng": 75.5680645,
+    "popularity": 2
+  },
+  {
+    "name": "Tirthahalli Main Bus Stop",
+    "type": "bus_station",
+    "lat": 13.6904407,
+    "lng": 75.2497736,
+    "popularity": 2
+  },
+  {
+    "name": "APMC Vegetable Market",
+    "type": "market",
+    "lat": 13.9479978,
+    "lng": 75.5511904,
+    "popularity": 1
+  },
+  {
+    "name": "Beary's City Centre Shopping Mall",
+    "type": "market",
+    "lat": 13.9302442,
+    "lng": 75.5738766,
+    "popularity": 1
+  },
+  {
+    "name": "Busstand Commercial Complex",
+    "type": "market",
+    "lat": 13.6900088,
+    "lng": 75.2499608,
+    "popularity": 1
+  },
+  {
+    "name": "Hosanagar Santhe Market",
+    "type": "market",
+    "lat": 13.9166601,
+    "lng": 75.0631116,
+    "popularity": 1
+  },
+  {
+    "name": "Shimoga Market",
+    "type": "market",
+    "lat": 13.9302947,
+    "lng": 75.5734556,
+    "popularity": 1
+  },
+  {
+    "name": "Shivappa Nayaka Palace",
+    "type": "museum",
+    "lat": 13.9275,
+    "lng": 75.5833,
+    "popularity": 2
+  },
+  {
+    "name": "Keladi Museum and Historical Research Bureau",
+    "type": "museum",
+    "lat": 14.2240922,
+    "lng": 75.0151661,
+    "popularity": 1
+  },
+  {
+    "name": "Rosewood Palace",
+    "type": "museum",
+    "lat": 13.9279498,
+    "lng": 75.5832899,
+    "popularity": 1
+  },
+  {
+    "name": "Sagar Jambagaru",
+    "type": "station",
+    "lat": 14.1700827,
+    "lng": 75.0235133,
+    "popularity": 3
+  },
+  {
+    "name": "Anandapuram",
+    "type": "station",
+    "lat": 14.0747445,
+    "lng": 75.2098567,
+    "popularity": 2
+  },
+  {
+    "name": "Bhadravati",
+    "type": "station",
+    "lat": 13.8426425,
+    "lng": 75.7034692,
+    "popularity": 2
+  },
+  {
+    "name": "Kumsi",
+    "type": "station",
+    "lat": 14.0567125,
+    "lng": 75.4094498,
+    "popularity": 2
+  },
+  {
+    "name": "Shivamogga - SME",
+    "type": "station",
+    "lat": 13.9280395,
+    "lng": 75.592533,
+    "popularity": 2
+  },
+  {
+    "name": "Kaitabheshvara Temple, Kubatur",
+    "type": "place_of_worship",
+    "lat": 14.5756738,
+    "lng": 75.1473866,
+    "popularity": 2
+  },
+  {
+    "name": "Kedareshvara Temple, Balligavi",
+    "type": "place_of_worship",
+    "lat": 14.3939268,
+    "lng": 75.2442636,
+    "popularity": 2
+  },
+  {
+    "name": "Marikamba Temple, Sagara",
+    "type": "place_of_worship",
+    "lat": 14.1667,
+    "lng": 75.0333,
+    "popularity": 2
+  },
+  {
+    "name": "Tripurantaka Temple",
+    "type": "place_of_worship",
+    "lat": 14.4000786,
+    "lng": 75.242877,
+    "popularity": 2
+  },
+  {
+    "name": "Lakshmi Narasimha Temple, Bhadravathi",
+    "type": "place_of_worship",
+    "lat": 13.84854,
+    "lng": 75.70035,
+    "popularity": 2
+  }
+]

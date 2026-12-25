@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Madhubani",
+    "type": "airport",
+    "lat": 26.3290746,
+    "lng": 86.0603894,
+    "popularity": 2
+  },
+  {
+    "name": "Government Bus Station",
+    "type": "bus_station",
+    "lat": 26.3511017,
+    "lng": 86.0762833,
+    "popularity": 2
+  },
+  {
+    "name": "Minibus Stand",
+    "type": "bus_station",
+    "lat": 26.352775,
+    "lng": 86.0739392,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 26.3530796,
+    "lng": 86.0747823,
+    "popularity": 2
+  },
+  {
+    "name": "Gilasn Market",
+    "type": "market",
+    "lat": 26.3504447,
+    "lng": 86.0702876,
+    "popularity": 1
+  },
+  {
+    "name": "Jaynagar",
+    "type": "station",
+    "lat": 26.5902775,
+    "lng": 86.1356516,
+    "popularity": 2
+  },
+  {
+    "name": "Madhubani",
+    "type": "station",
+    "lat": 26.3488763,
+    "lng": 86.0770181,
+    "popularity": 2
+  },
+  {
+    "name": "Laukaha Bazar",
+    "type": "station",
+    "lat": 26.5429872,
+    "lng": 86.4626025,
+    "popularity": 2
+  },
+  {
+    "name": "Jhanjharpur Junction",
+    "type": "station",
+    "lat": 26.2302624,
+    "lng": 86.2706673,
+    "popularity": 2
+  },
+  {
+    "name": "Khutauna",
+    "type": "station",
+    "lat": 26.4944967,
+    "lng": 86.3972998,
+    "popularity": 2
+  },
+  {
+    "name": "Balat Mandir",
+    "type": "place_of_worship",
+    "lat": 26.3300296,
+    "lng": 85.966473,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Sthan",
+    "type": "place_of_worship",
+    "lat": 26.2378651,
+    "lng": 86.2026457,
+    "popularity": 1
+  },
+  {
+    "name": "East LOHNA durga sthan",
+    "type": "place_of_worship",
+    "lat": 26.2326537,
+    "lng": 86.2108078,
+    "popularity": 1
+  },
+  {
+    "name": "Panchanath mandir",
+    "type": "place_of_worship",
+    "lat": 26.3468681,
+    "lng": 86.4501459,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Janki Temple",
+    "type": "place_of_worship",
+    "lat": 26.5787224,
+    "lng": 86.2018924,
+    "popularity": 1
+  }
+]

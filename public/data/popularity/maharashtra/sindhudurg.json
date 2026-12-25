@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Sindhudurg Airport",
+    "type": "airport",
+    "lat": 16.0012133,
+    "lng": 73.5278362,
+    "popularity": 2
+  },
+  {
+    "name": "Sindhudurg Fort",
+    "type": "attraction",
+    "lat": 16.0419966,
+    "lng": 73.4598587,
+    "popularity": 3
+  },
+  {
+    "name": "Amboli",
+    "type": "attraction",
+    "lat": 15.9625,
+    "lng": 73.9977778,
+    "popularity": 2
+  },
+  {
+    "name": "Bharatgad",
+    "type": "attraction",
+    "lat": 16.1710278,
+    "lng": 73.4986667,
+    "popularity": 2
+  },
+  {
+    "name": "Devgad Fort",
+    "type": "attraction",
+    "lat": 16.387139,
+    "lng": 73.37225,
+    "popularity": 2
+  },
+  {
+    "name": "Yashwantgad Redi Fort",
+    "type": "attraction",
+    "lat": 15.7527554,
+    "lng": 73.6655902,
+    "popularity": 2
+  },
+  {
+    "name": "Chiwla Beach",
+    "type": "beach",
+    "lat": 16.0656825,
+    "lng": 73.4634023,
+    "popularity": 1
+  },
+  {
+    "name": "KOLAMB BEACH, MALVAN",
+    "type": "beach",
+    "lat": 16.0757346,
+    "lng": 73.465198,
+    "popularity": 1
+  },
+  {
+    "name": "Mochemad Beach",
+    "type": "beach",
+    "lat": 15.7984684,
+    "lng": 73.6513375,
+    "popularity": 1
+  },
+  {
+    "name": "Redi Beach",
+    "type": "beach",
+    "lat": 15.7522665,
+    "lng": 73.6621283,
+    "popularity": 1
+  },
+  {
+    "name": "Tondavali-Talashil Beach",
+    "type": "beach",
+    "lat": 16.1198143,
+    "lng": 73.4572187,
+    "popularity": 1
+  },
+  {
+    "name": "Devgad ST Stand",
+    "type": "bus_station",
+    "lat": 16.3775163,
+    "lng": 73.3814324,
+    "popularity": 2
+  },
+  {
+    "name": "KUDAL BUS STOP",
+    "type": "bus_station",
+    "lat": 16.0117368,
+    "lng": 73.6855409,
+    "popularity": 2
+  },
+  {
+    "name": "Kankavli Bus Depot",
+    "type": "bus_station",
+    "lat": 16.2635901,
+    "lng": 73.7075325,
+    "popularity": 2
+  },
+  {
+    "name": "Oros Bus Stand",
+    "type": "bus_station",
+    "lat": 16.1166287,
+    "lng": 73.7043483,
+    "popularity": 2
+  },
+  {
+    "name": "Vengurla Bus Stand",
+    "type": "bus_station",
+    "lat": 15.8558595,
+    "lng": 73.6328134,
+    "popularity": 2
+  },
+  {
+    "name": "Aapla Bazar",
+    "type": "market",
+    "lat": 15.9105701,
+    "lng": 73.8224057,
+    "popularity": 1
+  },
+  {
+    "name": "Chauke Market",
+    "type": "market",
+    "lat": 16.0578607,
+    "lng": 73.5449391,
+    "popularity": 1
+  },
+  {
+    "name": "Mahalaxmi Super Market",
+    "type": "market",
+    "lat": 15.8983549,
+    "lng": 73.8228072,
+    "popularity": 1
+  },
+  {
+    "name": "Nandgaon Fish market",
+    "type": "market",
+    "lat": 16.3822186,
+    "lng": 73.6895472,
+    "popularity": 1
+  },
+  {
+    "name": "Vasundhara Science Centre",
+    "type": "museum",
+    "lat": 16.0134554,
+    "lng": 73.6349629,
+    "popularity": 1
+  },
+  {
+    "name": "Kankavali",
+    "type": "station",
+    "lat": 16.2594268,
+    "lng": 73.7199483,
+    "popularity": 2
+  },
+  {
+    "name": "Kudal",
+    "type": "station",
+    "lat": 16.0172348,
+    "lng": 73.6780522,
+    "popularity": 2
+  },
+  {
+    "name": "Sawantwadi Road",
+    "type": "station",
+    "lat": 15.8664634,
+    "lng": 73.785083,
+    "popularity": 2
+  },
+  {
+    "name": "Zarap",
+    "type": "station",
+    "lat": 15.9483572,
+    "lng": 73.7341532,
+    "popularity": 2
+  },
+  {
+    "name": "Sindhudurg",
+    "type": "station",
+    "lat": 16.1121887,
+    "lng": 73.6798546,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Dev Rameshwar Temple",
+    "type": "place_of_worship",
+    "lat": 16.0744444,
+    "lng": 73.6686111,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Kaleshwar Mandir",
+    "type": "place_of_worship",
+    "lat": 16.0030556,
+    "lng": 73.6369444,
+    "popularity": 2
+  },
+  {
+    "name": "Brahmindeo Temple",
+    "type": "place_of_worship",
+    "lat": 16.3735131,
+    "lng": 73.3820034,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 16.2247994,
+    "lng": 73.5833769,
+    "popularity": 1
+  },
+  {
+    "name": "Rawalnath Mandir Khanoli",
+    "type": "place_of_worship",
+    "lat": 15.904295,
+    "lng": 73.6452972,
+    "popularity": 1
+  }
+]

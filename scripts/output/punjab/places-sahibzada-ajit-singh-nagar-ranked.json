@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Chattbir Zoo",
+    "type": "attraction",
+    "lat": 30.6032083,
+    "lon": 76.7938791,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "ESM",
+    "type": "attraction",
+    "lat": 30.6580767,
+    "lon": 76.6808089,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Funcity",
+    "type": "attraction",
+    "lat": 30.636688,
+    "lon": 76.8915454,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gillco Valley",
+    "type": "attraction",
+    "lat": 30.7433483,
+    "lon": 76.6573271,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jagdev Engineering",
+    "type": "attraction",
+    "lat": 30.4525192,
+    "lon": 76.8005418,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Baba Banda Singh Bahadur ISBT",
+    "type": "bus_station",
+    "lat": 30.7321371,
+    "lon": 76.7057295,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mohali",
+    "type": "bus_station",
+    "lat": 30.6965724,
+    "lon": 76.7268131,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mohali ISBT",
+    "type": "bus_station",
+    "lat": 30.7320041,
+    "lon": 76.7059355,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Zirakpur Bus Station",
+    "type": "bus_station",
+    "lat": 30.6591847,
+    "lon": 76.8210973,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bestech Square",
+    "type": "market",
+    "lat": 30.6735287,
+    "lon": 76.7402363,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "City Heart",
+    "type": "market",
+    "lat": 30.7449112,
+    "lon": 76.6531366,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Connaught Place Extension- CPX",
+    "type": "market",
+    "lat": 30.680122,
+    "lon": 76.6677825,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Luxurio Sukh Plaza",
+    "type": "market",
+    "lat": 30.7633925,
+    "lon": 76.6045816,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 30.6637192,
+    "lon": 76.7256205,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fateh Burj",
+    "lat": 30.7031,
+    "lon": 76.667,
+    "wikidata": "Q5437386",
+    "sitelinks": 6,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Shaheed Dr. Diwan Singh Kalepani Museum",
+    "type": "museum",
+    "lat": 30.855901,
+    "lon": 76.7352763,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ghagghar",
+    "type": "station",
+    "lat": 30.6102864,
+    "lon": 76.8482707,
+    "wikidata": "Q24949553",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dapper",
+    "type": "station",
+    "lat": 30.5173904,
+    "lon": 76.8073838,
+    "wikidata": "Q29025829",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lalru",
+    "type": "station",
+    "lat": 30.4797102,
+    "lon": 76.7944291,
+    "wikidata": "Q17068488",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mohali",
+    "type": "station",
+    "lat": 30.6659824,
+    "lon": 76.7396095,
+    "wikidata": "Q19894068",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kharar",
+    "type": "station",
+    "lat": 30.7266681,
+    "lon": 76.6362157,
+    "wikidata": "Q63356543",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gurdwara Nabha Sahib",
+    "lat": 30.6349673,
+    "lon": 76.7980341,
+    "wikidata": "Q141408841",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Christ The King Church",
+    "type": "worship",
+    "lat": 30.7783667,
+    "lon": 76.7896936,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gurudwara Sahib Shingari Wala",
+    "type": "worship",
+    "lat": 30.7926022,
+    "lon": 76.7610644,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Panchmurti Shiv Mandir Kumaun Nagar",
+    "type": "worship",
+    "lat": 30.7792241,
+    "lon": 76.7873817,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shani Dev Mandir",
+    "type": "worship",
+    "lat": 30.7799642,
+    "lon": 76.7886378,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

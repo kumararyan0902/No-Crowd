@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Tuticorin Airport",
+    "type": "airport",
+    "lat": 8.7261275,
+    "lng": 78.0186447,
+    "popularity": 3
+  },
+  {
+    "name": "Kovilpatti",
+    "type": "airport",
+    "lat": 9.1513936,
+    "lng": 77.8200061,
+    "popularity": 2
+  },
+  {
+    "name": "Kalugumalai",
+    "type": "attraction",
+    "lat": 9.15,
+    "lng": 77.72,
+    "popularity": 3
+  },
+  {
+    "name": "Ruins of Kattabomman Fort",
+    "type": "attraction",
+    "lat": 8.9333151,
+    "lng": 78.0342695,
+    "popularity": 2
+  },
+  {
+    "name": "Sivakalai archaeological site",
+    "type": "attraction",
+    "lat": 8.6454461,
+    "lng": 77.9669061,
+    "popularity": 2
+  },
+  {
+    "name": "Bee Town Water Park",
+    "type": "attraction",
+    "lat": 8.7351282,
+    "lng": 78.0222928,
+    "popularity": 1
+  },
+  {
+    "name": "surrapati",
+    "type": "attraction",
+    "lat": 9.2042327,
+    "lng": 78.1447492,
+    "popularity": 1
+  },
+  {
+    "name": "Aalanthalai Beach",
+    "type": "beach",
+    "lat": 8.4637581,
+    "lng": 78.0997697,
+    "popularity": 1
+  },
+  {
+    "name": "Manapad Beach",
+    "type": "beach",
+    "lat": 8.3702856,
+    "lng": 78.0569847,
+    "popularity": 1
+  },
+  {
+    "name": "Muthu Nagar New Beach",
+    "type": "beach",
+    "lat": 8.8075229,
+    "lng": 78.1622319,
+    "popularity": 1
+  },
+  {
+    "name": "Thoothukudi Harbour Beach",
+    "type": "beach",
+    "lat": 8.7444267,
+    "lng": 78.1706155,
+    "popularity": 1
+  },
+  {
+    "name": "Virapandian Patanam Beach",
+    "type": "beach",
+    "lat": 8.5282961,
+    "lng": 78.1236891,
+    "popularity": 1
+  },
+  {
+    "name": "Kovilpatti Main Bus Stand",
+    "type": "bus_station",
+    "lat": 9.1748868,
+    "lng": 77.8658213,
+    "popularity": 2
+  },
+  {
+    "name": "Kovilpatti Mofussil Bus stand",
+    "type": "bus_station",
+    "lat": 9.1826564,
+    "lng": 77.8528701,
+    "popularity": 2
+  },
+  {
+    "name": "Srivaikuntam Bus Stand",
+    "type": "bus_station",
+    "lat": 8.6298066,
+    "lng": 77.9106871,
+    "popularity": 2
+  },
+  {
+    "name": "Thoothukudi New Bus Station",
+    "type": "bus_station",
+    "lat": 8.8105721,
+    "lng": 78.1373609,
+    "popularity": 2
+  },
+  {
+    "name": "Tuticorin Old Bus Stand",
+    "type": "bus_station",
+    "lat": 8.8036808,
+    "lng": 78.1407943,
+    "popularity": 2
+  },
+  {
+    "name": "Daily Market",
+    "type": "market",
+    "lat": 8.4285817,
+    "lng": 78.0272915,
+    "popularity": 1
+  },
+  {
+    "name": "Sandhai",
+    "type": "market",
+    "lat": 8.5736769,
+    "lng": 78.0932142,
+    "popularity": 1
+  },
+  {
+    "name": "Wednesday Weekly Market",
+    "type": "market",
+    "lat": 8.6605207,
+    "lng": 77.8290015,
+    "popularity": 1
+  },
+  {
+    "name": "Kattabomman Fort",
+    "type": "museum",
+    "lat": 8.9336259,
+    "lng": 78.0339114,
+    "popularity": 1
+  },
+  {
+    "name": "Kovilpatti",
+    "type": "station",
+    "lat": 9.1826185,
+    "lng": 77.8730646,
+    "popularity": 2
+  },
+  {
+    "name": "Tiruchendur",
+    "type": "station",
+    "lat": 8.5024637,
+    "lng": 78.1173,
+    "popularity": 2
+  },
+  {
+    "name": "Arumuganeri",
+    "type": "station",
+    "lat": 8.5794484,
+    "lng": 78.092,
+    "popularity": 2
+  },
+  {
+    "name": "Tuticorin",
+    "type": "station",
+    "lat": 8.8059955,
+    "lng": 78.1553488,
+    "popularity": 2
+  },
+  {
+    "name": "Vanchi Maniyachchi Junction",
+    "type": "station",
+    "lat": 8.881039,
+    "lng": 77.891377,
+    "popularity": 2
+  },
+  {
+    "name": "Basilica of Our Lady of Snows, Thoothukudi",
+    "type": "place_of_worship",
+    "lat": 8.799444,
+    "lng": 78.156389,
+    "popularity": 2
+  },
+  {
+    "name": "Subramaniya Swamy Temple, Tiruchendur",
+    "type": "place_of_worship",
+    "lat": 8.49583,
+    "lng": 78.1292,
+    "popularity": 2
+  },
+  {
+    "name": "Vettuvaan Koil",
+    "type": "place_of_worship",
+    "lat": 9.1529618,
+    "lng": 77.7043137,
+    "popularity": 2
+  },
+  {
+    "name": "Adinatha Perumal Temple",
+    "type": "place_of_worship",
+    "lat": 8.5833333,
+    "lng": 77.95,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Vaikundam Perumal Temple",
+    "type": "place_of_worship",
+    "lat": 8.6310822,
+    "lng": 77.9096259,
+    "popularity": 2
+  }
+]

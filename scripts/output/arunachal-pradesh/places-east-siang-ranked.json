@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Pasighat Airport",
+    "type": "airport",
+    "lat": 28.0648931,
+    "lon": 95.3363694,
+    "wikidata": "Q7142134",
+    "sitelinks": 16,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "APST Station",
+    "type": "bus_station",
+    "lat": 28.0701572,
+    "lon": 95.3223262,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sumo stand",
+    "type": "bus_station",
+    "lat": 28.0590756,
+    "lon": 95.3324435,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pasighat",
+    "type": "station",
+    "lat": 28.0273903,
+    "lon": 95.329855,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sille",
+    "type": "station",
+    "lat": 27.937767,
+    "lon": 95.2987493,
+    "wikidata": "Q141469665",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Church",
+    "type": "worship",
+    "lat": 28.0770963,
+    "lon": 95.3200427,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Siying Gangging",
+    "type": "worship",
+    "lat": 28.0813821,
+    "lon": 95.3162258,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Kushinagar International Airport",
+    "type": "airport",
+    "lat": 26.776191,
+    "lng": 83.8899372,
+    "popularity": 3
+  },
+  {
+    "name": "Raaj Darbaar",
+    "type": "attraction",
+    "lat": 26.9105859,
+    "lng": 83.9839412,
+    "popularity": 1
+  },
+  {
+    "name": "PD City Mall",
+    "type": "market",
+    "lat": 26.8943904,
+    "lng": 83.9790377,
+    "popularity": 3
+  },
+  {
+    "name": "Fish Market Tamkuhi",
+    "type": "market",
+    "lat": 26.6934101,
+    "lng": 84.1810206,
+    "popularity": 1
+  },
+  {
+    "name": "Sabji Mandi Tamkuhi Raj",
+    "type": "market",
+    "lat": 26.6922457,
+    "lng": 84.1816636,
+    "popularity": 1
+  },
+  {
+    "name": "Satagadahi Bazar",
+    "type": "market",
+    "lat": 26.8061942,
+    "lng": 83.8172976,
+    "popularity": 1
+  },
+  {
+    "name": "Govt. Buddha Museum",
+    "type": "museum",
+    "lat": 26.7387113,
+    "lng": 83.8932475,
+    "popularity": 1
+  },
+  {
+    "name": "Interpretation Centre",
+    "type": "museum",
+    "lat": 26.737802,
+    "lng": 83.8887102,
+    "popularity": 1
+  },
+  {
+    "name": "Kaptanganj",
+    "type": "station",
+    "lat": 26.9256647,
+    "lng": 83.6992202,
+    "popularity": 2
+  },
+  {
+    "name": "Khadda",
+    "type": "station",
+    "lat": 27.1828043,
+    "lng": 83.8679522,
+    "popularity": 2
+  },
+  {
+    "name": "Padrauna",
+    "type": "station",
+    "lat": 26.8975611,
+    "lng": 83.9827053,
+    "popularity": 2
+  },
+  {
+    "name": "Paniahwa",
+    "type": "station",
+    "lat": 27.1672797,
+    "lng": 83.9336222,
+    "popularity": 2
+  },
+  {
+    "name": "Tamkuhi Road",
+    "type": "station",
+    "lat": 26.7242174,
+    "lng": 84.2278795,
+    "popularity": 2
+  },
+  {
+    "name": "Masjid-E-Haarun",
+    "type": "place_of_worship",
+    "lat": 26.6943111,
+    "lng": 84.1836676,
+    "popularity": 3
+  },
+  {
+    "name": "मदरसा गौसिया इमदादुल उलूम",
+    "type": "place_of_worship",
+    "lat": 26.6927173,
+    "lng": 84.1831056,
+    "popularity": 3
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 26.6913036,
+    "lng": 84.1809359,
+    "popularity": 3
+  },
+  {
+    "name": "Linh-son Vietnam Chinese Buddhist Temple",
+    "type": "place_of_worship",
+    "lat": 26.741942,
+    "lng": 83.8896341,
+    "popularity": 3
+  },
+  {
+    "name": "Mahaparinirvana Temple",
+    "type": "place_of_worship",
+    "lat": 26.7392076,
+    "lng": 83.8904292,
+    "popularity": 3
+  }
+]

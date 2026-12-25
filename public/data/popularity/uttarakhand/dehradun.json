@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Dehradun Airport",
+    "type": "airport",
+    "lat": 30.1922324,
+    "lng": 78.1899791,
+    "popularity": 3
+  },
+  {
+    "name": "Ancient site and Ashvamedha Archaeological Remains, Jagatgram Barhwala",
+    "type": "attraction",
+    "lat": 30.4970556,
+    "lng": 77.8268333,
+    "popularity": 2
+  },
+  {
+    "name": "Kalinga Monuments",
+    "type": "attraction",
+    "lat": 30.3366675,
+    "lng": 78.0676002,
+    "popularity": 2
+  },
+  {
+    "name": "Dehradun Zoo (Malsi Deer Park)",
+    "type": "attraction",
+    "lat": 30.3901917,
+    "lng": 78.0748605,
+    "popularity": 1
+  },
+  {
+    "name": "FUN AND FOOD",
+    "type": "attraction",
+    "lat": 30.3481059,
+    "lng": 77.9587613,
+    "popularity": 1
+  },
+  {
+    "name": "Robber's Cave",
+    "type": "attraction",
+    "lat": 30.3786844,
+    "lng": 78.0632855,
+    "popularity": 1
+  },
+  {
+    "name": "GMVN Bus Stand",
+    "type": "bus_station",
+    "lat": 30.1127281,
+    "lng": 78.2956409,
+    "popularity": 2
+  },
+  {
+    "name": "ISBT",
+    "type": "bus_station",
+    "lat": 30.1129433,
+    "lng": 78.2957246,
+    "popularity": 2
+  },
+  {
+    "name": "ISBT Dehradun",
+    "type": "bus_station",
+    "lat": 30.2879056,
+    "lng": 77.9980333,
+    "popularity": 2
+  },
+  {
+    "name": "Mussoorie Bus Stand",
+    "type": "bus_station",
+    "lat": 30.3157029,
+    "lng": 78.033474,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 30.1136252,
+    "lng": 78.2944233,
+    "popularity": 2
+  },
+  {
+    "name": "Mall of Dehradun",
+    "type": "market",
+    "lat": 30.266863,
+    "lng": 78.0821024,
+    "popularity": 1
+  },
+  {
+    "name": "Pacific Mall",
+    "type": "market",
+    "lat": 30.3663419,
+    "lng": 78.0704631,
+    "popularity": 1
+  },
+  {
+    "name": "Parsvnath Eleganza Mall,",
+    "type": "market",
+    "lat": 30.3428909,
+    "lng": 78.0602768,
+    "popularity": 1
+  },
+  {
+    "name": "Sangwa Dhar",
+    "type": "market",
+    "lat": 30.7118511,
+    "lng": 77.9647625,
+    "popularity": 1
+  },
+  {
+    "name": "sabzi mandi",
+    "type": "market",
+    "lat": 30.4634498,
+    "lng": 77.7670327,
+    "popularity": 1
+  },
+  {
+    "name": "PROPOSED SITE",
+    "type": "museum",
+    "lat": 30.2867911,
+    "lng": 77.9702972,
+    "popularity": 1
+  },
+  {
+    "name": "Timber Engineering Museum",
+    "type": "museum",
+    "lat": 30.3403317,
+    "lng": 77.9953898,
+    "popularity": 1
+  },
+  {
+    "name": "Dehradun",
+    "type": "station",
+    "lat": 30.3143365,
+    "lng": 78.0335573,
+    "popularity": 3
+  },
+  {
+    "name": "Rishikesh",
+    "type": "station",
+    "lat": 30.1077745,
+    "lng": 78.2876301,
+    "popularity": 2
+  },
+  {
+    "name": "Motichur",
+    "type": "station",
+    "lat": 29.9807081,
+    "lng": 78.177344,
+    "popularity": 2
+  },
+  {
+    "name": "Raiwala Junction",
+    "type": "station",
+    "lat": 30.0324451,
+    "lng": 78.2098631,
+    "popularity": 2
+  },
+  {
+    "name": "Yog Nagari Rishikesh",
+    "type": "station",
+    "lat": 30.1095635,
+    "lng": 78.2779044,
+    "popularity": 2
+  },
+  {
+    "name": "Lakhamandal temple, ruins and images",
+    "type": "place_of_worship",
+    "lat": 30.7314444,
+    "lng": 78.0675556,
+    "popularity": 2
+  },
+  {
+    "name": "Mahasu Devta Temple",
+    "type": "place_of_worship",
+    "lat": 30.971171,
+    "lng": 77.9275458,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Guru Ram Rai Darbar Sahib",
+    "type": "place_of_worship",
+    "lat": 30.3189294,
+    "lng": 78.0306863,
+    "popularity": 2
+  },
+  {
+    "name": "St. Paul's Church, Landour",
+    "type": "place_of_worship",
+    "lat": 30.4608333,
+    "lng": 78.0955556,
+    "popularity": 2
+  },
+  {
+    "name": "BrahmaKumaris",
+    "type": "place_of_worship",
+    "lat": 30.2742664,
+    "lng": 78.0683837,
+    "popularity": 1
+  }
+]

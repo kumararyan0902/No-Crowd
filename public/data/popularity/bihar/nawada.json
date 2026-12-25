@@ -1,0 +1,93 @@
+[
+  {
+    "name": "3 No. Bus Stand",
+    "type": "bus_station",
+    "lat": 24.8912439,
+    "lng": 85.5537077,
+    "popularity": 2
+  },
+  {
+    "name": "Bus to Gaya",
+    "type": "bus_station",
+    "lat": 24.8378057,
+    "lng": 85.4153208,
+    "popularity": 2
+  },
+  {
+    "name": "Bus to Rajgir",
+    "type": "bus_station",
+    "lat": 24.8381053,
+    "lng": 85.4155708,
+    "popularity": 2
+  },
+  {
+    "name": "Government Bus Depot",
+    "type": "bus_station",
+    "lat": 24.8940017,
+    "lng": 85.54201,
+    "popularity": 2
+  },
+  {
+    "name": "Nawada Bus Stand",
+    "type": "bus_station",
+    "lat": 24.8926534,
+    "lng": 85.5415906,
+    "popularity": 2
+  },
+  {
+    "name": "Dergaon Halt",
+    "type": "station",
+    "lat": 25.0886278,
+    "lng": 85.751734,
+    "popularity": 2
+  },
+  {
+    "name": "Kashi Chak",
+    "type": "station",
+    "lat": 25.071317,
+    "lng": 85.7202413,
+    "popularity": 2
+  },
+  {
+    "name": "Nawadah",
+    "type": "station",
+    "lat": 24.8858896,
+    "lng": 85.5481255,
+    "popularity": 2
+  },
+  {
+    "name": "Sonwarsa Halt",
+    "type": "station",
+    "lat": 25.0397234,
+    "lng": 85.6631334,
+    "popularity": 2
+  },
+  {
+    "name": "Waris Aleganj",
+    "type": "station",
+    "lat": 25.0162753,
+    "lng": 85.6429126,
+    "popularity": 2
+  },
+  {
+    "name": "Durga Mandir",
+    "type": "place_of_worship",
+    "lat": 24.8917058,
+    "lng": 85.5545457,
+    "popularity": 1
+  },
+  {
+    "name": "Jal Mandir",
+    "type": "place_of_worship",
+    "lat": 24.9086682,
+    "lng": 85.5357237,
+    "popularity": 1
+  },
+  {
+    "name": "Sangat",
+    "type": "place_of_worship",
+    "lat": 24.6425392,
+    "lng": 85.5008729,
+    "popularity": 1
+  }
+]

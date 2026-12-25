@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Bano",
+    "type": "station",
+    "lat": 22.6648074,
+    "lon": 84.9026131,
+    "wikidata": "Q15196559",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kanaroan",
+    "type": "station",
+    "lat": 22.6026397,
+    "lon": 84.8777683,
+    "wikidata": "Q63371710",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mahabuang",
+    "type": "station",
+    "lat": 22.7154247,
+    "lon": 84.9415871,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Orga",
+    "type": "station",
+    "lat": 22.4486791,
+    "lon": 84.9160257,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Parbatonia",
+    "type": "station",
+    "lat": 22.5083268,
+    "lon": 84.9470116,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

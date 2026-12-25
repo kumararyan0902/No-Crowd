@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 28.6320792,
+    "lng": 75.3818448,
+    "popularity": 2
+  },
+  {
+    "name": "Churu Old Bus Stand",
+    "type": "bus_station",
+    "lat": 28.2888373,
+    "lng": 74.9650125,
+    "popularity": 2
+  },
+  {
+    "name": "Kachha/ Private Bus Stand",
+    "type": "bus_station",
+    "lat": 28.4432465,
+    "lng": 74.5059087,
+    "popularity": 2
+  },
+  {
+    "name": "Norangpura Bus Stand",
+    "type": "bus_station",
+    "lat": 28.3751494,
+    "lng": 75.4547845,
+    "popularity": 2
+  },
+  {
+    "name": "Roadways Bus Stand",
+    "type": "bus_station",
+    "lat": 28.4441115,
+    "lng": 74.5029924,
+    "popularity": 2
+  },
+  {
+    "name": "Ladies Market",
+    "type": "market",
+    "lat": 28.4394464,
+    "lng": 74.4918841,
+    "popularity": 1
+  },
+  {
+    "name": "Ratangarh Junction",
+    "type": "station",
+    "lat": 28.0689589,
+    "lng": 74.6246438,
+    "popularity": 2
+  },
+  {
+    "name": "Churu Junction",
+    "type": "station",
+    "lat": 28.2888645,
+    "lng": 74.9664018,
+    "popularity": 2
+  },
+  {
+    "name": "Rajaldesar",
+    "type": "station",
+    "lat": 28.0335422,
+    "lng": 74.4779737,
+    "popularity": 2
+  },
+  {
+    "name": "Sadulpur Junction",
+    "type": "station",
+    "lat": 28.6315918,
+    "lng": 75.3863689,
+    "popularity": 2
+  },
+  {
+    "name": "Sardarshahr",
+    "type": "station",
+    "lat": 28.4378881,
+    "lng": 74.4785103,
+    "popularity": 2
+  },
+  {
+    "name": "Salasar Balaji Temple",
+    "type": "place_of_worship",
+    "lat": 27.7258499,
+    "lng": 74.7242568,
+    "popularity": 2
+  },
+  {
+    "name": "Sethani ka Jhohara Churu",
+    "type": "place_of_worship",
+    "lat": 28.2980556,
+    "lng": 74.9275,
+    "popularity": 2
+  },
+  {
+    "name": "Maakka Masjid",
+    "type": "place_of_worship",
+    "lat": 28.6422249,
+    "lng": 75.3909226,
+    "popularity": 1
+  },
+  {
+    "name": "Parsneu Temple",
+    "type": "place_of_worship",
+    "lat": 28.0363939,
+    "lng": 74.3706443,
+    "popularity": 1
+  },
+  {
+    "name": "Tauhid Masjid",
+    "type": "place_of_worship",
+    "lat": 28.2932984,
+    "lng": 74.9661912,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Katakhal Bazaar",
+    "type": "market",
+    "lat": 24.8324208,
+    "lon": 92.6321531,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Katakhal Junction",
+    "type": "station",
+    "lat": 24.8354595,
+    "lon": 92.626631,
+    "wikidata": "Q39049260",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Algapur",
+    "type": "station",
+    "lat": 24.7518835,
+    "lon": 92.59482,
+    "wikidata": "Q25548892",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hailakandi",
+    "type": "station",
+    "lat": 24.6812721,
+    "lon": 92.5679553,
+    "wikidata": "Q31295980",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jamira",
+    "type": "station",
+    "lat": 24.3184824,
+    "lon": 92.5279312,
+    "wikidata": "Q31297338",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Katlicherra",
+    "type": "station",
+    "lat": 24.4687279,
+    "lon": 92.5544376,
+    "wikidata": "Q63356463",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hailakandi Hindu Milan Mandir",
+    "type": "worship",
+    "lat": 24.6862496,
+    "lon": 92.5649163,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kalimata Mondir",
+    "type": "worship",
+    "lat": 24.6934516,
+    "lon": 92.561444,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Lakshmirbond Jamme Masjid",
+    "type": "worship",
+    "lat": 24.6859368,
+    "lon": 92.5751583,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Presbyterian Church",
+    "type": "worship",
+    "lat": 24.6910777,
+    "lon": 92.551434,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

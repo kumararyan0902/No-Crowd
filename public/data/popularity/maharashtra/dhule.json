@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Dhule Airport",
+    "type": "airport",
+    "lat": 20.9264134,
+    "lng": 74.7383726,
+    "popularity": 2
+  },
+  {
+    "name": "Shirpur Airstrip",
+    "type": "airport",
+    "lat": 21.3240775,
+    "lng": 74.9577803,
+    "popularity": 2
+  },
+  {
+    "name": "Bus stand",
+    "type": "bus_station",
+    "lat": 21.3304932,
+    "lng": 74.559271,
+    "popularity": 2
+  },
+  {
+    "name": "Dhule",
+    "type": "station",
+    "lat": 20.8878255,
+    "lng": 74.7682128,
+    "popularity": 2
+  },
+  {
+    "name": "Dondaicha",
+    "type": "station",
+    "lat": 21.3312641,
+    "lng": 74.5628682,
+    "popularity": 2
+  },
+  {
+    "name": "Nardana",
+    "type": "station",
+    "lat": 21.1780424,
+    "lng": 74.8284356,
+    "popularity": 2
+  },
+  {
+    "name": "Sindkheda",
+    "type": "station",
+    "lat": 21.2443624,
+    "lng": 74.723972,
+    "popularity": 2
+  },
+  {
+    "name": "Borvihir",
+    "type": "station",
+    "lat": 20.7838258,
+    "lng": 74.8413191,
+    "popularity": 2
+  },
+  {
+    "name": "Dhandai Devi",
+    "type": "place_of_worship",
+    "lat": 20.886448,
+    "lng": 74.4160043,
+    "popularity": 2
+  },
+  {
+    "name": "Temple of Durga Balsane",
+    "type": "place_of_worship",
+    "lat": 21.1702778,
+    "lng": 74.4911111,
+    "popularity": 2
+  },
+  {
+    "name": "Temple of Shiva",
+    "type": "place_of_worship",
+    "lat": 21.1679194,
+    "lng": 74.4921278,
+    "popularity": 2
+  },
+  {
+    "name": "Chatrapati Shivaji Maharaj Putala Dangurne",
+    "type": "place_of_worship",
+    "lat": 21.1081492,
+    "lng": 74.7278145,
+    "popularity": 1
+  },
+  {
+    "name": "Pahuba Rushi  Temple Dangurne",
+    "type": "place_of_worship",
+    "lat": 21.1065512,
+    "lng": 74.7293194,
+    "popularity": 1
+  }
+]

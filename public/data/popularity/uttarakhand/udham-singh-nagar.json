@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Pantnagar Airport",
+    "type": "airport",
+    "lat": 29.0330763,
+    "lng": 79.4718513,
+    "popularity": 3
+  },
+  {
+    "name": "Excavated site at Dronsagar",
+    "type": "attraction",
+    "lat": 29.2061561,
+    "lng": 78.9767155,
+    "popularity": 2
+  },
+  {
+    "name": "Kashipur Bus Station",
+    "type": "bus_station",
+    "lat": 29.2087767,
+    "lng": 78.9636954,
+    "popularity": 2
+  },
+  {
+    "name": "Kichha Bus Station",
+    "type": "bus_station",
+    "lat": 28.9112143,
+    "lng": 79.5154842,
+    "popularity": 2
+  },
+  {
+    "name": "Chicken Market",
+    "type": "market",
+    "lat": 29.1612678,
+    "lng": 79.1559449,
+    "popularity": 1
+  },
+  {
+    "name": "Chotti Market",
+    "type": "market",
+    "lat": 29.0270401,
+    "lng": 79.4937249,
+    "popularity": 1
+  },
+  {
+    "name": "Metropolis Mall",
+    "type": "market",
+    "lat": 29.0018529,
+    "lng": 79.3994793,
+    "popularity": 1
+  },
+  {
+    "name": "Shoppers Street",
+    "type": "market",
+    "lat": 28.9782109,
+    "lng": 79.4019949,
+    "popularity": 1
+  },
+  {
+    "name": "buksha market",
+    "type": "market",
+    "lat": 29.161574,
+    "lng": 79.1553448,
+    "popularity": 1
+  },
+  {
+    "name": "Kashipur Junction",
+    "type": "station",
+    "lat": 29.2046633,
+    "lng": 78.9608565,
+    "popularity": 2
+  },
+  {
+    "name": "Bazpur",
+    "type": "station",
+    "lat": 29.1580489,
+    "lng": 79.1467418,
+    "popularity": 2
+  },
+  {
+    "name": "Haldi Road",
+    "type": "station",
+    "lat": 29.0392577,
+    "lng": 79.4593851,
+    "popularity": 2
+  },
+  {
+    "name": "Kichha",
+    "type": "station",
+    "lat": 28.9129428,
+    "lng": 79.519706,
+    "popularity": 2
+  },
+  {
+    "name": "Pantnagar",
+    "type": "station",
+    "lat": 29.0174939,
+    "lng": 79.5180842,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Nanak Mata Sahib",
+    "type": "place_of_worship",
+    "lat": 28.947937,
+    "lng": 79.810688,
+    "popularity": 2
+  },
+  {
+    "name": "Gurudwara Amrit Sagar",
+    "type": "place_of_worship",
+    "lat": 28.9676885,
+    "lng": 79.416562,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Shri Guru Singh Sabha",
+    "type": "place_of_worship",
+    "lat": 28.9747671,
+    "lng": 79.3964755,
+    "popularity": 1
+  },
+  {
+    "name": "Sunnii Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 28.9708913,
+    "lng": 79.396054,
+    "popularity": 1
+  },
+  {
+    "name": "gurudwara sahib",
+    "type": "place_of_worship",
+    "lat": 29.1585362,
+    "lng": 79.1493246,
+    "popularity": 1
+  }
+]

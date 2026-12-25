@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Gadsar Lake",
+    "type": "attraction",
+    "lat": 34.421669,
+    "lng": 75.057274,
+    "popularity": 3
+  },
+  {
+    "name": "Krishansar Lake",
+    "type": "attraction",
+    "lat": 34.3969444,
+    "lng": 75.1025,
+    "popularity": 3
+  },
+  {
+    "name": "Vishansar Lake",
+    "type": "attraction",
+    "lat": 34.3881,
+    "lng": 75.1188,
+    "popularity": 2
+  },
+  {
+    "name": "Yamsar Lake",
+    "type": "attraction",
+    "lat": 34.4131667,
+    "lng": 75.0726944,
+    "popularity": 2
+  },
+  {
+    "name": "CHEWA",
+    "type": "attraction",
+    "lat": 34.2772983,
+    "lng": 74.665981,
+    "popularity": 1
+  },
+  {
+    "name": "Fruit & Vegetable Market, Bandipora",
+    "type": "market",
+    "lat": 34.4157776,
+    "lng": 74.5898141,
+    "popularity": 1
+  },
+  {
+    "name": "Fruit Mandi Patushay Bandipora",
+    "type": "market",
+    "lat": 34.4167465,
+    "lng": 74.590852,
+    "popularity": 1
+  },
+  {
+    "name": "KP Market",
+    "type": "market",
+    "lat": 34.418283,
+    "lng": 74.5978483,
+    "popularity": 1
+  },
+  {
+    "name": "EidGah Patushay",
+    "type": "place_of_worship",
+    "lat": 34.4239457,
+    "lng": 74.5931124,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid Chewa",
+    "type": "place_of_worship",
+    "lat": 34.2764313,
+    "lng": 74.6671041,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid Patushay",
+    "type": "place_of_worship",
+    "lat": 34.4227744,
+    "lng": 74.5973854,
+    "popularity": 1
+  },
+  {
+    "name": "Malik Masjid",
+    "type": "place_of_worship",
+    "lat": 34.4251052,
+    "lng": 74.5962251,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Umar",
+    "type": "place_of_worship",
+    "lat": 34.4197536,
+    "lng": 74.600338,
+    "popularity": 1
+  }
+]

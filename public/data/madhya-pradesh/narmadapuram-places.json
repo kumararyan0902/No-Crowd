@@ -1,0 +1,828 @@
+[
+  {
+    "lat": 22.4528919,
+    "lng": 78.4467602,
+    "type": "attraction",
+    "name": "Rajat Prapat",
+    "name_en": null
+  },
+  {
+    "lat": 22.7624752,
+    "lng": 77.7170932,
+    "type": "attraction",
+    "name": "Sethani Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 22.7644444,
+    "lng": 77.7122222,
+    "type": "attraction",
+    "name": "Old Fort, Jumerati",
+    "name_en": null
+  },
+  {
+    "lat": 22.4593753,
+    "lng": 78.4319468,
+    "type": "attraction",
+    "name": "Pandav Cave",
+    "name_en": null
+  },
+  {
+    "lat": 22.7536326,
+    "lng": 78.3561038,
+    "type": "attraction",
+    "name": "Railway Engine Display",
+    "name_en": null
+  },
+  {
+    "lat": 22.4744773,
+    "lng": 78.4350421,
+    "type": "bus_station",
+    "name": "Pachmarhi Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 22.7532438,
+    "lng": 78.3567063,
+    "type": "bus_station",
+    "name": "Pipariya Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 22.7604023,
+    "lng": 78.3508493,
+    "type": "bus_station",
+    "name": "Pipariya Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 22.7575864,
+    "lng": 78.347416,
+    "type": "market",
+    "name": "(Vegetable Market Complex) Krishi Upaj Mandi Samiti, Pipariya",
+    "name_en": null
+  },
+  {
+    "lat": 22.7391189,
+    "lng": 78.3545509,
+    "type": "market",
+    "name": "Anjali Shopping Mall",
+    "name_en": null
+  },
+  {
+    "lat": 22.7542331,
+    "lng": 78.3595692,
+    "type": "market",
+    "name": "Itwara Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 22.4751542,
+    "lng": 78.436181,
+    "type": "market",
+    "name": "New Market, Pachmarhi Cantonment",
+    "name_en": null
+  },
+  {
+    "lat": 22.4777106,
+    "lng": 78.4392075,
+    "type": "market",
+    "name": "Pachmarhi Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 22.462233,
+    "lng": 78.424352,
+    "type": "museum",
+    "name": "Bison Lodge Interpretation Centre",
+    "name_en": null
+  },
+  {
+    "lat": 22.6085628,
+    "lng": 77.76707,
+    "type": "station",
+    "name": "Itarsi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.7529598,
+    "lng": 77.7173261,
+    "type": "station",
+    "name": "Hoshangabad",
+    "name_en": null
+  },
+  {
+    "lat": 22.632026,
+    "lng": 77.9944682,
+    "type": "station",
+    "name": "Bagratawa",
+    "name_en": null
+  },
+  {
+    "lat": 22.470483,
+    "lng": 77.4816889,
+    "type": "station",
+    "name": "Banapura",
+    "name_en": null
+  },
+  {
+    "lat": 22.6937948,
+    "lng": 78.1948721,
+    "type": "station",
+    "name": "Sohagpur",
+    "name_en": null
+  },
+  {
+    "lat": 22.4817364,
+    "lng": 78.4413733,
+    "type": "place_of_worship",
+    "name": "Jatashankar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.62,
+    "lng": 77.75,
+    "type": "place_of_worship",
+    "name": "Fellowship of the Pentecostal Churches in India",
+    "name_en": null
+  },
+  {
+    "lat": 22.7570662,
+    "lng": 78.3556502,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 22.4760163,
+    "lng": 78.434177,
+    "type": "place_of_worship",
+    "name": "Maa Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7285103,
+    "lng": 78.3591574,
+    "type": "place_of_worship",
+    "name": "Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7543115,
+    "lng": 78.3558763,
+    "type": "station",
+    "name": "Pipariya",
+    "name_en": null
+  },
+  {
+    "lat": 22.7747128,
+    "lng": 78.533444,
+    "type": "station",
+    "name": "Bankhedi",
+    "name_en": null
+  },
+  {
+    "lat": 22.3950799,
+    "lng": 77.8183071,
+    "type": "station",
+    "name": "Kala-Akhar",
+    "name_en": null
+  },
+  {
+    "lat": 22.5363848,
+    "lng": 77.8238537,
+    "type": "station",
+    "name": "Kesla",
+    "name_en": null
+  },
+  {
+    "lat": 22.5381324,
+    "lng": 77.7729751,
+    "type": "station",
+    "name": "Kiratgarh",
+    "name_en": null
+  },
+  {
+    "lat": 22.4535608,
+    "lng": 77.8162861,
+    "type": "station",
+    "name": "Saheli",
+    "name_en": null
+  },
+  {
+    "lat": 22.4886438,
+    "lng": 77.8196482,
+    "type": "station",
+    "name": "Taku",
+    "name_en": null
+  },
+  {
+    "lat": 22.6738562,
+    "lng": 77.7480865,
+    "type": "station",
+    "name": "Powerkheda",
+    "name_en": null
+  },
+  {
+    "lat": 22.4069746,
+    "lng": 77.3138897,
+    "type": "station",
+    "name": "Chhidgaon",
+    "name_en": null
+  },
+  {
+    "lat": 22.6820308,
+    "lng": 78.1006032,
+    "type": "station",
+    "name": "Guramkhedi",
+    "name_en": null
+  },
+  {
+    "lat": 22.6318952,
+    "lng": 77.8692841,
+    "type": "station",
+    "name": "Gurra",
+    "name_en": null
+  },
+  {
+    "lat": 22.7831112,
+    "lng": 78.5972913,
+    "type": "station",
+    "name": "Junheta",
+    "name_en": null
+  },
+  {
+    "lat": 22.548322,
+    "lng": 77.6077974,
+    "type": "station",
+    "name": "Khutwansa",
+    "name_en": null
+  },
+  {
+    "lat": 22.7571982,
+    "lng": 78.3550466,
+    "type": "place_of_worship",
+    "name": "Shree Durga Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7228179,
+    "lng": 78.2809148,
+    "type": "station",
+    "name": "Sobhapur",
+    "name_en": null
+  },
+  {
+    "lat": 22.6130908,
+    "lng": 77.9500508,
+    "type": "station",
+    "name": "Sontalai",
+    "name_en": null
+  },
+  {
+    "lat": 22.7547238,
+    "lng": 78.3539667,
+    "type": "place_of_worship",
+    "name": "Ancient Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4404741,
+    "lng": 77.4189803,
+    "type": "station",
+    "name": "Bhaironpur",
+    "name_en": null
+  },
+  {
+    "lat": 22.5103087,
+    "lng": 77.5487356,
+    "type": "station",
+    "name": "Dharamkundi",
+    "name_en": null
+  },
+  {
+    "lat": 22.5757565,
+    "lng": 77.6545268,
+    "type": "station",
+    "name": "Dulariya",
+    "name_en": null
+  },
+  {
+    "lat": 22.459424,
+    "lng": 78.4262831,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4203226,
+    "lng": 77.3515124,
+    "type": "station",
+    "name": "Pagdhal",
+    "name_en": null
+  },
+  {
+    "lat": 22.7209496,
+    "lng": 78.3583434,
+    "type": "place_of_worship",
+    "name": "Shani Dev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.757616,
+    "lng": 78.3548412,
+    "type": "place_of_worship",
+    "name": "Shri Ram Janaki Badiya Bala Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7537613,
+    "lng": 78.3589082,
+    "type": "place_of_worship",
+    "name": "Shri Suparshwanath Digambar Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7363892,
+    "lng": 78.3529354,
+    "type": "place_of_worship",
+    "name": "Shri Vishwakarma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4769693,
+    "lng": 78.4111904,
+    "type": "place_of_worship",
+    "name": "Chota Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4685648,
+    "lng": 78.4278419,
+    "type": "place_of_worship",
+    "name": "Christ Church",
+    "name_en": null
+  },
+  {
+    "lat": 22.7543565,
+    "lng": 78.3582729,
+    "type": "place_of_worship",
+    "name": "Gurudwara Guru Singh Sabha",
+    "name_en": null
+  },
+  {
+    "lat": 22.4613102,
+    "lng": 78.4218461,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7520328,
+    "lng": 78.3565689,
+    "type": "place_of_worship",
+    "name": "Irani Shia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 22.7471862,
+    "lng": 78.3536686,
+    "type": "place_of_worship",
+    "name": "Maa Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.472767,
+    "lng": 78.4369876,
+    "type": "place_of_worship",
+    "name": "Mata Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.7544519,
+    "lng": 78.3544182,
+    "type": "attraction",
+    "name": "Railway Coache Display",
+    "name_en": null
+  },
+  {
+    "lat": 22.7369817,
+    "lng": 78.3594878,
+    "type": "place_of_worship",
+    "name": "Shankar ji & Hanuman ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.476193,
+    "lng": 78.4366445,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.7248797,
+    "lng": 78.3591023,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4784715,
+    "lng": 78.4417803,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7304997,
+    "lng": 78.356631,
+    "type": "place_of_worship",
+    "name": "Shree Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7447553,
+    "lng": 78.3549712,
+    "type": "place_of_worship",
+    "name": "Shree Maa Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.75425,
+    "lng": 78.356575,
+    "type": "place_of_worship",
+    "name": "Shri Kamandalnath Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7607805,
+    "lng": 78.3510211,
+    "type": "place_of_worship",
+    "name": "Temple of Lord Shiva, Lord Shani, Sai Baba, and Hanuman",
+    "name_en": null
+  },
+  {
+    "lat": 22.7540642,
+    "lng": 78.3571694,
+    "type": "place_of_worship",
+    "name": "Bajrangbali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7382222,
+    "lng": 78.3500615,
+    "type": "place_of_worship",
+    "name": "Ganesh Ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.475964,
+    "lng": 78.4357139,
+    "type": "place_of_worship",
+    "name": "Gaytri Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.7522791,
+    "lng": 78.3571848,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 22.4817706,
+    "lng": 78.445941,
+    "type": "place_of_worship",
+    "name": "Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.7533691,
+    "lng": 78.3550457,
+    "type": "place_of_worship",
+    "name": "Santoshi Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4705141,
+    "lng": 77.4828421,
+    "type": "place_of_worship",
+    "name": "Shree Narsingh Maharaj Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7537083,
+    "lng": 78.3554054,
+    "type": "place_of_worship",
+    "name": "Shri Siddh Shiv Sai Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.4605564,
+    "lng": 78.4211002,
+    "type": "place_of_worship",
+    "name": "Ancient Khedapati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4878035,
+    "lng": 78.450909,
+    "type": "attraction",
+    "name": "Begum Palace",
+    "name_en": null
+  },
+  {
+    "lat": 22.4811063,
+    "lng": 78.4450881,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.7285468,
+    "lng": 78.3590512,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7242876,
+    "lng": 78.3563423,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7318723,
+    "lng": 78.3754311,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple, Raikhedi",
+    "name_en": null
+  },
+  {
+    "lat": 22.4740705,
+    "lng": 78.4349435,
+    "type": "place_of_worship",
+    "name": "Jama Masjid, Pachmarhi",
+    "name_en": null
+  },
+  {
+    "lat": 22.756399,
+    "lng": 78.3599711,
+    "type": "place_of_worship",
+    "name": "Kaali Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7540155,
+    "lng": 78.348585,
+    "type": "place_of_worship",
+    "name": "Panchmukhi Hanuman Ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7315848,
+    "lng": 78.3753891,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir, Raikhedi",
+    "name_en": null
+  },
+  {
+    "lat": 22.7521606,
+    "lng": 78.3540754,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7300981,
+    "lng": 78.3532318,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4611116,
+    "lng": 78.4206208,
+    "type": "attraction",
+    "name": "Surya Namaskar Site",
+    "name_en": null
+  },
+  {
+    "lat": 22.4149039,
+    "lng": 78.4405599,
+    "type": "place_of_worship",
+    "name": "Chauragarh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7535978,
+    "lng": 78.3563437,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4725085,
+    "lng": 78.438207,
+    "type": "place_of_worship",
+    "name": "Kherapati Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4642392,
+    "lng": 78.4250671,
+    "type": "place_of_worship",
+    "name": "Korku/Mavasi Sacred Place of Worship",
+    "name_en": null
+  },
+  {
+    "lat": 22.7425428,
+    "lng": 78.3550227,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7394625,
+    "lng": 77.7327892,
+    "type": "place_of_worship",
+    "name": "Shree Ganesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7385485,
+    "lng": 78.3592426,
+    "type": "place_of_worship",
+    "name": "Shree Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7530336,
+    "lng": 78.3551687,
+    "type": "place_of_worship",
+    "name": "Sri Chintaharan Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4644501,
+    "lng": 78.4241514,
+    "type": "attraction",
+    "name": "I ❤ Pachmarhi",
+    "name_en": null
+  },
+  {
+    "lat": 22.7542369,
+    "lng": 78.3521745,
+    "type": "place_of_worship",
+    "name": "Mata Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.4797974,
+    "lng": 78.4441918,
+    "type": "attraction",
+    "name": "Nateran Point",
+    "name_en": null
+  },
+  {
+    "lat": 22.4274224,
+    "lng": 78.4229834,
+    "type": "attraction",
+    "name": "Priyadarshini",
+    "name_en": null
+  },
+  {
+    "lat": 22.7288328,
+    "lng": 78.3748297,
+    "type": "place_of_worship",
+    "name": "Shree Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7564526,
+    "lng": 78.3564867,
+    "type": "market",
+    "name": "Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 22.4533455,
+    "lng": 78.4144419,
+    "type": "place_of_worship",
+    "name": "site",
+    "name_en": null
+  },
+  {
+    "lat": 22.4550475,
+    "lng": 78.4414573,
+    "type": "attraction",
+    "name": "Apsara Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 22.4742581,
+    "lng": 78.4081585,
+    "type": "attraction",
+    "name": "Bee Fall",
+    "name_en": null
+  },
+  {
+    "lat": 22.4585025,
+    "lng": 78.4188769,
+    "type": "attraction",
+    "name": "Boat Club",
+    "name_en": null
+  },
+  {
+    "lat": 22.4151454,
+    "lng": 78.4404722,
+    "type": "attraction",
+    "name": "Chauragarh",
+    "name_en": null
+  },
+  {
+    "lat": 22.5431514,
+    "lng": 78.4903473,
+    "type": "attraction",
+    "name": "Denva Darshan",
+    "name_en": null
+  },
+  {
+    "lat": 22.4494168,
+    "lng": 78.3718689,
+    "type": "attraction",
+    "name": "Dhoopgarh",
+    "name_en": null
+  },
+  {
+    "lat": 22.4704204,
+    "lng": 78.3871569,
+    "type": "attraction",
+    "name": "Dutchess Fall",
+    "name_en": null
+  },
+  {
+    "lat": 22.748683,
+    "lng": 78.3548758,
+    "type": "place_of_worship",
+    "name": "Guru Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.4401733,
+    "lng": 78.4250764,
+    "type": "attraction",
+    "name": "Handi Khoh",
+    "name_en": null
+  },
+  {
+    "lat": 22.4815546,
+    "lng": 78.4417927,
+    "type": "attraction",
+    "name": "Jata Shankar",
+    "name_en": null
+  },
+  {
+    "lat": 22.7567078,
+    "lng": 78.3550849,
+    "type": "market",
+    "name": "Mangalwara bajaar",
+    "name_en": null
+  },
+  {
+    "lat": 22.4131402,
+    "lng": 78.4367374,
+    "type": "attraction",
+    "name": "Nandi Point",
+    "name_en": null
+  },
+  {
+    "lat": 22.4733135,
+    "lng": 78.4367271,
+    "type": "market",
+    "name": "Pachmarhi Market",
+    "name_en": null
+  },
+  {
+    "lat": 22.478966,
+    "lng": 78.4391477,
+    "type": "attraction",
+    "name": "Pachmarhi Sign",
+    "name_en": null
+  },
+  {
+    "lat": 22.4462543,
+    "lng": 78.4187804,
+    "type": "attraction",
+    "name": "Rajendra Giri",
+    "name_en": null
+  },
+  {
+    "lat": 22.4676708,
+    "lng": 78.3904441,
+    "type": "attraction",
+    "name": "Reechgarh",
+    "name_en": null
+  }
+]

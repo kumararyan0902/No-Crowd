@@ -1,0 +1,891 @@
+[
+  {
+    "lat": 27.7295396,
+    "lng": 75.2374777,
+    "type": "airport",
+    "name": "Tarpura Airfield",
+    "name_en": null
+  },
+  {
+    "lat": 27.823829,
+    "lng": 75.024841,
+    "type": "attraction",
+    "name": "Laxmangarh Fort",
+    "name_en": null
+  },
+  {
+    "lat": 27.6234501,
+    "lng": 75.1613051,
+    "type": "attraction",
+    "name": "Animals Zoo",
+    "name_en": null
+  },
+  {
+    "lat": 28.000708,
+    "lng": 74.9626819,
+    "type": "attraction",
+    "name": "Nadine Leprince Haveli",
+    "name_en": null
+  },
+  {
+    "lat": 27.657047,
+    "lng": 75.6649309,
+    "type": "attraction",
+    "name": "Nanhagopal",
+    "name_en": null
+  },
+  {
+    "lat": 27.4668363,
+    "lng": 75.0822467,
+    "type": "bus_station",
+    "name": "Badalwas bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 27.6212517,
+    "lng": 75.1541944,
+    "type": "bus_station",
+    "name": "Bus Stand Nawalgardg Road Sikar",
+    "name_en": null
+  },
+  {
+    "lat": 27.4237487,
+    "lng": 75.8210167,
+    "type": "bus_station",
+    "name": "Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 27.6189343,
+    "lng": 75.1506921,
+    "type": "bus_station",
+    "name": "District Court City Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 27.6000508,
+    "lng": 75.1515673,
+    "type": "bus_station",
+    "name": "Sikar Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 27.6122385,
+    "lng": 75.1456061,
+    "type": "market",
+    "name": "Paharia Tower",
+    "name_en": null
+  },
+  {
+    "lat": 27.6019324,
+    "lng": 75.183951,
+    "type": "market",
+    "name": "Super Auto Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.6197686,
+    "lng": 75.1508219,
+    "type": "market",
+    "name": "Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.5263616,
+    "lng": 74.9118278,
+    "type": "market",
+    "name": "Vishwakarma Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.3753994,
+    "lng": 75.5598417,
+    "type": "market",
+    "name": "santosh tower,msr",
+    "name_en": null
+  },
+  {
+    "lat": 27.5977249,
+    "lng": 75.1416832,
+    "type": "museum",
+    "name": "Sikar Museum",
+    "name_en": null
+  },
+  {
+    "lat": 28.0000653,
+    "lng": 74.970619,
+    "type": "station",
+    "name": "Fatehpur Shekhawati",
+    "name_en": null
+  },
+  {
+    "lat": 27.7420892,
+    "lng": 75.7793046,
+    "type": "station",
+    "name": "Nim Ka Thana",
+    "name_en": null
+  },
+  {
+    "lat": 27.4857497,
+    "lng": 75.3776831,
+    "type": "station",
+    "name": "Palsana",
+    "name_en": null
+  },
+  {
+    "lat": 27.3731541,
+    "lng": 75.5632086,
+    "type": "station",
+    "name": "Ringas Junction",
+    "name_en": null
+  },
+  {
+    "lat": 27.6169072,
+    "lng": 75.1528175,
+    "type": "station",
+    "name": "Sikar Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 27.364452,
+    "lng": 75.4032617,
+    "type": "place_of_worship",
+    "name": "Khatushyam Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.4998379,
+    "lng": 75.1723473,
+    "type": "place_of_worship",
+    "name": "Harsh Nath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.740125,
+    "lng": 75.7978096,
+    "type": "place_of_worship",
+    "name": "Hanuman Ji Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6279689,
+    "lng": 75.1773006,
+    "type": "place_of_worship",
+    "name": "Shree Veer Balaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.625789,
+    "lng": 75.405935,
+    "type": "place_of_worship",
+    "name": "Sri Shakambhari Mata Mandir, Sakrai Dham",
+    "name_en": null
+  },
+  {
+    "lat": 27.4579824,
+    "lng": 75.5981933,
+    "type": "station",
+    "name": "Shri Madhopur",
+    "name_en": null
+  },
+  {
+    "lat": 27.4379598,
+    "lng": 75.4766995,
+    "type": "station",
+    "name": "Baori Thikria",
+    "name_en": null
+  },
+  {
+    "lat": 27.6771815,
+    "lng": 75.7210506,
+    "type": "station",
+    "name": "Bhagega",
+    "name_en": null
+  },
+  {
+    "lat": 27.3060115,
+    "lng": 75.5893625,
+    "type": "station",
+    "name": "Chhota Gudha",
+    "name_en": null
+  },
+  {
+    "lat": 27.5476057,
+    "lng": 75.2653399,
+    "type": "station",
+    "name": "Goriyan",
+    "name_en": null
+  },
+  {
+    "lat": 27.6166406,
+    "lng": 75.1530005,
+    "type": "station",
+    "name": "Sikar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 27.8887066,
+    "lng": 75.9461788,
+    "type": "station",
+    "name": "Dabla",
+    "name_en": null
+  },
+  {
+    "lat": 27.7307252,
+    "lng": 75.2009796,
+    "type": "station",
+    "name": "Jerthi Dadhia",
+    "name_en": null
+  },
+  {
+    "lat": 27.848368,
+    "lng": 75.8850984,
+    "type": "station",
+    "name": "Jhilo",
+    "name_en": null
+  },
+  {
+    "lat": 27.587056,
+    "lng": 75.6758386,
+    "type": "station",
+    "name": "Kanwat",
+    "name_en": null
+  },
+  {
+    "lat": 28.1010001,
+    "lng": 74.9936538,
+    "type": "station",
+    "name": "Kayamsar",
+    "name_en": null
+  },
+  {
+    "lat": 27.5300218,
+    "lng": 75.6484537,
+    "type": "station",
+    "name": "Khachera",
+    "name_en": null
+  },
+  {
+    "lat": 27.8330528,
+    "lng": 75.0338588,
+    "type": "station",
+    "name": "Lachhmangarh Sikar",
+    "name_en": null
+  },
+  {
+    "lat": 27.8083477,
+    "lng": 75.8260637,
+    "type": "station",
+    "name": "Maonda",
+    "name_en": null
+  },
+  {
+    "lat": 28.1693074,
+    "lng": 74.9924736,
+    "type": "station",
+    "name": "Ramgarh Shekhawati",
+    "name_en": null
+  },
+  {
+    "lat": 27.516524,
+    "lng": 75.3025689,
+    "type": "station",
+    "name": "Ranolishishu",
+    "name_en": null
+  },
+  {
+    "lat": 27.4115904,
+    "lng": 75.5158276,
+    "type": "station",
+    "name": "Sonthaliya",
+    "name_en": null
+  },
+  {
+    "lat": 27.6069324,
+    "lng": 75.1364707,
+    "type": "place_of_worship",
+    "name": "Masjid-E-Suleimaniya",
+    "name_en": null
+  },
+  {
+    "lat": 27.7323955,
+    "lng": 75.0820484,
+    "type": "station",
+    "name": "Rasheedpura Khori",
+    "name_en": null
+  },
+  {
+    "lat": 27.4666264,
+    "lng": 75.0821265,
+    "type": "place_of_worship",
+    "name": "Baba Ramdev ji Maharaj",
+    "name_en": null
+  },
+  {
+    "lat": 27.6281407,
+    "lng": 75.1790725,
+    "type": "place_of_worship",
+    "name": "Nageshwar Madadev Ganesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6866094,
+    "lng": 75.5645251,
+    "type": "place_of_worship",
+    "name": "Savitri Shakti Mata (kotadi dham)",
+    "name_en": null
+  },
+  {
+    "lat": 27.4656211,
+    "lng": 75.0862559,
+    "type": "place_of_worship",
+    "name": "Shree Krani Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.4652481,
+    "lng": 75.0848576,
+    "type": "place_of_worship",
+    "name": "Devadi Dev Mahadev mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.465313,
+    "lng": 75.0846151,
+    "type": "place_of_worship",
+    "name": "Sati mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6024726,
+    "lng": 75.1513793,
+    "type": "place_of_worship",
+    "name": "Sidhapith Shree Devipura Balaji Dham",
+    "name_en": null
+  },
+  {
+    "lat": 27.4655517,
+    "lng": 75.0856604,
+    "type": "place_of_worship",
+    "name": "Siya pati Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.463976,
+    "lng": 75.0843813,
+    "type": "place_of_worship",
+    "name": "Thakur ji ,Raghunathji ka Mandir, Badalwas",
+    "name_en": null
+  },
+  {
+    "lat": 27.9213929,
+    "lng": 75.0875554,
+    "type": "place_of_worship",
+    "name": "Baba Maldas Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.9303325,
+    "lng": 75.0935385,
+    "type": "place_of_worship",
+    "name": "Gogamedi Dham Rajpura",
+    "name_en": null
+  },
+  {
+    "lat": 27.9233761,
+    "lng": 75.0904878,
+    "type": "place_of_worship",
+    "name": "Kali maa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.4699285,
+    "lng": 75.0840904,
+    "type": "place_of_worship",
+    "name": "Mawari mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5190936,
+    "lng": 75.0229043,
+    "type": "place_of_worship",
+    "name": "Samolai Balaji",
+    "name_en": null
+  },
+  {
+    "lat": 27.4601972,
+    "lng": 75.0870634,
+    "type": "place_of_worship",
+    "name": "Shahid Amarchand Jhunjhar ji dham",
+    "name_en": null
+  },
+  {
+    "lat": 27.4246843,
+    "lng": 75.8252036,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6886192,
+    "lng": 75.5557783,
+    "type": "place_of_worship",
+    "name": "Shree Kheri Wale Balaji Maharaj, Kotri",
+    "name_en": null
+  },
+  {
+    "lat": 27.8727371,
+    "lng": 75.0837225,
+    "type": "place_of_worship",
+    "name": "Balaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.9920968,
+    "lng": 74.9617527,
+    "type": "place_of_worship",
+    "name": "Chatri",
+    "name_en": null
+  },
+  {
+    "lat": 27.5937956,
+    "lng": 75.1636449,
+    "type": "place_of_worship",
+    "name": "Ganesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.8756966,
+    "lng": 75.0844926,
+    "type": "place_of_worship",
+    "name": "Goga Meri",
+    "name_en": null
+  },
+  {
+    "lat": 27.4261723,
+    "lng": 75.8276537,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5247768,
+    "lng": 74.9125,
+    "type": "place_of_worship",
+    "name": "Jeen Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.4174851,
+    "lng": 75.821531,
+    "type": "place_of_worship",
+    "name": "Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.4256755,
+    "lng": 75.8235966,
+    "type": "place_of_worship",
+    "name": "Nakati Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.422878,
+    "lng": 75.8332234,
+    "type": "place_of_worship",
+    "name": "Saai Baba Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 27.4187287,
+    "lng": 75.8251259,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir, Andeshwary",
+    "name_en": null
+  },
+  {
+    "lat": 27.4173442,
+    "lng": 75.8217621,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir, Main Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.4181773,
+    "lng": 75.8191159,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.8004556,
+    "lng": 75.0294894,
+    "type": "place_of_worship",
+    "name": "Tapovan",
+    "name_en": null
+  },
+  {
+    "lat": 27.8712209,
+    "lng": 75.0849362,
+    "type": "place_of_worship",
+    "name": "जोत का बालाजी धाम आंतरोली (जांगिड़ समाज)",
+    "name_en": null
+  },
+  {
+    "lat": 27.4178153,
+    "lng": 75.8177997,
+    "type": "place_of_worship",
+    "name": "Ajeetgarh Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 27.8131934,
+    "lng": 75.0314578,
+    "type": "place_of_worship",
+    "name": "Bad Ke Balaji",
+    "name_en": null
+  },
+  {
+    "lat": 27.9225863,
+    "lng": 75.0897695,
+    "type": "place_of_worship",
+    "name": "Balaji temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.4186064,
+    "lng": 75.8250722,
+    "type": "place_of_worship",
+    "name": "Bhomiya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6340368,
+    "lng": 75.1296159,
+    "type": "place_of_worship",
+    "name": "Bismillah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 27.9959534,
+    "lng": 74.9648293,
+    "type": "place_of_worship",
+    "name": "Chatri",
+    "name_en": null
+  },
+  {
+    "lat": 27.6123644,
+    "lng": 75.1376532,
+    "type": "place_of_worship",
+    "name": "Gopinath Ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6206719,
+    "lng": 75.1615813,
+    "type": "place_of_worship",
+    "name": "Hanumanji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6197362,
+    "lng": 75.1493087,
+    "type": "place_of_worship",
+    "name": "Ichhapuran Balagi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.004611,
+    "lng": 74.9604438,
+    "type": "place_of_worship",
+    "name": "Jagannath Singhania Chatri",
+    "name_en": null
+  },
+  {
+    "lat": 27.608777,
+    "lng": 75.1325528,
+    "type": "place_of_worship",
+    "name": "Jhunjhaar Ji Maharaj",
+    "name_en": null
+  },
+  {
+    "lat": 27.6457532,
+    "lng": 75.2420211,
+    "type": "place_of_worship",
+    "name": "Jhunjhar Dadaji",
+    "name_en": null
+  },
+  {
+    "lat": 27.6235992,
+    "lng": 75.1624611,
+    "type": "place_of_worship",
+    "name": "Lord Ganesh Ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6249766,
+    "lng": 75.1687287,
+    "type": "place_of_worship",
+    "name": "Lord Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6208757,
+    "lng": 75.1672868,
+    "type": "place_of_worship",
+    "name": "Maataji temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6269947,
+    "lng": 75.1348712,
+    "type": "place_of_worship",
+    "name": "Masjid e Usman",
+    "name_en": null
+  },
+  {
+    "lat": 27.6318685,
+    "lng": 75.1968513,
+    "type": "place_of_worship",
+    "name": "Nala Ka Balaji",
+    "name_en": null
+  },
+  {
+    "lat": 27.6005873,
+    "lng": 75.1413557,
+    "type": "place_of_worship",
+    "name": "Rani Sati Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6192067,
+    "lng": 75.1485448,
+    "type": "place_of_worship",
+    "name": "Shani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6309786,
+    "lng": 75.1897703,
+    "type": "place_of_worship",
+    "name": "Shiv Ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6271354,
+    "lng": 75.1331931,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6253522,
+    "lng": 75.1675342,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6281805,
+    "lng": 75.1789474,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.6112446,
+    "lng": 75.1307253,
+    "type": "place_of_worship",
+    "name": "Shivji Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6238885,
+    "lng": 75.1513215,
+    "type": "place_of_worship",
+    "name": "Shree Jaati Balaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6206505,
+    "lng": 75.1539513,
+    "type": "place_of_worship",
+    "name": "Shree Shanidev Mandir Sikar",
+    "name_en": null
+  },
+  {
+    "lat": 27.4126019,
+    "lng": 75.823332,
+    "type": "place_of_worship",
+    "name": "Teja Ji Maharaj Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.638084,
+    "lng": 75.1654421,
+    "type": "place_of_worship",
+    "name": "Thakur Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6392992,
+    "lng": 75.1250044,
+    "type": "place_of_worship",
+    "name": "uzair maszid",
+    "name_en": null
+  },
+  {
+    "lat": 27.8032593,
+    "lng": 75.0362945,
+    "type": "market",
+    "name": "1K",
+    "name_en": null
+  },
+  {
+    "lat": 27.6259381,
+    "lng": 75.1419607,
+    "type": "place_of_worship",
+    "name": "Akbari Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 27.6237797,
+    "lng": 75.1636225,
+    "type": "place_of_worship",
+    "name": "Ali Masjid Surya Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 27.6242614,
+    "lng": 75.1668097,
+    "type": "market",
+    "name": "BIG Baajar-1",
+    "name_en": null
+  },
+  {
+    "lat": 27.6254018,
+    "lng": 75.156472,
+    "type": "market",
+    "name": "CPC Canteen for Para Military",
+    "name_en": null
+  },
+  {
+    "lat": 27.6276677,
+    "lng": 75.135182,
+    "type": "market",
+    "name": "City Mart",
+    "name_en": null
+  },
+  {
+    "lat": 27.6087566,
+    "lng": 75.144767,
+    "type": "market",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.625241,
+    "lng": 75.1563978,
+    "type": "market",
+    "name": "Ganesham Mega Mart",
+    "name_en": null
+  },
+  {
+    "lat": 27.6228118,
+    "lng": 75.1625243,
+    "type": "market",
+    "name": "Go Kart",
+    "name_en": null
+  },
+  {
+    "lat": 27.6067512,
+    "lng": 75.145821,
+    "type": "place_of_worship",
+    "name": "Halima Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 27.6251487,
+    "lng": 75.1691164,
+    "type": "market",
+    "name": "Levis Mega Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.7948362,
+    "lng": 75.0414036,
+    "type": "market",
+    "name": "MRF Exclusive",
+    "name_en": null
+  },
+  {
+    "lat": 27.5803152,
+    "lng": 75.1477836,
+    "type": "market",
+    "name": "Market Basket",
+    "name_en": null
+  },
+  {
+    "lat": 27.6069495,
+    "lng": 75.1443281,
+    "type": "place_of_worship",
+    "name": "Masjid Hakim Saheb",
+    "name_en": null
+  },
+  {
+    "lat": 27.6262024,
+    "lng": 75.1723498,
+    "type": "market",
+    "name": "Orbit Hypermart Sikar",
+    "name_en": null
+  },
+  {
+    "lat": 27.5965355,
+    "lng": 75.1488495,
+    "type": "place_of_worship",
+    "name": "Ramdev Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.6030049,
+    "lng": 75.150591,
+    "type": "market",
+    "name": "Reliance Smart Superstore",
+    "name_en": null
+  },
+  {
+    "lat": 27.5968257,
+    "lng": 75.1486826,
+    "type": "place_of_worship",
+    "name": "Shiv Bagichi",
+    "name_en": null
+  },
+  {
+    "lat": 27.6312374,
+    "lng": 75.1908208,
+    "type": "market",
+    "name": "Shivam Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.6240961,
+    "lng": 75.1554716,
+    "type": "market",
+    "name": "The Homestore",
+    "name_en": null
+  },
+  {
+    "lat": 27.6246763,
+    "lng": 75.1557744,
+    "type": "market",
+    "name": "aapurti",
+    "name_en": null
+  },
+  {
+    "lat": 27.6439569,
+    "lng": 75.1655057,
+    "type": "place_of_worship",
+    "name": "moksh dham",
+    "name_en": null
+  }
+]

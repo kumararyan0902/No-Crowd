@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Baljek Airstrip",
+    "type": "airport",
+    "lat": 25.6614876,
+    "lng": 90.3450394,
+    "popularity": 2
+  },
+  {
+    "name": "Gandrak Dare Falls",
+    "type": "attraction",
+    "lat": 25.520966,
+    "lng": 90.228095,
+    "popularity": 2
+  },
+  {
+    "name": "Bus stand at Chandmari",
+    "type": "bus_station",
+    "lat": 25.5197081,
+    "lng": 90.2189239,
+    "popularity": 2
+  },
+  {
+    "name": "Bus stand at Dobasipara",
+    "type": "bus_station",
+    "lat": 25.5079247,
+    "lng": 90.2153556,
+    "popularity": 2
+  },
+  {
+    "name": "Bus stand at Hawakhana",
+    "type": "bus_station",
+    "lat": 25.5155614,
+    "lng": 90.2162754,
+    "popularity": 2
+  },
+  {
+    "name": "Sangma Megha Mart",
+    "type": "market",
+    "lat": 25.5193098,
+    "lng": 90.2189074,
+    "popularity": 1
+  },
+  {
+    "name": "Tura Super Market",
+    "type": "market",
+    "lat": 25.5126739,
+    "lng": 90.2168217,
+    "popularity": 1
+  },
+  {
+    "name": "Baptist Church, Chandigre",
+    "type": "place_of_worship",
+    "lat": 25.5358028,
+    "lng": 90.3252612,
+    "popularity": 2
+  },
+  {
+    "name": "Tura Baptish Church",
+    "type": "place_of_worship",
+    "lat": 25.5180341,
+    "lng": 90.2197545,
+    "popularity": 2
+  },
+  {
+    "name": "Goanang Baptist Church",
+    "type": "place_of_worship",
+    "lat": 25.512011,
+    "lng": 90.1968196,
+    "popularity": 1
+  },
+  {
+    "name": "Hawakhana Baptist church;Hawakhana Baptist Church",
+    "type": "place_of_worship",
+    "lat": 25.5159013,
+    "lng": 90.2107828,
+    "popularity": 1
+  },
+  {
+    "name": "Sacred Heart church",
+    "type": "place_of_worship",
+    "lat": 25.5214667,
+    "lng": 90.2156436,
+    "popularity": 1
+  }
+]

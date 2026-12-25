@@ -1,0 +1,51 @@
+[
+  {
+    "name": "General Bus Stand Shopian",
+    "type": "bus_station",
+    "lat": 33.7225349,
+    "lng": 74.8274074,
+    "popularity": 2
+  },
+  {
+    "name": "Vegetable and Fruit Mandi Shopian",
+    "type": "market",
+    "lat": 33.7328545,
+    "lng": 74.8358699,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid Sjopian",
+    "type": "place_of_worship",
+    "lat": 33.71816,
+    "lng": 74.8326181,
+    "popularity": 2
+  },
+  {
+    "name": "Azadpora Masjid",
+    "type": "place_of_worship",
+    "lat": 33.670787,
+    "lng": 74.9368196,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid",
+    "type": "place_of_worship",
+    "lat": 33.6541481,
+    "lng": 74.8406077,
+    "popularity": 1
+  },
+  {
+    "name": "Nav Masjid",
+    "type": "place_of_worship",
+    "lat": 33.7178917,
+    "lng": 74.8348878,
+    "popularity": 1
+  },
+  {
+    "name": "Taak Masjid",
+    "type": "place_of_worship",
+    "lat": 33.7167455,
+    "lng": 74.8328248,
+    "popularity": 1
+  }
+]

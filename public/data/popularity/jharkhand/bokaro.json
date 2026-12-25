@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Bokaro Airport",
+    "type": "airport",
+    "lat": 23.6421258,
+    "lng": 86.1496088,
+    "popularity": 2
+  },
+  {
+    "name": "Sector 2 shopping complex",
+    "type": "market",
+    "lat": 23.6525222,
+    "lng": 86.1456241,
+    "popularity": 1
+  },
+  {
+    "name": "Bokaro Steel City",
+    "type": "station",
+    "lat": 23.6579595,
+    "lng": 86.0839161,
+    "popularity": 2
+  },
+  {
+    "name": "Bhojudih Junction",
+    "type": "station",
+    "lat": 23.6416592,
+    "lng": 86.4473614,
+    "popularity": 2
+  },
+  {
+    "name": "Bokaro Thermal",
+    "type": "station",
+    "lat": 23.7867032,
+    "lng": 85.8797695,
+    "popularity": 2
+  },
+  {
+    "name": "Chandrapura",
+    "type": "station",
+    "lat": 23.7553585,
+    "lng": 86.1197099,
+    "popularity": 2
+  },
+  {
+    "name": "Ispat Nagar",
+    "type": "station",
+    "lat": 23.7091309,
+    "lng": 86.1425945,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Sri Kalika Maharani Temple",
+    "type": "place_of_worship",
+    "lat": 23.65,
+    "lng": 86.17,
+    "popularity": 2
+  },
+  {
+    "name": "Maa Durga Gauri Shankar Mandir",
+    "type": "place_of_worship",
+    "lat": 23.6568081,
+    "lng": 86.1912287,
+    "popularity": 1
+  },
+  {
+    "name": "Maa Ka Mandir",
+    "type": "place_of_worship",
+    "lat": 23.6606807,
+    "lng": 86.18204,
+    "popularity": 1
+  },
+  {
+    "name": "madina majid",
+    "type": "place_of_worship",
+    "lat": 23.6519003,
+    "lng": 86.1669273,
+    "popularity": 1
+  },
+  {
+    "name": "shiwaala and kaali mandir",
+    "type": "place_of_worship",
+    "lat": 23.8007479,
+    "lng": 85.8251177,
+    "popularity": 1
+  }
+]

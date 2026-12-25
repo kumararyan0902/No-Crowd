@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Bhavnagar Airport",
+    "type": "airport",
+    "lat": 21.7528163,
+    "lng": 72.186978,
+    "popularity": 3
+  },
+  {
+    "name": "Piram Island",
+    "type": "attraction",
+    "lat": 21.5983333,
+    "lng": 72.3533333,
+    "popularity": 2
+  },
+  {
+    "name": "Talaja Caves",
+    "type": "attraction",
+    "lat": 21.35,
+    "lng": 72.0333333,
+    "popularity": 2
+  },
+  {
+    "name": "Ganga Chhatri",
+    "type": "attraction",
+    "lat": 21.774995,
+    "lng": 72.143019,
+    "popularity": 2
+  },
+  {
+    "name": "Gaurishankar Lake",
+    "type": "attraction",
+    "lat": 21.7436093,
+    "lng": 72.116319,
+    "popularity": 2
+  },
+  {
+    "name": "Jegri island Lighthouse Station",
+    "type": "attraction",
+    "lat": 21.0399701,
+    "lng": 71.8051963,
+    "popularity": 1
+  },
+  {
+    "name": "City Bus Stand",
+    "type": "bus_station",
+    "lat": 21.7762794,
+    "lng": 72.1436098,
+    "popularity": 2
+  },
+  {
+    "name": "GSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 21.7699102,
+    "lng": 72.1366728,
+    "popularity": 2
+  },
+  {
+    "name": "Mahuva Bus Stand",
+    "type": "bus_station",
+    "lat": 21.0949926,
+    "lng": 71.7651074,
+    "popularity": 2
+  },
+  {
+    "name": "Palitana Taleti Bus stop",
+    "type": "bus_station",
+    "lat": 21.5084456,
+    "lng": 71.8155098,
+    "popularity": 2
+  },
+  {
+    "name": "Talaja Bus Stand",
+    "type": "bus_station",
+    "lat": 21.3502227,
+    "lng": 72.030993,
+    "popularity": 2
+  },
+  {
+    "name": "ADHEVADA MALL",
+    "type": "market",
+    "lat": 21.7247641,
+    "lng": 72.1576073,
+    "popularity": 1
+  },
+  {
+    "name": "Dmart",
+    "type": "market",
+    "lat": 21.7288067,
+    "lng": 72.1524016,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 21.8228009,
+    "lng": 71.7400621,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Vishal Jain Museum",
+    "type": "museum",
+    "lat": 21.5093917,
+    "lng": 71.8165002,
+    "popularity": 1
+  },
+  {
+    "name": "Sihor Junction",
+    "type": "station",
+    "lat": 21.7245461,
+    "lng": 71.9569857,
+    "popularity": 2
+  },
+  {
+    "name": "Dhola Junction",
+    "type": "station",
+    "lat": 21.8226487,
+    "lng": 71.7396251,
+    "popularity": 2
+  },
+  {
+    "name": "Bhavnagar Para",
+    "type": "station",
+    "lat": 21.770886,
+    "lng": 72.1190125,
+    "popularity": 2
+  },
+  {
+    "name": "Bhavnagar Terminus",
+    "type": "station",
+    "lat": 21.7808642,
+    "lng": 72.1413236,
+    "popularity": 2
+  },
+  {
+    "name": "Mahuva Junction",
+    "type": "station",
+    "lat": 21.0943917,
+    "lng": 71.7568456,
+    "popularity": 2
+  },
+  {
+    "name": "Palitana temples",
+    "type": "place_of_worship",
+    "lat": 21.483,
+    "lng": 71.794,
+    "popularity": 2
+  },
+  {
+    "name": "Firangi Deval",
+    "type": "place_of_worship",
+    "lat": 21.121441,
+    "lng": 71.896769,
+    "popularity": 2
+  },
+  {
+    "name": "Brahma Kund",
+    "type": "place_of_worship",
+    "lat": 21.7077229,
+    "lng": 71.9580028,
+    "popularity": 2
+  },
+  {
+    "name": "Gopnath Temple",
+    "type": "place_of_worship",
+    "lat": 21.2099646,
+    "lng": 72.1078996,
+    "popularity": 2
+  },
+  {
+    "name": "Takhteshwar Temple",
+    "type": "place_of_worship",
+    "lat": 21.765831,
+    "lng": 72.1457408,
+    "popularity": 2
+  }
+]

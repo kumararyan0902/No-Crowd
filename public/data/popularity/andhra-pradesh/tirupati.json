@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Tirupati Airport",
+    "type": "airport",
+    "lat": 13.6325279,
+    "lng": 79.5415844,
+    "popularity": 3
+  },
+  {
+    "name": "Sriharikota",
+    "type": "attraction",
+    "lat": 13.7,
+    "lng": 80.2,
+    "popularity": 3
+  },
+  {
+    "name": "Sri Venkateswara Zoological Park",
+    "type": "attraction",
+    "lat": 13.6293568,
+    "lng": 79.3621737,
+    "popularity": 2
+  },
+  {
+    "name": "Talakona Waterfalls",
+    "type": "attraction",
+    "lat": 13.8116648,
+    "lng": 79.2157823,
+    "popularity": 2
+  },
+  {
+    "name": "Nelapattu Bird Sanctuary",
+    "type": "attraction",
+    "lat": 13.83325,
+    "lng": 79.94962,
+    "popularity": 2
+  },
+  {
+    "name": "Chandragiri Lower Fort",
+    "type": "attraction",
+    "lat": 13.5825278,
+    "lng": 79.3047864,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station , Puttur",
+    "type": "bus_station",
+    "lat": 13.4352118,
+    "lng": 79.552878,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station , Renigunta",
+    "type": "bus_station",
+    "lat": 13.6371035,
+    "lng": 79.5056534,
+    "popularity": 2
+  },
+  {
+    "name": "Railway Station Bus Stop ( Shar )",
+    "type": "bus_station",
+    "lat": 13.6972319,
+    "lng": 80.0187181,
+    "popularity": 2
+  },
+  {
+    "name": "Reddipalli Cheruvukatta",
+    "type": "bus_station",
+    "lat": 14.0830469,
+    "lng": 79.2367052,
+    "popularity": 2
+  },
+  {
+    "name": "Srihari APSRTC Bus Station Terminal",
+    "type": "bus_station",
+    "lat": 13.6294117,
+    "lng": 79.4261708,
+    "popularity": 2
+  },
+  {
+    "name": "Apurva Textiles",
+    "type": "market",
+    "lat": 13.622373,
+    "lng": 79.4215428,
+    "popularity": 1
+  },
+  {
+    "name": "BNR SV Mall",
+    "type": "market",
+    "lat": 13.6223631,
+    "lng": 79.4247546,
+    "popularity": 1
+  },
+  {
+    "name": "Kodur Mango Market",
+    "type": "market",
+    "lat": 13.9431004,
+    "lng": 79.3589226,
+    "popularity": 1
+  },
+  {
+    "name": "Regional Science Centre, Tirupati",
+    "type": "museum",
+    "lat": 13.6426076,
+    "lng": 79.3982305,
+    "popularity": 1
+  },
+  {
+    "name": "Space Museum",
+    "type": "museum",
+    "lat": 13.7209307,
+    "lng": 80.169808,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Venkateswara Museum",
+    "type": "museum",
+    "lat": 13.6839366,
+    "lng": 79.3429999,
+    "popularity": 1
+  },
+  {
+    "name": "Tirupati",
+    "type": "station",
+    "lat": 13.6282907,
+    "lng": 79.4195276,
+    "popularity": 3
+  },
+  {
+    "name": "Pakala Junction",
+    "type": "station",
+    "lat": 13.4509043,
+    "lng": 79.1145053,
+    "popularity": 2
+  },
+  {
+    "name": "Renigunta Junction",
+    "type": "station",
+    "lat": 13.6378742,
+    "lng": 79.5062532,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Kalahasti",
+    "type": "station",
+    "lat": 13.7458324,
+    "lng": 79.6832591,
+    "popularity": 2
+  },
+  {
+    "name": "Venkatagiri",
+    "type": "station",
+    "lat": 13.9442505,
+    "lng": 79.6044871,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Venkateshwara Swamy Temple, Tirumala",
+    "type": "place_of_worship",
+    "lat": 13.6827049,
+    "lng": 79.346991,
+    "popularity": 3
+  },
+  {
+    "name": "Mangapuram Venkatesvara Vishnu Temple",
+    "type": "place_of_worship",
+    "lat": 13.610898,
+    "lng": 79.3274943,
+    "popularity": 2
+  },
+  {
+    "name": "Parasuramesvara Temple",
+    "type": "place_of_worship",
+    "lat": 13.6054464,
+    "lng": 79.5773,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Veda Narayana Swamy Temple",
+    "type": "place_of_worship",
+    "lat": 13.3876331,
+    "lng": 79.7969047,
+    "popularity": 2
+  },
+  {
+    "name": "Mizpah Trinity God Prayer House",
+    "type": "place_of_worship",
+    "lat": 13.7007802,
+    "lng": 80.0298398,
+    "popularity": 1
+  }
+]

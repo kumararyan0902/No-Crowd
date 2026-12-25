@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Vasai",
+    "type": "attraction",
+    "lat": 19.330539,
+    "lon": 72.8147546,
+    "wikidata": "Q3230299",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Arnala Fort",
+    "lat": 19.46577,
+    "lon": 72.73247,
+    "wikidata": "Q3778583",
+    "sitelinks": 10,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Asheri Fort",
+    "lat": 19.8204167,
+    "lon": 72.9211111,
+    "wikidata": "Q13115569",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kaldurg Fort",
+    "lat": 19.6913,
+    "lon": 72.817,
+    "wikidata": "Q16893050",
+    "sitelinks": 7,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Dabhosa Waterfalls",
+    "lat": 20.0038889,
+    "lon": 73.2068333,
+    "wikidata": "Q28408082",
+    "sitelinks": 6,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Arnala Beach",
+    "type": "beach",
+    "lat": 19.4508895,
+    "lon": 72.748848,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bordi Beach",
+    "type": "beach",
+    "lat": 20.0997836,
+    "lon": 72.7326657,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shirgoan beach",
+    "type": "beach",
+    "lat": 19.7005018,
+    "lon": 72.7106733,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Boisar Bus Stand",
+    "type": "bus_station",
+    "lat": 19.8016936,
+    "lon": 72.7586003,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nalasopara",
+    "type": "bus_station",
+    "lat": 19.4174424,
+    "lon": 72.8175975,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vasai",
+    "type": "bus_station",
+    "lat": 19.3445987,
+    "lon": 72.8058882,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Virar",
+    "type": "bus_station",
+    "lat": 19.4521606,
+    "lon": 72.8099745,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Virar East Bus Terminus",
+    "type": "bus_station",
+    "lat": 19.4555481,
+    "lon": 72.8125019,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jio Mart",
+    "type": "market",
+    "lat": 19.6975842,
+    "lon": 72.7666378,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mangalwaar Baazar",
+    "type": "market",
+    "lat": 19.4513043,
+    "lon": 72.8038008,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Market place of Zari Only tuesday",
+    "type": "market",
+    "lat": 20.1302072,
+    "lon": 72.8688609,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rajput Mall",
+    "type": "market",
+    "lat": 20.1262201,
+    "lon": 72.9177368,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Wednesday market",
+    "type": "market",
+    "lat": 19.4703865,
+    "lon": 72.7986912,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dahanu Road",
+    "type": "station",
+    "lat": 19.9915236,
+    "lon": 72.7434083,
+    "wikidata": "Q5208777",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kelve Road",
+    "type": "station",
+    "lat": 19.6240526,
+    "lon": 72.7911751,
+    "wikidata": "Q6386620",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Saphale",
+    "type": "station",
+    "lat": 19.5771316,
+    "lon": 72.8218812,
+    "wikidata": "Q7420951",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vaitarna",
+    "type": "station",
+    "lat": 19.5186517,
+    "lon": 72.8499772,
+    "wikidata": "Q7908888",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vasai Road",
+    "type": "station",
+    "lat": 19.3826676,
+    "lon": 72.8320245,
+    "wikidata": "Q7916309",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shede dev",
+    "lat": 19.577985,
+    "lon": 72.747883,
+    "wikidata": "Q24947464",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "St. Francis Xavier's Church, Giriz",
+    "lat": 19.3723675,
+    "lon": 72.7910885,
+    "wikidata": "Q7588005",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "worship",
+    "lat": 19.3547703,
+    "lon": 72.8125435,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Om Uttaleshwar Mahadev Mandir",
+    "type": "worship",
+    "lat": 19.3726497,
+    "lon": 72.7986377,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "St. Gonsalo Garcia Church",
+    "type": "worship",
+    "lat": 19.4040301,
+    "lon": 72.7965729,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

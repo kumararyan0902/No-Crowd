@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Itanagar Holongi Airport",
+    "type": "airport",
+    "lat": 26.9698094,
+    "lng": 93.6430677,
+    "popularity": 2
+  },
+  {
+    "name": "Naharlagun Heliport",
+    "type": "airport",
+    "lat": 27.1113659,
+    "lng": 93.6961932,
+    "popularity": 2
+  },
+  {
+    "name": "Ganga Lake",
+    "type": "attraction",
+    "lat": 27.075,
+    "lng": 93.568,
+    "popularity": 2
+  },
+  {
+    "name": "Arunachal pradesh State transport bus station",
+    "type": "bus_station",
+    "lat": 27.087932,
+    "lng": 93.6102639,
+    "popularity": 2
+  },
+  {
+    "name": "BB Plaza",
+    "type": "market",
+    "lat": 27.0938232,
+    "lng": 93.6209211,
+    "popularity": 1
+  },
+  {
+    "name": "Max Mart",
+    "type": "market",
+    "lat": 27.1013073,
+    "lng": 93.6907354,
+    "popularity": 1
+  },
+  {
+    "name": "Super Market",
+    "type": "market",
+    "lat": 27.106781,
+    "lng": 93.6937069,
+    "popularity": 1
+  },
+  {
+    "name": "Jawaharlal Nehru State Museum",
+    "type": "museum",
+    "lat": 27.102036,
+    "lng": 93.625003,
+    "popularity": 2
+  },
+  {
+    "name": "Naharlagun",
+    "type": "station",
+    "lat": 27.1308555,
+    "lng": 93.709712,
+    "popularity": 2
+  },
+  {
+    "name": "Gumto",
+    "type": "station",
+    "lat": 27.1369868,
+    "lng": 93.791461,
+    "popularity": 2
+  },
+  {
+    "name": "Baptist Church",
+    "type": "place_of_worship",
+    "lat": 27.1030197,
+    "lng": 93.6950933,
+    "popularity": 1
+  },
+  {
+    "name": "Kali Bari",
+    "type": "place_of_worship",
+    "lat": 27.1035254,
+    "lng": 93.6943982,
+    "popularity": 1
+  },
+  {
+    "name": "Kristi Kendra (Naam Ghar)",
+    "type": "place_of_worship",
+    "lat": 27.1033858,
+    "lng": 93.6942291,
+    "popularity": 1
+  },
+  {
+    "name": "Revival Church",
+    "type": "place_of_worship",
+    "lat": 27.1026228,
+    "lng": 93.6976966,
+    "popularity": 1
+  },
+  {
+    "name": "st john bosco catholic church",
+    "type": "place_of_worship",
+    "lat": 27.0734612,
+    "lng": 93.6332161,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Kannauj",
+    "type": "station",
+    "lat": 27.0281287,
+    "lon": 79.9249069,
+    "wikidata": "Q30593211",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gursahaiganj",
+    "type": "station",
+    "lat": 27.1180386,
+    "lon": 79.7334274,
+    "wikidata": "Q63370652",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jasoda",
+    "type": "station",
+    "lat": 27.0838113,
+    "lon": 79.8191801,
+    "wikidata": "Q63370647",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mani Mau",
+    "type": "station",
+    "lat": 26.9892954,
+    "lon": 79.9654104,
+    "wikidata": "Q63370741",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "maszid",
+    "type": "worship",
+    "lat": 27.1585742,
+    "lon": 79.5032686,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

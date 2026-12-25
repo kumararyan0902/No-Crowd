@@ -1,0 +1,940 @@
+[
+  {
+    "lat": 15.9513333,
+    "lng": 75.8146389,
+    "type": "attraction",
+    "name": "Pattadakal",
+    "name_en": null
+  },
+  {
+    "lat": 16.0188889,
+    "lng": 75.8819444,
+    "type": "attraction",
+    "name": "Aihole",
+    "name_en": null
+  },
+  {
+    "lat": 15.9183722,
+    "lng": 75.6843849,
+    "type": "attraction",
+    "name": "Badami Cave Temples",
+    "name_en": null
+  },
+  {
+    "lat": 16.0224042,
+    "lng": 75.8843827,
+    "type": "attraction",
+    "name": "Raval Phadi (Brahmanical Cave)",
+    "name_en": null
+  },
+  {
+    "lat": 16.5031671,
+    "lng": 75.2698993,
+    "type": "attraction",
+    "name": "Ramatirtha Palace",
+    "name_en": null
+  },
+  {
+    "lat": 15.923305,
+    "lng": 75.6784247,
+    "type": "bus_station",
+    "name": "Badami Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 16.1840499,
+    "lng": 75.7023029,
+    "type": "bus_station",
+    "name": "Bagalakote bus station",
+    "name_en": null
+  },
+  {
+    "lat": 15.9659433,
+    "lng": 76.112684,
+    "type": "bus_station",
+    "name": "Bus station",
+    "name_en": null
+  },
+  {
+    "lat": 15.9388538,
+    "lng": 75.9166245,
+    "type": "bus_station",
+    "name": "Guduru sc",
+    "name_en": null
+  },
+  {
+    "lat": 16.1619429,
+    "lng": 75.3678346,
+    "type": "bus_station",
+    "name": "Lokapur Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 16.0204269,
+    "lng": 75.8827044,
+    "type": "museum",
+    "name": "Aihole museum",
+    "name_en": null
+  },
+  {
+    "lat": 15.9214403,
+    "lng": 75.6849087,
+    "type": "museum",
+    "name": "Archeological Museum",
+    "name_en": null
+  },
+  {
+    "lat": 16.1623332,
+    "lng": 75.6633199,
+    "type": "museum",
+    "name": "Museum and Cultural Hall",
+    "name_en": null
+  },
+  {
+    "lat": 16.1793224,
+    "lng": 75.6999315,
+    "type": "station",
+    "name": "Bagalkot",
+    "name_en": null
+  },
+  {
+    "lat": 15.9592854,
+    "lng": 75.6769967,
+    "type": "station",
+    "name": "Badami",
+    "name_en": null
+  },
+  {
+    "lat": 16.2363752,
+    "lng": 75.7955865,
+    "type": "station",
+    "name": "Kadlimatti",
+    "name_en": null
+  },
+  {
+    "lat": 16.164278,
+    "lng": 75.4680255,
+    "type": "station",
+    "name": "Kajjidoni",
+    "name_en": null
+  },
+  {
+    "lat": 16.2243386,
+    "lng": 75.7525786,
+    "type": "station",
+    "name": "Mugalolli",
+    "name_en": null
+  },
+  {
+    "lat": 15.920817,
+    "lng": 75.68775,
+    "type": "place_of_worship",
+    "name": "Bhutanatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0206667,
+    "lng": 75.8819444,
+    "type": "place_of_worship",
+    "name": "Durga temple, Aihole",
+    "name_en": null
+  },
+  {
+    "lat": 15.8871414,
+    "lng": 75.7046503,
+    "type": "place_of_worship",
+    "name": "Banashankari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9166667,
+    "lng": 75.75,
+    "type": "place_of_worship",
+    "name": "Mahakuta group of temples",
+    "name_en": null
+  },
+  {
+    "lat": 16.0199823,
+    "lng": 75.8812201,
+    "type": "place_of_worship",
+    "name": "Lad Khan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.920117,
+    "lng": 75.686378,
+    "type": "place_of_worship",
+    "name": "Agastya lake",
+    "name_en": null
+  },
+  {
+    "lat": 15.9236944,
+    "lng": 75.6814167,
+    "type": "place_of_worship",
+    "name": "Badami Shivalaya",
+    "name_en": null
+  },
+  {
+    "lat": 15.9498598,
+    "lng": 75.8162722,
+    "type": "place_of_worship",
+    "name": "Sangameshvara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9502353,
+    "lng": 75.8160026,
+    "type": "place_of_worship",
+    "name": "Jambulinga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9505157,
+    "lng": 75.8160639,
+    "type": "place_of_worship",
+    "name": "Kadasiddeshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9476326,
+    "lng": 75.816438,
+    "type": "place_of_worship",
+    "name": "Papanatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9492822,
+    "lng": 75.816255,
+    "type": "place_of_worship",
+    "name": "Virupaksha temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0105833,
+    "lng": 75.879,
+    "type": "place_of_worship",
+    "name": "Galaganatha Temples Aihole -2",
+    "name_en": null
+  },
+  {
+    "lat": 15.9209366,
+    "lng": 75.6854412,
+    "type": "place_of_worship",
+    "name": "Group of temples on the north side of the Lake towards east end",
+    "name_en": null
+  },
+  {
+    "lat": 16.0172649,
+    "lng": 75.8839684,
+    "type": "place_of_worship",
+    "name": "Meguti Jaina temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0177481,
+    "lng": 75.884219,
+    "type": "place_of_worship",
+    "name": "Two storeyed Jaina temple and cave at Meguti hill",
+    "name_en": null
+  },
+  {
+    "lat": 16.3075995,
+    "lng": 75.892666,
+    "type": "station",
+    "name": "Kudala Sangama",
+    "name_en": null
+  },
+  {
+    "lat": 16.1534223,
+    "lng": 75.6890317,
+    "type": "station",
+    "name": "Navanagar",
+    "name_en": null
+  },
+  {
+    "lat": 16.319625,
+    "lng": 75.8661136,
+    "type": "station",
+    "name": "Sitimani",
+    "name_en": null
+  },
+  {
+    "lat": 16.122787,
+    "lng": 75.6508601,
+    "type": "station",
+    "name": "Sulikeri",
+    "name_en": null
+  },
+  {
+    "lat": 16.0673054,
+    "lng": 75.694556,
+    "type": "station",
+    "name": "Guledgudda Road",
+    "name_en": null
+  },
+  {
+    "lat": 16.1432086,
+    "lng": 75.5249382,
+    "type": "station",
+    "name": "Hire Shellikeri",
+    "name_en": null
+  },
+  {
+    "lat": 16.2823129,
+    "lng": 75.837433,
+    "type": "station",
+    "name": "Jadarama Kunti",
+    "name_en": null
+  },
+  {
+    "lat": 16.1339967,
+    "lng": 75.5893367,
+    "type": "station",
+    "name": "Kerakalamatti",
+    "name_en": null
+  },
+  {
+    "lat": 15.8698853,
+    "lng": 75.6272151,
+    "type": "station",
+    "name": "Lakhmapur",
+    "name_en": null
+  },
+  {
+    "lat": 15.9059735,
+    "lng": 75.6486881,
+    "type": "station",
+    "name": "Yaragoppa",
+    "name_en": null
+  },
+  {
+    "lat": 16.1605065,
+    "lng": 75.4976578,
+    "type": "station",
+    "name": "Chikka-Shellikeri",
+    "name_en": null
+  },
+  {
+    "lat": 15.9216348,
+    "lng": 75.6832787,
+    "type": "place_of_worship",
+    "name": "Lower Shivalaya",
+    "name_en": null
+  },
+  {
+    "lat": 16.3474975,
+    "lng": 75.6181908,
+    "type": "place_of_worship",
+    "name": "Rameshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3470895,
+    "lng": 75.6182462,
+    "type": "place_of_worship",
+    "name": "Vittal Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.8382873,
+    "lng": 75.6490552,
+    "type": "station",
+    "name": "Jakanur",
+    "name_en": null
+  },
+  {
+    "lat": 16.347661,
+    "lng": 75.621552,
+    "type": "place_of_worship",
+    "name": "Shree Raghavendra Swamy Mutt",
+    "name_en": null
+  },
+  {
+    "lat": 16.4997248,
+    "lng": 75.2909093,
+    "type": "place_of_worship",
+    "name": "Aqsa Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.5115743,
+    "lng": 75.2900867,
+    "type": "place_of_worship",
+    "name": "Ayesha Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.4979313,
+    "lng": 75.0542137,
+    "type": "place_of_worship",
+    "name": "Ayesha Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0568219,
+    "lng": 75.9556301,
+    "type": "place_of_worship",
+    "name": "Bilal Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.9497159,
+    "lng": 75.8080537,
+    "type": "place_of_worship",
+    "name": "Jain temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9188053,
+    "lng": 75.6841731,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3384323,
+    "lng": 75.638373,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3349813,
+    "lng": 75.2806002,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.6706426,
+    "lng": 75.3492815,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3705634,
+    "lng": 75.5537091,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.164777,
+    "lng": 75.3703513,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0640454,
+    "lng": 76.0591928,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0561198,
+    "lng": 75.9524483,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.7228045,
+    "lng": 75.4354994,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid Gothe",
+    "name_en": null
+  },
+  {
+    "lat": 16.4879741,
+    "lng": 75.0752878,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid Hanagandi",
+    "name_en": null
+  },
+  {
+    "lat": 16.4858886,
+    "lng": 75.0719917,
+    "type": "place_of_worship",
+    "name": "Madeena Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3840213,
+    "lng": 75.1120052,
+    "type": "place_of_worship",
+    "name": "Madeena Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0567613,
+    "lng": 75.9494496,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.9590214,
+    "lng": 76.1129792,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3861516,
+    "lng": 75.1095093,
+    "type": "place_of_worship",
+    "name": "Makka Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.4950133,
+    "lng": 75.046894,
+    "type": "place_of_worship",
+    "name": "Makkah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.1859761,
+    "lng": 75.69682,
+    "type": "place_of_worship",
+    "name": "Makkah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0472547,
+    "lng": 76.0689155,
+    "type": "place_of_worship",
+    "name": "Noorani Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.9615766,
+    "lng": 76.1148021,
+    "type": "place_of_worship",
+    "name": "Noorani Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.3363796,
+    "lng": 75.6105278,
+    "type": "place_of_worship",
+    "name": "Siddeshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9195534,
+    "lng": 75.6843475,
+    "type": "place_of_worship",
+    "name": "Yellamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0177209,
+    "lng": 75.8842246,
+    "type": "place_of_worship",
+    "name": "Chaityalaya",
+    "name_en": null
+  },
+  {
+    "lat": 15.9500254,
+    "lng": 75.8162418,
+    "type": "place_of_worship",
+    "name": "Chandrashekhara temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0221567,
+    "lng": 75.88029,
+    "type": "place_of_worship",
+    "name": "Chikkigudi",
+    "name_en": null
+  },
+  {
+    "lat": 15.9501988,
+    "lng": 75.8161729,
+    "type": "place_of_worship",
+    "name": "Galaganatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0174894,
+    "lng": 75.8803292,
+    "type": "place_of_worship",
+    "name": "Halabasappa temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0650696,
+    "lng": 76.0581619,
+    "type": "place_of_worship",
+    "name": "Hazrath Ameerhamja Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 15.9610367,
+    "lng": 76.1159668,
+    "type": "place_of_worship",
+    "name": "Hazrath Sayyed Laadle Mashaq Dargha",
+    "name_en": null
+  },
+  {
+    "lat": 16.0239127,
+    "lng": 75.8835129,
+    "type": "place_of_worship",
+    "name": "Hucchimalli Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 15.9496096,
+    "lng": 75.8158922,
+    "type": "place_of_worship",
+    "name": "Kashi Vishwanatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.914272,
+    "lng": 75.672403,
+    "type": "place_of_worship",
+    "name": "Khadeeja Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.920034,
+    "lng": 75.6888479,
+    "type": "place_of_worship",
+    "name": "Koshtaraya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5402923,
+    "lng": 75.3324449,
+    "type": "place_of_worship",
+    "name": "Kumbarahall Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.932612,
+    "lng": 75.721395,
+    "type": "place_of_worship",
+    "name": "Mahakuteshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9494579,
+    "lng": 75.815881,
+    "type": "place_of_worship",
+    "name": "Mallikarjuna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.5002025,
+    "lng": 75.2979125,
+    "type": "place_of_worship",
+    "name": "Masjid E Beelal",
+    "name_en": null
+  },
+  {
+    "lat": 16.5057982,
+    "lng": 75.2954855,
+    "type": "place_of_worship",
+    "name": "Masjid E Mansur",
+    "name_en": null
+  },
+  {
+    "lat": 16.7022308,
+    "lng": 75.4102327,
+    "type": "place_of_worship",
+    "name": "Masjid E Omar",
+    "name_en": null
+  },
+  {
+    "lat": 16.507009,
+    "lng": 75.289197,
+    "type": "place_of_worship",
+    "name": "Masjid Umar Ahlle Hadees Masjid Islamc Library",
+    "name_en": null
+  },
+  {
+    "lat": 16.0173483,
+    "lng": 75.8840891,
+    "type": "place_of_worship",
+    "name": "Meguti temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9492874,
+    "lng": 75.8165144,
+    "type": "place_of_worship",
+    "name": "Nandi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.061605,
+    "lng": 75.9402369,
+    "type": "place_of_worship",
+    "name": "Noorulhuda Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.0224968,
+    "lng": 75.884338,
+    "type": "place_of_worship",
+    "name": "Ravala pade",
+    "name_en": null
+  },
+  {
+    "lat": 15.9157018,
+    "lng": 75.7558082,
+    "type": "place_of_worship",
+    "name": "Shivayoga Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 15.9134816,
+    "lng": 75.6885263,
+    "type": "place_of_worship",
+    "name": "Sri Ranganath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0183443,
+    "lng": 75.8825051,
+    "type": "place_of_worship",
+    "name": "Trimbakeshwar temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9203061,
+    "lng": 75.6882721,
+    "type": "place_of_worship",
+    "name": "Vishnu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0210749,
+    "lng": 75.8805949,
+    "type": "place_of_worship",
+    "name": "Ambigera Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 16.019425,
+    "lng": 75.8813675,
+    "type": "place_of_worship",
+    "name": "Chakra Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 16.0206746,
+    "lng": 75.8819577,
+    "type": "place_of_worship",
+    "name": "Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0197697,
+    "lng": 75.8814422,
+    "type": "place_of_worship",
+    "name": "Garuda Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 16.1879622,
+    "lng": 75.6771811,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0170969,
+    "lng": 75.881467,
+    "type": "place_of_worship",
+    "name": "Huchchappayana Matha",
+    "name_en": null
+  },
+  {
+    "lat": 16.0182915,
+    "lng": 75.8815319,
+    "type": "place_of_worship",
+    "name": "Kunti temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0192449,
+    "lng": 75.884188,
+    "type": "place_of_worship",
+    "name": "Mallikarjuna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.158844,
+    "lng": 75.6713051,
+    "type": "bus_station",
+    "name": "Navanagara Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.0189504,
+    "lng": 75.8801385,
+    "type": "place_of_worship",
+    "name": "Rachigudi",
+    "name_en": null
+  },
+  {
+    "lat": 16.0074481,
+    "lng": 75.8789514,
+    "type": "place_of_worship",
+    "name": "Ramalingeshwara temples",
+    "name_en": null
+  },
+  {
+    "lat": 16.0200175,
+    "lng": 75.8815169,
+    "type": "place_of_worship",
+    "name": "Suryanarayana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3477509,
+    "lng": 75.620687,
+    "type": "attraction",
+    "name": "Ambedkar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 16.3483225,
+    "lng": 75.6181884,
+    "type": "attraction",
+    "name": "Basaveshwar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 16.3462679,
+    "lng": 75.6219383,
+    "type": "bus_station",
+    "name": "Bilagi",
+    "name_en": null
+  },
+  {
+    "lat": 16.0587246,
+    "lng": 76.0598424,
+    "type": "bus_station",
+    "name": "Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.3465139,
+    "lng": 75.6219906,
+    "type": "bus_station",
+    "name": "Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.2145582,
+    "lng": 75.6408245,
+    "type": "place_of_worship",
+    "name": "Hanumanth Devar Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 16.1715314,
+    "lng": 75.6614512,
+    "type": "place_of_worship",
+    "name": "Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3261576,
+    "lng": 75.884508,
+    "type": "attraction",
+    "name": "Krishna Garden",
+    "name_en": null
+  },
+  {
+    "lat": 15.9321101,
+    "lng": 75.7213492,
+    "type": "place_of_worship",
+    "name": "Mallikarjuna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.1744757,
+    "lng": 75.6616005,
+    "type": "place_of_worship",
+    "name": "Saibaba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.207,
+    "lng": 76.0658991,
+    "type": "place_of_worship",
+    "name": "Sangameshwara Devasthana",
+    "name_en": null
+  },
+  {
+    "lat": 16.1692745,
+    "lng": 75.6527804,
+    "type": "place_of_worship",
+    "name": "Sathybhoda Rayar Math",
+    "name_en": null
+  },
+  {
+    "lat": 15.9437683,
+    "lng": 75.7013757,
+    "type": "attraction",
+    "name": "Siddlaphadi Cave",
+    "name_en": null
+  },
+  {
+    "lat": 15.9214103,
+    "lng": 75.6870675,
+    "type": "place_of_worship",
+    "name": "Upper Bhoothanatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0152385,
+    "lng": 75.8825892,
+    "type": "attraction",
+    "name": "Boyargudi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9516287,
+    "lng": 75.8147164,
+    "type": "bus_station",
+    "name": "Bus to Badami",
+    "name_en": null
+  },
+  {
+    "lat": 16.0128008,
+    "lng": 75.887904,
+    "type": "place_of_worship",
+    "name": "Jain tempel",
+    "name_en": null
+  },
+  {
+    "lat": 16.348219,
+    "lng": 75.6181862,
+    "type": "attraction",
+    "name": "Kottalesha Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.9237,
+    "lng": 75.68169,
+    "type": "attraction",
+    "name": "Malgatti Shivalaya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0073611,
+    "lng": 75.878981,
+    "type": "attraction",
+    "name": "Ramalinga Temple Complex",
+    "name_en": null
+  }
+]

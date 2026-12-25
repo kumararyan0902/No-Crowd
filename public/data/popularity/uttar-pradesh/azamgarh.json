@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Azamgarh Airport",
+    "type": "airport",
+    "lat": 26.156067,
+    "lng": 83.1161368,
+    "popularity": 2
+  },
+  {
+    "name": "mosque",
+    "type": "attraction",
+    "lat": 25.9074436,
+    "lng": 83.0381495,
+    "popularity": 1
+  },
+  {
+    "name": "Roadways - Azamgarh UPSRTC",
+    "type": "bus_station",
+    "lat": 26.0533928,
+    "lng": 83.1774882,
+    "popularity": 2
+  },
+  {
+    "name": "Azamgarh",
+    "type": "station",
+    "lat": 26.039014,
+    "lng": 83.1617133,
+    "popularity": 2
+  },
+  {
+    "name": "Didarganj Road",
+    "type": "station",
+    "lat": 26.0920057,
+    "lng": 82.8015807,
+    "popularity": 2
+  },
+  {
+    "name": "Khorason Road",
+    "type": "station",
+    "lat": 26.0889537,
+    "lng": 82.8659846,
+    "popularity": 2
+  },
+  {
+    "name": "Phariha",
+    "type": "station",
+    "lat": 26.0072696,
+    "lng": 83.0292546,
+    "popularity": 2
+  },
+  {
+    "name": "Sathiaon",
+    "type": "station",
+    "lat": 26.0344068,
+    "lng": 83.2873451,
+    "popularity": 2
+  },
+  {
+    "name": "Bhilam Baha",
+    "type": "place_of_worship",
+    "lat": 25.8560986,
+    "lng": 82.9191261,
+    "popularity": 1
+  },
+  {
+    "name": "Chandika Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 26.3212917,
+    "lng": 82.9174262,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Temple",
+    "type": "place_of_worship",
+    "lat": 25.8566521,
+    "lng": 82.9219667,
+    "popularity": 1
+  },
+  {
+    "name": "Shivalaya",
+    "type": "place_of_worship",
+    "lat": 25.8566695,
+    "lng": 82.9207664,
+    "popularity": 1
+  },
+  {
+    "name": "Shree Radha Krishna Mandir",
+    "type": "place_of_worship",
+    "lat": 25.9835803,
+    "lng": 82.9624578,
+    "popularity": 1
+  }
+]

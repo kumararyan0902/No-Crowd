@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Ooty Lake",
+    "type": "attraction",
+    "lat": 11.405,
+    "lng": 76.6888889,
+    "popularity": 2
+  },
+  {
+    "name": "Catherine Falls",
+    "type": "attraction",
+    "lat": 11.3846361,
+    "lng": 76.8547639,
+    "popularity": 2
+  },
+  {
+    "name": "Kalhatty Falls",
+    "type": "attraction",
+    "lat": 11.4793315,
+    "lng": 76.6792493,
+    "popularity": 2
+  },
+  {
+    "name": "Kodanadu View Point",
+    "type": "attraction",
+    "lat": 11.5247616,
+    "lng": 76.9160222,
+    "popularity": 2
+  },
+  {
+    "name": "Droog Fort",
+    "type": "attraction",
+    "lat": 11.35,
+    "lng": 76.82,
+    "popularity": 2
+  },
+  {
+    "name": "Gudalur Bus Stand",
+    "type": "bus_station",
+    "lat": 11.5059256,
+    "lng": 76.4920617,
+    "popularity": 2
+  },
+  {
+    "name": "Kotagiri Bus Stand",
+    "type": "bus_station",
+    "lat": 11.4212589,
+    "lng": 76.8626501,
+    "popularity": 2
+  },
+  {
+    "name": "Local Bus Stand",
+    "type": "bus_station",
+    "lat": 11.4055841,
+    "lng": 76.7042216,
+    "popularity": 2
+  },
+  {
+    "name": "Municipal Bus Stand Coonoor",
+    "type": "bus_station",
+    "lat": 11.3437289,
+    "lng": 76.7946651,
+    "popularity": 2
+  },
+  {
+    "name": "Ooty",
+    "type": "bus_station",
+    "lat": 11.4037401,
+    "lng": 76.6959156,
+    "popularity": 2
+  },
+  {
+    "name": "Ooty Market",
+    "type": "market",
+    "lat": 11.406739,
+    "lng": 76.7028358,
+    "popularity": 2
+  },
+  {
+    "name": "Big Shop",
+    "type": "market",
+    "lat": 11.4097134,
+    "lng": 76.7054736,
+    "popularity": 1
+  },
+  {
+    "name": "Coonoor Market",
+    "type": "market",
+    "lat": 11.344906,
+    "lng": 76.7947233,
+    "popularity": 1
+  },
+  {
+    "name": "Kotagiri Market",
+    "type": "market",
+    "lat": 11.423063,
+    "lng": 76.8639582,
+    "popularity": 1
+  },
+  {
+    "name": "Bee Museum",
+    "type": "museum",
+    "lat": 11.4131715,
+    "lng": 76.6968956,
+    "popularity": 1
+  },
+  {
+    "name": "Government Museum",
+    "type": "museum",
+    "lat": 11.413229,
+    "lng": 76.6914353,
+    "popularity": 1
+  },
+  {
+    "name": "Heritage Museum",
+    "type": "museum",
+    "lat": 11.4052984,
+    "lng": 76.6963465,
+    "popularity": 1
+  },
+  {
+    "name": "Street to Tribal museum",
+    "type": "museum",
+    "lat": 11.3674184,
+    "lng": 76.6609184,
+    "popularity": 1
+  },
+  {
+    "name": "Tribal museum",
+    "type": "museum",
+    "lat": 11.3673218,
+    "lng": 76.6635507,
+    "popularity": 1
+  },
+  {
+    "name": "Udhagamandalam",
+    "type": "station",
+    "lat": 11.4051776,
+    "lng": 76.6963523,
+    "popularity": 2
+  },
+  {
+    "name": "Ketti",
+    "type": "station",
+    "lat": 11.3817911,
+    "lng": 76.7376133,
+    "popularity": 2
+  },
+  {
+    "name": "Aruvankadu",
+    "type": "station",
+    "lat": 11.3595344,
+    "lng": 76.769611,
+    "popularity": 2
+  },
+  {
+    "name": "Coonoor",
+    "type": "station",
+    "lat": 11.3442354,
+    "lng": 76.7912914,
+    "popularity": 2
+  },
+  {
+    "name": "Lovedale",
+    "type": "station",
+    "lat": 11.3848345,
+    "lng": 76.7051018,
+    "popularity": 2
+  },
+  {
+    "name": "St. Stephen's Church, Udhagamandalam",
+    "type": "place_of_worship",
+    "lat": 11.414687,
+    "lng": 76.702056,
+    "popularity": 2
+  },
+  {
+    "name": "Union Church",
+    "type": "place_of_worship",
+    "lat": 11.413314,
+    "lng": 76.706191,
+    "popularity": 2
+  },
+  {
+    "name": "CSI St.Thomas Church",
+    "type": "place_of_worship",
+    "lat": 11.3294031,
+    "lng": 76.7441781,
+    "popularity": 1
+  },
+  {
+    "name": "Mother Mary Shrine",
+    "type": "place_of_worship",
+    "lat": 11.3487847,
+    "lng": 76.7768153,
+    "popularity": 1
+  },
+  {
+    "name": "St Luke's Church",
+    "type": "place_of_worship",
+    "lat": 11.4223242,
+    "lng": 76.8680119,
+    "popularity": 1
+  }
+]

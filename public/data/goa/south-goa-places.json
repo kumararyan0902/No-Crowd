@@ -1,0 +1,2025 @@
+[
+  {
+    "lat": 15.3805714,
+    "lng": 73.8317181,
+    "type": "airport",
+    "name": "Goa International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 15.3085429,
+    "lng": 74.000925,
+    "type": "attraction",
+    "name": "Rachol Fort Gate",
+    "name_en": null
+  },
+  {
+    "lat": 15.2581221,
+    "lng": 74.0548536,
+    "type": "attraction",
+    "name": "Excavated site in Chandor",
+    "name_en": null
+  },
+  {
+    "lat": 15.3616745,
+    "lng": 74.0429699,
+    "type": "attraction",
+    "name": "Mannawaall Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 15.4081501,
+    "lng": 74.0238233,
+    "type": "attraction",
+    "name": "Sahakari Spice Farms",
+    "name_en": null
+  },
+  {
+    "lat": 15.4927917,
+    "lng": 73.999964,
+    "type": "attraction",
+    "name": "Savoi Plantation",
+    "name_en": null
+  },
+  {
+    "lat": 15.3351328,
+    "lng": 73.8929125,
+    "type": "beach",
+    "name": "Arossim Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.1712405,
+    "lng": 73.9418221,
+    "type": "beach",
+    "name": "Cavelossim Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2179493,
+    "lng": 73.930081,
+    "type": "beach",
+    "name": "Varca Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2931923,
+    "lng": 73.9077452,
+    "type": "beach",
+    "name": "Betalbatim Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.4060312,
+    "lng": 73.7865805,
+    "type": "beach",
+    "name": "Grandmother's Hole Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2762857,
+    "lng": 73.9145714,
+    "type": "bus_station",
+    "name": "Colva Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.182346,
+    "lng": 73.9972335,
+    "type": "bus_station",
+    "name": "Cuncolim",
+    "name_en": null
+  },
+  {
+    "lat": 15.5159233,
+    "lng": 73.9614035,
+    "type": "bus_station",
+    "name": "Marcela Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.2879367,
+    "lng": 73.9561106,
+    "type": "bus_station",
+    "name": "Margao KTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.2741821,
+    "lng": 73.9572573,
+    "type": "bus_station",
+    "name": "Old Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.2860649,
+    "lng": 73.9580987,
+    "type": "market",
+    "name": "Margao Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.285558,
+    "lng": 73.9587862,
+    "type": "market",
+    "name": "Meat Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.3966895,
+    "lng": 73.8105445,
+    "type": "market",
+    "name": "Municipal Market Vasco Da Gama",
+    "name_en": null
+  },
+  {
+    "lat": 15.2645994,
+    "lng": 73.9503333,
+    "type": "market",
+    "name": "Umiya Marcado",
+    "name_en": null
+  },
+  {
+    "lat": 15.4022173,
+    "lng": 74.0095743,
+    "type": "market",
+    "name": "Upper Bazzar",
+    "name_en": null
+  },
+  {
+    "lat": 15.2648205,
+    "lng": 73.9413442,
+    "type": "museum",
+    "name": "Goa Chitra Museum",
+    "name_en": null
+  },
+  {
+    "lat": 15.3746661,
+    "lng": 73.8387357,
+    "type": "museum",
+    "name": "Naval Aviation Museum",
+    "name_en": null
+  },
+  {
+    "lat": 15.339748,
+    "lng": 73.98668,
+    "type": "museum",
+    "name": "Ancestral Goa",
+    "name_en": null
+  },
+  {
+    "lat": 15.3208441,
+    "lng": 73.9416552,
+    "type": "museum",
+    "name": "Ashvek Vintage world- Car Museum",
+    "name_en": null
+  },
+  {
+    "lat": 15.2611993,
+    "lng": 74.0435367,
+    "type": "museum",
+    "name": "Braganza House",
+    "name_en": null
+  },
+  {
+    "lat": 15.2673268,
+    "lng": 73.9703441,
+    "type": "station",
+    "name": "Madgaon Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.3953351,
+    "lng": 73.8087724,
+    "type": "station",
+    "name": "Vasco da Gama",
+    "name_en": null
+  },
+  {
+    "lat": 15.3137925,
+    "lng": 73.9219348,
+    "type": "station",
+    "name": "Majorda Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.2913229,
+    "lng": 73.9396519,
+    "type": "station",
+    "name": "Suravali",
+    "name_en": null
+  },
+  {
+    "lat": 15.264771,
+    "lng": 74.0476361,
+    "type": "station",
+    "name": "Chandar Goa",
+    "name_en": null
+  },
+  {
+    "lat": 15.4064067,
+    "lng": 73.9999837,
+    "type": "place_of_worship",
+    "name": "Safa Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.4448989,
+    "lng": 73.9664142,
+    "type": "place_of_worship",
+    "name": "Shri Manguesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3086768,
+    "lng": 74.0104319,
+    "type": "place_of_worship",
+    "name": "Rachol Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3604115,
+    "lng": 73.9007784,
+    "type": "place_of_worship",
+    "name": "Three Kings Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3988724,
+    "lng": 73.9810882,
+    "type": "place_of_worship",
+    "name": "Shree Ramnathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2816668,
+    "lng": 73.959212,
+    "type": "place_of_worship",
+    "name": "Holy Spirit Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.4405142,
+    "lng": 73.9725878,
+    "type": "place_of_worship",
+    "name": "Shri Mahalsa Narayani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2656748,
+    "lng": 74.0108004,
+    "type": "station",
+    "name": "Sanjuje-Da-Areyal",
+    "name_en": null
+  },
+  {
+    "lat": 15.3710315,
+    "lng": 73.8685824,
+    "type": "station",
+    "name": "Sankaval",
+    "name_en": null
+  },
+  {
+    "lat": 15.3449171,
+    "lng": 73.8975655,
+    "type": "station",
+    "name": "Cansaulim",
+    "name_en": null
+  },
+  {
+    "lat": 15.3871766,
+    "lng": 73.8515245,
+    "type": "station",
+    "name": "Dabolim",
+    "name_en": null
+  },
+  {
+    "lat": 15.4074442,
+    "lng": 73.9836288,
+    "type": "place_of_worship",
+    "name": "Shri Nageshi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.340695,
+    "lng": 73.984185,
+    "type": "place_of_worship",
+    "name": "Church of the Saviour of the World",
+    "name_en": null
+  },
+  {
+    "lat": 15.3878969,
+    "lng": 73.875356,
+    "type": "place_of_worship",
+    "name": "Birla Radha Krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.3482109,
+    "lng": 73.9313098,
+    "type": "place_of_worship",
+    "name": "Holy Cross Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3538506,
+    "lng": 73.9124939,
+    "type": "station",
+    "name": "Verna",
+    "name_en": null
+  },
+  {
+    "lat": 15.4207265,
+    "lng": 73.9815754,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4110807,
+    "lng": 73.786133,
+    "type": "place_of_worship",
+    "name": "Ancient Cross",
+    "name_en": null
+  },
+  {
+    "lat": 15.389771,
+    "lng": 73.8171558,
+    "type": "place_of_worship",
+    "name": "Holy Cross Down Mangor",
+    "name_en": null
+  },
+  {
+    "lat": 15.3328592,
+    "lng": 73.9424078,
+    "type": "place_of_worship",
+    "name": "Mugrumpoi Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3961365,
+    "lng": 73.9854781,
+    "type": "place_of_worship",
+    "name": "Shantadurga Temple, Kavlem",
+    "name_en": null
+  },
+  {
+    "lat": 15.2522205,
+    "lng": 73.9345835,
+    "type": "place_of_worship",
+    "name": "Holy trinity church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3911882,
+    "lng": 73.8602409,
+    "type": "place_of_worship",
+    "name": "Masjid e-Noor",
+    "name_en": null
+  },
+  {
+    "lat": 15.4068627,
+    "lng": 74.006815,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Noorani",
+    "name_en": null
+  },
+  {
+    "lat": 15.4064,
+    "lng": 73.89294,
+    "type": "place_of_worship",
+    "name": "Old Church Sancoale",
+    "name_en": null
+  },
+  {
+    "lat": 15.1793681,
+    "lng": 73.997418,
+    "type": "place_of_worship",
+    "name": "Our Lady of Good Health Church.",
+    "name_en": null
+  },
+  {
+    "lat": 15.2734858,
+    "lng": 73.9589007,
+    "type": "place_of_worship",
+    "name": "Our lady of Grace Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3685846,
+    "lng": 74.0116467,
+    "type": "place_of_worship",
+    "name": "Shree Gopalkrishna Prasann",
+    "name_en": null
+  },
+  {
+    "lat": 15.456334,
+    "lng": 73.973594,
+    "type": "place_of_worship",
+    "name": "Shri Tirupati Balaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1929228,
+    "lng": 74.0095965,
+    "type": "place_of_worship",
+    "name": "St Anthony Church - Veroda",
+    "name_en": null
+  },
+  {
+    "lat": 15.2452621,
+    "lng": 73.9382448,
+    "type": "place_of_worship",
+    "name": "St Sebastian's Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2608907,
+    "lng": 73.9304351,
+    "type": "place_of_worship",
+    "name": "St. Anthonys Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.4012666,
+    "lng": 74.011867,
+    "type": "place_of_worship",
+    "name": "Vithoba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1712356,
+    "lng": 73.9671925,
+    "type": "place_of_worship",
+    "name": "Ambelim Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.493101,
+    "lng": 73.95822,
+    "type": "place_of_worship",
+    "name": "Banastari Our Lady of Fatima Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.4612283,
+    "lng": 74.0134742,
+    "type": "place_of_worship",
+    "name": "Bhootkhamb",
+    "name_en": null
+  },
+  {
+    "lat": 15.391062,
+    "lng": 73.90393,
+    "type": "place_of_worship",
+    "name": "Blessed Joseph Vaz Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 15.2817928,
+    "lng": 73.9503245,
+    "type": "place_of_worship",
+    "name": "Boa Viagem Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2912271,
+    "lng": 74.0342956,
+    "type": "place_of_worship",
+    "name": "Carmel Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.309324,
+    "lng": 73.9458034,
+    "type": "place_of_worship",
+    "name": "Carmelite Convent",
+    "name_en": null
+  },
+  {
+    "lat": 15.2721419,
+    "lng": 73.9656613,
+    "type": "place_of_worship",
+    "name": "Carmelite Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 15.2219011,
+    "lng": 73.9555141,
+    "type": "place_of_worship",
+    "name": "Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2943498,
+    "lng": 73.9873051,
+    "type": "place_of_worship",
+    "name": "Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2009794,
+    "lng": 73.9782623,
+    "type": "place_of_worship",
+    "name": "Chapel of Our Lady Of Sorrows Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3982922,
+    "lng": 73.8406486,
+    "type": "place_of_worship",
+    "name": "Chicalim Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2347767,
+    "lng": 73.9856671,
+    "type": "place_of_worship",
+    "name": "Dramapur Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.4126398,
+    "lng": 73.9881065,
+    "type": "place_of_worship",
+    "name": "Ganesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3152268,
+    "lng": 73.9303913,
+    "type": "place_of_worship",
+    "name": "Holy Cross Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.1969,
+    "lng": 73.97468,
+    "type": "place_of_worship",
+    "name": "Holy Cross Chapel, Sucaldem",
+    "name_en": null
+  },
+  {
+    "lat": 15.2486329,
+    "lng": 73.9269784,
+    "type": "place_of_worship",
+    "name": "Holy Cross Chapell",
+    "name_en": null
+  },
+  {
+    "lat": 15.2111719,
+    "lng": 73.9811592,
+    "type": "place_of_worship",
+    "name": "Holy Cross(Sant Khuris)",
+    "name_en": null
+  },
+  {
+    "lat": 15.3207186,
+    "lng": 74.0333595,
+    "type": "place_of_worship",
+    "name": "Kamakshi Temple Arch",
+    "name_en": null
+  },
+  {
+    "lat": 15.4391614,
+    "lng": 73.9759054,
+    "type": "place_of_worship",
+    "name": "Mardol Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.243295,
+    "lng": 73.9567718,
+    "type": "place_of_worship",
+    "name": "Mont Carmel Telaulim Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2799537,
+    "lng": 73.9629013,
+    "type": "place_of_worship",
+    "name": "Monte Hill Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.317043,
+    "lng": 73.9204532,
+    "type": "place_of_worship",
+    "name": "Mother of God Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2634182,
+    "lng": 74.039017,
+    "type": "place_of_worship",
+    "name": "Mount Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.4297676,
+    "lng": 74.012586,
+    "type": "attraction",
+    "name": "Mystic Meadows - A conservatory for Bees , Birds & Butterflies",
+    "name_en": null
+  },
+  {
+    "lat": 15.3578234,
+    "lng": 73.9251167,
+    "type": "place_of_worship",
+    "name": "Nagoa Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3660497,
+    "lng": 74.0110879,
+    "type": "place_of_worship",
+    "name": "Navadurga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.398165,
+    "lng": 73.8054051,
+    "type": "place_of_worship",
+    "name": "New Chapel of our Lady of Vailankanni",
+    "name_en": null
+  },
+  {
+    "lat": 15.2614112,
+    "lng": 74.0448616,
+    "type": "place_of_worship",
+    "name": "Nossa Senhora de Belem Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2912626,
+    "lng": 74.05155,
+    "type": "place_of_worship",
+    "name": "Novo Bazaar Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3078126,
+    "lng": 73.946037,
+    "type": "place_of_worship",
+    "name": "Nuvem Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3136557,
+    "lng": 73.9311171,
+    "type": "place_of_worship",
+    "name": "Old Holy Cross",
+    "name_en": null
+  },
+  {
+    "lat": 15.2629211,
+    "lng": 73.9444726,
+    "type": "place_of_worship",
+    "name": "Our Lady Of Patrocínio Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2118261,
+    "lng": 73.9773994,
+    "type": "place_of_worship",
+    "name": "Our Lady of Hope Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.32496,
+    "lng": 73.9133496,
+    "type": "place_of_worship",
+    "name": "Our Lady of Lourdes Church, Utorda",
+    "name_en": null
+  },
+  {
+    "lat": 15.2786031,
+    "lng": 73.9228204,
+    "type": "place_of_worship",
+    "name": "Our Lady of Merces Church, Colva",
+    "name_en": null
+  },
+  {
+    "lat": 15.3011742,
+    "lng": 73.9205367,
+    "type": "place_of_worship",
+    "name": "Our Lady of Remedios",
+    "name_en": null
+  },
+  {
+    "lat": 15.2573242,
+    "lng": 73.9668265,
+    "type": "place_of_worship",
+    "name": "Our Lady of Rosary Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2012121,
+    "lng": 73.9980638,
+    "type": "place_of_worship",
+    "name": "Our Lady of piety",
+    "name_en": null
+  },
+  {
+    "lat": 15.2425805,
+    "lng": 73.9796823,
+    "type": "place_of_worship",
+    "name": "Padre Pio Seminary",
+    "name_en": null
+  },
+  {
+    "lat": 15.2287367,
+    "lng": 74.0473266,
+    "type": "place_of_worship",
+    "name": "Paroda Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.4051458,
+    "lng": 73.9839868,
+    "type": "place_of_worship",
+    "name": "Rawalnath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2695855,
+    "lng": 73.9938766,
+    "type": "place_of_worship",
+    "name": "Rosary Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3209557,
+    "lng": 74.0329131,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2894278,
+    "lng": 74.0219818,
+    "type": "place_of_worship",
+    "name": "Saint Alex Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2160977,
+    "lng": 73.9490783,
+    "type": "place_of_worship",
+    "name": "Saint Anthony's Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2137606,
+    "lng": 73.9394567,
+    "type": "place_of_worship",
+    "name": "Saint Roque Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1931556,
+    "lng": 73.9551613,
+    "type": "place_of_worship",
+    "name": "Saint Sebastian chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3918535,
+    "lng": 73.8071999,
+    "type": "place_of_worship",
+    "name": "Sankatmochan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.3963668,
+    "lng": 73.9973274,
+    "type": "place_of_worship",
+    "name": "Shankar Parvati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3185023,
+    "lng": 74.0227781,
+    "type": "place_of_worship",
+    "name": "Shree Krishna Temple Pedem",
+    "name_en": null
+  },
+  {
+    "lat": 15.4053178,
+    "lng": 73.9631045,
+    "type": "place_of_worship",
+    "name": "Shree Rampurush Gaudepurush Sati Devi Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.535106,
+    "lng": 73.9611244,
+    "type": "place_of_worship",
+    "name": "Shree Ravalnath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.5352491,
+    "lng": 73.9610821,
+    "type": "place_of_worship",
+    "name": "Shree Shantadurga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3876036,
+    "lng": 73.9384618,
+    "type": "place_of_worship",
+    "name": "Shree Shantadurga Temple Site",
+    "name_en": null
+  },
+  {
+    "lat": 15.4786066,
+    "lng": 74.01995,
+    "type": "place_of_worship",
+    "name": "Shri Anant Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.2133396,
+    "lng": 74.0366592,
+    "type": "place_of_worship",
+    "name": "Shri Chandreshwar Bhootnath Temple, Paroda",
+    "name_en": null
+  },
+  {
+    "lat": 15.5117526,
+    "lng": 73.9590945,
+    "type": "place_of_worship",
+    "name": "Shri Devi Bhagwathi Chimulkarin",
+    "name_en": null
+  },
+  {
+    "lat": 15.5257612,
+    "lng": 73.9688334,
+    "type": "place_of_worship",
+    "name": "Shri Gurudevbharma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.490463,
+    "lng": 73.9574898,
+    "type": "place_of_worship",
+    "name": "Shri Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4886375,
+    "lng": 73.9674658,
+    "type": "place_of_worship",
+    "name": "Shri Mahapurush Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4337058,
+    "lng": 73.9858336,
+    "type": "place_of_worship",
+    "name": "Shri Maruti Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1959735,
+    "lng": 74.0160264,
+    "type": "place_of_worship",
+    "name": "Shri Ram Purush",
+    "name_en": null
+  },
+  {
+    "lat": 15.4882169,
+    "lng": 73.9651904,
+    "type": "place_of_worship",
+    "name": "Shri Ravalnath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3213024,
+    "lng": 74.0300879,
+    "type": "place_of_worship",
+    "name": "Shri Ravalnath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.521999,
+    "lng": 73.9648832,
+    "type": "place_of_worship",
+    "name": "Shri Sateri Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4751322,
+    "lng": 73.963435,
+    "type": "place_of_worship",
+    "name": "Shri Sateri Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.5124545,
+    "lng": 73.9595075,
+    "type": "place_of_worship",
+    "name": "Shri Shantadurga Verlenkarin Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.5128667,
+    "lng": 73.9594711,
+    "type": "place_of_worship",
+    "name": "Shri ShantadurgaTalaulikarin Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4748492,
+    "lng": 73.9635453,
+    "type": "place_of_worship",
+    "name": "Shri Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.316331,
+    "lng": 74.0290263,
+    "type": "place_of_worship",
+    "name": "Shri Shivnath Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.3217529,
+    "lng": 74.0296819,
+    "type": "place_of_worship",
+    "name": "Shri Veer Purush Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4401894,
+    "lng": 73.972484,
+    "type": "place_of_worship",
+    "name": "Shro Shanteri Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3615327,
+    "lng": 74.0465843,
+    "type": "place_of_worship",
+    "name": "Siddhanath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3618336,
+    "lng": 74.0346457,
+    "type": "place_of_worship",
+    "name": "Siddhapurush Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.276261,
+    "lng": 73.9570004,
+    "type": "place_of_worship",
+    "name": "Sri Damodar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4008357,
+    "lng": 73.8535905,
+    "type": "place_of_worship",
+    "name": "St Anthony's Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.351629,
+    "lng": 74.0042141,
+    "type": "place_of_worship",
+    "name": "St Francis Xavier Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3269681,
+    "lng": 74.0140546,
+    "type": "place_of_worship",
+    "name": "St Joseph Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3952045,
+    "lng": 73.9065965,
+    "type": "place_of_worship",
+    "name": "St Philip and James Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2554541,
+    "lng": 74.0509989,
+    "type": "place_of_worship",
+    "name": "St Tiago Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2448443,
+    "lng": 73.9719767,
+    "type": "place_of_worship",
+    "name": "St. Francis",
+    "name_en": null
+  },
+  {
+    "lat": 15.2724921,
+    "lng": 74.0553558,
+    "type": "place_of_worship",
+    "name": "St. Francis Xavier Chapel, Guirdolim",
+    "name_en": null
+  },
+  {
+    "lat": 15.2829168,
+    "lng": 73.9674375,
+    "type": "place_of_worship",
+    "name": "St. Joaquim Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.1573792,
+    "lng": 73.9648768,
+    "type": "place_of_worship",
+    "name": "St. Roque Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3913601,
+    "lng": 73.8132677,
+    "type": "place_of_worship",
+    "name": "St. Sebastian Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.218943,
+    "lng": 73.97823,
+    "type": "place_of_worship",
+    "name": "St. Sebastian's Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2566353,
+    "lng": 73.9705401,
+    "type": "place_of_worship",
+    "name": "St. Sebastian's Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.4031022,
+    "lng": 74.0150005,
+    "type": "place_of_worship",
+    "name": "St.Anne's Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.385159,
+    "lng": 73.8180185,
+    "type": "place_of_worship",
+    "name": "St.Mary's Orthodox Syrian Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2321998,
+    "lng": 73.9442193,
+    "type": "place_of_worship",
+    "name": "Varca Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.302663,
+    "lng": 73.9751943,
+    "type": "place_of_worship",
+    "name": "Arlem Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.1820201,
+    "lng": 73.9693367,
+    "type": "attraction",
+    "name": "Assolna Heritage Mansion",
+    "name_en": null
+  },
+  {
+    "lat": 15.2156565,
+    "lng": 74.0376733,
+    "type": "place_of_worship",
+    "name": "Bavis Vadyacha Jalmi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.25303,
+    "lng": 73.9201954,
+    "type": "beach",
+    "name": "Benaulim Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.3693684,
+    "lng": 73.8341224,
+    "type": "beach",
+    "name": "Bogmalo Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.305422,
+    "lng": 73.9169,
+    "type": "place_of_worship",
+    "name": "Capela de Nossa Senhora da Piedade",
+    "name_en": null
+  },
+  {
+    "lat": 15.3394069,
+    "lng": 73.9864766,
+    "type": "attraction",
+    "name": "Casa Araujo Alvares",
+    "name_en": null
+  },
+  {
+    "lat": 15.3927405,
+    "lng": 73.8293808,
+    "type": "place_of_worship",
+    "name": "Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.308122,
+    "lng": 73.91147,
+    "type": "place_of_worship",
+    "name": "Christ Rei Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.374475,
+    "lng": 73.91586,
+    "type": "place_of_worship",
+    "name": "Church of Our Lady of Livra Febres",
+    "name_en": null
+  },
+  {
+    "lat": 15.2857909,
+    "lng": 73.910542,
+    "type": "beach",
+    "name": "Colva Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.165283,
+    "lng": 73.986055,
+    "type": "attraction",
+    "name": "Confetti wedding hall",
+    "name_en": null
+  },
+  {
+    "lat": 15.17315,
+    "lng": 73.9472,
+    "type": "attraction",
+    "name": "Cris Cruises",
+    "name_en": null
+  },
+  {
+    "lat": 15.408196,
+    "lng": 73.9085,
+    "type": "attraction",
+    "name": "Crocodile Station Kamat Kingfisher",
+    "name_en": null
+  },
+  {
+    "lat": 15.280375,
+    "lng": 73.957085,
+    "type": "place_of_worship",
+    "name": "Damodar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3367111,
+    "lng": 74.0143572,
+    "type": "place_of_worship",
+    "name": "Datta Math",
+    "name_en": null
+  },
+  {
+    "lat": 15.31028,
+    "lng": 73.91052,
+    "type": "attraction",
+    "name": "Eden Gardens",
+    "name_en": null
+  },
+  {
+    "lat": 15.3465948,
+    "lng": 73.9788149,
+    "type": "attraction",
+    "name": "Figueiredo Mansion",
+    "name_en": null
+  },
+  {
+    "lat": 15.2605032,
+    "lng": 73.9873101,
+    "type": "place_of_worship",
+    "name": "Ganapathi Murugan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.4036615,
+    "lng": 73.8024358,
+    "type": "place_of_worship",
+    "name": "Ganapati Panchayatan Saunsthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.1797467,
+    "lng": 73.9498494,
+    "type": "attraction",
+    "name": "Go Green Spice Plantation",
+    "name_en": null
+  },
+  {
+    "lat": 15.2986148,
+    "lng": 74.0052161,
+    "type": "place_of_worship",
+    "name": "Handdi Khuris",
+    "name_en": null
+  },
+  {
+    "lat": 15.2581367,
+    "lng": 74.0549648,
+    "type": "attraction",
+    "name": "Headless Nandi",
+    "name_en": null
+  },
+  {
+    "lat": 15.307054,
+    "lng": 73.917244,
+    "type": "place_of_worship",
+    "name": "Holy Cross (Vollant)",
+    "name_en": null
+  },
+  {
+    "lat": 15.3880235,
+    "lng": 73.9388928,
+    "type": "place_of_worship",
+    "name": "Holy Cross Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.262214,
+    "lng": 74.05927,
+    "type": "place_of_worship",
+    "name": "Holy Cross Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2042317,
+    "lng": 73.9848316,
+    "type": "place_of_worship",
+    "name": "Holy Cross Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.146989,
+    "lng": 73.95784,
+    "type": "place_of_worship",
+    "name": "Holy Cross Chapel-Baradi",
+    "name_en": null
+  },
+  {
+    "lat": 15.1861073,
+    "lng": 73.9471262,
+    "type": "place_of_worship",
+    "name": "Holy Cross Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3072831,
+    "lng": 73.9949746,
+    "type": "place_of_worship",
+    "name": "Holy Family Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.396201,
+    "lng": 73.829515,
+    "type": "place_of_worship",
+    "name": "IPC EL-SHADDAI VASCO, GOA",
+    "name_en": null
+  },
+  {
+    "lat": 15.2153278,
+    "lng": 74.0374388,
+    "type": "place_of_worship",
+    "name": "Kal Bhairav Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2261925,
+    "lng": 74.0604324,
+    "type": "place_of_worship",
+    "name": "Kaleri Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3999071,
+    "lng": 74.0005558,
+    "type": "place_of_worship",
+    "name": "Khadpabandh Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1728057,
+    "lng": 73.9466716,
+    "type": "attraction",
+    "name": "Louisa by the sea",
+    "name_en": null
+  },
+  {
+    "lat": 15.2703504,
+    "lng": 73.9645462,
+    "type": "place_of_worship",
+    "name": "Madrasa Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.341263,
+    "lng": 73.975332,
+    "type": "place_of_worship",
+    "name": "Mae de Deus Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.406133,
+    "lng": 73.9799582,
+    "type": "place_of_worship",
+    "name": "Mahalaxmi",
+    "name_en": null
+  },
+  {
+    "lat": 15.3209086,
+    "lng": 73.8984577,
+    "type": "beach",
+    "name": "Marjoda Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2763603,
+    "lng": 73.9814325,
+    "type": "place_of_worship",
+    "name": "Maruthi Mandhir",
+    "name_en": null
+  },
+  {
+    "lat": 15.158911,
+    "lng": 74.00164,
+    "type": "place_of_worship",
+    "name": "Mollagini Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3139614,
+    "lng": 73.9847343,
+    "type": "place_of_worship",
+    "name": "Our Lady Of Snow Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.332993,
+    "lng": 73.988928,
+    "type": "place_of_worship",
+    "name": "Our Lady of Candelaria",
+    "name_en": null
+  },
+  {
+    "lat": 15.386917,
+    "lng": 73.813054,
+    "type": "place_of_worship",
+    "name": "Our Lady of Candelaria Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.336439,
+    "lng": 73.99722,
+    "type": "place_of_worship",
+    "name": "Our Lady of Candeleria Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3978405,
+    "lng": 73.8038432,
+    "type": "place_of_worship",
+    "name": "Our Lady of Desterro",
+    "name_en": null
+  },
+  {
+    "lat": 15.252638,
+    "lng": 73.95046,
+    "type": "place_of_worship",
+    "name": "Our Lady of Enfermous Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.33023,
+    "lng": 73.95434,
+    "type": "place_of_worship",
+    "name": "Our Lady of Fatima Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.324767,
+    "lng": 74.07317,
+    "type": "place_of_worship",
+    "name": "Our Lady of Fatima Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2594385,
+    "lng": 73.99367,
+    "type": "place_of_worship",
+    "name": "Our Lady of Fatima Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.308368,
+    "lng": 73.9667,
+    "type": "place_of_worship",
+    "name": "Our Lady of Monsaratte Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.281885,
+    "lng": 73.9483,
+    "type": "place_of_worship",
+    "name": "Our Lady of Mount Carmel Chapel, Mungul",
+    "name_en": null
+  },
+  {
+    "lat": 15.3146342,
+    "lng": 73.9433222,
+    "type": "place_of_worship",
+    "name": "Our Lady of Perpetual Succour Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2406196,
+    "lng": 73.9411367,
+    "type": "place_of_worship",
+    "name": "Our Lady of Piety",
+    "name_en": null
+  },
+  {
+    "lat": 15.4448553,
+    "lng": 73.9722462,
+    "type": "place_of_worship",
+    "name": "Our Lady of Piety Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.291057,
+    "lng": 73.961639,
+    "type": "place_of_worship",
+    "name": "Our Lady of Rosary Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.203776,
+    "lng": 73.988174,
+    "type": "place_of_worship",
+    "name": "Our lady of Fatima",
+    "name_en": null
+  },
+  {
+    "lat": 15.3087004,
+    "lng": 73.9048479,
+    "type": "attraction",
+    "name": "Perpetual Gardens",
+    "name_en": null
+  },
+  {
+    "lat": 15.347271,
+    "lng": 73.936874,
+    "type": "place_of_worship",
+    "name": "Poriebhat chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3197341,
+    "lng": 73.9842426,
+    "type": "place_of_worship",
+    "name": "Rayeshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.217188,
+    "lng": 73.96917,
+    "type": "place_of_worship",
+    "name": "Saint Anthony's Chapel Deussua",
+    "name_en": null
+  },
+  {
+    "lat": 15.26899,
+    "lng": 73.96347,
+    "type": "place_of_worship",
+    "name": "Santa Cruz Chapel Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.3933437,
+    "lng": 74.0027556,
+    "type": "place_of_worship",
+    "name": "Saraswati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2280186,
+    "lng": 74.0437438,
+    "type": "place_of_worship",
+    "name": "Sateri Shantadurga",
+    "name_en": null
+  },
+  {
+    "lat": 15.4303011,
+    "lng": 73.9722574,
+    "type": "place_of_worship",
+    "name": "Shanta Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.194222,
+    "lng": 73.99347,
+    "type": "place_of_worship",
+    "name": "Shree Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.16705,
+    "lng": 74.0074664,
+    "type": "place_of_worship",
+    "name": "Shree Sidhi Vinayak Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3208936,
+    "lng": 74.0349725,
+    "type": "place_of_worship",
+    "name": "Shri Kamaxi Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.4330815,
+    "lng": 73.9726215,
+    "type": "place_of_worship",
+    "name": "Shri Lakshmi Narasimha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3596959,
+    "lng": 73.9452454,
+    "type": "place_of_worship",
+    "name": "Shri Mahalasa Narayani Devalaya",
+    "name_en": null
+  },
+  {
+    "lat": 15.2906577,
+    "lng": 74.0197488,
+    "type": "place_of_worship",
+    "name": "Shri Shantadurga Chamundeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2154129,
+    "lng": 74.0374388,
+    "type": "place_of_worship",
+    "name": "Siddh Bhairav Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.425055,
+    "lng": 74.04991,
+    "type": "place_of_worship",
+    "name": "St Anthony Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.4018902,
+    "lng": 73.9830716,
+    "type": "place_of_worship",
+    "name": "St Roque Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.32059,
+    "lng": 73.929184,
+    "type": "place_of_worship",
+    "name": "St Sebastin Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.337349,
+    "lng": 73.9877,
+    "type": "place_of_worship",
+    "name": "St. Anthony Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.326421,
+    "lng": 73.98989,
+    "type": "place_of_worship",
+    "name": "St. Francis Xavier Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.289353,
+    "lng": 74.05936,
+    "type": "place_of_worship",
+    "name": "St. Francis Xavier Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.252006,
+    "lng": 73.98063,
+    "type": "place_of_worship",
+    "name": "St. Francis Xavier Cross (Mandopa)",
+    "name_en": null
+  },
+  {
+    "lat": 15.2910005,
+    "lng": 74.0070427,
+    "type": "place_of_worship",
+    "name": "St. Rita's Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.335702,
+    "lng": 73.98597,
+    "type": "place_of_worship",
+    "name": "St. Sebastian Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.335647,
+    "lng": 73.98918,
+    "type": "place_of_worship",
+    "name": "St. Sebastian Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.3194661,
+    "lng": 73.9843695,
+    "type": "place_of_worship",
+    "name": "St. Sebastian Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.2762142,
+    "lng": 73.9573644,
+    "type": "place_of_worship",
+    "name": "St. Sebastian's Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.30078,
+    "lng": 74.066105,
+    "type": "place_of_worship",
+    "name": "St.Anthony Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.30494,
+    "lng": 74.050224,
+    "type": "place_of_worship",
+    "name": "St.Francis Xavier Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.276296,
+    "lng": 73.96435,
+    "type": "place_of_worship",
+    "name": "Tamil Methodist Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.4513789,
+    "lng": 74.0132507,
+    "type": "attraction",
+    "name": "Tropical Spice Plantation",
+    "name_en": null
+  },
+  {
+    "lat": 15.3479781,
+    "lng": 73.9464745,
+    "type": "attraction",
+    "name": "Udear Springs",
+    "name_en": null
+  },
+  {
+    "lat": 15.3196353,
+    "lng": 73.898934,
+    "type": "beach",
+    "name": "Utorda Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.4334838,
+    "lng": 73.9717081,
+    "type": "place_of_worship",
+    "name": "Venkateshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4672724,
+    "lng": 73.9979742,
+    "type": "place_of_worship",
+    "name": "Vijayadurga Devi Sansthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.27455,
+    "lng": 73.98199,
+    "type": "attraction",
+    "name": "Virginkar Park",
+    "name_en": null
+  },
+  {
+    "lat": 15.4000644,
+    "lng": 74.0036071,
+    "type": "place_of_worship",
+    "name": "Zareshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4070934,
+    "lng": 74.0234672,
+    "type": "attraction",
+    "name": "elephant ferm",
+    "name_en": null
+  },
+  {
+    "lat": 15.4046078,
+    "lng": 74.0032155,
+    "type": "place_of_worship",
+    "name": "maruti temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3741003,
+    "lng": 73.9259669,
+    "type": "attraction",
+    "name": "Abyss Marine Fish Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 15.336471,
+    "lng": 73.9889,
+    "type": "attraction",
+    "name": "Ambora Spring",
+    "name_en": null
+  },
+  {
+    "lat": 15.3876091,
+    "lng": 73.8074469,
+    "type": "beach",
+    "name": "Baina beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.4924784,
+    "lng": 73.956861,
+    "type": "market",
+    "name": "Banastarim Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.339523,
+    "lng": 73.9876,
+    "type": "museum",
+    "name": "Big Foot Cross Museum",
+    "name_en": null
+  },
+  {
+    "lat": 15.354848,
+    "lng": 73.8838044,
+    "type": "beach",
+    "name": "Cansaulim beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2756507,
+    "lng": 73.9137265,
+    "type": "beach",
+    "name": "Colva Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.248037,
+    "lng": 73.950905,
+    "type": "attraction",
+    "name": "DSouza Mansion",
+    "name_en": null
+  },
+  {
+    "lat": 15.273318,
+    "lng": 73.96375,
+    "type": "place_of_worship",
+    "name": "Derasar",
+    "name_en": null
+  },
+  {
+    "lat": 15.2079045,
+    "lng": 73.9326021,
+    "type": "beach",
+    "name": "Fatrade Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2556738,
+    "lng": 74.0518532,
+    "type": "museum",
+    "name": "Fernandes Heritage Home",
+    "name_en": null
+  },
+  {
+    "lat": 15.3760117,
+    "lng": 73.813857,
+    "type": "beach",
+    "name": "Hansa Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.3695964,
+    "lng": 73.861977,
+    "type": "beach",
+    "name": "Hollant Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.3156831,
+    "lng": 73.9861389,
+    "type": "place_of_worship",
+    "name": "Holy Paddy Field Of Raia",
+    "name_en": null
+  },
+  {
+    "lat": 15.2713522,
+    "lng": 73.9598531,
+    "type": "market",
+    "name": "MMC New Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.3502289,
+    "lng": 73.8919606,
+    "type": "attraction",
+    "name": "Maison Rodesa",
+    "name_en": null
+  },
+  {
+    "lat": 15.32193,
+    "lng": 73.939759,
+    "type": "attraction",
+    "name": "Milsim Goa PaintBall",
+    "name_en": null
+  },
+  {
+    "lat": 15.4002785,
+    "lng": 73.7911279,
+    "type": "beach",
+    "name": "Monkey Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2798058,
+    "lng": 73.9625311,
+    "type": "attraction",
+    "name": "Monte Hill Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 15.242618,
+    "lng": 74.03319,
+    "type": "attraction",
+    "name": "Nagesh Gardens",
+    "name_en": null
+  },
+  {
+    "lat": 15.2877172,
+    "lng": 74.0157371,
+    "type": "place_of_worship",
+    "name": "Nossa senhora dos Milagres chapel, monte",
+    "name_en": null
+  },
+  {
+    "lat": 15.2893144,
+    "lng": 73.9543227,
+    "type": "bus_station",
+    "name": "Paolo bus station",
+    "name_en": null
+  },
+  {
+    "lat": 15.2927611,
+    "lng": 73.9623458,
+    "type": "attraction",
+    "name": "Paradise Farm",
+    "name_en": null
+  },
+  {
+    "lat": 15.4066236,
+    "lng": 73.997137,
+    "type": "bus_station",
+    "name": "Ponda Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 15.3132639,
+    "lng": 73.9843011,
+    "type": "market",
+    "name": "Raia Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.2885365,
+    "lng": 73.9503382,
+    "type": "market",
+    "name": "SGPDA Wholesale Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.2172809,
+    "lng": 73.9784491,
+    "type": "attraction",
+    "name": "Socos Farm",
+    "name_en": null
+  },
+  {
+    "lat": 15.391854,
+    "lng": 73.996923,
+    "type": "attraction",
+    "name": "Sonia Shirsat",
+    "name_en": null
+  },
+  {
+    "lat": 15.3010263,
+    "lng": 73.9050309,
+    "type": "beach",
+    "name": "Sunset Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2831,
+    "lng": 73.9765,
+    "type": "museum",
+    "name": "Techspots",
+    "name_en": null
+  },
+  {
+    "lat": 15.3223772,
+    "lng": 73.951471,
+    "type": "attraction",
+    "name": "The village",
+    "name_en": null
+  },
+  {
+    "lat": 15.4000716,
+    "lng": 73.820888,
+    "type": "bus_station",
+    "name": "Vasco KTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.398811,
+    "lng": 73.8107664,
+    "type": "market",
+    "name": "Vasco Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.39848,
+    "lng": 73.8110941,
+    "type": "bus_station",
+    "name": "Vasco Market Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.2006619,
+    "lng": 73.9345138,
+    "type": "beach",
+    "name": "Zalor Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.2066958,
+    "lng": 73.9504861,
+    "type": "bus_station",
+    "name": "Наша Кармона",
+    "name_en": null
+  },
+  {
+    "lat": 15.1809949,
+    "lng": 73.9528974,
+    "type": "bus_station",
+    "name": "Отель Гена",
+    "name_en": null
+  },
+  {
+    "lat": 15.1476999,
+    "lng": 73.950659,
+    "type": "bus_station",
+    "name": "Тупик",
+    "name_en": null
+  }
+]

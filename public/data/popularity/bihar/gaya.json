@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Gaya International Airport",
+    "type": "airport",
+    "lat": 24.742928,
+    "lng": 84.9521689,
+    "popularity": 3
+  },
+  {
+    "name": "Gaya Abandoned Airbase",
+    "type": "airport",
+    "lat": 24.6121635,
+    "lng": 84.9046001,
+    "popularity": 2
+  },
+  {
+    "name": "Maa Mangla Gauri Temple",
+    "type": "attraction",
+    "lat": 24.7749497,
+    "lng": 85.0024913,
+    "popularity": 2
+  },
+  {
+    "name": "Buddhavana",
+    "type": "attraction",
+    "lat": 24.9254246,
+    "lng": 85.2430087,
+    "popularity": 1
+  },
+  {
+    "name": "Jamune",
+    "type": "attraction",
+    "lat": 24.8414307,
+    "lng": 84.9430119,
+    "popularity": 1
+  },
+  {
+    "name": "Shaiv Math",
+    "type": "attraction",
+    "lat": 24.6974246,
+    "lng": 84.9941017,
+    "popularity": 1
+  },
+  {
+    "name": "Totoro tree",
+    "type": "attraction",
+    "lat": 24.7161961,
+    "lng": 85.0127849,
+    "popularity": 1
+  },
+  {
+    "name": "Bodhgaya Bus Stand",
+    "type": "bus_station",
+    "lat": 24.697618,
+    "lng": 84.9882791,
+    "popularity": 2
+  },
+  {
+    "name": "DO NOT BOOK THE BUS TO VARANASI, TAKE THE TRAIN",
+    "type": "bus_station",
+    "lat": 24.6973381,
+    "lng": 84.9882919,
+    "popularity": 2
+  },
+  {
+    "name": "Rickshaw Station",
+    "type": "bus_station",
+    "lat": 24.8011459,
+    "lng": 84.9996801,
+    "popularity": 2
+  },
+  {
+    "name": "Rickshaw Station to Bodhgaya",
+    "type": "bus_station",
+    "lat": 24.8037334,
+    "lng": 85.0004914,
+    "popularity": 2
+  },
+  {
+    "name": "Rickshaw Station to Gaya",
+    "type": "bus_station",
+    "lat": 24.6978557,
+    "lng": 84.9932828,
+    "popularity": 2
+  },
+  {
+    "name": "1 India Family Mart",
+    "type": "market",
+    "lat": 24.9368169,
+    "lng": 84.8500624,
+    "popularity": 1
+  },
+  {
+    "name": "Araya complex",
+    "type": "market",
+    "lat": 24.6937651,
+    "lng": 84.9858384,
+    "popularity": 1
+  },
+  {
+    "name": "Bodhgaya Main Market",
+    "type": "market",
+    "lat": 24.6964134,
+    "lng": 84.9926045,
+    "popularity": 1
+  },
+  {
+    "name": "Mahabodhi Shopping Complex",
+    "type": "market",
+    "lat": 24.6943291,
+    "lng": 84.9792771,
+    "popularity": 1
+  },
+  {
+    "name": "Veg/Fruits market",
+    "type": "market",
+    "lat": 24.6985457,
+    "lng": 84.992448,
+    "popularity": 1
+  },
+  {
+    "name": "Archaeological Museum of Bodhgaya",
+    "type": "museum",
+    "lat": 24.6947222,
+    "lng": 84.9872222,
+    "popularity": 2
+  },
+  {
+    "name": "Archaeological Museum",
+    "type": "museum",
+    "lat": 24.6948394,
+    "lng": 84.9874638,
+    "popularity": 1
+  },
+  {
+    "name": "Prachin Bharat Multimedia Museum",
+    "type": "museum",
+    "lat": 24.6971356,
+    "lng": 84.9913411,
+    "popularity": 1
+  },
+  {
+    "name": "Gaya Junction",
+    "type": "station",
+    "lat": 24.8035189,
+    "lng": 84.9994253,
+    "popularity": 3
+  },
+  {
+    "name": "Bela",
+    "type": "station",
+    "lat": 24.9798392,
+    "lng": 84.9816711,
+    "popularity": 2
+  },
+  {
+    "name": "Manpur Junction",
+    "type": "station",
+    "lat": 24.8068737,
+    "lng": 85.0447342,
+    "popularity": 2
+  },
+  {
+    "name": "Chakand Railway Station",
+    "type": "station",
+    "lat": 24.8913954,
+    "lng": 84.9956278,
+    "popularity": 2
+  },
+  {
+    "name": "Gurpa",
+    "type": "station",
+    "lat": 24.5613537,
+    "lng": 85.2984988,
+    "popularity": 2
+  },
+  {
+    "name": "Mahabodhi Temple",
+    "type": "place_of_worship",
+    "lat": 24.6959302,
+    "lng": 84.9913903,
+    "popularity": 3
+  },
+  {
+    "name": "Vishnupad Temple, Gaya",
+    "type": "place_of_worship",
+    "lat": 24.6103,
+    "lng": 85.0092,
+    "popularity": 3
+  },
+  {
+    "name": "Sujata Stupa",
+    "type": "place_of_worship",
+    "lat": 24.6979013,
+    "lng": 85.0033849,
+    "popularity": 2
+  },
+  {
+    "name": "Chatta Masjid",
+    "type": "place_of_worship",
+    "lat": 24.7955556,
+    "lng": 85.0080556,
+    "popularity": 2
+  },
+  {
+    "name": "Koncheswar Mahadev temple",
+    "type": "place_of_worship",
+    "lat": 24.93,
+    "lng": 84.77,
+    "popularity": 2
+  }
+]

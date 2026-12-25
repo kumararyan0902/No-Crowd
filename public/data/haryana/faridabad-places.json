@@ -1,0 +1,506 @@
+[
+  {
+    "lat": 28.34104,
+    "lng": 77.31919,
+    "type": "attraction",
+    "name": "Nahar Singh Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.309017,
+    "lng": 77.1680459,
+    "type": "attraction",
+    "name": "Abandoned Stone Mine",
+    "name_en": null
+  },
+  {
+    "lat": 28.4198748,
+    "lng": 77.3254089,
+    "type": "attraction",
+    "name": "Balmiki Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.421765,
+    "lng": 77.3268451,
+    "type": "attraction",
+    "name": "Chungi Local Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.4191486,
+    "lng": 77.3243679,
+    "type": "attraction",
+    "name": "Saini Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.3411774,
+    "lng": 77.3150482,
+    "type": "bus_station",
+    "name": "Ballabgarh",
+    "name_en": null
+  },
+  {
+    "lat": 28.3864782,
+    "lng": 77.2989423,
+    "type": "bus_station",
+    "name": "Faridabad Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.469708,
+    "lng": 77.3072647,
+    "type": "market",
+    "name": "Crown Interiorz Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.387295,
+    "lng": 77.311832,
+    "type": "market",
+    "name": "Pacific Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.383516,
+    "lng": 77.3144145,
+    "type": "market",
+    "name": "Parsvnath City",
+    "name_en": null
+  },
+  {
+    "lat": 28.4146098,
+    "lng": 77.3541266,
+    "type": "market",
+    "name": "Rps Central Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.455192,
+    "lng": 77.3158231,
+    "type": "market",
+    "name": "SLF Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.3402623,
+    "lng": 77.3121997,
+    "type": "station",
+    "name": "Ballabgarh",
+    "name_en": null
+  },
+  {
+    "lat": 28.3859443,
+    "lng": 77.3134342,
+    "type": "station",
+    "name": "Bata Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.4107617,
+    "lng": 77.3070774,
+    "type": "station",
+    "name": "Faridabad",
+    "name_en": null
+  },
+  {
+    "lat": 28.3700785,
+    "lng": 77.3149229,
+    "type": "station",
+    "name": "Escorts Mujesar",
+    "name_en": null
+  },
+  {
+    "lat": 28.3546659,
+    "lng": 77.3162474,
+    "type": "station",
+    "name": "Sant Surdas (Sihi)",
+    "name_en": null
+  },
+  {
+    "lat": 28.3871767,
+    "lng": 77.1581603,
+    "type": "place_of_worship",
+    "name": "Bani Dham",
+    "name_en": null
+  },
+  {
+    "lat": 28.4099595,
+    "lng": 77.3156263,
+    "type": "place_of_worship",
+    "name": "Geeta Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4342953,
+    "lng": 77.3242079,
+    "type": "place_of_worship",
+    "name": "Gurdwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.4054199,
+    "lng": 77.325904,
+    "type": "place_of_worship",
+    "name": "Jain Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4342916,
+    "lng": 77.3244236,
+    "type": "place_of_worship",
+    "name": "Kalka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3976584,
+    "lng": 77.3123558,
+    "type": "station",
+    "name": "Neelam Chowk Ajronda",
+    "name_en": null
+  },
+  {
+    "lat": 28.340002,
+    "lng": 77.3164509,
+    "type": "station",
+    "name": "Raja Nahar Singh",
+    "name_en": null
+  },
+  {
+    "lat": 28.377372,
+    "lng": 77.3094718,
+    "type": "station",
+    "name": "Faridabad New Town",
+    "name_en": null
+  },
+  {
+    "lat": 28.4781954,
+    "lng": 77.3048167,
+    "type": "station",
+    "name": "Sarai Metro Station",
+    "name_en": null
+  },
+  {
+    "lat": 28.4382044,
+    "lng": 77.3090567,
+    "type": "station",
+    "name": "Sector 28",
+    "name_en": null
+  },
+  {
+    "lat": 28.4484859,
+    "lng": 77.308129,
+    "type": "station",
+    "name": "Mewala Maharajpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.4108899,
+    "lng": 77.3114153,
+    "type": "station",
+    "name": "Old Faridabad",
+    "name_en": null
+  },
+  {
+    "lat": 28.4227134,
+    "lng": 77.3103481,
+    "type": "station",
+    "name": "Badhkal Mor",
+    "name_en": null
+  },
+  {
+    "lat": 28.4576882,
+    "lng": 77.3074004,
+    "type": "station",
+    "name": "N.H.P.C. Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.4399996,
+    "lng": 77.3980873,
+    "type": "station",
+    "name": "New Faridabad",
+    "name_en": null
+  },
+  {
+    "lat": 28.3676434,
+    "lng": 77.3249198,
+    "type": "place_of_worship",
+    "name": "Gurdwara Singh Sabha",
+    "name_en": null
+  },
+  {
+    "lat": 28.4137191,
+    "lng": 77.3264262,
+    "type": "place_of_worship",
+    "name": "Hari Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3274168,
+    "lng": 77.329405,
+    "type": "place_of_worship",
+    "name": "Madrsa Makhzun-ul-uloom Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 28.3636031,
+    "lng": 77.3303139,
+    "type": "place_of_worship",
+    "name": "Nageshwari Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.328033,
+    "lng": 77.32762,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4936574,
+    "lng": 77.3500145,
+    "type": "place_of_worship",
+    "name": "拘樓瘦 劒磨瑟曇拘樓都邑（Kurusu Kammāssadhamma）",
+    "name_en": null
+  },
+  {
+    "lat": 28.3846567,
+    "lng": 77.3760132,
+    "type": "place_of_worship",
+    "name": "DURGA MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 28.3780528,
+    "lng": 77.2994956,
+    "type": "place_of_worship",
+    "name": "Faridabad Kali Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.3948571,
+    "lng": 77.2787869,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shri Guru Singh Sabha",
+    "name_en": null
+  },
+  {
+    "lat": 28.38418,
+    "lng": 77.3683996,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4017784,
+    "lng": 77.3791236,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.410296,
+    "lng": 77.2363892,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3862922,
+    "lng": 77.2870917,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3639878,
+    "lng": 77.3292782,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.357049,
+    "lng": 77.3336881,
+    "type": "place_of_worship",
+    "name": "Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4235613,
+    "lng": 77.2716651,
+    "type": "place_of_worship",
+    "name": "Parson Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3843241,
+    "lng": 77.3765823,
+    "type": "place_of_worship",
+    "name": "Prachin Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3860515,
+    "lng": 77.3461044,
+    "type": "place_of_worship",
+    "name": "Prachin Hanuman Mandir Pahladpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.3831518,
+    "lng": 77.3778334,
+    "type": "place_of_worship",
+    "name": "Prachin Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3816115,
+    "lng": 77.3769166,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3864671,
+    "lng": 77.3169386,
+    "type": "market",
+    "name": "SRS multiplex",
+    "name_en": null
+  },
+  {
+    "lat": 28.4142653,
+    "lng": 77.3540112,
+    "type": "place_of_worship",
+    "name": "Savana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.3822281,
+    "lng": 77.3742609,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4008646,
+    "lng": 77.3752761,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4031206,
+    "lng": 77.3473843,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3841272,
+    "lng": 77.3439076,
+    "type": "place_of_worship",
+    "name": "Shri Balaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4045056,
+    "lng": 77.2654895,
+    "type": "place_of_worship",
+    "name": "Shri Hanumaan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3867581,
+    "lng": 77.3140404,
+    "type": "market",
+    "name": "Station 1",
+    "name_en": null
+  },
+  {
+    "lat": 28.424027,
+    "lng": 77.3025404,
+    "type": "place_of_worship",
+    "name": "ram",
+    "name_en": null
+  },
+  {
+    "lat": 28.4831353,
+    "lng": 77.2860833,
+    "type": "place_of_worship",
+    "name": "satkunda mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4840103,
+    "lng": 77.2842362,
+    "type": "place_of_worship",
+    "name": "siddhkunda mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.3986667,
+    "lng": 77.3519559,
+    "type": "market",
+    "name": "Bihari market",
+    "name_en": null
+  },
+  {
+    "lat": 28.3869422,
+    "lng": 77.3544733,
+    "type": "market",
+    "name": "COIFFEUR FASHIONS",
+    "name_en": null
+  },
+  {
+    "lat": 28.3813993,
+    "lng": 77.3007214,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.4334522,
+    "lng": 77.3215247,
+    "type": "market",
+    "name": "Huda Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.3871671,
+    "lng": 77.3550639,
+    "type": "market",
+    "name": "Jai Mart One Stop Shopping",
+    "name_en": null
+  },
+  {
+    "lat": 28.3868949,
+    "lng": 77.353164,
+    "type": "market",
+    "name": "Liberty Exclusive showroom",
+    "name_en": null
+  },
+  {
+    "lat": 28.3819609,
+    "lng": 77.3007351,
+    "type": "market",
+    "name": "No 1 market",
+    "name_en": null
+  },
+  {
+    "lat": 28.3832666,
+    "lng": 77.3021241,
+    "type": "place_of_worship",
+    "name": "Santa ka Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.3847673,
+    "lng": 77.2980019,
+    "type": "place_of_worship",
+    "name": "Vaishno Devi Temple",
+    "name_en": null
+  }
+]

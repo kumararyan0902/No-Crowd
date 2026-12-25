@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Mishriskh Bus Stop",
+    "type": "bus_station",
+    "lat": 27.2887026,
+    "lng": 80.834859,
+    "popularity": 2
+  },
+  {
+    "name": "Sitapur Bus Stop",
+    "type": "bus_station",
+    "lat": 27.5625968,
+    "lng": 80.687855,
+    "popularity": 2
+  },
+  {
+    "name": "Firstcry",
+    "type": "market",
+    "lat": 27.572646,
+    "lng": 80.6740487,
+    "popularity": 1
+  },
+  {
+    "name": "gorrila stoppage mall",
+    "type": "market",
+    "lat": 27.5700138,
+    "lng": 80.6724232,
+    "popularity": 1
+  },
+  {
+    "name": "Sitapur Cantonment",
+    "type": "station",
+    "lat": 27.5573731,
+    "lng": 80.6994313,
+    "popularity": 2
+  },
+  {
+    "name": "Sitapur City Junction",
+    "type": "station",
+    "lat": 27.5840151,
+    "lng": 80.6801746,
+    "popularity": 2
+  },
+  {
+    "name": "Barai Jalalpur",
+    "type": "station",
+    "lat": 27.4509558,
+    "lng": 80.7986302,
+    "popularity": 2
+  },
+  {
+    "name": "Biswan",
+    "type": "station",
+    "lat": 27.4888359,
+    "lng": 80.9913959,
+    "popularity": 2
+  },
+  {
+    "name": "Hempur",
+    "type": "station",
+    "lat": 27.6165413,
+    "lng": 80.5707071,
+    "popularity": 2
+  },
+  {
+    "name": "Devi mandir",
+    "type": "place_of_worship",
+    "lat": 27.5700119,
+    "lng": 80.6738672,
+    "popularity": 1
+  },
+  {
+    "name": "Sankatmochan Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 27.2899479,
+    "lng": 80.8374164,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Sidheshwara Temple",
+    "type": "place_of_worship",
+    "lat": 27.2792158,
+    "lng": 80.8336272,
+    "popularity": 1
+  },
+  {
+    "name": "valmiki temple",
+    "type": "place_of_worship",
+    "lat": 27.5731218,
+    "lng": 80.6741,
+    "popularity": 1
+  }
+]

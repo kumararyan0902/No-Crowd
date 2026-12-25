@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Main Market",
+    "type": "market",
+    "lat": 27.2781368,
+    "lon": 74.492088,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "dev mall",
+    "type": "market",
+    "lat": 26.8896541,
+    "lon": 74.7742727,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Choti Khatu",
+    "type": "station",
+    "lat": 27.1561918,
+    "lon": 74.3574386,
+    "wikidata": "Q31292381",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Didwana",
+    "type": "station",
+    "lat": 27.4061158,
+    "lon": 74.5577959,
+    "wikidata": "Q31293801",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ladnun",
+    "type": "station",
+    "lat": 27.6433883,
+    "lon": 74.4053905,
+    "wikidata": "Q62004816",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Makrana Junction",
+    "type": "station",
+    "lat": 27.0371442,
+    "lon": 74.7251954,
+    "wikidata": "Q63371732",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Parbatsar City",
+    "type": "station",
+    "lat": 26.8885329,
+    "lon": 74.762621,
+    "wikidata": "Q85792209",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Baba Ramdev Temple Dhananwa",
+    "type": "worship",
+    "lat": 27.1531934,
+    "lon": 74.5511598,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "MASJID RAHMANIYA",
+    "type": "worship",
+    "lat": 27.2769841,
+    "lon": 74.4892472,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Siv Mandir Dhananwa",
+    "type": "worship",
+    "lat": 27.1461374,
+    "lon": 74.5432285,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sri Goga Ji Tample Dhananwa",
+    "type": "worship",
+    "lat": 27.1527403,
+    "lon": 74.5505794,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "THAKURJI MAHARAJ TEMPLE",
+    "type": "worship",
+    "lat": 27.5328898,
+    "lon": 74.6729374,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

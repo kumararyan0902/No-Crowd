@@ -1,0 +1,653 @@
+[
+  {
+    "lat": 17.9140552,
+    "lng": 79.6036086,
+    "type": "airport",
+    "name": "Warangal Airport",
+    "name_en": null
+  },
+  {
+    "lat": 17.9572222,
+    "lng": 79.6144444,
+    "type": "attraction",
+    "name": "Warangal Fort",
+    "name_en": null
+  },
+  {
+    "lat": 18.0065381,
+    "lng": 79.5999651,
+    "type": "attraction",
+    "name": "Chinna waddepalli lake",
+    "name_en": null
+  },
+  {
+    "lat": 17.7972456,
+    "lng": 79.803451,
+    "type": "bus_station",
+    "name": "Nekkonda Bus station",
+    "name_en": null
+  },
+  {
+    "lat": 17.9745457,
+    "lng": 79.6053476,
+    "type": "bus_station",
+    "name": "TGSRTC  Bus Station , Warangal",
+    "name_en": null
+  },
+  {
+    "lat": 17.9739631,
+    "lng": 79.6062339,
+    "type": "bus_station",
+    "name": "TGSRTC Bus Station ( Near Warangal Railway Station ) , Warangal",
+    "name_en": null
+  },
+  {
+    "lat": 17.9253725,
+    "lng": 79.8862352,
+    "type": "bus_station",
+    "name": "TGSRTC Bus Station , Narsampet",
+    "name_en": null
+  },
+  {
+    "lat": 17.978243,
+    "lng": 79.5958467,
+    "type": "market",
+    "name": "Kasam pullaiaha cloth store",
+    "name_en": null
+  },
+  {
+    "lat": 17.9929515,
+    "lng": 79.591846,
+    "type": "market",
+    "name": "Unlimited mall",
+    "name_en": null
+  },
+  {
+    "lat": 17.9953189,
+    "lng": 79.6275664,
+    "type": "market",
+    "name": "Warangal Agriculture Market Yard",
+    "name_en": null
+  },
+  {
+    "lat": 17.9766813,
+    "lng": 79.5979053,
+    "type": "market",
+    "name": "kasam pullaiah wedding mall",
+    "name_en": null
+  },
+  {
+    "lat": 17.9769961,
+    "lng": 79.5979518,
+    "type": "market",
+    "name": "vibhav shooping centre",
+    "name_en": null
+  },
+  {
+    "lat": 17.9732956,
+    "lng": 79.6056068,
+    "type": "station",
+    "name": "Warangal",
+    "name_en": null
+  },
+  {
+    "lat": 17.9143947,
+    "lng": 79.7021653,
+    "type": "station",
+    "name": "Chintalpalli",
+    "name_en": null
+  },
+  {
+    "lat": 17.7948976,
+    "lng": 79.8045425,
+    "type": "station",
+    "name": "Nekkonda",
+    "name_en": null
+  },
+  {
+    "lat": 17.9492437,
+    "lng": 79.6703436,
+    "type": "station",
+    "name": "Vanchanagiri",
+    "name_en": null
+  },
+  {
+    "lat": 17.8611024,
+    "lng": 79.7472827,
+    "type": "station",
+    "name": "Yelgur",
+    "name_en": null
+  },
+  {
+    "lat": 17.975805,
+    "lng": 79.6044019,
+    "type": "place_of_worship",
+    "name": "Govinda Rajula Gutta",
+    "name_en": null
+  },
+  {
+    "lat": 18.0136111,
+    "lng": 79.6561111,
+    "type": "place_of_worship",
+    "name": "Ekaveera Ellamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.95549,
+    "lng": 79.61518,
+    "type": "place_of_worship",
+    "name": "Shambunigudi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9555917,
+    "lng": 79.6159417,
+    "type": "place_of_worship",
+    "name": "Shiva temple in South",
+    "name_en": null
+  },
+  {
+    "lat": 17.95762,
+    "lng": 79.60936,
+    "type": "place_of_worship",
+    "name": "Shiva temple, Warangal Fort",
+    "name_en": null
+  },
+  {
+    "lat": 17.95445,
+    "lng": 79.61816,
+    "type": "place_of_worship",
+    "name": "Shivalayam Temple Ekashila gutta",
+    "name_en": null
+  },
+  {
+    "lat": 17.6487461,
+    "lng": 79.5485331,
+    "type": "place_of_worship",
+    "name": "Masjid Mubarak",
+    "name_en": null
+  },
+  {
+    "lat": 17.9528795,
+    "lng": 79.7956838,
+    "type": "place_of_worship",
+    "name": "Sri Anjaneya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9618681,
+    "lng": 79.6035626,
+    "type": "place_of_worship",
+    "name": "pochamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7070947,
+    "lng": 79.610147,
+    "type": "place_of_worship",
+    "name": "Aalamgeer Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.6548006,
+    "lng": 79.5752027,
+    "type": "place_of_worship",
+    "name": "Durgamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7946407,
+    "lng": 79.8454453,
+    "type": "place_of_worship",
+    "name": "Hanumaan Temple, Suripally",
+    "name_en": null
+  },
+  {
+    "lat": 17.9554758,
+    "lng": 79.6209112,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7282895,
+    "lng": 79.7251294,
+    "type": "place_of_worship",
+    "name": "Khankha e Mohammadi, Kalleda",
+    "name_en": null
+  },
+  {
+    "lat": 17.91558,
+    "lng": 79.901037,
+    "type": "place_of_worship",
+    "name": "Peddamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9548815,
+    "lng": 79.6283101,
+    "type": "place_of_worship",
+    "name": "Peddamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9556695,
+    "lng": 79.6229994,
+    "type": "place_of_worship",
+    "name": "Pocgamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8367629,
+    "lng": 79.8448797,
+    "type": "place_of_worship",
+    "name": "Rakshana Jyothi O'HOG Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.9969209,
+    "lng": 79.6440674,
+    "type": "place_of_worship",
+    "name": "Reddypalem Church",
+    "name_en": null
+  },
+  {
+    "lat": 18.0051472,
+    "lng": 79.6111367,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9691179,
+    "lng": 79.6245709,
+    "type": "place_of_worship",
+    "name": "Siyonu Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.9882506,
+    "lng": 79.591611,
+    "type": "place_of_worship",
+    "name": "Sri Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9165412,
+    "lng": 79.899545,
+    "type": "place_of_worship",
+    "name": "Sri Venugopalaswamy Temple, Dwarakapet",
+    "name_en": null
+  },
+  {
+    "lat": 17.8804064,
+    "lng": 79.9124586,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9798636,
+    "lng": 79.6099693,
+    "type": "place_of_worship",
+    "name": "hanuman",
+    "name_en": null
+  },
+  {
+    "lat": 17.6520525,
+    "lng": 79.5507291,
+    "type": "place_of_worship",
+    "name": "katrapally shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.8360639,
+    "lng": 79.7853857,
+    "type": "place_of_worship",
+    "name": "pochamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 18.0010416,
+    "lng": 79.61148,
+    "type": "place_of_worship",
+    "name": "pochamma temple Deshaipet",
+    "name_en": null
+  },
+  {
+    "lat": 17.9541034,
+    "lng": 79.6737238,
+    "type": "place_of_worship",
+    "name": "sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9826929,
+    "lng": 79.6178577,
+    "type": "place_of_worship",
+    "name": "sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8347068,
+    "lng": 79.7865198,
+    "type": "place_of_worship",
+    "name": "sri anjaneyaswami temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9818293,
+    "lng": 79.6060163,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 18.0473864,
+    "lng": 79.7632161,
+    "type": "place_of_worship",
+    "name": "venkateshwara swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9762549,
+    "lng": 79.6005345,
+    "type": "place_of_worship",
+    "name": "Akarapu temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9688493,
+    "lng": 79.6015357,
+    "type": "place_of_worship",
+    "name": "Anjaneya swami temple, warangal",
+    "name_en": null
+  },
+  {
+    "lat": 17.9858272,
+    "lng": 79.5957961,
+    "type": "place_of_worship",
+    "name": "Bodrai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7019539,
+    "lng": 79.4990975,
+    "type": "place_of_worship",
+    "name": "CHURCH",
+    "name_en": null
+  },
+  {
+    "lat": 17.7018355,
+    "lng": 79.4987622,
+    "type": "place_of_worship",
+    "name": "DURGAMATHA TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 17.9876553,
+    "lng": 79.5914129,
+    "type": "place_of_worship",
+    "name": "Eidgah",
+    "name_en": null
+  },
+  {
+    "lat": 17.9762369,
+    "lng": 79.6132551,
+    "type": "place_of_worship",
+    "name": "Hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 18.0240927,
+    "lng": 79.8658297,
+    "type": "place_of_worship",
+    "name": "Hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9788891,
+    "lng": 79.595733,
+    "type": "place_of_worship",
+    "name": "Jain temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9878665,
+    "lng": 79.5938642,
+    "type": "place_of_worship",
+    "name": "Madina masjud",
+    "name_en": null
+  },
+  {
+    "lat": 17.9569743,
+    "lng": 79.6013502,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.9912017,
+    "lng": 79.6080644,
+    "type": "place_of_worship",
+    "name": "Masjid Zia",
+    "name_en": null
+  },
+  {
+    "lat": 17.989946,
+    "lng": 79.5975975,
+    "type": "place_of_worship",
+    "name": "Nagamayya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9545565,
+    "lng": 79.5983121,
+    "type": "place_of_worship",
+    "name": "Nagendra Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8053775,
+    "lng": 79.8071908,
+    "type": "place_of_worship",
+    "name": "Panchamuka anjaneyaswami temple",
+    "name_en": null
+  },
+  {
+    "lat": 18.0051811,
+    "lng": 79.6115636,
+    "type": "place_of_worship",
+    "name": "Rajarajeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9914805,
+    "lng": 79.5912602,
+    "type": "place_of_worship",
+    "name": "Rajarajeswari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9774916,
+    "lng": 79.5954817,
+    "type": "place_of_worship",
+    "name": "Ram Lingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9707974,
+    "lng": 79.5975147,
+    "type": "place_of_worship",
+    "name": "Renuka yellamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9696083,
+    "lng": 79.6027706,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9634123,
+    "lng": 79.6009145,
+    "type": "place_of_worship",
+    "name": "Sai baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.8922501,
+    "lng": 79.707733,
+    "type": "place_of_worship",
+    "name": "Shivalayam Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9862473,
+    "lng": 79.5944088,
+    "type": "place_of_worship",
+    "name": "Sri Bhogeshwara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9228518,
+    "lng": 79.5884209,
+    "type": "place_of_worship",
+    "name": "Sri sitarama temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9806697,
+    "lng": 79.5954605,
+    "type": "place_of_worship",
+    "name": "Venkateshwara swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9865225,
+    "lng": 79.6020925,
+    "type": "place_of_worship",
+    "name": "ahle hadees masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.9562049,
+    "lng": 79.6006561,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 18.0084861,
+    "lng": 79.5962331,
+    "type": "place_of_worship",
+    "name": "hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9853134,
+    "lng": 79.5992123,
+    "type": "place_of_worship",
+    "name": "masjid kausar",
+    "name_en": null
+  },
+  {
+    "lat": 17.8526239,
+    "lng": 79.8881317,
+    "type": "place_of_worship",
+    "name": "st.peters church",
+    "name_en": null
+  },
+  {
+    "lat": 17.9842388,
+    "lng": 79.611424,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9818541,
+    "lng": 79.605523,
+    "type": "place_of_worship",
+    "name": "yellamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.7011837,
+    "lng": 79.4987481,
+    "type": "place_of_worship",
+    "name": "HANUMAN TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 17.7003606,
+    "lng": 79.4976611,
+    "type": "place_of_worship",
+    "name": "Hebron church",
+    "name_en": null
+  },
+  {
+    "lat": 17.7025706,
+    "lng": 79.4997134,
+    "type": "place_of_worship",
+    "name": "SHIVALAYAM",
+    "name_en": null
+  },
+  {
+    "lat": 17.9284356,
+    "lng": 79.8916729,
+    "type": "place_of_worship",
+    "name": "Shivanjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9292275,
+    "lng": 79.8911206,
+    "type": "place_of_worship",
+    "name": "Venkateshwara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9778066,
+    "lng": 79.6068211,
+    "type": "market",
+    "name": "Warangal fruit market",
+    "name_en": null
+  },
+  {
+    "lat": 17.9772011,
+    "lng": 79.6058746,
+    "type": "market",
+    "name": "Warangal vegetable market",
+    "name_en": null
+  },
+  {
+    "lat": 17.7024192,
+    "lng": 79.5004868,
+    "type": "place_of_worship",
+    "name": "YELLAMMA TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 17.6996623,
+    "lng": 79.4987296,
+    "type": "place_of_worship",
+    "name": "ganesh temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.9759912,
+    "lng": 79.6065135,
+    "type": "market",
+    "name": "market",
+    "name_en": null
+  },
+  {
+    "lat": 17.9858296,
+    "lng": 79.5997549,
+    "type": "market",
+    "name": "noorie wedding shop",
+    "name_en": null
+  }
+]

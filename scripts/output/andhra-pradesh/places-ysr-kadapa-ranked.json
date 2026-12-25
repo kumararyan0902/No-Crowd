@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Kadapa Airport",
+    "type": "airport",
+    "lat": 14.5155762,
+    "lon": 78.7637969,
+    "wikidata": "Q1657734",
+    "sitelinks": 18,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gandikota Fort",
+    "type": "attraction",
+    "lat": 14.8133184,
+    "lon": 78.2874575,
+    "wikidata": "Q17351034",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Siddavatam Fort",
+    "lat": 14.4664222,
+    "lon": 78.9659417,
+    "wikidata": "Q17351089",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Grand canyon of India",
+    "type": "attraction",
+    "lat": 14.8220904,
+    "lon": 78.2817146,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Penner river view",
+    "type": "attraction",
+    "lat": 14.8186261,
+    "lon": 78.2858638,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station , Badvel",
+    "type": "bus_station",
+    "lat": 14.7363285,
+    "lon": 79.0609815,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station , Jammalamagudu",
+    "type": "bus_station",
+    "lat": 14.8414879,
+    "lon": 78.3865348,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station , Porumamilla",
+    "type": "bus_station",
+    "lat": 15.0012671,
+    "lon": 78.9909667,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station , Rajampeta",
+    "type": "bus_station",
+    "lat": 14.2000507,
+    "lon": 79.1550117,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mydukuru Bypass Bus Stop",
+    "type": "bus_station",
+    "lat": 14.7274987,
+    "lon": 78.7220865,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "market",
+    "type": "market",
+    "lat": 14.7498834,
+    "lon": 78.5526412,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bhagwan Mahavir Government Museum",
+    "lat": 14.4633333,
+    "lon": 78.8202778,
+    "wikidata": "Q19457346",
+    "sitelinks": 6,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kadapa",
+    "type": "station",
+    "lat": 14.4515672,
+    "lon": 78.8292776,
+    "wikidata": "Q19891649",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Yerraguntla",
+    "type": "station",
+    "lat": 14.6435681,
+    "lon": 78.5338218,
+    "wikidata": "Q28174197",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Proddatur",
+    "type": "station",
+    "lat": 14.7585646,
+    "lon": 78.5221237,
+    "wikidata": "Q30592927",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jammalamadugu",
+    "type": "station",
+    "lat": 14.8473392,
+    "lon": 78.3978127,
+    "wikidata": "Q29830552",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Razampet",
+    "type": "station",
+    "lat": 14.1856468,
+    "lon": 79.1523043,
+    "wikidata": "Q63369547",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sri Kodandrama Swamy Temple, Vontimitta",
+    "lat": 14.3936944,
+    "lon": 79.0270833,
+    "wikidata": "Q17351083",
+    "sitelinks": 8,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Ameen Peer Dargah",
+    "type": "worship",
+    "lat": 14.4863142,
+    "lon": 78.8234828,
+    "wikidata": "Q4742117",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Anjaneya Swami Temple",
+    "type": "worship",
+    "lat": 14.3232591,
+    "lon": 78.4875395,
+    "wikidata": "Q17053328",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Madhavaraya Temple",
+    "type": "worship",
+    "lat": 14.8132581,
+    "lon": 78.283896,
+    "wikidata": "Q17351044",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Pushpagiri Group of Temples",
+    "lat": 14.594211,
+    "lon": 78.760175,
+    "wikidata": "Q19895539",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

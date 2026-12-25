@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Begumpet Airport",
+    "type": "airport",
+    "lat": 17.4540314,
+    "lng": 78.469673,
+    "popularity": 3
+  },
+  {
+    "name": "Charminar",
+    "type": "attraction",
+    "lat": 17.3616024,
+    "lng": 78.4746421,
+    "popularity": 3
+  },
+  {
+    "name": "Golconda Fort",
+    "type": "attraction",
+    "lat": 17.3833665,
+    "lng": 78.4010991,
+    "popularity": 3
+  },
+  {
+    "name": "Hussain Sagar",
+    "type": "attraction",
+    "lat": 17.4229112,
+    "lng": 78.475421,
+    "popularity": 3
+  },
+  {
+    "name": "Falaknuma Palace",
+    "type": "attraction",
+    "lat": 17.3318413,
+    "lng": 78.4658488,
+    "popularity": 3
+  },
+  {
+    "name": "Chowmahalla Palace",
+    "type": "attraction",
+    "lat": 17.3575817,
+    "lng": 78.4717055,
+    "popularity": 3
+  },
+  {
+    "name": "Mahatma Gandhi Bus Station",
+    "type": "bus_station",
+    "lat": 17.3781414,
+    "lng": 78.485106,
+    "popularity": 2
+  },
+  {
+    "name": "Amberpet Bus Station",
+    "type": "bus_station",
+    "lat": 17.3902632,
+    "lng": 78.5164812,
+    "popularity": 2
+  },
+  {
+    "name": "Secunderabad",
+    "type": "bus_station",
+    "lat": 17.4359536,
+    "lng": 78.5000501,
+    "popularity": 2
+  },
+  {
+    "name": "TGSRTC Bus Station , Rathifile ( Secundrabad )",
+    "type": "bus_station",
+    "lat": 17.4346769,
+    "lng": 78.5047567,
+    "popularity": 2
+  },
+  {
+    "name": "Telecom colony, Gachi bowli",
+    "type": "bus_station",
+    "lat": 17.3955153,
+    "lng": 78.4320489,
+    "popularity": 2
+  },
+  {
+    "name": "Moazzam Jahi Market",
+    "type": "market",
+    "lat": 17.384147,
+    "lng": 78.475133,
+    "popularity": 2
+  },
+  {
+    "name": "Laad Bazaar",
+    "type": "market",
+    "lat": 17.3625084,
+    "lng": 78.4729754,
+    "popularity": 2
+  },
+  {
+    "name": "BadiChowdi Market",
+    "type": "market",
+    "lat": 17.3883755,
+    "lng": 78.4877854,
+    "popularity": 2
+  },
+  {
+    "name": "GVK One",
+    "type": "market",
+    "lat": 17.4192847,
+    "lng": 78.4484789,
+    "popularity": 2
+  },
+  {
+    "name": "monda market",
+    "type": "market",
+    "lat": 17.4353394,
+    "lng": 78.4973474,
+    "popularity": 2
+  },
+  {
+    "name": "Salar Jung Museum",
+    "type": "museum",
+    "lat": 17.371392,
+    "lng": 78.4801498,
+    "popularity": 3
+  },
+  {
+    "name": "Telangana State Archaeology Museum",
+    "type": "museum",
+    "lat": 17.385044,
+    "lng": 78.486671,
+    "popularity": 3
+  },
+  {
+    "name": "B M Birla Science Museum",
+    "type": "museum",
+    "lat": 17.4033125,
+    "lng": 78.4695283,
+    "popularity": 2
+  },
+  {
+    "name": "Sudha Cars Museum",
+    "type": "museum",
+    "lat": 17.3569907,
+    "lng": 78.4544072,
+    "popularity": 2
+  },
+  {
+    "name": "The Nizam's Museum",
+    "type": "museum",
+    "lat": 17.365044,
+    "lng": 78.4832699,
+    "popularity": 2
+  },
+  {
+    "name": "Secunderabad Junction",
+    "type": "station",
+    "lat": 17.4338591,
+    "lng": 78.502051,
+    "popularity": 3
+  },
+  {
+    "name": "Hyderabad Deccan Nampally",
+    "type": "station",
+    "lat": 17.3924223,
+    "lng": 78.4675956,
+    "popularity": 2
+  },
+  {
+    "name": "Kacheguda",
+    "type": "station",
+    "lat": 17.389311,
+    "lng": 78.4992403,
+    "popularity": 2
+  },
+  {
+    "name": "Begumpet",
+    "type": "station",
+    "lat": 17.4386951,
+    "lng": 78.4580969,
+    "popularity": 2
+  },
+  {
+    "name": "Sultan Bazar",
+    "type": "station",
+    "lat": 17.3844473,
+    "lng": 78.4840241,
+    "popularity": 2
+  },
+  {
+    "name": "Mecca Masjid",
+    "type": "place_of_worship",
+    "lat": 17.3606599,
+    "lng": 78.4736063,
+    "popularity": 3
+  },
+  {
+    "name": "Birla Mandir, Hyderabad",
+    "type": "place_of_worship",
+    "lat": 17.38,
+    "lng": 78.4,
+    "popularity": 3
+  },
+  {
+    "name": "Hayat Bakshi Mosque",
+    "type": "place_of_worship",
+    "lat": 17.395,
+    "lng": 78.3961111,
+    "popularity": 3
+  },
+  {
+    "name": "Kulsum Begum Masjid",
+    "type": "place_of_worship",
+    "lat": 17.375204,
+    "lng": 78.443318,
+    "popularity": 3
+  },
+  {
+    "name": "St Joseph's Cathedral",
+    "type": "place_of_worship",
+    "lat": 17.3956767,
+    "lng": 78.477401,
+    "popularity": 3
+  }
+]

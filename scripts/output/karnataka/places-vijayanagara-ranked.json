@@ -1,0 +1,245 @@
+[
+  {
+    "name": "Group of Monuments at Hampi",
+    "type": "attraction",
+    "lat": 15.3294088,
+    "lon": 76.4755382,
+    "wikidata": "Q26732",
+    "sitelinks": 71,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vijayanagara",
+    "lat": 15.325,
+    "lon": 76.465,
+    "wikidata": "Q1611788",
+    "sitelinks": 28,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Mahanavami Dibba",
+    "type": "attraction",
+    "lat": 15.315957,
+    "lon": 76.4708534,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pushkarini - Queen's Bath",
+    "type": "attraction",
+    "lat": 15.313416,
+    "lon": 76.4727776,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Stepwell",
+    "type": "attraction",
+    "lat": 15.3150168,
+    "lon": 76.4703347,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hampi Bus Stand",
+    "type": "bus_station",
+    "lat": 15.3343399,
+    "lon": 76.4622112,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hosapete Bus Stand",
+    "type": "bus_station",
+    "lat": 15.2751874,
+    "lon": 76.3892617,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "JSW Vijayaganar Bus Terminal",
+    "type": "bus_station",
+    "lat": 15.275068,
+    "lon": 76.3889683,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 14.785742,
+    "lon": 75.9857315,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 15.0179329,
+    "lon": 75.9363865,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APMC",
+    "type": "market",
+    "lat": 15.2611957,
+    "lon": 76.3780955,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Parwaz Plaza",
+    "type": "market",
+    "lat": 15.2752398,
+    "lon": 76.3831837,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Archaelogical Museum",
+    "type": "museum",
+    "lat": 15.3073753,
+    "lon": 76.4772089,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Open Air Sculpture Museum",
+    "type": "museum",
+    "lat": 15.3196025,
+    "lon": 76.4697289,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Photo Museum",
+    "type": "museum",
+    "lat": 15.3340708,
+    "lon": 76.4663566,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sculpture museum",
+    "type": "museum",
+    "lat": 15.321674,
+    "lon": 76.4722527,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Taluk Museum",
+    "type": "museum",
+    "lat": 15.0307254,
+    "lon": 75.9214522,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hosapete Junction",
+    "type": "station",
+    "lat": 15.2865355,
+    "lon": 76.3865828,
+    "wikidata": "Q24950624",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bayaluvaddigeri",
+    "type": "station",
+    "lat": 15.2299894,
+    "lon": 76.535912,
+    "wikidata": "Q63368831",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Harapanahalli",
+    "type": "station",
+    "lat": 14.7737676,
+    "lon": 75.9852467,
+    "wikidata": "Q104248093",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kariganuru",
+    "type": "station",
+    "lat": 15.2515098,
+    "lon": 76.4333246,
+    "wikidata": "Q63356447",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Papinayaknahalli",
+    "type": "station",
+    "lat": 15.2356817,
+    "lon": 76.4907833,
+    "wikidata": "Q63355608",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Virupaksha Temple",
+    "type": "worship",
+    "lat": 15.3351651,
+    "lon": 76.4586825,
+    "wikidata": "Q2502406",
+    "sitelinks": 17,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ananthasayana temple",
+    "lat": 15.2780556,
+    "lon": 76.4072222,
+    "wikidata": "Q4751490",
+    "sitelinks": 8,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Vijaya Vitthala Temple",
+    "type": "worship",
+    "lat": 15.3422906,
+    "lon": 76.4754669,
+    "wikidata": "Q97440907",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Achyutaraya Temple",
+    "type": "worship",
+    "lat": 15.3319603,
+    "lon": 76.4700879,
+    "wikidata": "Q68284409",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hazara Rama Temple",
+    "type": "worship",
+    "lat": 15.3177967,
+    "lon": 76.4688676,
+    "wikidata": "Q68286065",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  }
+]

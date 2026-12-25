@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Dal Lake",
+    "type": "attraction",
+    "lat": 34.12,
+    "lng": 74.87,
+    "popularity": 3
+  },
+  {
+    "name": "Shalimar Bagh",
+    "type": "attraction",
+    "lat": 34.1497072,
+    "lng": 74.873228,
+    "popularity": 3
+  },
+  {
+    "name": "Nishat Bagh",
+    "type": "attraction",
+    "lat": 34.1253466,
+    "lng": 74.8815312,
+    "popularity": 3
+  },
+  {
+    "name": "Nigeen Lake",
+    "type": "attraction",
+    "lat": 34.1138889,
+    "lng": 74.8322222,
+    "popularity": 3
+  },
+  {
+    "name": "Indira Gandhi Memorial Tulip Garden",
+    "type": "attraction",
+    "lat": 34.096705,
+    "lng": 74.8807547,
+    "popularity": 2
+  },
+  {
+    "name": "Soura Bus Stand",
+    "type": "bus_station",
+    "lat": 34.1384319,
+    "lng": 74.8025233,
+    "popularity": 2
+  },
+  {
+    "name": "TRC Srinagar Bus Stand",
+    "type": "bus_station",
+    "lat": 34.0745812,
+    "lng": 74.8287881,
+    "popularity": 2
+  },
+  {
+    "name": "bus to tangmarg",
+    "type": "bus_station",
+    "lat": 34.0761963,
+    "lng": 74.7945646,
+    "popularity": 2
+  },
+  {
+    "name": "City Mall",
+    "type": "market",
+    "lat": 34.0734424,
+    "lng": 74.8191735,
+    "popularity": 1
+  },
+  {
+    "name": "Dargah Market",
+    "type": "market",
+    "lat": 34.1308487,
+    "lng": 74.8423661,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Patri Market",
+    "type": "market",
+    "lat": 34.0991327,
+    "lng": 74.8089443,
+    "popularity": 1
+  },
+  {
+    "name": "Kashmir Haat",
+    "type": "market",
+    "lat": 34.0715156,
+    "lng": 74.8017439,
+    "popularity": 1
+  },
+  {
+    "name": "Orchids Super Market",
+    "type": "market",
+    "lat": 34.0178995,
+    "lng": 74.7984309,
+    "popularity": 1
+  },
+  {
+    "name": "SPS Museum",
+    "type": "museum",
+    "lat": 34.066812,
+    "lng": 74.8131554,
+    "popularity": 2
+  },
+  {
+    "name": "City Museum",
+    "type": "museum",
+    "lat": 34.0733277,
+    "lng": 74.8061231,
+    "popularity": 1
+  },
+  {
+    "name": "Heritage Arts Museum",
+    "type": "museum",
+    "lat": 34.0824989,
+    "lng": 74.8199721,
+    "popularity": 1
+  },
+  {
+    "name": "Srinagar Railway Station",
+    "type": "station",
+    "lat": 34.0238093,
+    "lng": 74.8472507,
+    "popularity": 2
+  },
+  {
+    "name": "Dargah Hazratbal",
+    "type": "place_of_worship",
+    "lat": 34.1289909,
+    "lng": 74.8425716,
+    "popularity": 3
+  },
+  {
+    "name": "Jamia Masjid",
+    "type": "place_of_worship",
+    "lat": 34.0984682,
+    "lng": 74.8090684,
+    "popularity": 3
+  },
+  {
+    "name": "Shankaracharya Temple",
+    "type": "place_of_worship",
+    "lat": 34.0789369,
+    "lng": 74.8436119,
+    "popularity": 3
+  },
+  {
+    "name": "Pathar masjid",
+    "type": "place_of_worship",
+    "lat": 34.0918997,
+    "lng": 74.8057832,
+    "popularity": 3
+  },
+  {
+    "name": "Aali Masjid",
+    "type": "place_of_worship",
+    "lat": 34.1047714,
+    "lng": 74.7941451,
+    "popularity": 2
+  }
+]

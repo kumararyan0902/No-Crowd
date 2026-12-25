@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Har ki Pauri",
+    "type": "attraction",
+    "lat": 29.9566381,
+    "lng": 78.1708619,
+    "popularity": 3
+  },
+  {
+    "name": "Haridwar Roadways Bus Station",
+    "type": "bus_station",
+    "lat": 29.9451737,
+    "lng": 78.1537152,
+    "popularity": 2
+  },
+  {
+    "name": "Roorkee Roadways Bus Stand",
+    "type": "bus_station",
+    "lat": 29.8640351,
+    "lng": 77.8885689,
+    "popularity": 2
+  },
+  {
+    "name": "Lal kurti",
+    "type": "market",
+    "lat": 29.8503767,
+    "lng": 77.8893894,
+    "popularity": 1
+  },
+  {
+    "name": "Raghunath City Mall Haridwar",
+    "type": "market",
+    "lat": 29.918914,
+    "lng": 78.0580104,
+    "popularity": 1
+  },
+  {
+    "name": "The Pentagon Mall",
+    "type": "market",
+    "lat": 29.9489711,
+    "lng": 78.0754604,
+    "popularity": 1
+  },
+  {
+    "name": "Museum",
+    "type": "museum",
+    "lat": 29.9216906,
+    "lng": 78.122681,
+    "popularity": 1
+  },
+  {
+    "name": "Haridwar",
+    "type": "station",
+    "lat": 29.9474705,
+    "lng": 78.1543255,
+    "popularity": 2
+  },
+  {
+    "name": "Roorkee",
+    "type": "station",
+    "lat": 29.8520917,
+    "lng": 77.8749102,
+    "popularity": 2
+  },
+  {
+    "name": "Dhandera",
+    "type": "station",
+    "lat": 29.8434568,
+    "lng": 77.9021007,
+    "popularity": 2
+  },
+  {
+    "name": "Jwalapur",
+    "type": "station",
+    "lat": 29.9283705,
+    "lng": 78.1207817,
+    "popularity": 2
+  },
+  {
+    "name": "Laksar Junction",
+    "type": "station",
+    "lat": 29.7515434,
+    "lng": 78.0212446,
+    "popularity": 2
+  },
+  {
+    "name": "Daksheswara Mahadev Temple",
+    "type": "place_of_worship",
+    "lat": 29.9218667,
+    "lng": 78.1458444,
+    "popularity": 2
+  },
+  {
+    "name": "Chandi Devi Temple",
+    "type": "place_of_worship",
+    "lat": 29.9335505,
+    "lng": 78.1801274,
+    "popularity": 2
+  },
+  {
+    "name": "Mansa Devi Temple",
+    "type": "place_of_worship",
+    "lat": 29.9579268,
+    "lng": 78.1652397,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Gyan Godri Sahib",
+    "type": "place_of_worship",
+    "lat": 29.95583,
+    "lng": 78.170586,
+    "popularity": 2
+  },
+  {
+    "name": "Jai Maa Santoshi Temple",
+    "type": "place_of_worship",
+    "lat": 29.8452849,
+    "lng": 77.9161915,
+    "popularity": 1
+  }
+]

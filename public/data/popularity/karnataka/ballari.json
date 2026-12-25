@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Vidyanagar Jindal Airport",
+    "type": "airport",
+    "lat": 15.1728288,
+    "lng": 76.6365308,
+    "popularity": 3
+  },
+  {
+    "name": "Bellary Airport",
+    "type": "airport",
+    "lat": 15.1622025,
+    "lng": 76.8815329,
+    "popularity": 3
+  },
+  {
+    "name": "Jindal Vijaynagar Airport",
+    "type": "airport",
+    "lat": 15.1751365,
+    "lng": 76.6332705,
+    "popularity": 2
+  },
+  {
+    "name": "Ballari Zoo",
+    "type": "attraction",
+    "lat": 15.1446995,
+    "lng": 76.9037958,
+    "popularity": 1
+  },
+  {
+    "name": "Ballari Local Bus Terminal",
+    "type": "bus_station",
+    "lat": 15.1463617,
+    "lng": 76.9277114,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 15.0788833,
+    "lng": 76.5410702,
+    "popularity": 2
+  },
+  {
+    "name": "Kurugodu Bus Stand",
+    "type": "bus_station",
+    "lat": 15.343468,
+    "lng": 76.8326483,
+    "popularity": 2
+  },
+  {
+    "name": "OPD City Bus Station",
+    "type": "bus_station",
+    "lat": 15.1549272,
+    "lng": 76.8989917,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Terminal",
+    "type": "bus_station",
+    "lat": 15.1387589,
+    "lng": 76.9161329,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhinagar Market",
+    "type": "market",
+    "lat": 15.1548337,
+    "lng": 76.9356609,
+    "popularity": 1
+  },
+  {
+    "name": "Sandur Market",
+    "type": "market",
+    "lat": 15.079731,
+    "lng": 76.5414414,
+    "popularity": 1
+  },
+  {
+    "name": "Ballari Cantonment",
+    "type": "station",
+    "lat": 15.1582519,
+    "lng": 76.8835118,
+    "popularity": 2
+  },
+  {
+    "name": "Ballari Cantonment",
+    "type": "station",
+    "lat": 15.1505266,
+    "lng": 76.8949599,
+    "popularity": 2
+  },
+  {
+    "name": "Ballari Junction",
+    "type": "station",
+    "lat": 15.1455319,
+    "lng": 76.9235821,
+    "popularity": 2
+  },
+  {
+    "name": "Haddinagundu",
+    "type": "station",
+    "lat": 15.1529042,
+    "lng": 76.9827935,
+    "popularity": 2
+  },
+  {
+    "name": "Kudatini",
+    "type": "station",
+    "lat": 15.214703,
+    "lng": 76.7633856,
+    "popularity": 2
+  },
+  {
+    "name": "Dodda Basaveshwara Temple",
+    "type": "place_of_worship",
+    "lat": 15.3444444,
+    "lng": 76.8344444,
+    "popularity": 2
+  },
+  {
+    "name": "Devamma temple",
+    "type": "place_of_worship",
+    "lat": 15.4948033,
+    "lng": 76.8810458,
+    "popularity": 1
+  },
+  {
+    "name": "Durgamma Temple",
+    "type": "place_of_worship",
+    "lat": 15.1518487,
+    "lng": 76.9298507,
+    "popularity": 1
+  },
+  {
+    "name": "Shiva Temple",
+    "type": "place_of_worship",
+    "lat": 15.494669,
+    "lng": 76.8811753,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Hulikunteraya",
+    "type": "place_of_worship",
+    "lat": 14.9308259,
+    "lng": 76.5720883,
+    "popularity": 1
+  }
+]

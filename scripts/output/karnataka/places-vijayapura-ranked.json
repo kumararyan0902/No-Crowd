@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Vijayapura Airport",
+    "type": "airport",
+    "lat": 16.8611325,
+    "lon": 75.79934,
+    "wikidata": "Q597915",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gol Gumbaz",
+    "type": "attraction",
+    "lat": 16.8296264,
+    "lon": 75.7360096,
+    "wikidata": "Q192295",
+    "sitelinks": 33,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Asar Mahal",
+    "type": "attraction",
+    "lat": 16.825928,
+    "lon": 75.722341,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bara Kaman",
+    "type": "attraction",
+    "lat": 16.8303181,
+    "lon": 75.7183048,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gagan Mahal",
+    "type": "attraction",
+    "lat": 16.826562,
+    "lon": 75.7184678,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ibrahim Rouza",
+    "type": "attraction",
+    "lat": 16.82698,
+    "lon": 75.7022103,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Central Bus Station",
+    "type": "bus_station",
+    "lat": 16.8249331,
+    "lon": 75.7152971,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kolahara bus stand",
+    "type": "bus_station",
+    "lat": 16.4720013,
+    "lon": 75.6948611,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kolhara bus stand",
+    "type": "bus_station",
+    "lat": 16.465995,
+    "lon": 75.6929842,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nidagundi Bus Stand",
+    "type": "bus_station",
+    "lat": 16.3553427,
+    "lon": 75.9357107,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sindagi Bus Station",
+    "type": "bus_station",
+    "lat": 16.9220182,
+    "lon": 76.2334033,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APMC Yard",
+    "type": "market",
+    "lat": 16.9139223,
+    "lon": 76.2316506,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 16.8295743,
+    "lon": 75.7157428,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 16.8294721,
+    "lon": 75.7153076,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Aquarium",
+    "type": "museum",
+    "lat": 16.8285453,
+    "lon": 75.721254,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vijayapura",
+    "type": "station",
+    "lat": 16.830361,
+    "lon": 75.7394766,
+    "wikidata": "Q17018462",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Basavana Bagewadi Road",
+    "type": "station",
+    "lat": 16.4802988,
+    "lon": 75.8282871,
+    "wikidata": "Q25549070",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Benal",
+    "type": "station",
+    "lat": 16.3846617,
+    "lon": 75.8816448,
+    "wikidata": "Q63357778",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jumnal",
+    "type": "station",
+    "lat": 16.721894,
+    "lon": 75.7141891,
+    "wikidata": "Q63358095",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lachyan",
+    "type": "station",
+    "lat": 17.2789625,
+    "lon": 75.9713756,
+    "wikidata": "Q63358068",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jama Masjid, Bijapur",
+    "lat": 16.822,
+    "lon": 75.729,
+    "wikidata": "Q6127151",
+    "sitelinks": 12,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Anjuman Masjid",
+    "type": "worship",
+    "lat": 16.8209317,
+    "lon": 75.7211976,
+    "wikidata": "Q97440452",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Abubakar Masjid",
+    "type": "worship",
+    "lat": 16.8197712,
+    "lon": 75.7252883,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Abubakar Masjid",
+    "type": "worship",
+    "lat": 16.7034543,
+    "lon": 75.5277168,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Al Aksa Masjid",
+    "type": "worship",
+    "lat": 16.8191637,
+    "lon": 75.7214671,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

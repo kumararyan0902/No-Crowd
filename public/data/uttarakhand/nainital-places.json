@@ -1,0 +1,891 @@
+[
+  {
+    "lat": 29.3430556,
+    "lng": 79.5591667,
+    "type": "attraction",
+    "name": "Bhimtal Lake",
+    "name_en": null
+  },
+  {
+    "lat": 29.3875,
+    "lng": 79.4575,
+    "type": "attraction",
+    "name": "Nainital Lake",
+    "name_en": null
+  },
+  {
+    "lat": 29.3480556,
+    "lng": 79.5319444,
+    "type": "attraction",
+    "name": "Sattal",
+    "name_en": null
+  },
+  {
+    "lat": 29.3424514,
+    "lng": 79.5618558,
+    "type": "attraction",
+    "name": "Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 29.3207018,
+    "lng": 79.5214002,
+    "type": "attraction",
+    "name": "Golden Fun Park & Resort",
+    "name_en": null
+  },
+  {
+    "lat": 29.2204425,
+    "lng": 79.5116185,
+    "type": "bus_station",
+    "name": "KMOU Bus Depot",
+    "name_en": null
+  },
+  {
+    "lat": 29.282844,
+    "lng": 79.3495835,
+    "type": "bus_station",
+    "name": "Kaladhungi Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 29.3798238,
+    "lng": 79.464017,
+    "type": "bus_station",
+    "name": "New Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 29.3967838,
+    "lng": 79.1253805,
+    "type": "bus_station",
+    "name": "UTC Bus Depot Ramnagar",
+    "name_en": null
+  },
+  {
+    "lat": 29.2165397,
+    "lng": 79.5300276,
+    "type": "bus_station",
+    "name": "Uttarakhand Pariwahan Nigam Roadways Bus Station Haldwani",
+    "name_en": null
+  },
+  {
+    "lat": 29.2158287,
+    "lng": 79.5241803,
+    "type": "market",
+    "name": "Bhotia Market",
+    "name_en": null
+  },
+  {
+    "lat": 29.2147913,
+    "lng": 79.4985352,
+    "type": "market",
+    "name": "CT Mart",
+    "name_en": null
+  },
+  {
+    "lat": 29.2044834,
+    "lng": 79.5055196,
+    "type": "market",
+    "name": "G Mall",
+    "name_en": null
+  },
+  {
+    "lat": 29.2153729,
+    "lng": 79.5280351,
+    "type": "market",
+    "name": "Saras Baazar",
+    "name_en": null
+  },
+  {
+    "lat": 29.2452296,
+    "lng": 79.5358045,
+    "type": "market",
+    "name": "Walkway Mall",
+    "name_en": null
+  },
+  {
+    "lat": 29.3652823,
+    "lng": 79.5473458,
+    "type": "museum",
+    "name": "Folk Museum And Art Gallery",
+    "name_en": null
+  },
+  {
+    "lat": 29.3836821,
+    "lng": 79.4583502,
+    "type": "museum",
+    "name": "Himalayan Museum",
+    "name_en": null
+  },
+  {
+    "lat": 29.2927866,
+    "lng": 79.3381992,
+    "type": "museum",
+    "name": "Jim Corbett Museum",
+    "name_en": null
+  },
+  {
+    "lat": 29.2157328,
+    "lng": 79.5334253,
+    "type": "station",
+    "name": "Haldwani Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 29.266646,
+    "lng": 79.5466346,
+    "type": "station",
+    "name": "Kathgodam",
+    "name_en": null
+  },
+  {
+    "lat": 29.0710956,
+    "lng": 79.5174276,
+    "type": "station",
+    "name": "Lalkuan Junction",
+    "name_en": null
+  },
+  {
+    "lat": 29.3896465,
+    "lng": 79.1218613,
+    "type": "station",
+    "name": "Ramnagar",
+    "name_en": null
+  },
+  {
+    "lat": 29.3378368,
+    "lng": 79.0603924,
+    "type": "station",
+    "name": "Pirumadara",
+    "name_en": null
+  },
+  {
+    "lat": 29.4940667,
+    "lng": 79.1411654,
+    "type": "place_of_worship",
+    "name": "Garjiya Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.4225474,
+    "lng": 79.5124504,
+    "type": "place_of_worship",
+    "name": "Kainchi Dham",
+    "name_en": null
+  },
+  {
+    "lat": 29.342805,
+    "lng": 79.563269,
+    "type": "place_of_worship",
+    "name": "Bhimeshwar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.4076726,
+    "lng": 79.2224671,
+    "type": "place_of_worship",
+    "name": "Old temple sacred to Sita",
+    "name_en": null
+  },
+  {
+    "lat": 29.1975958,
+    "lng": 79.4922425,
+    "type": "place_of_worship",
+    "name": "Shri Shiv Dham Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2150388,
+    "lng": 79.5259752,
+    "type": "place_of_worship",
+    "name": "Gurudwara Char Sahibjada",
+    "name_en": null
+  },
+  {
+    "lat": 29.2141588,
+    "lng": 79.4559226,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shir Guru Singh Sabha",
+    "name_en": null
+  },
+  {
+    "lat": 29.2210284,
+    "lng": 79.5202085,
+    "type": "place_of_worship",
+    "name": "Khatu Shyam Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1913275,
+    "lng": 79.4705847,
+    "type": "place_of_worship",
+    "name": "Parvatashwar Shiv Dham Mehta Colony",
+    "name_en": null
+  },
+  {
+    "lat": 29.2052464,
+    "lng": 79.495071,
+    "type": "place_of_worship",
+    "name": "Parvati Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.3741257,
+    "lng": 79.456935,
+    "type": "attraction",
+    "name": "Raj Bhavan",
+    "name_en": null
+  },
+  {
+    "lat": 29.2120499,
+    "lng": 79.5062994,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2271118,
+    "lng": 79.5003576,
+    "type": "place_of_worship",
+    "name": "Shri Baba Balak Naath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2431849,
+    "lng": 79.4628148,
+    "type": "place_of_worship",
+    "name": "Shri Tarkeshwar Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2132643,
+    "lng": 79.4750817,
+    "type": "place_of_worship",
+    "name": "Trimurti Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1267966,
+    "lng": 79.5196689,
+    "type": "place_of_worship",
+    "name": "Aashtdashbhuja Mahalaxmi Hindu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.4745547,
+    "lng": 79.6436264,
+    "type": "attraction",
+    "name": "Abandand Cottage",
+    "name_en": null
+  },
+  {
+    "lat": 29.2352499,
+    "lng": 79.5308026,
+    "type": "place_of_worship",
+    "name": "Assembly Of Belivers Church (ABC)",
+    "name_en": null
+  },
+  {
+    "lat": 29.2292557,
+    "lng": 79.5295389,
+    "type": "place_of_worship",
+    "name": "Bhagvan Valmiki Prachin Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2071423,
+    "lng": 79.5110782,
+    "type": "place_of_worship",
+    "name": "Bhoomiya Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.3842005,
+    "lng": 79.4359767,
+    "type": "attraction",
+    "name": "Botanic Garden",
+    "name_en": null
+  },
+  {
+    "lat": 29.2208318,
+    "lng": 79.5296573,
+    "type": "place_of_worship",
+    "name": "Central Methodist Church Haldwani",
+    "name_en": null
+  },
+  {
+    "lat": 29.2721762,
+    "lng": 79.5444411,
+    "type": "place_of_worship",
+    "name": "GURUDWARA",
+    "name_en": null
+  },
+  {
+    "lat": 29.2123203,
+    "lng": 79.5199317,
+    "type": "place_of_worship",
+    "name": "Golu Devta Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.1107551,
+    "lng": 79.5131432,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2158038,
+    "lng": 79.4839458,
+    "type": "place_of_worship",
+    "name": "Haripur Nayak Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.504993,
+    "lng": 79.621576,
+    "type": "place_of_worship",
+    "name": "Himalayan Ashram Satkhol",
+    "name_en": null
+  },
+  {
+    "lat": 29.210098,
+    "lng": 79.4651686,
+    "type": "place_of_worship",
+    "name": "Jai Ma Kangada Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2261745,
+    "lng": 79.4838942,
+    "type": "place_of_worship",
+    "name": "Ma Kalika Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1825567,
+    "lng": 79.499739,
+    "type": "place_of_worship",
+    "name": "Nandeshwar Mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 29.2238845,
+    "lng": 79.5130695,
+    "type": "place_of_worship",
+    "name": "Santoshi Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2067372,
+    "lng": 79.5027988,
+    "type": "place_of_worship",
+    "name": "Shani Dev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2050317,
+    "lng": 79.4950466,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2262562,
+    "lng": 79.4840076,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.0700583,
+    "lng": 79.5162131,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2270145,
+    "lng": 79.4914114,
+    "type": "place_of_worship",
+    "name": "Shri Durga Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2143647,
+    "lng": 79.5279914,
+    "type": "place_of_worship",
+    "name": "Shri Kalu Siddhi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2212756,
+    "lng": 79.4823706,
+    "type": "place_of_worship",
+    "name": "Shri Lakshminarayan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2179282,
+    "lng": 79.5295776,
+    "type": "place_of_worship",
+    "name": "Shri Sankat Mochan Hanuman Mandir (Temple)",
+    "name_en": null
+  },
+  {
+    "lat": 29.0712433,
+    "lng": 79.5195272,
+    "type": "place_of_worship",
+    "name": "Sunni Roshan Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 29.2211976,
+    "lng": 79.4895069,
+    "type": "place_of_worship",
+    "name": "Vishveshwar Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.0766608,
+    "lng": 79.5163473,
+    "type": "place_of_worship",
+    "name": "Avantika Kunj Shakti Peeth",
+    "name_en": null
+  },
+  {
+    "lat": 29.1409686,
+    "lng": 79.4655974,
+    "type": "place_of_worship",
+    "name": "Bel Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.4748388,
+    "lng": 79.6432405,
+    "type": "attraction",
+    "name": "Chali Ki Jali",
+    "name_en": null
+  },
+  {
+    "lat": 29.2715378,
+    "lng": 79.6500807,
+    "type": "place_of_worship",
+    "name": "Chhota Kailash Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.3835951,
+    "lng": 79.4636845,
+    "type": "place_of_worship",
+    "name": "Church of St. Francis",
+    "name_en": null
+  },
+  {
+    "lat": 29.2778225,
+    "lng": 79.3209773,
+    "type": "attraction",
+    "name": "Corbett Falls Ecopark",
+    "name_en": null
+  },
+  {
+    "lat": 29.1868271,
+    "lng": 79.5023768,
+    "type": "place_of_worship",
+    "name": "Dattatray Balaji Tirupathi Mandir Hindu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.213699,
+    "lng": 79.530917,
+    "type": "place_of_worship",
+    "name": "Digamber Jain Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1123276,
+    "lng": 79.519607,
+    "type": "place_of_worship",
+    "name": "Gayatri Shaktipeeth Halduchaur",
+    "name_en": null
+  },
+  {
+    "lat": 29.3795259,
+    "lng": 79.5454458,
+    "type": "place_of_worship",
+    "name": "Ghorakhal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.389361,
+    "lng": 79.4546247,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 29.1410866,
+    "lng": 79.4660505,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shree Sachkhand Darbar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 29.247071,
+    "lng": 79.6558933,
+    "type": "place_of_worship",
+    "name": "Haidakhan Babaji Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 29.2211022,
+    "lng": 79.49899,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2131164,
+    "lng": 79.4988047,
+    "type": "place_of_worship",
+    "name": "Har Saim Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2136639,
+    "lng": 79.5183722,
+    "type": "place_of_worship",
+    "name": "Heeranagar Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2272644,
+    "lng": 79.4602357,
+    "type": "attraction",
+    "name": "Hills Fun Park",
+    "name_en": null
+  },
+  {
+    "lat": 29.4722507,
+    "lng": 79.6483336,
+    "type": "attraction",
+    "name": "IVRI Main Gate",
+    "name_en": null
+  },
+  {
+    "lat": 29.4723035,
+    "lng": 79.6480723,
+    "type": "attraction",
+    "name": "IVRI Round About",
+    "name_en": null
+  },
+  {
+    "lat": 29.1030835,
+    "lng": 79.5197708,
+    "type": "place_of_worship",
+    "name": "Jain Kalash Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1926226,
+    "lng": 79.488649,
+    "type": "place_of_worship",
+    "name": "Kali Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.280016,
+    "lng": 79.5423156,
+    "type": "place_of_worship",
+    "name": "Ma Sheetla Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2284558,
+    "lng": 79.4623337,
+    "type": "place_of_worship",
+    "name": "Ma Sheravali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2212964,
+    "lng": 79.5091604,
+    "type": "place_of_worship",
+    "name": "Maa Bhagwati Vaishnavi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1248187,
+    "lng": 79.5206678,
+    "type": "market",
+    "name": "Midas Square",
+    "name_en": null
+  },
+  {
+    "lat": 29.4747838,
+    "lng": 79.644843,
+    "type": "place_of_worship",
+    "name": "Mukteshwar MahadevTemple",
+    "name_en": null
+  },
+  {
+    "lat": 29.2051104,
+    "lng": 79.4739466,
+    "type": "place_of_worship",
+    "name": "Om Shri Ma Ambe Gauri Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.3594604,
+    "lng": 79.4820268,
+    "type": "place_of_worship",
+    "name": "Pailot Baba ashram",
+    "name_en": null
+  },
+  {
+    "lat": 29.2180505,
+    "lng": 79.5185067,
+    "type": "place_of_worship",
+    "name": "Prachin Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1951496,
+    "lng": 79.5242879,
+    "type": "place_of_worship",
+    "name": "Prachin Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1730354,
+    "lng": 79.4803337,
+    "type": "place_of_worship",
+    "name": "Prachin Shivalay, Chandni Chowk Balyutiya",
+    "name_en": null
+  },
+  {
+    "lat": 29.2016966,
+    "lng": 79.5261895,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2216049,
+    "lng": 79.51428,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 29.2409813,
+    "lng": 79.4737916,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.2405869,
+    "lng": 79.5038976,
+    "type": "place_of_worship",
+    "name": "Samdevta Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.2739281,
+    "lng": 79.4652858,
+    "type": "place_of_worship",
+    "name": "Shiv Gufa",
+    "name_en": null
+  },
+  {
+    "lat": 29.225675,
+    "lng": 79.4973158,
+    "type": "place_of_worship",
+    "name": "Shiv Shakti Dham",
+    "name_en": null
+  },
+  {
+    "lat": 29.237323,
+    "lng": 79.442132,
+    "type": "place_of_worship",
+    "name": "Shri Char Dham Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1974184,
+    "lng": 79.4968779,
+    "type": "place_of_worship",
+    "name": "Shri Siddheshwar Madadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.1996357,
+    "lng": 79.5639942,
+    "type": "place_of_worship",
+    "name": "Shrine",
+    "name_en": null
+  },
+  {
+    "lat": 29.2072151,
+    "lng": 79.5470198,
+    "type": "place_of_worship",
+    "name": "Shrine",
+    "name_en": null
+  },
+  {
+    "lat": 29.4079998,
+    "lng": 79.2226044,
+    "type": "place_of_worship",
+    "name": "Sitavani",
+    "name_en": null
+  },
+  {
+    "lat": 29.3811381,
+    "lng": 79.5334297,
+    "type": "place_of_worship",
+    "name": "Sitla devi temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.1978457,
+    "lng": 79.5093007,
+    "type": "place_of_worship",
+    "name": "Vateshwar Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.2345885,
+    "lng": 79.4265114,
+    "type": "place_of_worship",
+    "name": "William Butler Methodist Church",
+    "name_en": null
+  },
+  {
+    "lat": 29.2713665,
+    "lng": 79.5451488,
+    "type": "place_of_worship",
+    "name": "jay golu dev tempel",
+    "name_en": null
+  },
+  {
+    "lat": 29.3923629,
+    "lng": 79.4532839,
+    "type": "attraction",
+    "name": "Bada Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 29.2088102,
+    "lng": 79.5040759,
+    "type": "market",
+    "name": "Bahseer Ahmed Market",
+    "name_en": null
+  },
+  {
+    "lat": 29.2907299,
+    "lng": 79.3203909,
+    "type": "attraction",
+    "name": "Corbett Falls",
+    "name_en": null
+  },
+  {
+    "lat": 29.3833022,
+    "lng": 79.4507221,
+    "type": "attraction",
+    "name": "Dorthy Seat",
+    "name_en": null
+  },
+  {
+    "lat": 29.392146,
+    "lng": 79.4453385,
+    "type": "attraction",
+    "name": "Eco Cave Garden",
+    "name_en": null
+  },
+  {
+    "lat": 29.2248662,
+    "lng": 79.5307969,
+    "type": "attraction",
+    "name": "Fighter Jet",
+    "name_en": null
+  },
+  {
+    "lat": 29.0753083,
+    "lng": 79.5162552,
+    "type": "market",
+    "name": "Hat Baazar Sthal Nagar Panchayat Lalkuan",
+    "name_en": null
+  },
+  {
+    "lat": 29.2160715,
+    "lng": 79.5236146,
+    "type": "attraction",
+    "name": "I Love Haldwani Sign",
+    "name_en": null
+  },
+  {
+    "lat": 29.3807417,
+    "lng": 79.4387515,
+    "type": "attraction",
+    "name": "Land's End",
+    "name_en": null
+  },
+  {
+    "lat": 29.3891084,
+    "lng": 79.4544207,
+    "type": "place_of_worship",
+    "name": "Naina Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.4038366,
+    "lng": 79.4413825,
+    "type": "attraction",
+    "name": "Naini Peak",
+    "name_en": null
+  },
+  {
+    "lat": 29.3804632,
+    "lng": 79.4688198,
+    "type": "attraction",
+    "name": "Nainital Zoo",
+    "name_en": null
+  },
+  {
+    "lat": 29.3952262,
+    "lng": 79.4619992,
+    "type": "attraction",
+    "name": "Snow View",
+    "name_en": null
+  },
+  {
+    "lat": 29.1884218,
+    "lng": 79.5033918,
+    "type": "market",
+    "name": "Sri Radhakrishan Green Mart",
+    "name_en": null
+  },
+  {
+    "lat": 29.3275252,
+    "lng": 79.4783784,
+    "type": "attraction",
+    "name": "Sunset Point",
+    "name_en": null
+  },
+  {
+    "lat": 29.3891139,
+    "lng": 79.5416191,
+    "type": "attraction",
+    "name": "Tea Garden",
+    "name_en": null
+  },
+  {
+    "lat": 29.2741254,
+    "lng": 79.4649207,
+    "type": "attraction",
+    "name": "Waterfall",
+    "name_en": null
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Purnea Airport",
+    "type": "airport",
+    "lat": 25.7642567,
+    "lng": 87.4150996,
+    "popularity": 3
+  },
+  {
+    "name": "Jalalgarh Fort",
+    "type": "attraction",
+    "lat": 25.941,
+    "lng": 87.545,
+    "popularity": 2
+  },
+  {
+    "name": "Purnia Bus Station",
+    "type": "bus_station",
+    "lat": 25.7677489,
+    "lng": 87.4715273,
+    "popularity": 2
+  },
+  {
+    "name": "K.P. Market Area",
+    "type": "market",
+    "lat": 25.7594779,
+    "lng": 87.4740512,
+    "popularity": 1
+  },
+  {
+    "name": "Polytechnic chowk",
+    "type": "market",
+    "lat": 25.7609878,
+    "lng": 87.4681537,
+    "popularity": 1
+  },
+  {
+    "name": "Purniya Junction",
+    "type": "station",
+    "lat": 25.7893922,
+    "lng": 87.5189486,
+    "popularity": 2
+  },
+  {
+    "name": "Purnia Court",
+    "type": "station",
+    "lat": 25.7953846,
+    "lng": 87.4751921,
+    "popularity": 2
+  },
+  {
+    "name": "Banmankhi Junction",
+    "type": "station",
+    "lat": 25.8851478,
+    "lng": 87.193332,
+    "popularity": 2
+  },
+  {
+    "name": "Barhara Kothi",
+    "type": "station",
+    "lat": 25.776942,
+    "lng": 87.096319,
+    "popularity": 2
+  },
+  {
+    "name": "Janakinagar",
+    "type": "station",
+    "lat": 25.8820536,
+    "lng": 87.1194682,
+    "popularity": 2
+  },
+  {
+    "name": "Catholic Church Purnia",
+    "type": "place_of_worship",
+    "lat": 25.7736133,
+    "lng": 87.4673169,
+    "popularity": 1
+  },
+  {
+    "name": "Ghat Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 25.7704333,
+    "lng": 87.4301448,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 25.7655716,
+    "lng": 87.4633602,
+    "popularity": 1
+  },
+  {
+    "name": "Mata Sthan",
+    "type": "place_of_worship",
+    "lat": 25.766305,
+    "lng": 87.4636221,
+    "popularity": 1
+  },
+  {
+    "name": "Saarvajanik Durga Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 25.7708734,
+    "lng": 87.4567468,
+    "popularity": 1
+  }
+]

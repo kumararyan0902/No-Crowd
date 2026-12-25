@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Sultanpur Airfield",
+    "type": "airport",
+    "lat": 26.2466916,
+    "lng": 82.0449139,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stabd",
+    "type": "bus_station",
+    "lat": 26.2602392,
+    "lng": 82.0641294,
+    "popularity": 2
+  },
+  {
+    "name": "Sultanpur Bus station",
+    "type": "bus_station",
+    "lat": 26.2653753,
+    "lng": 82.0728109,
+    "popularity": 2
+  },
+  {
+    "name": "99 Bazaar",
+    "type": "market",
+    "lat": 26.2722958,
+    "lng": 82.4689319,
+    "popularity": 1
+  },
+  {
+    "name": "Al Rashid Market",
+    "type": "market",
+    "lat": 26.2759084,
+    "lng": 82.4718626,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Ghanta Ghar",
+    "type": "market",
+    "lat": 26.2607386,
+    "lng": 82.0699072,
+    "popularity": 1
+  },
+  {
+    "name": "Shagun Traders Sultanpur UP",
+    "type": "market",
+    "lat": 26.2597533,
+    "lng": 82.0751382,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 26.2617238,
+    "lng": 82.0686512,
+    "popularity": 1
+  },
+  {
+    "name": "Sultanpur Junction",
+    "type": "station",
+    "lat": 26.2651563,
+    "lng": 82.0670436,
+    "popularity": 2
+  },
+  {
+    "name": "Bandhua Kalan",
+    "type": "station",
+    "lat": 26.2728844,
+    "lng": 81.995801,
+    "popularity": 2
+  },
+  {
+    "name": "Bhadaiyan",
+    "type": "station",
+    "lat": 26.171113,
+    "lng": 82.169148,
+    "popularity": 2
+  },
+  {
+    "name": "Koiripur",
+    "type": "station",
+    "lat": 26.0221679,
+    "lng": 82.3403675,
+    "popularity": 2
+  },
+  {
+    "name": "Lambhua",
+    "type": "station",
+    "lat": 26.1341501,
+    "lng": 82.2234821,
+    "popularity": 2
+  },
+  {
+    "name": "Baram Baba",
+    "type": "place_of_worship",
+    "lat": 26.2508911,
+    "lng": 82.4870813,
+    "popularity": 1
+  },
+  {
+    "name": "Dueoharin Mai",
+    "type": "place_of_worship",
+    "lat": 26.2522889,
+    "lng": 82.4881001,
+    "popularity": 1
+  },
+  {
+    "name": "Kali Mai",
+    "type": "place_of_worship",
+    "lat": 26.2530406,
+    "lng": 82.4911665,
+    "popularity": 1
+  },
+  {
+    "name": "Sadhu kai Kuti (Kutiyawa)",
+    "type": "place_of_worship",
+    "lat": 26.2485024,
+    "lng": 82.486561,
+    "popularity": 1
+  },
+  {
+    "name": "Shiva Temple",
+    "type": "place_of_worship",
+    "lat": 26.3460934,
+    "lng": 82.2357053,
+    "popularity": 1
+  }
+]

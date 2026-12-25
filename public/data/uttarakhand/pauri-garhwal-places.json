@@ -1,0 +1,611 @@
+[
+  {
+    "lat": 30.1193065,
+    "lng": 78.3115142,
+    "type": "attraction",
+    "name": "Aarti",
+    "name_en": null
+  },
+  {
+    "lat": 29.838811,
+    "lng": 78.7035409,
+    "type": "attraction",
+    "name": "Bayberry Adventures LLP",
+    "name_en": null
+  },
+  {
+    "lat": 30.1113983,
+    "lng": 78.312543,
+    "type": "attraction",
+    "name": "Beatles room",
+    "name_en": null
+  },
+  {
+    "lat": 30.0640866,
+    "lng": 78.4020059,
+    "type": "attraction",
+    "name": "Jumpin Heights",
+    "name_en": null
+  },
+  {
+    "lat": 29.8496807,
+    "lng": 78.6790028,
+    "type": "attraction",
+    "name": "Tip In Top",
+    "name_en": null
+  },
+  {
+    "lat": 29.75098,
+    "lng": 79.04251,
+    "type": "market",
+    "name": "Jadaukhand",
+    "name_en": null
+  },
+  {
+    "lat": 29.7460235,
+    "lng": 78.4957175,
+    "type": "market",
+    "name": "Kaypride Mall",
+    "name_en": null
+  },
+  {
+    "lat": 29.7642705,
+    "lng": 78.9405543,
+    "type": "market",
+    "name": "Khalyondanda",
+    "name_en": null
+  },
+  {
+    "lat": 29.77295,
+    "lng": 78.8736,
+    "type": "market",
+    "name": "Rikhnikhal",
+    "name_en": null
+  },
+  {
+    "lat": 29.7987237,
+    "lng": 78.9443365,
+    "type": "market",
+    "name": "Takolikhal",
+    "name_en": null
+  },
+  {
+    "lat": 30.1125518,
+    "lng": 78.312231,
+    "type": "museum",
+    "name": "Beatles Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 29.7446283,
+    "lng": 78.5220345,
+    "type": "station",
+    "name": "Kotdwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.2578686,
+    "lng": 78.8773866,
+    "type": "place_of_worship",
+    "name": "Dharidevi temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.0811974,
+    "lng": 78.3408779,
+    "type": "place_of_worship",
+    "name": "Neelkanth Mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 30.0165,
+    "lng": 79.1621,
+    "type": "place_of_worship",
+    "name": "Binsar Devta",
+    "name_en": null
+  },
+  {
+    "lat": 30.2202778,
+    "lng": 78.8602778,
+    "type": "place_of_worship",
+    "name": "Devalgarh Group of Temples, Uttarakhand",
+    "name_en": null
+  },
+  {
+    "lat": 30.1577778,
+    "lng": 78.7572222,
+    "type": "place_of_worship",
+    "name": "Kankaleshwar Temple, Pauri Uttarakhand",
+    "name_en": null
+  },
+  {
+    "lat": 30.1481111,
+    "lng": 78.9869167,
+    "type": "place_of_worship",
+    "name": "Shiv Temple Group, Paithani",
+    "name_en": null
+  },
+  {
+    "lat": 30.1937718,
+    "lng": 78.7451518,
+    "type": "place_of_worship",
+    "name": "Shivalaya",
+    "name_en": null
+  },
+  {
+    "lat": 30.1463056,
+    "lng": 78.7051389,
+    "type": "place_of_worship",
+    "name": "Vaishnav Group of Temples, Deval",
+    "name_en": null
+  },
+  {
+    "lat": 30.2077074,
+    "lng": 78.7571697,
+    "type": "place_of_worship",
+    "name": "nagraja mandhir uflda",
+    "name_en": null
+  },
+  {
+    "lat": 30.1170646,
+    "lng": 78.3192435,
+    "type": "place_of_worship",
+    "name": "Abandoned ashram - Donations expected",
+    "name_en": null
+  },
+  {
+    "lat": 30.125835,
+    "lng": 78.3311582,
+    "type": "place_of_worship",
+    "name": "Babaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1211095,
+    "lng": 78.3226842,
+    "type": "place_of_worship",
+    "name": "Balyoga Premvarni Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.1307277,
+    "lng": 78.3315031,
+    "type": "place_of_worship",
+    "name": "Gujarati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.118695,
+    "lng": 78.31319,
+    "type": "place_of_worship",
+    "name": "Parmarth Niketan",
+    "name_en": null
+  },
+  {
+    "lat": 29.8036098,
+    "lng": 78.6538164,
+    "type": "place_of_worship",
+    "name": "Siddh Baba Gumphanath Maa Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.7572568,
+    "lng": 78.5391546,
+    "type": "place_of_worship",
+    "name": "Sidhbali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1265501,
+    "lng": 78.3310795,
+    "type": "place_of_worship",
+    "name": "Trayambakeshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.016764,
+    "lng": 79.1619605,
+    "type": "place_of_worship",
+    "name": "Bindeshwar Mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 29.7521738,
+    "lng": 78.5264484,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 30.0893643,
+    "lng": 78.6188029,
+    "type": "place_of_worship",
+    "name": "Danda Nagarja डंडा नागराजा मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 29.7905331,
+    "lng": 79.012579,
+    "type": "place_of_worship",
+    "name": "Deeba Temple Complex",
+    "name_en": null
+  },
+  {
+    "lat": 29.7452118,
+    "lng": 78.5200146,
+    "type": "place_of_worship",
+    "name": "Jhanda Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.123063,
+    "lng": 78.3172444,
+    "type": "place_of_worship",
+    "name": "Kalptaru Yoga",
+    "name_en": null
+  },
+  {
+    "lat": 29.7561132,
+    "lng": 78.5243149,
+    "type": "place_of_worship",
+    "name": "M.S.K. Vidhya Mandir School",
+    "name_en": null
+  },
+  {
+    "lat": 30.1241777,
+    "lng": 78.3240359,
+    "type": "place_of_worship",
+    "name": "Om Anand Swami ashram",
+    "name_en": null
+  },
+  {
+    "lat": 29.7570793,
+    "lng": 78.5290389,
+    "type": "place_of_worship",
+    "name": "P.W.D. Colony",
+    "name_en": null
+  },
+  {
+    "lat": 30.1209524,
+    "lng": 78.3214765,
+    "type": "place_of_worship",
+    "name": "Rajharokha Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.1221091,
+    "lng": 78.3149101,
+    "type": "place_of_worship",
+    "name": "Rameshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.8502915,
+    "lng": 78.6762033,
+    "type": "place_of_worship",
+    "name": "Santoshi Mata",
+    "name_en": null
+  },
+  {
+    "lat": 30.1194017,
+    "lng": 78.3113653,
+    "type": "place_of_worship",
+    "name": "Shiva",
+    "name_en": null
+  },
+  {
+    "lat": 30.1261156,
+    "lng": 78.3309349,
+    "type": "place_of_worship",
+    "name": "Shiva Statue",
+    "name_en": null
+  },
+  {
+    "lat": 30.1275261,
+    "lng": 78.3318695,
+    "type": "place_of_worship",
+    "name": "Sri Satiyanarayanam Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.7480831,
+    "lng": 78.5227585,
+    "type": "place_of_worship",
+    "name": "Tehsil Kotdwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.0474606,
+    "lng": 78.7609084,
+    "type": "place_of_worship",
+    "name": "damota mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.0416224,
+    "lng": 78.7665011,
+    "type": "place_of_worship",
+    "name": "krik sain",
+    "name_en": null
+  },
+  {
+    "lat": 30.1250078,
+    "lng": 78.321311,
+    "type": "place_of_worship",
+    "name": "Abhiram Shri Baba Mast Ram Babaji Tapasthali",
+    "name_en": null
+  },
+  {
+    "lat": 30.1062698,
+    "lng": 78.345522,
+    "type": "place_of_worship",
+    "name": "Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.2124468,
+    "lng": 78.7836953,
+    "type": "place_of_worship",
+    "name": "Astavakra Mahadev temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1229797,
+    "lng": 78.3179348,
+    "type": "place_of_worship",
+    "name": "Bal Vidya Nikatan Swang ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.0894352,
+    "lng": 78.3785072,
+    "type": "place_of_worship",
+    "name": "Beautiful Tree",
+    "name_en": null
+  },
+  {
+    "lat": 29.9246312,
+    "lng": 78.6658262,
+    "type": "place_of_worship",
+    "name": "Bhairavgarhi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1224901,
+    "lng": 78.3157564,
+    "type": "place_of_worship",
+    "name": "Bharam Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1202064,
+    "lng": 78.3126517,
+    "type": "place_of_worship",
+    "name": "Bharat Sadhu Samaj Yoga Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.0162371,
+    "lng": 79.1728454,
+    "type": "place_of_worship",
+    "name": "Bramha Dungi",
+    "name_en": null
+  },
+  {
+    "lat": 30.0604666,
+    "lng": 79.0304078,
+    "type": "place_of_worship",
+    "name": "Budha Bharsar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1228274,
+    "lng": 78.3165351,
+    "type": "place_of_worship",
+    "name": "Ganga Nivash Shram ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.1208269,
+    "lng": 78.3164775,
+    "type": "place_of_worship",
+    "name": "Gita Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 29.7813011,
+    "lng": 79.0885097,
+    "type": "place_of_worship",
+    "name": "Gujru Garhi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.222312,
+    "lng": 78.7906644,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Hemkunt Sahib (Srinagar)",
+    "name_en": null
+  },
+  {
+    "lat": 30.1195424,
+    "lng": 78.3118779,
+    "type": "place_of_worship",
+    "name": "Hanuman",
+    "name_en": null
+  },
+  {
+    "lat": 29.6548376,
+    "lng": 79.0214337,
+    "type": "place_of_worship",
+    "name": "Jai Maa kalinka Mandir Moxan",
+    "name_en": null
+  },
+  {
+    "lat": 30.1583379,
+    "lng": 78.7565017,
+    "type": "place_of_worship",
+    "name": "Kyunkaleshwar",
+    "name_en": null
+  },
+  {
+    "lat": 29.9209143,
+    "lng": 78.6427992,
+    "type": "place_of_worship",
+    "name": "Langoorgarhi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.07558,
+    "lng": 78.351471,
+    "type": "place_of_worship",
+    "name": "Maun Van (Silent Forest)",
+    "name_en": null
+  },
+  {
+    "lat": 29.938383,
+    "lng": 78.5852903,
+    "type": "place_of_worship",
+    "name": "Naagdev garhi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.9516101,
+    "lng": 78.9761943,
+    "type": "place_of_worship",
+    "name": "Rasulan Deeba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1246988,
+    "lng": 78.3223834,
+    "type": "place_of_worship",
+    "name": "Surya Ganga Needam Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.1413863,
+    "lng": 79.0345511,
+    "type": "place_of_worship",
+    "name": "Tarakund Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.1162908,
+    "lng": 78.312709,
+    "type": "place_of_worship",
+    "name": "Vanprasth Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 30.1155123,
+    "lng": 78.3112979,
+    "type": "place_of_worship",
+    "name": "Ved Niketan Dham",
+    "name_en": null
+  },
+  {
+    "lat": 29.8195023,
+    "lng": 78.8818896,
+    "type": "place_of_worship",
+    "name": "chaikhal devi",
+    "name_en": null
+  },
+  {
+    "lat": 30.2203695,
+    "lng": 78.8600671,
+    "type": "place_of_worship",
+    "name": "dewalgarh",
+    "name_en": null
+  },
+  {
+    "lat": 30.2235374,
+    "lng": 78.7780548,
+    "type": "place_of_worship",
+    "name": "kamleshwar mahadev temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.072803,
+    "lng": 78.3119344,
+    "type": "attraction",
+    "name": "Buffalo campsite",
+    "name_en": null
+  },
+  {
+    "lat": 30.0881334,
+    "lng": 78.315545,
+    "type": "attraction",
+    "name": "Elephant campsite",
+    "name_en": null
+  },
+  {
+    "lat": 30.1248549,
+    "lng": 78.322508,
+    "type": "attraction",
+    "name": "Meditation Beach",
+    "name_en": null
+  },
+  {
+    "lat": 29.5996261,
+    "lng": 78.8726657,
+    "type": "attraction",
+    "name": "Phun i Chaur",
+    "name_en": null
+  },
+  {
+    "lat": 30.2202262,
+    "lng": 78.859953,
+    "type": "place_of_worship",
+    "name": "Raj Rajeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.0714993,
+    "lng": 78.5954535,
+    "type": "place_of_worship",
+    "name": "Ram Mandir near Vyas Ghat, vyas chatti,",
+    "name_en": null
+  },
+  {
+    "lat": 30.108715,
+    "lng": 78.3130419,
+    "type": "attraction",
+    "name": "Saptpuri Complex (Beatles Accommodation)",
+    "name_en": null
+  },
+  {
+    "lat": 29.55597,
+    "lng": 78.85163,
+    "type": "place_of_worship",
+    "name": "Sotakhal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 29.7000174,
+    "lng": 79.0284847,
+    "type": "attraction",
+    "name": "Trishul Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 30.1229012,
+    "lng": 78.3526904,
+    "type": "attraction",
+    "name": "Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 30.1020904,
+    "lng": 78.3116152,
+    "type": "attraction",
+    "name": "elephant zone end point",
+    "name_en": null
+  },
+  {
+    "lat": 30.0792871,
+    "lng": 78.7751436,
+    "type": "market",
+    "name": "parsundakhal market place",
+    "name_en": null
+  }
+]

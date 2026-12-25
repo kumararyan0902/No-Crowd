@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Latur Airport",
+    "type": "airport",
+    "lat": 18.4127049,
+    "lng": 76.4653703,
+    "popularity": 3
+  },
+  {
+    "name": "Udgir Fort",
+    "type": "attraction",
+    "lat": 18.4028,
+    "lng": 77.1178,
+    "popularity": 2
+  },
+  {
+    "name": "Ausa Fort",
+    "type": "attraction",
+    "lat": 18.2411,
+    "lng": 76.49965,
+    "popularity": 2
+  },
+  {
+    "name": "Kharosa Leni",
+    "type": "attraction",
+    "lat": 18.1594249,
+    "lng": 76.6781291,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand Udgir",
+    "type": "bus_station",
+    "lat": 18.3867149,
+    "lng": 77.1200117,
+    "popularity": 2
+  },
+  {
+    "name": "Latur Bus stand",
+    "type": "bus_station",
+    "lat": 18.4004068,
+    "lng": 76.5799875,
+    "popularity": 2
+  },
+  {
+    "name": "Majalgaon Bus Point",
+    "type": "bus_station",
+    "lat": 18.3983677,
+    "lng": 76.5729291,
+    "popularity": 2
+  },
+  {
+    "name": "ST Workshop",
+    "type": "bus_station",
+    "lat": 18.4065377,
+    "lng": 76.566972,
+    "popularity": 2
+  },
+  {
+    "name": "Shirur Anantpal Bus Stand",
+    "type": "bus_station",
+    "lat": 18.334041,
+    "lng": 76.8301381,
+    "popularity": 2
+  },
+  {
+    "name": "Abbas Complex",
+    "type": "market",
+    "lat": 18.4021999,
+    "lng": 76.5645523,
+    "popularity": 1
+  },
+  {
+    "name": "Ausa Bajar Samiti",
+    "type": "market",
+    "lat": 18.2443236,
+    "lng": 76.5035393,
+    "popularity": 1
+  },
+  {
+    "name": "Galaxy Mall",
+    "type": "market",
+    "lat": 18.4022898,
+    "lng": 76.5645726,
+    "popularity": 1
+  },
+  {
+    "name": "Gul Market",
+    "type": "market",
+    "lat": 18.3964859,
+    "lng": 76.5822784,
+    "popularity": 1
+  },
+  {
+    "name": "Yuva Collection",
+    "type": "market",
+    "lat": 18.3869928,
+    "lng": 76.5666909,
+    "popularity": 1
+  },
+  {
+    "name": "Latur Road",
+    "type": "station",
+    "lat": 18.5064442,
+    "lng": 76.8451251,
+    "popularity": 2
+  },
+  {
+    "name": "Harangul",
+    "type": "station",
+    "lat": 18.390464,
+    "lng": 76.4958724,
+    "popularity": 2
+  },
+  {
+    "name": "Ausa Road",
+    "type": "station",
+    "lat": 18.3783912,
+    "lng": 76.4076991,
+    "popularity": 2
+  },
+  {
+    "name": "Bhatangali",
+    "type": "station",
+    "lat": 18.4459325,
+    "lng": 76.6785598,
+    "popularity": 2
+  },
+  {
+    "name": "Udgir",
+    "type": "station",
+    "lat": 18.3908529,
+    "lng": 77.1098789,
+    "popularity": 2
+  },
+  {
+    "name": "Atmaram Maharaj Mandir",
+    "type": "place_of_worship",
+    "lat": 18.1993461,
+    "lng": 76.6477901,
+    "popularity": 1
+  },
+  {
+    "name": "Ganeshnath temple",
+    "type": "place_of_worship",
+    "lat": 18.2537765,
+    "lng": 76.5000607,
+    "popularity": 1
+  },
+  {
+    "name": "Nilkantheshwar Temple",
+    "type": "place_of_worship",
+    "lat": 18.0419722,
+    "lng": 76.5711326,
+    "popularity": 1
+  },
+  {
+    "name": "Pavansuth Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 18.4062248,
+    "lng": 76.5479554,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Balaji Temple",
+    "type": "place_of_worship",
+    "lat": 18.3484772,
+    "lng": 76.8686563,
+    "popularity": 1
+  }
+]

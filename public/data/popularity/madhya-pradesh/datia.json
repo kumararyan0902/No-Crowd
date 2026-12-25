@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Datia Airstrip",
+    "type": "airport",
+    "lat": 25.6563652,
+    "lng": 78.5082134,
+    "popularity": 2
+  },
+  {
+    "name": "Veer Singh Palace",
+    "type": "attraction",
+    "lat": 25.6712213,
+    "lng": 78.4511249,
+    "popularity": 1
+  },
+  {
+    "name": "Datia",
+    "type": "station",
+    "lat": 25.6406595,
+    "lng": 78.4559832,
+    "popularity": 2
+  },
+  {
+    "name": "Basai",
+    "type": "station",
+    "lat": 25.1427124,
+    "lng": 78.3942838,
+    "popularity": 2
+  },
+  {
+    "name": "Chirula",
+    "type": "station",
+    "lat": 25.5838611,
+    "lng": 78.4839246,
+    "popularity": 2
+  },
+  {
+    "name": "Kotra",
+    "type": "station",
+    "lat": 25.8112268,
+    "lng": 78.3810723,
+    "popularity": 2
+  },
+  {
+    "name": "Sonagir",
+    "type": "station",
+    "lat": 25.7298086,
+    "lng": 78.4092119,
+    "popularity": 2
+  },
+  {
+    "name": "Pitambara Peetha",
+    "type": "place_of_worship",
+    "lat": 25.6636262,
+    "lng": 78.4619658,
+    "popularity": 2
+  },
+  {
+    "name": "Unao Balaji Sun Temple",
+    "type": "place_of_worship",
+    "lat": 25.5761548,
+    "lng": 78.5997617,
+    "popularity": 2
+  },
+  {
+    "name": "Bijasan Matta temple SAF Colony",
+    "type": "place_of_worship",
+    "lat": 25.6802232,
+    "lng": 78.4408777,
+    "popularity": 1
+  },
+  {
+    "name": "Choti mata ka mandir",
+    "type": "place_of_worship",
+    "lat": 25.644259,
+    "lng": 78.4546915,
+    "popularity": 1
+  },
+  {
+    "name": "Sun Temple Balaji Unnao",
+    "type": "place_of_worship",
+    "lat": 25.5762872,
+    "lng": 78.6003814,
+    "popularity": 1
+  }
+]

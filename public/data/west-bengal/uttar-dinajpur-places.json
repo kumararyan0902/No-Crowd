@@ -1,0 +1,597 @@
+[
+  {
+    "lat": 25.637,
+    "lng": 88.121,
+    "type": "attraction",
+    "name": "Raiganj Wildlife Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 25.6362642,
+    "lng": 88.1218211,
+    "type": "attraction",
+    "name": "Kulik Bird Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 26.25533,
+    "lng": 88.1821083,
+    "type": "bus_station",
+    "name": "Islampur New Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 25.6180893,
+    "lng": 88.126826,
+    "type": "bus_station",
+    "name": "Public Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 25.6302349,
+    "lng": 88.345383,
+    "type": "market",
+    "name": "Dhankail Haat",
+    "name_en": null
+  },
+  {
+    "lat": 26.2576594,
+    "lng": 88.1933569,
+    "type": "market",
+    "name": "Islampur Regulated Marketing Complex",
+    "name_en": null
+  },
+  {
+    "lat": 25.6356132,
+    "lng": 88.3245218,
+    "type": "market",
+    "name": "Mahendraganj Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 26.1325041,
+    "lng": 88.0842809,
+    "type": "market",
+    "name": "Pamol Hat",
+    "name_en": null
+  },
+  {
+    "lat": 25.6128315,
+    "lng": 88.3049089,
+    "type": "market",
+    "name": "Tarangapur Haat",
+    "name_en": null
+  },
+  {
+    "lat": 25.6547708,
+    "lng": 88.1510592,
+    "type": "museum",
+    "name": "Uttar Dinajpur District Museum",
+    "name_en": null
+  },
+  {
+    "lat": 25.8739615,
+    "lng": 87.8391252,
+    "type": "station",
+    "name": "Dalkhola",
+    "name_en": null
+  },
+  {
+    "lat": 26.4772848,
+    "lng": 88.2961509,
+    "type": "station",
+    "name": "Dhumdangi",
+    "name_en": null
+  },
+  {
+    "lat": 25.6431157,
+    "lng": 88.4477934,
+    "type": "station",
+    "name": "Radhikapur",
+    "name_en": null
+  },
+  {
+    "lat": 26.2179547,
+    "lng": 88.1317056,
+    "type": "station",
+    "name": "Gunjaria",
+    "name_en": null
+  },
+  {
+    "lat": 26.0442455,
+    "lng": 87.8928892,
+    "type": "station",
+    "name": "Hatwar",
+    "name_en": null
+  },
+  {
+    "lat": 25.7670611,
+    "lng": 88.1797611,
+    "type": "place_of_worship",
+    "name": "Bhairabi temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.5385806,
+    "lng": 88.1513389,
+    "type": "place_of_worship",
+    "name": "Durgadalan of Bhupalpur Rajbari",
+    "name_en": null
+  },
+  {
+    "lat": 25.5975194,
+    "lng": 88.1348806,
+    "type": "place_of_worship",
+    "name": "Mohanta masjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.3563389,
+    "lng": 88.1369,
+    "type": "place_of_worship",
+    "name": "Pramatheshwar Mahadevjiu temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.7624111,
+    "lng": 88.2822306,
+    "type": "place_of_worship",
+    "name": "Tarasundari temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.9358449,
+    "lng": 87.8497522,
+    "type": "station",
+    "name": "Surja Kama",
+    "name_en": null
+  },
+  {
+    "lat": 26.4125211,
+    "lng": 88.2568117,
+    "type": "station",
+    "name": "Tin Mile Hat",
+    "name_en": null
+  },
+  {
+    "lat": 26.2690428,
+    "lng": 88.1852468,
+    "type": "station",
+    "name": "Aluabari Road Junction (Islampur)",
+    "name_en": null
+  },
+  {
+    "lat": 26.1844838,
+    "lng": 88.0900047,
+    "type": "station",
+    "name": "Gaisal",
+    "name_en": null
+  },
+  {
+    "lat": 25.6390135,
+    "lng": 88.3276278,
+    "type": "station",
+    "name": "Kaliyaganj",
+    "name_en": null
+  },
+  {
+    "lat": 26.0022031,
+    "lng": 87.8650874,
+    "type": "station",
+    "name": "Kanki",
+    "name_en": null
+  },
+  {
+    "lat": 26.1394163,
+    "lng": 88.016991,
+    "type": "station",
+    "name": "Panjipara",
+    "name_en": null
+  },
+  {
+    "lat": 25.6187179,
+    "lng": 88.1290332,
+    "type": "station",
+    "name": "Raiganj",
+    "name_en": null
+  },
+  {
+    "lat": 25.6269972,
+    "lng": 88.2299734,
+    "type": "station",
+    "name": "Bangalbaree",
+    "name_en": null
+  },
+  {
+    "lat": 25.640363,
+    "lng": 88.3864741,
+    "type": "station",
+    "name": "Dalimgaon",
+    "name_en": null
+  },
+  {
+    "lat": 25.6231211,
+    "lng": 88.1984353,
+    "type": "station",
+    "name": "Bamangram",
+    "name_en": null
+  },
+  {
+    "lat": 26.2653454,
+    "lng": 88.185994,
+    "type": "place_of_worship",
+    "name": "Islampur Basti Madjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.6253392,
+    "lng": 88.0632701,
+    "type": "station",
+    "name": "Jhitkia",
+    "name_en": null
+  },
+  {
+    "lat": 26.2552172,
+    "lng": 88.1809935,
+    "type": "place_of_worship",
+    "name": "Ma Mahamaya Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.2577933,
+    "lng": 88.1847033,
+    "type": "place_of_worship",
+    "name": "Shri Shri Siddeswari Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.2629615,
+    "lng": 88.1854386,
+    "type": "place_of_worship",
+    "name": "Chhoti Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 26.2541482,
+    "lng": 88.1799257,
+    "type": "place_of_worship",
+    "name": "Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.2556896,
+    "lng": 88.1918704,
+    "type": "place_of_worship",
+    "name": "Darul Uloom Hussainia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 26.2569093,
+    "lng": 88.190265,
+    "type": "place_of_worship",
+    "name": "Noori Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 26.2548322,
+    "lng": 88.18836,
+    "type": "place_of_worship",
+    "name": "Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6131747,
+    "lng": 88.125348,
+    "type": "place_of_worship",
+    "name": "Nakhoda Jame Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.6150163,
+    "lng": 88.1183301,
+    "type": "place_of_worship",
+    "name": "Adi Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.6145302,
+    "lng": 88.1179762,
+    "type": "place_of_worship",
+    "name": "Adi Kali bari",
+    "name_en": null
+  },
+  {
+    "lat": 25.6349831,
+    "lng": 88.3323045,
+    "type": "place_of_worship",
+    "name": "Akhanagar Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.6393458,
+    "lng": 88.3278775,
+    "type": "place_of_worship",
+    "name": "Bajrangbali temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.6429905,
+    "lng": 88.3291623,
+    "type": "place_of_worship",
+    "name": "Baroyari Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.6478206,
+    "lng": 88.3291253,
+    "type": "place_of_worship",
+    "name": "Bot Tola Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6403332,
+    "lng": 88.3331064,
+    "type": "place_of_worship",
+    "name": "Durga temle",
+    "name_en": null
+  },
+  {
+    "lat": 25.6120462,
+    "lng": 88.1203049,
+    "type": "place_of_worship",
+    "name": "Hori Basor Asrom",
+    "name_en": null
+  },
+  {
+    "lat": 25.6144349,
+    "lng": 88.1212255,
+    "type": "place_of_worship",
+    "name": "Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6382362,
+    "lng": 88.3333656,
+    "type": "place_of_worship",
+    "name": "Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 25.6442808,
+    "lng": 88.3312344,
+    "type": "place_of_worship",
+    "name": "Kalimandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6353736,
+    "lng": 88.3255164,
+    "type": "place_of_worship",
+    "name": "Kaliyaganj Natmandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6449262,
+    "lng": 88.3296592,
+    "type": "place_of_worship",
+    "name": "Kopalmohan Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.623565,
+    "lng": 88.3181108,
+    "type": "place_of_worship",
+    "name": "Maa Manasa Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6429561,
+    "lng": 88.3348102,
+    "type": "place_of_worship",
+    "name": "Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.641455,
+    "lng": 88.3301945,
+    "type": "place_of_worship",
+    "name": "Moonlight Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.8445359,
+    "lng": 88.034219,
+    "type": "place_of_worship",
+    "name": "Rudel Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.846322,
+    "lng": 88.0328723,
+    "type": "place_of_worship",
+    "name": "Rudel choto masjid",
+    "name_en": null
+  },
+  {
+    "lat": 25.6423275,
+    "lng": 88.3299332,
+    "type": "place_of_worship",
+    "name": "School Para Lokenath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6425463,
+    "lng": 88.3346767,
+    "type": "place_of_worship",
+    "name": "Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6393158,
+    "lng": 88.3276426,
+    "type": "place_of_worship",
+    "name": "Shanidev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.6431424,
+    "lng": 88.3348722,
+    "type": "place_of_worship",
+    "name": "Shiv Parvati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.6099022,
+    "lng": 88.1207707,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.6405974,
+    "lng": 88.3324411,
+    "type": "place_of_worship",
+    "name": "Swami Pranabananda Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 26.2593912,
+    "lng": 88.1827945,
+    "type": "place_of_worship",
+    "name": "Thana Colony Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6440726,
+    "lng": 88.3317691,
+    "type": "place_of_worship",
+    "name": "Uttar school para Durga mandap",
+    "name_en": null
+  },
+  {
+    "lat": 25.6093994,
+    "lng": 88.1209407,
+    "type": "place_of_worship",
+    "name": "kali mondire",
+    "name_en": null
+  },
+  {
+    "lat": 25.6134915,
+    "lng": 88.1222925,
+    "type": "place_of_worship",
+    "name": "manasha Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6137758,
+    "lng": 88.1206305,
+    "type": "place_of_worship",
+    "name": "radha krishna temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.6110057,
+    "lng": 88.1206432,
+    "type": "place_of_worship",
+    "name": "shani mondir",
+    "name_en": null
+  },
+  {
+    "lat": 25.6109354,
+    "lng": 88.1210382,
+    "type": "place_of_worship",
+    "name": "shiv bari",
+    "name_en": null
+  },
+  {
+    "lat": 26.2653421,
+    "lng": 88.1897606,
+    "type": "place_of_worship",
+    "name": "Eid Gah",
+    "name_en": null
+  },
+  {
+    "lat": 26.2703282,
+    "lng": 88.2013006,
+    "type": "place_of_worship",
+    "name": "Freedom Freewill Baptist Church",
+    "name_en": null
+  },
+  {
+    "lat": 26.261986,
+    "lng": 88.1898389,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.2658688,
+    "lng": 88.1950499,
+    "type": "place_of_worship",
+    "name": "Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.257909,
+    "lng": 88.1839019,
+    "type": "place_of_worship",
+    "name": "Maa Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.2554278,
+    "lng": 88.1887546,
+    "type": "place_of_worship",
+    "name": "Matri Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.2599761,
+    "lng": 88.1913754,
+    "type": "place_of_worship",
+    "name": "New Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.801528,
+    "lng": 88.0195381,
+    "type": "place_of_worship",
+    "name": "Sabdhan Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 26.2565895,
+    "lng": 88.1791651,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir Thanacolony",
+    "name_en": null
+  },
+  {
+    "lat": 26.2575001,
+    "lng": 88.1886288,
+    "type": "place_of_worship",
+    "name": "Shri Shri Ma Karunamoyee Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.2295226,
+    "lng": 88.1870453,
+    "type": "market",
+    "name": "Tullyghar Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 26.2583017,
+    "lng": 88.1882452,
+    "type": "market",
+    "name": "Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.2516611,
+    "lng": 88.1771624,
+    "type": "market",
+    "name": "Vegetable Market",
+    "name_en": null
+  }
+]

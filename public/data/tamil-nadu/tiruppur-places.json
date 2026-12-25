@@ -1,0 +1,821 @@
+[
+  {
+    "lat": 11.1196698,
+    "lng": 77.2879861,
+    "type": "attraction",
+    "name": "Pandava Graves",
+    "name_en": null
+  },
+  {
+    "lat": 11.1231871,
+    "lng": 77.3448529,
+    "type": "attraction",
+    "name": "Ganesh Home",
+    "name_en": null
+  },
+  {
+    "lat": 11.1875987,
+    "lng": 77.2782647,
+    "type": "bus_station",
+    "name": "Avinashi New Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 10.7331186,
+    "lng": 77.5191099,
+    "type": "bus_station",
+    "name": "Dharapuram Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 11.0582197,
+    "lng": 77.3887069,
+    "type": "bus_station",
+    "name": "Koyil Vazhi bus stand, Tiruppur",
+    "name_en": null
+  },
+  {
+    "lat": 10.994496,
+    "lng": 77.2830999,
+    "type": "bus_station",
+    "name": "Palladam Paerarignar Anna Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 11.0072022,
+    "lng": 77.5644693,
+    "type": "bus_station",
+    "name": "TNSTC Bus Depot",
+    "name_en": null
+  },
+  {
+    "lat": 11.022493,
+    "lng": 77.2595431,
+    "type": "market",
+    "name": "Arnothaya Mall",
+    "name_en": null
+  },
+  {
+    "lat": 11.007117,
+    "lng": 77.5606032,
+    "type": "market",
+    "name": "Daily market",
+    "name_en": null
+  },
+  {
+    "lat": 11.0885451,
+    "lng": 77.3463192,
+    "type": "market",
+    "name": "RP Dollar Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 11.1537247,
+    "lng": 77.2126447,
+    "type": "market",
+    "name": "Thekkalur Weekly market",
+    "name_en": null
+  },
+  {
+    "lat": 11.0075619,
+    "lng": 77.5604892,
+    "type": "market",
+    "name": "Weekly Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.1441758,
+    "lng": 77.390337,
+    "type": "station",
+    "name": "Koolipalayam",
+    "name_en": null
+  },
+  {
+    "lat": 11.1082216,
+    "lng": 77.3398693,
+    "type": "station",
+    "name": "Tiruppur",
+    "name_en": null
+  },
+  {
+    "lat": 11.1549603,
+    "lng": 77.4456249,
+    "type": "station",
+    "name": "Uttukuli",
+    "name_en": null
+  },
+  {
+    "lat": 11.1181707,
+    "lng": 77.2662304,
+    "type": "station",
+    "name": "Vanjipalaiyam",
+    "name_en": null
+  },
+  {
+    "lat": 10.5792623,
+    "lng": 77.2503971,
+    "type": "station",
+    "name": "Udumalaippettai",
+    "name_en": null
+  },
+  {
+    "lat": 11.1833,
+    "lng": 77.2667,
+    "type": "place_of_worship",
+    "name": "Tiruppukkozhiyur",
+    "name_en": null
+  },
+  {
+    "lat": 10.796545,
+    "lng": 77.710445,
+    "type": "place_of_worship",
+    "name": "Choleesvarar Temple, Mulanur",
+    "name_en": null
+  },
+  {
+    "lat": 10.8920571,
+    "lng": 77.5246937,
+    "type": "place_of_worship",
+    "name": "Uthanda VelayudhaSamy Temple, Uthiyur",
+    "name_en": null
+  },
+  {
+    "lat": 10.6206,
+    "lng": 77.3989,
+    "type": "place_of_worship",
+    "name": "Arjuneswarar",
+    "name_en": null
+  },
+  {
+    "lat": 11.1336111,
+    "lng": 77.3988889,
+    "type": "place_of_worship",
+    "name": "Sukreeswarar temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.7166393,
+    "lng": 77.6492001,
+    "type": "place_of_worship",
+    "name": "Bhagavan Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.189,
+    "lng": 77.2688,
+    "type": "place_of_worship",
+    "name": "Avinashi Karivarataraja Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.737626,
+    "lng": 77.543507,
+    "type": "place_of_worship",
+    "name": "C.S.I Ellis Memorial Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.9520714,
+    "lng": 77.6406632,
+    "type": "place_of_worship",
+    "name": "Kannapuram Vikrama Choleeswarar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1638889,
+    "lng": 77.3113889,
+    "type": "place_of_worship",
+    "name": "Muruganathasvami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0356166,
+    "lng": 77.5354471,
+    "type": "place_of_worship",
+    "name": "Sivanmalai Subramanian Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.946809,
+    "lng": 77.710156,
+    "type": "place_of_worship",
+    "name": "Veerakumarasamy Temple, Vellakoil",
+    "name_en": null
+  },
+  {
+    "lat": 10.5638961,
+    "lng": 77.3345535,
+    "type": "station",
+    "name": "Maivadi Road",
+    "name_en": null
+  },
+  {
+    "lat": 10.5563625,
+    "lng": 77.3636423,
+    "type": "station",
+    "name": "Madathukulam",
+    "name_en": null
+  },
+  {
+    "lat": 11.0533227,
+    "lng": 77.335184,
+    "type": "place_of_worship",
+    "name": "St. John",
+    "name_en": null
+  },
+  {
+    "lat": 10.8803026,
+    "lng": 77.565543,
+    "type": "place_of_worship",
+    "name": "KariaKaliAmman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0899588,
+    "lng": 77.3755444,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1679983,
+    "lng": 77.1965225,
+    "type": "place_of_worship",
+    "name": "Sri Vathiyar thottathu Karuppasamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1245802,
+    "lng": 77.3297062,
+    "type": "place_of_worship",
+    "name": "Majid-ul-Bakki",
+    "name_en": null
+  },
+  {
+    "lat": 11.0771981,
+    "lng": 77.3433105,
+    "type": "place_of_worship",
+    "name": "Shri Jayaveera Anjaneyar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.9448874,
+    "lng": 77.7156556,
+    "type": "place_of_worship",
+    "name": "Soleeswar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8916345,
+    "lng": 77.5226492,
+    "type": "place_of_worship",
+    "name": "Uchi Pillayar Temple, Uthiyur",
+    "name_en": null
+  },
+  {
+    "lat": 11.0101874,
+    "lng": 77.5555846,
+    "type": "place_of_worship",
+    "name": "Aayisha Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 10.8916413,
+    "lng": 77.5235623,
+    "type": "place_of_worship",
+    "name": "Chetty Thambiram Siddhar Temple, Uthiyur",
+    "name_en": null
+  },
+  {
+    "lat": 10.885878,
+    "lng": 77.5146111,
+    "type": "place_of_worship",
+    "name": "Konganar Siddhar Thavapeetam and Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0048192,
+    "lng": 77.5604715,
+    "type": "place_of_worship",
+    "name": "Thablik Masjid Jannathul Bakki",
+    "name_en": null
+  },
+  {
+    "lat": 11.0041474,
+    "lng": 77.5615899,
+    "type": "place_of_worship",
+    "name": "Ahle Sunnath Val Jamath Dhakni Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 11.2097046,
+    "lng": 77.189662,
+    "type": "place_of_worship",
+    "name": "Angala prameshwari Amman kovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.0630542,
+    "lng": 77.2131084,
+    "type": "place_of_worship",
+    "name": "Arulmigu Vaazhai Thottatthu Ayyan Thirukoil",
+    "name_en": null
+  },
+  {
+    "lat": 11.1881429,
+    "lng": 77.2687451,
+    "type": "place_of_worship",
+    "name": "Avinasilingeswar",
+    "name_en": null
+  },
+  {
+    "lat": 11.2104316,
+    "lng": 77.1905963,
+    "type": "place_of_worship",
+    "name": "Karuvalur Mariamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0050665,
+    "lng": 77.5625798,
+    "type": "place_of_worship",
+    "name": "Prasanna Venkatesa Perumal Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.0140461,
+    "lng": 77.4377357,
+    "type": "place_of_worship",
+    "name": "Alagu Malai Murugan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.074438,
+    "lng": 77.1936979,
+    "type": "place_of_worship",
+    "name": "Arulmigu Thillainayagi Udanamar Sri Soleeshwara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.9692898,
+    "lng": 77.3697264,
+    "type": "place_of_worship",
+    "name": "Arulmigu ThiruNeelakandi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1706349,
+    "lng": 77.4549091,
+    "type": "place_of_worship",
+    "name": "EASWARAN KOVIL",
+    "name_en": null
+  },
+  {
+    "lat": 11.1062624,
+    "lng": 77.5075212,
+    "type": "place_of_worship",
+    "name": "Kodumanal Thangamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.106316,
+    "lng": 77.5081418,
+    "type": "place_of_worship",
+    "name": "Selva Vinayakar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.865963,
+    "lng": 77.7564675,
+    "type": "place_of_worship",
+    "name": "Sri Chinnamman Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 10.8700272,
+    "lng": 77.7784096,
+    "type": "place_of_worship",
+    "name": "Sri Sivaselvi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0983061,
+    "lng": 77.3482686,
+    "type": "bus_station",
+    "name": "Tirupur Old Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 10.7582429,
+    "lng": 77.244809,
+    "type": "place_of_worship",
+    "name": "Annanmar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8387808,
+    "lng": 77.5475592,
+    "type": "place_of_worship",
+    "name": "Arulmigu Kamatchiamman Thirukovil",
+    "name_en": null
+  },
+  {
+    "lat": 10.8801309,
+    "lng": 77.6659976,
+    "type": "place_of_worship",
+    "name": "Bagavathi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8803054,
+    "lng": 77.6660079,
+    "type": "place_of_worship",
+    "name": "Chenniyappa Andavar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0063238,
+    "lng": 77.5606106,
+    "type": "bus_station",
+    "name": "Kangeyam Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 11.0043324,
+    "lng": 77.5615245,
+    "type": "place_of_worship",
+    "name": "Kanyaka Parameshwari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1890295,
+    "lng": 77.268754,
+    "type": "place_of_worship",
+    "name": "Lord Vishnu",
+    "name_en": null
+  },
+  {
+    "lat": 11.0379049,
+    "lng": 77.3907708,
+    "type": "place_of_worship",
+    "name": "Maakali Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.7618172,
+    "lng": 77.2436275,
+    "type": "place_of_worship",
+    "name": "Mariamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8697185,
+    "lng": 77.6421481,
+    "type": "place_of_worship",
+    "name": "Mariamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8385804,
+    "lng": 77.531599,
+    "type": "place_of_worship",
+    "name": "Meenakshi Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8698401,
+    "lng": 77.6423823,
+    "type": "place_of_worship",
+    "name": "Muthalamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.9818371,
+    "lng": 77.7296157,
+    "type": "place_of_worship",
+    "name": "Naatraayan Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1321871,
+    "lng": 77.3412422,
+    "type": "bus_station",
+    "name": "New Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 11.0521288,
+    "lng": 77.3481621,
+    "type": "place_of_worship",
+    "name": "NochiPalayam - Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1594979,
+    "lng": 77.2958055,
+    "type": "place_of_worship",
+    "name": "Raja Rajeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0403626,
+    "lng": 77.3590027,
+    "type": "place_of_worship",
+    "name": "S. Kuppichipalayam.Vinayagar kovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.1543378,
+    "lng": 77.2756526,
+    "type": "place_of_worship",
+    "name": "Selva Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1012776,
+    "lng": 77.3486648,
+    "type": "place_of_worship",
+    "name": "Shri Veera Raaghava Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0355774,
+    "lng": 77.5381165,
+    "type": "place_of_worship",
+    "name": "Sivanmalai temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8390004,
+    "lng": 77.547719,
+    "type": "place_of_worship",
+    "name": "Sri Mahaliamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.9583833,
+    "lng": 77.6143133,
+    "type": "place_of_worship",
+    "name": "Sukktipalayam Shree Karuppanaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8780873,
+    "lng": 77.6545596,
+    "type": "place_of_worship",
+    "name": "Thoratimara Krupana Samy",
+    "name_en": null
+  },
+  {
+    "lat": 10.5861709,
+    "lng": 77.2509179,
+    "type": "bus_station",
+    "name": "Udumalaipettai",
+    "name_en": null
+  },
+  {
+    "lat": 11.0371552,
+    "lng": 77.3588139,
+    "type": "place_of_worship",
+    "name": "Ulageshwarar Unnamalai Amman Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 10.7591226,
+    "lng": 77.2434128,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8805211,
+    "lng": 77.6660344,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8698433,
+    "lng": 77.6421061,
+    "type": "place_of_worship",
+    "name": "Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.837967,
+    "lng": 77.5316561,
+    "type": "place_of_worship",
+    "name": "நல்லையன் சுவாமி கோவில்",
+    "name_en": null
+  },
+  {
+    "lat": 10.7369329,
+    "lng": 77.5327687,
+    "type": "place_of_worship",
+    "name": "Aayira vyshiyar Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.1052252,
+    "lng": 77.3421609,
+    "type": "place_of_worship",
+    "name": "Chatherine Cherch",
+    "name_en": null
+  },
+  {
+    "lat": 11.1100153,
+    "lng": 77.3470533,
+    "type": "place_of_worship",
+    "name": "Guruvayurappan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1772944,
+    "lng": 77.4461736,
+    "type": "place_of_worship",
+    "name": "Kaithamali Murugan Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.2078045,
+    "lng": 77.3573205,
+    "type": "place_of_worship",
+    "name": "Kondathu Kaliamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.5021544,
+    "lng": 77.17785,
+    "type": "place_of_worship",
+    "name": "Kottai Mariyamman Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 10.483854,
+    "lng": 77.363136,
+    "type": "place_of_worship",
+    "name": "Kottai Mariyamman kovil",
+    "name_en": null
+  },
+  {
+    "lat": 10.5884522,
+    "lng": 77.2442753,
+    "type": "place_of_worship",
+    "name": "Mariyamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.7002861,
+    "lng": 77.3830289,
+    "type": "place_of_worship",
+    "name": "Naranapuram Vinayakar Koil",
+    "name_en": null
+  },
+  {
+    "lat": 10.4649868,
+    "lng": 77.1560131,
+    "type": "place_of_worship",
+    "name": "Perumal temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.5880379,
+    "lng": 77.2429939,
+    "type": "place_of_worship",
+    "name": "Prasanna Vinayagar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.8572717,
+    "lng": 77.7391617,
+    "type": "place_of_worship",
+    "name": "Sri Perianayaki Amman Kovil ( Muthusamy Kovil )",
+    "name_en": null
+  },
+  {
+    "lat": 10.5850122,
+    "lng": 77.2483433,
+    "type": "place_of_worship",
+    "name": "Srinivasa anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.2911852,
+    "lng": 77.3462607,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.4572204,
+    "lng": 77.1609137,
+    "type": "place_of_worship",
+    "name": "Thirumoorthy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.0980953,
+    "lng": 77.3497053,
+    "type": "market",
+    "name": "Tirupur Daily Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.1638715,
+    "lng": 77.3116013,
+    "type": "place_of_worship",
+    "name": "Trirumurugan Poondi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.5392458,
+    "lng": 77.2229171,
+    "type": "place_of_worship",
+    "name": "Udumalai Perumal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.5560738,
+    "lng": 77.3301536,
+    "type": "place_of_worship",
+    "name": "Utchi Maha Kaliyamman",
+    "name_en": null
+  },
+  {
+    "lat": 11.0882534,
+    "lng": 77.3463088,
+    "type": "market",
+    "name": "Deli Fresh",
+    "name_en": null
+  },
+  {
+    "lat": 10.8945132,
+    "lng": 77.4089478,
+    "type": "bus_station",
+    "name": "Kokkampalayam",
+    "name_en": null
+  },
+  {
+    "lat": 10.7955958,
+    "lng": 77.717835,
+    "type": "bus_station",
+    "name": "Mulanur",
+    "name_en": null
+  },
+  {
+    "lat": 10.7574452,
+    "lng": 77.2419613,
+    "type": "place_of_worship",
+    "name": "Rasaathal temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.1224569,
+    "lng": 77.3325576,
+    "type": "place_of_worship",
+    "name": "Saint Joseph's Church",
+    "name_en": null
+  },
+  {
+    "lat": 11.110347,
+    "lng": 77.3481583,
+    "type": "place_of_worship",
+    "name": "Tiruppur Tirupathi",
+    "name_en": null
+  },
+  {
+    "lat": 11.0884953,
+    "lng": 77.3446147,
+    "type": "market",
+    "name": "Tirupur Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.0888242,
+    "lng": 77.3450723,
+    "type": "market",
+    "name": "Ulavar Sandhai (Farmers Market)",
+    "name_en": null
+  },
+  {
+    "lat": 10.9510415,
+    "lng": 77.7129052,
+    "type": "bus_station",
+    "name": "Vellakovil",
+    "name_en": null
+  },
+  {
+    "lat": 11.2287229,
+    "lng": 77.4646677,
+    "type": "market",
+    "name": "Weekly Market (sandhai)",
+    "name_en": null
+  },
+  {
+    "lat": 10.5837054,
+    "lng": 77.2513657,
+    "type": "market",
+    "name": "vegetable and fruit market",
+    "name_en": null
+  }
+]

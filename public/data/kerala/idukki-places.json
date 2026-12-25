@@ -1,0 +1,5728 @@
+[
+  {
+    "lat": 9.5218547,
+    "lng": 77.0959392,
+    "type": "airport",
+    "name": "NCC Airstrip",
+    "name_en": null
+  },
+  {
+    "lat": 10.0537437,
+    "lng": 76.8293853,
+    "type": "attraction",
+    "name": "Cheeyappara Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 9.5286308,
+    "lng": 77.1441077,
+    "type": "attraction",
+    "name": "Mullaperiyar Dam",
+    "name_en": null
+  },
+  {
+    "lat": 9.771356,
+    "lng": 77.074781,
+    "type": "attraction",
+    "name": "Anchuruli Tunnel",
+    "name_en": null
+  },
+  {
+    "lat": 9.9644444,
+    "lng": 76.8233333,
+    "type": "attraction",
+    "name": "Anachadikuthu Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 10.1888889,
+    "lng": 77.1111111,
+    "type": "attraction",
+    "name": "Lakkam Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 9.8935319,
+    "lng": 76.9718079,
+    "type": "bus_station",
+    "name": "Karimban",
+    "name_en": null
+  },
+  {
+    "lat": 9.7535951,
+    "lng": 77.1182611,
+    "type": "bus_station",
+    "name": "Kattappana Municipal Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.6074623,
+    "lng": 77.1646959,
+    "type": "bus_station",
+    "name": "Kerala State Road Transport Corporation Bus Depot",
+    "name_en": null
+  },
+  {
+    "lat": 10.0863247,
+    "lng": 77.061182,
+    "type": "bus_station",
+    "name": "Local bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.8438024,
+    "lng": 77.151931,
+    "type": "bus_station",
+    "name": "Nedumkandam Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.9369534,
+    "lng": 76.7560527,
+    "type": "market",
+    "name": "Karshaka Open Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.7561634,
+    "lng": 77.1155381,
+    "type": "market",
+    "name": "Kattappana market",
+    "name_en": null
+  },
+  {
+    "lat": 9.5728772,
+    "lng": 77.0926125,
+    "type": "market",
+    "name": "Main market, Vandiperiyar",
+    "name_en": null
+  },
+  {
+    "lat": 9.5718523,
+    "lng": 77.0899382,
+    "type": "market",
+    "name": "Pasumala jn. Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.8756402,
+    "lng": 77.0560097,
+    "type": "market",
+    "name": "Vegetable and Fruit Promotion Council Keralam Vegitable Market Thopramkudy",
+    "name_en": null
+  },
+  {
+    "lat": 10.0942253,
+    "lng": 77.0506535,
+    "type": "museum",
+    "name": "KDHP Tea Museum",
+    "name_en": null
+  },
+  {
+    "lat": 9.6211044,
+    "lng": 77.1488961,
+    "type": "museum",
+    "name": "Green Park Ayurvedic Spices and Plantation",
+    "name_en": null
+  },
+  {
+    "lat": 9.8505194,
+    "lng": 76.9420718,
+    "type": "museum",
+    "name": "Idukki Heritage Museum",
+    "name_en": null
+  },
+  {
+    "lat": 10.054277,
+    "lng": 77.1090699,
+    "type": "museum",
+    "name": "Lockhart Tea Museum",
+    "name_en": null
+  },
+  {
+    "lat": 9.6186018,
+    "lng": 77.159308,
+    "type": "museum",
+    "name": "Spice garden",
+    "name_en": null
+  },
+  {
+    "lat": 9.9,
+    "lng": 76.72,
+    "type": "place_of_worship",
+    "name": "Amaramkavu",
+    "name_en": null
+  },
+  {
+    "lat": 9.8868618,
+    "lng": 76.7200971,
+    "type": "place_of_worship",
+    "name": "Kanjiramattam Mahadeva temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8997778,
+    "lng": 76.7279444,
+    "type": "place_of_worship",
+    "name": "Karikkode Bhagavathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8992762,
+    "lng": 76.7117319,
+    "type": "place_of_worship",
+    "name": "Thodupuzha Sree Krishna Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9177778,
+    "lng": 76.7997222,
+    "type": "place_of_worship",
+    "name": "Uravappara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9555556,
+    "lng": 76.8347222,
+    "type": "attraction",
+    "name": "Thommankuthu",
+    "name_en": null
+  },
+  {
+    "lat": 9.4953972,
+    "lng": 76.9979444,
+    "type": "place_of_worship",
+    "name": "Valliyamkavu Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.579098,
+    "lng": 77.034446,
+    "type": "place_of_worship",
+    "name": "Our Lady of Good Health Church, Pattumala",
+    "name_en": null
+  },
+  {
+    "lat": 10.0891667,
+    "lng": 77.0608333,
+    "type": "place_of_worship",
+    "name": "Subramanya Temple, Munnar",
+    "name_en": null
+  },
+  {
+    "lat": 10.0874023,
+    "lng": 77.0599266,
+    "type": "place_of_worship",
+    "name": "Part of Mount Carmel Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.562943,
+    "lng": 76.9774159,
+    "type": "attraction",
+    "name": "Valanjanganam Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 10.0809203,
+    "lng": 77.0615613,
+    "type": "place_of_worship",
+    "name": "C.S.I Christ Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6958333,
+    "lng": 76.9963889,
+    "type": "place_of_worship",
+    "name": "Nariampara Puthiyakavu Devikshethram",
+    "name_en": null
+  },
+  {
+    "lat": 9.8475546,
+    "lng": 76.6499489,
+    "type": "place_of_worship",
+    "name": "Kuninji St. Antony Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9002778,
+    "lng": 76.7280556,
+    "type": "place_of_worship",
+    "name": "Annamala Nathar Mahadeva Temple, Thodupuzha",
+    "name_en": null
+  },
+  {
+    "lat": 9.900273,
+    "lng": 76.728106,
+    "type": "place_of_worship",
+    "name": "Annamalanathar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7188889,
+    "lng": 77.0275,
+    "type": "place_of_worship",
+    "name": "Ayyappancoil Sastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8234948,
+    "lng": 77.0264968,
+    "type": "place_of_worship",
+    "name": "Calvary Mount Church, Narakakanam",
+    "name_en": null
+  },
+  {
+    "lat": 10.22307,
+    "lng": 77.188338,
+    "type": "attraction",
+    "name": "Kanthalloor Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 9.9059853,
+    "lng": 76.6847471,
+    "type": "place_of_worship",
+    "name": "Manakkad Narasimhaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0463889,
+    "lng": 76.8394444,
+    "type": "attraction",
+    "name": "Valara Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 9.963827,
+    "lng": 77.0568106,
+    "type": "attraction",
+    "name": "Ponmudi Suspension Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 9.8218701,
+    "lng": 76.8632511,
+    "type": "place_of_worship",
+    "name": "Kavalmaravil Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.97517,
+    "lng": 77.0231695,
+    "type": "place_of_worship",
+    "name": "Jacobite Curch Vellathooval",
+    "name_en": null
+  },
+  {
+    "lat": 9.8907358,
+    "lng": 76.7026425,
+    "type": "place_of_worship",
+    "name": "St. Mary's Forane Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5623819,
+    "lng": 77.0948259,
+    "type": "place_of_worship",
+    "name": "Karuppupalam Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 10.1605528,
+    "lng": 76.9123523,
+    "type": "place_of_worship",
+    "name": "Anakulam Church Kurishadi",
+    "name_en": null
+  },
+  {
+    "lat": 9.7705915,
+    "lng": 77.1013665,
+    "type": "place_of_worship",
+    "name": "Bethel Marthoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8743955,
+    "lng": 77.0450147,
+    "type": "place_of_worship",
+    "name": "Holy Family Church Kiliyarkandam",
+    "name_en": null
+  },
+  {
+    "lat": 10.0696174,
+    "lng": 77.0667561,
+    "type": "attraction",
+    "name": "Hydel Park",
+    "name_en": null
+  },
+  {
+    "lat": 9.6208995,
+    "lng": 77.053065,
+    "type": "place_of_worship",
+    "name": "MIFTHAHUL ULUM MADRASA",
+    "name_en": null
+  },
+  {
+    "lat": 9.577562,
+    "lng": 77.0961693,
+    "type": "place_of_worship",
+    "name": "MUHYIDHEEN JUMA MASJID",
+    "name_en": null
+  },
+  {
+    "lat": 10.028892,
+    "lng": 76.8941675,
+    "type": "place_of_worship",
+    "name": "Mar Ignathios Noorono Jacobite Syrian Church,14th mile",
+    "name_en": null
+  },
+  {
+    "lat": 9.5739815,
+    "lng": 77.0257854,
+    "type": "place_of_worship",
+    "name": "Penthacosthu mission",
+    "name_en": null
+  },
+  {
+    "lat": 9.9645667,
+    "lng": 77.0963397,
+    "type": "place_of_worship",
+    "name": "Rajakkad Mahadevar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8504655,
+    "lng": 77.0576478,
+    "type": "place_of_worship",
+    "name": "St Marys Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8743498,
+    "lng": 77.0573756,
+    "type": "place_of_worship",
+    "name": "St. Mariya Gorethi Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7473695,
+    "lng": 77.1064193,
+    "type": "place_of_worship",
+    "name": "St. Pauls Malankara Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7784607,
+    "lng": 77.0823619,
+    "type": "place_of_worship",
+    "name": "St.Martin Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0081683,
+    "lng": 77.0485418,
+    "type": "attraction",
+    "name": "The Fog Resort & Spa",
+    "name_en": null
+  },
+  {
+    "lat": 9.7502579,
+    "lng": 77.1401384,
+    "type": "place_of_worship",
+    "name": "Amalamanohari Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9781208,
+    "lng": 77.0264266,
+    "type": "place_of_worship",
+    "name": "Annapoorneswary Temple Vellathooval",
+    "name_en": null
+  },
+  {
+    "lat": 9.5732679,
+    "lng": 77.0917236,
+    "type": "place_of_worship",
+    "name": "Assumption Roman Catholic Latin Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5524013,
+    "lng": 77.0913756,
+    "type": "place_of_worship",
+    "name": "Aysha Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.7467497,
+    "lng": 77.1042392,
+    "type": "place_of_worship",
+    "name": "Baby Jesus",
+    "name_en": null
+  },
+  {
+    "lat": 9.8373196,
+    "lng": 76.7484951,
+    "type": "place_of_worship",
+    "name": "Gurumandiram",
+    "name_en": null
+  },
+  {
+    "lat": 9.728919,
+    "lng": 77.0849245,
+    "type": "place_of_worship",
+    "name": "Holy Cross Syro Malabar Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0228147,
+    "lng": 77.0392802,
+    "type": "place_of_worship",
+    "name": "Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 10.1237452,
+    "lng": 76.9233992,
+    "type": "place_of_worship",
+    "name": "Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9652316,
+    "lng": 77.0332902,
+    "type": "place_of_worship",
+    "name": "Konnathady Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9139165,
+    "lng": 76.7332151,
+    "type": "place_of_worship",
+    "name": "Njazhoorkovil Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7442841,
+    "lng": 77.0896566,
+    "type": "place_of_worship",
+    "name": "Puthiyakavu devi tmple",
+    "name_en": null
+  },
+  {
+    "lat": 9.818571,
+    "lng": 77.2154587,
+    "type": "place_of_worship",
+    "name": "Sanyasippara Mahadevi Deva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.70451,
+    "lng": 76.908708,
+    "type": "place_of_worship",
+    "name": "Sree Arundhathi Vasishta Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.160507,
+    "lng": 76.9125625,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Guru Mandapam Anakulam",
+    "name_en": null
+  },
+  {
+    "lat": 9.7567055,
+    "lng": 77.1119658,
+    "type": "place_of_worship",
+    "name": "Sri Lakshmi Narayana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.636067,
+    "lng": 77.1073182,
+    "type": "place_of_worship",
+    "name": "St Mary's Syro Malabar Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7738403,
+    "lng": 77.110677,
+    "type": "place_of_worship",
+    "name": "St Paul Franciscan Ashramam conventual",
+    "name_en": null
+  },
+  {
+    "lat": 9.9499636,
+    "lng": 76.7673106,
+    "type": "place_of_worship",
+    "name": "St. Anns Church Kodikulam",
+    "name_en": null
+  },
+  {
+    "lat": 10.1342674,
+    "lng": 76.9325279,
+    "type": "place_of_worship",
+    "name": "St. George Church Georgiar",
+    "name_en": null
+  },
+  {
+    "lat": 9.7839333,
+    "lng": 77.0907199,
+    "type": "place_of_worship",
+    "name": "St. Joseph Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8834952,
+    "lng": 77.0045349,
+    "type": "place_of_worship",
+    "name": "St. Joseph`s Church, Upputhode",
+    "name_en": null
+  },
+  {
+    "lat": 9.5330658,
+    "lng": 76.9508756,
+    "type": "place_of_worship",
+    "name": "St. Mary's Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.1194559,
+    "lng": 76.9283753,
+    "type": "place_of_worship",
+    "name": "St. Mary's Church, Mankulam",
+    "name_en": null
+  },
+  {
+    "lat": 9.7962807,
+    "lng": 77.063781,
+    "type": "place_of_worship",
+    "name": "St. Marys Jacobite Church, Vazhavara",
+    "name_en": null
+  },
+  {
+    "lat": 9.9292879,
+    "lng": 76.9952579,
+    "type": "place_of_worship",
+    "name": "St. Thomas Church Mankuva",
+    "name_en": null
+  },
+  {
+    "lat": 9.8738895,
+    "lng": 76.9606899,
+    "type": "place_of_worship",
+    "name": "St.George Cathedral Church Vazhathoppe",
+    "name_en": null
+  },
+  {
+    "lat": 10.006496,
+    "lng": 76.872269,
+    "type": "place_of_worship",
+    "name": "St.George Church Kappela Thookkupara",
+    "name_en": null
+  },
+  {
+    "lat": 9.9340545,
+    "lng": 76.7580442,
+    "type": "place_of_worship",
+    "name": "St.George's Church Vandamattom",
+    "name_en": null
+  },
+  {
+    "lat": 10.1150394,
+    "lng": 76.9285948,
+    "type": "place_of_worship",
+    "name": "The Pentecoastal Mission",
+    "name_en": null
+  },
+  {
+    "lat": 9.8782285,
+    "lng": 76.7153475,
+    "type": "place_of_worship",
+    "name": "Uravappara Subrahmanya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0107394,
+    "lng": 76.9601382,
+    "type": "place_of_worship",
+    "name": "carmelgiri college Chappel",
+    "name_en": null
+  },
+  {
+    "lat": 10.1574099,
+    "lng": 76.9124042,
+    "type": "place_of_worship",
+    "name": "st josephs church anakulam",
+    "name_en": null
+  },
+  {
+    "lat": 10.1609616,
+    "lng": 76.9129633,
+    "type": "place_of_worship",
+    "name": "Anakkulathamma Sreemaheshwaran Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.1667,
+    "lng": 77.0667,
+    "type": "attraction",
+    "name": "Anamudi Peak",
+    "name_en": null
+  },
+  {
+    "lat": 9.7158688,
+    "lng": 77.1418001,
+    "type": "place_of_worship",
+    "name": "Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7168006,
+    "lng": 77.0332442,
+    "type": "attraction",
+    "name": "Ayyappancoil Hanging Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 9.649236,
+    "lng": 77.0586824,
+    "type": "place_of_worship",
+    "name": "Ayyappanmala Swayambhoo Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8526433,
+    "lng": 76.891935,
+    "type": "place_of_worship",
+    "name": "Chelakad Sree Bhagavathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0346003,
+    "lng": 77.0383882,
+    "type": "place_of_worship",
+    "name": "Chithirapuarm Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.747407,
+    "lng": 77.2189457,
+    "type": "place_of_worship",
+    "name": "Cumbummettu kurisady",
+    "name_en": null
+  },
+  {
+    "lat": 9.782211,
+    "lng": 77.0752718,
+    "type": "place_of_worship",
+    "name": "Dharma Sastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8505949,
+    "lng": 76.670924,
+    "type": "place_of_worship",
+    "name": "Infant Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8805738,
+    "lng": 76.9699252,
+    "type": "place_of_worship",
+    "name": "Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.7667567,
+    "lng": 77.0991558,
+    "type": "place_of_worship",
+    "name": "Kandankarakavu Sree Durga Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8906611,
+    "lng": 76.806338,
+    "type": "place_of_worship",
+    "name": "Kollappuzha Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6058629,
+    "lng": 77.1671432,
+    "type": "place_of_worship",
+    "name": "Lourdes Roman Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7295803,
+    "lng": 76.9222107,
+    "type": "place_of_worship",
+    "name": "Mariamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.837735,
+    "lng": 76.7458524,
+    "type": "place_of_worship",
+    "name": "Marth Mariyam Town Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7299065,
+    "lng": 77.2172065,
+    "type": "place_of_worship",
+    "name": "Moonkippalam kurisady",
+    "name_en": null
+  },
+  {
+    "lat": 9.9151196,
+    "lng": 76.7812206,
+    "type": "place_of_worship",
+    "name": "Najmul Islam Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.7914693,
+    "lng": 76.8523262,
+    "type": "bus_station",
+    "name": "Private Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 9.9616742,
+    "lng": 77.0984088,
+    "type": "bus_station",
+    "name": "Rajakad Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.9457694,
+    "lng": 77.0387638,
+    "type": "place_of_worship",
+    "name": "ST JAMES KNANAYA CATHOLIC CHURCH , POOTHALY",
+    "name_en": null
+  },
+  {
+    "lat": 10.020737,
+    "lng": 77.0604687,
+    "type": "place_of_worship",
+    "name": "Siva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9699231,
+    "lng": 77.1788145,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Dharma Paripalana",
+    "name_en": null
+  },
+  {
+    "lat": 10.1243353,
+    "lng": 76.925185,
+    "type": "place_of_worship",
+    "name": "Sree Subharmanya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8828264,
+    "lng": 77.1205719,
+    "type": "place_of_worship",
+    "name": "Sree Vasar Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7045914,
+    "lng": 76.9117486,
+    "type": "place_of_worship",
+    "name": "Sree Vasishtashramam",
+    "name_en": null
+  },
+  {
+    "lat": 9.8991017,
+    "lng": 76.7438319,
+    "type": "place_of_worship",
+    "name": "Sree durga devi temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8967595,
+    "lng": 76.7448344,
+    "type": "place_of_worship",
+    "name": "Sree krishna swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8360835,
+    "lng": 76.7437153,
+    "type": "place_of_worship",
+    "name": "Sreekrishna Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7479305,
+    "lng": 77.1152074,
+    "type": "place_of_worship",
+    "name": "St George Forane Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9717105,
+    "lng": 77.1831541,
+    "type": "place_of_worship",
+    "name": "St George Jacobite Syrian Christian Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0218696,
+    "lng": 77.020283,
+    "type": "place_of_worship",
+    "name": "St George Jacobite Syrian Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.1359292,
+    "lng": 76.9210838,
+    "type": "place_of_worship",
+    "name": "St George Jacobite church, Mankulam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9913213,
+    "lng": 77.0723221,
+    "type": "place_of_worship",
+    "name": "St Mary`s Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9244595,
+    "lng": 76.6995452,
+    "type": "place_of_worship",
+    "name": "St Thomas Forane Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7547362,
+    "lng": 77.1540969,
+    "type": "place_of_worship",
+    "name": "St marys union church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8957735,
+    "lng": 76.9703053,
+    "type": "place_of_worship",
+    "name": "St. Mary's Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0002005,
+    "lng": 77.0658279,
+    "type": "place_of_worship",
+    "name": "St.Antony's Church Ellakkal",
+    "name_en": null
+  },
+  {
+    "lat": 9.7768618,
+    "lng": 77.1139711,
+    "type": "place_of_worship",
+    "name": "St.Antony's Church paduapuram",
+    "name_en": null
+  },
+  {
+    "lat": 9.7729543,
+    "lng": 77.1286999,
+    "type": "place_of_worship",
+    "name": "St.Joseph's church kochuthovala",
+    "name_en": null
+  },
+  {
+    "lat": 9.8352528,
+    "lng": 76.7544149,
+    "type": "place_of_worship",
+    "name": "St.Sebastian Church Sibigiri",
+    "name_en": null
+  },
+  {
+    "lat": 9.9550012,
+    "lng": 76.7437369,
+    "type": "place_of_worship",
+    "name": "Subramanya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7541462,
+    "lng": 77.1269094,
+    "type": "place_of_worship",
+    "name": "The Pentacostal Mission",
+    "name_en": null
+  },
+  {
+    "lat": 9.7353575,
+    "lng": 77.0510273,
+    "type": "place_of_worship",
+    "name": "Vadakkan Periyar Sree Dharmasastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9352817,
+    "lng": 76.7092125,
+    "type": "place_of_worship",
+    "name": "Valliyanikkattu Bhagavathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.976984,
+    "lng": 77.0273475,
+    "type": "place_of_worship",
+    "name": "Vellathooval Town Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.7568163,
+    "lng": 77.1112947,
+    "type": "place_of_worship",
+    "name": "Zion Church Hall",
+    "name_en": null
+  },
+  {
+    "lat": 9.667579,
+    "lng": 77.0580589,
+    "type": "place_of_worship",
+    "name": "masjdul huda juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.6666149,
+    "lng": 77.0586451,
+    "type": "place_of_worship",
+    "name": "sree durga devi temple pullumedu",
+    "name_en": null
+  },
+  {
+    "lat": 10.0150205,
+    "lng": 76.9532799,
+    "type": "bus_station",
+    "name": "Adimali bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.7336607,
+    "lng": 77.0991547,
+    "type": "place_of_worship",
+    "name": "Ambalamedu Panchamoorthy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9689947,
+    "lng": 76.7777634,
+    "type": "place_of_worship",
+    "name": "Arimannoor Sri Devi Dharma Shastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6089151,
+    "lng": 77.1671068,
+    "type": "place_of_worship",
+    "name": "Brethren Assembly",
+    "name_en": null
+  },
+  {
+    "lat": 9.8402038,
+    "lng": 77.0371815,
+    "type": "bus_station",
+    "name": "Bus Station,Thankamany",
+    "name_en": null
+  },
+  {
+    "lat": 9.8013314,
+    "lng": 76.800518,
+    "type": "place_of_worship",
+    "name": "Chakkikavu St. Mary's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8567699,
+    "lng": 76.9636461,
+    "type": "bus_station",
+    "name": "Cheruthoni",
+    "name_en": null
+  },
+  {
+    "lat": 10.1612614,
+    "lng": 76.9120544,
+    "type": "attraction",
+    "name": "Elephant Salt Pond",
+    "name_en": null
+  },
+  {
+    "lat": 9.9226237,
+    "lng": 76.7774919,
+    "type": "place_of_worship",
+    "name": "F C Convent",
+    "name_en": null
+  },
+  {
+    "lat": 10.1429749,
+    "lng": 76.9176156,
+    "type": "place_of_worship",
+    "name": "Grotto Of Divine Mysteries",
+    "name_en": null
+  },
+  {
+    "lat": 9.7290221,
+    "lng": 77.0746584,
+    "type": "place_of_worship",
+    "name": "Gurudeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8869314,
+    "lng": 76.8201801,
+    "type": "place_of_worship",
+    "name": "Hayutal Islam Madrasa Thattakuzha",
+    "name_en": null
+  },
+  {
+    "lat": 9.7683554,
+    "lng": 77.1065685,
+    "type": "place_of_worship",
+    "name": "Hidayathul Islam Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8652483,
+    "lng": 76.9579807,
+    "type": "place_of_worship",
+    "name": "Holy Family Latin Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8991985,
+    "lng": 76.818044,
+    "type": "place_of_worship",
+    "name": "Idamaruku Parekave Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7484,
+    "lng": 77.0956638,
+    "type": "place_of_worship",
+    "name": "Infant Jesus Shrine  ward 27",
+    "name_en": null
+  },
+  {
+    "lat": 9.7280493,
+    "lng": 76.9177584,
+    "type": "place_of_worship",
+    "name": "Karuppaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0728797,
+    "lng": 77.0620188,
+    "type": "bus_station",
+    "name": "Kerala State Road Transport Corporation Bus Stand, Munnar",
+    "name_en": null
+  },
+  {
+    "lat": 9.7007835,
+    "lng": 77.0385554,
+    "type": "place_of_worship",
+    "name": "Kingdom Hall Of Jehovah's Wittnesses",
+    "name_en": null
+  },
+  {
+    "lat": 9.608697,
+    "lng": 77.1699953,
+    "type": "bus_station",
+    "name": "Kumily",
+    "name_en": null
+  },
+  {
+    "lat": 9.71662,
+    "lng": 77.0759416,
+    "type": "place_of_worship",
+    "name": "Lourde Matha Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9665197,
+    "lng": 77.2153847,
+    "type": "place_of_worship",
+    "name": "Mahagenapathy",
+    "name_en": null
+  },
+  {
+    "lat": 9.9686793,
+    "lng": 77.1501044,
+    "type": "place_of_worship",
+    "name": "Mar Baselios College of Engineering And Technology",
+    "name_en": null
+  },
+  {
+    "lat": 9.5725687,
+    "lng": 77.0138605,
+    "type": "place_of_worship",
+    "name": "Mar Gregorious Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9709877,
+    "lng": 77.1801731,
+    "type": "place_of_worship",
+    "name": "Mariya Gorothy Catholic Church Kappela",
+    "name_en": null
+  },
+  {
+    "lat": 9.5800783,
+    "lng": 76.8863596,
+    "type": "place_of_worship",
+    "name": "Mecca Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 10.0899083,
+    "lng": 77.0597713,
+    "type": "place_of_worship",
+    "name": "Munnar Juma Masjid Munnar",
+    "name_en": null
+  },
+  {
+    "lat": 9.7260903,
+    "lng": 77.0901948,
+    "type": "place_of_worship",
+    "name": "Nariyampara Ayyappa Mahavishnu Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7541234,
+    "lng": 77.1162236,
+    "type": "bus_station",
+    "name": "Old Private Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.5314918,
+    "lng": 76.9146661,
+    "type": "attraction",
+    "name": "Padmashree Thilakan Memorial Park & Lake",
+    "name_en": null
+  },
+  {
+    "lat": 9.9207592,
+    "lng": 76.7179712,
+    "type": "place_of_worship",
+    "name": "Perumpillichira Muhyudheen Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9817624,
+    "lng": 77.1633836,
+    "type": "place_of_worship",
+    "name": "Ramachandram Devi Sree ayyappa Temple Rajakumari",
+    "name_en": null
+  },
+  {
+    "lat": 9.69826,
+    "lng": 77.0392203,
+    "type": "place_of_worship",
+    "name": "SH Convent",
+    "name_en": null
+  },
+  {
+    "lat": 9.7247139,
+    "lng": 76.9266544,
+    "type": "place_of_worship",
+    "name": "SNDP Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9003319,
+    "lng": 76.6766589,
+    "type": "place_of_worship",
+    "name": "ST .MARY'S CHURCH",
+    "name_en": null
+  },
+  {
+    "lat": 9.8990943,
+    "lng": 77.0280051,
+    "type": "place_of_worship",
+    "name": "Sacred Hearts Church , Padamukham",
+    "name_en": null
+  },
+  {
+    "lat": 9.7514528,
+    "lng": 77.1494458,
+    "type": "place_of_worship",
+    "name": "Sharful Islam juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.904279,
+    "lng": 76.9716452,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7420549,
+    "lng": 77.1129528,
+    "type": "place_of_worship",
+    "name": "Sree Dharma Shastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5702811,
+    "lng": 76.9978078,
+    "type": "place_of_worship",
+    "name": "Sree Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7165844,
+    "lng": 76.9618012,
+    "type": "place_of_worship",
+    "name": "Sree Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9094866,
+    "lng": 76.6754767,
+    "type": "place_of_worship",
+    "name": "St George Church Kurishupalli. Angamvetti",
+    "name_en": null
+  },
+  {
+    "lat": 9.5829946,
+    "lng": 77.1082399,
+    "type": "place_of_worship",
+    "name": "St George Jacobite Syrian Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.752099,
+    "lng": 77.116253,
+    "type": "place_of_worship",
+    "name": "St John's CSI Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7412076,
+    "lng": 77.0913111,
+    "type": "place_of_worship",
+    "name": "St Marys Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7736013,
+    "lng": 77.1106236,
+    "type": "place_of_worship",
+    "name": "St. Antonys Shrine",
+    "name_en": null
+  },
+  {
+    "lat": 9.7948907,
+    "lng": 76.8487076,
+    "type": "place_of_worship",
+    "name": "St. George Forane Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9709214,
+    "lng": 77.1788483,
+    "type": "place_of_worship",
+    "name": "St. George Jacobite Church Kappela",
+    "name_en": null
+  },
+  {
+    "lat": 9.8019397,
+    "lng": 77.0674377,
+    "type": "place_of_worship",
+    "name": "St. Mary's Church, Vazhavara",
+    "name_en": null
+  },
+  {
+    "lat": 9.8409225,
+    "lng": 76.7419806,
+    "type": "place_of_worship",
+    "name": "St. Mary's Kananaya Catholic",
+    "name_en": null
+  },
+  {
+    "lat": 9.7840756,
+    "lng": 77.0764016,
+    "type": "place_of_worship",
+    "name": "St. Paul's C.S.I. Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.981687,
+    "lng": 76.781992,
+    "type": "place_of_worship",
+    "name": "St. Rithas Church, Kaliyar",
+    "name_en": null
+  },
+  {
+    "lat": 9.9568962,
+    "lng": 76.8196737,
+    "type": "place_of_worship",
+    "name": "St. Thomas church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8336344,
+    "lng": 77.0265169,
+    "type": "place_of_worship",
+    "name": "St.Alphonsa Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7075068,
+    "lng": 76.9604248,
+    "type": "place_of_worship",
+    "name": "St.George Syro Malabar Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7468219,
+    "lng": 77.2158445,
+    "type": "place_of_worship",
+    "name": "St.Joseph Syro Malabar Church,Cumbummettu",
+    "name_en": null
+  },
+  {
+    "lat": 9.9593203,
+    "lng": 77.1804497,
+    "type": "place_of_worship",
+    "name": "St.Mary's Bethlehem Orthodox Church,Kulapparachal",
+    "name_en": null
+  },
+  {
+    "lat": 9.727534,
+    "lng": 77.049256,
+    "type": "place_of_worship",
+    "name": "St.Paul's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9497291,
+    "lng": 77.1905036,
+    "type": "place_of_worship",
+    "name": "St: George Church Pallikunnu",
+    "name_en": null
+  },
+  {
+    "lat": 9.7491832,
+    "lng": 77.1469437,
+    "type": "place_of_worship",
+    "name": "Subramanya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9619152,
+    "lng": 76.7498663,
+    "type": "place_of_worship",
+    "name": "Thailkavu Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8841293,
+    "lng": 76.6407801,
+    "type": "place_of_worship",
+    "name": "Thrikkekunnu Siva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.088947,
+    "lng": 76.9480345,
+    "type": "attraction",
+    "name": "Tiger Caves - Trekking to Nakshatrakuthu Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 10.016355,
+    "lng": 76.9530654,
+    "type": "place_of_worship",
+    "name": "Town Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8406575,
+    "lng": 77.1554364,
+    "type": "place_of_worship",
+    "name": "Uma Maheshwara Gurudeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6102467,
+    "lng": 76.970247,
+    "type": "place_of_worship",
+    "name": "Woodlands Estate Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6197673,
+    "lng": 77.0863704,
+    "type": "place_of_worship",
+    "name": "Zion Lutheran Church Dymock",
+    "name_en": null
+  },
+  {
+    "lat": 9.8728879,
+    "lng": 76.7769263,
+    "type": "place_of_worship",
+    "name": "kalayanthani st marys church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8131213,
+    "lng": 77.1945805,
+    "type": "place_of_worship",
+    "name": "mosque",
+    "name_en": null
+  },
+  {
+    "lat": 10.0196712,
+    "lng": 76.9250026,
+    "type": "place_of_worship",
+    "name": "st. francis assisi church",
+    "name_en": null
+  },
+  {
+    "lat": 10.014967,
+    "lng": 76.9530187,
+    "type": "bus_station",
+    "name": "Adimaly prvt.stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.6649863,
+    "lng": 77.1596417,
+    "type": "bus_station",
+    "name": "Anakkara Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 10.1608978,
+    "lng": 76.9124328,
+    "type": "attraction",
+    "name": "Anakulam Elephant Spotting Point",
+    "name_en": null
+  },
+  {
+    "lat": 9.8942178,
+    "lng": 76.9742887,
+    "type": "place_of_worship",
+    "name": "Bishop House Idukki",
+    "name_en": null
+  },
+  {
+    "lat": 9.8446343,
+    "lng": 76.8816643,
+    "type": "place_of_worship",
+    "name": "Brethren church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5710602,
+    "lng": 77.0826035,
+    "type": "place_of_worship",
+    "name": "C S I Resurrection Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6437848,
+    "lng": 77.1668564,
+    "type": "place_of_worship",
+    "name": "Carmala matha",
+    "name_en": null
+  },
+  {
+    "lat": 9.9186486,
+    "lng": 76.9637302,
+    "type": "bus_station",
+    "name": "Chelachuvadu Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.8847208,
+    "lng": 77.0237847,
+    "type": "place_of_worship",
+    "name": "Christuraj Church, Rajamudi",
+    "name_en": null
+  },
+  {
+    "lat": 9.8997881,
+    "lng": 76.7190081,
+    "type": "place_of_worship",
+    "name": "De Paul Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8997732,
+    "lng": 76.7278669,
+    "type": "place_of_worship",
+    "name": "Devi's Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7270452,
+    "lng": 77.0492731,
+    "type": "place_of_worship",
+    "name": "FCC Convent, Swaraj",
+    "name_en": null
+  },
+  {
+    "lat": 9.7015149,
+    "lng": 77.044254,
+    "type": "place_of_worship",
+    "name": "Haritheerthapuram Mahavishnu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7124753,
+    "lng": 77.0503791,
+    "type": "place_of_worship",
+    "name": "Holy Family Church Kalthotty Kurishady",
+    "name_en": null
+  },
+  {
+    "lat": 9.7498168,
+    "lng": 77.0862545,
+    "type": "place_of_worship",
+    "name": "Infant Jesus Madukkakuzhy",
+    "name_en": null
+  },
+  {
+    "lat": 9.894395,
+    "lng": 76.7155549,
+    "type": "bus_station",
+    "name": "KSRTC BUS STAND",
+    "name_en": null
+  },
+  {
+    "lat": 9.8944796,
+    "lng": 76.7156189,
+    "type": "bus_station",
+    "name": "KSRTC Terminal Thodupuzha Complex",
+    "name_en": null
+  },
+  {
+    "lat": 9.9763815,
+    "lng": 76.7817063,
+    "type": "bus_station",
+    "name": "Kaliyar Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.7137603,
+    "lng": 77.0787576,
+    "type": "place_of_worship",
+    "name": "Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7630644,
+    "lng": 77.1193295,
+    "type": "place_of_worship",
+    "name": "Krupalaya Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 9.8364316,
+    "lng": 77.1595848,
+    "type": "bus_station",
+    "name": "Ksrtc Sub Depo",
+    "name_en": null
+  },
+  {
+    "lat": 9.7353069,
+    "lng": 77.1164058,
+    "type": "place_of_worship",
+    "name": "Kunthalampara Devi Temple.",
+    "name_en": null
+  },
+  {
+    "lat": 9.8372132,
+    "lng": 76.8072668,
+    "type": "place_of_worship",
+    "name": "Kurishumala",
+    "name_en": null
+  },
+  {
+    "lat": 9.9542827,
+    "lng": 76.7901358,
+    "type": "place_of_worship",
+    "name": "Little Flower Church Koduvely",
+    "name_en": null
+  },
+  {
+    "lat": 9.9026373,
+    "lng": 76.7248837,
+    "type": "bus_station",
+    "name": "Mangattukavala Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.8194643,
+    "lng": 76.805252,
+    "type": "place_of_worship",
+    "name": "Mankombukavu Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5720702,
+    "lng": 77.0891447,
+    "type": "place_of_worship",
+    "name": "Mar Thoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5807618,
+    "lng": 76.984642,
+    "type": "place_of_worship",
+    "name": "Mariagiri Convent",
+    "name_en": null
+  },
+  {
+    "lat": 9.7871192,
+    "lng": 77.08233,
+    "type": "place_of_worship",
+    "name": "Marthoma church and mission home",
+    "name_en": null
+  },
+  {
+    "lat": 9.8235826,
+    "lng": 77.1523741,
+    "type": "place_of_worship",
+    "name": "Mary Giri Church Kallar",
+    "name_en": null
+  },
+  {
+    "lat": 9.9159855,
+    "lng": 76.7264088,
+    "type": "place_of_worship",
+    "name": "Muhayadeen masjid Pazhheri",
+    "name_en": null
+  },
+  {
+    "lat": 9.9093003,
+    "lng": 76.7307848,
+    "type": "place_of_worship",
+    "name": "Muthalakodam Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 9.744679,
+    "lng": 77.0691213,
+    "type": "place_of_worship",
+    "name": "Muthiyamma Uma Maheswara temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7309737,
+    "lng": 77.1848519,
+    "type": "place_of_worship",
+    "name": "Nazreth Marthoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5703138,
+    "lng": 77.0880158,
+    "type": "place_of_worship",
+    "name": "New Life AG Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9297935,
+    "lng": 77.1336611,
+    "type": "place_of_worship",
+    "name": "Pallikkunnu St. Sebastian's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.862004,
+    "lng": 76.8583092,
+    "type": "place_of_worship",
+    "name": "Peringassery Bhagavathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5993059,
+    "lng": 77.1669872,
+    "type": "attraction",
+    "name": "Periyar Wildlife Sanctuary (Entrance)",
+    "name_en": null
+  },
+  {
+    "lat": 9.9923782,
+    "lng": 76.8512286,
+    "type": "place_of_worship",
+    "name": "Pulikkathotty Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7073385,
+    "lng": 76.9157768,
+    "type": "attraction",
+    "name": "Rockhill View Point",
+    "name_en": null
+  },
+  {
+    "lat": 9.7396164,
+    "lng": 77.0650738,
+    "type": "place_of_worship",
+    "name": "SH Convent",
+    "name_en": null
+  },
+  {
+    "lat": 9.7240035,
+    "lng": 77.0596471,
+    "type": "place_of_worship",
+    "name": "SH Convent",
+    "name_en": null
+  },
+  {
+    "lat": 9.7957382,
+    "lng": 77.0735164,
+    "type": "place_of_worship",
+    "name": "ST MARY'S ORTHODOX CHURCH ,VAZHAVARA",
+    "name_en": null
+  },
+  {
+    "lat": 9.7333623,
+    "lng": 77.1924808,
+    "type": "place_of_worship",
+    "name": "ST.JOSEPH CHURCH [OLD KOCHERA]",
+    "name_en": null
+  },
+  {
+    "lat": 9.845187,
+    "lng": 76.879601,
+    "type": "place_of_worship",
+    "name": "Saint Alphonsa Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6065091,
+    "lng": 76.965625,
+    "type": "place_of_worship",
+    "name": "Salvation Army Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5779293,
+    "lng": 77.0211862,
+    "type": "place_of_worship",
+    "name": "Salvation Army Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7609921,
+    "lng": 77.114456,
+    "type": "place_of_worship",
+    "name": "Sharon church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7191576,
+    "lng": 77.0276615,
+    "type": "place_of_worship",
+    "name": "Sree Dharma Sastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8396648,
+    "lng": 77.0339422,
+    "type": "place_of_worship",
+    "name": "Sree Dharma Shastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7150621,
+    "lng": 77.0766619,
+    "type": "place_of_worship",
+    "name": "Sree Mahavishnu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.745487,
+    "lng": 77.1239238,
+    "type": "place_of_worship",
+    "name": "Sree Murukan Temple..",
+    "name_en": null
+  },
+  {
+    "lat": 9.9498692,
+    "lng": 77.1892602,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Guru Mandiram",
+    "name_en": null
+  },
+  {
+    "lat": 9.7459466,
+    "lng": 77.0778255,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Guru Mnadhir",
+    "name_en": null
+  },
+  {
+    "lat": 9.9683076,
+    "lng": 77.1154057,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Guru Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9259867,
+    "lng": 76.7112514,
+    "type": "place_of_worship",
+    "name": "Sreekrishnapuram Sreekrishna Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7216277,
+    "lng": 76.9151371,
+    "type": "place_of_worship",
+    "name": "Sri Eswari Amman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7480028,
+    "lng": 77.1048131,
+    "type": "place_of_worship",
+    "name": "St Francis Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6040535,
+    "lng": 77.1669798,
+    "type": "place_of_worship",
+    "name": "St George Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.644266,
+    "lng": 77.1396675,
+    "type": "place_of_worship",
+    "name": "St Geroge Chruch Shanthigiri",
+    "name_en": null
+  },
+  {
+    "lat": 9.8207388,
+    "lng": 77.1423681,
+    "type": "place_of_worship",
+    "name": "St Joseph Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.906166,
+    "lng": 76.9476302,
+    "type": "place_of_worship",
+    "name": "St Joseph Church Mulakuvally",
+    "name_en": null
+  },
+  {
+    "lat": 9.76578,
+    "lng": 77.1329517,
+    "type": "place_of_worship",
+    "name": "St Joseph Church anakuthi",
+    "name_en": null
+  },
+  {
+    "lat": 9.5745213,
+    "lng": 77.078753,
+    "type": "place_of_worship",
+    "name": "St Mary's Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6163193,
+    "lng": 77.159755,
+    "type": "place_of_worship",
+    "name": "St Marys Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9304945,
+    "lng": 77.0743054,
+    "type": "place_of_worship",
+    "name": "St Mathews Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9259312,
+    "lng": 76.7077177,
+    "type": "place_of_worship",
+    "name": "St THOMAS KAPPELA",
+    "name_en": null
+  },
+  {
+    "lat": 9.8671037,
+    "lng": 76.8570547,
+    "type": "place_of_worship",
+    "name": "St. George Kappela",
+    "name_en": null
+  },
+  {
+    "lat": 9.7454609,
+    "lng": 77.0714537,
+    "type": "place_of_worship",
+    "name": "St. George Shrine",
+    "name_en": null
+  },
+  {
+    "lat": 9.9010266,
+    "lng": 76.8062392,
+    "type": "place_of_worship",
+    "name": "St. John's Jacobite Church pannor",
+    "name_en": null
+  },
+  {
+    "lat": 9.9058669,
+    "lng": 77.0556558,
+    "type": "place_of_worship",
+    "name": "St. Mary's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.756947,
+    "lng": 77.112925,
+    "type": "place_of_worship",
+    "name": "St. Mary's Knanaya Jacobite Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8209602,
+    "lng": 77.0344533,
+    "type": "place_of_worship",
+    "name": "St. Mary's chapel",
+    "name_en": null
+  },
+  {
+    "lat": 9.8578483,
+    "lng": 76.9853013,
+    "type": "place_of_worship",
+    "name": "St. Marys Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7500282,
+    "lng": 77.0855867,
+    "type": "place_of_worship",
+    "name": "St. Marys shrine Infant Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9074151,
+    "lng": 76.7625254,
+    "type": "place_of_worship",
+    "name": "St. Pius X church, Chalassery",
+    "name_en": null
+  },
+  {
+    "lat": 9.8726061,
+    "lng": 76.6597343,
+    "type": "place_of_worship",
+    "name": "St. Sebastians Church Purapuzha",
+    "name_en": null
+  },
+  {
+    "lat": 9.7982167,
+    "lng": 77.1040171,
+    "type": "place_of_worship",
+    "name": "St. Thomas Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8946704,
+    "lng": 76.7132558,
+    "type": "place_of_worship",
+    "name": "St. Thomas Marthoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6662902,
+    "lng": 77.1609674,
+    "type": "place_of_worship",
+    "name": "St. Thomas church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6308578,
+    "lng": 76.9794157,
+    "type": "place_of_worship",
+    "name": "St.Alphonsa Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7235096,
+    "lng": 77.1590833,
+    "type": "place_of_worship",
+    "name": "St.Antony's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6590975,
+    "lng": 76.997878,
+    "type": "place_of_worship",
+    "name": "St.George Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0114045,
+    "lng": 76.985646,
+    "type": "place_of_worship",
+    "name": "St.George Jacobite Syrian Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8680541,
+    "lng": 76.6778585,
+    "type": "place_of_worship",
+    "name": "St.Joseph Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8993561,
+    "lng": 77.1025782,
+    "type": "place_of_worship",
+    "name": "St.Joseph's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7253254,
+    "lng": 77.2103161,
+    "type": "place_of_worship",
+    "name": "St.Lawrence Church Manthippara,Idukki",
+    "name_en": null
+  },
+  {
+    "lat": 9.7052888,
+    "lng": 77.0210514,
+    "type": "place_of_worship",
+    "name": "St.Mary's Forona Church ,Upputhara",
+    "name_en": null
+  },
+  {
+    "lat": 9.7364092,
+    "lng": 77.2106033,
+    "type": "place_of_worship",
+    "name": "St.Mary's Orthodox Church,Thankachankada",
+    "name_en": null
+  },
+  {
+    "lat": 9.7009508,
+    "lng": 76.9537761,
+    "type": "place_of_worship",
+    "name": "St.Mary's Shrine Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5793351,
+    "lng": 76.9893575,
+    "type": "place_of_worship",
+    "name": "St.Thomas Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.751071,
+    "lng": 77.1414086,
+    "type": "place_of_worship",
+    "name": "Swayambhoo Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9660197,
+    "lng": 77.2162293,
+    "type": "place_of_worship",
+    "name": "Thanveer Ul Islam juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.7318537,
+    "lng": 77.0484874,
+    "type": "place_of_worship",
+    "name": "Thaqu'a Masjid Swaraj",
+    "name_en": null
+  },
+  {
+    "lat": 9.8383525,
+    "lng": 76.7463379,
+    "type": "place_of_worship",
+    "name": "Thayyakkavu Bhagavathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.715937,
+    "lng": 76.9832717,
+    "type": "place_of_worship",
+    "name": "Thiruvampara Sree Krishna Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.812983,
+    "lng": 77.1986217,
+    "type": "bus_station",
+    "name": "Thookupalam Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.7278284,
+    "lng": 77.0501123,
+    "type": "place_of_worship",
+    "name": "ZION MCBS Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 9.9087878,
+    "lng": 76.8257354,
+    "type": "place_of_worship",
+    "name": "st sebastians church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7027807,
+    "lng": 77.1919364,
+    "type": "place_of_worship",
+    "name": "st. Isidore church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6095717,
+    "lng": 77.1640822,
+    "type": "place_of_worship",
+    "name": "APOSTOLIC CHURCH OF PENTACOST",
+    "name_en": null
+  },
+  {
+    "lat": 9.6997699,
+    "lng": 77.00631,
+    "type": "place_of_worship",
+    "name": "Alphonsa Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8954765,
+    "lng": 76.7099879,
+    "type": "place_of_worship",
+    "name": "Annapoorneshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9009734,
+    "lng": 76.695295,
+    "type": "place_of_worship",
+    "name": "Ayyankovikkal",
+    "name_en": null
+  },
+  {
+    "lat": 10.0332921,
+    "lng": 76.9855795,
+    "type": "place_of_worship",
+    "name": "Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8536303,
+    "lng": 76.7373161,
+    "type": "place_of_worship",
+    "name": "Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.845895,
+    "lng": 77.1097833,
+    "type": "place_of_worship",
+    "name": "Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6071465,
+    "lng": 77.1622793,
+    "type": "place_of_worship",
+    "name": "Ayyappan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9292615,
+    "lng": 77.0239446,
+    "type": "place_of_worship",
+    "name": "Ayyappanmala",
+    "name_en": null
+  },
+  {
+    "lat": 9.576502,
+    "lng": 77.0267843,
+    "type": "place_of_worship",
+    "name": "Baithunnor Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9186633,
+    "lng": 76.7818841,
+    "type": "place_of_worship",
+    "name": "CHAPPEL",
+    "name_en": null
+  },
+  {
+    "lat": 10.0738584,
+    "lng": 77.1463531,
+    "type": "place_of_worship",
+    "name": "CSI Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7977245,
+    "lng": 76.7967262,
+    "type": "place_of_worship",
+    "name": "Carmel Mount Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 9.9574388,
+    "lng": 76.7696898,
+    "type": "place_of_worship",
+    "name": "Chalakamuk kappela ,Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 9.9637462,
+    "lng": 76.7458267,
+    "type": "place_of_worship",
+    "name": "Chandrappillill Devi temple, West kodikulam",
+    "name_en": null
+  },
+  {
+    "lat": 9.7960942,
+    "lng": 77.1275415,
+    "type": "place_of_worship",
+    "name": "Christ raj church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7958562,
+    "lng": 77.0602082,
+    "type": "place_of_worship",
+    "name": "Christian Bethel Brethren Assembly Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9638084,
+    "lng": 77.0995183,
+    "type": "place_of_worship",
+    "name": "Christuraj Ferona Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0514407,
+    "lng": 77.1948549,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6700847,
+    "lng": 77.0237727,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6146614,
+    "lng": 77.1549925,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7851911,
+    "lng": 77.0779563,
+    "type": "place_of_worship",
+    "name": "Church of God (Full Gospel) Kerala Region",
+    "name_en": null
+  },
+  {
+    "lat": 9.7999132,
+    "lng": 77.0538707,
+    "type": "place_of_worship",
+    "name": "Church of God Full Gospel Kounthi",
+    "name_en": null
+  },
+  {
+    "lat": 9.9191701,
+    "lng": 76.744807,
+    "type": "place_of_worship",
+    "name": "Daurl Fateh Mosque , Kunnam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9688697,
+    "lng": 77.1492978,
+    "type": "place_of_worship",
+    "name": "Deivamatha",
+    "name_en": null
+  },
+  {
+    "lat": 9.9685276,
+    "lng": 77.1569948,
+    "type": "place_of_worship",
+    "name": "Devamatha Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0324804,
+    "lng": 76.8645149,
+    "type": "place_of_worship",
+    "name": "Deviyar Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9466301,
+    "lng": 76.7265123,
+    "type": "place_of_worship",
+    "name": "EZHALLOR CHURCH",
+    "name_en": null
+  },
+  {
+    "lat": 9.6307746,
+    "lng": 76.978693,
+    "type": "bus_station",
+    "name": "Elappara Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.9180009,
+    "lng": 76.7576176,
+    "type": "place_of_worship",
+    "name": "Ezhumuttom temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0123373,
+    "lng": 76.9732223,
+    "type": "place_of_worship",
+    "name": "Fathima Matha Forane Church Koompanpara",
+    "name_en": null
+  },
+  {
+    "lat": 9.9541594,
+    "lng": 77.045838,
+    "type": "place_of_worship",
+    "name": "GuruDeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9228886,
+    "lng": 77.040806,
+    "type": "place_of_worship",
+    "name": "Holly Family Convent, chinnarnirappu",
+    "name_en": null
+  },
+  {
+    "lat": 9.8078968,
+    "lng": 77.0788476,
+    "type": "place_of_worship",
+    "name": "Holy Family Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7848432,
+    "lng": 77.0731794,
+    "type": "place_of_worship",
+    "name": "IPC Thabor Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7437014,
+    "lng": 77.0895396,
+    "type": "place_of_worship",
+    "name": "IPG PENIEL HALL",
+    "name_en": null
+  },
+  {
+    "lat": 9.7488003,
+    "lng": 77.0938802,
+    "type": "place_of_worship",
+    "name": "Infant  jesus church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0332943,
+    "lng": 76.8804152,
+    "type": "place_of_worship",
+    "name": "Irumbupalam juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8956304,
+    "lng": 76.8307673,
+    "type": "place_of_worship",
+    "name": "Jacobite Church Manichikalu",
+    "name_en": null
+  },
+  {
+    "lat": 9.9661496,
+    "lng": 76.7421302,
+    "type": "place_of_worship",
+    "name": "Juma Masjid, West Kodikulam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9722807,
+    "lng": 76.782243,
+    "type": "place_of_worship",
+    "name": "Kaliyar Juma mazjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.7609238,
+    "lng": 77.0896927,
+    "type": "place_of_worship",
+    "name": "Kalyanathandu Kailasanadha Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8266656,
+    "lng": 76.791143,
+    "type": "place_of_worship",
+    "name": "Kanjar Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9980625,
+    "lng": 76.783256,
+    "type": "place_of_worship",
+    "name": "Kanjirakkattu Mahadeva Temple Vannapuram",
+    "name_en": null
+  },
+  {
+    "lat": 9.9118397,
+    "lng": 76.73859,
+    "type": "place_of_worship",
+    "name": "Konikkalippalli",
+    "name_en": null
+  },
+  {
+    "lat": 9.7626638,
+    "lng": 77.1195024,
+    "type": "place_of_worship",
+    "name": "Krupalaya Vincentian Retreat Center",
+    "name_en": null
+  },
+  {
+    "lat": 9.7949521,
+    "lng": 76.8887822,
+    "type": "bus_station",
+    "name": "Kulamavu Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.9006526,
+    "lng": 76.8112492,
+    "type": "place_of_worship",
+    "name": "Kulappara Kappela",
+    "name_en": null
+  },
+  {
+    "lat": 9.7424312,
+    "lng": 77.0604401,
+    "type": "place_of_worship",
+    "name": "LMC LEBBAKKADA",
+    "name_en": null
+  },
+  {
+    "lat": 9.8573803,
+    "lng": 76.6928769,
+    "type": "place_of_worship",
+    "name": "Little Flower Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8396573,
+    "lng": 76.7749349,
+    "type": "place_of_worship",
+    "name": "Lourd Matha Church Thalayanadu",
+    "name_en": null
+  },
+  {
+    "lat": 10.0184095,
+    "lng": 76.787981,
+    "type": "place_of_worship",
+    "name": "Lourde Matha Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7382401,
+    "lng": 77.1648956,
+    "type": "place_of_worship",
+    "name": "Mahadeva Shetram Shoolappara",
+    "name_en": null
+  },
+  {
+    "lat": 9.8559849,
+    "lng": 76.7350295,
+    "type": "place_of_worship",
+    "name": "Malamkara Maqaam , Darqa Shareef",
+    "name_en": null
+  },
+  {
+    "lat": 9.9718751,
+    "lng": 76.8082459,
+    "type": "place_of_worship",
+    "name": "Mankuzhikavu Bhagavathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7944761,
+    "lng": 77.1350748,
+    "type": "place_of_worship",
+    "name": "Mannakudy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9861548,
+    "lng": 76.7899893,
+    "type": "place_of_worship",
+    "name": "Mar Gregorious Jacobite Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7353543,
+    "lng": 77.1761208,
+    "type": "place_of_worship",
+    "name": "Mar Gregorious Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8285493,
+    "lng": 77.0027581,
+    "type": "place_of_worship",
+    "name": "Mar Ignatius Elias Church Narakakkanam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9889268,
+    "lng": 76.794085,
+    "type": "place_of_worship",
+    "name": "Mar Sleeva Church Vannapuram",
+    "name_en": null
+  },
+  {
+    "lat": 9.6973636,
+    "lng": 77.0403045,
+    "type": "place_of_worship",
+    "name": "Marikulam;St. George Kurishadi",
+    "name_en": null
+  },
+  {
+    "lat": 9.9097408,
+    "lng": 76.747818,
+    "type": "place_of_worship",
+    "name": "Missionaries of Compassion Seminary",
+    "name_en": null
+  },
+  {
+    "lat": 9.8917364,
+    "lng": 76.9402208,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 9.954378,
+    "lng": 76.9320073,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 10.0411843,
+    "lng": 77.1734173,
+    "type": "place_of_worship",
+    "name": "Mother Mary Grotto",
+    "name_en": null
+  },
+  {
+    "lat": 10.0879392,
+    "lng": 77.0597367,
+    "type": "place_of_worship",
+    "name": "Mount Carmel Basilica",
+    "name_en": null
+  },
+  {
+    "lat": 9.9892767,
+    "lng": 77.0116518,
+    "type": "place_of_worship",
+    "name": "Muhiyidheen Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9087384,
+    "lng": 76.8213182,
+    "type": "place_of_worship",
+    "name": "Muhyidheen Juma Masjid Udumbannoor",
+    "name_en": null
+  },
+  {
+    "lat": 9.9560538,
+    "lng": 77.0114804,
+    "type": "place_of_worship",
+    "name": "Mukkudam Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9506227,
+    "lng": 77.1228091,
+    "type": "place_of_worship",
+    "name": "Muniyarakkunnu Nandhikeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0880541,
+    "lng": 77.0605974,
+    "type": "market",
+    "name": "Munnar Daily Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.9106152,
+    "lng": 76.7331651,
+    "type": "place_of_worship",
+    "name": "Muthalakkodam Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8371923,
+    "lng": 76.7455168,
+    "type": "bus_station",
+    "name": "Muttom Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.9173873,
+    "lng": 76.6405783,
+    "type": "place_of_worship",
+    "name": "Muzikkal Bagavathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.903813,
+    "lng": 76.6967473,
+    "type": "place_of_worship",
+    "name": "Nelikkavu Durga Bhadrakali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7916299,
+    "lng": 77.0644768,
+    "type": "place_of_worship",
+    "name": "Newlife Bible Church Vazhavara",
+    "name_en": null
+  },
+  {
+    "lat": 9.998781,
+    "lng": 76.7793118,
+    "type": "place_of_worship",
+    "name": "Odiyappara Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8052561,
+    "lng": 77.0441367,
+    "type": "place_of_worship",
+    "name": "Om Vishwamatha Gurukula Ashramam",
+    "name_en": null
+  },
+  {
+    "lat": 9.5765129,
+    "lng": 77.023655,
+    "type": "place_of_worship",
+    "name": "Pambanar church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8243371,
+    "lng": 77.0565979,
+    "type": "place_of_worship",
+    "name": "Parakadavu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7905053,
+    "lng": 77.2022951,
+    "type": "place_of_worship",
+    "name": "Paramelkavu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0571921,
+    "lng": 76.8581006,
+    "type": "place_of_worship",
+    "name": "Parisakallu Infant Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5789679,
+    "lng": 77.0343525,
+    "type": "place_of_worship",
+    "name": "Pattumala Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7998863,
+    "lng": 77.054959,
+    "type": "place_of_worship",
+    "name": "Pentecost Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7827727,
+    "lng": 77.0745995,
+    "type": "place_of_worship",
+    "name": "Pentecost Church Ward 34",
+    "name_en": null
+  },
+  {
+    "lat": 9.5976585,
+    "lng": 77.1729756,
+    "type": "attraction",
+    "name": "Periyar Wildlife Sanctuary (Entrance)",
+    "name_en": null
+  },
+  {
+    "lat": 10.1386949,
+    "lng": 76.9139029,
+    "type": "attraction",
+    "name": "Perumbankuthu Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 9.9118495,
+    "lng": 76.7952942,
+    "type": "place_of_worship",
+    "name": "Puthiyachira Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9084518,
+    "lng": 76.6985353,
+    "type": "place_of_worship",
+    "name": "Puthukkulam Sree Nagaraja Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8653735,
+    "lng": 76.8564847,
+    "type": "place_of_worship",
+    "name": "SNDP Peringassery",
+    "name_en": null
+  },
+  {
+    "lat": 9.7279286,
+    "lng": 77.1134118,
+    "type": "place_of_worship",
+    "name": "SNDP Temple, Mettkuzhi",
+    "name_en": null
+  },
+  {
+    "lat": 9.7963448,
+    "lng": 77.0628273,
+    "type": "place_of_worship",
+    "name": "SREE NARAYANA GURU TEMPLE VAZHAVARA",
+    "name_en": null
+  },
+  {
+    "lat": 9.8852267,
+    "lng": 76.6363445,
+    "type": "place_of_worship",
+    "name": "ST ANTONY'S CHURCH GROUND",
+    "name_en": null
+  },
+  {
+    "lat": 9.5245956,
+    "lng": 77.0856438,
+    "type": "place_of_worship",
+    "name": "Sabarimala Sree Dharma Sastha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.813535,
+    "lng": 77.2006207,
+    "type": "place_of_worship",
+    "name": "Saint Antony's Town Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0115136,
+    "lng": 76.9562033,
+    "type": "place_of_worship",
+    "name": "Saint George Jacobite Cathedral",
+    "name_en": null
+  },
+  {
+    "lat": 9.9045591,
+    "lng": 76.8029001,
+    "type": "place_of_worship",
+    "name": "Saint Gregorios Jacobite Syrian Chappel",
+    "name_en": null
+  },
+  {
+    "lat": 9.9010022,
+    "lng": 76.805231,
+    "type": "place_of_worship",
+    "name": "Saint Johns Jacobite Syrian Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9244923,
+    "lng": 76.8218501,
+    "type": "place_of_worship",
+    "name": "Saint Mary's Jacobite Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7329633,
+    "lng": 76.8678716,
+    "type": "place_of_worship",
+    "name": "Saint Peter's Orthodox Church, Pulikanam",
+    "name_en": null
+  },
+  {
+    "lat": 9.6497,
+    "lng": 77.16552,
+    "type": "place_of_worship",
+    "name": "Saint Thomas Cathedral Church Kugiripetty",
+    "name_en": null
+  },
+  {
+    "lat": 9.8416436,
+    "lng": 77.034235,
+    "type": "place_of_worship",
+    "name": "Saint Thomas Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6360473,
+    "lng": 76.9802383,
+    "type": "place_of_worship",
+    "name": "Salem Marthoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8678667,
+    "lng": 76.6783523,
+    "type": "place_of_worship",
+    "name": "Sanjo Mount Vadakkammury",
+    "name_en": null
+  },
+  {
+    "lat": 9.7317134,
+    "lng": 77.166824,
+    "type": "place_of_worship",
+    "name": "Sanjuan Monastry",
+    "name_en": null
+  },
+  {
+    "lat": 9.6962415,
+    "lng": 77.0411014,
+    "type": "place_of_worship",
+    "name": "Sent George Church Marykulam",
+    "name_en": null
+  },
+  {
+    "lat": 9.8905847,
+    "lng": 77.0156806,
+    "type": "place_of_worship",
+    "name": "Shiva temple , Pathinaramkandam",
+    "name_en": null
+  },
+  {
+    "lat": 10.067428,
+    "lng": 77.0051271,
+    "type": "place_of_worship",
+    "name": "Simhasana Maharaja Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8090691,
+    "lng": 77.0780176,
+    "type": "place_of_worship",
+    "name": "Sree Dharma Sasthra Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8277576,
+    "lng": 77.1872219,
+    "type": "place_of_worship",
+    "name": "Sree Durga Devi Kovil",
+    "name_en": null
+  },
+  {
+    "lat": 9.6322895,
+    "lng": 76.9766773,
+    "type": "place_of_worship",
+    "name": "Sree Krishna Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7936699,
+    "lng": 77.1980847,
+    "type": "place_of_worship",
+    "name": "Sree Mahadevar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.952208,
+    "lng": 77.1705265,
+    "type": "place_of_worship",
+    "name": "Sree Mahadevi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9457388,
+    "lng": 76.7608145,
+    "type": "place_of_worship",
+    "name": "Sree Mahadevi Temple Anchakulam",
+    "name_en": null
+  },
+  {
+    "lat": 9.5797051,
+    "lng": 77.0260408,
+    "type": "place_of_worship",
+    "name": "Sree Muruka Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9865874,
+    "lng": 76.78951,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Guru Mandiram",
+    "name_en": null
+  },
+  {
+    "lat": 9.763823,
+    "lng": 77.119203,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7325048,
+    "lng": 77.1028,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Sidhantha Bhajana Manthiram",
+    "name_en": null
+  },
+  {
+    "lat": 9.7546998,
+    "lng": 77.0725233,
+    "type": "place_of_worship",
+    "name": "Sree Subrahmaniya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8074068,
+    "lng": 77.0407525,
+    "type": "place_of_worship",
+    "name": "Sri Durga Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7977074,
+    "lng": 77.0593617,
+    "type": "place_of_worship",
+    "name": "Sri Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0146414,
+    "lng": 76.9456741,
+    "type": "place_of_worship",
+    "name": "Sri Maheswara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7419132,
+    "lng": 77.0899941,
+    "type": "place_of_worship",
+    "name": "Sri Narayana Gurudevi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9125061,
+    "lng": 76.6984519,
+    "type": "place_of_worship",
+    "name": "Sri Subramanyaswamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9034536,
+    "lng": 77.0599319,
+    "type": "place_of_worship",
+    "name": "Sri Vishwanatha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8300704,
+    "lng": 77.0505036,
+    "type": "place_of_worship",
+    "name": "St Antony'S Church Kamakshy",
+    "name_en": null
+  },
+  {
+    "lat": 9.9817282,
+    "lng": 76.795643,
+    "type": "place_of_worship",
+    "name": "St George Chappel",
+    "name_en": null
+  },
+  {
+    "lat": 9.855993,
+    "lng": 77.0056274,
+    "type": "place_of_worship",
+    "name": "St George Church Pandipara",
+    "name_en": null
+  },
+  {
+    "lat": 9.8641899,
+    "lng": 76.8594884,
+    "type": "place_of_worship",
+    "name": "St George Church Peringassery",
+    "name_en": null
+  },
+  {
+    "lat": 9.8476853,
+    "lng": 76.9823555,
+    "type": "place_of_worship",
+    "name": "St George's Church, Idukki",
+    "name_en": null
+  },
+  {
+    "lat": 9.9787592,
+    "lng": 77.157748,
+    "type": "place_of_worship",
+    "name": "St John`s Jacobite Syrian Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7469318,
+    "lng": 77.1013432,
+    "type": "place_of_worship",
+    "name": "St Joseph Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0084852,
+    "lng": 76.9559829,
+    "type": "place_of_worship",
+    "name": "St Jude Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8065203,
+    "lng": 77.0923863,
+    "type": "place_of_worship",
+    "name": "St Jude Malakara Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.594636,
+    "lng": 76.9719755,
+    "type": "place_of_worship",
+    "name": "St Jude's church Potupara",
+    "name_en": null
+  },
+  {
+    "lat": 9.7479535,
+    "lng": 77.1009879,
+    "type": "place_of_worship",
+    "name": "St Lazarus chappel",
+    "name_en": null
+  },
+  {
+    "lat": 9.7580842,
+    "lng": 77.1139544,
+    "type": "place_of_worship",
+    "name": "St Mary's Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9558938,
+    "lng": 76.9326229,
+    "type": "place_of_worship",
+    "name": "St Marys Church Kanjikuzhy",
+    "name_en": null
+  },
+  {
+    "lat": 9.7245915,
+    "lng": 77.1547555,
+    "type": "place_of_worship",
+    "name": "St Marys Malankara Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7352067,
+    "lng": 77.1780233,
+    "type": "place_of_worship",
+    "name": "St Marys Malankara Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8860323,
+    "lng": 76.8149204,
+    "type": "place_of_worship",
+    "name": "St Sebastian's church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8486687,
+    "lng": 76.8304017,
+    "type": "place_of_worship",
+    "name": "St Sebastians Church Pannimattom",
+    "name_en": null
+  },
+  {
+    "lat": 9.7276312,
+    "lng": 77.1008197,
+    "type": "place_of_worship",
+    "name": "St Stephen's Believers Eastern Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7846925,
+    "lng": 77.080005,
+    "type": "place_of_worship",
+    "name": "St Stephen's Malankara Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7358396,
+    "lng": 77.1764919,
+    "type": "place_of_worship",
+    "name": "St Thomas Evangelical Church Chettukuzhy",
+    "name_en": null
+  },
+  {
+    "lat": 9.7326058,
+    "lng": 77.1054415,
+    "type": "place_of_worship",
+    "name": "St. Antony's Church Kurishu Palli",
+    "name_en": null
+  },
+  {
+    "lat": 9.7694484,
+    "lng": 77.1018387,
+    "type": "place_of_worship",
+    "name": "St. George Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7509355,
+    "lng": 77.1197182,
+    "type": "place_of_worship",
+    "name": "St. George Jacobite Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8855735,
+    "lng": 76.8074064,
+    "type": "place_of_worship",
+    "name": "St. George Kurishu",
+    "name_en": null
+  },
+  {
+    "lat": 9.8620457,
+    "lng": 76.8605576,
+    "type": "place_of_worship",
+    "name": "St. George Kurishupalli",
+    "name_en": null
+  },
+  {
+    "lat": 9.8783395,
+    "lng": 76.7366909,
+    "type": "place_of_worship",
+    "name": "St. George's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5791147,
+    "lng": 77.0182289,
+    "type": "place_of_worship",
+    "name": "St. James CSI Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9256054,
+    "lng": 77.0693502,
+    "type": "place_of_worship",
+    "name": "St. John Maria Vianney Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0669342,
+    "lng": 77.0079047,
+    "type": "place_of_worship",
+    "name": "St. Joseph's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8667369,
+    "lng": 76.9514316,
+    "type": "place_of_worship",
+    "name": "St. Mary's Church Thannikandam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9200022,
+    "lng": 76.7785615,
+    "type": "place_of_worship",
+    "name": "St. Mary's Forane",
+    "name_en": null
+  },
+  {
+    "lat": 9.607004,
+    "lng": 77.1454765,
+    "type": "place_of_worship",
+    "name": "St. Mathews Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9509442,
+    "lng": 77.1791835,
+    "type": "place_of_worship",
+    "name": "St. Polycarp Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0865426,
+    "lng": 77.0738407,
+    "type": "place_of_worship",
+    "name": "St. Thomas Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6680811,
+    "lng": 76.9565087,
+    "type": "place_of_worship",
+    "name": "St. Thomas Church Chemmannu",
+    "name_en": null
+  },
+  {
+    "lat": 9.9217771,
+    "lng": 77.0402254,
+    "type": "place_of_worship",
+    "name": "St. Thomas Mount Church,chinnarnirappu",
+    "name_en": null
+  },
+  {
+    "lat": 9.6811747,
+    "lng": 76.9900718,
+    "type": "place_of_worship",
+    "name": "St.Andrews CSI Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6647584,
+    "lng": 77.0217124,
+    "type": "place_of_worship",
+    "name": "St.Antony's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.658219,
+    "lng": 77.1595547,
+    "type": "place_of_worship",
+    "name": "St.Johns Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7558297,
+    "lng": 77.0757381,
+    "type": "place_of_worship",
+    "name": "St.Joseph Church Pezhumkandom",
+    "name_en": null
+  },
+  {
+    "lat": 9.7923822,
+    "lng": 77.1993248,
+    "type": "place_of_worship",
+    "name": "St.Joseph Malabar Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9143569,
+    "lng": 76.8059859,
+    "type": "place_of_worship",
+    "name": "St.Little Theresa's Church,Pallikamury",
+    "name_en": null
+  },
+  {
+    "lat": 9.580056,
+    "lng": 76.884806,
+    "type": "place_of_worship",
+    "name": "St.Luke's CSI Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8154414,
+    "lng": 77.1832537,
+    "type": "place_of_worship",
+    "name": "St.Mary Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0314314,
+    "lng": 76.9853888,
+    "type": "place_of_worship",
+    "name": "St.Mary's Jacobite Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.800853,
+    "lng": 77.1852872,
+    "type": "place_of_worship",
+    "name": "St.Mary's Malankara Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8043018,
+    "lng": 77.1274888,
+    "type": "place_of_worship",
+    "name": "St.Marys Church Annamukku",
+    "name_en": null
+  },
+  {
+    "lat": 9.8104541,
+    "lng": 76.8309298,
+    "type": "place_of_worship",
+    "name": "St.Marys Church,Arakulam(New)",
+    "name_en": null
+  },
+  {
+    "lat": 9.805016,
+    "lng": 77.0958911,
+    "type": "place_of_worship",
+    "name": "St.Marys Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6329941,
+    "lng": 77.0274342,
+    "type": "place_of_worship",
+    "name": "St.Paul CSI Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7548255,
+    "lng": 77.1523836,
+    "type": "place_of_worship",
+    "name": "St.Pauls Believers Eastern Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8382741,
+    "lng": 77.1552361,
+    "type": "place_of_worship",
+    "name": "St.Sebastian's Church Nedumkandam",
+    "name_en": null
+  },
+  {
+    "lat": 9.6680835,
+    "lng": 77.0074205,
+    "type": "place_of_worship",
+    "name": "St.Thomas CSI Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5706932,
+    "lng": 76.9950744,
+    "type": "place_of_worship",
+    "name": "St.mary's cathalic church peermade",
+    "name_en": null
+  },
+  {
+    "lat": 10.0039491,
+    "lng": 77.0530567,
+    "type": "place_of_worship",
+    "name": "St: Mary's church Maryland",
+    "name_en": null
+  },
+  {
+    "lat": 9.9851325,
+    "lng": 76.7916369,
+    "type": "place_of_worship",
+    "name": "Taqwa Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.5796126,
+    "lng": 77.0260193,
+    "type": "place_of_worship",
+    "name": "Temple Building",
+    "name_en": null
+  },
+  {
+    "lat": 9.9978849,
+    "lng": 77.0183746,
+    "type": "place_of_worship",
+    "name": "Thajudheen Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.7919217,
+    "lng": 76.8513259,
+    "type": "market",
+    "name": "Thalumkal Home Appliance",
+    "name_en": null
+  },
+  {
+    "lat": 9.8814631,
+    "lng": 76.8179646,
+    "type": "place_of_worship",
+    "name": "Thattakuzha Sree Maha Deva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8506211,
+    "lng": 76.9753185,
+    "type": "place_of_worship",
+    "name": "The Pentecostal Mission Church Idukki",
+    "name_en": null
+  },
+  {
+    "lat": 9.9924142,
+    "lng": 76.7895828,
+    "type": "place_of_worship",
+    "name": "Thekkechira Sree Mahavishnu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5391044,
+    "lng": 76.9554174,
+    "type": "attraction",
+    "name": "Thekkemala Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 9.8196766,
+    "lng": 76.8428665,
+    "type": "place_of_worship",
+    "name": "Thumpichi Kurishu Mala Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.086309,
+    "lng": 77.0600795,
+    "type": "bus_station",
+    "name": "Town Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 9.8163656,
+    "lng": 77.2345285,
+    "type": "attraction",
+    "name": "Turtle Rock",
+    "name_en": null
+  },
+  {
+    "lat": 9.5778687,
+    "lng": 77.0267003,
+    "type": "place_of_worship",
+    "name": "UmaMaheshvara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7556212,
+    "lng": 77.1121288,
+    "type": "market",
+    "name": "Vadakedathu Building",
+    "name_en": null
+  },
+  {
+    "lat": 9.9048758,
+    "lng": 76.7998635,
+    "type": "place_of_worship",
+    "name": "Varaha Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8843267,
+    "lng": 77.0487992,
+    "type": "attraction",
+    "name": "Vathikudi",
+    "name_en": null
+  },
+  {
+    "lat": 9.7164803,
+    "lng": 77.1174641,
+    "type": "place_of_worship",
+    "name": "Vellankanni Church Mettkuzhy (VMC)",
+    "name_en": null
+  },
+  {
+    "lat": 9.5753183,
+    "lng": 77.0253824,
+    "type": "place_of_worship",
+    "name": "Vigneshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8069443,
+    "lng": 76.8892093,
+    "type": "place_of_worship",
+    "name": "alumond sree durga parameswara temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7901973,
+    "lng": 76.8916207,
+    "type": "place_of_worship",
+    "name": "ayappa swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9765725,
+    "lng": 76.8220934,
+    "type": "place_of_worship",
+    "name": "badariya juma masjid mudanmudi",
+    "name_en": null
+  },
+  {
+    "lat": 9.9948809,
+    "lng": 76.7832782,
+    "type": "bus_station",
+    "name": "bus stand ambalapady",
+    "name_en": null
+  },
+  {
+    "lat": 9.8892396,
+    "lng": 76.7019801,
+    "type": "place_of_worship",
+    "name": "church building",
+    "name_en": null
+  },
+  {
+    "lat": 9.7336651,
+    "lng": 76.8675306,
+    "type": "place_of_worship",
+    "name": "csi church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9851013,
+    "lng": 76.7573655,
+    "type": "place_of_worship",
+    "name": "fathima matha church",
+    "name_en": null
+  },
+  {
+    "lat": 9.752197,
+    "lng": 77.0745565,
+    "type": "place_of_worship",
+    "name": "juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.989323,
+    "lng": 76.9842036,
+    "type": "place_of_worship",
+    "name": "kalambalam",
+    "name_en": null
+  },
+  {
+    "lat": 9.5767762,
+    "lng": 77.0239967,
+    "type": "place_of_worship",
+    "name": "kalvary lutherian Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8903901,
+    "lng": 76.8250187,
+    "type": "place_of_worship",
+    "name": "karookapali masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9365257,
+    "lng": 77.0430989,
+    "type": "place_of_worship",
+    "name": "kingdom hall",
+    "name_en": null
+  },
+  {
+    "lat": 10.0156298,
+    "lng": 77.066842,
+    "type": "place_of_worship",
+    "name": "kunchithanny churuch",
+    "name_en": null
+  },
+  {
+    "lat": 9.9076731,
+    "lng": 76.7209022,
+    "type": "bus_station",
+    "name": "mangattukavala bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 9.9077872,
+    "lng": 76.7204228,
+    "type": "bus_station",
+    "name": "mangatukavala",
+    "name_en": null
+  },
+  {
+    "lat": 9.8439873,
+    "lng": 76.7421151,
+    "type": "place_of_worship",
+    "name": "mosque",
+    "name_en": null
+  },
+  {
+    "lat": 9.8580312,
+    "lng": 76.9641711,
+    "type": "place_of_worship",
+    "name": "muhiyideen juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9598762,
+    "lng": 76.8216956,
+    "type": "place_of_worship",
+    "name": "muhiyidheen jumma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.6842915,
+    "lng": 76.9052862,
+    "type": "place_of_worship",
+    "name": "muhiyudeen Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 10.0155992,
+    "lng": 77.062537,
+    "type": "place_of_worship",
+    "name": "siva temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9969738,
+    "lng": 77.0189972,
+    "type": "place_of_worship",
+    "name": "sndp temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9060041,
+    "lng": 76.6872784,
+    "type": "place_of_worship",
+    "name": "sree narasimha swami kshethram",
+    "name_en": null
+  },
+  {
+    "lat": 9.9934992,
+    "lng": 76.8526317,
+    "type": "place_of_worship",
+    "name": "sree narayana guru mandiram",
+    "name_en": null
+  },
+  {
+    "lat": 9.9938674,
+    "lng": 76.8969297,
+    "type": "place_of_worship",
+    "name": "st George Jacobite church Thattekkanny",
+    "name_en": null
+  },
+  {
+    "lat": 9.9941859,
+    "lng": 76.8511773,
+    "type": "place_of_worship",
+    "name": "st johns csi church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8884861,
+    "lng": 76.8436478,
+    "type": "place_of_worship",
+    "name": "st mary' s church",
+    "name_en": null
+  },
+  {
+    "lat": 9.799539,
+    "lng": 77.1267731,
+    "type": "place_of_worship",
+    "name": "st mary's orthadox church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8907458,
+    "lng": 76.7021017,
+    "type": "place_of_worship",
+    "name": "st marys church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9789237,
+    "lng": 76.818229,
+    "type": "place_of_worship",
+    "name": "st marys church",
+    "name_en": null
+  },
+  {
+    "lat": 9.883842,
+    "lng": 76.8555161,
+    "type": "place_of_worship",
+    "name": "st thomas church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9168249,
+    "lng": 76.9609109,
+    "type": "place_of_worship",
+    "name": "st thomas church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0183882,
+    "lng": 76.9266101,
+    "type": "place_of_worship",
+    "name": "st. george jacobite syrian church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6912838,
+    "lng": 76.9081634,
+    "type": "place_of_worship",
+    "name": "st.Antony's church,vagamon",
+    "name_en": null
+  },
+  {
+    "lat": 9.6905899,
+    "lng": 76.9075977,
+    "type": "place_of_worship",
+    "name": "st.Antony's grotto",
+    "name_en": null
+  },
+  {
+    "lat": 9.7005954,
+    "lng": 77.1860561,
+    "type": "place_of_worship",
+    "name": "st.josephs church nettithozhu",
+    "name_en": null
+  },
+  {
+    "lat": 9.9149464,
+    "lng": 76.7642477,
+    "type": "place_of_worship",
+    "name": "tabor retreat center, Ezhumuttom",
+    "name_en": null
+  },
+  {
+    "lat": 9.7048644,
+    "lng": 77.1214904,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9061549,
+    "lng": 76.8113971,
+    "type": "place_of_worship",
+    "name": "udumbannoor temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8081821,
+    "lng": 77.0449027,
+    "type": "place_of_worship",
+    "name": "8th Mile Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9015614,
+    "lng": 76.7125857,
+    "type": "market",
+    "name": "Adam Star Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 9.7767848,
+    "lng": 77.1940033,
+    "type": "place_of_worship",
+    "name": "Aliyar Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6255941,
+    "lng": 77.1644806,
+    "type": "place_of_worship",
+    "name": "Amaravathi Noolampara Sreemahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5358633,
+    "lng": 77.0632013,
+    "type": "place_of_worship",
+    "name": "Arnakkal Kurishadi",
+    "name_en": null
+  },
+  {
+    "lat": 9.9581896,
+    "lng": 77.0895352,
+    "type": "place_of_worship",
+    "name": "Assembly Of God",
+    "name_en": null
+  },
+  {
+    "lat": 9.8145604,
+    "lng": 77.1833485,
+    "type": "place_of_worship",
+    "name": "Assumption Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6675582,
+    "lng": 77.0208734,
+    "type": "place_of_worship",
+    "name": "Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5822952,
+    "lng": 77.0863936,
+    "type": "place_of_worship",
+    "name": "Ayyappan covil",
+    "name_en": null
+  },
+  {
+    "lat": 9.9744906,
+    "lng": 77.0306017,
+    "type": "place_of_worship",
+    "name": "Bethel Marthoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0291596,
+    "lng": 76.9499153,
+    "type": "place_of_worship",
+    "name": "CSI",
+    "name_en": null
+  },
+  {
+    "lat": 9.8854317,
+    "lng": 76.6494973,
+    "type": "place_of_worship",
+    "name": "CSI CHURCH, VAZHITHALA",
+    "name_en": null
+  },
+  {
+    "lat": 9.8291382,
+    "lng": 77.0131103,
+    "type": "place_of_worship",
+    "name": "CSI Church Double Cutting",
+    "name_en": null
+  },
+  {
+    "lat": 9.9752463,
+    "lng": 76.8745115,
+    "type": "place_of_worship",
+    "name": "CSI Church Venmani",
+    "name_en": null
+  },
+  {
+    "lat": 9.8389182,
+    "lng": 77.1620968,
+    "type": "place_of_worship",
+    "name": "CSI Church nedumkandam",
+    "name_en": null
+  },
+  {
+    "lat": 10.0820669,
+    "lng": 77.0616038,
+    "type": "place_of_worship",
+    "name": "CSI church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8258718,
+    "lng": 76.7713429,
+    "type": "place_of_worship",
+    "name": "Chakkalathukavu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7350002,
+    "lng": 77.1780356,
+    "type": "place_of_worship",
+    "name": "Chettukuzhy Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5998994,
+    "lng": 77.1291277,
+    "type": "place_of_worship",
+    "name": "Chottupara Jumamasjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.5981462,
+    "lng": 77.1280797,
+    "type": "place_of_worship",
+    "name": "Chottupara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8398386,
+    "lng": 77.1563813,
+    "type": "place_of_worship",
+    "name": "Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8876116,
+    "lng": 76.7095523,
+    "type": "place_of_worship",
+    "name": "Divine Mercy Shrine Of Holy Mary",
+    "name_en": null
+  },
+  {
+    "lat": 9.7490581,
+    "lng": 76.8854208,
+    "type": "attraction",
+    "name": "Duplicate of Sunrise Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 9.6092636,
+    "lng": 77.1648613,
+    "type": "place_of_worship",
+    "name": "Ebenezer India Gospel Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.1207524,
+    "lng": 77.1517388,
+    "type": "attraction",
+    "name": "Echo point",
+    "name_en": null
+  },
+  {
+    "lat": 9.8267346,
+    "lng": 77.1098683,
+    "type": "place_of_worship",
+    "name": "Ezhukumvayal Kurishumala Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9309399,
+    "lng": 77.0727858,
+    "type": "place_of_worship",
+    "name": "Fathima Matha Church Karimala",
+    "name_en": null
+  },
+  {
+    "lat": 10.0521275,
+    "lng": 77.0598155,
+    "type": "place_of_worship",
+    "name": "Fathima Matha Roman Catholic Latin Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6088211,
+    "lng": 77.1688826,
+    "type": "place_of_worship",
+    "name": "Ganapathy Bhadrakali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.1445422,
+    "lng": 77.097679,
+    "type": "attraction",
+    "name": "Green Valley View",
+    "name_en": null
+  },
+  {
+    "lat": 9.8846364,
+    "lng": 76.6438938,
+    "type": "place_of_worship",
+    "name": "HOSPITAL CHURCH",
+    "name_en": null
+  },
+  {
+    "lat": 9.8993578,
+    "lng": 76.7197765,
+    "type": "market",
+    "name": "Habitat Biobags",
+    "name_en": null
+  },
+  {
+    "lat": 9.7547702,
+    "lng": 77.1157002,
+    "type": "market",
+    "name": "Highrange Home Appliances",
+    "name_en": null
+  },
+  {
+    "lat": 10.0933457,
+    "lng": 77.091887,
+    "type": "attraction",
+    "name": "Honey Tree",
+    "name_en": null
+  },
+  {
+    "lat": 9.6092805,
+    "lng": 77.160766,
+    "type": "place_of_worship",
+    "name": "ICF Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8588532,
+    "lng": 76.8324009,
+    "type": "attraction",
+    "name": "Irukallumpara",
+    "name_en": null
+  },
+  {
+    "lat": 9.9376538,
+    "lng": 77.0365192,
+    "type": "place_of_worship",
+    "name": "Jacobite Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9415462,
+    "lng": 77.0173058,
+    "type": "place_of_worship",
+    "name": "Jacobite Church Kamblikandam",
+    "name_en": null
+  },
+  {
+    "lat": 9.8724803,
+    "lng": 76.7799769,
+    "type": "place_of_worship",
+    "name": "Jumah Masjid Konthalapalli",
+    "name_en": null
+  },
+  {
+    "lat": 9.767878,
+    "lng": 77.1075738,
+    "type": "bus_station",
+    "name": "KSRTC Bus Stand Kattappana",
+    "name_en": null
+  },
+  {
+    "lat": 9.6251282,
+    "lng": 76.9794103,
+    "type": "place_of_worship",
+    "name": "Kailasagiri Umamaheswara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8956734,
+    "lng": 77.1092786,
+    "type": "attraction",
+    "name": "Kailasam Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 9.8501588,
+    "lng": 77.1684257,
+    "type": "place_of_worship",
+    "name": "Kailasapara Cave Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.893388,
+    "lng": 76.7066107,
+    "type": "market",
+    "name": "Kallel Complex",
+    "name_en": null
+  },
+  {
+    "lat": 9.9482936,
+    "lng": 77.0872017,
+    "type": "place_of_worship",
+    "name": "Kallimali Sree Bhadrakali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8161742,
+    "lng": 77.0198853,
+    "type": "attraction",
+    "name": "Kalvery mount",
+    "name_en": null
+  },
+  {
+    "lat": 9.7466929,
+    "lng": 77.2158872,
+    "type": "place_of_worship",
+    "name": "Kambammedu church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8190772,
+    "lng": 76.8073136,
+    "type": "place_of_worship",
+    "name": "Kanjar Mahadeva Subramanya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9162689,
+    "lng": 76.7835777,
+    "type": "place_of_worship",
+    "name": "Karimannoor Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7885495,
+    "lng": 76.8538541,
+    "type": "bus_station",
+    "name": "Kerala State Road Transport Cooperation Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 9.7234389,
+    "lng": 76.9299061,
+    "type": "attraction",
+    "name": "Kottamala View Point",
+    "name_en": null
+  },
+  {
+    "lat": 10.2056089,
+    "lng": 77.2227881,
+    "type": "place_of_worship",
+    "name": "Kudalar ganesan temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5564945,
+    "lng": 77.0740217,
+    "type": "place_of_worship",
+    "name": "Maariyamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7223689,
+    "lng": 77.1531223,
+    "type": "place_of_worship",
+    "name": "Mahaganapathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6527926,
+    "lng": 77.1637575,
+    "type": "place_of_worship",
+    "name": "Malankara Cyrian Orthodox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8149609,
+    "lng": 77.1834476,
+    "type": "place_of_worship",
+    "name": "Mar Thoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6327659,
+    "lng": 76.977795,
+    "type": "market",
+    "name": "Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.7016841,
+    "lng": 77.0398721,
+    "type": "market",
+    "name": "Market, Mattukkatta",
+    "name_en": null
+  },
+  {
+    "lat": 9.5790245,
+    "lng": 77.0190942,
+    "type": "place_of_worship",
+    "name": "Marthoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5935369,
+    "lng": 77.1219673,
+    "type": "place_of_worship",
+    "name": "Marthoma Syrian Kananaya Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8878963,
+    "lng": 76.7595165,
+    "type": "place_of_worship",
+    "name": "Meenmutty Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.020618,
+    "lng": 76.8739321,
+    "type": "place_of_worship",
+    "name": "Mezhukumchal devi temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.577088,
+    "lng": 77.0960971,
+    "type": "place_of_worship",
+    "name": "Mohydeen Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8241513,
+    "lng": 76.7966002,
+    "type": "place_of_worship",
+    "name": "Muhiyadheen Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 10.04336,
+    "lng": 77.2148035,
+    "type": "attraction",
+    "name": "Munnar Stay Place",
+    "name_en": null
+  },
+  {
+    "lat": 10.0892061,
+    "lng": 77.0608896,
+    "type": "place_of_worship",
+    "name": "Munnar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7977528,
+    "lng": 76.8670714,
+    "type": "attraction",
+    "name": "Nadukani Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 9.9002916,
+    "lng": 76.7295597,
+    "type": "place_of_worship",
+    "name": "Nainar Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8462997,
+    "lng": 76.6778056,
+    "type": "place_of_worship",
+    "name": "Nellapara Palli",
+    "name_en": null
+  },
+  {
+    "lat": 9.7520762,
+    "lng": 77.1549229,
+    "type": "place_of_worship",
+    "name": "New Covenand Prayer Hall",
+    "name_en": null
+  },
+  {
+    "lat": 10.028776,
+    "lng": 77.0374933,
+    "type": "place_of_worship",
+    "name": "New India Church Of God",
+    "name_en": null
+  },
+  {
+    "lat": 9.5273841,
+    "lng": 77.0730788,
+    "type": "place_of_worship",
+    "name": "New Mount Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6091613,
+    "lng": 77.1700805,
+    "type": "market",
+    "name": "Night food market",
+    "name_en": null
+  },
+  {
+    "lat": 9.9753634,
+    "lng": 77.2709428,
+    "type": "attraction",
+    "name": "Njandarmettu",
+    "name_en": null
+  },
+  {
+    "lat": 9.8368603,
+    "lng": 77.1603643,
+    "type": "place_of_worship",
+    "name": "Noor Muhammadiya Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.5271503,
+    "lng": 77.0691717,
+    "type": "place_of_worship",
+    "name": "Old Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8694984,
+    "lng": 76.6688372,
+    "type": "place_of_worship",
+    "name": "PUTHUCHIRAKKAVU DEVI KSHETHRAM",
+    "name_en": null
+  },
+  {
+    "lat": 9.8715418,
+    "lng": 76.8474603,
+    "type": "place_of_worship",
+    "name": "Pachupathi Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5282039,
+    "lng": 76.9726511,
+    "type": "place_of_worship",
+    "name": "Panchali Medu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9643147,
+    "lng": 77.1005335,
+    "type": "place_of_worship",
+    "name": "Parish Hall",
+    "name_en": null
+  },
+  {
+    "lat": 9.7283863,
+    "lng": 77.1975202,
+    "type": "place_of_worship",
+    "name": "Pazhaya Kochara Sree Dharma Sasta Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.037664,
+    "lng": 77.1554387,
+    "type": "attraction",
+    "name": "Periya Canal Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 9.4803522,
+    "lng": 77.1304881,
+    "type": "attraction",
+    "name": "Periyar Wildlife Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 10.0399435,
+    "lng": 77.11287,
+    "type": "attraction",
+    "name": "Photo Point",
+    "name_en": null
+  },
+  {
+    "lat": 10.0452897,
+    "lng": 77.1124798,
+    "type": "attraction",
+    "name": "Photo Point",
+    "name_en": null
+  },
+  {
+    "lat": 10.0923553,
+    "lng": 77.089065,
+    "type": "attraction",
+    "name": "Photo Point",
+    "name_en": null
+  },
+  {
+    "lat": 10.0346812,
+    "lng": 77.1162193,
+    "type": "attraction",
+    "name": "Point #10",
+    "name_en": null
+  },
+  {
+    "lat": 10.059648,
+    "lng": 77.064075,
+    "type": "attraction",
+    "name": "Pothamedu",
+    "name_en": null
+  },
+  {
+    "lat": 9.9420652,
+    "lng": 77.2041157,
+    "type": "attraction",
+    "name": "Puthadi",
+    "name_en": null
+  },
+  {
+    "lat": 9.6931186,
+    "lng": 77.1595301,
+    "type": "place_of_worship",
+    "name": "Puttadi Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5388692,
+    "lng": 77.0675984,
+    "type": "place_of_worship",
+    "name": "RC Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8758192,
+    "lng": 76.9624075,
+    "type": "place_of_worship",
+    "name": "SABS convent",
+    "name_en": null
+  },
+  {
+    "lat": 9.8855212,
+    "lng": 76.6364273,
+    "type": "place_of_worship",
+    "name": "SAINT ANTONY'S CHURCH, MARIKA",
+    "name_en": null
+  },
+  {
+    "lat": 9.9119669,
+    "lng": 76.6528714,
+    "type": "place_of_worship",
+    "name": "SNDP temple arikkuzha",
+    "name_en": null
+  },
+  {
+    "lat": 9.8849586,
+    "lng": 76.636186,
+    "type": "place_of_worship",
+    "name": "ST ANTONY'S KURISH PALLY",
+    "name_en": null
+  },
+  {
+    "lat": 9.9396105,
+    "lng": 77.0287964,
+    "type": "place_of_worship",
+    "name": "ST George Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9183493,
+    "lng": 76.7819148,
+    "type": "place_of_worship",
+    "name": "ST MARY'S CHAPPEL",
+    "name_en": null
+  },
+  {
+    "lat": 9.8869896,
+    "lng": 76.6740781,
+    "type": "place_of_worship",
+    "name": "ST MARYS CHURCH, NEDIYASALA",
+    "name_en": null
+  },
+  {
+    "lat": 9.5739381,
+    "lng": 76.9925994,
+    "type": "place_of_worship",
+    "name": "Salafi Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8900857,
+    "lng": 77.15508,
+    "type": "place_of_worship",
+    "name": "Sanaciyappan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0521131,
+    "lng": 76.7875721,
+    "type": "place_of_worship",
+    "name": "Santhikkad bhagavati temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.730983,
+    "lng": 77.1016875,
+    "type": "place_of_worship",
+    "name": "Shanthi Bhavan CMC Convent",
+    "name_en": null
+  },
+  {
+    "lat": 9.8774267,
+    "lng": 77.1600449,
+    "type": "place_of_worship",
+    "name": "Siva Parvathy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9672685,
+    "lng": 76.909525,
+    "type": "place_of_worship",
+    "name": "Sndp Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9184054,
+    "lng": 77.0926602,
+    "type": "place_of_worship",
+    "name": "Sree Ayyappa Temple Thinkalkadu",
+    "name_en": null
+  },
+  {
+    "lat": 9.5317916,
+    "lng": 77.0638401,
+    "type": "place_of_worship",
+    "name": "Sree Ayyappan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8725336,
+    "lng": 76.7315151,
+    "type": "place_of_worship",
+    "name": "Sree Dharma Shastha Shetram",
+    "name_en": null
+  },
+  {
+    "lat": 9.8372969,
+    "lng": 77.1601121,
+    "type": "place_of_worship",
+    "name": "Sree Krishna Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.666614,
+    "lng": 77.0219887,
+    "type": "place_of_worship",
+    "name": "Sree Mahaddeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9294634,
+    "lng": 77.0708345,
+    "type": "place_of_worship",
+    "name": "Sree Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8699521,
+    "lng": 76.6693776,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Guru Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5108605,
+    "lng": 77.0859266,
+    "type": "place_of_worship",
+    "name": "Sree Subramanya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9143954,
+    "lng": 76.6442822,
+    "type": "place_of_worship",
+    "name": "Sreenarayana Gurudeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.911206,
+    "lng": 76.6688805,
+    "type": "place_of_worship",
+    "name": "Sri Mahadeva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.5392729,
+    "lng": 76.8869066,
+    "type": "place_of_worship",
+    "name": "Sri Parthasarathi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7524842,
+    "lng": 77.150039,
+    "type": "place_of_worship",
+    "name": "St Antony's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8522085,
+    "lng": 76.6856628,
+    "type": "place_of_worship",
+    "name": "St Augustine church",
+    "name_en": null
+  },
+  {
+    "lat": 9.948953,
+    "lng": 76.9915365,
+    "type": "place_of_worship",
+    "name": "St Joseph Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9365547,
+    "lng": 77.0148081,
+    "type": "place_of_worship",
+    "name": "St Joseph\"s Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8564825,
+    "lng": 76.9873513,
+    "type": "place_of_worship",
+    "name": "St Mary's",
+    "name_en": null
+  },
+  {
+    "lat": 9.8727646,
+    "lng": 76.7762838,
+    "type": "place_of_worship",
+    "name": "St Mary's Church, Kalayanthani",
+    "name_en": null
+  },
+  {
+    "lat": 10.0830597,
+    "lng": 77.069855,
+    "type": "place_of_worship",
+    "name": "St Mary's Orthodox Church Munnar",
+    "name_en": null
+  },
+  {
+    "lat": 9.9123475,
+    "lng": 77.1061337,
+    "type": "place_of_worship",
+    "name": "St Mathews Syro Malabar Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9320059,
+    "lng": 77.0727488,
+    "type": "place_of_worship",
+    "name": "St Paul's Csi Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7565071,
+    "lng": 77.121545,
+    "type": "place_of_worship",
+    "name": "St stephen's knanaya church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9838918,
+    "lng": 77.0024929,
+    "type": "place_of_worship",
+    "name": "St. George Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.5982105,
+    "lng": 76.9679237,
+    "type": "place_of_worship",
+    "name": "St. George Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9088788,
+    "lng": 76.6659823,
+    "type": "place_of_worship",
+    "name": "St. George Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8744833,
+    "lng": 76.8488326,
+    "type": "place_of_worship",
+    "name": "St. George Kurishupalli",
+    "name_en": null
+  },
+  {
+    "lat": 9.9761238,
+    "lng": 77.0608433,
+    "type": "place_of_worship",
+    "name": "St. Mary's Church Panniyarukutty",
+    "name_en": null
+  },
+  {
+    "lat": 9.835441,
+    "lng": 77.1578619,
+    "type": "place_of_worship",
+    "name": "St. Mary's Orthdox Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8663672,
+    "lng": 76.9566985,
+    "type": "place_of_worship",
+    "name": "St. Mary's Shrine, Thannikandam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9789013,
+    "lng": 76.817784,
+    "type": "attraction",
+    "name": "St. Mary's church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9142132,
+    "lng": 76.6445036,
+    "type": "place_of_worship",
+    "name": "St. Sebastians Church (Kursupalli), Arikuzha",
+    "name_en": null
+  },
+  {
+    "lat": 9.6146516,
+    "lng": 77.1550096,
+    "type": "place_of_worship",
+    "name": "St.George Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8232766,
+    "lng": 77.0268478,
+    "type": "place_of_worship",
+    "name": "St.George Church Calvarymount",
+    "name_en": null
+  },
+  {
+    "lat": 9.9111009,
+    "lng": 76.656728,
+    "type": "place_of_worship",
+    "name": "St.George Church Kappela- Mannathamcheri - Chittoor",
+    "name_en": null
+  },
+  {
+    "lat": 9.9745681,
+    "lng": 77.02925,
+    "type": "place_of_worship",
+    "name": "St.George Forane Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9756458,
+    "lng": 76.8712974,
+    "type": "place_of_worship",
+    "name": "St.George church venmani",
+    "name_en": null
+  },
+  {
+    "lat": 9.9644438,
+    "lng": 77.1148559,
+    "type": "place_of_worship",
+    "name": "St.Mary's Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9683781,
+    "lng": 76.9073334,
+    "type": "place_of_worship",
+    "name": "St.Sebastian's church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9439924,
+    "lng": 76.9896018,
+    "type": "place_of_worship",
+    "name": "Station Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.8127021,
+    "lng": 77.1941338,
+    "type": "market",
+    "name": "Sunday Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.7491164,
+    "lng": 76.8885527,
+    "type": "attraction",
+    "name": "Sunrise Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 10.041295,
+    "lng": 77.0390793,
+    "type": "attraction",
+    "name": "Sunset point",
+    "name_en": null
+  },
+  {
+    "lat": 9.6641401,
+    "lng": 77.1581457,
+    "type": "market",
+    "name": "Supplyco,Anakkara",
+    "name_en": null
+  },
+  {
+    "lat": 9.8845115,
+    "lng": 76.6468969,
+    "type": "place_of_worship",
+    "name": "TOWN JUMA MADJID VAZHITHALA",
+    "name_en": null
+  },
+  {
+    "lat": 10.0918752,
+    "lng": 77.0872786,
+    "type": "attraction",
+    "name": "Tea paddies",
+    "name_en": null
+  },
+  {
+    "lat": 10.0881152,
+    "lng": 77.0822266,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8990149,
+    "lng": 76.7340008,
+    "type": "place_of_worship",
+    "name": "Thakhwa Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8947946,
+    "lng": 76.702549,
+    "type": "place_of_worship",
+    "name": "Thanamkunnam Church (Old town church)",
+    "name_en": null
+  },
+  {
+    "lat": 9.929708,
+    "lng": 77.0735104,
+    "type": "place_of_worship",
+    "name": "The Pentecoast Mission Muniyara",
+    "name_en": null
+  },
+  {
+    "lat": 10.0348848,
+    "lng": 77.1140787,
+    "type": "attraction",
+    "name": "The cross",
+    "name_en": null
+  },
+  {
+    "lat": 9.792833,
+    "lng": 77.199038,
+    "type": "place_of_worship",
+    "name": "Thirdcamp Muslim Jama Ath",
+    "name_en": null
+  },
+  {
+    "lat": 9.895237,
+    "lng": 76.7085222,
+    "type": "place_of_worship",
+    "name": "Thodupuzha Town Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.2978297,
+    "lng": 77.1820424,
+    "type": "attraction",
+    "name": "Thoovanam waterfalls view",
+    "name_en": null
+  },
+  {
+    "lat": 9.8455904,
+    "lng": 76.8804561,
+    "type": "place_of_worship",
+    "name": "Thottungal Sree Devi Kshethram",
+    "name_en": null
+  },
+  {
+    "lat": 9.7063124,
+    "lng": 77.0455171,
+    "type": "place_of_worship",
+    "name": "Thycavu Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 9.5257291,
+    "lng": 76.9560472,
+    "type": "place_of_worship",
+    "name": "Valliyamkavu Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9109694,
+    "lng": 76.6553681,
+    "type": "place_of_worship",
+    "name": "Varica Thanathu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8316592,
+    "lng": 76.7891874,
+    "type": "place_of_worship",
+    "name": "Vayanakavu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9684781,
+    "lng": 77.1396684,
+    "type": "market",
+    "name": "Vegetable And Fruits Promotion Council Keralam Rajakumari",
+    "name_en": null
+  },
+  {
+    "lat": 9.8815119,
+    "lng": 77.157982,
+    "type": "place_of_worship",
+    "name": "Velamkanni Matha Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9176068,
+    "lng": 76.8191369,
+    "type": "place_of_worship",
+    "name": "amayapara shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8347696,
+    "lng": 76.8770993,
+    "type": "place_of_worship",
+    "name": "aruvipara temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.7369842,
+    "lng": 76.8551276,
+    "type": "place_of_worship",
+    "name": "badhel church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0481322,
+    "lng": 76.8194386,
+    "type": "place_of_worship",
+    "name": "chempankuzhy kavu",
+    "name_en": null
+  },
+  {
+    "lat": 9.8923002,
+    "lng": 76.7915527,
+    "type": "place_of_worship",
+    "name": "christuraj church chilav",
+    "name_en": null
+  },
+  {
+    "lat": 9.9279058,
+    "lng": 77.0561063,
+    "type": "place_of_worship",
+    "name": "csi church",
+    "name_en": null
+  },
+  {
+    "lat": 9.907557,
+    "lng": 76.7053727,
+    "type": "market",
+    "name": "georges mall",
+    "name_en": null
+  },
+  {
+    "lat": 9.8980911,
+    "lng": 76.7073093,
+    "type": "place_of_worship",
+    "name": "jai rani convent",
+    "name_en": null
+  },
+  {
+    "lat": 9.9737522,
+    "lng": 76.8383874,
+    "type": "attraction",
+    "name": "kambakakkanam",
+    "name_en": null
+  },
+  {
+    "lat": 9.7400908,
+    "lng": 76.8494319,
+    "type": "place_of_worship",
+    "name": "kurishumala",
+    "name_en": null
+  },
+  {
+    "lat": 9.7934377,
+    "lng": 76.8919432,
+    "type": "place_of_worship",
+    "name": "logos church",
+    "name_en": null
+  },
+  {
+    "lat": 9.9951468,
+    "lng": 76.9768923,
+    "type": "place_of_worship",
+    "name": "mahadev temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.6461508,
+    "lng": 77.1554192,
+    "type": "place_of_worship",
+    "name": "malankara catholic church,chakkupallam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9022284,
+    "lng": 76.725066,
+    "type": "place_of_worship",
+    "name": "mangattukavala juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.9229243,
+    "lng": 76.7495858,
+    "type": "place_of_worship",
+    "name": "njarkutty thekkav",
+    "name_en": null
+  },
+  {
+    "lat": 9.8960427,
+    "lng": 76.709715,
+    "type": "place_of_worship",
+    "name": "old town church TDPA",
+    "name_en": null
+  },
+  {
+    "lat": 9.8405632,
+    "lng": 77.1532612,
+    "type": "place_of_worship",
+    "name": "padinjarae Kavala Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 9.8348436,
+    "lng": 77.1643559,
+    "type": "place_of_worship",
+    "name": "parekkavu hindu temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8953887,
+    "lng": 76.7072666,
+    "type": "market",
+    "name": "pulimuttil plaza",
+    "name_en": null
+  },
+  {
+    "lat": 9.9069605,
+    "lng": 76.8209668,
+    "type": "place_of_worship",
+    "name": "salafi masjid udumbanoor",
+    "name_en": null
+  },
+  {
+    "lat": 9.6503246,
+    "lng": 77.1644263,
+    "type": "place_of_worship",
+    "name": "sree badrakali temple,6th mile",
+    "name_en": null
+  },
+  {
+    "lat": 9.9752922,
+    "lng": 76.8515133,
+    "type": "place_of_worship",
+    "name": "sree narayana guru mandiram",
+    "name_en": null
+  },
+  {
+    "lat": 9.9187642,
+    "lng": 76.959062,
+    "type": "place_of_worship",
+    "name": "sree narayana gurudeva temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9917447,
+    "lng": 76.9803997,
+    "type": "place_of_worship",
+    "name": "sri murukka temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.9862257,
+    "lng": 76.9875493,
+    "type": "place_of_worship",
+    "name": "st george jacobite church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7875514,
+    "lng": 76.8918409,
+    "type": "place_of_worship",
+    "name": "st marys church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7727719,
+    "lng": 76.8389995,
+    "type": "place_of_worship",
+    "name": "st mathiyas csi church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6497667,
+    "lng": 77.1655328,
+    "type": "place_of_worship",
+    "name": "st,thomas orthodox church,6th mile",
+    "name_en": null
+  },
+  {
+    "lat": 9.9100916,
+    "lng": 77.0095656,
+    "type": "place_of_worship",
+    "name": "st.marys church, Murickassery",
+    "name_en": null
+  },
+  {
+    "lat": 9.6836844,
+    "lng": 76.9050017,
+    "type": "place_of_worship",
+    "name": "st.sebastian's church",
+    "name_en": null
+  },
+  {
+    "lat": 10.2743834,
+    "lng": 77.1599259,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8981053,
+    "lng": 76.7142289,
+    "type": "place_of_worship",
+    "name": "town juma masjid",
+    "name_en": null
+  },
+  {
+    "lat": 10.011658,
+    "lng": 76.9547933,
+    "type": "market",
+    "name": "Adimali Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 10.1493322,
+    "lng": 77.082205,
+    "type": "attraction",
+    "name": "Anaimudi view",
+    "name_en": null
+  },
+  {
+    "lat": 10.0104325,
+    "lng": 77.201459,
+    "type": "attraction",
+    "name": "Anayirankai dam view",
+    "name_en": null
+  },
+  {
+    "lat": 9.777723,
+    "lng": 77.0729693,
+    "type": "attraction",
+    "name": "Anchurli Hill Top",
+    "name_en": null
+  },
+  {
+    "lat": 9.7668612,
+    "lng": 77.0750624,
+    "type": "attraction",
+    "name": "Anchuruli",
+    "name_en": null
+  },
+  {
+    "lat": 9.7664118,
+    "lng": 77.0634055,
+    "type": "attraction",
+    "name": "Anchuruli Thuruthu Island",
+    "name_en": null
+  },
+  {
+    "lat": 9.4679116,
+    "lng": 77.1433253,
+    "type": "attraction",
+    "name": "Begur Wildlife Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 10.2749119,
+    "lng": 77.1599206,
+    "type": "bus_station",
+    "name": "Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 10.0960601,
+    "lng": 77.1014348,
+    "type": "attraction",
+    "name": "Calmelagiri Botanical Garden",
+    "name_en": null
+  },
+  {
+    "lat": 10.0723383,
+    "lng": 77.056862,
+    "type": "attraction",
+    "name": "Cheeky river crossing to Latchmi Estate",
+    "name_en": null
+  },
+  {
+    "lat": 10.0564953,
+    "lng": 77.1151731,
+    "type": "attraction",
+    "name": "Circular Tea Plantations",
+    "name_en": null
+  },
+  {
+    "lat": 10.023656,
+    "lng": 76.9984579,
+    "type": "attraction",
+    "name": "Deepa World Spicegarden",
+    "name_en": null
+  },
+  {
+    "lat": 9.9561821,
+    "lng": 77.0471424,
+    "type": "attraction",
+    "name": "Echo Point",
+    "name_en": null
+  },
+  {
+    "lat": 9.618189,
+    "lng": 77.1468452,
+    "type": "attraction",
+    "name": "Elephant Junction",
+    "name_en": null
+  },
+  {
+    "lat": 10.1960118,
+    "lng": 77.0043103,
+    "type": "attraction",
+    "name": "Eravikulam National Park",
+    "name_en": null
+  },
+  {
+    "lat": 10.0148972,
+    "lng": 76.950978,
+    "type": "market",
+    "name": "FISH SHOP",
+    "name_en": null
+  },
+  {
+    "lat": 9.7031868,
+    "lng": 77.0403939,
+    "type": "market",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 10.3030381,
+    "lng": 77.1899384,
+    "type": "attraction",
+    "name": "Green Valley",
+    "name_en": null
+  },
+  {
+    "lat": 9.6144543,
+    "lng": 77.1553372,
+    "type": "market",
+    "name": "Highrange minimarket",
+    "name_en": null
+  },
+  {
+    "lat": 10.0541086,
+    "lng": 77.0436079,
+    "type": "attraction",
+    "name": "Hill Top View Point",
+    "name_en": null
+  },
+  {
+    "lat": 10.1678641,
+    "lng": 77.103615,
+    "type": "place_of_worship",
+    "name": "Holy Trinity Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7709562,
+    "lng": 77.0609194,
+    "type": "attraction",
+    "name": "Idukki Reservoir",
+    "name_en": null
+  },
+  {
+    "lat": 9.7791217,
+    "lng": 76.973249,
+    "type": "attraction",
+    "name": "Idukki Wildlife Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 10.0337146,
+    "lng": 77.0408927,
+    "type": "attraction",
+    "name": "Jeep Safari",
+    "name_en": null
+  },
+  {
+    "lat": 10.0208098,
+    "lng": 77.0349013,
+    "type": "attraction",
+    "name": "Jeep Safari",
+    "name_en": null
+  },
+  {
+    "lat": 9.898646,
+    "lng": 76.7138149,
+    "type": "market",
+    "name": "Jhyothy Super Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 9.9513836,
+    "lng": 77.0804931,
+    "type": "attraction",
+    "name": "Kallimali View Point",
+    "name_en": null
+  },
+  {
+    "lat": 10.1435525,
+    "lng": 77.1986777,
+    "type": "attraction",
+    "name": "Kundala Dam",
+    "name_en": null
+  },
+  {
+    "lat": 9.917807,
+    "lng": 76.7455335,
+    "type": "place_of_worship",
+    "name": "Kurishupalli Kapela, Kunnam",
+    "name_en": null
+  },
+  {
+    "lat": 10.0927881,
+    "lng": 77.0515162,
+    "type": "place_of_worship",
+    "name": "LFGHS Munnar",
+    "name_en": null
+  },
+  {
+    "lat": 10.2112461,
+    "lng": 77.1987603,
+    "type": "place_of_worship",
+    "name": "Little flower church",
+    "name_en": null
+  },
+  {
+    "lat": 10.1808086,
+    "lng": 77.1108644,
+    "type": "attraction",
+    "name": "Looking Stone",
+    "name_en": null
+  },
+  {
+    "lat": 9.7955247,
+    "lng": 77.1591481,
+    "type": "market",
+    "name": "Market",
+    "name_en": null
+  },
+  {
+    "lat": 10.012632,
+    "lng": 76.9551455,
+    "type": "market",
+    "name": "Mavely Store",
+    "name_en": null
+  },
+  {
+    "lat": 9.8554896,
+    "lng": 76.9373727,
+    "type": "attraction",
+    "name": "Microwave view point",
+    "name_en": null
+  },
+  {
+    "lat": 9.9638978,
+    "lng": 77.1779151,
+    "type": "place_of_worship",
+    "name": "Mor Baseliyos Jacobite Syrian Kurishumthotty",
+    "name_en": null
+  },
+  {
+    "lat": 9.8177406,
+    "lng": 77.1818586,
+    "type": "market",
+    "name": "Mudiyeruma Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.8582283,
+    "lng": 76.6331652,
+    "type": "place_of_worship",
+    "name": "Mundunada kurish",
+    "name_en": null
+  },
+  {
+    "lat": 9.9625964,
+    "lng": 77.0541535,
+    "type": "attraction",
+    "name": "Nadukani View Point",
+    "name_en": null
+  },
+  {
+    "lat": 9.7802917,
+    "lng": 77.0730507,
+    "type": "attraction",
+    "name": "Nirmala City View Point",
+    "name_en": null
+  },
+  {
+    "lat": 9.6566444,
+    "lng": 77.1691463,
+    "type": "place_of_worship",
+    "name": "PAC worship centre,7th mile",
+    "name_en": null
+  },
+  {
+    "lat": 9.5756354,
+    "lng": 77.0254418,
+    "type": "market",
+    "name": "Pambanar Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.601541,
+    "lng": 77.1737706,
+    "type": "attraction",
+    "name": "Point for entering Periyar Tiger Reserve without ticket",
+    "name_en": null
+  },
+  {
+    "lat": 9.9606097,
+    "lng": 77.0554439,
+    "type": "attraction",
+    "name": "Ponmudi Dam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9638305,
+    "lng": 77.056824,
+    "type": "attraction",
+    "name": "Ponmudi Hanging Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 9.603564,
+    "lng": 77.1821166,
+    "type": "attraction",
+    "name": "Ranger office of the periyar park.",
+    "name_en": null
+  },
+  {
+    "lat": 9.7576376,
+    "lng": 77.0509109,
+    "type": "attraction",
+    "name": "Ravaganam",
+    "name_en": null
+  },
+  {
+    "lat": 9.9825696,
+    "lng": 77.0316202,
+    "type": "place_of_worship",
+    "name": "Shalom fellowship church",
+    "name_en": null
+  },
+  {
+    "lat": 9.7285938,
+    "lng": 77.1136268,
+    "type": "place_of_worship",
+    "name": "Sree Narayana Guru Mandiram",
+    "name_en": null
+  },
+  {
+    "lat": 10.0291455,
+    "lng": 76.8748022,
+    "type": "place_of_worship",
+    "name": "St Antony's Church",
+    "name_en": null
+  },
+  {
+    "lat": 10.0532226,
+    "lng": 77.0656179,
+    "type": "attraction",
+    "name": "Sunset Deck",
+    "name_en": null
+  },
+  {
+    "lat": 10.0922442,
+    "lng": 77.1876238,
+    "type": "attraction",
+    "name": "Sunset/sunrise view",
+    "name_en": null
+  },
+  {
+    "lat": 10.0902362,
+    "lng": 77.0878224,
+    "type": "attraction",
+    "name": "Tea",
+    "name_en": null
+  },
+  {
+    "lat": 9.6887934,
+    "lng": 76.9103763,
+    "type": "attraction",
+    "name": "Tea Lake Boating",
+    "name_en": null
+  },
+  {
+    "lat": 10.0909965,
+    "lng": 77.0881105,
+    "type": "attraction",
+    "name": "Tea paddies panorama",
+    "name_en": null
+  },
+  {
+    "lat": 10.1824789,
+    "lng": 77.2588753,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 10.0774512,
+    "lng": 77.0583355,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 9.8127045,
+    "lng": 77.1942282,
+    "type": "market",
+    "name": "Thookupalam Sunday Market",
+    "name_en": null
+  },
+  {
+    "lat": 9.8199117,
+    "lng": 76.8424538,
+    "type": "attraction",
+    "name": "Thumpichi Mala Building",
+    "name_en": null
+  },
+  {
+    "lat": 9.8195209,
+    "lng": 76.842545,
+    "type": "attraction",
+    "name": "Thumpichi Mala Top of way of cross",
+    "name_en": null
+  },
+  {
+    "lat": 10.2003574,
+    "lng": 77.0846751,
+    "type": "attraction",
+    "name": "Tourist spot - Forest",
+    "name_en": null
+  },
+  {
+    "lat": 9.5715011,
+    "lng": 77.0889115,
+    "type": "bus_station",
+    "name": "Vandiperiyar",
+    "name_en": null
+  },
+  {
+    "lat": 9.8992507,
+    "lng": 76.7252901,
+    "type": "place_of_worship",
+    "name": "Viczana matha Church",
+    "name_en": null
+  },
+  {
+    "lat": 9.6326621,
+    "lng": 77.1535064,
+    "type": "attraction",
+    "name": "View Point, Ottakathalamedu",
+    "name_en": null
+  },
+  {
+    "lat": 9.6424094,
+    "lng": 76.9195956,
+    "type": "attraction",
+    "name": "Viewpoint tower",
+    "name_en": null
+  },
+  {
+    "lat": 9.5996696,
+    "lng": 76.8921398,
+    "type": "attraction",
+    "name": "W View point",
+    "name_en": null
+  },
+  {
+    "lat": 9.8389104,
+    "lng": 76.7456106,
+    "type": "place_of_worship",
+    "name": "Worship centre",
+    "name_en": null
+  },
+  {
+    "lat": 9.8600296,
+    "lng": 76.9365545,
+    "type": "attraction",
+    "name": "micro view point",
+    "name_en": null
+  },
+  {
+    "lat": 9.841028,
+    "lng": 77.1541947,
+    "type": "market",
+    "name": "nedumkandam market",
+    "name_en": null
+  },
+  {
+    "lat": 10.0144328,
+    "lng": 76.9536458,
+    "type": "market",
+    "name": "oasis",
+    "name_en": null
+  },
+  {
+    "lat": 9.9090235,
+    "lng": 76.70238,
+    "type": "market",
+    "name": "samudra fish market",
+    "name_en": null
+  },
+  {
+    "lat": 9.6968008,
+    "lng": 77.0208668,
+    "type": "market",
+    "name": "supplyco super market upputhara",
+    "name_en": null
+  },
+  {
+    "lat": 9.720354,
+    "lng": 76.892782,
+    "type": "attraction",
+    "name": "tea garden",
+    "name_en": null
+  },
+  {
+    "lat": 9.7568487,
+    "lng": 77.1156482,
+    "type": "market",
+    "name": "vegetable marhet",
+    "name_en": null
+  },
+  {
+    "lat": 9.5503706,
+    "lng": 77.0308937,
+    "type": "attraction",
+    "name": "view point",
+    "name_en": null
+  }
+]

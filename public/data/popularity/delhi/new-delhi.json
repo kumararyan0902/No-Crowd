@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Safdarjung Airport",
+    "type": "airport",
+    "lat": 28.5851893,
+    "lng": 77.2061649,
+    "popularity": 3
+  },
+  {
+    "name": "Palam AFS",
+    "type": "airport",
+    "lat": 28.5748896,
+    "lng": 77.1092442,
+    "popularity": 2
+  },
+  {
+    "name": "India Gate",
+    "type": "attraction",
+    "lat": 28.6129332,
+    "lng": 77.2294928,
+    "popularity": 3
+  },
+  {
+    "name": "Rashtrapati Bhavan",
+    "type": "attraction",
+    "lat": 28.6143595,
+    "lng": 77.1995888,
+    "popularity": 3
+  },
+  {
+    "name": "Safdarjung's Tomb",
+    "type": "attraction",
+    "lat": 28.5892365,
+    "lng": 77.2106025,
+    "popularity": 3
+  },
+  {
+    "name": "Jantar Mantar Astronomical Observatory, Delhi",
+    "type": "attraction",
+    "lat": 28.6271791,
+    "lng": 77.2166166,
+    "popularity": 3
+  },
+  {
+    "name": "Teen Murti Bhavan",
+    "type": "attraction",
+    "lat": 28.6027862,
+    "lng": 77.1987686,
+    "popularity": 3
+  },
+  {
+    "name": "Bikaner Bus Depot",
+    "type": "bus_station",
+    "lat": 28.6086972,
+    "lng": 77.2302094,
+    "popularity": 2
+  },
+  {
+    "name": "Himachal Pradesh Road Transport Corporation Bus Parking",
+    "type": "bus_station",
+    "lat": 28.6263509,
+    "lng": 77.2328869,
+    "popularity": 2
+  },
+  {
+    "name": "Shivaji Stadium Bus Terminal",
+    "type": "bus_station",
+    "lat": 28.6325175,
+    "lng": 77.2155255,
+    "popularity": 2
+  },
+  {
+    "name": "Western Court Bus Terminus",
+    "type": "bus_station",
+    "lat": 28.6233298,
+    "lng": 77.2184168,
+    "popularity": 2
+  },
+  {
+    "name": "Dilli Haat",
+    "type": "market",
+    "lat": 28.5731464,
+    "lng": 77.2072565,
+    "popularity": 2
+  },
+  {
+    "name": "Palika Bazar",
+    "type": "market",
+    "lat": 28.6305854,
+    "lng": 77.2188986,
+    "popularity": 2
+  },
+  {
+    "name": "Bengali Market",
+    "type": "market",
+    "lat": 28.62,
+    "lng": 77.23,
+    "popularity": 2
+  },
+  {
+    "name": "Khan Market",
+    "type": "market",
+    "lat": 28.6001354,
+    "lng": 77.2264906,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar Sabzi Mandi",
+    "type": "market",
+    "lat": 28.5933474,
+    "lng": 77.1212197,
+    "popularity": 1
+  },
+  {
+    "name": "National Museum",
+    "type": "museum",
+    "lat": 28.6119151,
+    "lng": 77.2196391,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Smriti",
+    "type": "museum",
+    "lat": 28.6018543,
+    "lng": 77.2143898,
+    "popularity": 3
+  },
+  {
+    "name": "National Gallery of Modern Art",
+    "type": "museum",
+    "lat": 28.610182,
+    "lng": 77.234401,
+    "popularity": 3
+  },
+  {
+    "name": "National Rail Museum of India",
+    "type": "museum",
+    "lat": 28.5851098,
+    "lng": 77.1810104,
+    "popularity": 3
+  },
+  {
+    "name": "Prime Minister Museum",
+    "type": "museum",
+    "lat": 28.6026331,
+    "lng": 77.1987407,
+    "popularity": 3
+  },
+  {
+    "name": "A.I.I.M.S.",
+    "type": "station",
+    "lat": 28.5668602,
+    "lng": 77.2078058,
+    "popularity": 2
+  },
+  {
+    "name": "Central Secretariat",
+    "type": "station",
+    "lat": 28.6158794,
+    "lng": 77.2122822,
+    "popularity": 2
+  },
+  {
+    "name": "Barakhambha Road",
+    "type": "station",
+    "lat": 28.6297676,
+    "lng": 77.2250046,
+    "popularity": 2
+  },
+  {
+    "name": "Rajiv Chowk",
+    "type": "station",
+    "lat": 28.6327786,
+    "lng": 77.2196985,
+    "popularity": 2
+  },
+  {
+    "name": "Seva Teerth",
+    "type": "station",
+    "lat": 28.6095136,
+    "lng": 77.211796,
+    "popularity": 2
+  },
+  {
+    "name": "Lakshmi Narayan Temple",
+    "type": "place_of_worship",
+    "lat": 28.6327513,
+    "lng": 77.1989712,
+    "popularity": 3
+  },
+  {
+    "name": "Sri Bangla Sahib Gurudwara",
+    "type": "place_of_worship",
+    "lat": 28.6264808,
+    "lng": 77.2088752,
+    "popularity": 3
+  },
+  {
+    "name": "Sacred Heart Catholic Cathedral",
+    "type": "place_of_worship",
+    "lat": 28.6286179,
+    "lng": 77.2067681,
+    "popularity": 3
+  },
+  {
+    "name": "Bara Gumbad",
+    "type": "place_of_worship",
+    "lat": 28.59309,
+    "lng": 77.2203411,
+    "popularity": 2
+  },
+  {
+    "name": "Khair-ul-Manzil",
+    "type": "place_of_worship",
+    "lat": 28.6075,
+    "lng": 77.2394444,
+    "popularity": 2
+  }
+]

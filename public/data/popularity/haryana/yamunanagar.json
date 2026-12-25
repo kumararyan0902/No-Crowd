@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Tajewaala Barrage",
+    "type": "attraction",
+    "lat": 30.2965165,
+    "lng": 77.5626769,
+    "popularity": 2
+  },
+  {
+    "name": "Sugh Ancient Mound",
+    "type": "attraction",
+    "lat": 30.141915,
+    "lng": 77.354361,
+    "popularity": 2
+  },
+  {
+    "name": "Jagadhri Bus Stand",
+    "type": "bus_station",
+    "lat": 30.1645797,
+    "lng": 77.297361,
+    "popularity": 2
+  },
+  {
+    "name": "Radaur Bus Stand",
+    "type": "bus_station",
+    "lat": 30.0332287,
+    "lng": 77.149525,
+    "popularity": 2
+  },
+  {
+    "name": "Sadhaura Bus Stand",
+    "type": "bus_station",
+    "lat": 30.3821389,
+    "lng": 77.2242511,
+    "popularity": 2
+  },
+  {
+    "name": "Yamunanagar bus stand",
+    "type": "bus_station",
+    "lat": 30.1345929,
+    "lng": 77.2769861,
+    "popularity": 2
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 30.153203,
+    "lng": 77.2896181,
+    "popularity": 1
+  },
+  {
+    "name": "Upal mall",
+    "type": "market",
+    "lat": 30.1581762,
+    "lng": 77.3121977,
+    "popularity": 1
+  },
+  {
+    "name": "Yamunanagar Jagadhri",
+    "type": "station",
+    "lat": 30.117322,
+    "lng": 77.2876637,
+    "popularity": 2
+  },
+  {
+    "name": "Jagadhri Workshop",
+    "type": "station",
+    "lat": 30.1358522,
+    "lng": 77.2423298,
+    "popularity": 2
+  },
+  {
+    "name": "Kalanour",
+    "type": "station",
+    "lat": 30.0828384,
+    "lng": 77.3398383,
+    "popularity": 2
+  },
+  {
+    "name": "Darazpur",
+    "type": "station",
+    "lat": 30.1527779,
+    "lng": 77.1962004,
+    "popularity": 2
+  },
+  {
+    "name": "Mustafabad",
+    "type": "station",
+    "lat": 30.1813556,
+    "lng": 77.1223564,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Shastar Sahib",
+    "type": "place_of_worship",
+    "lat": 30.1301026,
+    "lng": 77.2671525,
+    "popularity": 1
+  },
+  {
+    "name": "Jaharvir Goga Temple",
+    "type": "place_of_worship",
+    "lat": 30.1166389,
+    "lng": 77.2523729,
+    "popularity": 1
+  },
+  {
+    "name": "Kheda Raja's Temple",
+    "type": "place_of_worship",
+    "lat": 30.1422518,
+    "lng": 77.257961,
+    "popularity": 1
+  },
+  {
+    "name": "Sai Baba Shirdi Temple",
+    "type": "place_of_worship",
+    "lat": 30.1300086,
+    "lng": 77.3041157,
+    "popularity": 1
+  },
+  {
+    "name": "Sharee Shani Dev Awam Sharee Bala Ji Mandir",
+    "type": "place_of_worship",
+    "lat": 30.1156399,
+    "lng": 77.2564866,
+    "popularity": 1
+  }
+]

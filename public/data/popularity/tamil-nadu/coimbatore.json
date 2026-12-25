@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Coimbatore International Airport",
+    "type": "airport",
+    "lat": 11.0329077,
+    "lng": 77.0427014,
+    "popularity": 3
+  },
+  {
+    "name": "Sulur Air Force Station",
+    "type": "airport",
+    "lat": 11.0130605,
+    "lng": 77.1619995,
+    "popularity": 3
+  },
+  {
+    "name": "Siruvani Waterfalls",
+    "type": "attraction",
+    "lat": 10.9380111,
+    "lng": 76.6871778,
+    "popularity": 2
+  },
+  {
+    "name": "Walayar Dam",
+    "type": "attraction",
+    "lat": 10.8383336,
+    "lng": 76.8557237,
+    "popularity": 2
+  },
+  {
+    "name": "Black Thunder Waterpark",
+    "type": "attraction",
+    "lat": 11.326745,
+    "lng": 76.9123061,
+    "popularity": 2
+  },
+  {
+    "name": "Clock Tower",
+    "type": "attraction",
+    "lat": 10.9940312,
+    "lng": 76.962936,
+    "popularity": 1
+  },
+  {
+    "name": "Coimbatore Zoo",
+    "type": "attraction",
+    "lat": 11.00791,
+    "lng": 76.9708968,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhipuram Central Bus Stand",
+    "type": "bus_station",
+    "lat": 11.0140924,
+    "lng": 76.9669404,
+    "popularity": 2
+  },
+  {
+    "name": "New Busstand",
+    "type": "bus_station",
+    "lat": 11.030056,
+    "lng": 76.9523013,
+    "popularity": 2
+  },
+  {
+    "name": "Singanallur Bus Stand",
+    "type": "bus_station",
+    "lat": 11.00228,
+    "lng": 77.0291397,
+    "popularity": 2
+  },
+  {
+    "name": "Vadavalli Bus Stand",
+    "type": "bus_station",
+    "lat": 11.027921,
+    "lng": 76.9059414,
+    "popularity": 2
+  },
+  {
+    "name": "maruthamalai bus stand",
+    "type": "bus_station",
+    "lat": 11.0434989,
+    "lng": 76.863919,
+    "popularity": 2
+  },
+  {
+    "name": "Fun republic Mall",
+    "type": "market",
+    "lat": 11.0243516,
+    "lng": 77.0106613,
+    "popularity": 2
+  },
+  {
+    "name": "Broadway Megaaplex",
+    "type": "market",
+    "lat": 11.0461547,
+    "lng": 77.0414073,
+    "popularity": 1
+  },
+  {
+    "name": "Brookefields Mall",
+    "type": "market",
+    "lat": 11.0088739,
+    "lng": 76.9593964,
+    "popularity": 1
+  },
+  {
+    "name": "LuLu Hypermarket Coimbatore",
+    "type": "market",
+    "lat": 11.0128685,
+    "lng": 76.9882971,
+    "popularity": 1
+  },
+  {
+    "name": "Saibaba Colony Vegetable Market",
+    "type": "market",
+    "lat": 11.0259876,
+    "lng": 76.9518074,
+    "popularity": 1
+  },
+  {
+    "name": "Gass Forest Museum",
+    "type": "museum",
+    "lat": 11.017055,
+    "lng": 76.9458512,
+    "popularity": 2
+  },
+  {
+    "name": "GeeDee Car Museum",
+    "type": "museum",
+    "lat": 11.0072775,
+    "lng": 76.9780888,
+    "popularity": 2
+  },
+  {
+    "name": "Nilgiri Mountain Railway Museum",
+    "type": "museum",
+    "lat": 11.2994191,
+    "lng": 76.9348803,
+    "popularity": 1
+  },
+  {
+    "name": "PSG GRD Museum of Science & Technology",
+    "type": "museum",
+    "lat": 11.0663812,
+    "lng": 77.0935081,
+    "popularity": 1
+  },
+  {
+    "name": "Tamil Nadu Police Museum",
+    "type": "museum",
+    "lat": 10.9969574,
+    "lng": 76.9683436,
+    "popularity": 1
+  },
+  {
+    "name": "Coimbatore Junction",
+    "type": "station",
+    "lat": 10.9975681,
+    "lng": 76.9663657,
+    "popularity": 2
+  },
+  {
+    "name": "Ettimadai",
+    "type": "station",
+    "lat": 10.8984762,
+    "lng": 76.8959745,
+    "popularity": 2
+  },
+  {
+    "name": "Mettupalayam",
+    "type": "station",
+    "lat": 11.2990523,
+    "lng": 76.9354703,
+    "popularity": 2
+  },
+  {
+    "name": "Podanur Junction",
+    "type": "station",
+    "lat": 10.9640914,
+    "lng": 76.9886998,
+    "popularity": 2
+  },
+  {
+    "name": "Irugur Junction",
+    "type": "station",
+    "lat": 11.0159443,
+    "lng": 77.0678212,
+    "popularity": 2
+  },
+  {
+    "name": "Arulmigu Subramaniyaswami Thirukovil",
+    "type": "place_of_worship",
+    "lat": 11.0465224,
+    "lng": 76.8517397,
+    "popularity": 2
+  },
+  {
+    "name": "Koniamman Temple",
+    "type": "place_of_worship",
+    "lat": 10.9936861,
+    "lng": 76.9637249,
+    "popularity": 2
+  },
+  {
+    "name": "Perur Pateeswarar Temple",
+    "type": "place_of_worship",
+    "lat": 10.9758333,
+    "lng": 76.9147222,
+    "popularity": 2
+  },
+  {
+    "name": "Eachanari Vinayagar Temple",
+    "type": "place_of_worship",
+    "lat": 10.9239252,
+    "lng": 76.9824504,
+    "popularity": 2
+  },
+  {
+    "name": "Basilica of Our Lady of the Holy Rosary",
+    "type": "place_of_worship",
+    "lat": 11.1084973,
+    "lng": 77.1820839,
+    "popularity": 2
+  }
+]

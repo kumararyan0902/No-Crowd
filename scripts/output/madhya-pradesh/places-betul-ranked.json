@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Amla Airstrip",
+    "type": "airport",
+    "lat": 21.9255887,
+    "lon": 78.1136848,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Barbatpur",
+    "type": "station",
+    "lat": 22.196907,
+    "lon": 77.9197282,
+    "wikidata": "Q25549180",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ghoradongri",
+    "type": "station",
+    "lat": 22.1256421,
+    "lon": 78.0021998,
+    "wikidata": "Q15221625",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Amla Juncion",
+    "type": "station",
+    "lat": 21.9195099,
+    "lon": 78.1227559,
+    "wikidata": "Q24948127",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Barsali",
+    "type": "station",
+    "lat": 21.910178,
+    "lon": 78.0313949,
+    "wikidata": "Q63354625",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Maramjhiri",
+    "type": "station",
+    "lat": 21.9445336,
+    "lon": 77.8834156,
+    "wikidata": "Q63371842",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhainsdehi",
+    "lat": 21.65,
+    "lon": 77.63,
+    "wikidata": "Q759139",
+    "sitelinks": 17,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "E.L. Church Padhar",
+    "type": "worship",
+    "lat": 22.0537145,
+    "lon": 77.8635677,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Purna Mata Mandir",
+    "type": "worship",
+    "lat": 21.649914,
+    "lon": 77.616612,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

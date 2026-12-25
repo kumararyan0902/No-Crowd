@@ -1,0 +1,200 @@
+[
+  {
+    "name": "JK Airport",
+    "type": "airport",
+    "lat": 25.0206124,
+    "lon": 73.8985052,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kumbhalgarh",
+    "type": "attraction",
+    "lat": 25.1480528,
+    "lon": 73.5827479,
+    "wikidata": "Q1246283",
+    "sitelinks": 33,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Deogarh",
+    "type": "attraction",
+    "lat": 25.5295393,
+    "lon": 73.9089328,
+    "wikidata": "Q1007981",
+    "sitelinks": 11,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rajsamand Lake",
+    "lat": 25.07,
+    "lon": 73.88,
+    "wikidata": "Q7286419",
+    "sitelinks": 7,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Piplantri",
+    "type": "attraction",
+    "lat": 25.1126233,
+    "lon": 73.7884986,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "World of Ganesha",
+    "type": "attraction",
+    "lat": 24.920166,
+    "lon": 73.8166428,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kankroli Bus Stand",
+    "type": "bus_station",
+    "lat": 25.0557167,
+    "lon": 73.8902379,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rajsamand Depot Bus Stand",
+    "type": "bus_station",
+    "lat": 25.0428543,
+    "lon": 73.8749844,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kankroli Sabji Mandi",
+    "type": "market",
+    "lat": 25.0566081,
+    "lon": 73.8906578,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Reliance Mart",
+    "type": "market",
+    "lat": 25.0525766,
+    "lon": 73.884583,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Maharana Pratap Museum",
+    "lat": 24.8843788,
+    "lon": 73.6912193,
+    "wikidata": "Q113644778",
+    "sitelinks": 1,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Manoranjan Kendra JK",
+    "type": "museum",
+    "lat": 25.0251784,
+    "lon": 73.9057902,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nathdwara",
+    "type": "station",
+    "lat": 24.9121863,
+    "lon": 73.9137489,
+    "wikidata": "Q62024538",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bejnal",
+    "type": "station",
+    "lat": 24.9668716,
+    "lon": 73.9119243,
+    "wikidata": "Q25549252",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Charbhuja Road",
+    "type": "station",
+    "lat": 25.300731,
+    "lon": 73.9215281,
+    "wikidata": "Q31291754",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Devgarh Madriya",
+    "type": "station",
+    "lat": 25.5246379,
+    "lon": 73.9006586,
+    "wikidata": "Q31293209",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Goram Ghat",
+    "type": "station",
+    "lat": 25.6415015,
+    "lon": 73.8672815,
+    "wikidata": "Q31295502",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shrinathji Temple",
+    "type": "worship",
+    "lat": 24.9282619,
+    "lon": 73.8159968,
+    "wikidata": "Q7504030",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Amba Mata-Gevar Mata Ji Mandir",
+    "type": "worship",
+    "lat": 25.0678756,
+    "lon": 73.8772432,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Annapurna Mata Ka Mandir",
+    "type": "worship",
+    "lat": 25.0716131,
+    "lon": 73.8719788,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bheruji Mandir",
+    "type": "worship",
+    "lat": 24.9944688,
+    "lon": 73.8811771,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bherunath Mandir Jawad",
+    "type": "worship",
+    "lat": 25.0451188,
+    "lon": 73.869739,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

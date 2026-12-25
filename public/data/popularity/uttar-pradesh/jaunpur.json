@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Shahi Bridge",
+    "type": "attraction",
+    "lat": 25.7490137,
+    "lng": 82.6846052,
+    "popularity": 3
+  },
+  {
+    "name": "Shahi Qila",
+    "type": "attraction",
+    "lat": 25.7497535,
+    "lng": 82.6885169,
+    "popularity": 2
+  },
+  {
+    "name": "Tokha",
+    "type": "attraction",
+    "lat": 25.6884758,
+    "lng": 82.2368082,
+    "popularity": 1
+  },
+  {
+    "name": "Madardih Chauraha",
+    "type": "market",
+    "lat": 25.6891239,
+    "lng": 82.2253278,
+    "popularity": 1
+  },
+  {
+    "name": "Jaunpur City",
+    "type": "station",
+    "lat": 25.7337408,
+    "lng": 82.6669239,
+    "popularity": 2
+  },
+  {
+    "name": "Jaunpur Junction",
+    "type": "station",
+    "lat": 25.7613222,
+    "lng": 82.6993757,
+    "popularity": 2
+  },
+  {
+    "name": "Shahganj Junction",
+    "type": "station",
+    "lat": 26.0613538,
+    "lng": 82.6799244,
+    "popularity": 2
+  },
+  {
+    "name": "Zafarabad Junction",
+    "type": "station",
+    "lat": 25.7077339,
+    "lng": 82.7185804,
+    "popularity": 2
+  },
+  {
+    "name": "Dudhaunda",
+    "type": "station",
+    "lat": 25.5749638,
+    "lng": 83.0793732,
+    "popularity": 2
+  },
+  {
+    "name": "Atala Mosque",
+    "type": "place_of_worship",
+    "lat": 25.7526739,
+    "lng": 82.6899808,
+    "popularity": 3
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 25.759005,
+    "lng": 82.6850534,
+    "popularity": 3
+  },
+  {
+    "name": "Lal Darwaza Masjid, Jaunpur",
+    "type": "place_of_worship",
+    "lat": 25.7525,
+    "lng": 82.6902778,
+    "popularity": 2
+  },
+  {
+    "name": "Jhanjhari Masjid",
+    "type": "place_of_worship",
+    "lat": 25.7433192,
+    "lng": 82.7007106,
+    "popularity": 2
+  },
+  {
+    "name": "Sheetala Chaukia Dham Mandir Jaunpur",
+    "type": "place_of_worship",
+    "lat": 25.765299,
+    "lng": 82.718486,
+    "popularity": 2
+  }
+]

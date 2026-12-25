@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Nimach",
+    "type": "airport",
+    "lat": 24.4326292,
+    "lng": 74.8693461,
+    "popularity": 2
+  },
+  {
+    "name": "Manasa Bus Stand",
+    "type": "bus_station",
+    "lat": 24.4749207,
+    "lng": 75.1374692,
+    "popularity": 2
+  },
+  {
+    "name": "Jawad Road",
+    "type": "station",
+    "lat": 24.5584858,
+    "lng": 74.7652038,
+    "popularity": 2
+  },
+  {
+    "name": "Nimach",
+    "type": "station",
+    "lat": 24.4624649,
+    "lng": 74.8501137,
+    "popularity": 2
+  },
+  {
+    "name": "Bisalwas Kalan",
+    "type": "station",
+    "lat": 24.4976845,
+    "lng": 74.7840496,
+    "popularity": 2
+  },
+  {
+    "name": "Harkia Khal",
+    "type": "station",
+    "lat": 24.3630894,
+    "lng": 74.9190125,
+    "popularity": 2
+  },
+  {
+    "name": "Jamuniya Kalan",
+    "type": "station",
+    "lat": 24.4068021,
+    "lng": 74.8929112,
+    "popularity": 2
+  },
+  {
+    "name": "Nava Toran Temple",
+    "type": "place_of_worship",
+    "lat": 24.593,
+    "lng": 74.8175,
+    "popularity": 2
+  },
+  {
+    "name": "Bohra Mazjid",
+    "type": "place_of_worship",
+    "lat": 24.4790083,
+    "lng": 75.1422913,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 24.477183,
+    "lng": 75.1424217,
+    "popularity": 1
+  },
+  {
+    "name": "Murli Mandir",
+    "type": "place_of_worship",
+    "lat": 24.4787387,
+    "lng": 75.1428316,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Badrivishal Mandir",
+    "type": "place_of_worship",
+    "lat": 24.479459,
+    "lng": 75.1429758,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Keshod",
+    "type": "airport",
+    "lat": 21.3148629,
+    "lon": 70.2678937,
+    "wikidata": "Q2722850",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mahabat Maqbara",
+    "type": "attraction",
+    "lat": 21.5272087,
+    "lon": 70.460165,
+    "wikidata": "Q6732703",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Junagadh Buddhist Cave Groups",
+    "lat": 21.5259491,
+    "lon": 70.4670464,
+    "wikidata": "Q16924755",
+    "sitelinks": 9,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bava Pyara caves",
+    "lat": 21.5198929,
+    "lon": 70.4679251,
+    "wikidata": "Q18110322",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Uparkot Caves",
+    "lat": 21.5258449,
+    "lon": 70.4694627,
+    "wikidata": "Q26944017",
+    "sitelinks": 7,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Sakkarbaug Zoological Garden",
+    "type": "attraction",
+    "lat": 21.5431251,
+    "lon": 70.4690742,
+    "wikidata": "Q2774335",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "City Busses",
+    "type": "bus_station",
+    "lat": 21.5194734,
+    "lon": 70.4610659,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Junagadh",
+    "type": "bus_station",
+    "lat": 21.5225903,
+    "lon": 70.4549454,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mahasagar Bus Booking Office",
+    "type": "bus_station",
+    "lat": 21.5105862,
+    "lon": 70.4591209,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Station road",
+    "type": "bus_station",
+    "lat": 21.6622756,
+    "lon": 70.5297296,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vanthali",
+    "type": "bus_station",
+    "lat": 21.4765548,
+    "lon": 70.3346589,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dolatpara marketyard",
+    "type": "market",
+    "lat": 21.5511916,
+    "lon": 70.4675625,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rajmoti Shopping Center",
+    "type": "market",
+    "lat": 21.1228219,
+    "lon": 70.1170822,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 21.5194242,
+    "lon": 70.4615004,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Science Museum",
+    "type": "museum",
+    "lat": 21.5239171,
+    "lon": 70.4710832,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "junagadh museum",
+    "type": "museum",
+    "lat": 21.5198381,
+    "lon": 70.4490706,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chorwad Road",
+    "type": "station",
+    "lat": 21.0539354,
+    "lon": 70.2902323,
+    "wikidata": "Q31292363",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Junagadh Junction",
+    "type": "station",
+    "lat": 21.5294132,
+    "lon": 70.4578106,
+    "wikidata": "Q24945095",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Keshod",
+    "type": "station",
+    "lat": 21.2981273,
+    "lon": 70.2515019,
+    "wikidata": "Q60569642",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Maliya Hatina",
+    "type": "station",
+    "lat": 21.1596015,
+    "lon": 70.2994887,
+    "wikidata": "Q62005286",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Visavadar Junction",
+    "type": "station",
+    "lat": 21.3402401,
+    "lon": 70.7557328,
+    "wikidata": "Q24948838",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jumma Masjid and Cannon (Neelam And Kadanal)",
+    "lat": 21.5247222,
+    "lon": 70.47,
+    "wikidata": "Q98871237",
+    "sitelinks": 7,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Girnar Jain Temples",
+    "type": "worship",
+    "lat": 21.5269578,
+    "lon": 70.5230995,
+    "wikidata": "Q23808567",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ambika Temple, Girnar",
+    "lat": 21.5281526,
+    "lon": 70.5273019,
+    "wikidata": "Q65045155",
+    "sitelinks": 4,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Jami Masjid, Mangrol",
+    "lat": 21.1194444,
+    "lon": 70.1105556,
+    "wikidata": "Q63343124",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Shri Swaminarayan Mandir",
+    "type": "worship",
+    "lat": 21.5166634,
+    "lon": 70.4651638,
+    "wikidata": "Q7503889",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  }
+]

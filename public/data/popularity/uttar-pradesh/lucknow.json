@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Chaudhary Charan Singh International Airport",
+    "type": "airport",
+    "lat": 26.7608025,
+    "lng": 80.8936031,
+    "popularity": 3
+  },
+  {
+    "name": "Lucknow Air Force Station",
+    "type": "airport",
+    "lat": 26.9873655,
+    "lng": 80.8927677,
+    "popularity": 2
+  },
+  {
+    "name": "Bara Imambara",
+    "type": "attraction",
+    "lat": 26.8696584,
+    "lng": 80.9135101,
+    "popularity": 1
+  },
+  {
+    "name": "Chhota Imambara",
+    "type": "attraction",
+    "lat": 26.8736758,
+    "lng": 80.9043365,
+    "popularity": 1
+  },
+  {
+    "name": "Husainabad Clock Tower",
+    "type": "attraction",
+    "lat": 26.8740042,
+    "lng": 80.908006,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Patel Park",
+    "type": "attraction",
+    "lat": 26.8455574,
+    "lng": 80.9457581,
+    "popularity": 1
+  },
+  {
+    "name": "The Residency",
+    "type": "attraction",
+    "lat": 26.860904,
+    "lng": 80.9258774,
+    "popularity": 1
+  },
+  {
+    "name": "Alambagh Bus Station",
+    "type": "bus_station",
+    "lat": 26.8195417,
+    "lng": 80.9068132,
+    "popularity": 2
+  },
+  {
+    "name": "Avadh Bus Station",
+    "type": "bus_station",
+    "lat": 26.8730089,
+    "lng": 81.0158867,
+    "popularity": 2
+  },
+  {
+    "name": "Charbagh Bus Station",
+    "type": "bus_station",
+    "lat": 26.8325516,
+    "lng": 80.9205848,
+    "popularity": 2
+  },
+  {
+    "name": "Hazratganj Metro Station",
+    "type": "bus_station",
+    "lat": 26.849451,
+    "lng": 80.9426039,
+    "popularity": 2
+  },
+  {
+    "name": "Kaiserbagh Bus Station",
+    "type": "bus_station",
+    "lat": 26.852993,
+    "lng": 80.9283267,
+    "popularity": 2
+  },
+  {
+    "name": "Crown Mall Lucknow",
+    "type": "market",
+    "lat": 26.8886611,
+    "lng": 81.0551961,
+    "popularity": 1
+  },
+  {
+    "name": "Grahak Mart",
+    "type": "market",
+    "lat": 26.8907478,
+    "lng": 81.0061565,
+    "popularity": 1
+  },
+  {
+    "name": "Lulu Mall, Lucknow",
+    "type": "market",
+    "lat": 26.7844475,
+    "lng": 80.9915203,
+    "popularity": 1
+  },
+  {
+    "name": "Phoenix United Mall",
+    "type": "market",
+    "lat": 26.7985234,
+    "lng": 80.896856,
+    "popularity": 1
+  },
+  {
+    "name": "Uday Tower",
+    "type": "market",
+    "lat": 26.8657928,
+    "lng": 81.0241456,
+    "popularity": 1
+  },
+  {
+    "name": "State Museum Lucknow",
+    "type": "museum",
+    "lat": 26.845373,
+    "lng": 80.9550354,
+    "popularity": 2
+  },
+  {
+    "name": "1857 Memorial Museum",
+    "type": "museum",
+    "lat": 26.861461,
+    "lng": 80.9254275,
+    "popularity": 1
+  },
+  {
+    "name": "Hussainnabad Imambara (Hussainabad Picture Gallery)",
+    "type": "museum",
+    "lat": 26.8749975,
+    "lng": 80.9075262,
+    "popularity": 1
+  },
+  {
+    "name": "Lucknow Bioscope",
+    "type": "museum",
+    "lat": 26.8519779,
+    "lng": 80.9341721,
+    "popularity": 1
+  },
+  {
+    "name": "Lucknow Museum of Heritage and Arts",
+    "type": "museum",
+    "lat": 26.8731485,
+    "lng": 80.9099842,
+    "popularity": 1
+  },
+  {
+    "name": "Lucknow Charbagh",
+    "type": "station",
+    "lat": 26.8311583,
+    "lng": 80.9243609,
+    "popularity": 3
+  },
+  {
+    "name": "Lucknow Junction",
+    "type": "station",
+    "lat": 26.8315101,
+    "lng": 80.9222977,
+    "popularity": 2
+  },
+  {
+    "name": "Badshahnagar",
+    "type": "station",
+    "lat": 26.8687658,
+    "lng": 80.9613569,
+    "popularity": 2
+  },
+  {
+    "name": "Daliganj",
+    "type": "station",
+    "lat": 26.8753418,
+    "lng": 80.9275723,
+    "popularity": 2
+  },
+  {
+    "name": "Gomti Nagar",
+    "type": "station",
+    "lat": 26.8611743,
+    "lng": 81.0039196,
+    "popularity": 2
+  },
+  {
+    "name": "Jama Mosque",
+    "type": "place_of_worship",
+    "lat": 26.87259,
+    "lng": 80.90101,
+    "popularity": 2
+  },
+  {
+    "name": "All Saints Garrison Church, Lucknow",
+    "type": "place_of_worship",
+    "lat": 26.8111111,
+    "lng": 80.955,
+    "popularity": 2
+  },
+  {
+    "name": "Christ Church, Lucknow",
+    "type": "place_of_worship",
+    "lat": 26.845,
+    "lng": 80.9475,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Setu Temple",
+    "type": "place_of_worship",
+    "lat": 26.8604956,
+    "lng": 80.9376462,
+    "popularity": 2
+  },
+  {
+    "name": "Asfi Mosque",
+    "type": "place_of_worship",
+    "lat": 26.8695584,
+    "lng": 80.9121836,
+    "popularity": 2
+  }
+]

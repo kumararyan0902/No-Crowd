@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Bus Stand Pandhurna",
+    "type": "bus_station",
+    "lat": 21.5934121,
+    "lon": 78.526496,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Darimeta",
+    "type": "station",
+    "lat": 21.5367966,
+    "lon": 78.5404953,
+    "wikidata": "Q63371833",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gudankhapa",
+    "type": "station",
+    "lat": 21.6563617,
+    "lon": 78.3984859,
+    "wikidata": "Q63371836",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Pandhurna",
+    "type": "station",
+    "lat": 21.5898263,
+    "lon": 78.5258059,
+    "wikidata": "Q63371834",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Teegaon",
+    "type": "station",
+    "lat": 21.6375858,
+    "lon": 78.4603095,
+    "wikidata": "Q63371835",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lodhikheda Railway Station",
+    "type": "station",
+    "lat": 21.5801288,
+    "lon": 78.8548906,
+    "wikidata": "Q63356598",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "A Mosque",
+    "type": "worship",
+    "lat": 21.5923685,
+    "lon": 78.526964,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "A Temple",
+    "type": "worship",
+    "lat": 21.5908257,
+    "lon": 78.530949,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "A Temple",
+    "type": "worship",
+    "lat": 21.5863399,
+    "lon": 78.5337499,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Durga Mata Temple",
+    "type": "worship",
+    "lat": 21.5572648,
+    "lon": 78.6003119,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "worship",
+    "lat": 21.6091768,
+    "lon": 78.7804579,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

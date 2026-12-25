@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Navi Mumbai International Airport",
+    "type": "airport",
+    "lat": 18.9913513,
+    "lng": 73.0657484,
+    "popularity": 3
+  },
+  {
+    "name": "Elephanta Caves",
+    "type": "attraction",
+    "lat": 18.963524,
+    "lng": 72.9313163,
+    "popularity": 3
+  },
+  {
+    "name": "Raigad Fort",
+    "type": "attraction",
+    "lat": 18.235352,
+    "lng": 73.445463,
+    "popularity": 3
+  },
+  {
+    "name": "Murud-Janjira",
+    "type": "attraction",
+    "lat": 18.2997722,
+    "lng": 72.9642389,
+    "popularity": 3
+  },
+  {
+    "name": "Khānderi Island",
+    "type": "attraction",
+    "lat": 18.7042,
+    "lng": 72.8131,
+    "popularity": 3
+  },
+  {
+    "name": "Kondana Caves",
+    "type": "attraction",
+    "lat": 18.8397222,
+    "lng": 73.3844444,
+    "popularity": 3
+  },
+  {
+    "name": "Akshi Beach",
+    "type": "beach",
+    "lat": 18.6246011,
+    "lng": 72.8856584,
+    "popularity": 1
+  },
+  {
+    "name": "Alibag Beach",
+    "type": "beach",
+    "lat": 18.6391092,
+    "lng": 72.8717996,
+    "popularity": 1
+  },
+  {
+    "name": "Kashid Beach",
+    "type": "beach",
+    "lat": 18.4445675,
+    "lng": 72.9040062,
+    "popularity": 1
+  },
+  {
+    "name": "Nagaon Beach",
+    "type": "beach",
+    "lat": 18.5938279,
+    "lng": 72.9029423,
+    "popularity": 1
+  },
+  {
+    "name": "Revadanda Beach",
+    "type": "beach",
+    "lat": 18.5625508,
+    "lng": 72.91811,
+    "popularity": 1
+  },
+  {
+    "name": "Khopoli Msrtc Bus Stand",
+    "type": "bus_station",
+    "lat": 18.7856208,
+    "lng": 73.3433185,
+    "popularity": 2
+  },
+  {
+    "name": "Asudgaon Bus Depot",
+    "type": "bus_station",
+    "lat": 19.0138931,
+    "lng": 73.1081492,
+    "popularity": 2
+  },
+  {
+    "name": "Khopoli City Bus Terminal",
+    "type": "bus_station",
+    "lat": 18.7856156,
+    "lng": 73.3438945,
+    "popularity": 2
+  },
+  {
+    "name": "Khopoli KMT Bus Depot",
+    "type": "bus_station",
+    "lat": 18.791217,
+    "lng": 73.3403274,
+    "popularity": 2
+  },
+  {
+    "name": "Poladpur Bus station",
+    "type": "bus_station",
+    "lat": 17.9832883,
+    "lng": 73.4654976,
+    "popularity": 2
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 18.1537097,
+    "lng": 73.2917744,
+    "popularity": 1
+  },
+  {
+    "name": "Glomax Mall",
+    "type": "market",
+    "lat": 19.0305005,
+    "lng": 73.065671,
+    "popularity": 1
+  },
+  {
+    "name": "K Mall",
+    "type": "market",
+    "lat": 18.9872944,
+    "lng": 73.1198582,
+    "popularity": 1
+  },
+  {
+    "name": "Little World Mall",
+    "type": "market",
+    "lat": 19.0306438,
+    "lng": 73.0664209,
+    "popularity": 1
+  },
+  {
+    "name": "Orion Mall",
+    "type": "market",
+    "lat": 18.9934024,
+    "lng": 73.1156871,
+    "popularity": 1
+  },
+  {
+    "name": "Karmarkar Museum Sasawane",
+    "type": "museum",
+    "lat": 18.7844184,
+    "lng": 72.8661986,
+    "popularity": 1
+  },
+  {
+    "name": "Goregaon Road",
+    "type": "station",
+    "lat": 18.1626135,
+    "lng": 73.3030008,
+    "popularity": 3
+  },
+  {
+    "name": "Aman Lodge",
+    "type": "station",
+    "lat": 19.0013788,
+    "lng": 73.2817138,
+    "popularity": 2
+  },
+  {
+    "name": "Panvel (Suburban)",
+    "type": "station",
+    "lat": 18.9910971,
+    "lng": 73.1205846,
+    "popularity": 2
+  },
+  {
+    "name": "Karjat",
+    "type": "station",
+    "lat": 18.9099653,
+    "lng": 73.3209629,
+    "popularity": 2
+  },
+  {
+    "name": "Khandeshwar",
+    "type": "station",
+    "lat": 19.0073498,
+    "lng": 73.0952827,
+    "popularity": 2
+  },
+  {
+    "name": "Kuda Caves",
+    "type": "place_of_worship",
+    "lat": 18.2850338,
+    "lng": 73.0738784,
+    "popularity": 2
+  },
+  {
+    "name": "Varadvinayak Ashtavinayak Temple",
+    "type": "place_of_worship",
+    "lat": 18.8105037,
+    "lng": 73.3013328,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Ballaleshwar Ashtavinayak Temple",
+    "type": "place_of_worship",
+    "lat": 18.535215,
+    "lng": 73.2238557,
+    "popularity": 2
+  },
+  {
+    "name": "Shivthar ghal",
+    "type": "place_of_worship",
+    "lat": 18.1480435,
+    "lng": 73.6220979,
+    "popularity": 2
+  },
+  {
+    "name": "Veerabhadra Devasthan, Vadhav",
+    "type": "place_of_worship",
+    "lat": 18.7603,
+    "lng": 73.0329,
+    "popularity": 2
+  }
+]

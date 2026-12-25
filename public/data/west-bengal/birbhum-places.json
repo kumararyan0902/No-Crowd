@@ -1,0 +1,597 @@
+[
+  {
+    "lat": 23.6803126,
+    "lng": 87.6861853,
+    "type": "attraction",
+    "name": "Ghanta Tala",
+    "name_en": null
+  },
+  {
+    "lat": 23.6814989,
+    "lng": 87.687241,
+    "type": "attraction",
+    "name": "Tin Pahar",
+    "name_en": null
+  },
+  {
+    "lat": 23.6890704,
+    "lng": 87.6767268,
+    "type": "attraction",
+    "name": "Watch Tower",
+    "name_en": null
+  },
+  {
+    "lat": 23.6862476,
+    "lng": 87.6764459,
+    "type": "attraction",
+    "name": "Wild Life Sanctuary -Deer Park",
+    "name_en": null
+  },
+  {
+    "lat": 23.6662421,
+    "lng": 87.6813829,
+    "type": "bus_station",
+    "name": "Bolpur Bustand",
+    "name_en": null
+  },
+  {
+    "lat": 24.1702982,
+    "lng": 87.790284,
+    "type": "bus_station",
+    "name": "Rampurhat Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 23.9039243,
+    "lng": 87.5288117,
+    "type": "bus_station",
+    "name": "Suri Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 23.6831874,
+    "lng": 87.687099,
+    "type": "market",
+    "name": "Bharattirtha",
+    "name_en": null
+  },
+  {
+    "lat": 23.703,
+    "lng": 87.648,
+    "type": "museum",
+    "name": "Museum of Santal Culture",
+    "name_en": null
+  },
+  {
+    "lat": 23.8157,
+    "lng": 87.8043333,
+    "type": "museum",
+    "name": "Dhatridebata Museum",
+    "name_en": null
+  },
+  {
+    "lat": 23.6812767,
+    "lng": 87.6860867,
+    "type": "museum",
+    "name": "Santiniketan Griha",
+    "name_en": null
+  },
+  {
+    "lat": 23.6829983,
+    "lng": 87.6842817,
+    "type": "museum",
+    "name": "Uttarayana",
+    "name_en": null
+  },
+  {
+    "lat": 23.6718458,
+    "lng": 87.6683106,
+    "type": "museum",
+    "name": "Srijani",
+    "name_en": null
+  },
+  {
+    "lat": 23.73821,
+    "lng": 87.2845081,
+    "type": "station",
+    "name": "Bhimgara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 23.6580425,
+    "lng": 87.6988279,
+    "type": "station",
+    "name": "Bolpur Shantiniketan",
+    "name_en": null
+  },
+  {
+    "lat": 23.8326766,
+    "lng": 87.6928046,
+    "type": "station",
+    "name": "Ahmadpur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 23.7511123,
+    "lng": 87.9268908,
+    "type": "station",
+    "name": "Daskalgram",
+    "name_en": null
+  },
+  {
+    "lat": 24.2958893,
+    "lng": 87.8385235,
+    "type": "station",
+    "name": "Nalhati Junction",
+    "name_en": null
+  },
+  {
+    "lat": 23.8168656,
+    "lng": 87.8113493,
+    "type": "place_of_worship",
+    "name": "Fullara",
+    "name_en": null
+  },
+  {
+    "lat": 24.1131259,
+    "lng": 87.7965432,
+    "type": "place_of_worship",
+    "name": "Tarapith Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.2641667,
+    "lng": 87.9402778,
+    "type": "place_of_worship",
+    "name": "Guhya Kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.95,
+    "lng": 87.67,
+    "type": "place_of_worship",
+    "name": "Nandikeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.7855556,
+    "lng": 87.3705556,
+    "type": "place_of_worship",
+    "name": "Pahareshwar Kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.8125628,
+    "lng": 87.8057,
+    "type": "station",
+    "name": "Labpur",
+    "name_en": null
+  },
+  {
+    "lat": 23.6958513,
+    "lng": 87.6940198,
+    "type": "station",
+    "name": "Prantik",
+    "name_en": null
+  },
+  {
+    "lat": 24.4849663,
+    "lng": 87.8602785,
+    "type": "station",
+    "name": "Banshlai Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 23.9505039,
+    "lng": 87.6810619,
+    "type": "station",
+    "name": "Sainthia Junction",
+    "name_en": null
+  },
+  {
+    "lat": 23.8030306,
+    "lng": 87.3790952,
+    "type": "station",
+    "name": "Dubrajpur",
+    "name_en": null
+  },
+  {
+    "lat": 24.5451069,
+    "lng": 87.867761,
+    "type": "station",
+    "name": "Rajgram",
+    "name_en": null
+  },
+  {
+    "lat": 23.819963,
+    "lng": 87.7809642,
+    "type": "station",
+    "name": "Gopalpurgram",
+    "name_en": null
+  },
+  {
+    "lat": 24.3726131,
+    "lng": 87.8489936,
+    "type": "station",
+    "name": "Chatra",
+    "name_en": null
+  },
+  {
+    "lat": 23.7526937,
+    "lng": 87.6897944,
+    "type": "station",
+    "name": "Kopai",
+    "name_en": null
+  },
+  {
+    "lat": 24.4403566,
+    "lng": 87.8585829,
+    "type": "station",
+    "name": "Murarai",
+    "name_en": null
+  },
+  {
+    "lat": 23.8807364,
+    "lng": 87.6804981,
+    "type": "station",
+    "name": "Bataspur",
+    "name_en": null
+  },
+  {
+    "lat": 23.9163136,
+    "lng": 87.6110423,
+    "type": "station",
+    "name": "Kunuri",
+    "name_en": null
+  },
+  {
+    "lat": 24.3023339,
+    "lng": 87.9634079,
+    "type": "station",
+    "name": "Lohapur",
+    "name_en": null
+  },
+  {
+    "lat": 23.841759,
+    "lng": 87.4639767,
+    "type": "station",
+    "name": "Kachujor",
+    "name_en": null
+  },
+  {
+    "lat": 24.208218,
+    "lng": 87.709578,
+    "type": "station",
+    "name": "Adalpahari",
+    "name_en": null
+  },
+  {
+    "lat": 23.8267721,
+    "lng": 87.4351023,
+    "type": "station",
+    "name": "Chinpai",
+    "name_en": null
+  },
+  {
+    "lat": 23.7720834,
+    "lng": 87.3302982,
+    "type": "station",
+    "name": "Panchra",
+    "name_en": null
+  },
+  {
+    "lat": 23.8249311,
+    "lng": 87.7518997,
+    "type": "station",
+    "name": "Chowhatta",
+    "name_en": null
+  },
+  {
+    "lat": 23.9165711,
+    "lng": 87.6359358,
+    "type": "station",
+    "name": "Mahishidahari",
+    "name_en": null
+  },
+  {
+    "lat": 24.1791375,
+    "lng": 87.781974,
+    "type": "station",
+    "name": "Rampurhat Junction",
+    "name_en": null
+  },
+  {
+    "lat": 23.8903596,
+    "lng": 87.5313485,
+    "type": "station",
+    "name": "Siuri",
+    "name_en": null
+  },
+  {
+    "lat": 24.3052087,
+    "lng": 87.9072233,
+    "type": "station",
+    "name": "Takipur",
+    "name_en": null
+  },
+  {
+    "lat": 24.1271907,
+    "lng": 87.752965,
+    "type": "station",
+    "name": "Tarapith Road",
+    "name_en": null
+  },
+  {
+    "lat": 23.9075,
+    "lng": 87.5333333,
+    "type": "place_of_worship",
+    "name": "Bhabatarini Kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6254722,
+    "lng": 87.5355,
+    "type": "place_of_worship",
+    "name": "Bhairabnath Temple, Ilambazar",
+    "name_en": null
+  },
+  {
+    "lat": 23.7763889,
+    "lng": 87.3986111,
+    "type": "place_of_worship",
+    "name": "Chandranath Siva temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.9040451,
+    "lng": 87.5319901,
+    "type": "place_of_worship",
+    "name": "Damodar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6289,
+    "lng": 87.6864556,
+    "type": "place_of_worship",
+    "name": "Deul Shiva Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 23.7755556,
+    "lng": 87.3983333,
+    "type": "place_of_worship",
+    "name": "Dewanji temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6743861,
+    "lng": 87.8732611,
+    "type": "place_of_worship",
+    "name": "Four Siva temples at Uchkaran",
+    "name_en": null
+  },
+  {
+    "lat": 23.65885,
+    "lng": 87.4951972,
+    "type": "place_of_worship",
+    "name": "Gopal and Lakshmi Janardan temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6271083,
+    "lng": 87.5386889,
+    "type": "place_of_worship",
+    "name": "Gouranga temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6002778,
+    "lng": 87.7672222,
+    "type": "place_of_worship",
+    "name": "Itanda jorbangla kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.661185,
+    "lng": 87.6663972,
+    "type": "place_of_worship",
+    "name": "Jora Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6255917,
+    "lng": 87.5350556,
+    "type": "place_of_worship",
+    "name": "Lakshmi Janardan temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.662799,
+    "lng": 87.667184,
+    "type": "place_of_worship",
+    "name": "Laxmi Janardan temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.0765889,
+    "lng": 87.7017333,
+    "type": "place_of_worship",
+    "name": "Malleswar Siva temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.9480556,
+    "lng": 87.315,
+    "type": "place_of_worship",
+    "name": "Motichur mosque",
+    "name_en": null
+  },
+  {
+    "lat": 23.6288944,
+    "lng": 87.6865056,
+    "type": "place_of_worship",
+    "name": "Octagonal Siva temple at Supur",
+    "name_en": null
+  },
+  {
+    "lat": 23.6621472,
+    "lng": 87.665925,
+    "type": "place_of_worship",
+    "name": "Paschimpara At-chala Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6621611,
+    "lng": 87.6660056,
+    "type": "place_of_worship",
+    "name": "Paschimpara Shiva Deul",
+    "name_en": null
+  },
+  {
+    "lat": 23.6420784,
+    "lng": 87.4305191,
+    "type": "place_of_worship",
+    "name": "Radha Binod Temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6588389,
+    "lng": 87.4942889,
+    "type": "place_of_worship",
+    "name": "Raghunathji temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6251806,
+    "lng": 87.5347917,
+    "type": "place_of_worship",
+    "name": "Rameshwar Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.0662917,
+    "lng": 87.6724194,
+    "type": "place_of_worship",
+    "name": "Rameshwar Shiva Temple Complex",
+    "name_en": null
+  },
+  {
+    "lat": 23.7640027,
+    "lng": 87.8805402,
+    "type": "station",
+    "name": "Kirnahar",
+    "name_en": null
+  },
+  {
+    "lat": 24.5214418,
+    "lng": 87.8599454,
+    "type": "place_of_worship",
+    "name": "Bhadrakali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.0135399,
+    "lng": 87.6917235,
+    "type": "station",
+    "name": "Gadadharpur",
+    "name_en": null
+  },
+  {
+    "lat": 23.6825401,
+    "lng": 87.6974067,
+    "type": "place_of_worship",
+    "name": "Infant Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 24.2334016,
+    "lng": 87.8120894,
+    "type": "station",
+    "name": "Swadinpur",
+    "name_en": null
+  },
+  {
+    "lat": 23.6577552,
+    "lng": 87.698132,
+    "type": "museum",
+    "name": "Gitanjali Rail Museum",
+    "name_en": null
+  },
+  {
+    "lat": 24.0776247,
+    "lng": 87.725269,
+    "type": "station",
+    "name": "Mallarpur",
+    "name_en": null
+  },
+  {
+    "lat": 23.9493097,
+    "lng": 87.6818897,
+    "type": "place_of_worship",
+    "name": "NANDIKESHWARI TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 23.6519624,
+    "lng": 87.7012495,
+    "type": "place_of_worship",
+    "name": "Panchanantala Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 23.6827232,
+    "lng": 87.6871994,
+    "type": "museum",
+    "name": "Chhayabithi Tagore Philately Museum",
+    "name_en": null
+  },
+  {
+    "lat": 23.9483137,
+    "lng": 87.6803158,
+    "type": "place_of_worship",
+    "name": "NEHARIPATTY JAMA MASJID",
+    "name_en": null
+  },
+  {
+    "lat": 23.6875838,
+    "lng": 87.6834034,
+    "type": "place_of_worship",
+    "name": "Shyambati Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 23.6906532,
+    "lng": 87.6639939,
+    "type": "place_of_worship",
+    "name": "Budhha Statue",
+    "name_en": null
+  },
+  {
+    "lat": 24.0659362,
+    "lng": 87.8444897,
+    "type": "place_of_worship",
+    "name": "Ekacakra",
+    "name_en": null
+  },
+  {
+    "lat": 23.6649819,
+    "lng": 87.6645136,
+    "type": "place_of_worship",
+    "name": "Rajbari mandir",
+    "name_en": null
+  },
+  {
+    "lat": 23.785402,
+    "lng": 87.3709494,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 23.6851659,
+    "lng": 87.7557657,
+    "type": "place_of_worship",
+    "name": "Sian Dihipara",
+    "name_en": null
+  }
+]

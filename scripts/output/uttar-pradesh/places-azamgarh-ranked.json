@@ -1,0 +1,119 @@
+[
+  {
+    "name": "Azamgarh Airport",
+    "type": "airport",
+    "lat": 26.156067,
+    "lon": 83.1161368,
+    "wikidata": "Q2902587",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "mosque",
+    "type": "attraction",
+    "lat": 25.9074436,
+    "lon": 83.0381495,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Roadways - Azamgarh UPSRTC",
+    "type": "bus_station",
+    "lat": 26.0533928,
+    "lon": 83.1774882,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Azamgarh",
+    "type": "station",
+    "lat": 26.039014,
+    "lon": 83.1617133,
+    "wikidata": "Q12414876",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Didarganj Road",
+    "type": "station",
+    "lat": 26.0920057,
+    "lon": 82.8015807,
+    "wikidata": "Q63370035",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khorason Road",
+    "type": "station",
+    "lat": 26.0889537,
+    "lon": 82.8659846,
+    "wikidata": "Q63370033",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Phariha",
+    "type": "station",
+    "lat": 26.0072696,
+    "lon": 83.0292546,
+    "wikidata": "Q63370030",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sathiaon",
+    "type": "station",
+    "lat": 26.0344068,
+    "lon": 83.2873451,
+    "wikidata": "Q63370024",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhilam Baha",
+    "type": "worship",
+    "lat": 25.8560986,
+    "lon": 82.9191261,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chandika Mata Mandir",
+    "type": "worship",
+    "lat": 26.3212917,
+    "lon": 82.9174262,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Durga Temple",
+    "type": "worship",
+    "lat": 25.8566521,
+    "lon": 82.9219667,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shivalaya",
+    "type": "worship",
+    "lat": 25.8566695,
+    "lon": 82.9207664,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shree Radha Krishna Mandir",
+    "type": "worship",
+    "lat": 25.9835803,
+    "lon": 82.9624578,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

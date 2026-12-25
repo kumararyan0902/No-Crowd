@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Fort Rehmatgarh",
+    "type": "attraction",
+    "lat": 30.5177054,
+    "lng": 75.8958567,
+    "popularity": 2
+  },
+  {
+    "name": "Dana Mandi",
+    "type": "market",
+    "lat": 30.5595127,
+    "lng": 75.686459,
+    "popularity": 1
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 30.5304766,
+    "lng": 75.7614247,
+    "popularity": 1
+  },
+  {
+    "name": "Ahmedgarh",
+    "type": "station",
+    "lat": 30.6834952,
+    "lng": 75.8290011,
+    "popularity": 3
+  },
+  {
+    "name": "Malerkotla",
+    "type": "station",
+    "lat": 30.5158301,
+    "lng": 75.8733835,
+    "popularity": 2
+  },
+  {
+    "name": "Himmatana",
+    "type": "station",
+    "lat": 30.4523687,
+    "lng": 75.8661693,
+    "popularity": 2
+  },
+  {
+    "name": "Kup",
+    "type": "station",
+    "lat": 30.6001545,
+    "lng": 75.8522487,
+    "popularity": 2
+  },
+  {
+    "name": "Rohira Ghallughara",
+    "type": "station",
+    "lat": 30.6299846,
+    "lng": 75.8442862,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Sahib",
+    "type": "place_of_worship",
+    "lat": 30.5238926,
+    "lng": 75.8889495,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudawar Tara Singh",
+    "type": "place_of_worship",
+    "lat": 30.5266082,
+    "lng": 75.7547298,
+    "popularity": 1
+  },
+  {
+    "name": "Makkah Masjid, Malerkotla",
+    "type": "place_of_worship",
+    "lat": 30.5343129,
+    "lng": 75.8770616,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Ban Wali",
+    "type": "place_of_worship",
+    "lat": 30.5363737,
+    "lng": 75.878307,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Suleh Khan Wali",
+    "type": "place_of_worship",
+    "lat": 30.5368001,
+    "lng": 75.878437,
+    "popularity": 1
+  }
+]

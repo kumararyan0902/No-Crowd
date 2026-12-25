@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Palace",
+    "type": "attraction",
+    "lat": 22.3079866,
+    "lon": 74.0050042,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Local Tribal Market (weekly)",
+    "type": "market",
+    "lat": 22.4453178,
+    "lon": 73.9631406,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bodeli",
+    "type": "station",
+    "lat": 22.269829,
+    "lon": 73.7161432,
+    "wikidata": "Q25549450",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chhota Udaipur",
+    "type": "station",
+    "lat": 22.3148736,
+    "lon": 74.0141067,
+    "wikidata": "Q24950365",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jabugam",
+    "type": "station",
+    "lat": 22.2872645,
+    "lon": 73.761288,
+    "wikidata": "Q63356387",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Moti Sadhli",
+    "type": "station",
+    "lat": 22.3827499,
+    "lon": 74.183943,
+    "wikidata": "Q104641550",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Padaliya Road",
+    "type": "station",
+    "lat": 22.3740804,
+    "lon": 74.0737257,
+    "wikidata": "Q104641532",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Zand Hanuman Mandir",
+    "type": "worship",
+    "lat": 22.3672445,
+    "lon": 73.6465263,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

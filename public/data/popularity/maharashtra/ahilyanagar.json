@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Shirdi Airport",
+    "type": "airport",
+    "lat": 19.6904548,
+    "lng": 74.3731921,
+    "popularity": 2
+  },
+  {
+    "name": "Ahmednagar Fort",
+    "type": "attraction",
+    "lat": 19.095,
+    "lng": 74.755,
+    "popularity": 3
+  },
+  {
+    "name": "Bahadur Fort",
+    "type": "attraction",
+    "lat": 18.5079528,
+    "lng": 74.7041333,
+    "popularity": 2
+  },
+  {
+    "name": "Kunjargad",
+    "type": "attraction",
+    "lat": 19.3923611,
+    "lng": 73.862,
+    "popularity": 2
+  },
+  {
+    "name": "Pabargad",
+    "type": "attraction",
+    "lat": 19.4823611,
+    "lng": 73.7528333,
+    "popularity": 2
+  },
+  {
+    "name": "Harishchandragad Fort",
+    "type": "attraction",
+    "lat": 19.391453,
+    "lng": 73.793874,
+    "popularity": 2
+  },
+  {
+    "name": "Kolhar Bus Stop",
+    "type": "bus_station",
+    "lat": 19.5386246,
+    "lng": 74.5357895,
+    "popularity": 2
+  },
+  {
+    "name": "M.S.R.T.C. Bus stand",
+    "type": "bus_station",
+    "lat": 19.8845416,
+    "lng": 74.4783915,
+    "popularity": 2
+  },
+  {
+    "name": "Parner Bus Top",
+    "type": "bus_station",
+    "lat": 19.001007,
+    "lng": 74.4423138,
+    "popularity": 2
+  },
+  {
+    "name": "Rahuri Bus Station",
+    "type": "bus_station",
+    "lat": 19.3915083,
+    "lng": 74.6484867,
+    "popularity": 2
+  },
+  {
+    "name": "Sangamner Bus Stand",
+    "type": "bus_station",
+    "lat": 19.5733532,
+    "lng": 74.2072169,
+    "popularity": 2
+  },
+  {
+    "name": "APSC Market",
+    "type": "market",
+    "lat": 19.2910464,
+    "lng": 74.7270194,
+    "popularity": 1
+  },
+  {
+    "name": "Friday Marketplace Rawande",
+    "type": "market",
+    "lat": 19.9640182,
+    "lng": 74.4066433,
+    "popularity": 1
+  },
+  {
+    "name": "Kaldate Complex",
+    "type": "market",
+    "lat": 18.5542134,
+    "lng": 75.0086646,
+    "popularity": 1
+  },
+  {
+    "name": "Malganga Goat Farm",
+    "type": "market",
+    "lat": 19.1017326,
+    "lng": 74.5095601,
+    "popularity": 1
+  },
+  {
+    "name": "Sairaj Paints And Ply",
+    "type": "market",
+    "lat": 18.6147248,
+    "lng": 74.696364,
+    "popularity": 1
+  },
+  {
+    "name": "Cavalry Tank Museum",
+    "type": "museum",
+    "lat": 19.0718728,
+    "lng": 74.7492336,
+    "popularity": 2
+  },
+  {
+    "name": "Archive Building",
+    "type": "museum",
+    "lat": 19.1955767,
+    "lng": 74.7515499,
+    "popularity": 1
+  },
+  {
+    "name": "शहर संग्रहालय",
+    "type": "museum",
+    "lat": 19.0933505,
+    "lng": 74.7431963,
+    "popularity": 1
+  },
+  {
+    "name": "Sainagar Shirdi",
+    "type": "station",
+    "lat": 19.7805998,
+    "lng": 74.4806623,
+    "popularity": 2
+  },
+  {
+    "name": "Ahmadnagar",
+    "type": "station",
+    "lat": 19.074352,
+    "lng": 74.7219979,
+    "popularity": 2
+  },
+  {
+    "name": "Belapur",
+    "type": "station",
+    "lat": 19.6197639,
+    "lng": 74.6599008,
+    "popularity": 2
+  },
+  {
+    "name": "Puntamba Junction",
+    "type": "station",
+    "lat": 19.761445,
+    "lng": 74.6219664,
+    "popularity": 2
+  },
+  {
+    "name": "Ranjangaon Road",
+    "type": "station",
+    "lat": 18.8781663,
+    "lng": 74.6067124,
+    "popularity": 2
+  },
+  {
+    "name": "Shani Shingnapur",
+    "type": "place_of_worship",
+    "lat": 19.4,
+    "lng": 74.8167,
+    "popularity": 3
+  },
+  {
+    "name": "Harishchandragad Temple",
+    "type": "place_of_worship",
+    "lat": 19.391561,
+    "lng": 73.7795803,
+    "popularity": 3
+  },
+  {
+    "name": "Amruteshwar Mandir",
+    "type": "place_of_worship",
+    "lat": 19.5177461,
+    "lng": 73.7229809,
+    "popularity": 2
+  },
+  {
+    "name": "Damdi Masjid",
+    "type": "place_of_worship",
+    "lat": 19.1037919,
+    "lng": 74.7604507,
+    "popularity": 2
+  },
+  {
+    "name": "Siddhivinayak Temple",
+    "type": "place_of_worship",
+    "lat": 18.444367,
+    "lng": 74.726371,
+    "popularity": 2
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Along Airport",
+    "type": "airport",
+    "lat": 28.1769663,
+    "lng": 94.8054771,
+    "popularity": 2
+  },
+  {
+    "name": "APSTS",
+    "type": "bus_station",
+    "lat": 28.1696523,
+    "lng": 94.7967926,
+    "popularity": 2
+  },
+  {
+    "name": "Sumo stand",
+    "type": "bus_station",
+    "lat": 28.1750078,
+    "lng": 94.8013777,
+    "popularity": 2
+  },
+  {
+    "name": "Sumo stand",
+    "type": "bus_station",
+    "lat": 28.1698267,
+    "lng": 94.7982352,
+    "popularity": 2
+  },
+  {
+    "name": "Meat Market",
+    "type": "market",
+    "lat": 28.167259,
+    "lng": 94.7997902,
+    "popularity": 1
+  },
+  {
+    "name": "Pogam Padu Shopping Complex",
+    "type": "market",
+    "lat": 28.1682902,
+    "lng": 94.7989765,
+    "popularity": 1
+  },
+  {
+    "name": "Donyi Polo Temple",
+    "type": "place_of_worship",
+    "lat": 28.1663254,
+    "lng": 94.7985217,
+    "popularity": 1
+  }
+]

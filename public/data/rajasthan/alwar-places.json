@@ -1,0 +1,499 @@
+[
+  {
+    "lat": 27.3078516,
+    "lng": 76.2658362,
+    "type": "airport",
+    "name": "Thanagazi Airfield",
+    "name_en": null
+  },
+  {
+    "lat": 27.0954889,
+    "lng": 76.2877501,
+    "type": "attraction",
+    "name": "Bhangarh Haunted Fort",
+    "name_en": null
+  },
+  {
+    "lat": 27.0947028,
+    "lng": 76.2906028,
+    "type": "attraction",
+    "name": "Bhangarh",
+    "name_en": null
+  },
+  {
+    "lat": 27.5488,
+    "lng": 76.71284,
+    "type": "attraction",
+    "name": "Hill Fort Kesroli",
+    "name_en": null
+  },
+  {
+    "lat": 27.5744444,
+    "lng": 76.5877778,
+    "type": "attraction",
+    "name": "Alwar Fort",
+    "name_en": null
+  },
+  {
+    "lat": 27.5291667,
+    "lng": 76.5286111,
+    "type": "attraction",
+    "name": "Siliserh Lake",
+    "name_en": null
+  },
+  {
+    "lat": 27.562338,
+    "lng": 76.6017461,
+    "type": "bus_station",
+    "name": "Alwar Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 27.09625,
+    "lng": 76.2922778,
+    "type": "market",
+    "name": "Market street",
+    "name_en": null
+  },
+  {
+    "lat": 27.544724,
+    "lng": 76.6065665,
+    "type": "market",
+    "name": "Central Avenue Store",
+    "name_en": null
+  },
+  {
+    "lat": 27.5457309,
+    "lng": 76.605364,
+    "type": "market",
+    "name": "Fashion Club",
+    "name_en": null
+  },
+  {
+    "lat": 27.5446675,
+    "lng": 76.6060483,
+    "type": "market",
+    "name": "S P Colonizers",
+    "name_en": null
+  },
+  {
+    "lat": 27.5646987,
+    "lng": 76.6089046,
+    "type": "market",
+    "name": "nepali market place",
+    "name_en": null
+  },
+  {
+    "lat": 27.5604901,
+    "lng": 76.6213533,
+    "type": "station",
+    "name": "Alwar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 27.3908266,
+    "lng": 76.6192259,
+    "type": "station",
+    "name": "Malakhera",
+    "name_en": null
+  },
+  {
+    "lat": 27.2003038,
+    "lng": 77.037136,
+    "type": "station",
+    "name": "Kherli",
+    "name_en": null
+  },
+  {
+    "lat": 27.2422285,
+    "lng": 76.6068271,
+    "type": "station",
+    "name": "Rajgarh",
+    "name_en": null
+  },
+  {
+    "lat": 27.5769386,
+    "lng": 76.8114438,
+    "type": "station",
+    "name": "Ramgarh",
+    "name_en": null
+  },
+  {
+    "lat": 27.5305792,
+    "lng": 76.6038109,
+    "type": "place_of_worship",
+    "name": "Jagannath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.2462222,
+    "lng": 76.3488889,
+    "type": "place_of_worship",
+    "name": "Naugaza Digambar Jain temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.0965,
+    "lng": 76.29475,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.0931667,
+    "lng": 76.2901111,
+    "type": "place_of_worship",
+    "name": "Keshav Rai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.5752778,
+    "lng": 76.5933333,
+    "type": "place_of_worship",
+    "name": "Krishna Kunda",
+    "name_en": null
+  },
+  {
+    "lat": 27.2343,
+    "lng": 76.6152,
+    "type": "attraction",
+    "name": "Rajgarh Fort",
+    "name_en": null
+  },
+  {
+    "lat": 27.0938889,
+    "lng": 76.2905556,
+    "type": "place_of_worship",
+    "name": "Mangla Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.2472917,
+    "lng": 76.3518917,
+    "type": "place_of_worship",
+    "name": "Neelkanth Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.3209108,
+    "lng": 76.6191972,
+    "type": "station",
+    "name": "Dhigawara",
+    "name_en": null
+  },
+  {
+    "lat": 27.612697,
+    "lng": 76.6613138,
+    "type": "station",
+    "name": "Gazika",
+    "name_en": null
+  },
+  {
+    "lat": 27.499158,
+    "lng": 76.9877931,
+    "type": "station",
+    "name": "Govindgarh",
+    "name_en": null
+  },
+  {
+    "lat": 27.5396818,
+    "lng": 76.8808769,
+    "type": "station",
+    "name": "Jadoli Ka Bas",
+    "name_en": null
+  },
+  {
+    "lat": 27.47525,
+    "lng": 77.0352196,
+    "type": "station",
+    "name": "Jhareda",
+    "name_en": null
+  },
+  {
+    "lat": 27.4625285,
+    "lng": 76.6154459,
+    "type": "station",
+    "name": "Mahwa",
+    "name_en": null
+  },
+  {
+    "lat": 27.625901,
+    "lng": 76.7327837,
+    "type": "station",
+    "name": "Ootwar",
+    "name_en": null
+  },
+  {
+    "lat": 27.7363911,
+    "lng": 76.630369,
+    "type": "station",
+    "name": "Ghatla",
+    "name_en": null
+  },
+  {
+    "lat": 27.1852039,
+    "lng": 76.9159964,
+    "type": "station",
+    "name": "Ghosrana",
+    "name_en": null
+  },
+  {
+    "lat": 27.1231284,
+    "lng": 76.7785996,
+    "type": "station",
+    "name": "Karanpura",
+    "name_en": null
+  },
+  {
+    "lat": 27.6818841,
+    "lng": 76.6154029,
+    "type": "station",
+    "name": "Parisal",
+    "name_en": null
+  },
+  {
+    "lat": 27.1910318,
+    "lng": 76.6128631,
+    "type": "station",
+    "name": "Surer",
+    "name_en": null
+  },
+  {
+    "lat": 27.1169309,
+    "lng": 76.7390209,
+    "type": "station",
+    "name": "Bhajera",
+    "name_en": null
+  },
+  {
+    "lat": 27.1289102,
+    "lng": 76.8142304,
+    "type": "station",
+    "name": "Bhuda",
+    "name_en": null
+  },
+  {
+    "lat": 27.1970554,
+    "lng": 76.9595794,
+    "type": "station",
+    "name": "Dantia",
+    "name_en": null
+  },
+  {
+    "lat": 27.1654842,
+    "lng": 76.7340141,
+    "type": "place_of_worship",
+    "name": "Pithawala Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.0958264,
+    "lng": 76.6463753,
+    "type": "station",
+    "name": "Shri Ghasinagar",
+    "name_en": null
+  },
+  {
+    "lat": 27.1677884,
+    "lng": 76.7402639,
+    "type": "place_of_worship",
+    "name": "Khari Bawdi Shiv Temple reni",
+    "name_en": null
+  },
+  {
+    "lat": 27.1497528,
+    "lng": 76.7120699,
+    "type": "place_of_worship",
+    "name": "Meen bhagwan mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.16551,
+    "lng": 76.7382559,
+    "type": "place_of_worship",
+    "name": "Narsing Bhagwan mandir reni",
+    "name_en": null
+  },
+  {
+    "lat": 27.1666406,
+    "lng": 76.7385566,
+    "type": "place_of_worship",
+    "name": "Rdha krishna Temple reni",
+    "name_en": null
+  },
+  {
+    "lat": 27.1688603,
+    "lng": 76.738807,
+    "type": "place_of_worship",
+    "name": "Sita Ram Mandir reni",
+    "name_en": null
+  },
+  {
+    "lat": 27.1667999,
+    "lng": 76.7473927,
+    "type": "place_of_worship",
+    "name": "Vankhandi mahadev temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.1626177,
+    "lng": 76.716809,
+    "type": "place_of_worship",
+    "name": "kuti wale hanuman ji",
+    "name_en": null
+  },
+  {
+    "lat": 27.5407702,
+    "lng": 76.5880791,
+    "type": "place_of_worship",
+    "name": "Bhurasid Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5544456,
+    "lng": 76.6202356,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5383139,
+    "lng": 76.6091583,
+    "type": "place_of_worship",
+    "name": "Hanuman;andir",
+    "name_en": null
+  },
+  {
+    "lat": 27.539202,
+    "lng": 76.6191362,
+    "type": "place_of_worship",
+    "name": "Old Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5263828,
+    "lng": 76.6177058,
+    "type": "place_of_worship",
+    "name": "mataji",
+    "name_en": null
+  },
+  {
+    "lat": 27.5620146,
+    "lng": 76.6136336,
+    "type": "place_of_worship",
+    "name": "Atta Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5482261,
+    "lng": 76.6075248,
+    "type": "place_of_worship",
+    "name": "Hanuman mandir( baag wale)",
+    "name_en": null
+  },
+  {
+    "lat": 27.5512624,
+    "lng": 76.6117182,
+    "type": "place_of_worship",
+    "name": "Moti Dungri",
+    "name_en": null
+  },
+  {
+    "lat": 27.3177862,
+    "lng": 76.442585,
+    "type": "place_of_worship",
+    "name": "Pandupol Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.5277,
+    "lng": 76.6161527,
+    "type": "place_of_worship",
+    "name": "hanuman mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5268899,
+    "lng": 76.6101642,
+    "type": "place_of_worship",
+    "name": "shivji mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5684999,
+    "lng": 76.5966533,
+    "type": "place_of_worship",
+    "name": "Jagannath Ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.5656754,
+    "lng": 76.6244913,
+    "type": "market",
+    "name": "Vegetable and Fruit Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.5668077,
+    "lng": 76.6033477,
+    "type": "place_of_worship",
+    "name": "Gandesha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.5679304,
+    "lng": 76.6137356,
+    "type": "place_of_worship",
+    "name": "Hanuman Ji",
+    "name_en": null
+  },
+  {
+    "lat": 27.1397648,
+    "lng": 76.3430582,
+    "type": "place_of_worship",
+    "name": "Narayani Mata",
+    "name_en": null
+  },
+  {
+    "lat": 27.6495642,
+    "lng": 76.5288023,
+    "type": "place_of_worship",
+    "name": "Peer Baba",
+    "name_en": null
+  },
+  {
+    "lat": 27.5259633,
+    "lng": 76.6163842,
+    "type": "place_of_worship",
+    "name": "bijasen mata mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5426134,
+    "lng": 76.6030279,
+    "type": "market",
+    "name": "Addidas Showroom",
+    "name_en": null
+  },
+  {
+    "lat": 27.5305634,
+    "lng": 76.604302,
+    "type": "place_of_worship",
+    "name": "jaggnathth mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.5324865,
+    "lng": 76.6116444,
+    "type": "place_of_worship",
+    "name": "tample",
+    "name_en": null
+  },
+  {
+    "lat": 27.5274495,
+    "lng": 76.6116765,
+    "type": "place_of_worship",
+    "name": "tempel",
+    "name_en": null
+  }
+]

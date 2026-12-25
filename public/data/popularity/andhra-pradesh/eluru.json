@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Dwaraka Tirumala",
+    "type": "attraction",
+    "lat": 16.9545281,
+    "lng": 81.2565686,
+    "popularity": 3
+  },
+  {
+    "name": "Guntupalli Group of Buddhist Monuments",
+    "type": "attraction",
+    "lat": 17.017594,
+    "lng": 81.130324,
+    "popularity": 2
+  },
+  {
+    "name": "Telugu",
+    "type": "attraction",
+    "lat": 16.7056716,
+    "lng": 81.1118856,
+    "popularity": 1
+  },
+  {
+    "name": "jesus park",
+    "type": "attraction",
+    "lat": 16.7408619,
+    "lng": 81.0592277,
+    "popularity": 1
+  },
+  {
+    "name": "ఎర్రా చెరువు",
+    "type": "beach",
+    "lat": 16.8667495,
+    "lng": 81.2487646,
+    "popularity": 1
+  },
+  {
+    "name": "చెరువు",
+    "type": "beach",
+    "lat": 16.8622866,
+    "lng": 81.2462755,
+    "popularity": 1
+  },
+  {
+    "name": "Eluru New APSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 16.7072523,
+    "lng": 81.0894002,
+    "popularity": 2
+  },
+  {
+    "name": "7th Mile Bus Stop",
+    "type": "bus_station",
+    "lat": 16.8107817,
+    "lng": 81.147136,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station  , Kaikaluru",
+    "type": "bus_station",
+    "lat": 16.5553343,
+    "lng": 81.2192941,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station , Agirepalli",
+    "type": "bus_station",
+    "lat": 16.6797882,
+    "lng": 80.7832178,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station , Bhimadolu",
+    "type": "bus_station",
+    "lat": 16.8228948,
+    "lng": 81.262002,
+    "popularity": 2
+  },
+  {
+    "name": "CMR",
+    "type": "market",
+    "lat": 16.7078161,
+    "lng": 81.0897069,
+    "popularity": 1
+  },
+  {
+    "name": "CNR Mall",
+    "type": "market",
+    "lat": 17.1277914,
+    "lng": 81.2935325,
+    "popularity": 1
+  },
+  {
+    "name": "Chebrolu Market",
+    "type": "market",
+    "lat": 16.8264533,
+    "lng": 81.3957654,
+    "popularity": 1
+  },
+  {
+    "name": "GV Mall",
+    "type": "market",
+    "lat": 17.1157479,
+    "lng": 81.2950568,
+    "popularity": 1
+  },
+  {
+    "name": "Raithu bazaar-2",
+    "type": "market",
+    "lat": 16.7150973,
+    "lng": 81.096547,
+    "popularity": 1
+  },
+  {
+    "name": "University Museum",
+    "type": "museum",
+    "lat": 16.8844188,
+    "lng": 81.4522243,
+    "popularity": 1
+  },
+  {
+    "name": "పంగిడిగూడెం చైతన్య గోదావరి బ్యాంక్",
+    "type": "museum",
+    "lat": 16.8637728,
+    "lng": 81.2464554,
+    "popularity": 1
+  },
+  {
+    "name": "పంగిడిగూడెం పంచాయత్ ఆఫీస్",
+    "type": "museum",
+    "lat": 16.8593841,
+    "lng": 81.2429361,
+    "popularity": 1
+  },
+  {
+    "name": "పంగిడిగూడెం రైతు భరోసా కేంద్రం",
+    "type": "museum",
+    "lat": 16.8655157,
+    "lng": 81.2446971,
+    "popularity": 1
+  },
+  {
+    "name": "Bhimadolu",
+    "type": "station",
+    "lat": 16.8084237,
+    "lng": 81.2610188,
+    "popularity": 2
+  },
+  {
+    "name": "Eluru",
+    "type": "station",
+    "lat": 16.7181031,
+    "lng": 81.1194761,
+    "popularity": 2
+  },
+  {
+    "name": "Badampudi",
+    "type": "station",
+    "lat": 16.8283302,
+    "lng": 81.4741024,
+    "popularity": 2
+  },
+  {
+    "name": "Denduluru",
+    "type": "station",
+    "lat": 16.7817255,
+    "lng": 81.1807255,
+    "popularity": 2
+  },
+  {
+    "name": "Powerpet",
+    "type": "station",
+    "lat": 16.7131385,
+    "lng": 81.1065788,
+    "popularity": 2
+  },
+  {
+    "name": "Maddi Anjaneya Swamy Temple",
+    "type": "place_of_worship",
+    "lat": 17.0879349,
+    "lng": 81.2734019,
+    "popularity": 2
+  },
+  {
+    "name": "CSI town church",
+    "type": "place_of_worship",
+    "lat": 17.1213794,
+    "lng": 81.2943764,
+    "popularity": 1
+  },
+  {
+    "name": "Maha Lakshmi Devi Temple",
+    "type": "place_of_worship",
+    "lat": 16.702291,
+    "lng": 81.0978283,
+    "popularity": 1
+  },
+  {
+    "name": "Mettāvihāra",
+    "type": "place_of_worship",
+    "lat": 16.885208,
+    "lng": 80.9142065,
+    "popularity": 1
+  },
+  {
+    "name": "Ramalayam",
+    "type": "place_of_worship",
+    "lat": 16.8620732,
+    "lng": 81.316583,
+    "popularity": 1
+  }
+]

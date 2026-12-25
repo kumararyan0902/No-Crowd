@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Lal Bahadur Shastri International Airport",
+    "type": "airport",
+    "lat": 25.4509975,
+    "lng": 82.8635994,
+    "popularity": 3
+  },
+  {
+    "name": "Banaras Hindu University Airstrip And Flying Club",
+    "type": "airport",
+    "lat": 25.2534628,
+    "lng": 82.9915848,
+    "popularity": 2
+  },
+  {
+    "name": "Ramnagar Fort",
+    "type": "attraction",
+    "lat": 25.2697065,
+    "lng": 83.024496,
+    "popularity": 3
+  },
+  {
+    "name": "Sankta Devi",
+    "type": "attraction",
+    "lat": 25.312773,
+    "lng": 83.0150943,
+    "popularity": 2
+  },
+  {
+    "name": "Manikarnika Ghat(KOSTRI)",
+    "type": "attraction",
+    "lat": 25.3107682,
+    "lng": 83.014021,
+    "popularity": 1
+  },
+  {
+    "name": "Manleshwar Mahadev",
+    "type": "attraction",
+    "lat": 25.4000147,
+    "lng": 82.8838978,
+    "popularity": 1
+  },
+  {
+    "name": "Manmandir Ghat",
+    "type": "attraction",
+    "lat": 25.3076571,
+    "lng": 83.0109847,
+    "popularity": 1
+  },
+  {
+    "name": "Chaudhari Charan Singh Bus Station",
+    "type": "bus_station",
+    "lat": 25.3285834,
+    "lng": 82.9901089,
+    "popularity": 2
+  },
+  {
+    "name": "Ganga Travels",
+    "type": "bus_station",
+    "lat": 25.3096647,
+    "lng": 83.005093,
+    "popularity": 2
+  },
+  {
+    "name": "Red Bus",
+    "type": "bus_station",
+    "lat": 25.3012322,
+    "lng": 82.9510519,
+    "popularity": 2
+  },
+  {
+    "name": "IP Mall Sigra",
+    "type": "market",
+    "lat": 25.3168201,
+    "lng": 82.9901996,
+    "popularity": 1
+  },
+  {
+    "name": "IP Vijaya",
+    "type": "market",
+    "lat": 25.2974367,
+    "lng": 83.0011347,
+    "popularity": 1
+  },
+  {
+    "name": "JHV Mall",
+    "type": "market",
+    "lat": 25.3357625,
+    "lng": 82.977515,
+    "popularity": 1
+  },
+  {
+    "name": "Jalalipatti Market",
+    "type": "market",
+    "lat": 25.2819132,
+    "lng": 82.9538889,
+    "popularity": 1
+  },
+  {
+    "name": "prakash complex",
+    "type": "market",
+    "lat": 25.2829012,
+    "lng": 83.0034643,
+    "popularity": 1
+  },
+  {
+    "name": "Sarnath Museum",
+    "type": "museum",
+    "lat": 25.3796,
+    "lng": 83.0231,
+    "popularity": 3
+  },
+  {
+    "name": "Bharat Kala Bhavan",
+    "type": "museum",
+    "lat": 25.2714317,
+    "lng": 82.9957924,
+    "popularity": 1
+  },
+  {
+    "name": "Handicraft museum",
+    "type": "museum",
+    "lat": 25.3835502,
+    "lng": 82.9759581,
+    "popularity": 1
+  },
+  {
+    "name": "Kiran Center",
+    "type": "museum",
+    "lat": 25.2163845,
+    "lng": 82.9570694,
+    "popularity": 1
+  },
+  {
+    "name": "Sarnath Archaeological Museum",
+    "type": "museum",
+    "lat": 25.3794826,
+    "lng": 83.0235436,
+    "popularity": 1
+  },
+  {
+    "name": "Varanasi Junction Railway Station",
+    "type": "station",
+    "lat": 25.3275678,
+    "lng": 82.986245,
+    "popularity": 3
+  },
+  {
+    "name": "Banaras (Manduadih)",
+    "type": "station",
+    "lat": 25.299243,
+    "lng": 82.9710513,
+    "popularity": 2
+  },
+  {
+    "name": "Varanasi City",
+    "type": "station",
+    "lat": 25.3343367,
+    "lng": 83.0142751,
+    "popularity": 2
+  },
+  {
+    "name": "Kashi",
+    "type": "station",
+    "lat": 25.3268078,
+    "lng": 83.0318039,
+    "popularity": 2
+  },
+  {
+    "name": "Babatpur",
+    "type": "station",
+    "lat": 25.4539658,
+    "lng": 82.8805167,
+    "popularity": 2
+  },
+  {
+    "name": "Kashi Vishwanath Temple",
+    "type": "place_of_worship",
+    "lat": 25.3108256,
+    "lng": 83.0105711,
+    "popularity": 3
+  },
+  {
+    "name": "Chaukhandi Stupa",
+    "type": "place_of_worship",
+    "lat": 25.3740687,
+    "lng": 83.0236559,
+    "popularity": 3
+  },
+  {
+    "name": "Gyanvapi Mosque",
+    "type": "place_of_worship",
+    "lat": 25.3112589,
+    "lng": 83.0104224,
+    "popularity": 3
+  },
+  {
+    "name": "Alamagir Mosque",
+    "type": "place_of_worship",
+    "lat": 25.315311,
+    "lng": 83.0177583,
+    "popularity": 3
+  },
+  {
+    "name": "Vishwanath Temple",
+    "type": "place_of_worship",
+    "lat": 25.2659647,
+    "lng": 82.9879697,
+    "popularity": 3
+  }
+]

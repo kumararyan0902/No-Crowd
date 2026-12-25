@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Sahnewal Airport - Ludhiana",
+    "type": "airport",
+    "lat": 30.8530308,
+    "lon": 75.9544237,
+    "wikidata": "Q7399709",
+    "sitelinks": 13,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Halwara Airport",
+    "type": "airport",
+    "lat": 30.7464532,
+    "lon": 75.6341507,
+    "wikidata": "Q10860393",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mughal Serai",
+    "lat": 30.7983333,
+    "lon": 76.0216667,
+    "wikidata": "Q6932157",
+    "sitelinks": 5,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Serai Lashkari Khan",
+    "lat": 30.755,
+    "lon": 76.09,
+    "wikidata": "Q7452647",
+    "sitelinks": 4,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Clock Tower",
+    "type": "attraction",
+    "lat": 30.9165224,
+    "lon": 75.8483118,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Guga Mari",
+    "type": "attraction",
+    "lat": 30.8410166,
+    "lon": 75.9432392,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hardy's World",
+    "type": "attraction",
+    "lat": 30.9768903,
+    "lon": 75.8007596,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 30.8387764,
+    "lon": 76.180711,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Station Doraha",
+    "type": "bus_station",
+    "lat": 30.780543,
+    "lon": 76.0602809,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "ISBT Ludhiana",
+    "type": "bus_station",
+    "lat": 30.8969098,
+    "lon": 75.8463956,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Khanna Bus Stand",
+    "type": "bus_station",
+    "lat": 30.700473,
+    "lon": 76.2295935,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Raikot Bus Stop",
+    "type": "bus_station",
+    "lat": 30.6552187,
+    "lon": 75.5956366,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Decathlon Ludhiana",
+    "type": "market",
+    "lat": 30.9521488,
+    "lon": 75.8275629,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Goldust Township",
+    "type": "market",
+    "lat": 30.8162076,
+    "lon": 75.866678,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Grand Walk",
+    "type": "market",
+    "lat": 30.886845,
+    "lon": 75.791007,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Palm Walk",
+    "type": "market",
+    "lat": 30.8338196,
+    "lon": 75.893527,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pavilion Mall, Ludhiana",
+    "type": "market",
+    "lat": 30.9157764,
+    "lon": 75.8407503,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dr. Uppal Museum of Water & Power Resources of Northern India",
+    "type": "museum",
+    "lat": 30.9004635,
+    "lon": 75.8134678,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Library Museum",
+    "type": "museum",
+    "lat": 30.8997555,
+    "lon": 75.8135586,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Maharaja Ranjit Singh War Museum",
+    "type": "museum",
+    "lat": 30.9576446,
+    "lon": 75.8228704,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Museum of Social History and Rural Life of Punjab",
+    "type": "museum",
+    "lat": 30.8999181,
+    "lon": 75.8050511,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Museum of Soil Science",
+    "type": "museum",
+    "lat": 30.9010474,
+    "lon": 75.8102408,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ludhiana",
+    "type": "station",
+    "lat": 30.9122517,
+    "lon": 75.8493757,
+    "wikidata": "Q16894371",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhandarikalan",
+    "type": "station",
+    "lat": 30.8743684,
+    "lon": 75.9094602,
+    "wikidata": "Q31293392",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chawapail",
+    "type": "station",
+    "lat": 30.7596395,
+    "lon": 76.1274187,
+    "wikidata": "Q31291824",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khanna",
+    "type": "station",
+    "lat": 30.708775,
+    "lon": 76.223487,
+    "wikidata": "Q63354990",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sanehwal",
+    "type": "station",
+    "lat": 30.8379918,
+    "lon": 75.9790542,
+    "wikidata": "Q16899580",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gurdwara Manji Sahib",
+    "lat": 30.8107,
+    "lon": 75.8622,
+    "wikidata": "Q6750387",
+    "sitelinks": 5,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Jamia Masjid, Nathowal",
+    "lat": 30.6116667,
+    "lon": 75.5116667,
+    "wikidata": "Q26000255",
+    "sitelinks": 5,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Gurudwara Karamsar RARA SAHIB",
+    "type": "worship",
+    "lat": 30.7275663,
+    "lon": 75.9471074,
+    "wikidata": "Q5619962",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gurdwara Gau Ghat Patshahi Pehli",
+    "lat": 30.917937,
+    "lon": 75.867188,
+    "wikidata": "Q16640641",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "( FXHTW ) Forex Heaven Trading World",
+    "type": "worship",
+    "lat": 30.8571597,
+    "lon": 75.8955908,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

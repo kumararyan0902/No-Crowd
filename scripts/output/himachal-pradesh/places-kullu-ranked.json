@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Bhuntar Airport",
+    "type": "airport",
+    "lat": 31.8760847,
+    "lon": 77.1549661,
+    "wikidata": "Q619720",
+    "sitelinks": 17,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Choj bridge",
+    "type": "attraction",
+    "lat": 32.01683,
+    "lon": 77.3282911,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "End trail",
+    "type": "attraction",
+    "lat": 32.2474656,
+    "lon": 77.1229253,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fairy Forest",
+    "type": "attraction",
+    "lat": 31.9917012,
+    "lon": 77.4413154,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Great Hadimba Weavers welfare",
+    "type": "attraction",
+    "lat": 32.2571767,
+    "lon": 77.1761814,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Himvalley Theme Park",
+    "type": "attraction",
+    "lat": 32.276956,
+    "lon": 77.1809825,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Anni Bus depot",
+    "type": "bus_station",
+    "lat": 31.4360267,
+    "lon": 77.4206367,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Banjar",
+    "type": "bus_station",
+    "lat": 31.6441301,
+    "lon": 77.344267,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Barshani",
+    "type": "bus_station",
+    "lat": 32.0007959,
+    "lon": 77.4417351,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kullu Bus Station",
+    "type": "bus_station",
+    "lat": 31.9610162,
+    "lon": 77.1111429,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Manali Inter State Bus Terminus",
+    "type": "bus_station",
+    "lat": 32.2440972,
+    "lon": 77.1898523,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bhuntar Market",
+    "type": "market",
+    "lat": 31.8829924,
+    "lon": 77.1479242,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gushaini Bazaar",
+    "type": "market",
+    "lat": 31.6376081,
+    "lon": 77.4275904,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Manu market",
+    "type": "market",
+    "lat": 32.2446862,
+    "lon": 77.1901183,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 31.8881694,
+    "lon": 77.1464816,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Museum of Himachal Culture & Folk Arts",
+    "type": "museum",
+    "lat": 32.246144,
+    "lon": 77.1807712,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Roerich Museum and Art Gallery",
+    "type": "museum",
+    "lat": 32.1167365,
+    "lon": 77.1676665,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Studio Manali",
+    "type": "museum",
+    "lat": 32.2897645,
+    "lon": 77.1713605,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Urusvati Folk & Art Museum",
+    "type": "museum",
+    "lat": 32.1157162,
+    "lon": 77.1691833,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hidimba Devi Temple, Dhungri Manali",
+    "lat": 32.24803,
+    "lon": 77.1805,
+    "wikidata": "Q15223867",
+    "sitelinks": 11,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Ambika Temple, Nirmand",
+    "lat": 31.4249167,
+    "lon": 77.57175,
+    "wikidata": "Q124263642",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Basheshar Mahadev Temple, Bajaura",
+    "lat": 31.8472222,
+    "lon": 77.1644444,
+    "wikidata": "Q56985343",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Chandi Devi Temple and Ancient Baoli, Nirmand",
+    "lat": 31.4259167,
+    "lon": 77.5757778,
+    "wikidata": "Q124266417",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Tripura Sundari",
+    "type": "worship",
+    "lat": 32.111859,
+    "lon": 77.1674323,
+    "wikidata": "Q56647440",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Jhunjhununu",
+    "type": "airport",
+    "lat": 28.1071434,
+    "lon": 75.3755202,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pilani New Airstrip",
+    "type": "airport",
+    "lat": 28.3480494,
+    "lon": 75.5936392,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Khetri Fort",
+    "lat": 27.9933333,
+    "lon": 75.7747222,
+    "wikidata": "Q110749731",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Akhram Ka Haveli",
+    "type": "attraction",
+    "lat": 28.0552103,
+    "lon": 75.1485599,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bansidhar Bhagat Haveli",
+    "type": "attraction",
+    "lat": 27.8558431,
+    "lon": 75.2740853,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Binsidhar Newatia Heveli",
+    "type": "attraction",
+    "lat": 28.0549204,
+    "lon": 75.147526,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Cenotaph",
+    "type": "attraction",
+    "lat": 28.0537916,
+    "lon": 75.1432898,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Depot Khetri",
+    "type": "bus_station",
+    "lat": 28.0042143,
+    "lon": 75.7871359,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Roadways Bus Depo",
+    "type": "bus_station",
+    "lat": 28.1175726,
+    "lon": 75.3929582,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sabzi Mandi",
+    "type": "market",
+    "lat": 28.1128005,
+    "lon": 75.3803126,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ajit Vivek Museum khetri",
+    "type": "museum",
+    "lat": 28.0058915,
+    "lon": 75.7871113,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Birla Museum",
+    "type": "museum",
+    "lat": 28.3630304,
+    "lon": 75.5847929,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dr Ramnath A Podar Haveli Museum",
+    "type": "museum",
+    "lat": 27.8545636,
+    "lon": 75.2757084,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kamal Morarka Haveli Museum",
+    "type": "museum",
+    "lat": 27.8550392,
+    "lon": 75.2751475,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Seth Arjun Das Goenka Haveli",
+    "type": "museum",
+    "lat": 27.9007141,
+    "lon": 75.2276468,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jhunjhunun",
+    "type": "station",
+    "lat": 28.1070891,
+    "lon": 75.3900287,
+    "wikidata": "Q31297825",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chirawa",
+    "type": "station",
+    "lat": 28.2234034,
+    "lon": 75.650335,
+    "wikidata": "Q31292176",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dundlod Mukandgarh",
+    "type": "station",
+    "lat": 27.9388781,
+    "lon": 75.237208,
+    "wikidata": "Q31294272",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nawalgarh",
+    "type": "station",
+    "lat": 27.8439617,
+    "lon": 75.2464552,
+    "wikidata": "Q63357543",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nua",
+    "type": "station",
+    "lat": 28.0583643,
+    "lon": 75.2855159,
+    "wikidata": "Q63356831",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rani Sati Temple",
+    "lat": 28.1352778,
+    "lon": 75.4036111,
+    "wikidata": "Q24939855",
+    "sitelinks": 5,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Chomukha Bhairavji Temple",
+    "lat": 28.0537418,
+    "lon": 75.7617204,
+    "wikidata": "Q19891184",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "SHYAM MANDIR",
+    "type": "worship",
+    "lat": 28.0620749,
+    "lon": 75.4542409,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "worship",
+    "lat": 27.7629825,
+    "lon": 75.4812421,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shree Dham Khaneshwar Mahadev",
+    "type": "worship",
+    "lat": 27.7409247,
+    "lon": 75.4901459,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

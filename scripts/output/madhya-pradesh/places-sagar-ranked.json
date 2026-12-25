@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Dhana",
+    "type": "airport",
+    "lat": 23.7547795,
+    "lon": 78.8558503,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Eran",
+    "lat": 24.0915167,
+    "lon": 78.1648667,
+    "wikidata": "Q1347967",
+    "sitelinks": 10,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Fort Dhamoni",
+    "lat": 24.1924611,
+    "lon": 78.7682444,
+    "wikidata": "Q97946007",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Lakha Banjara Lake",
+    "lat": 23.83,
+    "lon": 78.746,
+    "wikidata": "Q134437049",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bardha Bus Satend",
+    "type": "bus_station",
+    "lat": 24.1396699,
+    "lon": 78.2478004,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stend",
+    "type": "bus_station",
+    "lat": 24.0382844,
+    "lon": 78.9616369,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stend Agariya",
+    "type": "bus_station",
+    "lat": 23.6729588,
+    "lon": 78.5873021,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stend Badua",
+    "type": "bus_station",
+    "lat": 23.7876454,
+    "lon": 78.6351562,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stend Caloni Padrai",
+    "type": "bus_station",
+    "lat": 23.7114519,
+    "lon": 78.589718,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bazaar",
+    "type": "market",
+    "lat": 23.8543923,
+    "lon": 78.785675,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Galla Mandi",
+    "type": "market",
+    "lat": 23.8565861,
+    "lon": 78.7067914,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Post Office",
+    "type": "market",
+    "lat": 24.042511,
+    "lon": 78.3271526,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sabzi Mandi",
+    "type": "market",
+    "lat": 23.8544721,
+    "lon": 78.7857151,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "V2 Mall Sagar",
+    "type": "market",
+    "lat": 23.8521703,
+    "lon": 78.7919894,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Aaganbadi Kendra Hinnod",
+    "type": "museum",
+    "lat": 23.6962092,
+    "lon": 78.6858634,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Choice Associates Aadhar & Pan Card",
+    "type": "museum",
+    "lat": 24.1795203,
+    "lon": 78.197661,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dhanora Power Grid",
+    "type": "museum",
+    "lat": 24.2081231,
+    "lon": 78.259263,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Khan Teant  House & Ghoda Baggi",
+    "type": "museum",
+    "lat": 24.1124137,
+    "lon": 78.6047402,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bina Junction",
+    "type": "station",
+    "lat": 24.1712328,
+    "lon": 78.1851809,
+    "wikidata": "Q24949817",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Baghora",
+    "type": "station",
+    "lat": 24.1362553,
+    "lon": 78.2604655,
+    "wikidata": "Q25549069",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khurai",
+    "type": "station",
+    "lat": 24.0521941,
+    "lon": 78.3309666,
+    "wikidata": "Q17065367",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mandi Bamora",
+    "type": "station",
+    "lat": 24.0534758,
+    "lon": 78.0823252,
+    "wikidata": "Q62004607",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Saugor",
+    "type": "station",
+    "lat": 23.8477612,
+    "lon": 78.7433318,
+    "wikidata": "Q7427223",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Harsiddhi Devi Temple",
+    "lat": 23.6183333,
+    "lon": 78.9222222,
+    "wikidata": "Q97101379",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Mahadeva Temple, Bamora",
+    "lat": 24.0554444,
+    "lon": 78.0883611,
+    "wikidata": "Q116870299",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Vishnu Temple",
+    "lat": 24.1127778,
+    "lon": 78.8513889,
+    "wikidata": "Q97101386",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "SHRI GAJANAN BHAVAN, SAGAR",
+    "type": "worship",
+    "lat": 23.8175169,
+    "lon": 78.7507982,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shri Maa Mahakali Siddh Shaktipeeth",
+    "type": "worship",
+    "lat": 23.8379799,
+    "lon": 78.729893,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

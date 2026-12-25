@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Unitech Adventure Island",
+    "type": "attraction",
+    "lat": 28.7251742,
+    "lng": 77.1151332,
+    "popularity": 1
+  },
+  {
+    "name": "Delhi Transport Corporation",
+    "type": "bus_station",
+    "lat": 28.6825741,
+    "lng": 77.0782028,
+    "popularity": 2
+  },
+  {
+    "name": "Rohini III Bus Depot",
+    "type": "bus_station",
+    "lat": 28.6972601,
+    "lng": 77.1112445,
+    "popularity": 2
+  },
+  {
+    "name": "Metro Walk Mall",
+    "type": "market",
+    "lat": 28.7232785,
+    "lng": 77.1137278,
+    "popularity": 2
+  },
+  {
+    "name": "D Mall",
+    "type": "market",
+    "lat": 28.7163831,
+    "lng": 77.1139684,
+    "popularity": 1
+  },
+  {
+    "name": "North Ex Mall",
+    "type": "market",
+    "lat": 28.7144904,
+    "lng": 77.1292988,
+    "popularity": 1
+  },
+  {
+    "name": "PVR Unity Mall",
+    "type": "market",
+    "lat": 28.7123978,
+    "lng": 77.1359667,
+    "popularity": 1
+  },
+  {
+    "name": "Unity One",
+    "type": "market",
+    "lat": 28.7150337,
+    "lng": 77.1163162,
+    "popularity": 1
+  },
+  {
+    "name": "Rithala",
+    "type": "station",
+    "lat": 28.7208064,
+    "lng": 77.1071813,
+    "popularity": 2
+  },
+  {
+    "name": "Rohini East",
+    "type": "station",
+    "lat": 28.7075774,
+    "lng": 77.1259971,
+    "popularity": 2
+  },
+  {
+    "name": "Rohini West",
+    "type": "station",
+    "lat": 28.7149569,
+    "lng": 77.115385,
+    "popularity": 2
+  },
+  {
+    "name": "Peera Garhi",
+    "type": "station",
+    "lat": 28.6798074,
+    "lng": 77.0926793,
+    "popularity": 2
+  },
+  {
+    "name": "Udyog Nagar",
+    "type": "station",
+    "lat": 28.681103,
+    "lng": 77.0808492,
+    "popularity": 2
+  },
+  {
+    "name": "Balaji Temple",
+    "type": "place_of_worship",
+    "lat": 28.7302126,
+    "lng": 77.107044,
+    "popularity": 1
+  },
+  {
+    "name": "Maharaja Agrasain Dharamsthal",
+    "type": "place_of_worship",
+    "lat": 28.7395682,
+    "lng": 77.1191981,
+    "popularity": 1
+  },
+  {
+    "name": "Makki Masjid",
+    "type": "place_of_worship",
+    "lat": 28.7074713,
+    "lng": 77.0477756,
+    "popularity": 1
+  },
+  {
+    "name": "Millenium Methodist Church",
+    "type": "place_of_worship",
+    "lat": 28.7339212,
+    "lng": 77.1039854,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Balaji Satsang Bhawan",
+    "type": "place_of_worship",
+    "lat": 28.7194457,
+    "lng": 77.079652,
+    "popularity": 1
+  }
+]

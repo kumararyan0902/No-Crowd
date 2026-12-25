@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Bus Stand, Udainagar",
+    "type": "bus_station",
+    "lat": 22.5400839,
+    "lng": 76.2031137,
+    "popularity": 2
+  },
+  {
+    "name": "Dewas Bus Stand",
+    "type": "bus_station",
+    "lat": 22.9668753,
+    "lng": 76.0591938,
+    "popularity": 2
+  },
+  {
+    "name": "Sonkatch Grain Market",
+    "type": "market",
+    "lat": 22.9755371,
+    "lng": 76.3534,
+    "popularity": 1
+  },
+  {
+    "name": "Dewas Junction",
+    "type": "station",
+    "lat": 22.9780228,
+    "lng": 76.0519637,
+    "popularity": 2
+  },
+  {
+    "name": "Binjana",
+    "type": "station",
+    "lat": 22.9345169,
+    "lng": 75.993645,
+    "popularity": 2
+  },
+  {
+    "name": "Naranjipur",
+    "type": "station",
+    "lat": 23.046644,
+    "lng": 76.0088735,
+    "popularity": 2
+  },
+  {
+    "name": "Ranayal Jasmia",
+    "type": "station",
+    "lat": 23.1615711,
+    "lng": 76.0724561,
+    "popularity": 2
+  },
+  {
+    "name": "Silakheri",
+    "type": "station",
+    "lat": 23.0959885,
+    "lng": 76.0582082,
+    "popularity": 2
+  },
+  {
+    "name": "Siddhanath Temple, Nemawar",
+    "type": "place_of_worship",
+    "lat": 22.4931389,
+    "lng": 76.9779167,
+    "popularity": 2
+  },
+  {
+    "name": "Eidgah Masjid (Junior)",
+    "type": "place_of_worship",
+    "lat": 22.9665276,
+    "lng": 76.0537079,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 22.7656212,
+    "lng": 76.3002928,
+    "popularity": 1
+  },
+  {
+    "name": "Sanwer Temple",
+    "type": "place_of_worship",
+    "lat": 22.9749679,
+    "lng": 76.3523705,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,335 @@
+[
+  {
+    "name": "Calicut International Airport",
+    "type": "airport",
+    "lat": 11.1363042,
+    "lon": 75.9541101,
+    "wikidata": "Q573547",
+    "sitelinks": 35,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Central Industrial Security Force Quaters",
+    "type": "airport",
+    "lat": 11.1334955,
+    "lon": 75.9587501,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Keralamkundu Waterfalls",
+    "lat": 11.13234,
+    "lon": 76.38656,
+    "wikidata": "Q31696992",
+    "sitelinks": 6,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kottakkunnu Amusement Park",
+    "type": "attraction",
+    "lat": 11.0466823,
+    "lon": 76.0827461,
+    "wikidata": "Q6434274",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Paloor Kotta Waterfall",
+    "type": "attraction",
+    "lat": 10.9704567,
+    "lon": 76.1462934,
+    "wikidata": "Q98354222",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chaliyar parakkadavu",
+    "type": "attraction",
+    "lat": 11.2824195,
+    "lon": 76.224443,
+    "wikidata": "Q121095048",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Adyanpara Waterfalls",
+    "type": "attraction",
+    "lat": 11.2,
+    "lon": 76.2333,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Alungal Beach;Chettipadi Beach",
+    "type": "beach",
+    "lat": 11.0696213,
+    "lon": 75.8447009,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ottummal Beach",
+    "type": "beach",
+    "lat": 11.0522261,
+    "lon": 75.8489971,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Parappanangadi Beach",
+    "type": "beach",
+    "lat": 11.055476,
+    "lon": 75.848328,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Unniyal Beach",
+    "type": "beach",
+    "lat": 10.9183312,
+    "lon": 75.8823613,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "palappetty beach",
+    "type": "beach",
+    "lat": 10.7051267,
+    "lon": 75.9487129,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kottakkal Municipality Bus Stand",
+    "type": "bus_station",
+    "lat": 11.0016161,
+    "lon": 76.0048234,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Perinthalmanna",
+    "type": "bus_station",
+    "lat": 10.9753569,
+    "lon": 76.2296565,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 10.7679132,
+    "lon": 75.9254867,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Valanchery Bus Stand",
+    "type": "bus_station",
+    "lat": 10.8888972,
+    "lon": 76.0730719,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vettathur Bus Stop",
+    "type": "bus_station",
+    "lat": 11.007988,
+    "lon": 76.3142954,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Alza Arcade",
+    "type": "market",
+    "lat": 11.2771715,
+    "lon": 76.2268319,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Emirates Mall",
+    "type": "market",
+    "lat": 10.7861604,
+    "lon": 76.0080598,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "OPS Mall",
+    "type": "market",
+    "lat": 10.9529237,
+    "lon": 75.9465323,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "PT Tower",
+    "type": "market",
+    "lat": 11.0174708,
+    "lon": 76.1785802,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "VPC MALL",
+    "type": "market",
+    "lat": 11.0515838,
+    "lon": 75.9813964,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nilambur Teak Museum",
+    "type": "museum",
+    "lat": 11.3000895,
+    "lon": 76.2504096,
+    "wikidata": "Q3461660",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Moyinkutty Vaidyar Memorial",
+    "type": "museum",
+    "lat": 11.152246,
+    "lon": 75.9573213,
+    "wikidata": "Q18351570",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Badr Juma Masjid",
+    "type": "museum",
+    "lat": 11.0014565,
+    "lon": 75.8782472,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fossil",
+    "type": "museum",
+    "lat": 10.7649479,
+    "lon": 75.9260339,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Thunchan Paramb",
+    "type": "museum",
+    "lat": 10.9081012,
+    "lon": 75.9161715,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Cherukara",
+    "type": "station",
+    "lat": 10.9263907,
+    "lon": 76.2275491,
+    "wikidata": "Q28169971",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kuttippuram",
+    "type": "station",
+    "lat": 10.845624,
+    "lon": 76.0336891,
+    "wikidata": "Q55616303",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Parappanangadi",
+    "type": "station",
+    "lat": 11.0476218,
+    "lon": 75.859872,
+    "wikidata": "Q7135755",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tanur",
+    "type": "station",
+    "lat": 10.9780727,
+    "lon": 75.8815131,
+    "wikidata": "Q20718155",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tirur",
+    "type": "station",
+    "lat": 10.9178223,
+    "lon": 75.9217436,
+    "wikidata": "Q7809424",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mampuram Mosque",
+    "lat": 11.0416667,
+    "lon": 76.0794444,
+    "wikidata": "Q6745968",
+    "sitelinks": 8,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Tirunavaya Temple",
+    "lat": 10.8639,
+    "lon": 75.9822,
+    "wikidata": "Q7809364",
+    "sitelinks": 8,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Perumparampu Sri Mahadeva Temple",
+    "lat": 10.803108,
+    "lon": 75.9958814,
+    "wikidata": "Q13113461",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Puramundekkadu Shri Mahadeva Temple",
+    "lat": 10.779164,
+    "lon": 76.0261631,
+    "wikidata": "Q13113359",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Vairankode Bhagavathy Temple",
+    "type": "worship",
+    "lat": 10.8867524,
+    "lon": 75.9763243,
+    "wikidata": "Q13114878",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  }
+]

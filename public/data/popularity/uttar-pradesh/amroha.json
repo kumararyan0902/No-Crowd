@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Amroha",
+    "type": "station",
+    "lat": 28.8922129,
+    "lng": 78.4744272,
+    "popularity": 2
+  },
+  {
+    "name": "Gajraula Junction",
+    "type": "station",
+    "lat": 28.8348503,
+    "lng": 78.250401,
+    "popularity": 2
+  },
+  {
+    "name": "Hakimpur",
+    "type": "station",
+    "lat": 28.8795991,
+    "lng": 78.6591147,
+    "popularity": 2
+  },
+  {
+    "name": "Kafurpur",
+    "type": "station",
+    "lat": 28.8656854,
+    "lng": 78.3607618,
+    "popularity": 2
+  },
+  {
+    "name": "Kankather",
+    "type": "station",
+    "lat": 28.8026668,
+    "lng": 78.181597,
+    "popularity": 2
+  },
+  {
+    "name": "Diwan Masjid",
+    "type": "place_of_worship",
+    "lat": 29.0390588,
+    "lng": 78.5650933,
+    "popularity": 1
+  },
+  {
+    "name": "Khanqah Masjid",
+    "type": "place_of_worship",
+    "lat": 29.0357646,
+    "lng": 78.5661158,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Pachhayyan",
+    "type": "place_of_worship",
+    "lat": 29.039434,
+    "lng": 78.5662155,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Qureshiyan",
+    "type": "place_of_worship",
+    "lat": 29.0380637,
+    "lng": 78.5653907,
+    "popularity": 1
+  },
+  {
+    "name": "Mullano Wali Masjid",
+    "type": "place_of_worship",
+    "lat": 29.039711,
+    "lng": 78.5670932,
+    "popularity": 1
+  }
+]

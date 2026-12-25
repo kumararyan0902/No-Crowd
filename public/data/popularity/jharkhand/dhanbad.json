@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Dhanbad Airport",
+    "type": "airport",
+    "lat": 23.8340799,
+    "lng": 86.426678,
+    "popularity": 2
+  },
+  {
+    "name": "Bhatinda Falls",
+    "type": "attraction",
+    "lat": 23.710802,
+    "lng": 86.331735,
+    "popularity": 2
+  },
+  {
+    "name": "Topchanchi Lake",
+    "type": "attraction",
+    "lat": 23.922,
+    "lng": 86.182,
+    "popularity": 2
+  },
+  {
+    "name": "Dhanbad Bus Stand",
+    "type": "bus_station",
+    "lat": 23.8080869,
+    "lng": 86.4305238,
+    "popularity": 2
+  },
+  {
+    "name": "Centre Point Mall",
+    "type": "market",
+    "lat": 23.7878436,
+    "lng": 86.4174861,
+    "popularity": 1
+  },
+  {
+    "name": "City Center Dhanbad",
+    "type": "market",
+    "lat": 23.8054842,
+    "lng": 86.4308887,
+    "popularity": 1
+  },
+  {
+    "name": "Krishna Plaza",
+    "type": "market",
+    "lat": 23.7891849,
+    "lng": 86.4148556,
+    "popularity": 1
+  },
+  {
+    "name": "Ozone Galleria Mall",
+    "type": "market",
+    "lat": 23.8209408,
+    "lng": 86.4698299,
+    "popularity": 1
+  },
+  {
+    "name": "Prabhatam Grand Mall",
+    "type": "market",
+    "lat": 23.8292916,
+    "lng": 86.4331693,
+    "popularity": 1
+  },
+  {
+    "name": "Geological Museum",
+    "type": "museum",
+    "lat": 23.8147098,
+    "lng": 86.4390767,
+    "popularity": 1
+  },
+  {
+    "name": "Dhanbad Junction",
+    "type": "station",
+    "lat": 23.7913021,
+    "lng": 86.4294782,
+    "popularity": 2
+  },
+  {
+    "name": "Netaji SC Bose Junction Gomoh",
+    "type": "station",
+    "lat": 23.87189,
+    "lng": 86.152647,
+    "popularity": 2
+  },
+  {
+    "name": "Mahuda",
+    "type": "station",
+    "lat": 23.7478928,
+    "lng": 86.2694067,
+    "popularity": 2
+  },
+  {
+    "name": "Sudamdih",
+    "type": "station",
+    "lat": 23.6546736,
+    "lng": 86.4403938,
+    "popularity": 2
+  },
+  {
+    "name": "Katrasgarh",
+    "type": "station",
+    "lat": 23.79617,
+    "lng": 86.3017904,
+    "popularity": 2
+  },
+  {
+    "name": "Rani Sati Mandir Mahuda",
+    "type": "place_of_worship",
+    "lat": 23.750591,
+    "lng": 86.269419,
+    "popularity": 2
+  },
+  {
+    "name": "Gayatri Gyan Mandir , Mahuda",
+    "type": "place_of_worship",
+    "lat": 23.748671,
+    "lng": 86.26389,
+    "popularity": 2
+  },
+  {
+    "name": "BNR Mosque",
+    "type": "place_of_worship",
+    "lat": 23.7506643,
+    "lng": 86.3909602,
+    "popularity": 1
+  },
+  {
+    "name": "Church of North India",
+    "type": "place_of_worship",
+    "lat": 23.7931504,
+    "lng": 86.4311265,
+    "popularity": 1
+  },
+  {
+    "name": "Simlabahal Basti Mosque",
+    "type": "place_of_worship",
+    "lat": 23.7508704,
+    "lng": 86.3924908,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Toranmal",
+    "lat": 21.88,
+    "lon": 74.46,
+    "wikidata": "Q7825410",
+    "sitelinks": 7,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Jain mandir",
+    "type": "attraction",
+    "lat": 21.5614364,
+    "lon": 74.2119064,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nandurbar ST Stand",
+    "type": "bus_station",
+    "lat": 21.3709833,
+    "lon": 74.2434413,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nandurbar",
+    "type": "station",
+    "lat": 21.3737635,
+    "lon": 74.2445558,
+    "wikidata": "Q19894455",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chinchpada",
+    "type": "station",
+    "lat": 21.1910192,
+    "lon": 73.9202535,
+    "wikidata": "Q31292088",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhadwad",
+    "type": "station",
+    "lat": 21.3248283,
+    "lon": 74.1036308,
+    "wikidata": "Q63371637",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhekvad",
+    "type": "station",
+    "lat": 21.353579,
+    "lon": 74.1622424,
+    "wikidata": "Q63371638",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khandbara",
+    "type": "station",
+    "lat": 21.3047756,
+    "lon": 74.0450599,
+    "wikidata": "Q63371636",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kanakeshvar Mahadev Mandir",
+    "type": "worship",
+    "lat": 21.5655478,
+    "lon": 74.2314426,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Masjid -e- Siddiqiya",
+    "type": "worship",
+    "lat": 21.5636823,
+    "lon": 74.2156978,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shoolpaneshwar",
+    "type": "worship",
+    "lat": 21.9506182,
+    "lon": 74.3400571,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

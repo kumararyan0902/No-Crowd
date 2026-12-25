@@ -1,0 +1,793 @@
+[
+  {
+    "lat": 30.2845878,
+    "lng": 79.1617596,
+    "type": "airport",
+    "name": "Gauchar Airport",
+    "name_en": null
+  },
+  {
+    "lat": 30.2619444,
+    "lng": 79.7316667,
+    "type": "attraction",
+    "name": "Roopkund",
+    "name_en": null
+  },
+  {
+    "lat": 30.7435219,
+    "lng": 79.3569994,
+    "type": "attraction",
+    "name": "Satopanth Lake",
+    "name_en": null
+  },
+  {
+    "lat": 30.175542,
+    "lng": 79.2140107,
+    "type": "attraction",
+    "name": "Fort with walls and ruins of dwelling house inside it and with flights of steps",
+    "name_en": null
+  },
+  {
+    "lat": 30.7831509,
+    "lng": 79.4125794,
+    "type": "attraction",
+    "name": "Alokananda Snout",
+    "name_en": null
+  },
+  {
+    "lat": 30.175524,
+    "lng": 79.2137202,
+    "type": "attraction",
+    "name": "Chandpur fort",
+    "name_en": null
+  },
+  {
+    "lat": 30.5545141,
+    "lng": 79.5659817,
+    "type": "bus_station",
+    "name": "Badrinath & Govindghat",
+    "name_en": null
+  },
+  {
+    "lat": 30.5559899,
+    "lng": 79.561237,
+    "type": "bus_station",
+    "name": "G.M.O.U. Ltd (Rishikesh/Hariwad)",
+    "name_en": null
+  },
+  {
+    "lat": 30.4103359,
+    "lng": 79.317263,
+    "type": "bus_station",
+    "name": "GOPESHWAR STATION",
+    "name_en": null
+  },
+  {
+    "lat": 30.7384768,
+    "lng": 79.4945895,
+    "type": "bus_station",
+    "name": "Interstate Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 30.7446884,
+    "lng": 79.4911584,
+    "type": "place_of_worship",
+    "name": "Badrinath Badrinarayana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.5333333,
+    "lng": 79.3333333,
+    "type": "place_of_worship",
+    "name": "Rudranath",
+    "name_en": null
+  },
+  {
+    "lat": 30.6992813,
+    "lng": 79.6152571,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Hemkunt Sahib (Hemkunt)",
+    "name_en": null
+  },
+  {
+    "lat": 30.4138,
+    "lng": 79.316,
+    "type": "place_of_worship",
+    "name": "Gopinath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1561111,
+    "lng": 79.2264444,
+    "type": "place_of_worship",
+    "name": "Adi Badri temples",
+    "name_en": null
+  },
+  {
+    "lat": 30.4138333,
+    "lng": 79.3159444,
+    "type": "place_of_worship",
+    "name": "Gopinath Temple, Gopeshwar Uttarakhand",
+    "name_en": null
+  },
+  {
+    "lat": 30.233,
+    "lng": 79.2577778,
+    "type": "place_of_worship",
+    "name": "Govind Group of Temples, Simli",
+    "name_en": null
+  },
+  {
+    "lat": 30.5498056,
+    "lng": 79.4491111,
+    "type": "place_of_worship",
+    "name": "Kalpeshwar Temple, Uttarakhand",
+    "name_en": null
+  },
+  {
+    "lat": 30.0906129,
+    "lng": 79.4589605,
+    "type": "place_of_worship",
+    "name": "Kulsari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.4159722,
+    "lng": 79.3140833,
+    "type": "place_of_worship",
+    "name": "Vaitarani Kund and Temples, Gopeshwar",
+    "name_en": null
+  },
+  {
+    "lat": 30.6333056,
+    "lng": 79.5495556,
+    "type": "place_of_worship",
+    "name": "Yoga Dhyan Badri and Vasudeva temples",
+    "name_en": null
+  },
+  {
+    "lat": 30.7418033,
+    "lng": 79.4869955,
+    "type": "place_of_worship",
+    "name": "Shiva Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.5560155,
+    "lng": 79.5626538,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Hemkunt Sahib (Joshimath)",
+    "name_en": null
+  },
+  {
+    "lat": 30.7018353,
+    "lng": 79.5941091,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Hemkunt Sahib Govinddham",
+    "name_en": null
+  },
+  {
+    "lat": 30.0962745,
+    "lng": 79.3854065,
+    "type": "place_of_worship",
+    "name": "MAA   BHAGAWATI MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 30.1024207,
+    "lng": 79.3857709,
+    "type": "place_of_worship",
+    "name": "Maa bhagawati mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.0966481,
+    "lng": 79.3736104,
+    "type": "place_of_worship",
+    "name": "khankher devta temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.0895645,
+    "lng": 79.3751298,
+    "type": "place_of_worship",
+    "name": "maa bhagawati temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.094754,
+    "lng": 79.3812481,
+    "type": "place_of_worship",
+    "name": "naag devta temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.2861103,
+    "lng": 79.1810549,
+    "type": "place_of_worship",
+    "name": "bhashukasher Mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 30.2768267,
+    "lng": 79.170519,
+    "type": "place_of_worship",
+    "name": "Bambashvar mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 30.2858991,
+    "lng": 79.1805549,
+    "type": "place_of_worship",
+    "name": "Rawal devta",
+    "name_en": null
+  },
+  {
+    "lat": 30.2861611,
+    "lng": 79.1811927,
+    "type": "place_of_worship",
+    "name": "hanuman mandhir",
+    "name_en": null
+  },
+  {
+    "lat": 30.0906965,
+    "lng": 79.4589731,
+    "type": "place_of_worship",
+    "name": "sury mandir kulsari",
+    "name_en": null
+  },
+  {
+    "lat": 30.1561463,
+    "lng": 79.2265984,
+    "type": "place_of_worship",
+    "name": "Adi Badri Vishnu temple complex",
+    "name_en": null
+  },
+  {
+    "lat": 30.2797494,
+    "lng": 79.2004439,
+    "type": "place_of_worship",
+    "name": "Basukedar",
+    "name_en": null
+  },
+  {
+    "lat": 30.4674533,
+    "lng": 79.6757297,
+    "type": "place_of_worship",
+    "name": "Bhavishya Badri",
+    "name_en": null
+  },
+  {
+    "lat": 30.5319829,
+    "lng": 79.4542887,
+    "type": "place_of_worship",
+    "name": "Dhyan Badri",
+    "name_en": null
+  },
+  {
+    "lat": 30.6997454,
+    "lng": 79.615543,
+    "type": "place_of_worship",
+    "name": "Lakshman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.4799249,
+    "lng": 79.2835841,
+    "type": "place_of_worship",
+    "name": "Anusuya Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.6246984,
+    "lng": 79.5573425,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Hemkunt Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 29.9958872,
+    "lng": 79.5475975,
+    "type": "place_of_worship",
+    "name": "Gwaldam Naag",
+    "name_en": null
+  },
+  {
+    "lat": 30.1967494,
+    "lng": 79.3621648,
+    "type": "place_of_worship",
+    "name": "Jhala Mala Mata",
+    "name_en": null
+  },
+  {
+    "lat": 30.2037664,
+    "lng": 79.4055222,
+    "type": "place_of_worship",
+    "name": "Lav Kush Mahadev (लवकुश महादेव )",
+    "name_en": null
+  },
+  {
+    "lat": 30.7699382,
+    "lng": 79.4915831,
+    "type": "place_of_worship",
+    "name": "Mata Murti Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.166367,
+    "lng": 79.433414,
+    "type": "place_of_worship",
+    "name": "Naini Mata Mandir, Sankot",
+    "name_en": null
+  },
+  {
+    "lat": 30.1813083,
+    "lng": 79.3769799,
+    "type": "place_of_worship",
+    "name": "Nanda Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1143717,
+    "lng": 79.3981255,
+    "type": "place_of_worship",
+    "name": "Narayan and Naini Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.4102495,
+    "lng": 79.3179319,
+    "type": "place_of_worship",
+    "name": "SHREE GANESH TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 30.3609475,
+    "lng": 79.3166721,
+    "type": "place_of_worship",
+    "name": "SHREE HANUMAN MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 30.7704814,
+    "lng": 79.4947517,
+    "type": "place_of_worship",
+    "name": "Sanjeev Prayag",
+    "name_en": null
+  },
+  {
+    "lat": 30.1266744,
+    "lng": 79.3733097,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.7743985,
+    "lng": 79.4929438,
+    "type": "place_of_worship",
+    "name": "Temple of Saraswati",
+    "name_en": null
+  },
+  {
+    "lat": 30.774359,
+    "lng": 79.495003,
+    "type": "place_of_worship",
+    "name": "Vyas cave",
+    "name_en": null
+  },
+  {
+    "lat": 30.2861604,
+    "lng": 79.1811083,
+    "type": "place_of_worship",
+    "name": "maa chandika mandhir",
+    "name_en": null
+  },
+  {
+    "lat": 30.4028983,
+    "lng": 79.3290206,
+    "type": "place_of_worship",
+    "name": "ALAKESHWAR MAHADEV MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 30.7447691,
+    "lng": 79.4915152,
+    "type": "place_of_worship",
+    "name": "Adi Kedareshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.4855925,
+    "lng": 79.2919845,
+    "type": "place_of_worship",
+    "name": "Attri Muni Cave",
+    "name_en": null
+  },
+  {
+    "lat": 30.5400041,
+    "lng": 79.4095599,
+    "type": "place_of_worship",
+    "name": "Bansi Narayan",
+    "name_en": null
+  },
+  {
+    "lat": 30.1993839,
+    "lng": 79.2642915,
+    "type": "place_of_worship",
+    "name": "Bhagavati Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1811773,
+    "lng": 79.3679067,
+    "type": "place_of_worship",
+    "name": "Bhagwati Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1124997,
+    "lng": 79.4020705,
+    "type": "place_of_worship",
+    "name": "Bhairav Mandir, Bainoli",
+    "name_en": null
+  },
+  {
+    "lat": 30.7698288,
+    "lng": 79.4913032,
+    "type": "place_of_worship",
+    "name": "Bhairav Nath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.7742535,
+    "lng": 79.4930018,
+    "type": "place_of_worship",
+    "name": "Bheem Pul",
+    "name_en": null
+  },
+  {
+    "lat": 30.1875123,
+    "lng": 79.3728606,
+    "type": "place_of_worship",
+    "name": "Bhumiyal Dev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.2519869,
+    "lng": 79.4302726,
+    "type": "place_of_worship",
+    "name": "Binsar Pahari",
+    "name_en": null
+  },
+  {
+    "lat": 30.4139981,
+    "lng": 79.3156654,
+    "type": "place_of_worship",
+    "name": "CHANDIKA DEVI TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 30.7729832,
+    "lng": 79.4914669,
+    "type": "place_of_worship",
+    "name": "Draupadi Kuldevi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.2165027,
+    "lng": 79.3059332,
+    "type": "place_of_worship",
+    "name": "Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 29.9525769,
+    "lng": 79.2848144,
+    "type": "place_of_worship",
+    "name": "Durga Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.6847339,
+    "lng": 79.4726563,
+    "type": "place_of_worship",
+    "name": "First camp",
+    "name_en": null
+  },
+  {
+    "lat": 30.773214,
+    "lng": 79.495079,
+    "type": "place_of_worship",
+    "name": "Ganesh cave",
+    "name_en": null
+  },
+  {
+    "lat": 30.7706503,
+    "lng": 79.4957846,
+    "type": "place_of_worship",
+    "name": "Ghantakarn Mandir Mana",
+    "name_en": null
+  },
+  {
+    "lat": 30.4657674,
+    "lng": 79.4518474,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Hemkunt Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 30.3137614,
+    "lng": 79.7387767,
+    "type": "place_of_worship",
+    "name": "Hom Kund",
+    "name_en": null
+  },
+  {
+    "lat": 30.5565827,
+    "lng": 79.5533186,
+    "type": "place_of_worship",
+    "name": "Jyoti Vidyala",
+    "name_en": null
+  },
+  {
+    "lat": 30.5872798,
+    "lng": 79.3563093,
+    "type": "place_of_worship",
+    "name": "Kaila Binayak",
+    "name_en": null
+  },
+  {
+    "lat": 30.5503745,
+    "lng": 79.4490536,
+    "type": "place_of_worship",
+    "name": "Kalpeshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.2628329,
+    "lng": 79.2163487,
+    "type": "place_of_worship",
+    "name": "Karnaprayag ghat",
+    "name_en": null
+  },
+  {
+    "lat": 30.7446526,
+    "lng": 79.4910911,
+    "type": "place_of_worship",
+    "name": "Laxmi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.6912916,
+    "lng": 79.889071,
+    "type": "place_of_worship",
+    "name": "MAA HIRA MANI TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 30.7489088,
+    "lng": 79.4943073,
+    "type": "place_of_worship",
+    "name": "Nag Nagin Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.179515,
+    "lng": 79.3687191,
+    "type": "place_of_worship",
+    "name": "Nag and Naini Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1999294,
+    "lng": 79.264818,
+    "type": "place_of_worship",
+    "name": "Naini Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1681457,
+    "lng": 79.3824234,
+    "type": "place_of_worship",
+    "name": "Naini Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1848455,
+    "lng": 79.3699227,
+    "type": "place_of_worship",
+    "name": "Naini Mata Mandir, built in 2017",
+    "name_en": null
+  },
+  {
+    "lat": 30.7446149,
+    "lng": 79.4916373,
+    "type": "place_of_worship",
+    "name": "Narad Kund",
+    "name_en": null
+  },
+  {
+    "lat": 30.5564414,
+    "lng": 79.5658316,
+    "type": "place_of_worship",
+    "name": "Narsingh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.7424118,
+    "lng": 79.8272454,
+    "type": "place_of_worship",
+    "name": "PANCHNAGH TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 30.5656099,
+    "lng": 79.3613748,
+    "type": "place_of_worship",
+    "name": "Panch Dhyush",
+    "name_en": null
+  },
+  {
+    "lat": 30.774038,
+    "lng": 79.4925901,
+    "type": "place_of_worship",
+    "name": "Panch Pandav Statue",
+    "name_en": null
+  },
+  {
+    "lat": 30.5611893,
+    "lng": 79.4501638,
+    "type": "place_of_worship",
+    "name": "Phula Narayan",
+    "name_en": null
+  },
+  {
+    "lat": 30.4025967,
+    "lng": 79.3290421,
+    "type": "place_of_worship",
+    "name": "SHIV MANDIR CHAMOLI",
+    "name_en": null
+  },
+  {
+    "lat": 30.3488684,
+    "lng": 79.3180956,
+    "type": "place_of_worship",
+    "name": "SHIV TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 30.1859012,
+    "lng": 79.3692386,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.1070545,
+    "lng": 79.7047781,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.7447539,
+    "lng": 79.4919675,
+    "type": "place_of_worship",
+    "name": "Varah Shila",
+    "name_en": null
+  },
+  {
+    "lat": 30.1828794,
+    "lng": 79.3770131,
+    "type": "place_of_worship",
+    "name": "holy grass",
+    "name_en": null
+  },
+  {
+    "lat": 30.2323222,
+    "lng": 79.343654,
+    "type": "place_of_worship",
+    "name": "spring of naini Mata",
+    "name_en": null
+  },
+  {
+    "lat": 30.4558889,
+    "lng": 79.308103,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.2472951,
+    "lng": 79.3317405,
+    "type": "place_of_worship",
+    "name": "जंगली भैरव",
+    "name_en": null
+  },
+  {
+    "lat": 30.1812728,
+    "lng": 79.3679764,
+    "type": "place_of_worship",
+    "name": "Bhairav Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.4864571,
+    "lng": 79.2212307,
+    "type": "attraction",
+    "name": "Chandrashila",
+    "name_en": null
+  },
+  {
+    "lat": 30.6273109,
+    "lng": 79.8245195,
+    "type": "attraction",
+    "name": "DRONAGIRI PARVAT VIEW POINT",
+    "name_en": null
+  },
+  {
+    "lat": 30.1848254,
+    "lng": 79.3684696,
+    "type": "place_of_worship",
+    "name": "Havankund",
+    "name_en": null
+  },
+  {
+    "lat": 30.7621925,
+    "lng": 79.848177,
+    "type": "place_of_worship",
+    "name": "Kali Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.2172534,
+    "lng": 79.3074498,
+    "type": "place_of_worship",
+    "name": "Naini Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.5148663,
+    "lng": 79.5615578,
+    "type": "place_of_worship",
+    "name": "Padiyar devatha temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.2202476,
+    "lng": 79.3230247,
+    "type": "place_of_worship",
+    "name": "Place of Shil tree, of which in September 2018 a figure of Naini Mata was formed",
+    "name_en": null
+  },
+  {
+    "lat": 30.4138348,
+    "lng": 79.31584,
+    "type": "place_of_worship",
+    "name": "Rudranath (Gopinath) Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.2019926,
+    "lng": 79.264898,
+    "type": "place_of_worship",
+    "name": "Saraswati Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.2081577,
+    "lng": 79.3513256,
+    "type": "place_of_worship",
+    "name": "Shrine of Nag Devta, the serpent god",
+    "name_en": null
+  },
+  {
+    "lat": 30.1682903,
+    "lng": 79.3919395,
+    "type": "place_of_worship",
+    "name": "Traditional sacred spot of Naini Devi",
+    "name_en": null
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Gooty Fort",
+    "lat": 15.1135816,
+    "lon": 77.6503044,
+    "wikidata": "Q15698570",
+    "sitelinks": 5,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Rayadurgam Fort",
+    "lat": 14.7,
+    "lon": 76.8667,
+    "wikidata": "Q31495432",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "KM 45/2",
+    "type": "attraction",
+    "lat": 14.7741759,
+    "lon": 76.8458602,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "LC 32, km 42/6",
+    "type": "attraction",
+    "lat": 14.7897195,
+    "lon": 76.8517338,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station  , Singanamala",
+    "type": "bus_station",
+    "lat": 14.8000305,
+    "lon": 77.716864,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station ,  Guntakal",
+    "type": "bus_station",
+    "lat": 15.1612628,
+    "lon": 77.3794836,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station ,  Uravakonda",
+    "type": "bus_station",
+    "lat": 14.9365732,
+    "lon": 77.2558817,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station , Anantapur",
+    "type": "bus_station",
+    "lat": 14.6853003,
+    "lon": 77.5999633,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSRTC Bus Station , Gooty",
+    "type": "bus_station",
+    "lat": 15.1132328,
+    "lon": 77.6363976,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Anantapur Livestock Market",
+    "type": "market",
+    "lat": 14.6955133,
+    "lon": 77.606207,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gandhi Circle",
+    "type": "market",
+    "lat": 14.6808758,
+    "lon": 77.6087288,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 14.9086523,
+    "lon": 78.0137244,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Guntakal Junction",
+    "type": "station",
+    "lat": 15.1737125,
+    "lon": 77.3698642,
+    "wikidata": "Q16891974",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gooty Junction",
+    "type": "station",
+    "lat": 15.1495485,
+    "lon": 77.625239,
+    "wikidata": "Q19891648",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rayadurg Junction",
+    "type": "station",
+    "lat": 14.7051938,
+    "lon": 76.8569165,
+    "wikidata": "Q30592925",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Anantapur",
+    "type": "station",
+    "lat": 14.6862885,
+    "lon": 77.5952461,
+    "wikidata": "Q28035273",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rayalcheruvu",
+    "type": "station",
+    "lat": 15.0552191,
+    "lon": 77.8197426,
+    "wikidata": "Q63369514",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bugga Ramalingeswara Swamy Temple",
+    "type": "worship",
+    "lat": 14.9183397,
+    "lon": 78.010061,
+    "wikidata": "Q17280929",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chintala Venkataramana Temple, Tadipatri",
+    "lat": 14.9111667,
+    "lon": 78.011,
+    "wikidata": "Q17278426",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Mounagiri Hanuman Temple",
+    "lat": 14.6048333,
+    "lon": 77.2778333,
+    "wikidata": "Q15256657",
+    "sitelinks": 5,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Lakshmi Narasimha swamy temple, Penna Ahobilam",
+    "lat": 14.8603,
+    "lon": 77.3065,
+    "wikidata": "Q28170026",
+    "sitelinks": 4,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Sri Sunama Jakini Matha",
+    "lat": 15.1331806,
+    "lon": 77.6261889,
+    "wikidata": "Q23808627",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

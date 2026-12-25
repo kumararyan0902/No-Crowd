@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Gira Waterfalls",
+    "type": "attraction",
+    "lat": 20.7378411,
+    "lng": 73.491605,
+    "popularity": 1
+  },
+  {
+    "name": "Lake View Point",
+    "type": "attraction",
+    "lat": 20.5704566,
+    "lng": 73.7424284,
+    "popularity": 1
+  },
+  {
+    "name": "Sahyadri Adventure Park",
+    "type": "attraction",
+    "lat": 20.5781937,
+    "lng": 73.7448387,
+    "popularity": 1
+  },
+  {
+    "name": "Sunrise Point",
+    "type": "attraction",
+    "lat": 20.5873546,
+    "lng": 73.7597928,
+    "popularity": 1
+  },
+  {
+    "name": "Sunset Point",
+    "type": "attraction",
+    "lat": 20.5745495,
+    "lng": 73.7323392,
+    "popularity": 1
+  },
+  {
+    "name": "Saputara Bus Station",
+    "type": "bus_station",
+    "lat": 20.5809255,
+    "lng": 73.7479672,
+    "popularity": 2
+  },
+  {
+    "name": "Food Market",
+    "type": "market",
+    "lat": 20.5784028,
+    "lng": 73.7477187,
+    "popularity": 1
+  },
+  {
+    "name": "Waghai",
+    "type": "station",
+    "lat": 20.7725583,
+    "lng": 73.5003524,
+    "popularity": 2
+  },
+  {
+    "name": "Dungarda",
+    "type": "station",
+    "lat": 20.7958723,
+    "lng": 73.4847477,
+    "popularity": 2
+  },
+  {
+    "name": "Jain temple",
+    "type": "place_of_worship",
+    "lat": 20.5863595,
+    "lng": 73.7529288,
+    "popularity": 1
+  },
+  {
+    "name": "Mayadevi Temple",
+    "type": "place_of_worship",
+    "lat": 20.9301438,
+    "lng": 73.5333788,
+    "popularity": 1
+  }
+]

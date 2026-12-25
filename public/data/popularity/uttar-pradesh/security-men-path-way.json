@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Super Market",
+    "type": "market",
+    "lat": 24.2143632,
+    "lng": 83.0364919,
+    "popularity": 1
+  },
+  {
+    "name": "Dharm Sangh",
+    "type": "place_of_worship",
+    "lat": 24.21926,
+    "lng": 83.0402632,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara",
+    "type": "place_of_worship",
+    "lat": 24.2202221,
+    "lng": 83.0363585,
+    "popularity": 1
+  },
+  {
+    "name": "Lord Shiva and Panchmukhi Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 24.2174731,
+    "lng": 83.0412449,
+    "popularity": 1
+  },
+  {
+    "name": "Renukeshwar Mandir",
+    "type": "place_of_worship",
+    "lat": 24.2121835,
+    "lng": 83.0391798,
+    "popularity": 1
+  }
+]

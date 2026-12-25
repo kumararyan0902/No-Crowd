@@ -1,0 +1,842 @@
+[
+  {
+    "lat": 19.9944887,
+    "lng": 79.2227492,
+    "type": "airport",
+    "name": "Chandrapur Morwa Airstrip",
+    "name_en": null
+  },
+  {
+    "lat": 20.36,
+    "lng": 79.51,
+    "type": "attraction",
+    "name": "Bramhapuri",
+    "name_en": null
+  },
+  {
+    "lat": 19.8508361,
+    "lng": 79.341875,
+    "type": "attraction",
+    "name": "Ballarpur Fort",
+    "name_en": null
+  },
+  {
+    "lat": 19.6744,
+    "lng": 79.1252,
+    "type": "attraction",
+    "name": "Manikgad",
+    "name_en": null
+  },
+  {
+    "lat": 20.097222,
+    "lng": 79.098056,
+    "type": "attraction",
+    "name": "Vijasan Caves",
+    "name_en": null
+  },
+  {
+    "lat": 20.1920477,
+    "lng": 79.3350027,
+    "type": "attraction",
+    "name": "Moharli Gate",
+    "name_en": null
+  },
+  {
+    "lat": 19.8557974,
+    "lng": 79.3475958,
+    "type": "bus_station",
+    "name": "Ballarpur",
+    "name_en": null
+  },
+  {
+    "lat": 19.9642585,
+    "lng": 79.2980474,
+    "type": "bus_station",
+    "name": "Chandrapur",
+    "name_en": null
+  },
+  {
+    "lat": 19.7146298,
+    "lng": 79.6835527,
+    "type": "bus_station",
+    "name": "Gondpipri",
+    "name_en": null
+  },
+  {
+    "lat": 19.7833608,
+    "lng": 79.3670483,
+    "type": "bus_station",
+    "name": "Rajura",
+    "name_en": null
+  },
+  {
+    "lat": 20.0662359,
+    "lng": 79.674257,
+    "type": "bus_station",
+    "name": "ST Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.5873891,
+    "lng": 79.6780311,
+    "type": "market",
+    "name": "Agricultural Produce Market Committee",
+    "name_en": null
+  },
+  {
+    "lat": 19.9634263,
+    "lng": 79.2860747,
+    "type": "market",
+    "name": "Farmer's Produce Market",
+    "name_en": null
+  },
+  {
+    "lat": 20.2429264,
+    "lng": 79.0161348,
+    "type": "market",
+    "name": "Govind Supermart",
+    "name_en": null
+  },
+  {
+    "lat": 20.6093127,
+    "lng": 79.8586257,
+    "type": "market",
+    "name": "Market",
+    "name_en": null
+  },
+  {
+    "lat": 19.9215023,
+    "lng": 79.1087465,
+    "type": "market",
+    "name": "Weekly Market",
+    "name_en": null
+  },
+  {
+    "lat": 19.946795,
+    "lng": 79.2993926,
+    "type": "museum",
+    "name": "Chatarapati Shivaji Maharaj Museum",
+    "name_en": null
+  },
+  {
+    "lat": 19.8499139,
+    "lng": 79.3478101,
+    "type": "station",
+    "name": "Balharshah",
+    "name_en": null
+  },
+  {
+    "lat": 19.9208216,
+    "lng": 79.3130539,
+    "type": "station",
+    "name": "Babupeth",
+    "name_en": null
+  },
+  {
+    "lat": 19.9603283,
+    "lng": 79.3001343,
+    "type": "station",
+    "name": "Chandrapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.5800541,
+    "lng": 79.7001967,
+    "type": "station",
+    "name": "Nagbhir Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.9823658,
+    "lng": 79.2793413,
+    "type": "station",
+    "name": "Vivekanand Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 19.9458333,
+    "lng": 79.3032778,
+    "type": "place_of_worship",
+    "name": "Anchaleshwar temple group, Chandrapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.4680553,
+    "lng": 79.4446865,
+    "type": "place_of_worship",
+    "name": "Temple of Mahadev, Neri",
+    "name_en": null
+  },
+  {
+    "lat": 19.964152,
+    "lng": 79.2880267,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.9859661,
+    "lng": 79.3020548,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.9145512,
+    "lng": 79.1052888,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.8824704,
+    "lng": 79.3283695,
+    "type": "station",
+    "name": "Gondwana Visapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.1393347,
+    "lng": 79.0429621,
+    "type": "station",
+    "name": "Majri Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.9402881,
+    "lng": 79.3126355,
+    "type": "station",
+    "name": "Chanda Fort",
+    "name_en": null
+  },
+  {
+    "lat": 19.5374036,
+    "lng": 79.4788344,
+    "type": "station",
+    "name": "Makudi",
+    "name_en": null
+  },
+  {
+    "lat": 20.084731,
+    "lng": 79.1133185,
+    "type": "station",
+    "name": "Bhandak",
+    "name_en": null
+  },
+  {
+    "lat": 20.3250966,
+    "lng": 78.9602771,
+    "type": "station",
+    "name": "Chikni Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.0017743,
+    "lng": 79.2498156,
+    "type": "station",
+    "name": "Choti Padoli",
+    "name_en": null
+  },
+  {
+    "lat": 19.7876948,
+    "lng": 79.3986002,
+    "type": "station",
+    "name": "Manikgarh Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.7255962,
+    "lng": 79.4414518,
+    "type": "station",
+    "name": "Wihirgaon",
+    "name_en": null
+  },
+  {
+    "lat": 20.1187451,
+    "lng": 79.0271935,
+    "type": "station",
+    "name": "Majri Khadan",
+    "name_en": null
+  },
+  {
+    "lat": 20.4068695,
+    "lng": 78.8900569,
+    "type": "station",
+    "name": "Nagri",
+    "name_en": null
+  },
+  {
+    "lat": 20.2441514,
+    "lng": 79.0100588,
+    "type": "station",
+    "name": "Warora",
+    "name_en": null
+  },
+  {
+    "lat": 19.7396744,
+    "lng": 79.1752205,
+    "type": "station",
+    "name": "Gadchandur",
+    "name_en": null
+  },
+  {
+    "lat": 19.7597047,
+    "lng": 79.3022424,
+    "type": "station",
+    "name": "New Pandarpawani",
+    "name_en": null
+  },
+  {
+    "lat": 19.7573853,
+    "lng": 79.2792453,
+    "type": "station",
+    "name": "Pandar Pawani",
+    "name_en": null
+  },
+  {
+    "lat": 19.7712068,
+    "lng": 79.3696347,
+    "type": "station",
+    "name": "Rajura",
+    "name_en": null
+  },
+  {
+    "lat": 20.0347418,
+    "lng": 79.1879255,
+    "type": "station",
+    "name": "Tadali Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.6412938,
+    "lng": 79.431279,
+    "type": "station",
+    "name": "Wirur",
+    "name_en": null
+  },
+  {
+    "lat": 20.3643454,
+    "lng": 79.7036229,
+    "type": "station",
+    "name": "Alewahi",
+    "name_en": null
+  },
+  {
+    "lat": 20.6037148,
+    "lng": 79.86722,
+    "type": "station",
+    "name": "Bramhapuri",
+    "name_en": null
+  },
+  {
+    "lat": 19.9840778,
+    "lng": 79.5671047,
+    "type": "station",
+    "name": "Kelzar",
+    "name_en": null
+  },
+  {
+    "lat": 20.538099,
+    "lng": 79.7148663,
+    "type": "station",
+    "name": "Mindala",
+    "name_en": null
+  },
+  {
+    "lat": 20.0539245,
+    "lng": 79.6587087,
+    "type": "station",
+    "name": "Mul Marora",
+    "name_en": null
+  },
+  {
+    "lat": 20.4539097,
+    "lng": 79.7365689,
+    "type": "station",
+    "name": "Talodhi Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.0166304,
+    "lng": 79.6046475,
+    "type": "station",
+    "name": "Tolewahi",
+    "name_en": null
+  },
+  {
+    "lat": 19.9449192,
+    "lng": 79.116167,
+    "type": "place_of_worship",
+    "name": "budhha temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9516537,
+    "lng": 79.3189424,
+    "type": "place_of_worship",
+    "name": "Ashtabhuja temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9561971,
+    "lng": 79.2941391,
+    "type": "place_of_worship",
+    "name": "Durga Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9535082,
+    "lng": 79.3027519,
+    "type": "attraction",
+    "name": "Ramala Talab",
+    "name_en": null
+  },
+  {
+    "lat": 19.9459785,
+    "lng": 79.3030908,
+    "type": "attraction",
+    "name": "Anchleshwar temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9629799,
+    "lng": 79.2766483,
+    "type": "place_of_worship",
+    "name": "Balaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.6128318,
+    "lng": 79.9202417,
+    "type": "station",
+    "name": "Chicholi Buzurg",
+    "name_en": null
+  },
+  {
+    "lat": 20.2305928,
+    "lng": 79.003209,
+    "type": "place_of_worship",
+    "name": "Hazrat Baba Chindishah Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 19.9498589,
+    "lng": 79.2979294,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 20.5926981,
+    "lng": 79.7697164,
+    "type": "station",
+    "name": "Kirmiti Mendha",
+    "name_en": null
+  },
+  {
+    "lat": 20.6277414,
+    "lng": 79.6739,
+    "type": "station",
+    "name": "Kotgaon",
+    "name_en": null
+  },
+  {
+    "lat": 19.9428097,
+    "lng": 79.3040572,
+    "type": "attraction",
+    "name": "Mahakali temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.5802171,
+    "lng": 79.7001776,
+    "type": "station",
+    "name": "Nagbhir (NG)",
+    "name_en": null
+  },
+  {
+    "lat": 20.040856,
+    "lng": 79.7402984,
+    "type": "place_of_worship",
+    "name": "Old Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.1891354,
+    "lng": 79.6885545,
+    "type": "station",
+    "name": "Rajoli",
+    "name_en": null
+  },
+  {
+    "lat": 20.2967314,
+    "lng": 79.6697274,
+    "type": "station",
+    "name": "Sindewahi",
+    "name_en": null
+  },
+  {
+    "lat": 20.0972239,
+    "lng": 79.097912,
+    "type": "place_of_worship",
+    "name": "Vijasan Buddhist Caves",
+    "name_en": null
+  },
+  {
+    "lat": 19.9941925,
+    "lng": 79.417867,
+    "type": "place_of_worship",
+    "name": "Ancient Vishnu Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.9746284,
+    "lng": 79.2928671,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 20.2314808,
+    "lng": 79.0017475,
+    "type": "place_of_worship",
+    "name": "Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 20.2429267,
+    "lng": 79.0073827,
+    "type": "place_of_worship",
+    "name": "Eidgah Sharif",
+    "name_en": null
+  },
+  {
+    "lat": 20.5864973,
+    "lng": 79.7839625,
+    "type": "place_of_worship",
+    "name": "Gurupad Gupha",
+    "name_en": null
+  },
+  {
+    "lat": 20.2306311,
+    "lng": 79.0064502,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9739175,
+    "lng": 79.3065371,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.2292313,
+    "lng": 79.0016513,
+    "type": "place_of_worship",
+    "name": "Jain Shwetambar Chandraprabhu Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.2309775,
+    "lng": 79.0026589,
+    "type": "place_of_worship",
+    "name": "Kachchhi Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 20.650936,
+    "lng": 79.6597854,
+    "type": "station",
+    "name": "Mangli",
+    "name_en": null
+  },
+  {
+    "lat": 20.228919,
+    "lng": 79.0018148,
+    "type": "place_of_worship",
+    "name": "Mothe Vitthal Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.9721467,
+    "lng": 79.3272383,
+    "type": "place_of_worship",
+    "name": "Papamia Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 19.9707542,
+    "lng": 79.3207306,
+    "type": "place_of_worship",
+    "name": "Ramai Buddha Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 19.9657648,
+    "lng": 79.3040947,
+    "type": "attraction",
+    "name": "Rambaug van vasahat",
+    "name_en": null
+  },
+  {
+    "lat": 20.2348652,
+    "lng": 79.0149066,
+    "type": "place_of_worship",
+    "name": "Saint Mary's Church",
+    "name_en": null
+  },
+  {
+    "lat": 20.6766283,
+    "lng": 79.6126469,
+    "type": "station",
+    "name": "Tempa",
+    "name_en": null
+  },
+  {
+    "lat": 20.2346785,
+    "lng": 79.0097465,
+    "type": "bus_station",
+    "name": "Warora",
+    "name_en": null
+  },
+  {
+    "lat": 20.0012064,
+    "lng": 79.5250951,
+    "type": "place_of_worship",
+    "name": "Zopla Maruti Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.9482892,
+    "lng": 79.1124793,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 19.9473892,
+    "lng": 79.112965,
+    "type": "place_of_worship",
+    "name": "devi temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9670372,
+    "lng": 79.3113208,
+    "type": "place_of_worship",
+    "name": "durgamata temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9422995,
+    "lng": 79.3041525,
+    "type": "place_of_worship",
+    "name": "shani mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.2490315,
+    "lng": 79.030071,
+    "type": "attraction",
+    "name": "ANANDWAN",
+    "name_en": null
+  },
+  {
+    "lat": 20.1380498,
+    "lng": 79.3275203,
+    "type": "attraction",
+    "name": "Aagarzari Gate Buffer Zone",
+    "name_en": null
+  },
+  {
+    "lat": 20.1108408,
+    "lng": 79.1213108,
+    "type": "bus_station",
+    "name": "Bhadrawati Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.6105894,
+    "lng": 79.8595152,
+    "type": "place_of_worship",
+    "name": "Buddha Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 20.6153074,
+    "lng": 79.8569792,
+    "type": "place_of_worship",
+    "name": "Christanand Church",
+    "name_en": null
+  },
+  {
+    "lat": 20.1380781,
+    "lng": 79.3278294,
+    "type": "attraction",
+    "name": "Dewada Gate Buffer Zone",
+    "name_en": null
+  },
+  {
+    "lat": 20.6193085,
+    "lng": 79.846494,
+    "type": "place_of_worship",
+    "name": "Dhammabhoomi",
+    "name_en": null
+  },
+  {
+    "lat": 20.2425646,
+    "lng": 78.9809254,
+    "type": "place_of_worship",
+    "name": "Ganesh Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.6102802,
+    "lng": 79.8606391,
+    "type": "place_of_worship",
+    "name": "Hanfiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 19.9992778,
+    "lng": 79.4301014,
+    "type": "place_of_worship",
+    "name": "Hanuman Statue",
+    "name_en": null
+  },
+  {
+    "lat": 20.1038581,
+    "lng": 79.1157821,
+    "type": "place_of_worship",
+    "name": "Kesariyaji Parshvanath",
+    "name_en": null
+  },
+  {
+    "lat": 20.2758747,
+    "lng": 79.3153775,
+    "type": "attraction",
+    "name": "Khutwanda Gate Tadoba Andhari Tiger Reserve",
+    "name_en": null
+  },
+  {
+    "lat": 19.9666451,
+    "lng": 79.256765,
+    "type": "place_of_worship",
+    "name": "Sai Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.6149286,
+    "lng": 79.8582036,
+    "type": "place_of_worship",
+    "name": "Sai Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.9790153,
+    "lng": 79.2781654,
+    "type": "place_of_worship",
+    "name": "gajanan mandir",
+    "name_en": null
+  },
+  {
+    "lat": 19.9730206,
+    "lng": 79.2791642,
+    "type": "place_of_worship",
+    "name": "saibaba temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.3390584,
+    "lng": 79.3392413,
+    "type": "attraction",
+    "name": "tadoba andhari tiger park",
+    "name_en": null
+  },
+  {
+    "lat": 19.8991713,
+    "lng": 79.1471036,
+    "type": "place_of_worship",
+    "name": "wadha-jugad",
+    "name_en": null
+  },
+  {
+    "lat": 19.9517463,
+    "lng": 79.3188684,
+    "type": "attraction",
+    "name": "Ashtbhuja temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.8428369,
+    "lng": 79.3388253,
+    "type": "attraction",
+    "name": "Chhath Puja Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 19.9423036,
+    "lng": 79.1170523,
+    "type": "bus_station",
+    "name": "Ghugus Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.1188435,
+    "lng": 79.2659867,
+    "type": "attraction",
+    "name": "IRAI DAM",
+    "name_en": null
+  },
+  {
+    "lat": 20.1298818,
+    "lng": 79.2832755,
+    "type": "attraction",
+    "name": "Irai Dam Birds View",
+    "name_en": null
+  },
+  {
+    "lat": 20.6153204,
+    "lng": 79.8551566,
+    "type": "bus_station",
+    "name": "MSRTC Bus Stand Bramhapuri",
+    "name_en": null
+  },
+  {
+    "lat": 20.4921,
+    "lng": 79.2746871,
+    "type": "attraction",
+    "name": "Ramdegi",
+    "name_en": null
+  },
+  {
+    "lat": 20.1463493,
+    "lng": 79.6351185,
+    "type": "attraction",
+    "name": "SOMNATH",
+    "name_en": null
+  },
+  {
+    "lat": 19.9499639,
+    "lng": 79.3118457,
+    "type": "attraction",
+    "name": "hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 19.9692456,
+    "lng": 79.3031773,
+    "type": "attraction",
+    "name": "police ground",
+    "name_en": null
+  },
+  {
+    "lat": 20.3368322,
+    "lng": 79.2896048,
+    "type": "attraction",
+    "name": "tadoba lake",
+    "name_en": null
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Suruli Falls",
+    "type": "attraction",
+    "lat": 9.6570241,
+    "lng": 77.3063398,
+    "popularity": 2
+  },
+  {
+    "name": "Camel Ride",
+    "type": "attraction",
+    "lat": 9.8086457,
+    "lng": 77.2466104,
+    "popularity": 1
+  },
+  {
+    "name": "Chathurangapara",
+    "type": "attraction",
+    "lat": 9.8850817,
+    "lng": 77.2214091,
+    "popularity": 1
+  },
+  {
+    "name": "Hornbill tower",
+    "type": "attraction",
+    "lat": 9.8091063,
+    "lng": 77.24607,
+    "popularity": 1
+  },
+  {
+    "name": "Top Station watch tower",
+    "type": "attraction",
+    "lat": 10.1190613,
+    "lng": 77.2449975,
+    "popularity": 1
+  },
+  {
+    "name": "Bodi City Main Bus Station",
+    "type": "bus_station",
+    "lat": 10.0080183,
+    "lng": 77.3499803,
+    "popularity": 2
+  },
+  {
+    "name": "Netaji bus station chinnamanur",
+    "type": "bus_station",
+    "lat": 9.8481585,
+    "lng": 77.3829527,
+    "popularity": 2
+  },
+  {
+    "name": "New Bus Stand",
+    "type": "bus_station",
+    "lat": 10.1249891,
+    "lng": 77.5454965,
+    "popularity": 2
+  },
+  {
+    "name": "Theni New Bus Stand",
+    "type": "bus_station",
+    "lat": 10.0098363,
+    "lng": 77.4937239,
+    "popularity": 2
+  },
+  {
+    "name": "Theni old Bus Stand",
+    "type": "bus_station",
+    "lat": 10.0093072,
+    "lng": 77.477043,
+    "popularity": 2
+  },
+  {
+    "name": "chinnamanur vegetable market",
+    "type": "market",
+    "lat": 9.8489371,
+    "lng": 77.3832592,
+    "popularity": 1
+  },
+  {
+    "name": "Bodinayakkanur",
+    "type": "station",
+    "lat": 10.0190463,
+    "lng": 77.3460527,
+    "popularity": 2
+  },
+  {
+    "name": "Teni",
+    "type": "station",
+    "lat": 10.0142968,
+    "lng": 77.4730342,
+    "popularity": 2
+  },
+  {
+    "name": "Andipatti",
+    "type": "station",
+    "lat": 9.9956722,
+    "lng": 77.6242968,
+    "popularity": 2
+  },
+  {
+    "name": "Mangaladevi Temple",
+    "type": "place_of_worship",
+    "lat": 9.5979241,
+    "lng": 77.2220327,
+    "popularity": 2
+  },
+  {
+    "name": "Allinagaram Veerappa Ayyanar Temple Theni",
+    "type": "place_of_worship",
+    "lat": 10.02767,
+    "lng": 77.4764367,
+    "popularity": 2
+  },
+  {
+    "name": "Chinnamanur Manikkavasakar Temple",
+    "type": "place_of_worship",
+    "lat": 9.8436868,
+    "lng": 77.3758752,
+    "popularity": 2
+  },
+  {
+    "name": "Chinnamanur Phulanantheeswarar Temple",
+    "type": "place_of_worship",
+    "lat": 9.8471301,
+    "lng": 77.3726184,
+    "popularity": 2
+  },
+  {
+    "name": "Devadanapatti Moongilana Kamatshy Amman Temple",
+    "type": "place_of_worship",
+    "lat": 10.1695082,
+    "lng": 77.6466762,
+    "popularity": 2
+  }
+]

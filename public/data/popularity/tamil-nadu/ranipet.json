@@ -1,0 +1,135 @@
+[
+  {
+    "name": "INS Rajali",
+    "type": "airport",
+    "lat": 13.0665821,
+    "lng": 79.6851341,
+    "popularity": 2
+  },
+  {
+    "name": "Jain caves, Vilapakkam",
+    "type": "attraction",
+    "lat": 12.8655556,
+    "lng": 79.2797222,
+    "popularity": 2
+  },
+  {
+    "name": "Arakkonam Bus stand",
+    "type": "bus_station",
+    "lat": 13.0854038,
+    "lng": 79.6606982,
+    "popularity": 2
+  },
+  {
+    "name": "Arcot",
+    "type": "bus_station",
+    "lat": 12.9077081,
+    "lng": 79.3248731,
+    "popularity": 2
+  },
+  {
+    "name": "Muthukadai",
+    "type": "bus_station",
+    "lat": 12.9317085,
+    "lng": 79.3352526,
+    "popularity": 2
+  },
+  {
+    "name": "Ponnai Town Bus stand",
+    "type": "bus_station",
+    "lat": 13.128114,
+    "lng": 79.2546831,
+    "popularity": 2
+  },
+  {
+    "name": "Ranipet New Bus Station",
+    "type": "bus_station",
+    "lat": 12.9288631,
+    "lng": 79.3317112,
+    "popularity": 2
+  },
+  {
+    "name": "Arcot Market",
+    "type": "market",
+    "lat": 12.9124574,
+    "lng": 79.3279162,
+    "popularity": 1
+  },
+  {
+    "name": "Uzhavar Santhai",
+    "type": "market",
+    "lat": 12.9282995,
+    "lng": 79.3299685,
+    "popularity": 1
+  },
+  {
+    "name": "Arakkonam Junction",
+    "type": "station",
+    "lat": 13.081175,
+    "lng": 79.6641183,
+    "popularity": 2
+  },
+  {
+    "name": "Sholinghur",
+    "type": "station",
+    "lat": 13.0141131,
+    "lng": 79.4867622,
+    "popularity": 2
+  },
+  {
+    "name": "Thalangai",
+    "type": "station",
+    "lat": 13.0085969,
+    "lng": 79.4470398,
+    "popularity": 2
+  },
+  {
+    "name": "Tirumalpur",
+    "type": "station",
+    "lat": 12.9565668,
+    "lng": 79.6737627,
+    "popularity": 2
+  },
+  {
+    "name": "Walaja Road Junction",
+    "type": "station",
+    "lat": 12.9709314,
+    "lng": 79.3601973,
+    "popularity": 2
+  },
+  {
+    "name": "Thirumarperu",
+    "type": "place_of_worship",
+    "lat": 12.9567,
+    "lng": 79.6736,
+    "popularity": 2
+  },
+  {
+    "name": "Gnanamalai",
+    "type": "place_of_worship",
+    "lat": 13.0011132,
+    "lng": 79.4533074,
+    "popularity": 2
+  },
+  {
+    "name": "Masjid and 2 ponds Arcot Fort",
+    "type": "place_of_worship",
+    "lat": 12.9008333,
+    "lng": 79.3352778,
+    "popularity": 2
+  },
+  {
+    "name": "Monolithic Rock Cut Temple",
+    "type": "place_of_worship",
+    "lat": 12.9894444,
+    "lng": 79.5416667,
+    "popularity": 2
+  },
+  {
+    "name": "Valleeswarar Temple",
+    "type": "place_of_worship",
+    "lat": 13.0256042,
+    "lng": 79.7301282,
+    "popularity": 2
+  }
+]

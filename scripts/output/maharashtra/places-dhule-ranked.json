@@ -1,0 +1,119 @@
+[
+  {
+    "name": "Dhule Airport",
+    "type": "airport",
+    "lat": 20.9264134,
+    "lon": 74.7383726,
+    "wikidata": "Q5269853",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shirpur Airstrip",
+    "type": "airport",
+    "lat": 21.3240775,
+    "lon": 74.9577803,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus stand",
+    "type": "bus_station",
+    "lat": 21.3304932,
+    "lon": 74.559271,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dhule",
+    "type": "station",
+    "lat": 20.8878255,
+    "lon": 74.7682128,
+    "wikidata": "Q19891337",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dondaicha",
+    "type": "station",
+    "lat": 21.3312641,
+    "lon": 74.5628682,
+    "wikidata": "Q31294033",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nardana",
+    "type": "station",
+    "lat": 21.1780424,
+    "lon": 74.8284356,
+    "wikidata": "Q62005350",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sindkheda",
+    "type": "station",
+    "lat": 21.2443624,
+    "lon": 74.723972,
+    "wikidata": "Q62005385",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Borvihir",
+    "type": "station",
+    "lat": 20.7838258,
+    "lon": 74.8413191,
+    "wikidata": "Q25549471",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhandai Devi",
+    "lat": 20.886448,
+    "lon": 74.4160043,
+    "wikidata": "Q111914969",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Temple of Durga Balsane",
+    "lat": 21.1702778,
+    "lon": 74.4911111,
+    "wikidata": "Q140311159",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Temple of Shiva",
+    "lat": 21.1679194,
+    "lon": 74.4921278,
+    "wikidata": "Q97148008",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Chatrapati Shivaji Maharaj Putala Dangurne",
+    "type": "worship",
+    "lat": 21.1081492,
+    "lon": 74.7278145,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pahuba Rushi  Temple Dangurne",
+    "type": "worship",
+    "lat": 21.1065512,
+    "lon": 74.7293194,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

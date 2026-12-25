@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Fort William",
+    "lat": 22.5577778,
+    "lon": 88.3380556,
+    "wikidata": "Q2750027",
+    "sitelinks": 22,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Alipore Zoological Gardens",
+    "lat": 22.535913,
+    "lon": 88.332053,
+    "wikidata": "Q3346440",
+    "sitelinks": 9,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Rabindra Sarobar",
+    "lat": 22.5110157,
+    "lon": 88.3597058,
+    "wikidata": "Q1651774",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Shaheed Minar",
+    "lat": 22.56286,
+    "lon": 88.34923,
+    "wikidata": "Q7461557",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Baba en Mai (Calcutta)",
+    "lat": 22.5490833,
+    "lon": 88.2955556,
+    "wikidata": "Q130650268",
+    "sitelinks": 2,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "15 No Bus Stand (S30)",
+    "type": "bus_station",
+    "lat": 22.5926544,
+    "lon": 88.3887464,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Garia 6 no. bus terminus",
+    "type": "bus_station",
+    "lat": 22.4651969,
+    "lon": 88.3773569,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kolkata Station Bus Terminal",
+    "type": "bus_station",
+    "lat": 22.6015146,
+    "lon": 88.3822061,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rajabazar Tram Depot",
+    "type": "bus_station",
+    "lat": 22.574169,
+    "lon": 88.3738136,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "West Bengal Transport Corporation - Belgachia Depot",
+    "type": "bus_station",
+    "lat": 22.6055821,
+    "lon": 88.3846637,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kolkata New market",
+    "type": "market",
+    "lat": 22.5601523,
+    "lon": 88.3529557,
+    "wikidata": "Q7010004",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Patuli floating market",
+    "lat": 22.468622,
+    "lon": 88.391115,
+    "wikidata": "Q118899324",
+    "sitelinks": 2,
+    "type": "market",
+    "source": "wikidata"
+  },
+  {
+    "name": "South City Mall",
+    "type": "market",
+    "lat": 22.5015843,
+    "lon": 88.36171,
+    "wikidata": "Q7566832",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Charu Market",
+    "lat": 22.5073,
+    "lon": 88.3457,
+    "wikidata": "Q55607138",
+    "sitelinks": 1,
+    "type": "market",
+    "source": "wikidata"
+  },
+  {
+    "name": "College Street Market",
+    "lat": 22.57782,
+    "lon": 88.364033,
+    "wikidata": "Q68074254",
+    "sitelinks": 1,
+    "type": "market",
+    "source": "wikidata"
+  },
+  {
+    "name": "Victoria Memorial",
+    "type": "museum",
+    "lat": 22.5449558,
+    "lon": 88.3425545,
+    "wikidata": "Q1356352",
+    "sitelinks": 32,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Indian Museum",
+    "type": "museum",
+    "lat": 22.5575863,
+    "lon": 88.351027,
+    "wikidata": "Q1364900",
+    "sitelinks": 29,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jorasanko Thakur Bari",
+    "type": "museum",
+    "lat": 22.5850026,
+    "lon": 88.3590491,
+    "wikidata": "Q3347163",
+    "sitelinks": 11,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Alipore Central Jail",
+    "lat": 22.525275,
+    "lon": 88.339866,
+    "wikidata": "Q4726823",
+    "sitelinks": 10,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Marble Palace",
+    "type": "museum",
+    "lat": 22.5821228,
+    "lon": 88.3601707,
+    "wikidata": "Q6755210",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sealdah",
+    "type": "station",
+    "lat": 22.5679661,
+    "lon": 88.3711047,
+    "wikidata": "Q3347406",
+    "sitelinks": 13,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kolkata",
+    "type": "station",
+    "lat": 22.6012775,
+    "lon": 88.3841474,
+    "wikidata": "Q6427323",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ballygunge Junction",
+    "type": "station",
+    "lat": 22.5193414,
+    "lon": 88.3719778,
+    "wikidata": "Q55639257",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Girish Park",
+    "type": "station",
+    "lat": 22.5871445,
+    "lon": 88.3629415,
+    "wikidata": "Q5564298",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Masterda Surya Sen",
+    "type": "station",
+    "lat": 22.4735864,
+    "lon": 88.3606732,
+    "wikidata": "Q6785356",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kalighat Kali Temple",
+    "type": "worship",
+    "lat": 22.520211,
+    "lon": 88.3420596,
+    "wikidata": "Q535970",
+    "sitelinks": 21,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tipu Sultan Mosque",
+    "type": "worship",
+    "lat": 22.5655026,
+    "lon": 88.3520876,
+    "wikidata": "Q3349172",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Holy Rosary's Catholic Cathedral",
+    "type": "worship",
+    "lat": 22.5786417,
+    "lon": 88.3527555,
+    "wikidata": "Q5052457",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nakhoda Mosque",
+    "type": "worship",
+    "lat": 22.5776211,
+    "lon": 88.3561126,
+    "wikidata": "Q12062296",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Saint John's Church",
+    "type": "worship",
+    "lat": 22.5699371,
+    "lon": 88.3459205,
+    "wikidata": "Q3051967",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  }
+]

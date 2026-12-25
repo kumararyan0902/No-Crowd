@@ -1,0 +1,884 @@
+[
+  {
+    "lat": 15.3156176,
+    "lng": 74.3142493,
+    "type": "attraction",
+    "name": "Dudhsagar Falls",
+    "name_en": null
+  },
+  {
+    "lat": 15.1650599,
+    "lng": 74.1867386,
+    "type": "attraction",
+    "name": "Curdi",
+    "name_en": null
+  },
+  {
+    "lat": 15.0370557,
+    "lng": 73.9895907,
+    "type": "attraction",
+    "name": "Dunhill Beach Resort",
+    "name_en": null
+  },
+  {
+    "lat": 14.9943254,
+    "lng": 74.0584231,
+    "type": "attraction",
+    "name": "Sadolxem Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 15.0495336,
+    "lng": 73.9848489,
+    "type": "attraction",
+    "name": "cilantro-agonda",
+    "name_en": null
+  },
+  {
+    "lat": 15.0093077,
+    "lng": 74.024229,
+    "type": "beach",
+    "name": "Palolem Beach",
+    "name_en": null
+  },
+  {
+    "lat": 14.9659619,
+    "lng": 74.0467007,
+    "type": "beach",
+    "name": "Galgibaga Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.0592525,
+    "lng": 73.9701511,
+    "type": "beach",
+    "name": "Cola Beach",
+    "name_en": null
+  },
+  {
+    "lat": 14.9971083,
+    "lng": 74.0338293,
+    "type": "beach",
+    "name": "Patnem Beach",
+    "name_en": null
+  },
+  {
+    "lat": 14.9890415,
+    "lng": 74.0374453,
+    "type": "beach",
+    "name": "Rajbag Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.0083614,
+    "lng": 74.0442911,
+    "type": "bus_station",
+    "name": "Canacona",
+    "name_en": null
+  },
+  {
+    "lat": 15.261209,
+    "lng": 74.1066085,
+    "type": "bus_station",
+    "name": "Curchorem Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.2279998,
+    "lng": 74.1517788,
+    "type": "bus_station",
+    "name": "Sanguem Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.0889562,
+    "lng": 73.9221957,
+    "type": "bus_station",
+    "name": "Форт Кабо де Рама",
+    "name_en": null
+  },
+  {
+    "lat": 15.0064777,
+    "lng": 74.0462488,
+    "type": "market",
+    "name": "Fish Maket",
+    "name_en": null
+  },
+  {
+    "lat": 15.0063053,
+    "lng": 74.0472029,
+    "type": "market",
+    "name": "Fruit and Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.0063971,
+    "lng": 74.0459628,
+    "type": "market",
+    "name": "New Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.2605306,
+    "lng": 74.1056807,
+    "type": "market",
+    "name": "New Market Complex",
+    "name_en": null
+  },
+  {
+    "lat": 15.0068417,
+    "lng": 74.0394887,
+    "type": "station",
+    "name": "Canacona",
+    "name_en": null
+  },
+  {
+    "lat": 15.2641026,
+    "lng": 74.1085411,
+    "type": "station",
+    "name": "Sanvordem Curchorem",
+    "name_en": null
+  },
+  {
+    "lat": 15.3165303,
+    "lng": 74.3063621,
+    "type": "station",
+    "name": "Dudhsagar",
+    "name_en": null
+  },
+  {
+    "lat": 15.2919823,
+    "lng": 74.1844181,
+    "type": "station",
+    "name": "Kalem",
+    "name_en": null
+  },
+  {
+    "lat": 14.9395127,
+    "lng": 74.0879945,
+    "type": "station",
+    "name": "Loliem",
+    "name_en": null
+  },
+  {
+    "lat": 15.4390416,
+    "lng": 74.2525411,
+    "type": "place_of_worship",
+    "name": "Mahadev temple",
+    "name_en": null
+  },
+  {
+    "lat": 14.760919,
+    "lng": 74.1112199,
+    "type": "place_of_worship",
+    "name": "Church of Our Lady of Springs",
+    "name_en": null
+  },
+  {
+    "lat": 14.9930031,
+    "lng": 74.1073729,
+    "type": "place_of_worship",
+    "name": "Partagali Maha Sansthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.2065332,
+    "lng": 74.1759534,
+    "type": "place_of_worship",
+    "name": "Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1866069,
+    "lng": 74.0945996,
+    "type": "place_of_worship",
+    "name": "Shri Damodar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3603725,
+    "lng": 74.3061046,
+    "type": "station",
+    "name": "Caranzol",
+    "name_en": null
+  },
+  {
+    "lat": 15.3095697,
+    "lng": 74.2985927,
+    "type": "station",
+    "name": "Sonalium",
+    "name_en": null
+  },
+  {
+    "lat": 15.3341595,
+    "lng": 74.2445945,
+    "type": "station",
+    "name": "Kulem",
+    "name_en": null
+  },
+  {
+    "lat": 15.151774,
+    "lng": 74.0211809,
+    "type": "station",
+    "name": "Balli",
+    "name_en": null
+  },
+  {
+    "lat": 15.1652951,
+    "lng": 74.1119419,
+    "type": "place_of_worship",
+    "name": "Maruti Matt",
+    "name_en": null
+  },
+  {
+    "lat": 15.2286049,
+    "lng": 74.1522481,
+    "type": "place_of_worship",
+    "name": "Our Lady of Miracles Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.0125941,
+    "lng": 74.0190368,
+    "type": "place_of_worship",
+    "name": "Santa Cruz Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.0509049,
+    "lng": 73.9835412,
+    "type": "attraction",
+    "name": "Harmonium Resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.2290127,
+    "lng": 74.149789,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 14.9905818,
+    "lng": 74.0414365,
+    "type": "place_of_worship",
+    "name": "Vitthal Rakhumai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.0942158,
+    "lng": 74.2091083,
+    "type": "attraction",
+    "name": "Bubbling Lake",
+    "name_en": null
+  },
+  {
+    "lat": 15.2218884,
+    "lng": 74.0866626,
+    "type": "place_of_worship",
+    "name": "Church of our Lady of the Poor",
+    "name_en": null
+  },
+  {
+    "lat": 15.3119049,
+    "lng": 74.3138296,
+    "type": "attraction",
+    "name": "Dudhsagar Swimming area",
+    "name_en": null
+  },
+  {
+    "lat": 15.0174093,
+    "lng": 74.0171682,
+    "type": "attraction",
+    "name": "Floating Rock",
+    "name_en": null
+  },
+  {
+    "lat": 15.0054696,
+    "lng": 74.0313213,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.2676645,
+    "lng": 74.0841852,
+    "type": "place_of_worship",
+    "name": "Shri Sateri Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.165544,
+    "lng": 74.18682,
+    "type": "place_of_worship",
+    "name": "Shri Someshwara Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.0881523,
+    "lng": 73.9213141,
+    "type": "place_of_worship",
+    "name": "St. Anthony Church",
+    "name_en": null
+  },
+  {
+    "lat": 14.9642647,
+    "lng": 74.0484123,
+    "type": "place_of_worship",
+    "name": "St. Anthony's Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.0080425,
+    "lng": 74.0455913,
+    "type": "place_of_worship",
+    "name": "St. Theresa of Jesus Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2000749,
+    "lng": 74.0548039,
+    "type": "place_of_worship",
+    "name": "Ambaulim Church",
+    "name_en": null
+  },
+  {
+    "lat": 14.9537077,
+    "lng": 74.1523166,
+    "type": "attraction",
+    "name": "Bela",
+    "name_en": null
+  },
+  {
+    "lat": 15.3401129,
+    "lng": 74.2495669,
+    "type": "attraction",
+    "name": "Bhagwan Mahaveer Wildlife sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 15.0439612,
+    "lng": 73.9870268,
+    "type": "attraction",
+    "name": "Cupid's Heaven Resort",
+    "name_en": null
+  },
+  {
+    "lat": 14.9829548,
+    "lng": 74.0392996,
+    "type": "place_of_worship",
+    "name": "Dungeshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3519366,
+    "lng": 74.137448,
+    "type": "place_of_worship",
+    "name": "Ghadyacho Aajobha Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.239846,
+    "lng": 74.0998197,
+    "type": "place_of_worship",
+    "name": "Ghotmorod chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.261651,
+    "lng": 74.11346,
+    "type": "place_of_worship",
+    "name": "Guardian Angel Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.0999064,
+    "lng": 74.0042579,
+    "type": "place_of_worship",
+    "name": "Hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.0727383,
+    "lng": 73.9768328,
+    "type": "place_of_worship",
+    "name": "Lakshminarayana temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.0226201,
+    "lng": 74.0762839,
+    "type": "place_of_worship",
+    "name": "Mallikarjun Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.1119866,
+    "lng": 73.9360629,
+    "type": "place_of_worship",
+    "name": "Our Lady Of Piety Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.0906947,
+    "lng": 74.220623,
+    "type": "place_of_worship",
+    "name": "Our Lady Of Pilar Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.227072,
+    "lng": 74.18693,
+    "type": "place_of_worship",
+    "name": "Our Lady of Piety Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.1873618,
+    "lng": 74.0358421,
+    "type": "place_of_worship",
+    "name": "Our Lady of Pompeii Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.21976,
+    "lng": 74.1575359,
+    "type": "place_of_worship",
+    "name": "Paikdev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2211183,
+    "lng": 74.14749,
+    "type": "place_of_worship",
+    "name": "Ramnath Paikdev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.2328481,
+    "lng": 74.1491192,
+    "type": "place_of_worship",
+    "name": "Sangameshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.213764,
+    "lng": 74.1480728,
+    "type": "place_of_worship",
+    "name": "Sateri Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 14.9992587,
+    "lng": 74.0340891,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 14.9820571,
+    "lng": 74.0403381,
+    "type": "place_of_worship",
+    "name": "Shree Ganapati Prassan",
+    "name_en": null
+  },
+  {
+    "lat": 15.228556,
+    "lng": 74.0544276,
+    "type": "place_of_worship",
+    "name": "Shri Shantadurga Chamundeshwari Kudtari Mahamaya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.0919639,
+    "lng": 74.2506338,
+    "type": "place_of_worship",
+    "name": "Shri Vaatmargi Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.0861224,
+    "lng": 74.2033063,
+    "type": "place_of_worship",
+    "name": "Sri Mahamaya Devasthan",
+    "name_en": null
+  },
+  {
+    "lat": 15.0632437,
+    "lng": 74.1969889,
+    "type": "place_of_worship",
+    "name": "Sri Mahamaya Prasanna",
+    "name_en": null
+  },
+  {
+    "lat": 15.2051025,
+    "lng": 74.0659649,
+    "type": "place_of_worship",
+    "name": "St Joseph Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.0414171,
+    "lng": 73.9881884,
+    "type": "place_of_worship",
+    "name": "St. Anne Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.2566814,
+    "lng": 74.1118838,
+    "type": "place_of_worship",
+    "name": "Sunni Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 14.9780871,
+    "lng": 74.0421063,
+    "type": "beach",
+    "name": "Talpona Beach",
+    "name_en": null
+  },
+  {
+    "lat": 14.9671672,
+    "lng": 74.1583819,
+    "type": "attraction",
+    "name": "Treetop",
+    "name_en": null
+  },
+  {
+    "lat": 15.2309225,
+    "lng": 74.1519066,
+    "type": "place_of_worship",
+    "name": "Vithoba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.0288774,
+    "lng": 73.9865249,
+    "type": "attraction",
+    "name": "Agonda rock sunset view",
+    "name_en": null
+  },
+  {
+    "lat": 15.0579951,
+    "lng": 74.1581769,
+    "type": "attraction",
+    "name": "Bamanbudo Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 14.9951606,
+    "lng": 74.1064444,
+    "type": "attraction",
+    "name": "Banyan Tree",
+    "name_en": null
+  },
+  {
+    "lat": 15.1043943,
+    "lng": 73.9252335,
+    "type": "beach",
+    "name": "Cabo de Rama Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.11576,
+    "lng": 73.942566,
+    "type": "place_of_worship",
+    "name": "Canaguinim Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.055845,
+    "lng": 73.97197,
+    "type": "attraction",
+    "name": "Cola beach resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.0022063,
+    "lng": 74.0283141,
+    "type": "beach",
+    "name": "Colomb Beach",
+    "name_en": null
+  },
+  {
+    "lat": 14.9114936,
+    "lng": 74.0856184,
+    "type": "place_of_worship",
+    "name": "Dad Dev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3355588,
+    "lng": 74.1161724,
+    "type": "place_of_worship",
+    "name": "Dattatraya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3201271,
+    "lng": 74.3031452,
+    "type": "attraction",
+    "name": "Dudhsagar Old Station",
+    "name_en": null
+  },
+  {
+    "lat": 15.0769746,
+    "lng": 74.2018188,
+    "type": "place_of_worship",
+    "name": "Gajananan Prasanna",
+    "name_en": null
+  },
+  {
+    "lat": 15.21609,
+    "lng": 74.07489,
+    "type": "place_of_worship",
+    "name": "Holy Cross Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.211939,
+    "lng": 74.07198,
+    "type": "place_of_worship",
+    "name": "Holy Cross Hillock",
+    "name_en": null
+  },
+  {
+    "lat": 15.120904,
+    "lng": 73.94431,
+    "type": "place_of_worship",
+    "name": "Holy Cross Of Canaguinim",
+    "name_en": null
+  },
+  {
+    "lat": 15.0729161,
+    "lng": 73.9548443,
+    "type": "beach",
+    "name": "Kakolem Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.3575596,
+    "lng": 74.1890917,
+    "type": "place_of_worship",
+    "name": "Mahamaya Brahmani Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.149054,
+    "lng": 74.003716,
+    "type": "place_of_worship",
+    "name": "Old Church Cotto",
+    "name_en": null
+  },
+  {
+    "lat": 15.0426247,
+    "lng": 73.9874133,
+    "type": "attraction",
+    "name": "Palm Tree Garden resort",
+    "name_en": null
+  },
+  {
+    "lat": 14.961049,
+    "lng": 74.0530873,
+    "type": "place_of_worship",
+    "name": "Perpetual Succour Chapel",
+    "name_en": null
+  },
+  {
+    "lat": 14.9080475,
+    "lng": 74.0821638,
+    "type": "beach",
+    "name": "Polem beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.0356607,
+    "lng": 73.9905249,
+    "type": "attraction",
+    "name": "Rama Resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.1930372,
+    "lng": 74.1064609,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple, Shirvai",
+    "name_en": null
+  },
+  {
+    "lat": 15.0272842,
+    "lng": 74.0254403,
+    "type": "place_of_worship",
+    "name": "Samdarshi Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 15.41742,
+    "lng": 74.189026,
+    "type": "place_of_worship",
+    "name": "Sateri Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.256968,
+    "lng": 74.060182,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 14.9832092,
+    "lng": 74.0437058,
+    "type": "place_of_worship",
+    "name": "Shree Gurupradeshi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.3625998,
+    "lng": 74.1184832,
+    "type": "place_of_worship",
+    "name": "Shri Mana Guru Saton",
+    "name_en": null
+  },
+  {
+    "lat": 15.0361626,
+    "lng": 73.9898463,
+    "type": "attraction",
+    "name": "Simrose resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.3531886,
+    "lng": 74.1372909,
+    "type": "place_of_worship",
+    "name": "Somnath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.002013,
+    "lng": 74.08212,
+    "type": "place_of_worship",
+    "name": "St. Francis Xavier's Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.4098607,
+    "lng": 74.2646383,
+    "type": "attraction",
+    "name": "Sunset Point вид на Тамбли Сурла",
+    "name_en": null
+  },
+  {
+    "lat": 15.0423843,
+    "lng": 73.9875929,
+    "type": "attraction",
+    "name": "The Rose Goa Beach resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.0180617,
+    "lng": 74.0174145,
+    "type": "attraction",
+    "name": "View on Floating Rock",
+    "name_en": null
+  },
+  {
+    "lat": 15.4227382,
+    "lng": 74.2651818,
+    "type": "attraction",
+    "name": "Waterfall ViewPoint",
+    "name_en": null
+  },
+  {
+    "lat": 14.9384517,
+    "lng": 74.0460297,
+    "type": "beach",
+    "name": "Xandrem Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.0194664,
+    "lng": 74.0016343,
+    "type": "beach",
+    "name": "Butterfly Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.1274888,
+    "lng": 73.9403257,
+    "type": "beach",
+    "name": "Canaguinim Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.0653469,
+    "lng": 73.9675552,
+    "type": "beach",
+    "name": "Chota Cola Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.3393306,
+    "lng": 74.2622613,
+    "type": "attraction",
+    "name": "Devil's Canyon",
+    "name_en": null
+  },
+  {
+    "lat": 15.3377046,
+    "lng": 74.2454975,
+    "type": "attraction",
+    "name": "Elephant ride",
+    "name_en": null
+  },
+  {
+    "lat": 15.0183013,
+    "lng": 74.0069766,
+    "type": "beach",
+    "name": "Firefly beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.0215373,
+    "lng": 73.9961892,
+    "type": "beach",
+    "name": "Honeymoon Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.3366924,
+    "lng": 74.2446945,
+    "type": "attraction",
+    "name": "Jungle Book",
+    "name_en": null
+  },
+  {
+    "lat": 15.2992143,
+    "lng": 74.1240471,
+    "type": "attraction",
+    "name": "Kuskem Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 15.1192491,
+    "lng": 73.940623,
+    "type": "beach",
+    "name": "Little Canaguinim Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.1125875,
+    "lng": 73.9360517,
+    "type": "beach",
+    "name": "Nuem Beach",
+    "name_en": null
+  },
+  {
+    "lat": 14.9106148,
+    "lng": 74.0777143,
+    "type": "beach",
+    "name": "Polem Hidden Beach",
+    "name_en": null
+  }
+]

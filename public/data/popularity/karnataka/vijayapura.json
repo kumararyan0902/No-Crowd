@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Vijayapura Airport",
+    "type": "airport",
+    "lat": 16.8611325,
+    "lng": 75.79934,
+    "popularity": 2
+  },
+  {
+    "name": "Gol Gumbaz",
+    "type": "attraction",
+    "lat": 16.8296264,
+    "lng": 75.7360096,
+    "popularity": 3
+  },
+  {
+    "name": "Asar Mahal",
+    "type": "attraction",
+    "lat": 16.825928,
+    "lng": 75.722341,
+    "popularity": 1
+  },
+  {
+    "name": "Bara Kaman",
+    "type": "attraction",
+    "lat": 16.8303181,
+    "lng": 75.7183048,
+    "popularity": 1
+  },
+  {
+    "name": "Gagan Mahal",
+    "type": "attraction",
+    "lat": 16.826562,
+    "lng": 75.7184678,
+    "popularity": 1
+  },
+  {
+    "name": "Ibrahim Rouza",
+    "type": "attraction",
+    "lat": 16.82698,
+    "lng": 75.7022103,
+    "popularity": 1
+  },
+  {
+    "name": "Central Bus Station",
+    "type": "bus_station",
+    "lat": 16.8249331,
+    "lng": 75.7152971,
+    "popularity": 2
+  },
+  {
+    "name": "Kolahara bus stand",
+    "type": "bus_station",
+    "lat": 16.4720013,
+    "lng": 75.6948611,
+    "popularity": 2
+  },
+  {
+    "name": "Kolhara bus stand",
+    "type": "bus_station",
+    "lat": 16.465995,
+    "lng": 75.6929842,
+    "popularity": 2
+  },
+  {
+    "name": "Nidagundi Bus Stand",
+    "type": "bus_station",
+    "lat": 16.3553427,
+    "lng": 75.9357107,
+    "popularity": 2
+  },
+  {
+    "name": "Sindagi Bus Station",
+    "type": "bus_station",
+    "lat": 16.9220182,
+    "lng": 76.2334033,
+    "popularity": 2
+  },
+  {
+    "name": "APMC Yard",
+    "type": "market",
+    "lat": 16.9139223,
+    "lng": 76.2316506,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 16.8295743,
+    "lng": 75.7157428,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 16.8294721,
+    "lng": 75.7153076,
+    "popularity": 1
+  },
+  {
+    "name": "Aquarium",
+    "type": "museum",
+    "lat": 16.8285453,
+    "lng": 75.721254,
+    "popularity": 1
+  },
+  {
+    "name": "Vijayapura",
+    "type": "station",
+    "lat": 16.830361,
+    "lng": 75.7394766,
+    "popularity": 2
+  },
+  {
+    "name": "Basavana Bagewadi Road",
+    "type": "station",
+    "lat": 16.4802988,
+    "lng": 75.8282871,
+    "popularity": 2
+  },
+  {
+    "name": "Benal",
+    "type": "station",
+    "lat": 16.3846617,
+    "lng": 75.8816448,
+    "popularity": 2
+  },
+  {
+    "name": "Jumnal",
+    "type": "station",
+    "lat": 16.721894,
+    "lng": 75.7141891,
+    "popularity": 2
+  },
+  {
+    "name": "Lachyan",
+    "type": "station",
+    "lat": 17.2789625,
+    "lng": 75.9713756,
+    "popularity": 2
+  },
+  {
+    "name": "Jama Masjid, Bijapur",
+    "type": "place_of_worship",
+    "lat": 16.822,
+    "lng": 75.729,
+    "popularity": 3
+  },
+  {
+    "name": "Anjuman Masjid",
+    "type": "place_of_worship",
+    "lat": 16.8209317,
+    "lng": 75.7211976,
+    "popularity": 2
+  },
+  {
+    "name": "Abubakar Masjid",
+    "type": "place_of_worship",
+    "lat": 16.8197712,
+    "lng": 75.7252883,
+    "popularity": 1
+  },
+  {
+    "name": "Abubakar Masjid",
+    "type": "place_of_worship",
+    "lat": 16.7034543,
+    "lng": 75.5277168,
+    "popularity": 1
+  },
+  {
+    "name": "Al Aksa Masjid",
+    "type": "place_of_worship",
+    "lat": 16.8191637,
+    "lng": 75.7214671,
+    "popularity": 1
+  }
+]

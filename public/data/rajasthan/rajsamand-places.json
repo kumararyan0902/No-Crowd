@@ -1,0 +1,541 @@
+[
+  {
+    "lat": 25.0206124,
+    "lng": 73.8985052,
+    "type": "airport",
+    "name": "JK Airport",
+    "name_en": null
+  },
+  {
+    "lat": 25.1480528,
+    "lng": 73.5827479,
+    "type": "attraction",
+    "name": "Kumbhalgarh",
+    "name_en": null
+  },
+  {
+    "lat": 25.5295393,
+    "lng": 73.9089328,
+    "type": "attraction",
+    "name": "Deogarh",
+    "name_en": null
+  },
+  {
+    "lat": 25.07,
+    "lng": 73.88,
+    "type": "attraction",
+    "name": "Rajsamand Lake",
+    "name_en": null
+  },
+  {
+    "lat": 25.1126233,
+    "lng": 73.7884986,
+    "type": "attraction",
+    "name": "Piplantri",
+    "name_en": null
+  },
+  {
+    "lat": 24.920166,
+    "lng": 73.8166428,
+    "type": "attraction",
+    "name": "World of Ganesha",
+    "name_en": null
+  },
+  {
+    "lat": 25.0557167,
+    "lng": 73.8902379,
+    "type": "bus_station",
+    "name": "Kankroli Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 25.0428543,
+    "lng": 73.8749844,
+    "type": "bus_station",
+    "name": "Rajsamand Depot Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 25.0566081,
+    "lng": 73.8906578,
+    "type": "market",
+    "name": "Kankroli Sabji Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 25.0525766,
+    "lng": 73.884583,
+    "type": "market",
+    "name": "Reliance Mart",
+    "name_en": null
+  },
+  {
+    "lat": 24.8843788,
+    "lng": 73.6912193,
+    "type": "museum",
+    "name": "Maharana Pratap Museum",
+    "name_en": null
+  },
+  {
+    "lat": 25.0251784,
+    "lng": 73.9057902,
+    "type": "museum",
+    "name": "Manoranjan Kendra JK",
+    "name_en": null
+  },
+  {
+    "lat": 24.9121863,
+    "lng": 73.9137489,
+    "type": "station",
+    "name": "Nathdwara",
+    "name_en": null
+  },
+  {
+    "lat": 24.9668716,
+    "lng": 73.9119243,
+    "type": "station",
+    "name": "Bejnal",
+    "name_en": null
+  },
+  {
+    "lat": 25.300731,
+    "lng": 73.9215281,
+    "type": "station",
+    "name": "Charbhuja Road",
+    "name_en": null
+  },
+  {
+    "lat": 25.5246379,
+    "lng": 73.9006586,
+    "type": "station",
+    "name": "Devgarh Madriya",
+    "name_en": null
+  },
+  {
+    "lat": 25.6415015,
+    "lng": 73.8672815,
+    "type": "station",
+    "name": "Goram Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 24.9282619,
+    "lng": 73.8159968,
+    "type": "place_of_worship",
+    "name": "Shrinathji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0678756,
+    "lng": 73.8772432,
+    "type": "place_of_worship",
+    "name": "Amba Mata-Gevar Mata Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0716131,
+    "lng": 73.8719788,
+    "type": "place_of_worship",
+    "name": "Annapurna Mata Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.9944688,
+    "lng": 73.8811771,
+    "type": "place_of_worship",
+    "name": "Bheruji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0451188,
+    "lng": 73.869739,
+    "type": "place_of_worship",
+    "name": "Bherunath Mandir Jawad",
+    "name_en": null
+  },
+  {
+    "lat": 25.4534515,
+    "lng": 73.9371575,
+    "type": "station",
+    "name": "Dolaji Ka Khera",
+    "name_en": null
+  },
+  {
+    "lat": 25.0341714,
+    "lng": 73.9051126,
+    "type": "station",
+    "name": "Kankroli",
+    "name_en": null
+  },
+  {
+    "lat": 25.555946,
+    "lng": 73.8659964,
+    "type": "station",
+    "name": "Khamil Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 25.350018,
+    "lng": 73.9439836,
+    "type": "station",
+    "name": "Khara Kameri",
+    "name_en": null
+  },
+  {
+    "lat": 25.1102373,
+    "lng": 74.009906,
+    "type": "station",
+    "name": "Kuanriya",
+    "name_en": null
+  },
+  {
+    "lat": 25.4086032,
+    "lng": 73.9231124,
+    "type": "station",
+    "name": "Kuwanthal",
+    "name_en": null
+  },
+  {
+    "lat": 25.2339035,
+    "lng": 73.9771904,
+    "type": "station",
+    "name": "Lawa Sardargarh",
+    "name_en": null
+  },
+  {
+    "lat": 25.0757764,
+    "lng": 73.9548198,
+    "type": "station",
+    "name": "Soniyana Mewar",
+    "name_en": null
+  },
+  {
+    "lat": 24.8716966,
+    "lng": 73.936706,
+    "type": "station",
+    "name": "Thamla Mogana",
+    "name_en": null
+  },
+  {
+    "lat": 25.0240025,
+    "lng": 73.9258398,
+    "type": "place_of_worship",
+    "name": "Bherunath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0481855,
+    "lng": 73.8314295,
+    "type": "place_of_worship",
+    "name": "Bohra Ganeshji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.03468,
+    "lng": 73.916067,
+    "type": "place_of_worship",
+    "name": "Current Wale Balaji",
+    "name_en": null
+  },
+  {
+    "lat": 25.0669278,
+    "lng": 73.8785424,
+    "type": "place_of_worship",
+    "name": "Gevar Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.9361622,
+    "lng": 73.8147704,
+    "type": "place_of_worship",
+    "name": "Giri Rajeshwar Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0370607,
+    "lng": 73.9067242,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0489534,
+    "lng": 73.857933,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0652959,
+    "lng": 73.878878,
+    "type": "place_of_worship",
+    "name": "Jain Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.9457874,
+    "lng": 74.0644269,
+    "type": "place_of_worship",
+    "name": "Jaldevi Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0714206,
+    "lng": 73.8726941,
+    "type": "place_of_worship",
+    "name": "Mamu Bhanja Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 25.0508691,
+    "lng": 73.8632314,
+    "type": "place_of_worship",
+    "name": "Rameshwar Mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 25.0245925,
+    "lng": 73.9051118,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0320452,
+    "lng": 73.9181331,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.032006,
+    "lng": 73.9181887,
+    "type": "place_of_worship",
+    "name": "Shree Dwarikadish Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1392687,
+    "lng": 73.532565,
+    "type": "place_of_worship",
+    "name": "Shree Parshuram Mahadev Cave Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.9522382,
+    "lng": 74.1190615,
+    "type": "place_of_worship",
+    "name": "Shree Sankat Mochan Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0200454,
+    "lng": 73.8909621,
+    "type": "place_of_worship",
+    "name": "St. Paul's Church",
+    "name_en": null
+  },
+  {
+    "lat": 25.0473012,
+    "lng": 73.8188305,
+    "type": "place_of_worship",
+    "name": "Ashapura Mata Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.9843212,
+    "lng": 73.7147168,
+    "type": "place_of_worship",
+    "name": "Bheruji Bavji Usarwas",
+    "name_en": null
+  },
+  {
+    "lat": 25.0217404,
+    "lng": 73.9057676,
+    "type": "place_of_worship",
+    "name": "Dholi Danti Bavaji",
+    "name_en": null
+  },
+  {
+    "lat": 24.9241049,
+    "lng": 73.8105669,
+    "type": "place_of_worship",
+    "name": "Ganesh Tekri",
+    "name_en": null
+  },
+  {
+    "lat": 25.0263401,
+    "lng": 73.9151623,
+    "type": "place_of_worship",
+    "name": "Ground Wale Radaaji",
+    "name_en": null
+  },
+  {
+    "lat": 24.9839031,
+    "lng": 73.7151996,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0714753,
+    "lng": 73.871717,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.773707,
+    "lng": 73.7498041,
+    "type": "place_of_worship",
+    "name": "Laxmi Narayan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0258772,
+    "lng": 73.9073288,
+    "type": "place_of_worship",
+    "name": "Mataji",
+    "name_en": null
+  },
+  {
+    "lat": 25.031956,
+    "lng": 73.9182382,
+    "type": "place_of_worship",
+    "name": "Nal Bavdi",
+    "name_en": null
+  },
+  {
+    "lat": 24.7754376,
+    "lng": 73.7481764,
+    "type": "place_of_worship",
+    "name": "Parshvanath temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0258999,
+    "lng": 73.907275,
+    "type": "place_of_worship",
+    "name": "Radaji",
+    "name_en": null
+  },
+  {
+    "lat": 25.043569,
+    "lng": 73.9006062,
+    "type": "place_of_worship",
+    "name": "Rameshwar Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7758589,
+    "lng": 73.7501478,
+    "type": "place_of_worship",
+    "name": "Rishabhdev temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.9840368,
+    "lng": 73.7153149,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.4643422,
+    "lng": 73.8378774,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.9836818,
+    "lng": 73.7148026,
+    "type": "place_of_worship",
+    "name": "Usarwas Mandir Hall",
+    "name_en": null
+  },
+  {
+    "lat": 24.7760086,
+    "lng": 73.7457235,
+    "type": "place_of_worship",
+    "name": "Vaikunth Nath ji Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0300495,
+    "lng": 73.921899,
+    "type": "place_of_worship",
+    "name": "पथवारी",
+    "name_en": null
+  },
+  {
+    "lat": 25.0692599,
+    "lng": 73.8752528,
+    "type": "attraction",
+    "name": "Beauty of Nau Choki Pal",
+    "name_en": null
+  },
+  {
+    "lat": 25.0288823,
+    "lng": 73.9170526,
+    "type": "place_of_worship",
+    "name": "Char Gelaa Wala Bhavji",
+    "name_en": null
+  },
+  {
+    "lat": 25.0693891,
+    "lng": 73.8989603,
+    "type": "attraction",
+    "name": "Irrigation Garden View Point",
+    "name_en": null
+  },
+  {
+    "lat": 25.0664281,
+    "lng": 73.9010484,
+    "type": "attraction",
+    "name": "Irrigation Garden View Point",
+    "name_en": null
+  },
+  {
+    "lat": 24.7750065,
+    "lng": 73.7508117,
+    "type": "place_of_worship",
+    "name": "Kasheshwar temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0687662,
+    "lng": 73.8760887,
+    "type": "attraction",
+    "name": "Nau Choki Pal",
+    "name_en": null
+  },
+  {
+    "lat": 25.0737679,
+    "lng": 73.9021566,
+    "type": "attraction",
+    "name": "Rajsamand Lake Overflow Point 1",
+    "name_en": null
+  },
+  {
+    "lat": 25.0777009,
+    "lng": 73.9035998,
+    "type": "attraction",
+    "name": "Rajsamand Lake Overflow Point 3",
+    "name_en": null
+  },
+  {
+    "lat": 25.071485,
+    "lng": 73.8731859,
+    "type": "attraction",
+    "name": "Rajsamand Lake View Point",
+    "name_en": null
+  },
+  {
+    "lat": 25.2502738,
+    "lng": 73.7795829,
+    "type": "place_of_worship",
+    "name": "Sambodhi Upvan",
+    "name_en": null
+  }
+]

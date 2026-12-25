@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Renuka Lake",
+    "type": "attraction",
+    "lat": 30.61,
+    "lng": 77.4583333,
+    "popularity": 3
+  },
+  {
+    "name": "Renukaji Mini Zoo",
+    "type": "attraction",
+    "lat": 30.6109375,
+    "lng": 77.4547587,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Stand Nahan",
+    "type": "bus_station",
+    "lat": 30.5591199,
+    "lng": 77.2876223,
+    "popularity": 2
+  },
+  {
+    "name": "Renukaji Temple",
+    "type": "market",
+    "lat": 30.6108093,
+    "lng": 77.4517345,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Paonta sahib",
+    "type": "place_of_worship",
+    "lat": 30.4350528,
+    "lng": 77.6219433,
+    "popularity": 2
+  },
+  {
+    "name": "Trilokpur",
+    "type": "place_of_worship",
+    "lat": 30.54035,
+    "lng": 77.20855,
+    "popularity": 2
+  },
+  {
+    "name": "Maa Bhangayani Temple, Haripurdhar",
+    "type": "place_of_worship",
+    "lat": 30.58,
+    "lng": 77.55,
+    "popularity": 2
+  },
+  {
+    "name": "Mangarh Shiva Temple",
+    "type": "place_of_worship",
+    "lat": 30.7521111,
+    "lng": 77.2585833,
+    "popularity": 2
+  },
+  {
+    "name": "Gurudwara Shergah Sahib",
+    "type": "place_of_worship",
+    "lat": 30.4711491,
+    "lng": 77.6348664,
+    "popularity": 1
+  }
+]

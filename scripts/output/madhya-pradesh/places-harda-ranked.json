@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Harda",
+    "type": "station",
+    "lat": 22.3390401,
+    "lon": 77.1015504,
+    "wikidata": "Q24947963",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khirkiya",
+    "type": "station",
+    "lat": 22.1659093,
+    "lon": 76.8590441,
+    "wikidata": "Q63355718",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Timarni",
+    "type": "station",
+    "lat": 22.3762705,
+    "lon": 77.2301922,
+    "wikidata": "Q63357153",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhirangi",
+    "type": "station",
+    "lat": 22.2387511,
+    "lon": 76.9570271,
+    "wikidata": "Q63356262",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kurawan",
+    "type": "station",
+    "lat": 22.2053355,
+    "lon": 76.9046187,
+    "wikidata": "Q63356555",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Riddhanath temple, Handia",
+    "lat": 22.48691,
+    "lon": 76.97619,
+    "wikidata": "Q115694877",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "SAI MANDIR",
+    "type": "worship",
+    "lat": 22.3571531,
+    "lon": 77.0828087,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "panchayti mandir",
+    "type": "worship",
+    "lat": 22.336526,
+    "lon": 77.0916541,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

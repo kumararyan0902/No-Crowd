@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Kempegowda International Airport",
+    "type": "airport",
+    "lat": 13.1976048,
+    "lng": 77.7074856,
+    "popularity": 3
+  },
+  {
+    "name": "Shivagange Betta",
+    "type": "attraction",
+    "lat": 13.1695215,
+    "lng": 77.2227882,
+    "popularity": 2
+  },
+  {
+    "name": "Aanebetta",
+    "type": "attraction",
+    "lat": 13.3405911,
+    "lng": 77.6642579,
+    "popularity": 1
+  },
+  {
+    "name": "Dabaspete KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 13.2273579,
+    "lng": 77.2422311,
+    "popularity": 2
+  },
+  {
+    "name": "Doddaballapura",
+    "type": "bus_station",
+    "lat": 13.2932793,
+    "lng": 77.5422899,
+    "popularity": 2
+  },
+  {
+    "name": "Kempegowda International Airport Bus Station",
+    "type": "bus_station",
+    "lat": 13.199139,
+    "lng": 77.708061,
+    "popularity": 2
+  },
+  {
+    "name": "Nelamangala BMTC Bus Stand",
+    "type": "bus_station",
+    "lat": 13.0977386,
+    "lng": 77.3940869,
+    "popularity": 2
+  },
+  {
+    "name": "New bus stand",
+    "type": "bus_station",
+    "lat": 13.2456468,
+    "lng": 77.7128492,
+    "popularity": 2
+  },
+  {
+    "name": "Sattva Park Cubix",
+    "type": "market",
+    "lat": 13.2423285,
+    "lng": 77.7202692,
+    "popularity": 1
+  },
+  {
+    "name": "The Arcade",
+    "type": "market",
+    "lat": 13.2365043,
+    "lng": 77.7236766,
+    "popularity": 1
+  },
+  {
+    "name": "Kempegowda International Airport Halt",
+    "type": "station",
+    "lat": 13.2106578,
+    "lng": 77.6761595,
+    "popularity": 2
+  },
+  {
+    "name": "Devanahalli",
+    "type": "station",
+    "lat": 13.2475421,
+    "lng": 77.7054075,
+    "popularity": 2
+  },
+  {
+    "name": "Dodballapur",
+    "type": "station",
+    "lat": 13.2796882,
+    "lng": 77.5505054,
+    "popularity": 2
+  },
+  {
+    "name": "Doddabele",
+    "type": "station",
+    "lat": 13.2166956,
+    "lng": 77.3518686,
+    "popularity": 2
+  },
+  {
+    "name": "Gollahalli",
+    "type": "station",
+    "lat": 13.1458556,
+    "lng": 77.4173425,
+    "popularity": 2
+  },
+  {
+    "name": "Venugopalaswamy Temple, Devanahalli",
+    "type": "place_of_worship",
+    "lat": 13.23,
+    "lng": 77.7,
+    "popularity": 2
+  },
+  {
+    "name": "Hippe Anjaneya Swamy Temple",
+    "type": "place_of_worship",
+    "lat": 13.1002367,
+    "lng": 77.396122,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid",
+    "type": "place_of_worship",
+    "lat": 13.1884486,
+    "lng": 77.2218034,
+    "popularity": 1
+  },
+  {
+    "name": "Prasanna Anjaneya Temple",
+    "type": "place_of_worship",
+    "lat": 13.093824,
+    "lng": 77.3907253,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Anjaneya Swamy Devasthana - Hanuman Temple in Bangalore",
+    "type": "place_of_worship",
+    "lat": 13.1424106,
+    "lng": 77.7340989,
+    "popularity": 1
+  }
+]

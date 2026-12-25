@@ -1,0 +1,352 @@
+[
+  {
+    "lat": 27.4854679,
+    "lng": 95.0170764,
+    "type": "airport",
+    "name": "Dibrugarh Mohanbari Airport",
+    "name_en": null
+  },
+  {
+    "lat": 27.4630047,
+    "lng": 95.1143134,
+    "type": "airport",
+    "name": "Chabua Air Force Station",
+    "name_en": null
+  },
+  {
+    "lat": 27.4013924,
+    "lng": 95.2768933,
+    "type": "airport",
+    "name": "Dirial Airfield",
+    "name_en": null
+  },
+  {
+    "lat": 27.4074524,
+    "lng": 94.7614108,
+    "type": "attraction",
+    "name": "Bogibeel Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 27.3573794,
+    "lng": 95.3344651,
+    "type": "bus_station",
+    "name": "Duliajan New Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 27.3658439,
+    "lng": 95.3102043,
+    "type": "market",
+    "name": "Bhavani Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.4471916,
+    "lng": 94.8919259,
+    "type": "market",
+    "name": "DU Haat",
+    "name_en": null
+  },
+  {
+    "lat": 27.4807933,
+    "lng": 94.9067943,
+    "type": "market",
+    "name": "Goenka Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.355045,
+    "lng": 95.3218522,
+    "type": "market",
+    "name": "Oil India Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.1826741,
+    "lng": 95.1078884,
+    "type": "market",
+    "name": "daily bazar",
+    "name_en": null
+  },
+  {
+    "lat": 27.4647373,
+    "lng": 94.9371639,
+    "type": "station",
+    "name": "Dibrugarh",
+    "name_en": null
+  },
+  {
+    "lat": 27.4778622,
+    "lng": 94.9007841,
+    "type": "station",
+    "name": "Dibrugarh Town",
+    "name_en": null
+  },
+  {
+    "lat": 27.3673631,
+    "lng": 95.30665,
+    "type": "station",
+    "name": "Duliajan",
+    "name_en": null
+  },
+  {
+    "lat": 27.3874433,
+    "lng": 94.8375445,
+    "type": "station",
+    "name": "Dhamalgaon Junction",
+    "name_en": null
+  },
+  {
+    "lat": 27.4526983,
+    "lng": 94.9995008,
+    "type": "station",
+    "name": "Lahoal",
+    "name_en": null
+  },
+  {
+    "lat": 27.1556731,
+    "lng": 94.7734211,
+    "type": "place_of_worship",
+    "name": "Bezar Doul",
+    "name_en": null
+  },
+  {
+    "lat": 27.2825,
+    "lng": 94.7928,
+    "type": "place_of_worship",
+    "name": "Raidongia Doul",
+    "name_en": null
+  },
+  {
+    "lat": 27.4365114,
+    "lng": 94.930992,
+    "type": "place_of_worship",
+    "name": "Jagannath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.2821697,
+    "lng": 95.3667296,
+    "type": "place_of_worship",
+    "name": "Namphakey Buddhist Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 27.4728,
+    "lng": 94.912,
+    "type": "place_of_worship",
+    "name": "Sri Sri Koli Aai Thaan",
+    "name_en": null
+  },
+  {
+    "lat": 27.4811319,
+    "lng": 95.1718214,
+    "type": "station",
+    "name": "Chabua",
+    "name_en": null
+  },
+  {
+    "lat": 27.282388,
+    "lng": 94.9025738,
+    "type": "station",
+    "name": "Khowang",
+    "name_en": null
+  },
+  {
+    "lat": 27.3479856,
+    "lng": 94.8392266,
+    "type": "station",
+    "name": "Lepetkata",
+    "name_en": null
+  },
+  {
+    "lat": 27.2891913,
+    "lng": 95.3296513,
+    "type": "station",
+    "name": "Naharkatiya",
+    "name_en": null
+  },
+  {
+    "lat": 27.4660132,
+    "lng": 94.9594599,
+    "type": "station",
+    "name": "Chalkhoa",
+    "name_en": null
+  },
+  {
+    "lat": 27.463866,
+    "lng": 95.0804522,
+    "type": "station",
+    "name": "Dikom",
+    "name_en": null
+  },
+  {
+    "lat": 27.4570405,
+    "lng": 95.0191465,
+    "type": "station",
+    "name": "Mohanbari",
+    "name_en": null
+  },
+  {
+    "lat": 27.1967993,
+    "lng": 95.3141575,
+    "type": "station",
+    "name": "Namrup",
+    "name_en": null
+  },
+  {
+    "lat": 27.4752974,
+    "lng": 94.907581,
+    "type": "place_of_worship",
+    "name": "siddheswari kali mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.4809705,
+    "lng": 94.9071148,
+    "type": "place_of_worship",
+    "name": "Baba Shri Ramdev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.4841276,
+    "lng": 94.9049108,
+    "type": "place_of_worship",
+    "name": "Biraj Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 27.4315409,
+    "lng": 94.8323562,
+    "type": "place_of_worship",
+    "name": "Bogibeel Aai Than",
+    "name_en": null
+  },
+  {
+    "lat": 27.4791331,
+    "lng": 95.1668612,
+    "type": "place_of_worship",
+    "name": "All Saints' Church",
+    "name_en": null
+  },
+  {
+    "lat": 27.1818091,
+    "lng": 95.1090237,
+    "type": "place_of_worship",
+    "name": "HARI MANDIR",
+    "name_en": null
+  },
+  {
+    "lat": 27.1834294,
+    "lng": 95.1119266,
+    "type": "place_of_worship",
+    "name": "Juri Aai than",
+    "name_en": null
+  },
+  {
+    "lat": 27.1810538,
+    "lng": 95.1114985,
+    "type": "place_of_worship",
+    "name": "NAMGHAR",
+    "name_en": null
+  },
+  {
+    "lat": 27.1850464,
+    "lng": 95.1267284,
+    "type": "place_of_worship",
+    "name": "NAMGHAR",
+    "name_en": null
+  },
+  {
+    "lat": 27.2794874,
+    "lng": 95.3948083,
+    "type": "place_of_worship",
+    "name": "Tipam Phake Buddhist Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.3515144,
+    "lng": 95.3212398,
+    "type": "place_of_worship",
+    "name": "Central Naamghar",
+    "name_en": null
+  },
+  {
+    "lat": 27.4793203,
+    "lng": 94.9206519,
+    "type": "place_of_worship",
+    "name": "Dibrugarh Church",
+    "name_en": null
+  },
+  {
+    "lat": 27.3522222,
+    "lng": 95.3225,
+    "type": "place_of_worship",
+    "name": "Duliajan Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 27.3530362,
+    "lng": 95.3271364,
+    "type": "place_of_worship",
+    "name": "Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.350833,
+    "lng": 95.331438,
+    "type": "place_of_worship",
+    "name": "Kamalabari Namghar",
+    "name_en": null
+  },
+  {
+    "lat": 27.4812525,
+    "lng": 95.1659265,
+    "type": "place_of_worship",
+    "name": "দুর্গা মন্দির",
+    "name_en": null
+  },
+  {
+    "lat": 27.4777465,
+    "lng": 94.9052645,
+    "type": "place_of_worship",
+    "name": "শ্রী শ্রী হনুমান মন্দির",
+    "name_en": null
+  },
+  {
+    "lat": 27.4783233,
+    "lng": 94.9013481,
+    "type": "place_of_worship",
+    "name": "হনুমান মন্দির",
+    "name_en": null
+  },
+  {
+    "lat": 27.1811149,
+    "lng": 94.9127707,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 27.183446,
+    "lng": 94.9138436,
+    "type": "place_of_worship",
+    "name": "Maa Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 27.1828203,
+    "lng": 95.1065564,
+    "type": "market",
+    "name": "SHOPS",
+    "name_en": null
+  },
+  {
+    "lat": 27.1809434,
+    "lng": 95.1002482,
+    "type": "market",
+    "name": "SUNDAY MARKET",
+    "name_en": null
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Maa Ganga Airport",
+    "type": "airport",
+    "lat": 30.5827541,
+    "lng": 78.3236321,
+    "popularity": 2
+  },
+  {
+    "name": "Gangotri",
+    "type": "attraction",
+    "lat": 30.9943684,
+    "lng": 78.9398699,
+    "popularity": 3
+  },
+  {
+    "name": "Gomukh, Ice Cave",
+    "type": "attraction",
+    "lat": 30.9257397,
+    "lng": 79.0818205,
+    "popularity": 3
+  },
+  {
+    "name": "2023 Uttarakhand tunnel rescue",
+    "type": "attraction",
+    "lat": 30.7574722,
+    "lng": 78.2635556,
+    "popularity": 2
+  },
+  {
+    "name": "Gangnani",
+    "type": "attraction",
+    "lat": 30.9029774,
+    "lng": 78.6797824,
+    "popularity": 1
+  },
+  {
+    "name": "Yamunotri",
+    "type": "attraction",
+    "lat": 30.999214,
+    "lng": 78.4626951,
+    "popularity": 1
+  },
+  {
+    "name": "Bus station",
+    "type": "bus_station",
+    "lat": 30.8178107,
+    "lng": 78.618616,
+    "popularity": 2
+  },
+  {
+    "name": "Uttarkashi Bus Stand",
+    "type": "bus_station",
+    "lat": 30.7298092,
+    "lng": 78.439017,
+    "popularity": 2
+  },
+  {
+    "name": "Yamunotri Temple",
+    "type": "place_of_worship",
+    "lat": 31.0167,
+    "lng": 78.45,
+    "popularity": 3
+  },
+  {
+    "name": "Jamdagni Temple, Thaan",
+    "type": "place_of_worship",
+    "lat": 30.84125,
+    "lng": 78.26,
+    "popularity": 2
+  },
+  {
+    "name": "Mahasu Temple, Pujeli",
+    "type": "place_of_worship",
+    "lat": 30.86175,
+    "lng": 78.2005278,
+    "popularity": 2
+  },
+  {
+    "name": "Immured rice fields: Nag Devta",
+    "type": "place_of_worship",
+    "lat": 30.7564073,
+    "lng": 78.4723602,
+    "popularity": 1
+  },
+  {
+    "name": "Shivananda Ashram",
+    "type": "place_of_worship",
+    "lat": 30.7537143,
+    "lng": 78.4762105,
+    "popularity": 1
+  }
+]

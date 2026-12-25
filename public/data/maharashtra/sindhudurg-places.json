@@ -1,0 +1,842 @@
+[
+  {
+    "lat": 16.0012133,
+    "lng": 73.5278362,
+    "type": "airport",
+    "name": "Sindhudurg Airport",
+    "name_en": null
+  },
+  {
+    "lat": 16.0419966,
+    "lng": 73.4598587,
+    "type": "attraction",
+    "name": "Sindhudurg Fort",
+    "name_en": null
+  },
+  {
+    "lat": 15.9625,
+    "lng": 73.9977778,
+    "type": "attraction",
+    "name": "Amboli",
+    "name_en": null
+  },
+  {
+    "lat": 16.1710278,
+    "lng": 73.4986667,
+    "type": "attraction",
+    "name": "Bharatgad",
+    "name_en": null
+  },
+  {
+    "lat": 16.387139,
+    "lng": 73.37225,
+    "type": "attraction",
+    "name": "Devgad Fort",
+    "name_en": null
+  },
+  {
+    "lat": 15.7527554,
+    "lng": 73.6655902,
+    "type": "attraction",
+    "name": "Yashwantgad Redi Fort",
+    "name_en": null
+  },
+  {
+    "lat": 16.0656825,
+    "lng": 73.4634023,
+    "type": "beach",
+    "name": "Chiwla Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.0757346,
+    "lng": 73.465198,
+    "type": "beach",
+    "name": "KOLAMB BEACH, MALVAN",
+    "name_en": null
+  },
+  {
+    "lat": 15.7984684,
+    "lng": 73.6513375,
+    "type": "beach",
+    "name": "Mochemad Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.7522665,
+    "lng": 73.6621283,
+    "type": "beach",
+    "name": "Redi Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.1198143,
+    "lng": 73.4572187,
+    "type": "beach",
+    "name": "Tondavali-Talashil Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.3775163,
+    "lng": 73.3814324,
+    "type": "bus_station",
+    "name": "Devgad ST Stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.0117368,
+    "lng": 73.6855409,
+    "type": "bus_station",
+    "name": "KUDAL BUS STOP",
+    "name_en": null
+  },
+  {
+    "lat": 16.2635901,
+    "lng": 73.7075325,
+    "type": "bus_station",
+    "name": "Kankavli Bus Depot",
+    "name_en": null
+  },
+  {
+    "lat": 16.1166287,
+    "lng": 73.7043483,
+    "type": "bus_station",
+    "name": "Oros Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.8558595,
+    "lng": 73.6328134,
+    "type": "bus_station",
+    "name": "Vengurla Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.9105701,
+    "lng": 73.8224057,
+    "type": "market",
+    "name": "Aapla Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 16.0578607,
+    "lng": 73.5449391,
+    "type": "market",
+    "name": "Chauke Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.8983549,
+    "lng": 73.8228072,
+    "type": "market",
+    "name": "Mahalaxmi Super Market",
+    "name_en": null
+  },
+  {
+    "lat": 16.3822186,
+    "lng": 73.6895472,
+    "type": "market",
+    "name": "Nandgaon Fish market",
+    "name_en": null
+  },
+  {
+    "lat": 16.0134554,
+    "lng": 73.6349629,
+    "type": "museum",
+    "name": "Vasundhara Science Centre",
+    "name_en": null
+  },
+  {
+    "lat": 16.2594268,
+    "lng": 73.7199483,
+    "type": "station",
+    "name": "Kankavali",
+    "name_en": null
+  },
+  {
+    "lat": 16.0172348,
+    "lng": 73.6780522,
+    "type": "station",
+    "name": "Kudal",
+    "name_en": null
+  },
+  {
+    "lat": 15.8664634,
+    "lng": 73.785083,
+    "type": "station",
+    "name": "Sawantwadi Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.9483572,
+    "lng": 73.7341532,
+    "type": "station",
+    "name": "Zarap",
+    "name_en": null
+  },
+  {
+    "lat": 16.1121887,
+    "lng": 73.6798546,
+    "type": "station",
+    "name": "Sindhudurg",
+    "name_en": null
+  },
+  {
+    "lat": 16.0744444,
+    "lng": 73.6686111,
+    "type": "place_of_worship",
+    "name": "Shri Dev Rameshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0030556,
+    "lng": 73.6369444,
+    "type": "place_of_worship",
+    "name": "Shri Kaleshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.3735131,
+    "lng": 73.3820034,
+    "type": "place_of_worship",
+    "name": "Brahmindeo Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.2247994,
+    "lng": 73.5833769,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.904295,
+    "lng": 73.6452972,
+    "type": "place_of_worship",
+    "name": "Rawalnath Mandir Khanoli",
+    "name_en": null
+  },
+  {
+    "lat": 16.5123066,
+    "lng": 73.7079427,
+    "type": "station",
+    "name": "Vaibhavwadi Road",
+    "name_en": null
+  },
+  {
+    "lat": 16.3876268,
+    "lng": 73.7308816,
+    "type": "station",
+    "name": "Nandgaon Road",
+    "name_en": null
+  },
+  {
+    "lat": 16.1824722,
+    "lng": 73.4967778,
+    "type": "attraction",
+    "name": "Bhagwantgad",
+    "name_en": null
+  },
+  {
+    "lat": 16.0503889,
+    "lng": 73.9699722,
+    "type": "attraction",
+    "name": "Mansantoshgad",
+    "name_en": null
+  },
+  {
+    "lat": 15.9066652,
+    "lng": 73.8245443,
+    "type": "attraction",
+    "name": "Palace of king Sawant",
+    "name_en": null
+  },
+  {
+    "lat": 15.8038314,
+    "lng": 73.81286,
+    "type": "station",
+    "name": "Madure",
+    "name_en": null
+  },
+  {
+    "lat": 15.8553566,
+    "lng": 73.6149438,
+    "type": "attraction",
+    "name": "Vengurla Point Lighthouse",
+    "name_en": null
+  },
+  {
+    "lat": 16.446684,
+    "lng": 73.7438935,
+    "type": "station",
+    "name": "Achirne",
+    "name_en": null
+  },
+  {
+    "lat": 16.5689786,
+    "lng": 73.6607503,
+    "type": "station",
+    "name": "Kharepatan Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.9549074,
+    "lng": 74.027568,
+    "type": "place_of_worship",
+    "name": "Hiranryakeshi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.8561529,
+    "lng": 73.6897905,
+    "type": "place_of_worship",
+    "name": "Jaiteer Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.2346343,
+    "lng": 73.5803543,
+    "type": "place_of_worship",
+    "name": "Lingeshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.337711,
+    "lng": 73.6428739,
+    "type": "place_of_worship",
+    "name": "Nageshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.3559991,
+    "lng": 73.6376802,
+    "type": "place_of_worship",
+    "name": "Pavana Devi Mandir Ayanal",
+    "name_en": null
+  },
+  {
+    "lat": 16.2309036,
+    "lng": 73.5810748,
+    "type": "place_of_worship",
+    "name": "Rawalnath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.020568,
+    "lng": 73.67196,
+    "type": "place_of_worship",
+    "name": "Shirdi Sai Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.6726005,
+    "lng": 74.053267,
+    "type": "place_of_worship",
+    "name": "Shri Nirankari",
+    "name_en": null
+  },
+  {
+    "lat": 15.6734804,
+    "lng": 74.0562249,
+    "type": "place_of_worship",
+    "name": "Shri Shantadurga",
+    "name_en": null
+  },
+  {
+    "lat": 16.0442965,
+    "lng": 73.6834805,
+    "type": "place_of_worship",
+    "name": "Shri dev Brahmeshwar temple Bambuli",
+    "name_en": null
+  },
+  {
+    "lat": 16.047035,
+    "lng": 73.4689218,
+    "type": "place_of_worship",
+    "name": "dandeshwar mandir dandi malvan",
+    "name_en": null
+  },
+  {
+    "lat": 15.9106144,
+    "lng": 73.816658,
+    "type": "place_of_worship",
+    "name": "Aatmeshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.1188097,
+    "lng": 73.6125612,
+    "type": "place_of_worship",
+    "name": "Gangeshwar Devalay",
+    "name_en": null
+  },
+  {
+    "lat": 16.3870481,
+    "lng": 73.3728839,
+    "type": "place_of_worship",
+    "name": "Ganpati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0512395,
+    "lng": 73.9706445,
+    "type": "attraction",
+    "name": "Manohargarh Fort",
+    "name_en": null
+  },
+  {
+    "lat": 16.1330557,
+    "lng": 73.5796105,
+    "type": "place_of_worship",
+    "name": "Ravalnath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.7336495,
+    "lng": 73.6750752,
+    "type": "place_of_worship",
+    "name": "Shri Dev Rampurush Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.8601103,
+    "lng": 73.6437578,
+    "type": "place_of_worship",
+    "name": "Shri Devi Sateri Devasthan Vengurla",
+    "name_en": null
+  },
+  {
+    "lat": 16.0099873,
+    "lng": 73.6896729,
+    "type": "place_of_worship",
+    "name": "Shri Kudaleshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0118949,
+    "lng": 73.6927399,
+    "type": "place_of_worship",
+    "name": "Shri Mahalaxmi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.7418711,
+    "lng": 73.6633858,
+    "type": "place_of_worship",
+    "name": "Shri Mauli Devi Mandir Redi",
+    "name_en": null
+  },
+  {
+    "lat": 15.7341019,
+    "lng": 73.6742076,
+    "type": "place_of_worship",
+    "name": "Shri Navadurga Devi Mandir Kanyale",
+    "name_en": null
+  },
+  {
+    "lat": 15.8610128,
+    "lng": 73.6351717,
+    "type": "place_of_worship",
+    "name": "Shri Rameshwar Mandir Vengurla",
+    "name_en": null
+  },
+  {
+    "lat": 15.9940936,
+    "lng": 73.5232585,
+    "type": "place_of_worship",
+    "name": "Yesu Akka mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.3337856,
+    "lng": 73.3920838,
+    "type": "place_of_worship",
+    "name": "Kunkeswhwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.0559229,
+    "lng": 73.4642079,
+    "type": "place_of_worship",
+    "name": "Lourdes chapel",
+    "name_en": null
+  },
+  {
+    "lat": 15.8647874,
+    "lng": 73.6569548,
+    "type": "place_of_worship",
+    "name": "Shri Anandnath Maharaj Samadhi",
+    "name_en": null
+  },
+  {
+    "lat": 15.8647369,
+    "lng": 73.6242533,
+    "type": "place_of_worship",
+    "name": "Shri Bhaskarpant Yogindra Samadhi",
+    "name_en": null
+  },
+  {
+    "lat": 15.7431412,
+    "lng": 73.661039,
+    "type": "place_of_worship",
+    "name": "Shri Bhavani Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.2177073,
+    "lng": 73.4621386,
+    "type": "place_of_worship",
+    "name": "Shri Khetra Rameshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 15.7430874,
+    "lng": 73.6573528,
+    "type": "place_of_worship",
+    "name": "Shri Mahaganpati Mandir Redi",
+    "name_en": null
+  },
+  {
+    "lat": 15.8646946,
+    "lng": 73.6241052,
+    "type": "place_of_worship",
+    "name": "Shri Narayan Mandir Dabhoswada Vengurla",
+    "name_en": null
+  },
+  {
+    "lat": 15.7469206,
+    "lng": 73.6574492,
+    "type": "place_of_worship",
+    "name": "Shri Siddheshwar Mandir Redi",
+    "name_en": null
+  },
+  {
+    "lat": 15.8645088,
+    "lng": 73.6569312,
+    "type": "place_of_worship",
+    "name": "Shri Swami Samarth Math Vengurla",
+    "name_en": null
+  },
+  {
+    "lat": 15.8372245,
+    "lng": 73.6326936,
+    "type": "beach",
+    "name": "Vengurla Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.0234623,
+    "lng": 74.0370153,
+    "type": "attraction",
+    "name": "View Point",
+    "name_en": null
+  },
+  {
+    "lat": 15.8155053,
+    "lng": 73.6536199,
+    "type": "attraction",
+    "name": "water tower",
+    "name_en": null
+  },
+  {
+    "lat": 16.0510093,
+    "lng": 73.68033,
+    "type": "place_of_worship",
+    "name": "गवळदेव मंदिर, बाव",
+    "name_en": null
+  },
+  {
+    "lat": 16.0517484,
+    "lng": 73.6781178,
+    "type": "place_of_worship",
+    "name": "रामेश्वर मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 16.0513117,
+    "lng": 73.6781634,
+    "type": "place_of_worship",
+    "name": "सातेरी देवी मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 16.178434,
+    "lng": 73.4419682,
+    "type": "beach",
+    "name": "ACHRA BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 16.2333565,
+    "lng": 73.4225388,
+    "type": "beach",
+    "name": "Apaiwadi Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.776078,
+    "lng": 73.6591856,
+    "type": "beach",
+    "name": "Aravali beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.81894,
+    "lng": 73.86246,
+    "type": "bus_station",
+    "name": "BANDA BUS STAND",
+    "name_en": null
+  },
+  {
+    "lat": 16.5509552,
+    "lng": 73.3193168,
+    "type": "beach",
+    "name": "Beach Near Vijaydurg",
+    "name_en": null
+  },
+  {
+    "lat": 16.5304279,
+    "lng": 73.3162229,
+    "type": "beach",
+    "name": "Beach Near Vijaydurg",
+    "name_en": null
+  },
+  {
+    "lat": 16.5414561,
+    "lng": 73.3146054,
+    "type": "beach",
+    "name": "Beach Near Vijaydurg",
+    "name_en": null
+  },
+  {
+    "lat": 15.95445,
+    "lng": 73.5025026,
+    "type": "beach",
+    "name": "Bhogave/Kolwel Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.7852101,
+    "lng": 73.6832631,
+    "type": "place_of_worship",
+    "name": "Brahmasushti temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.839976,
+    "lng": 73.8502991,
+    "type": "attraction",
+    "name": "Crocodile Point, Insuli",
+    "name_en": null
+  },
+  {
+    "lat": 16.2925209,
+    "lng": 73.4064384,
+    "type": "beach",
+    "name": "Dagarewadi Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.3734245,
+    "lng": 73.3717086,
+    "type": "beach",
+    "name": "Devgarh Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.552026,
+    "lng": 73.3226803,
+    "type": "beach",
+    "name": "Dhamale Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.7470129,
+    "lng": 73.654964,
+    "type": "place_of_worship",
+    "name": "Dussera",
+    "name_en": null
+  },
+  {
+    "lat": 16.5139346,
+    "lng": 73.3245481,
+    "type": "beach",
+    "name": "GIRYE MINI BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 15.7842714,
+    "lng": 73.681236,
+    "type": "place_of_worship",
+    "name": "Jagbai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.3624407,
+    "lng": 73.3770028,
+    "type": "beach",
+    "name": "KOHL BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 16.325648,
+    "lng": 73.394648,
+    "type": "beach",
+    "name": "KUNKESHWAR BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 15.9074468,
+    "lng": 73.589054,
+    "type": "beach",
+    "name": "Kalavi Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.2096574,
+    "lng": 73.4280045,
+    "type": "beach",
+    "name": "Keundla Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.9189652,
+    "lng": 73.5667123,
+    "type": "beach",
+    "name": "Khavane Beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.8895656,
+    "lng": 73.5992876,
+    "type": "beach",
+    "name": "Kondura Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.3517524,
+    "lng": 73.388649,
+    "type": "beach",
+    "name": "MITH MUMBAREEY BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 15.9659357,
+    "lng": 73.9941505,
+    "type": "attraction",
+    "name": "Mahadev gad",
+    "name_en": null
+  },
+  {
+    "lat": 16.2140127,
+    "lng": 73.4270909,
+    "type": "beach",
+    "name": "Munage beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.4126139,
+    "lng": 73.3652631,
+    "type": "beach",
+    "name": "PADAVANE BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 16.4353881,
+    "lng": 73.3582123,
+    "type": "beach",
+    "name": "PHANSE BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 15.7563401,
+    "lng": 73.6632775,
+    "type": "beach",
+    "name": "Paradise Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.476296,
+    "lng": 73.3416667,
+    "type": "beach",
+    "name": "SURUCHI BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 15.9099341,
+    "lng": 73.8219801,
+    "type": "bus_station",
+    "name": "Sawantwadi Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.7863068,
+    "lng": 73.6913054,
+    "type": "place_of_worship",
+    "name": "Shivasushti",
+    "name_en": null
+  },
+  {
+    "lat": 16.1277395,
+    "lng": 73.4547093,
+    "type": "beach",
+    "name": "TALASHIL BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 16.3606954,
+    "lng": 73.3824249,
+    "type": "beach",
+    "name": "TARUMUMBARI BEACH",
+    "name_en": null
+  },
+  {
+    "lat": 16.2805375,
+    "lng": 73.4097843,
+    "type": "beach",
+    "name": "Tambaldegh Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.0029684,
+    "lng": 73.4893878,
+    "type": "beach",
+    "name": "Tarkarli beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.014689,
+    "lng": 73.4895302,
+    "type": "beach",
+    "name": "Tarkarli beach",
+    "name_en": null
+  },
+  {
+    "lat": 15.8762338,
+    "lng": 73.6059021,
+    "type": "beach",
+    "name": "Ubhdanda Beach",
+    "name_en": null
+  },
+  {
+    "lat": 16.4972614,
+    "lng": 73.7460945,
+    "type": "bus_station",
+    "name": "Vaibhavwadi",
+    "name_en": null
+  },
+  {
+    "lat": 16.0275741,
+    "lng": 73.4850442,
+    "type": "beach",
+    "name": "be",
+    "name_en": null
+  },
+  {
+    "lat": 15.7824485,
+    "lng": 73.6804216,
+    "type": "attraction",
+    "name": "tample",
+    "name_en": null
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Kanakata Pass",
+    "type": "attraction",
+    "lat": 30.1805702,
+    "lng": 79.8795567,
+    "popularity": 1
+  },
+  {
+    "name": "Pangu Top",
+    "type": "attraction",
+    "lat": 30.1268576,
+    "lng": 79.9810887,
+    "popularity": 1
+  },
+  {
+    "name": "Zero point BINSAR",
+    "type": "attraction",
+    "lat": 29.7073508,
+    "lng": 79.7536503,
+    "popularity": 1
+  },
+  {
+    "name": "nadigaon",
+    "type": "attraction",
+    "lat": 29.837075,
+    "lng": 79.7689522,
+    "popularity": 1
+  },
+  {
+    "name": "bageshwar bus station",
+    "type": "bus_station",
+    "lat": 29.8177855,
+    "lng": 79.7739413,
+    "popularity": 2
+  },
+  {
+    "name": "Smart point Reliance",
+    "type": "market",
+    "lat": 29.833084,
+    "lng": 79.7717534,
+    "popularity": 1
+  },
+  {
+    "name": "Bagnath Temple",
+    "type": "place_of_worship",
+    "lat": 29.8366667,
+    "lng": 79.8225,
+    "popularity": 2
+  },
+  {
+    "name": "Baijnath Temple Complex",
+    "type": "place_of_worship",
+    "lat": 29.9070556,
+    "lng": 79.6152778,
+    "popularity": 2
+  },
+  {
+    "name": "Goril Devta / Golu Devta",
+    "type": "place_of_worship",
+    "lat": 29.7951326,
+    "lng": 79.8732243,
+    "popularity": 2
+  },
+  {
+    "name": "Tallihat group of temples and Katyuri mound, Uttarakhand",
+    "type": "place_of_worship",
+    "lat": 29.9066667,
+    "lng": 79.6108611,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman mandir",
+    "type": "place_of_worship",
+    "lat": 29.8285678,
+    "lng": 79.7708607,
+    "popularity": 1
+  }
+]

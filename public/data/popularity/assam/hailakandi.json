@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Katakhal Bazaar",
+    "type": "market",
+    "lat": 24.8324208,
+    "lng": 92.6321531,
+    "popularity": 1
+  },
+  {
+    "name": "Katakhal Junction",
+    "type": "station",
+    "lat": 24.8354595,
+    "lng": 92.626631,
+    "popularity": 2
+  },
+  {
+    "name": "Algapur",
+    "type": "station",
+    "lat": 24.7518835,
+    "lng": 92.59482,
+    "popularity": 2
+  },
+  {
+    "name": "Hailakandi",
+    "type": "station",
+    "lat": 24.6812721,
+    "lng": 92.5679553,
+    "popularity": 2
+  },
+  {
+    "name": "Jamira",
+    "type": "station",
+    "lat": 24.3184824,
+    "lng": 92.5279312,
+    "popularity": 2
+  },
+  {
+    "name": "Katlicherra",
+    "type": "station",
+    "lat": 24.4687279,
+    "lng": 92.5544376,
+    "popularity": 2
+  },
+  {
+    "name": "Hailakandi Hindu Milan Mandir",
+    "type": "place_of_worship",
+    "lat": 24.6862496,
+    "lng": 92.5649163,
+    "popularity": 1
+  },
+  {
+    "name": "Kalimata Mondir",
+    "type": "place_of_worship",
+    "lat": 24.6934516,
+    "lng": 92.561444,
+    "popularity": 1
+  },
+  {
+    "name": "Lakshmirbond Jamme Masjid",
+    "type": "place_of_worship",
+    "lat": 24.6859368,
+    "lng": 92.5751583,
+    "popularity": 1
+  },
+  {
+    "name": "Presbyterian Church",
+    "type": "place_of_worship",
+    "lat": 24.6910777,
+    "lng": 92.551434,
+    "popularity": 1
+  }
+]

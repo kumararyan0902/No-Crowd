@@ -1,0 +1,821 @@
+[
+  {
+    "lat": 12.4238524,
+    "lng": 76.6553081,
+    "type": "attraction",
+    "name": "Ranganathittu Bird Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 12.4441794,
+    "lng": 76.5669456,
+    "type": "attraction",
+    "name": "Venugopala Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.6577495,
+    "lng": 76.6474252,
+    "type": "attraction",
+    "name": "Raya Gopura",
+    "name_en": null
+  },
+  {
+    "lat": 12.4230733,
+    "lng": 76.678897,
+    "type": "attraction",
+    "name": "Ruins of Thomas de Havilland's Experimental Arch",
+    "name_en": null
+  },
+  {
+    "lat": 12.4257035,
+    "lng": 76.6836036,
+    "type": "attraction",
+    "name": "Ruins of Tippu Sultan's Palace",
+    "name_en": null
+  },
+  {
+    "lat": 12.4221092,
+    "lng": 76.5771394,
+    "type": "bus_station",
+    "name": "Brindavan Garden Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 12.7597494,
+    "lng": 76.4265897,
+    "type": "bus_station",
+    "name": "Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.5888947,
+    "lng": 77.0450889,
+    "type": "bus_station",
+    "name": "Maddur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.4976136,
+    "lng": 76.6748033,
+    "type": "bus_station",
+    "name": "Pandavapura Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 12.4207897,
+    "lng": 76.6915116,
+    "type": "bus_station",
+    "name": "Srirangapatna",
+    "name_en": null
+  },
+  {
+    "lat": 12.5281358,
+    "lng": 76.891579,
+    "type": "market",
+    "name": "APMC",
+    "name_en": null
+  },
+  {
+    "lat": 12.5802037,
+    "lng": 77.0331344,
+    "type": "market",
+    "name": "TAPMCS Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.3898439,
+    "lng": 76.6680101,
+    "type": "museum",
+    "name": "Payana Car Museum",
+    "name_en": null
+  },
+  {
+    "lat": 12.4200182,
+    "lng": 76.696904,
+    "type": "museum",
+    "name": "Daria Daulat Bagh Museum",
+    "name_en": null
+  },
+  {
+    "lat": 12.4251539,
+    "lng": 76.6833056,
+    "type": "museum",
+    "name": "Sri Chamarajendra Memorial Government Museum",
+    "name_en": null
+  },
+  {
+    "lat": 12.4241441,
+    "lng": 76.6778732,
+    "type": "station",
+    "name": "Shrirangapattana",
+    "name_en": null
+  },
+  {
+    "lat": 12.501991,
+    "lng": 76.7522213,
+    "type": "station",
+    "name": "Byadarahalli",
+    "name_en": null
+  },
+  {
+    "lat": 12.5655888,
+    "lng": 76.9810211,
+    "type": "station",
+    "name": "Hanakere",
+    "name_en": null
+  },
+  {
+    "lat": 12.7295294,
+    "lng": 76.3790072,
+    "type": "station",
+    "name": "Mandagere",
+    "name_en": null
+  },
+  {
+    "lat": 12.5288845,
+    "lng": 76.8967003,
+    "type": "station",
+    "name": "Mandya",
+    "name_en": null
+  },
+  {
+    "lat": 12.8677636,
+    "lng": 76.6336364,
+    "type": "place_of_worship",
+    "name": "Panchakuta Basadi, Kambadahalli",
+    "name_en": null
+  },
+  {
+    "lat": 12.4247524,
+    "lng": 76.6797229,
+    "type": "place_of_worship",
+    "name": "Sri Ranganathaswamy Temple (Srirangapatna)",
+    "name_en": null
+  },
+  {
+    "lat": 12.6422778,
+    "lng": 76.479,
+    "type": "place_of_worship",
+    "name": "Lakshminarayana Temple, Hosaholalu",
+    "name_en": null
+  },
+  {
+    "lat": 12.7102245,
+    "lng": 76.8169562,
+    "type": "place_of_worship",
+    "name": "Mallikarjuna Temple, Basaralu",
+    "name_en": null
+  },
+  {
+    "lat": 12.7738889,
+    "lng": 76.3916667,
+    "type": "place_of_worship",
+    "name": "Panchalingeshwara temple, Govindanahalli",
+    "name_en": null
+  },
+  {
+    "lat": 12.66025,
+    "lng": 76.6474707,
+    "type": "place_of_worship",
+    "name": "Cheluvanarayana Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7634722,
+    "lng": 76.4290833,
+    "type": "place_of_worship",
+    "name": "Brahmeshvara Temple, Kikkeri",
+    "name_en": null
+  },
+  {
+    "lat": 12.8194444,
+    "lng": 76.7536111,
+    "type": "place_of_worship",
+    "name": "Saumyakeshava Temple, Nagamangala",
+    "name_en": null
+  },
+  {
+    "lat": 12.3649737,
+    "lng": 77.0622935,
+    "type": "place_of_worship",
+    "name": "Lakshminarasihmaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5569423,
+    "lng": 76.6418401,
+    "type": "place_of_worship",
+    "name": "Nambi Narayana Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.6663144,
+    "lng": 76.6520207,
+    "type": "place_of_worship",
+    "name": "Narasimhaswamy Temple, Mandya",
+    "name_en": null
+  },
+  {
+    "lat": 12.39836,
+    "lng": 76.57916,
+    "type": "place_of_worship",
+    "name": "Our Lady of Good Health Church, Hulikere",
+    "name_en": null
+  },
+  {
+    "lat": 12.62576,
+    "lng": 77.0894614,
+    "type": "station",
+    "name": "Nidaghatta",
+    "name_en": null
+  },
+  {
+    "lat": 12.4637766,
+    "lng": 76.681066,
+    "type": "station",
+    "name": "Pandavapura",
+    "name_en": null
+  },
+  {
+    "lat": 12.6254482,
+    "lng": 76.3782747,
+    "type": "station",
+    "name": "Akkihebbalu",
+    "name_en": null
+  },
+  {
+    "lat": 12.3861225,
+    "lng": 76.5888472,
+    "type": "station",
+    "name": "Belagula",
+    "name_en": null
+  },
+  {
+    "lat": 12.6046711,
+    "lng": 77.0496996,
+    "type": "station",
+    "name": "Maddur",
+    "name_en": null
+  },
+  {
+    "lat": 12.5098958,
+    "lng": 76.8286606,
+    "type": "station",
+    "name": "Yeliyur",
+    "name_en": null
+  },
+  {
+    "lat": 12.9694923,
+    "lng": 76.7583764,
+    "type": "station",
+    "name": "Adichunchanagiri",
+    "name_en": null
+  },
+  {
+    "lat": 12.9682877,
+    "lng": 76.7331266,
+    "type": "station",
+    "name": "B.G Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 12.6647318,
+    "lng": 76.3851244,
+    "type": "station",
+    "name": "Birahalli",
+    "name_en": null
+  },
+  {
+    "lat": 12.4781644,
+    "lng": 76.7133009,
+    "type": "station",
+    "name": "Chandagiri Koppal",
+    "name_en": null
+  },
+  {
+    "lat": 12.4010377,
+    "lng": 76.5671767,
+    "type": "station",
+    "name": "Krishnarajasagara",
+    "name_en": null
+  },
+  {
+    "lat": 12.4068613,
+    "lng": 76.6585644,
+    "type": "station",
+    "name": "Palahalli",
+    "name_en": null
+  },
+  {
+    "lat": 12.4217004,
+    "lng": 76.7073013,
+    "type": "place_of_worship",
+    "name": "Manikarnike Sri Gunja Laxmi Narashima Swamy",
+    "name_en": null
+  },
+  {
+    "lat": 12.774124,
+    "lng": 76.3915014,
+    "type": "place_of_worship",
+    "name": "Panchalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4721918,
+    "lng": 76.9090264,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5287092,
+    "lng": 76.8977287,
+    "type": "place_of_worship",
+    "name": "Aiyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.423763,
+    "lng": 76.6834629,
+    "type": "place_of_worship",
+    "name": "Fathima Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 12.5505883,
+    "lng": 76.9265863,
+    "type": "place_of_worship",
+    "name": "Ganesh temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5916577,
+    "lng": 76.5594221,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 12.501364,
+    "lng": 76.6744503,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 12.5483383,
+    "lng": 76.9288555,
+    "type": "place_of_worship",
+    "name": "Niranjana Kuteera",
+    "name_en": null
+  },
+  {
+    "lat": 12.612473,
+    "lng": 76.3973825,
+    "type": "place_of_worship",
+    "name": "Sri Konkaneshwara Someshwara Swami",
+    "name_en": null
+  },
+  {
+    "lat": 12.6119845,
+    "lng": 76.3972602,
+    "type": "place_of_worship",
+    "name": "Sri Lakshminarasimha Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5296506,
+    "lng": 76.9042329,
+    "type": "place_of_worship",
+    "name": "St. Joseph's Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.6664066,
+    "lng": 76.6520334,
+    "type": "place_of_worship",
+    "name": "Yoga Narasimha",
+    "name_en": null
+  },
+  {
+    "lat": 12.663904,
+    "lng": 76.6479478,
+    "type": "place_of_worship",
+    "name": "Ahobila Matha",
+    "name_en": null
+  },
+  {
+    "lat": 12.7635632,
+    "lng": 76.4291915,
+    "type": "place_of_worship",
+    "name": "Brahmeshvara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9311045,
+    "lng": 76.7839222,
+    "type": "place_of_worship",
+    "name": "Channakeshwava temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7618823,
+    "lng": 76.3802045,
+    "type": "place_of_worship",
+    "name": "Cheluva Raya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5046733,
+    "lng": 76.6723417,
+    "type": "place_of_worship",
+    "name": "Dargha Syed Mustaqim Shawali",
+    "name_en": null
+  },
+  {
+    "lat": 12.5506955,
+    "lng": 76.926596,
+    "type": "place_of_worship",
+    "name": "Kaalamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5333082,
+    "lng": 76.4556307,
+    "type": "place_of_worship",
+    "name": "Lakshmi Sameta Bhu Varaha Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9380614,
+    "lng": 76.7834797,
+    "type": "place_of_worship",
+    "name": "Madeshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.710205,
+    "lng": 76.8171109,
+    "type": "place_of_worship",
+    "name": "Mallikarjuna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.3649303,
+    "lng": 77.0623541,
+    "type": "place_of_worship",
+    "name": "Marehalli Sri Lakshmi Narasimha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4190069,
+    "lng": 76.7107907,
+    "type": "place_of_worship",
+    "name": "Nimishamba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.3651667,
+    "lng": 77.0628734,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.7182929,
+    "lng": 76.6941874,
+    "type": "place_of_worship",
+    "name": "Somanahalli Amma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9320834,
+    "lng": 76.7841277,
+    "type": "place_of_worship",
+    "name": "Someshwara temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.0232248,
+    "lng": 76.7485535,
+    "type": "place_of_worship",
+    "name": "Sri Gangadhareshwara Swamy",
+    "name_en": null
+  },
+  {
+    "lat": 13.0231818,
+    "lng": 76.7473222,
+    "type": "place_of_worship",
+    "name": "Sri Kaalabairavesvara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.3895208,
+    "lng": 76.7903276,
+    "type": "place_of_worship",
+    "name": "Sri Kaveri Boredevara Devasthana",
+    "name_en": null
+  },
+  {
+    "lat": 12.6424174,
+    "lng": 76.4786794,
+    "type": "place_of_worship",
+    "name": "Sri Lakshminarayana Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4015938,
+    "lng": 76.6125305,
+    "type": "place_of_worship",
+    "name": "Sri Narasimhaswami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4250788,
+    "lng": 76.679295,
+    "type": "place_of_worship",
+    "name": "Sri Ranganatha Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4178625,
+    "lng": 76.6808416,
+    "type": "place_of_worship",
+    "name": "Sri Sathya Sai Baba Mandira",
+    "name_en": null
+  },
+  {
+    "lat": 12.4137479,
+    "lng": 76.6135084,
+    "type": "place_of_worship",
+    "name": "Sri Srinivasa Kshetra",
+    "name_en": null
+  },
+  {
+    "lat": 12.5898407,
+    "lng": 77.048258,
+    "type": "place_of_worship",
+    "name": "Sri Ugranarasimha Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5900472,
+    "lng": 77.0477835,
+    "type": "place_of_worship",
+    "name": "Sri Varadaraja Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.657827,
+    "lng": 76.6469881,
+    "type": "attraction",
+    "name": "Akka Thangi Kola",
+    "name_en": null
+  },
+  {
+    "lat": 12.4387971,
+    "lng": 76.6977975,
+    "type": "place_of_worship",
+    "name": "Anandalwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.3816004,
+    "lng": 77.271868,
+    "type": "place_of_worship",
+    "name": "Basaveshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5290761,
+    "lng": 76.9019893,
+    "type": "place_of_worship",
+    "name": "Bhagavan Sri Sathya Sai Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 12.4274973,
+    "lng": 76.6743156,
+    "type": "attraction",
+    "name": "Causeway Ruins",
+    "name_en": null
+  },
+  {
+    "lat": 12.5169664,
+    "lng": 76.8823005,
+    "type": "place_of_worship",
+    "name": "Chamundeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4251459,
+    "lng": 76.7202463,
+    "type": "place_of_worship",
+    "name": "Karighatta Srinivasa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5921286,
+    "lng": 77.0472724,
+    "type": "place_of_worship",
+    "name": "Madduramma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.9311132,
+    "lng": 76.784401,
+    "type": "place_of_worship",
+    "name": "Maramma temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4224178,
+    "lng": 76.6889206,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Ala",
+    "name_en": null
+  },
+  {
+    "lat": 12.4064523,
+    "lng": 76.5730199,
+    "type": "place_of_worship",
+    "name": "Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 12.3980513,
+    "lng": 76.5790351,
+    "type": "place_of_worship",
+    "name": "Our Lady Of Good Health",
+    "name_en": null
+  },
+  {
+    "lat": 12.3000064,
+    "lng": 77.1606433,
+    "type": "place_of_worship",
+    "name": "Our Lady of Victory Church",
+    "name_en": null
+  },
+  {
+    "lat": 12.9323224,
+    "lng": 76.78131,
+    "type": "place_of_worship",
+    "name": "Pattaladamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.761809,
+    "lng": 76.3808214,
+    "type": "place_of_worship",
+    "name": "Rangada Mantapa",
+    "name_en": null
+  },
+  {
+    "lat": 12.5208628,
+    "lng": 76.8867399,
+    "type": "place_of_worship",
+    "name": "Shree Vasavi Kanikaparmeshwari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8025208,
+    "lng": 76.4505011,
+    "type": "place_of_worship",
+    "name": "Somalingeswara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.0237004,
+    "lng": 76.7473377,
+    "type": "place_of_worship",
+    "name": "Sri Bala Gangadara Swamiji Samadhi",
+    "name_en": null
+  },
+  {
+    "lat": 12.7240461,
+    "lng": 76.701479,
+    "type": "place_of_worship",
+    "name": "Thopenadevaru - Lord Vishnu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5574018,
+    "lng": 76.6438517,
+    "type": "place_of_worship",
+    "name": "Venugopalaswami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5599255,
+    "lng": 76.6421321,
+    "type": "place_of_worship",
+    "name": "Yoga Narasimha Swami temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.3139253,
+    "lng": 77.2782433,
+    "type": "place_of_worship",
+    "name": "Hindu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.3852021,
+    "lng": 77.0563582,
+    "type": "bus_station",
+    "name": "KSRTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.7673797,
+    "lng": 76.4258281,
+    "type": "place_of_worship",
+    "name": "Kikkeramma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.5279687,
+    "lng": 76.8896459,
+    "type": "bus_station",
+    "name": "Mandya Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.3071682,
+    "lng": 77.3102062,
+    "type": "place_of_worship",
+    "name": "Muthathreya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.4245814,
+    "lng": 76.6766339,
+    "type": "attraction",
+    "name": "Old Mosque and Garrison Hospital Ruins",
+    "name_en": null
+  },
+  {
+    "lat": 12.5286043,
+    "lng": 76.9013242,
+    "type": "bus_station",
+    "name": "Rural Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.4258208,
+    "lng": 76.6820401,
+    "type": "attraction",
+    "name": "Seringapatam Parade Ground Ruins",
+    "name_en": null
+  },
+  {
+    "lat": 12.4248504,
+    "lng": 76.6746408,
+    "type": "attraction",
+    "name": "The Breach",
+    "name_en": null
+  },
+  {
+    "lat": 12.4078042,
+    "lng": 76.7214697,
+    "type": "attraction",
+    "name": "Triveni Samgama",
+    "name_en": null
+  },
+  {
+    "lat": 12.3809125,
+    "lng": 77.2709765,
+    "type": "attraction",
+    "name": "Basavana Betta",
+    "name_en": null
+  },
+  {
+    "lat": 12.514924,
+    "lng": 76.880872,
+    "type": "bus_station",
+    "name": "Bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 12.3089426,
+    "lng": 77.2169022,
+    "type": "attraction",
+    "name": "Doddamakali Fishing Camp",
+    "name_en": null
+  },
+  {
+    "lat": 12.4201662,
+    "lng": 76.686693,
+    "type": "attraction",
+    "name": "Flagstaff Cavalier",
+    "name_en": null
+  },
+  {
+    "lat": 12.2959827,
+    "lng": 77.1677266,
+    "type": "attraction",
+    "name": "Watch Tower of Gaganachukki",
+    "name_en": null
+  }
+]

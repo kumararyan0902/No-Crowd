@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Sadar Bazar",
+    "type": "market",
+    "lat": 29.3736029,
+    "lng": 78.1316221,
+    "popularity": 1
+  },
+  {
+    "name": "Balawali",
+    "type": "station",
+    "lat": 29.6281882,
+    "lng": 78.1115202,
+    "popularity": 2
+  },
+  {
+    "name": "Chandok",
+    "type": "station",
+    "lat": 29.5771566,
+    "lng": 78.152769,
+    "popularity": 2
+  },
+  {
+    "name": "Nagina",
+    "type": "station",
+    "lat": 29.4382695,
+    "lng": 78.4237154,
+    "popularity": 2
+  },
+  {
+    "name": "Bijnor",
+    "type": "station",
+    "lat": 29.3856828,
+    "lng": 78.1467987,
+    "popularity": 2
+  },
+  {
+    "name": "Najibabad Junction",
+    "type": "station",
+    "lat": 29.6037056,
+    "lng": 78.3363926,
+    "popularity": 2
+  },
+  {
+    "name": "Najibabad Mosque",
+    "type": "place_of_worship",
+    "lat": 29.6139825,
+    "lng": 78.345019,
+    "popularity": 2
+  },
+  {
+    "name": "Chamunda Temple",
+    "type": "place_of_worship",
+    "lat": 29.142285,
+    "lng": 78.2430025,
+    "popularity": 1
+  },
+  {
+    "name": "New  ShivTemple",
+    "type": "place_of_worship",
+    "lat": 29.1420419,
+    "lng": 78.2449487,
+    "popularity": 1
+  },
+  {
+    "name": "Old Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 29.1424999,
+    "lng": 78.2419879,
+    "popularity": 1
+  },
+  {
+    "name": "St. mary Church",
+    "type": "place_of_worship",
+    "lat": 29.6092802,
+    "lng": 78.3551798,
+    "popularity": 1
+  }
+]

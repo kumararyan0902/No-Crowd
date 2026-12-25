@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Interstate Bus Stand , Sukma",
+    "type": "bus_station",
+    "lat": 18.3925958,
+    "lng": 81.6593077,
+    "popularity": 2
+  },
+  {
+    "name": "Konta Bus Stand",
+    "type": "bus_station",
+    "lat": 17.809596,
+    "lng": 81.3814799,
+    "popularity": 2
+  },
+  {
+    "name": "Tongpal Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7258298,
+    "lng": 81.8099385,
+    "popularity": 2
+  },
+  {
+    "name": "Weekly Market",
+    "type": "market",
+    "lat": 18.3867696,
+    "lng": 81.660406,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Mandir",
+    "type": "place_of_worship",
+    "lat": 18.4516446,
+    "lng": 81.6827333,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Mandir",
+    "type": "place_of_worship",
+    "lat": 18.3986084,
+    "lng": 81.6593772,
+    "popularity": 1
+  },
+  {
+    "name": "ईदगाह, सुकमा",
+    "type": "place_of_worship",
+    "lat": 18.402025,
+    "lng": 81.6615227,
+    "popularity": 1
+  },
+  {
+    "name": "गंगम्मा बोधराज माता मंदिर, देवी चौक सुकमा",
+    "type": "place_of_worship",
+    "lat": 18.396474,
+    "lng": 81.6558994,
+    "popularity": 1
+  },
+  {
+    "name": "जामा मस्जिद, सुकमा",
+    "type": "place_of_worship",
+    "lat": 18.39637,
+    "lng": 81.6582061,
+    "popularity": 1
+  }
+]

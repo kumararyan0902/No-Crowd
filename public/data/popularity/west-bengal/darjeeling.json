@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Bagdogra Airport",
+    "type": "airport",
+    "lat": 26.6817735,
+    "lng": 88.3300648,
+    "popularity": 3
+  },
+  {
+    "name": "Darjeeling Himalayan Railway",
+    "type": "attraction",
+    "lat": 27.045,
+    "lng": 88.2672222,
+    "popularity": 3
+  },
+  {
+    "name": "Padmaja Naidu Himalayan Zoological Park",
+    "type": "attraction",
+    "lat": 27.0569265,
+    "lng": 88.2547005,
+    "popularity": 3
+  },
+  {
+    "name": "Senchal Lake",
+    "type": "attraction",
+    "lat": 26.9938,
+    "lng": 88.2652,
+    "popularity": 2
+  },
+  {
+    "name": "Batasia Loop and War Memorial",
+    "type": "attraction",
+    "lat": 27.0166796,
+    "lng": 88.2470971,
+    "popularity": 2
+  },
+  {
+    "name": "Mirik Lake",
+    "type": "attraction",
+    "lat": 26.888723,
+    "lng": 88.183877,
+    "popularity": 2
+  },
+  {
+    "name": "Tenzing Norgay Bus Terminus",
+    "type": "bus_station",
+    "lat": 26.7249676,
+    "lng": 88.414882,
+    "popularity": 2
+  },
+  {
+    "name": "Jeep stand for Darjeeling, Kalmipong and Sikkim",
+    "type": "bus_station",
+    "lat": 26.6389776,
+    "lng": 88.1679402,
+    "popularity": 2
+  },
+  {
+    "name": "Paribahan Nagar Bus Terminal",
+    "type": "bus_station",
+    "lat": 26.7245203,
+    "lng": 88.3893773,
+    "popularity": 2
+  },
+  {
+    "name": "SNT bus stand",
+    "type": "bus_station",
+    "lat": 26.7240304,
+    "lng": 88.4171966,
+    "popularity": 2
+  },
+  {
+    "name": "Sikkim bus station",
+    "type": "bus_station",
+    "lat": 26.7239357,
+    "lng": 88.4173077,
+    "popularity": 2
+  },
+  {
+    "name": "Adhikari Hat",
+    "type": "market",
+    "lat": 26.5763853,
+    "lng": 88.1681264,
+    "popularity": 1
+  },
+  {
+    "name": "City Centre",
+    "type": "market",
+    "lat": 26.724244,
+    "lng": 88.3946625,
+    "popularity": 1
+  },
+  {
+    "name": "City Mall",
+    "type": "market",
+    "lat": 26.7250122,
+    "lng": 88.4294459,
+    "popularity": 1
+  },
+  {
+    "name": "Matigara Sabji Market",
+    "type": "market",
+    "lat": 26.7211125,
+    "lng": 88.385549,
+    "popularity": 1
+  },
+  {
+    "name": "Rink Mall",
+    "type": "market",
+    "lat": 27.0395996,
+    "lng": 88.2648197,
+    "popularity": 1
+  },
+  {
+    "name": "Himalayan Mountaineering Institute",
+    "type": "museum",
+    "lat": 27.0583704,
+    "lng": 88.2539385,
+    "popularity": 3
+  },
+  {
+    "name": "Rabindra Museum",
+    "type": "museum",
+    "lat": 26.974425,
+    "lng": 88.3750861,
+    "popularity": 2
+  },
+  {
+    "name": "DHR Ghum Museum",
+    "type": "museum",
+    "lat": 27.0081682,
+    "lng": 88.2538822,
+    "popularity": 2
+  },
+  {
+    "name": "DHR Sukna Museum",
+    "type": "museum",
+    "lat": 26.7907306,
+    "lng": 88.3632306,
+    "popularity": 2
+  },
+  {
+    "name": "Himalayan Tibet Museum",
+    "type": "museum",
+    "lat": 27.0394434,
+    "lng": 88.2658873,
+    "popularity": 2
+  },
+  {
+    "name": "Ghoom",
+    "type": "station",
+    "lat": 27.0083631,
+    "lng": 88.2535736,
+    "popularity": 2
+  },
+  {
+    "name": "Bagdogra",
+    "type": "station",
+    "lat": 26.6981094,
+    "lng": 88.3245465,
+    "popularity": 2
+  },
+  {
+    "name": "Siliguri Town",
+    "type": "station",
+    "lat": 26.7053942,
+    "lng": 88.4310897,
+    "popularity": 2
+  },
+  {
+    "name": "Chattar Hat",
+    "type": "station",
+    "lat": 26.5490773,
+    "lng": 88.3237769,
+    "popularity": 2
+  },
+  {
+    "name": "Darjeeling",
+    "type": "station",
+    "lat": 27.0381147,
+    "lng": 88.263061,
+    "popularity": 2
+  },
+  {
+    "name": "Mahakal mandir",
+    "type": "place_of_worship",
+    "lat": 27.0477571,
+    "lng": 88.2679805,
+    "popularity": 2
+  },
+  {
+    "name": "Peace Pagoda",
+    "type": "place_of_worship",
+    "lat": 27.02757,
+    "lng": 88.2590006,
+    "popularity": 2
+  },
+  {
+    "name": "Yiga Choeling Monastery",
+    "type": "place_of_worship",
+    "lat": 27.0075057,
+    "lng": 88.2463543,
+    "popularity": 2
+  },
+  {
+    "name": "Dhirdham Temple",
+    "type": "place_of_worship",
+    "lat": 27.0375126,
+    "lng": 88.2620918,
+    "popularity": 2
+  },
+  {
+    "name": "St. Andrew's Church",
+    "type": "place_of_worship",
+    "lat": 27.0479779,
+    "lng": 88.2669525,
+    "popularity": 2
+  }
+]

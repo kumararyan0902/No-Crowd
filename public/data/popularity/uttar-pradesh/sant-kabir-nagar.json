@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Chureb",
+    "type": "station",
+    "lat": 26.7825681,
+    "lng": 82.9780874,
+    "popularity": 2
+  },
+  {
+    "name": "Khalilabad",
+    "type": "station",
+    "lat": 26.7751208,
+    "lng": 83.05424,
+    "popularity": 2
+  },
+  {
+    "name": "Maghar",
+    "type": "station",
+    "lat": 26.7501661,
+    "lng": 83.133671,
+    "popularity": 2
+  },
+  {
+    "name": "BABA BAIJUNATH TEMPLE",
+    "type": "place_of_worship",
+    "lat": 26.4987091,
+    "lng": 83.1939504,
+    "popularity": 1
+  },
+  {
+    "name": "Barakhal Durga Mandir",
+    "type": "place_of_worship",
+    "lat": 26.9805317,
+    "lng": 83.1322104,
+    "popularity": 1
+  },
+  {
+    "name": "Sant Kabirs resting place",
+    "type": "place_of_worship",
+    "lat": 26.7566494,
+    "lng": 83.1362123,
+    "popularity": 1
+  }
+]

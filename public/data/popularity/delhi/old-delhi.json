@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Red Fort",
+    "type": "attraction",
+    "lat": 28.6560809,
+    "lng": 77.2407959,
+    "popularity": 3
+  },
+  {
+    "name": "Chandni Chowk",
+    "type": "attraction",
+    "lat": 28.6559834,
+    "lng": 77.2321937,
+    "popularity": 3
+  },
+  {
+    "name": "Kashmiri Gate",
+    "type": "attraction",
+    "lat": 28.6668141,
+    "lng": 77.2290549,
+    "popularity": 3
+  },
+  {
+    "name": "Indian National Science Academy",
+    "type": "attraction",
+    "lat": 28.6288361,
+    "lng": 77.2406835,
+    "popularity": 3
+  },
+  {
+    "name": "Delhi Gate",
+    "type": "attraction",
+    "lat": 28.6412051,
+    "lng": 77.2405632,
+    "popularity": 3
+  },
+  {
+    "name": "DTC Kashmere Gate Bus Station",
+    "type": "bus_station",
+    "lat": 28.6667077,
+    "lng": 77.2281527,
+    "popularity": 2
+  },
+  {
+    "name": "Kashmere Gate ISBT",
+    "type": "bus_station",
+    "lat": 28.6686962,
+    "lng": 77.2304228,
+    "popularity": 2
+  },
+  {
+    "name": "Majnu Ka Tila",
+    "type": "bus_station",
+    "lat": 28.6965737,
+    "lng": 77.2236325,
+    "popularity": 2
+  },
+  {
+    "name": "Mori Gate Bus Terminal",
+    "type": "bus_station",
+    "lat": 28.6683615,
+    "lng": 77.2251757,
+    "popularity": 2
+  },
+  {
+    "name": "New Delhi Railway Station (Ajmeri Gate)",
+    "type": "bus_station",
+    "lat": 28.6426551,
+    "lng": 77.2235687,
+    "popularity": 2
+  },
+  {
+    "name": "Jalan Market",
+    "type": "market",
+    "lat": 28.6556062,
+    "lng": 77.2292217,
+    "popularity": 1
+  },
+  {
+    "name": "Kamala Market",
+    "type": "market",
+    "lat": 28.6443382,
+    "lng": 77.2250354,
+    "popularity": 1
+  },
+  {
+    "name": "Khari Baoli Spice Market",
+    "type": "market",
+    "lat": 28.6572038,
+    "lng": 77.2228524,
+    "popularity": 1
+  },
+  {
+    "name": "Mahilla Haat",
+    "type": "market",
+    "lat": 28.640411,
+    "lng": 77.2367421,
+    "popularity": 1
+  },
+  {
+    "name": "gol chakkar",
+    "type": "market",
+    "lat": 28.6598228,
+    "lng": 77.2122692,
+    "popularity": 1
+  },
+  {
+    "name": "Doctor Ambedkar National Memorial",
+    "type": "museum",
+    "lat": 28.6840816,
+    "lng": 77.2216005,
+    "popularity": 2
+  },
+  {
+    "name": "Partition Museum",
+    "type": "museum",
+    "lat": 28.6635146,
+    "lng": 77.2330733,
+    "popularity": 2
+  },
+  {
+    "name": "Bahi Mati Dass museum",
+    "type": "museum",
+    "lat": 28.6565109,
+    "lng": 77.2324068,
+    "popularity": 1
+  },
+  {
+    "name": "National Children Museum",
+    "type": "museum",
+    "lat": 28.632809,
+    "lng": 77.2381373,
+    "popularity": 1
+  },
+  {
+    "name": "Delhi Junction",
+    "type": "station",
+    "lat": 28.660932,
+    "lng": 77.2276494,
+    "popularity": 3
+  },
+  {
+    "name": "Delhi Sarai Rohilla",
+    "type": "station",
+    "lat": 28.6627515,
+    "lng": 77.1852561,
+    "popularity": 2
+  },
+  {
+    "name": "Kashmere Gate",
+    "type": "station",
+    "lat": 28.6674493,
+    "lng": 77.2282488,
+    "popularity": 2
+  },
+  {
+    "name": "Inderlok (Green Line)",
+    "type": "station",
+    "lat": 28.6727066,
+    "lng": 77.1691872,
+    "popularity": 2
+  },
+  {
+    "name": "Tis Hazari",
+    "type": "station",
+    "lat": 28.6671626,
+    "lng": 77.2166306,
+    "popularity": 2
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 28.6506822,
+    "lng": 77.232961,
+    "popularity": 3
+  },
+  {
+    "name": "Gurdwara Sis Ganj Sahib",
+    "type": "place_of_worship",
+    "lat": 28.6559559,
+    "lng": 77.2324212,
+    "popularity": 3
+  },
+  {
+    "name": "Saint James' Anglican Church",
+    "type": "place_of_worship",
+    "lat": 28.6657551,
+    "lng": 77.2310512,
+    "popularity": 3
+  },
+  {
+    "name": "Shahi Sunehri Masjid",
+    "type": "place_of_worship",
+    "lat": 28.6560888,
+    "lng": 77.2319044,
+    "popularity": 3
+  },
+  {
+    "name": "Sunehri Masjid",
+    "type": "place_of_worship",
+    "lat": 28.6504594,
+    "lng": 77.2396485,
+    "popularity": 3
+  }
+]

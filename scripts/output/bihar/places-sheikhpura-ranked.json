@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Sheikpura",
+    "type": "station",
+    "lat": 25.1323547,
+    "lon": 85.8535781,
+    "wikidata": "Q63357054",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Eksari Halt",
+    "type": "station",
+    "lat": 25.1344406,
+    "lon": 85.887314,
+    "wikidata": "Q63355631",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kusumha Bihar",
+    "type": "station",
+    "lat": 25.1015659,
+    "lon": 85.775388,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sarsa Jamalpur",
+    "type": "station",
+    "lat": 25.1842336,
+    "lon": 85.7829988,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sirari",
+    "type": "station",
+    "lat": 25.1329756,
+    "lon": 85.9532493,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

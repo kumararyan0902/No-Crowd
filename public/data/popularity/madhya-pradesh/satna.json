@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Satna Airport",
+    "type": "airport",
+    "lat": 24.5618782,
+    "lng": 80.8549555,
+    "popularity": 2
+  },
+  {
+    "name": "Chitrakoot",
+    "type": "attraction",
+    "lat": 25.1743883,
+    "lng": 80.8691307,
+    "popularity": 3
+  },
+  {
+    "name": "Bharhut",
+    "type": "attraction",
+    "lat": 24.446944,
+    "lng": 80.845,
+    "popularity": 3
+  },
+  {
+    "name": "Madhavagadh Fort",
+    "type": "attraction",
+    "lat": 24.5611111,
+    "lng": 80.9091667,
+    "popularity": 2
+  },
+  {
+    "name": "Birsinghpur",
+    "type": "attraction",
+    "lat": 24.7978306,
+    "lng": 80.9732651,
+    "popularity": 1
+  },
+  {
+    "name": "Satna Junction",
+    "type": "station",
+    "lat": 24.5677309,
+    "lng": 80.8286814,
+    "popularity": 2
+  },
+  {
+    "name": "Jaitwar",
+    "type": "station",
+    "lat": 24.7406635,
+    "lng": 80.863688,
+    "popularity": 2
+  },
+  {
+    "name": "Chitahra",
+    "type": "station",
+    "lat": 24.871131,
+    "lng": 80.8383948,
+    "popularity": 2
+  },
+  {
+    "name": "Baghai Road",
+    "type": "station",
+    "lat": 24.5508023,
+    "lng": 81.0516679,
+    "popularity": 2
+  },
+  {
+    "name": "Hati",
+    "type": "station",
+    "lat": 24.6881125,
+    "lng": 80.8426917,
+    "popularity": 2
+  },
+  {
+    "name": "Shiva temple, Bhumara",
+    "type": "place_of_worship",
+    "lat": 24.4285,
+    "lng": 80.64116,
+    "popularity": 2
+  },
+  {
+    "name": "Pataini temple",
+    "type": "place_of_worship",
+    "lat": 24.4383611,
+    "lng": 80.7755556,
+    "popularity": 2
+  },
+  {
+    "name": "Deoguna Hindu temples",
+    "type": "place_of_worship",
+    "lat": 24.3968056,
+    "lng": 80.5844722,
+    "popularity": 2
+  },
+  {
+    "name": "Akhada",
+    "type": "place_of_worship",
+    "lat": 24.3857083,
+    "lng": 80.780465,
+    "popularity": 1
+  },
+  {
+    "name": "Naugaja Baba",
+    "type": "place_of_worship",
+    "lat": 24.3864516,
+    "lng": 80.781946,
+    "popularity": 1
+  }
+]

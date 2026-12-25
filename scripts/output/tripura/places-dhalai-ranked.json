@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Kamalpur Airfield",
+    "type": "airport",
+    "lat": 24.1386214,
+    "lon": 91.811479,
+    "wikidata": "Q6355765",
+    "sitelinks": 11,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ambassa",
+    "type": "station",
+    "lat": 23.9311541,
+    "lon": 91.8611485,
+    "wikidata": "Q24948164",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Manu",
+    "type": "station",
+    "lat": 23.9878937,
+    "lon": 91.9990031,
+    "wikidata": "Q66742033",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ambassa Railway Station",
+    "type": "station",
+    "lat": 23.9308931,
+    "lon": 91.8611424,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jawaharnagar",
+    "type": "station",
+    "lat": 23.9198349,
+    "lon": 91.9017652,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nalkata",
+    "type": "station",
+    "lat": 24.0627242,
+    "lon": 92.0007953,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

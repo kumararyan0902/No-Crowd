@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Khowai Airstrip",
+    "type": "airport",
+    "lat": 24.0596294,
+    "lon": 91.6040171,
+    "wikidata": "Q6402680",
+    "sitelinks": 9,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Montang Valley View Point",
+    "type": "attraction",
+    "lat": 23.7693737,
+    "lon": 91.7379307,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mungiakami",
+    "type": "station",
+    "lat": 23.8849008,
+    "lon": 91.7120232,
+    "wikidata": "Q63356665",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Teliamura",
+    "type": "station",
+    "lat": 23.8615463,
+    "lon": 91.6183175,
+    "wikidata": "Q28172955",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  }
+]

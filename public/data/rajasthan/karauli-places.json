@@ -1,0 +1,674 @@
+[
+  {
+    "lat": 26.705,
+    "lng": 77.26,
+    "type": "attraction",
+    "name": "Timangarh Fort",
+    "name_en": null
+  },
+  {
+    "lat": 26.27359,
+    "lng": 76.760351,
+    "type": "attraction",
+    "name": "Ramathra Fort",
+    "name_en": null
+  },
+  {
+    "lat": 26.5851326,
+    "lng": 77.3103505,
+    "type": "attraction",
+    "name": "Chinta Bae ka Sohra",
+    "name_en": null
+  },
+  {
+    "lat": 26.6986979,
+    "lng": 76.9099406,
+    "type": "bus_station",
+    "name": "Mahaveerji bus station",
+    "name_en": null
+  },
+  {
+    "lat": 26.5054782,
+    "lng": 77.0246969,
+    "type": "bus_station",
+    "name": "gov. bus station",
+    "name_en": null
+  },
+  {
+    "lat": 26.5053555,
+    "lng": 77.0261155,
+    "type": "bus_station",
+    "name": "private bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 26.7729478,
+    "lng": 76.6820196,
+    "type": "market",
+    "name": "General Store",
+    "name_en": null
+  },
+  {
+    "lat": 26.7828622,
+    "lng": 76.6707862,
+    "type": "market",
+    "name": "Ghuda Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.7557873,
+    "lng": 77.0314809,
+    "type": "station",
+    "name": "Hindaun City",
+    "name_en": null
+  },
+  {
+    "lat": 26.8184765,
+    "lng": 77.1408958,
+    "type": "station",
+    "name": "Fateh Singh Pura",
+    "name_en": null
+  },
+  {
+    "lat": 26.684716,
+    "lng": 76.9682743,
+    "type": "station",
+    "name": "Shri Mahaveer Ji",
+    "name_en": null
+  },
+  {
+    "lat": 26.80102,
+    "lng": 77.0959319,
+    "type": "station",
+    "name": "Dhindhora Hukmi Kheda",
+    "name_en": null
+  },
+  {
+    "lat": 26.2797346,
+    "lng": 76.5796715,
+    "type": "station",
+    "name": "Nimoda",
+    "name_en": null
+  },
+  {
+    "lat": 26.8184167,
+    "lng": 77.0604722,
+    "type": "place_of_worship",
+    "name": "Madan Mohan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6954722,
+    "lng": 76.9302167,
+    "type": "place_of_worship",
+    "name": "Shri Mahavirji",
+    "name_en": null
+  },
+  {
+    "lat": 26.4930556,
+    "lng": 77.0330556,
+    "type": "place_of_worship",
+    "name": "Shahi Kund Karoli",
+    "name_en": null
+  },
+  {
+    "lat": 26.7118026,
+    "lng": 76.5930704,
+    "type": "place_of_worship",
+    "name": "Alunda Mata mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.7426822,
+    "lng": 76.6383511,
+    "type": "place_of_worship",
+    "name": "Bala ji Mandir , Dalpura",
+    "name_en": null
+  },
+  {
+    "lat": 26.7767244,
+    "lng": 76.6805375,
+    "type": "place_of_worship",
+    "name": "Ghatvasan Mata temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.7787606,
+    "lng": 76.6776194,
+    "type": "place_of_worship",
+    "name": "Balagi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.7480718,
+    "lng": 76.6516234,
+    "type": "place_of_worship",
+    "name": "Shiv Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.7232453,
+    "lng": 77.0022603,
+    "type": "station",
+    "name": "Sikroda Mina",
+    "name_en": null
+  },
+  {
+    "lat": 26.3280777,
+    "lng": 76.7344951,
+    "type": "place_of_worship",
+    "name": "Bhairo Baba",
+    "name_en": null
+  },
+  {
+    "lat": 26.3260976,
+    "lng": 76.729445,
+    "type": "place_of_worship",
+    "name": "Mahadev ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.3089105,
+    "lng": 76.7475266,
+    "type": "place_of_worship",
+    "name": "Mahadev mandir Tursangpura",
+    "name_en": null
+  },
+  {
+    "lat": 26.3330903,
+    "lng": 76.738566,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.3060707,
+    "lng": 76.7489069,
+    "type": "place_of_worship",
+    "name": "Brahmdev chabutra",
+    "name_en": null
+  },
+  {
+    "lat": 26.7172352,
+    "lng": 77.284201,
+    "type": "place_of_worship",
+    "name": "Kair Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.3006234,
+    "lng": 76.7454507,
+    "type": "place_of_worship",
+    "name": "Krishna Radha ji mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5501116,
+    "lng": 77.2171949,
+    "type": "place_of_worship",
+    "name": "Nanda Bhoomia",
+    "name_en": null
+  },
+  {
+    "lat": 26.3061783,
+    "lng": 76.7469161,
+    "type": "place_of_worship",
+    "name": "Shri Hanuman ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.8737175,
+    "lng": 76.7818346,
+    "type": "place_of_worship",
+    "name": "Kali Datan Baba",
+    "name_en": null
+  },
+  {
+    "lat": 26.8255402,
+    "lng": 76.8150697,
+    "type": "place_of_worship",
+    "name": "Keenjar",
+    "name_en": null
+  },
+  {
+    "lat": 26.8817706,
+    "lng": 76.7759663,
+    "type": "place_of_worship",
+    "name": "Kund",
+    "name_en": null
+  },
+  {
+    "lat": 26.6121936,
+    "lng": 77.0641074,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir kotara Dhahar",
+    "name_en": null
+  },
+  {
+    "lat": 26.6055902,
+    "lng": 77.055244,
+    "type": "place_of_worship",
+    "name": "Thakur Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6314915,
+    "lng": 77.3192199,
+    "type": "place_of_worship",
+    "name": "Babu Maharaj Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6478357,
+    "lng": 77.327644,
+    "type": "place_of_worship",
+    "name": "Bairav Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6067193,
+    "lng": 77.2805216,
+    "type": "place_of_worship",
+    "name": "Bhairav Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6451585,
+    "lng": 77.315096,
+    "type": "place_of_worship",
+    "name": "Bhairav Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6132223,
+    "lng": 77.3386216,
+    "type": "place_of_worship",
+    "name": "Buniya ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.62766,
+    "lng": 77.297213,
+    "type": "place_of_worship",
+    "name": "Buniya ki Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5929911,
+    "lng": 77.3028959,
+    "type": "place_of_worship",
+    "name": "Chamunda Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6109394,
+    "lng": 77.2721967,
+    "type": "place_of_worship",
+    "name": "Dev Narayan Temple - Temple of the Gujars",
+    "name_en": null
+  },
+  {
+    "lat": 26.8705548,
+    "lng": 76.7928526,
+    "type": "place_of_worship",
+    "name": "Ganesh Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6654527,
+    "lng": 77.3569116,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.7101591,
+    "lng": 77.2920737,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5581095,
+    "lng": 77.2471207,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6218166,
+    "lng": 77.3267207,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6226742,
+    "lng": 77.2976601,
+    "type": "place_of_worship",
+    "name": "Hanuman and Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6210696,
+    "lng": 77.3140995,
+    "type": "place_of_worship",
+    "name": "Hiraman Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6100893,
+    "lng": 77.304178,
+    "type": "place_of_worship",
+    "name": "Hiraman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6162618,
+    "lng": 77.2968455,
+    "type": "place_of_worship",
+    "name": "Kaila Devi Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6122727,
+    "lng": 77.3021959,
+    "type": "place_of_worship",
+    "name": "Kakanpuri Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6231875,
+    "lng": 77.3356913,
+    "type": "place_of_worship",
+    "name": "Kalbhairav Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6165711,
+    "lng": 77.2969019,
+    "type": "place_of_worship",
+    "name": "Kali Statue with Temple Shrine",
+    "name_en": null
+  },
+  {
+    "lat": 26.5793166,
+    "lng": 77.2975914,
+    "type": "place_of_worship",
+    "name": "Liloti Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.8770233,
+    "lng": 76.7855641,
+    "type": "place_of_worship",
+    "name": "Mata Maiya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6025287,
+    "lng": 77.3239613,
+    "type": "place_of_worship",
+    "name": "Shiva Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.623971,
+    "lng": 77.3332932,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.622476,
+    "lng": 77.3110901,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5994921,
+    "lng": 77.0609238,
+    "type": "place_of_worship",
+    "name": "Shree Bhadkya Balaji",
+    "name_en": null
+  },
+  {
+    "lat": 26.61152,
+    "lng": 77.0539539,
+    "type": "place_of_worship",
+    "name": "Shree Hanumanji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6424872,
+    "lng": 77.2606257,
+    "type": "place_of_worship",
+    "name": "Sidd Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6426766,
+    "lng": 77.2629639,
+    "type": "place_of_worship",
+    "name": "Temple of Jamri Devi",
+    "name_en": null
+  },
+  {
+    "lat": 26.7102128,
+    "lng": 77.291694,
+    "type": "place_of_worship",
+    "name": "Vishunu Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5992714,
+    "lng": 77.0611509,
+    "type": "place_of_worship",
+    "name": "Yagh Shala",
+    "name_en": null
+  },
+  {
+    "lat": 26.6124363,
+    "lng": 77.189747,
+    "type": "place_of_worship",
+    "name": "bala g baba",
+    "name_en": null
+  },
+  {
+    "lat": 26.6200151,
+    "lng": 77.2024893,
+    "type": "place_of_worship",
+    "name": "hunman  tample",
+    "name_en": null
+  },
+  {
+    "lat": 26.5974913,
+    "lng": 77.1892624,
+    "type": "place_of_worship",
+    "name": "hunman tample",
+    "name_en": null
+  },
+  {
+    "lat": 26.6191357,
+    "lng": 77.1911304,
+    "type": "place_of_worship",
+    "name": "karis baba",
+    "name_en": null
+  },
+  {
+    "lat": 26.8252005,
+    "lng": 76.7687451,
+    "type": "place_of_worship",
+    "name": "औड़ी बाबा मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 26.5302313,
+    "lng": 77.0215103,
+    "type": "place_of_worship",
+    "name": "Anjani Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5938165,
+    "lng": 77.044124,
+    "type": "place_of_worship",
+    "name": "Balaji Kalakhana",
+    "name_en": null
+  },
+  {
+    "lat": 26.5929067,
+    "lng": 77.056905,
+    "type": "place_of_worship",
+    "name": "Balaji Mandir Kalakhana",
+    "name_en": null
+  },
+  {
+    "lat": 26.5951414,
+    "lng": 77.0430499,
+    "type": "place_of_worship",
+    "name": "Bhagat Baba Ka pratham Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5676699,
+    "lng": 77.2780806,
+    "type": "place_of_worship",
+    "name": "Bhairav Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6063961,
+    "lng": 77.2512262,
+    "type": "place_of_worship",
+    "name": "Bhairvav Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5929307,
+    "lng": 77.0462893,
+    "type": "place_of_worship",
+    "name": "Bhumiya Baba Kalakhana",
+    "name_en": null
+  },
+  {
+    "lat": 26.6247119,
+    "lng": 77.348118,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.3639931,
+    "lng": 77.2309872,
+    "type": "place_of_worship",
+    "name": "Hiraman Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.5843882,
+    "lng": 77.2917904,
+    "type": "place_of_worship",
+    "name": "Hiranand Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.6957671,
+    "lng": 76.9134115,
+    "type": "place_of_worship",
+    "name": "Kanch ka mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.7174094,
+    "lng": 77.2840058,
+    "type": "place_of_worship",
+    "name": "Ker Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 26.707603,
+    "lng": 76.9514483,
+    "type": "place_of_worship",
+    "name": "Kutiwale Balaji",
+    "name_en": null
+  },
+  {
+    "lat": 26.6341064,
+    "lng": 77.2289896,
+    "type": "place_of_worship",
+    "name": "Naina Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.2117966,
+    "lng": 76.612344,
+    "type": "place_of_worship",
+    "name": "hanuman temple hadoti",
+    "name_en": null
+  },
+  {
+    "lat": 26.5587605,
+    "lng": 77.111347,
+    "type": "place_of_worship",
+    "name": "hunman temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5400588,
+    "lng": 77.0822521,
+    "type": "place_of_worship",
+    "name": "hunman temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.6018388,
+    "lng": 77.1836743,
+    "type": "place_of_worship",
+    "name": "sukhalari baba temple",
+    "name_en": null
+  },
+  {
+    "lat": 26.5676233,
+    "lng": 77.01618,
+    "type": "place_of_worship",
+    "name": "Gudla village",
+    "name_en": null
+  },
+  {
+    "lat": 26.7825946,
+    "lng": 77.0230504,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple,Kyarda kala",
+    "name_en": null
+  },
+  {
+    "lat": 26.4949083,
+    "lng": 77.0292933,
+    "type": "place_of_worship",
+    "name": "Madan Mohan ji temple,Karauli",
+    "name_en": null
+  },
+  {
+    "lat": 26.83746,
+    "lng": 77.00779,
+    "type": "place_of_worship",
+    "name": "Village Tiwara",
+    "name_en": null
+  },
+  {
+    "lat": 26.22053,
+    "lng": 76.776596,
+    "type": "place_of_worship",
+    "name": "chuhekee",
+    "name_en": null
+  },
+  {
+    "lat": 26.2114417,
+    "lng": 76.6141617,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  }
+]
