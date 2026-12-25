@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Benti Airstrip",
+    "type": "airport",
+    "lat": 25.6740176,
+    "lng": 81.493211,
+    "popularity": 2
+  },
+  {
+    "name": "Prithviganj Airstrap",
+    "type": "airport",
+    "lat": 25.8549524,
+    "lng": 82.024881,
+    "popularity": 2
+  },
+  {
+    "name": "bazar",
+    "type": "market",
+    "lat": 25.8520758,
+    "lng": 81.4340795,
+    "popularity": 1
+  },
+  {
+    "name": "Pratapgarh Junction",
+    "type": "station",
+    "lat": 25.9115884,
+    "lng": 82.0007886,
+    "popularity": 2
+  },
+  {
+    "name": "Antu",
+    "type": "station",
+    "lat": 26.0551621,
+    "lng": 81.897788,
+    "popularity": 2
+  },
+  {
+    "name": "Bhupia Mau",
+    "type": "station",
+    "lat": 25.875223,
+    "lng": 81.970286,
+    "popularity": 2
+  },
+  {
+    "name": "Bishnathganj",
+    "type": "station",
+    "lat": 25.8015219,
+    "lng": 81.9348733,
+    "popularity": 2
+  },
+  {
+    "name": "Garhi Manikpur",
+    "type": "station",
+    "lat": 25.7766741,
+    "lng": 81.4144936,
+    "popularity": 2
+  },
+  {
+    "name": "Belha Devi Temple",
+    "type": "place_of_worship",
+    "lat": 25.9338889,
+    "lng": 82.0019444,
+    "popularity": 2
+  },
+  {
+    "name": "Bhakti Mandir",
+    "type": "place_of_worship",
+    "lat": 25.770513,
+    "lng": 81.493164,
+    "popularity": 2
+  },
+  {
+    "name": "Bhayaharan Nath Mandir",
+    "type": "place_of_worship",
+    "lat": 25.7441667,
+    "lng": 81.8158333,
+    "popularity": 2
+  },
+  {
+    "name": "Ghuisarnath Temple",
+    "type": "place_of_worship",
+    "lat": 25.96055,
+    "lng": 81.6777,
+    "popularity": 2
+  },
+  {
+    "name": "Chandikan Devi Temple",
+    "type": "place_of_worship",
+    "lat": 25.9191667,
+    "lng": 81.9822222,
+    "popularity": 2
+  }
+]

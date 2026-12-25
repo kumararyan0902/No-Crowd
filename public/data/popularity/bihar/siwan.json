@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Lalit Bus Stand",
+    "type": "bus_station",
+    "lat": 26.22597,
+    "lng": 84.3490434,
+    "popularity": 2
+  },
+  {
+    "name": "Downtown City Square Mall",
+    "type": "market",
+    "lat": 26.2176282,
+    "lng": 84.3718907,
+    "popularity": 1
+  },
+  {
+    "name": "Naya Bazaar",
+    "type": "market",
+    "lat": 26.2242137,
+    "lng": 84.3591893,
+    "popularity": 1
+  },
+  {
+    "name": "SHREE BALALA JEE STORE",
+    "type": "market",
+    "lat": 26.1110774,
+    "lng": 84.5036796,
+    "popularity": 1
+  },
+  {
+    "name": "Duraundha Junction",
+    "type": "station",
+    "lat": 26.0876413,
+    "lng": 84.4591638,
+    "popularity": 2
+  },
+  {
+    "name": "Jiradei",
+    "type": "station",
+    "lat": 26.2204749,
+    "lng": 84.2566932,
+    "popularity": 2
+  },
+  {
+    "name": "Maharajganj",
+    "type": "station",
+    "lat": 26.1082453,
+    "lng": 84.5072939,
+    "popularity": 2
+  },
+  {
+    "name": "Pachrukhi",
+    "type": "station",
+    "lat": 26.1617733,
+    "lng": 84.4168956,
+    "popularity": 2
+  },
+  {
+    "name": "Siwan Kachari",
+    "type": "station",
+    "lat": 26.2258144,
+    "lng": 84.3479509,
+    "popularity": 2
+  },
+  {
+    "name": "Vishnudham Mandir",
+    "type": "place_of_worship",
+    "lat": 26.1145,
+    "lng": 84.5979,
+    "popularity": 2
+  },
+  {
+    "name": "Burhiya Maai Temple",
+    "type": "place_of_worship",
+    "lat": 26.2276665,
+    "lng": 84.3600184,
+    "popularity": 1
+  },
+  {
+    "name": "Darbaar Mahjid",
+    "type": "place_of_worship",
+    "lat": 26.2246156,
+    "lng": 84.3594971,
+    "popularity": 1
+  },
+  {
+    "name": "Kaali Temple",
+    "type": "place_of_worship",
+    "lat": 26.2255506,
+    "lng": 84.3559774,
+    "popularity": 1
+  },
+  {
+    "name": "Siwan Church",
+    "type": "place_of_worship",
+    "lat": 26.2388001,
+    "lng": 84.3598054,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Mehsana Airport",
+    "type": "airport",
+    "lat": 23.6012628,
+    "lng": 72.3741516,
+    "popularity": 2
+  },
+  {
+    "name": "Thol Lake",
+    "type": "attraction",
+    "lat": 23.140152,
+    "lng": 72.392701,
+    "popularity": 3
+  },
+  {
+    "name": "Kirti Toran, Vadnagar",
+    "type": "attraction",
+    "lat": 23.7908333,
+    "lng": 72.6422222,
+    "popularity": 2
+  },
+  {
+    "name": "Nagalpur Lake",
+    "type": "attraction",
+    "lat": 23.571272,
+    "lng": 72.352179,
+    "popularity": 2
+  },
+  {
+    "name": "Swami Vivekanand Lake",
+    "type": "attraction",
+    "lat": 23.6045322,
+    "lng": 72.3971973,
+    "popularity": 2
+  },
+  {
+    "name": "Chimnabai Lake",
+    "type": "attraction",
+    "lat": 23.9301665,
+    "lng": 72.6428465,
+    "popularity": 2
+  },
+  {
+    "name": "JJ raval",
+    "type": "bus_station",
+    "lat": 23.596799,
+    "lng": 72.3798227,
+    "popularity": 2
+  },
+  {
+    "name": "Mahesana old bus station",
+    "type": "bus_station",
+    "lat": 23.6068383,
+    "lng": 72.3913951,
+    "popularity": 2
+  },
+  {
+    "name": "Mehsana GSRTC Bus Port (New Bus Station)",
+    "type": "bus_station",
+    "lat": 23.5931701,
+    "lng": 72.380719,
+    "popularity": 2
+  },
+  {
+    "name": "Mehsana GSRTC Old Bus Station",
+    "type": "bus_station",
+    "lat": 23.6068417,
+    "lng": 72.3918095,
+    "popularity": 2
+  },
+  {
+    "name": "Patel tour n travels",
+    "type": "bus_station",
+    "lat": 23.5964699,
+    "lng": 72.3798421,
+    "popularity": 2
+  },
+  {
+    "name": "Ahmedabad Fashion Street",
+    "type": "market",
+    "lat": 23.6124414,
+    "lng": 72.360106,
+    "popularity": 1
+  },
+  {
+    "name": "Mahatma Gandhi shopping center",
+    "type": "market",
+    "lat": 23.604784,
+    "lng": 72.3905788,
+    "popularity": 1
+  },
+  {
+    "name": "Patel Bhavan",
+    "type": "market",
+    "lat": 23.2955131,
+    "lng": 72.329741,
+    "popularity": 1
+  },
+  {
+    "name": "Raj Kamal City Mall",
+    "type": "market",
+    "lat": 23.5968114,
+    "lng": 72.3788672,
+    "popularity": 1
+  },
+  {
+    "name": "Satram sopping center",
+    "type": "market",
+    "lat": 23.297671,
+    "lng": 72.331161,
+    "popularity": 1
+  },
+  {
+    "name": "Vadnagar Archaeological Experiential Museum",
+    "type": "museum",
+    "lat": 23.7860482,
+    "lng": 72.6446,
+    "popularity": 2
+  },
+  {
+    "name": "Sun Temple Museum",
+    "type": "museum",
+    "lat": 23.5824115,
+    "lng": 72.1341428,
+    "popularity": 1
+  },
+  {
+    "name": "Vadnagar",
+    "type": "station",
+    "lat": 23.7853622,
+    "lng": 72.6332132,
+    "popularity": 3
+  },
+  {
+    "name": "Mahesana Junction",
+    "type": "station",
+    "lat": 23.6028337,
+    "lng": 72.3889587,
+    "popularity": 2
+  },
+  {
+    "name": "Aambliyasan Junction",
+    "type": "station",
+    "lat": 23.4497133,
+    "lng": 72.4223814,
+    "popularity": 2
+  },
+  {
+    "name": "Unjha",
+    "type": "station",
+    "lat": 23.7968484,
+    "lng": 72.3818955,
+    "popularity": 2
+  },
+  {
+    "name": "Vijapur",
+    "type": "station",
+    "lat": 23.5590941,
+    "lng": 72.7449399,
+    "popularity": 2
+  },
+  {
+    "name": "Modhera Sun Temple",
+    "type": "place_of_worship",
+    "lat": 23.5834213,
+    "lng": 72.1330777,
+    "popularity": 3
+  },
+  {
+    "name": "Shri Tarangaji",
+    "type": "place_of_worship",
+    "lat": 23.9666637,
+    "lng": 72.7543021,
+    "popularity": 2
+  },
+  {
+    "name": "Jasmalnathji Mahadev Temple, Asoda",
+    "type": "place_of_worship",
+    "lat": 23.583412,
+    "lng": 72.590233,
+    "popularity": 2
+  },
+  {
+    "name": "Valinath Mahdev temple",
+    "type": "place_of_worship",
+    "lat": 23.7519787,
+    "lng": 72.4577224,
+    "popularity": 2
+  },
+  {
+    "name": "Sadhimataji’s temple",
+    "type": "place_of_worship",
+    "lat": 23.5443,
+    "lng": 72.443161,
+    "popularity": 2
+  }
+]

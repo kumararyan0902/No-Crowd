@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Jhunjhununu",
+    "type": "airport",
+    "lat": 28.1071434,
+    "lng": 75.3755202,
+    "popularity": 2
+  },
+  {
+    "name": "Pilani New Airstrip",
+    "type": "airport",
+    "lat": 28.3480494,
+    "lng": 75.5936392,
+    "popularity": 2
+  },
+  {
+    "name": "Khetri Fort",
+    "type": "attraction",
+    "lat": 27.9933333,
+    "lng": 75.7747222,
+    "popularity": 2
+  },
+  {
+    "name": "Akhram Ka Haveli",
+    "type": "attraction",
+    "lat": 28.0552103,
+    "lng": 75.1485599,
+    "popularity": 1
+  },
+  {
+    "name": "Bansidhar Bhagat Haveli",
+    "type": "attraction",
+    "lat": 27.8558431,
+    "lng": 75.2740853,
+    "popularity": 1
+  },
+  {
+    "name": "Binsidhar Newatia Heveli",
+    "type": "attraction",
+    "lat": 28.0549204,
+    "lng": 75.147526,
+    "popularity": 1
+  },
+  {
+    "name": "Cenotaph",
+    "type": "attraction",
+    "lat": 28.0537916,
+    "lng": 75.1432898,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Depot Khetri",
+    "type": "bus_station",
+    "lat": 28.0042143,
+    "lng": 75.7871359,
+    "popularity": 2
+  },
+  {
+    "name": "Roadways Bus Depo",
+    "type": "bus_station",
+    "lat": 28.1175726,
+    "lng": 75.3929582,
+    "popularity": 2
+  },
+  {
+    "name": "Sabzi Mandi",
+    "type": "market",
+    "lat": 28.1128005,
+    "lng": 75.3803126,
+    "popularity": 1
+  },
+  {
+    "name": "Ajit Vivek Museum khetri",
+    "type": "museum",
+    "lat": 28.0058915,
+    "lng": 75.7871113,
+    "popularity": 1
+  },
+  {
+    "name": "Birla Museum",
+    "type": "museum",
+    "lat": 28.3630304,
+    "lng": 75.5847929,
+    "popularity": 1
+  },
+  {
+    "name": "Dr Ramnath A Podar Haveli Museum",
+    "type": "museum",
+    "lat": 27.8545636,
+    "lng": 75.2757084,
+    "popularity": 1
+  },
+  {
+    "name": "Kamal Morarka Haveli Museum",
+    "type": "museum",
+    "lat": 27.8550392,
+    "lng": 75.2751475,
+    "popularity": 1
+  },
+  {
+    "name": "Seth Arjun Das Goenka Haveli",
+    "type": "museum",
+    "lat": 27.9007141,
+    "lng": 75.2276468,
+    "popularity": 1
+  },
+  {
+    "name": "Jhunjhunun",
+    "type": "station",
+    "lat": 28.1070891,
+    "lng": 75.3900287,
+    "popularity": 2
+  },
+  {
+    "name": "Chirawa",
+    "type": "station",
+    "lat": 28.2234034,
+    "lng": 75.650335,
+    "popularity": 2
+  },
+  {
+    "name": "Dundlod Mukandgarh",
+    "type": "station",
+    "lat": 27.9388781,
+    "lng": 75.237208,
+    "popularity": 2
+  },
+  {
+    "name": "Nawalgarh",
+    "type": "station",
+    "lat": 27.8439617,
+    "lng": 75.2464552,
+    "popularity": 2
+  },
+  {
+    "name": "Nua",
+    "type": "station",
+    "lat": 28.0583643,
+    "lng": 75.2855159,
+    "popularity": 2
+  },
+  {
+    "name": "Rani Sati Temple",
+    "type": "place_of_worship",
+    "lat": 28.1352778,
+    "lng": 75.4036111,
+    "popularity": 2
+  },
+  {
+    "name": "Chomukha Bhairavji Temple",
+    "type": "place_of_worship",
+    "lat": 28.0537418,
+    "lng": 75.7617204,
+    "popularity": 2
+  },
+  {
+    "name": "SHYAM MANDIR",
+    "type": "place_of_worship",
+    "lat": 28.0620749,
+    "lng": 75.4542409,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 27.7629825,
+    "lng": 75.4812421,
+    "popularity": 1
+  },
+  {
+    "name": "Shree Dham Khaneshwar Mahadev",
+    "type": "place_of_worship",
+    "lat": 27.7409247,
+    "lng": 75.4901459,
+    "popularity": 1
+  }
+]

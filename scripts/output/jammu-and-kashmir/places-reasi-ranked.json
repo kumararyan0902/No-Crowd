@@ -1,0 +1,101 @@
+[
+  {
+    "name": "HRTC Volvo Bus Stand",
+    "type": "bus_station",
+    "lat": 32.9892547,
+    "lon": 74.9267036,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Katra Bus Stand",
+    "type": "bus_station",
+    "lat": 32.9928553,
+    "lon": 74.9305529,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shri Mata Vaishno Devi Katra",
+    "type": "station",
+    "lat": 32.9830373,
+    "lon": 74.934995,
+    "wikidata": "Q16893189",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Reasi Road",
+    "type": "station",
+    "lat": 33.0912325,
+    "lon": 74.8759611,
+    "wikidata": "Q29026344",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bakkal",
+    "type": "station",
+    "lat": 33.1411016,
+    "lon": 74.8952927,
+    "wikidata": "Q133252227",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Basindahar",
+    "type": "station",
+    "lat": 33.1701279,
+    "lon": 75.0389502,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dugga",
+    "type": "station",
+    "lat": 33.1776707,
+    "lon": 74.9387768,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vaishno Devi Temple",
+    "type": "worship",
+    "lat": 33.0301412,
+    "lon": 74.9479292,
+    "wikidata": "Q611371",
+    "sitelinks": 21,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shivkhori",
+    "lat": 33.17,
+    "lon": 74.6,
+    "wikidata": "Q7499404",
+    "sitelinks": 5,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bhairon Temple",
+    "type": "worship",
+    "lat": 33.0249166,
+    "lon": 74.9447663,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kalidhar Mandir",
+    "type": "worship",
+    "lat": 33.0510931,
+    "lon": 74.6436576,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

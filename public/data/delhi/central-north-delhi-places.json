@@ -1,0 +1,723 @@
+[
+  {
+    "lat": 28.6887527,
+    "lng": 77.1240538,
+    "type": "attraction",
+    "name": "188",
+    "name_en": null
+  },
+  {
+    "lat": 28.688866,
+    "lng": 77.1244173,
+    "type": "attraction",
+    "name": "191",
+    "name_en": null
+  },
+  {
+    "lat": 28.6888654,
+    "lng": 77.124289,
+    "type": "attraction",
+    "name": "192",
+    "name_en": null
+  },
+  {
+    "lat": 28.6913316,
+    "lng": 77.1169313,
+    "type": "attraction",
+    "name": "Bannu Enclave",
+    "name_en": null
+  },
+  {
+    "lat": 28.7201403,
+    "lng": 77.1542671,
+    "type": "attraction",
+    "name": "Sheesh Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.7073884,
+    "lng": 77.1779597,
+    "type": "bus_station",
+    "name": "Azadpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.6958325,
+    "lng": 77.1498803,
+    "type": "market",
+    "name": "Dilli Haat",
+    "name_en": null
+  },
+  {
+    "lat": 28.690188,
+    "lng": 77.1342043,
+    "type": "market",
+    "name": "Aggarwal City Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6871156,
+    "lng": 77.1555929,
+    "type": "market",
+    "name": "C2 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6942983,
+    "lng": 77.1538368,
+    "type": "market",
+    "name": "Pacific Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6953182,
+    "lng": 77.1523159,
+    "type": "market",
+    "name": "Unity One Elegante",
+    "name_en": null
+  },
+  {
+    "lat": 28.6716045,
+    "lng": 77.155291,
+    "type": "station",
+    "name": "Ashok Park Main",
+    "name_en": null
+  },
+  {
+    "lat": 28.7057821,
+    "lng": 77.1819488,
+    "type": "station",
+    "name": "Azadpur (Pink Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.7070448,
+    "lng": 77.1803722,
+    "type": "station",
+    "name": "Azadpur (Yellow Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.672995,
+    "lng": 77.1461239,
+    "type": "station",
+    "name": "Punjabi Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 28.7032676,
+    "lng": 77.1322497,
+    "type": "station",
+    "name": "Madhuban Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.687952,
+    "lng": 77.1230511,
+    "type": "place_of_worship",
+    "name": "Arya Samaj Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6899716,
+    "lng": 77.185355,
+    "type": "place_of_worship",
+    "name": "Arya Samaj Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6984305,
+    "lng": 77.1530329,
+    "type": "place_of_worship",
+    "name": "Gurdwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6881325,
+    "lng": 77.1693882,
+    "type": "place_of_worship",
+    "name": "Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6828226,
+    "lng": 77.2000214,
+    "type": "place_of_worship",
+    "name": "Shree Radhagovind Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.7027136,
+    "lng": 77.1939912,
+    "type": "station",
+    "name": "Model Town",
+    "name_en": null
+  },
+  {
+    "lat": 28.6824082,
+    "lng": 77.1647754,
+    "type": "station",
+    "name": "Kanhaiya Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6889264,
+    "lng": 77.1616833,
+    "type": "station",
+    "name": "Keshav Puram",
+    "name_en": null
+  },
+  {
+    "lat": 28.6980415,
+    "lng": 77.1405393,
+    "type": "station",
+    "name": "Kohat Enclave",
+    "name_en": null
+  },
+  {
+    "lat": 28.6960485,
+    "lng": 77.1524856,
+    "type": "station",
+    "name": "Netaji Subhash Place (Red Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.7299398,
+    "lng": 77.1491044,
+    "type": "station",
+    "name": "Haiderpur Badli Mor",
+    "name_en": null
+  },
+  {
+    "lat": 28.6764752,
+    "lng": 77.1193599,
+    "type": "station",
+    "name": "Madipur",
+    "name_en": null
+  },
+  {
+    "lat": 28.6773563,
+    "lng": 77.1122823,
+    "type": "station",
+    "name": "Paschim Vihar East",
+    "name_en": null
+  },
+  {
+    "lat": 28.6750317,
+    "lng": 77.1304722,
+    "type": "station",
+    "name": "Shivaji Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.6786018,
+    "lng": 77.1022154,
+    "type": "station",
+    "name": "Paschim Vihar West",
+    "name_en": null
+  },
+  {
+    "lat": 28.6857668,
+    "lng": 77.1496094,
+    "type": "station",
+    "name": "Shakurpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.7019574,
+    "lng": 77.1654317,
+    "type": "station",
+    "name": "Shalimar Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 28.6814073,
+    "lng": 77.1275679,
+    "type": "station",
+    "name": "Shakurbasti",
+    "name_en": null
+  },
+  {
+    "lat": 28.7022144,
+    "lng": 77.1649348,
+    "type": "station",
+    "name": "Shalimar Bagh Metro Station",
+    "name_en": null
+  },
+  {
+    "lat": 28.7035041,
+    "lng": 77.1770629,
+    "type": "station",
+    "name": "Delhi Azadpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.7248993,
+    "lng": 77.142467,
+    "type": "station",
+    "name": "Haiderpur Village",
+    "name_en": null
+  },
+  {
+    "lat": 28.7130743,
+    "lng": 77.1387306,
+    "type": "station",
+    "name": "North Pitampura - Prashant Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6857184,
+    "lng": 77.1604905,
+    "type": "station",
+    "name": "Mahashrishi Dayanand Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.6881954,
+    "lng": 77.1849275,
+    "type": "place_of_worship",
+    "name": "Digambar Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6839464,
+    "lng": 77.1865454,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.7145514,
+    "lng": 77.1527039,
+    "type": "place_of_worship",
+    "name": "Gyan Shakti Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6856062,
+    "lng": 77.1325991,
+    "type": "place_of_worship",
+    "name": "Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6809688,
+    "lng": 77.1854181,
+    "type": "place_of_worship",
+    "name": "Pracheen Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6879668,
+    "lng": 77.1848243,
+    "type": "place_of_worship",
+    "name": "Radhe Lal Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6875545,
+    "lng": 77.1330994,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6829323,
+    "lng": 77.2022208,
+    "type": "place_of_worship",
+    "name": "Shri Geeta Bhawan Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6761304,
+    "lng": 77.1980219,
+    "type": "place_of_worship",
+    "name": "Valmiki Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6791582,
+    "lng": 77.1943175,
+    "type": "place_of_worship",
+    "name": "Arya Samaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.68297,
+    "lng": 77.1784205,
+    "type": "place_of_worship",
+    "name": "Bunkur Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6762924,
+    "lng": 77.1999226,
+    "type": "place_of_worship",
+    "name": "Giant Dome Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6714056,
+    "lng": 77.2002527,
+    "type": "place_of_worship",
+    "name": "Goddess Kali & Khatu Shyam",
+    "name_en": null
+  },
+  {
+    "lat": 28.6925244,
+    "lng": 77.1120128,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6738932,
+    "lng": 77.2016645,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6835319,
+    "lng": 77.1718947,
+    "type": "place_of_worship",
+    "name": "Kali Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.7145169,
+    "lng": 77.1529575,
+    "type": "place_of_worship",
+    "name": "Lakshmi Narayan MAndir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6922604,
+    "lng": 77.1920012,
+    "type": "place_of_worship",
+    "name": "Nanak Pyau Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6757026,
+    "lng": 77.1976427,
+    "type": "place_of_worship",
+    "name": "Shah Wajid Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 28.713696,
+    "lng": 77.1546761,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6861835,
+    "lng": 77.1552074,
+    "type": "place_of_worship",
+    "name": "Shri Aishwarya Maha Ganpati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6765916,
+    "lng": 77.1987795,
+    "type": "place_of_worship",
+    "name": "Shri Radha Krishna Birla Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6761443,
+    "lng": 77.1997059,
+    "type": "place_of_worship",
+    "name": "Singh Sabha Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6845886,
+    "lng": 77.1866494,
+    "type": "place_of_worship",
+    "name": "Swaminarayan Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.684985,
+    "lng": 77.1871998,
+    "type": "place_of_worship",
+    "name": "Swaminarayn Temple area",
+    "name_en": null
+  },
+  {
+    "lat": 28.6879657,
+    "lng": 77.1939089,
+    "type": "place_of_worship",
+    "name": "Vuddho Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.7028156,
+    "lng": 77.1585739,
+    "type": "market",
+    "name": "City center",
+    "name_en": null
+  },
+  {
+    "lat": 28.7045117,
+    "lng": 77.1406895,
+    "type": "market",
+    "name": "DDA Market - AP Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6937656,
+    "lng": 77.1721927,
+    "type": "market",
+    "name": "Deep Market Ashok Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6849164,
+    "lng": 77.1298399,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6895829,
+    "lng": 77.1294255,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.7028985,
+    "lng": 77.1306814,
+    "type": "place_of_worship",
+    "name": "Gurudwara Baba Sahib Singh Ji",
+    "name_en": null
+  },
+  {
+    "lat": 28.6761715,
+    "lng": 77.190091,
+    "type": "place_of_worship",
+    "name": "Gurudwara Nanaksar Thath",
+    "name_en": null
+  },
+  {
+    "lat": 28.6752346,
+    "lng": 77.1939022,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6955647,
+    "lng": 77.1883218,
+    "type": "place_of_worship",
+    "name": "Harmilap Mission Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 28.6876612,
+    "lng": 77.1248167,
+    "type": "attraction",
+    "name": "Jhang Bhavan",
+    "name_en": null
+  },
+  {
+    "lat": 28.6914841,
+    "lng": 77.1167019,
+    "type": "attraction",
+    "name": "Kasturba Apartments",
+    "name_en": null
+  },
+  {
+    "lat": 28.6996363,
+    "lng": 77.1454907,
+    "type": "market",
+    "name": "ND Market Pitampura",
+    "name_en": null
+  },
+  {
+    "lat": 28.6884197,
+    "lng": 77.1237277,
+    "type": "attraction",
+    "name": "Neelamber Apartments",
+    "name_en": null
+  },
+  {
+    "lat": 28.6805115,
+    "lng": 77.2029236,
+    "type": "place_of_worship",
+    "name": "Pacheen Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.7033274,
+    "lng": 77.1312644,
+    "type": "market",
+    "name": "R Cube Monad",
+    "name_en": null
+  },
+  {
+    "lat": 28.6780916,
+    "lng": 77.1877417,
+    "type": "place_of_worship",
+    "name": "Saint Jude Thaddeus Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.6715328,
+    "lng": 77.2005269,
+    "type": "place_of_worship",
+    "name": "Shani Mandir Roshanara Garden",
+    "name_en": null
+  },
+  {
+    "lat": 28.7212091,
+    "lng": 77.1542462,
+    "type": "attraction",
+    "name": "Sheesh Mahal Pavilion",
+    "name_en": null
+  },
+  {
+    "lat": 28.6887873,
+    "lng": 77.1271218,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6808202,
+    "lng": 77.2038513,
+    "type": "market",
+    "name": "Spark Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6756449,
+    "lng": 77.1986064,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6916959,
+    "lng": 77.1578303,
+    "type": "market",
+    "name": "C7 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6908196,
+    "lng": 77.1643244,
+    "type": "market",
+    "name": "D-Block Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6773173,
+    "lng": 77.1041577,
+    "type": "market",
+    "name": "DDA Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6731902,
+    "lng": 77.2002904,
+    "type": "place_of_worship",
+    "name": "Ficus",
+    "name_en": null
+  },
+  {
+    "lat": 28.675752,
+    "lng": 77.202092,
+    "type": "market",
+    "name": "Flex Painter Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6955776,
+    "lng": 77.1390954,
+    "type": "place_of_worship",
+    "name": "Gurudwara Kohat Enclave",
+    "name_en": null
+  },
+  {
+    "lat": 28.6802017,
+    "lng": 77.2083241,
+    "type": "place_of_worship",
+    "name": "ISKCON Delhi University Centre",
+    "name_en": null
+  },
+  {
+    "lat": 28.7013134,
+    "lng": 77.1356462,
+    "type": "market",
+    "name": "JD Block DDA Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6724708,
+    "lng": 77.1547603,
+    "type": "market",
+    "name": "Jain Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6681912,
+    "lng": 77.1019896,
+    "type": "market",
+    "name": "Jwalaheri Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6871469,
+    "lng": 77.1729907,
+    "type": "market",
+    "name": "Murga Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.7072304,
+    "lng": 77.1944877,
+    "type": "attraction",
+    "name": "Naini Lake",
+    "name_en": null
+  },
+  {
+    "lat": 28.6785602,
+    "lng": 77.1003075,
+    "type": "market",
+    "name": "Paschim Vihar Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.7071448,
+    "lng": 77.1394077,
+    "type": "market",
+    "name": "SU Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6913806,
+    "lng": 77.174696,
+    "type": "market",
+    "name": "Shiv Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.7010472,
+    "lng": 77.166176,
+    "type": "market",
+    "name": "Wazirpur Computer Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6786683,
+    "lng": 77.2072566,
+    "type": "market",
+    "name": "kamla market",
+    "name_en": null
+  }
+]

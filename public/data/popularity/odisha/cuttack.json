@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Charbatia Air Base",
+    "type": "airport",
+    "lat": 20.5481506,
+    "lng": 85.8900346,
+    "popularity": 2
+  },
+  {
+    "name": "Lalitgiri",
+    "type": "attraction",
+    "lat": 20.5894,
+    "lng": 86.2506,
+    "popularity": 3
+  },
+  {
+    "name": "Barabati Fort",
+    "type": "attraction",
+    "lat": 20.4858221,
+    "lng": 85.864648,
+    "popularity": 2
+  },
+  {
+    "name": "Narsinghpur Plaza",
+    "type": "attraction",
+    "lat": 20.4834228,
+    "lng": 85.8598839,
+    "popularity": 1
+  },
+  {
+    "name": "Shree cane shop",
+    "type": "attraction",
+    "lat": 20.4727777,
+    "lng": 85.8424628,
+    "popularity": 1
+  },
+  {
+    "name": "Tulsipur Park Cuttack",
+    "type": "attraction",
+    "lat": 20.4867398,
+    "lng": 85.8615908,
+    "popularity": 1
+  },
+  {
+    "name": "Badambadi Bus Stand",
+    "type": "bus_station",
+    "lat": 20.4587134,
+    "lng": 85.8813249,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Parking Area",
+    "type": "bus_station",
+    "lat": 20.4559935,
+    "lng": 85.8802145,
+    "popularity": 2
+  },
+  {
+    "name": "Netaji Bus Terminal (CNBT)",
+    "type": "bus_station",
+    "lat": 20.4546001,
+    "lng": 85.8795219,
+    "popularity": 2
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 20.4580458,
+    "lng": 85.884329,
+    "popularity": 2
+  },
+  {
+    "name": "Puri Bus Stand, Pala Mandap",
+    "type": "bus_station",
+    "lat": 20.4573019,
+    "lng": 85.8851031,
+    "popularity": 2
+  },
+  {
+    "name": "Biju Patnaik Chhak",
+    "type": "highway",
+    "lat": 20.483082,
+    "lng": 85.8599774,
+    "popularity": 2
+  },
+  {
+    "name": "Dolamundai Square",
+    "type": "highway",
+    "lat": 20.4624859,
+    "lng": 85.8831851,
+    "popularity": 3
+  },
+  {
+    "name": "Jobra Circle",
+    "type": "highway",
+    "lat": 20.4789188,
+    "lng": 85.9007122,
+    "popularity": 2
+  },
+  {
+    "name": "Manguli Square",
+    "type": "highway",
+    "lat": 20.5244819,
+    "lng": 85.9409104,
+    "popularity": 2
+  },
+  {
+    "name": "Sati-Choura Chhak",
+    "type": "highway",
+    "lat": 20.475035,
+    "lng": 85.8504116,
+    "popularity": 2
+  },
+  {
+    "name": "Baazar Kolkata",
+    "type": "market",
+    "lat": 20.4579888,
+    "lng": 85.8827609,
+    "popularity": 1
+  },
+  {
+    "name": "Bhartiya Tower",
+    "type": "market",
+    "lat": 20.4596556,
+    "lng": 85.88188,
+    "popularity": 1
+  },
+  {
+    "name": "Champeswar Hata",
+    "type": "market",
+    "lat": 20.4335084,
+    "lng": 85.1591969,
+    "popularity": 1
+  },
+  {
+    "name": "Rusipada Market Place",
+    "type": "market",
+    "lat": 20.4194843,
+    "lng": 85.1965023,
+    "popularity": 1
+  },
+  {
+    "name": "SGBL Mega-Mart",
+    "type": "market",
+    "lat": 20.4709704,
+    "lng": 85.8482118,
+    "popularity": 1
+  },
+  {
+    "name": "Netaji Birth Place Museum",
+    "type": "museum",
+    "lat": 20.4698917,
+    "lng": 85.8665389,
+    "popularity": 2
+  },
+  {
+    "name": "Odisha High Court Museum",
+    "type": "museum",
+    "lat": 20.4856595,
+    "lng": 85.8637029,
+    "popularity": 1
+  },
+  {
+    "name": "Odisha Printing Press Museum",
+    "type": "museum",
+    "lat": 20.443922,
+    "lng": 85.896218,
+    "popularity": 1
+  },
+  {
+    "name": "Odisha State Maritime Museum",
+    "type": "museum",
+    "lat": 20.4788792,
+    "lng": 85.8964053,
+    "popularity": 1
+  },
+  {
+    "name": "Cuttack Junction",
+    "type": "station",
+    "lat": 20.4640266,
+    "lng": 85.9002044,
+    "popularity": 2
+  },
+  {
+    "name": "Gopalpur Balikuda",
+    "type": "station",
+    "lat": 20.4327894,
+    "lng": 85.8786691,
+    "popularity": 2
+  },
+  {
+    "name": "Ghantikal Nidhipur Railway Station",
+    "type": "station",
+    "lat": 20.5109523,
+    "lng": 85.7364046,
+    "popularity": 2
+  },
+  {
+    "name": "Kapilas Road Junction",
+    "type": "station",
+    "lat": 20.5572991,
+    "lng": 85.9930663,
+    "popularity": 2
+  },
+  {
+    "name": "Kathajori",
+    "type": "station",
+    "lat": 20.4504061,
+    "lng": 85.8962883,
+    "popularity": 2
+  },
+  {
+    "name": "Bhattarika Temple",
+    "type": "place_of_worship",
+    "lat": 20.3685306,
+    "lng": 85.2717111,
+    "popularity": 2
+  },
+  {
+    "name": "Durga Temple, Motia",
+    "type": "place_of_worship",
+    "lat": 20.069736,
+    "lng": 86.125287,
+    "popularity": 2
+  },
+  {
+    "name": "Bali Bhuasuni Peeth",
+    "type": "place_of_worship",
+    "lat": 20.4802111,
+    "lng": 85.7843333,
+    "popularity": 2
+  },
+  {
+    "name": "Champanath",
+    "type": "place_of_worship",
+    "lat": 20.4634399,
+    "lng": 85.1005014,
+    "popularity": 2
+  },
+  {
+    "name": "Jhanjirimangala Temple",
+    "type": "place_of_worship",
+    "lat": 20.4596206,
+    "lng": 85.8766619,
+    "popularity": 2
+  }
+]

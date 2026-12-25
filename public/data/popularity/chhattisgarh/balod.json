@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Dondi Airstrip",
+    "type": "airport",
+    "lat": 20.5277679,
+    "lng": 81.0829161,
+    "popularity": 2
+  },
+  {
+    "name": "Dalli Rajhara",
+    "type": "station",
+    "lat": 20.5875745,
+    "lng": 81.0684519,
+    "popularity": 2
+  },
+  {
+    "name": "Gudum",
+    "type": "station",
+    "lat": 20.4382179,
+    "lng": 81.0854801,
+    "popularity": 2
+  },
+  {
+    "name": "Balod",
+    "type": "station",
+    "lat": 20.7406872,
+    "lng": 81.2050704,
+    "popularity": 2
+  },
+  {
+    "name": "Bhainsbod",
+    "type": "station",
+    "lat": 20.690334,
+    "lng": 81.1263219,
+    "popularity": 2
+  },
+  {
+    "name": "Gundardehi",
+    "type": "station",
+    "lat": 20.9488379,
+    "lng": 81.3027804,
+    "popularity": 2
+  },
+  {
+    "name": "Durga Mandir",
+    "type": "place_of_worship",
+    "lat": 20.4878722,
+    "lng": 81.0876271,
+    "popularity": 1
+  },
+  {
+    "name": "Ram mandir",
+    "type": "place_of_worship",
+    "lat": 20.4854124,
+    "lng": 81.0887107,
+    "popularity": 1
+  },
+  {
+    "name": "siyadevi",
+    "type": "place_of_worship",
+    "lat": 20.6930314,
+    "lng": 81.3774762,
+    "popularity": 1
+  }
+]

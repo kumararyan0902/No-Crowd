@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Belgaum Airport",
+    "type": "airport",
+    "lat": 15.8593476,
+    "lng": 74.6142405,
+    "popularity": 3
+  },
+  {
+    "name": "Vajrapoha Falls",
+    "type": "attraction",
+    "lat": 15.6238889,
+    "lng": 74.3319444,
+    "popularity": 2
+  },
+  {
+    "name": "Bhimgad Fort",
+    "type": "attraction",
+    "lat": 15.525,
+    "lng": 74.2825,
+    "popularity": 2
+  },
+  {
+    "name": "Kitturu Fort",
+    "type": "attraction",
+    "lat": 15.6005335,
+    "lng": 74.7909315,
+    "popularity": 1
+  },
+  {
+    "name": "Military Mahadev Zoo",
+    "type": "attraction",
+    "lat": 15.8468416,
+    "lng": 74.5050636,
+    "popularity": 1
+  },
+  {
+    "name": "Mudakavi Fort",
+    "type": "attraction",
+    "lat": 15.9698505,
+    "lng": 75.3812412,
+    "popularity": 1
+  },
+  {
+    "name": "Abbihal",
+    "type": "bus_station",
+    "lat": 16.7900203,
+    "lng": 75.0329899,
+    "popularity": 2
+  },
+  {
+    "name": "Athani Bus station",
+    "type": "bus_station",
+    "lat": 16.7221439,
+    "lng": 75.0648388,
+    "popularity": 2
+  },
+  {
+    "name": "Belgavi KSRTC Central Bus Stand",
+    "type": "bus_station",
+    "lat": 15.8615949,
+    "lng": 74.5202379,
+    "popularity": 2
+  },
+  {
+    "name": "Hukkeri Bus Station",
+    "type": "bus_station",
+    "lat": 16.231688,
+    "lng": 74.6037298,
+    "popularity": 2
+  },
+  {
+    "name": "Kadamba Bus Stand",
+    "type": "bus_station",
+    "lat": 15.8503424,
+    "lng": 74.5084009,
+    "popularity": 2
+  },
+  {
+    "name": "APMC Market Yard",
+    "type": "market",
+    "lat": 15.8869592,
+    "lng": 74.5029607,
+    "popularity": 1
+  },
+  {
+    "name": "Central Warehouse",
+    "type": "market",
+    "lat": 15.8847306,
+    "lng": 74.5057869,
+    "popularity": 1
+  },
+  {
+    "name": "Chinchani",
+    "type": "market",
+    "lat": 16.4205345,
+    "lng": 74.5308528,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 15.8542871,
+    "lng": 74.5062684,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Market",
+    "type": "market",
+    "lat": 15.83868,
+    "lng": 74.5111937,
+    "popularity": 1
+  },
+  {
+    "name": "Government Museum, Kittur",
+    "type": "museum",
+    "lat": 15.6006278,
+    "lng": 74.7901056,
+    "popularity": 2
+  },
+  {
+    "name": "Belagavi",
+    "type": "station",
+    "lat": 15.8490568,
+    "lng": 74.5089431,
+    "popularity": 2
+  },
+  {
+    "name": "Chikodi Road",
+    "type": "station",
+    "lat": 16.3719952,
+    "lng": 74.769678,
+    "popularity": 2
+  },
+  {
+    "name": "Chinchli",
+    "type": "station",
+    "lat": 16.5658466,
+    "lng": 74.8534502,
+    "popularity": 2
+  },
+  {
+    "name": "Ghataprabha",
+    "type": "station",
+    "lat": 16.2409832,
+    "lng": 74.7599301,
+    "popularity": 2
+  },
+  {
+    "name": "Gokak Road",
+    "type": "station",
+    "lat": 16.2053739,
+    "lng": 74.7390834,
+    "popularity": 2
+  },
+  {
+    "name": "Kamala Narayana Temple, Degaon",
+    "type": "place_of_worship",
+    "lat": 15.5705833,
+    "lng": 74.7524167,
+    "popularity": 2
+  },
+  {
+    "name": "Kamal Basti",
+    "type": "place_of_worship",
+    "lat": 15.8580149,
+    "lng": 74.5213877,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Yellamma Devi Temple",
+    "type": "place_of_worship",
+    "lat": 15.7544715,
+    "lng": 75.153885,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Kalika Devi Temple",
+    "type": "place_of_worship",
+    "lat": 15.85,
+    "lng": 75.25,
+    "popularity": 2
+  },
+  {
+    "name": "Veerbhadra Temple",
+    "type": "place_of_worship",
+    "lat": 16.5667,
+    "lng": 74.65,
+    "popularity": 2
+  }
+]

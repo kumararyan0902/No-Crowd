@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Fort William",
+    "type": "attraction",
+    "lat": 22.5577778,
+    "lng": 88.3380556,
+    "popularity": 3
+  },
+  {
+    "name": "Alipore Zoological Gardens",
+    "type": "attraction",
+    "lat": 22.535913,
+    "lng": 88.332053,
+    "popularity": 2
+  },
+  {
+    "name": "Rabindra Sarobar",
+    "type": "attraction",
+    "lat": 22.5110157,
+    "lng": 88.3597058,
+    "popularity": 2
+  },
+  {
+    "name": "Shaheed Minar",
+    "type": "attraction",
+    "lat": 22.56286,
+    "lng": 88.34923,
+    "popularity": 2
+  },
+  {
+    "name": "Baba en Mai (Calcutta)",
+    "type": "attraction",
+    "lat": 22.5490833,
+    "lng": 88.2955556,
+    "popularity": 2
+  },
+  {
+    "name": "15 No Bus Stand (S30)",
+    "type": "bus_station",
+    "lat": 22.5926544,
+    "lng": 88.3887464,
+    "popularity": 2
+  },
+  {
+    "name": "Garia 6 no. bus terminus",
+    "type": "bus_station",
+    "lat": 22.4651969,
+    "lng": 88.3773569,
+    "popularity": 2
+  },
+  {
+    "name": "Kolkata Station Bus Terminal",
+    "type": "bus_station",
+    "lat": 22.6015146,
+    "lng": 88.3822061,
+    "popularity": 2
+  },
+  {
+    "name": "Rajabazar Tram Depot",
+    "type": "bus_station",
+    "lat": 22.574169,
+    "lng": 88.3738136,
+    "popularity": 2
+  },
+  {
+    "name": "West Bengal Transport Corporation - Belgachia Depot",
+    "type": "bus_station",
+    "lat": 22.6055821,
+    "lng": 88.3846637,
+    "popularity": 2
+  },
+  {
+    "name": "Kolkata New market",
+    "type": "market",
+    "lat": 22.5601523,
+    "lng": 88.3529557,
+    "popularity": 2
+  },
+  {
+    "name": "Patuli floating market",
+    "type": "market",
+    "lat": 22.468622,
+    "lng": 88.391115,
+    "popularity": 2
+  },
+  {
+    "name": "South City Mall",
+    "type": "market",
+    "lat": 22.5015843,
+    "lng": 88.36171,
+    "popularity": 2
+  },
+  {
+    "name": "Charu Market",
+    "type": "market",
+    "lat": 22.5073,
+    "lng": 88.3457,
+    "popularity": 2
+  },
+  {
+    "name": "College Street Market",
+    "type": "market",
+    "lat": 22.57782,
+    "lng": 88.364033,
+    "popularity": 2
+  },
+  {
+    "name": "Victoria Memorial",
+    "type": "museum",
+    "lat": 22.5449558,
+    "lng": 88.3425545,
+    "popularity": 3
+  },
+  {
+    "name": "Indian Museum",
+    "type": "museum",
+    "lat": 22.5575863,
+    "lng": 88.351027,
+    "popularity": 3
+  },
+  {
+    "name": "Jorasanko Thakur Bari",
+    "type": "museum",
+    "lat": 22.5850026,
+    "lng": 88.3590491,
+    "popularity": 3
+  },
+  {
+    "name": "Alipore Central Jail",
+    "type": "museum",
+    "lat": 22.525275,
+    "lng": 88.339866,
+    "popularity": 3
+  },
+  {
+    "name": "Marble Palace",
+    "type": "museum",
+    "lat": 22.5821228,
+    "lng": 88.3601707,
+    "popularity": 3
+  },
+  {
+    "name": "Sealdah",
+    "type": "station",
+    "lat": 22.5679661,
+    "lng": 88.3711047,
+    "popularity": 3
+  },
+  {
+    "name": "Kolkata",
+    "type": "station",
+    "lat": 22.6012775,
+    "lng": 88.3841474,
+    "popularity": 2
+  },
+  {
+    "name": "Ballygunge Junction",
+    "type": "station",
+    "lat": 22.5193414,
+    "lng": 88.3719778,
+    "popularity": 2
+  },
+  {
+    "name": "Girish Park",
+    "type": "station",
+    "lat": 22.5871445,
+    "lng": 88.3629415,
+    "popularity": 2
+  },
+  {
+    "name": "Masterda Surya Sen",
+    "type": "station",
+    "lat": 22.4735864,
+    "lng": 88.3606732,
+    "popularity": 2
+  },
+  {
+    "name": "Kalighat Kali Temple",
+    "type": "place_of_worship",
+    "lat": 22.520211,
+    "lng": 88.3420596,
+    "popularity": 3
+  },
+  {
+    "name": "Tipu Sultan Mosque",
+    "type": "place_of_worship",
+    "lat": 22.5655026,
+    "lng": 88.3520876,
+    "popularity": 3
+  },
+  {
+    "name": "Holy Rosary's Catholic Cathedral",
+    "type": "place_of_worship",
+    "lat": 22.5786417,
+    "lng": 88.3527555,
+    "popularity": 3
+  },
+  {
+    "name": "Nakhoda Mosque",
+    "type": "place_of_worship",
+    "lat": 22.5776211,
+    "lng": 88.3561126,
+    "popularity": 3
+  },
+  {
+    "name": "Saint John's Church",
+    "type": "place_of_worship",
+    "lat": 22.5699371,
+    "lng": 88.3459205,
+    "popularity": 2
+  }
+]

@@ -1,0 +1,390 @@
+[
+  {
+    "name": "Biju Patnaik International Airport",
+    "type": "airport",
+    "lat": 20.2522954,
+    "lon": 85.8134847,
+    "wikidata": "Q598850",
+    "sitelinks": 27,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dhauli",
+    "lat": 20.1833333,
+    "lon": 85.8333333,
+    "wikidata": "Q3498218",
+    "sitelinks": 19,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Udayagiri and Khandagiri Caves",
+    "lat": 20.2628,
+    "lon": 85.786,
+    "wikidata": "Q3536413",
+    "sitelinks": 18,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Sisupalgarh",
+    "lat": 20.2266389,
+    "lon": 85.8530556,
+    "wikidata": "Q3485360",
+    "sitelinks": 11,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Nandankanan Zoological Park",
+    "type": "attraction",
+    "lat": 20.3978709,
+    "lon": 85.8139016,
+    "wikidata": "Q2275145",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Janta Maidan exhibition centre",
+    "type": "attraction",
+    "lat": 20.3059734,
+    "lon": 85.8243505,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Baramunda Bus Stand",
+    "type": "bus_station",
+    "lat": 20.2731407,
+    "lon": 85.7922703,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "DALATOLA BUS STAND",
+    "type": "bus_station",
+    "lat": 20.1400278,
+    "lon": 85.5102674,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "NEW BUS STAND",
+    "type": "bus_station",
+    "lat": 20.1747135,
+    "lon": 85.6142468,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "NIANMUHA BUS STOP",
+    "type": "bus_station",
+    "lat": 20.1382463,
+    "lon": 85.519013,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "PURUNA BUS STANDE",
+    "type": "bus_station",
+    "lat": 20.1868659,
+    "lon": 85.621162,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "AG Square",
+    "type": "highway",
+    "lat": 20.2659766,
+    "lon": 85.8301523,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 2
+  },
+  {
+    "name": "Acharya Vihar Square",
+    "type": "highway",
+    "lat": 20.2969696,
+    "lon": 85.8332624,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 3
+  },
+  {
+    "name": "CRP Square",
+    "type": "highway",
+    "lat": 20.2849829,
+    "lon": 85.8072767,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 2
+  },
+  {
+    "name": "Fire Station Square",
+    "type": "highway",
+    "lat": 20.279767,
+    "lon": 85.7991939,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 2
+  },
+  {
+    "name": "Jaydev Vihar Square",
+    "type": "highway",
+    "lat": 20.2953226,
+    "lon": 85.8248421,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 3
+  },
+  {
+    "name": "Kalpana Square",
+    "type": "highway",
+    "lat": 20.2560286,
+    "lon": 85.8400528,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 3
+  },
+  {
+    "name": "Master Canteen Square",
+    "type": "highway",
+    "lat": 20.2684846,
+    "lon": 85.8409026,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 3
+  },
+  {
+    "name": "Rajmahal Square",
+    "type": "highway",
+    "lat": 20.2616676,
+    "lon": 85.836644,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 3
+  },
+  {
+    "name": "Rasulgarh Square",
+    "type": "highway",
+    "lat": 20.2951652,
+    "lon": 85.8572528,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 3
+  },
+  {
+    "name": "Rupali Square",
+    "type": "highway",
+    "lat": 20.2895416,
+    "lon": 85.8428245,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override",
+    "popularity": 2
+  },
+  {
+    "name": "DN Regalia",
+    "type": "market",
+    "lat": 20.240886,
+    "lon": 85.7582299,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ekamra Haat",
+    "type": "market",
+    "lat": 20.2771118,
+    "lon": 85.8402838,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "override"
+  },
+  {
+    "name": "Gandamunda Hatt",
+    "type": "market",
+    "lat": 20.2537478,
+    "lon": 85.8064494,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "IIT Shoping Center",
+    "type": "market",
+    "lat": 20.1543565,
+    "lon": 85.6635869,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "SS The Mart",
+    "type": "market",
+    "lat": 20.2848561,
+    "lon": 85.8263988,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 20.1406571,
+    "lon": 85.5090712,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kala Bhoomi Odisha Crafts Museum",
+    "type": "museum",
+    "lat": 20.25213,
+    "lon": 85.8075541,
+    "wikidata": "Q55256163",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Odisha State Museum",
+    "type": "museum",
+    "lat": 20.2558788,
+    "lon": 85.8411761,
+    "wikidata": "Q7077853",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tribal Research Institute Museum",
+    "lat": 20.2562,
+    "lon": 85.8415,
+    "wikidata": "Q7840311",
+    "sitelinks": 6,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Gandhi Peace Center",
+    "type": "museum",
+    "lat": 20.2665639,
+    "lon": 85.7851515,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Regional Museum of Natural History",
+    "type": "museum",
+    "lat": 20.2994645,
+    "lon": 85.8317449,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bhubaneswar",
+    "type": "station",
+    "lat": 20.2667774,
+    "lon": 85.8435592,
+    "wikidata": "Q4902094",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhubaneswar New",
+    "type": "station",
+    "lat": 20.3815145,
+    "lon": 85.8354476,
+    "wikidata": "Q24942830",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khurda Road Junction",
+    "type": "station",
+    "lat": 20.1531141,
+    "lon": 85.7076331,
+    "wikidata": "Q6403068",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Balugaon",
+    "type": "station",
+    "lat": 19.7480397,
+    "lon": 85.2014998,
+    "wikidata": "Q25549112",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nirakarpur",
+    "type": "station",
+    "lat": 19.9915833,
+    "lon": 85.5297916,
+    "wikidata": "Q63371583",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lord Lingaraj Temple",
+    "type": "worship",
+    "lat": 20.238369,
+    "lon": 85.833719,
+    "wikidata": "Q2365530",
+    "sitelinks": 27,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mukteswar Temple",
+    "type": "worship",
+    "lat": 20.2426872,
+    "lon": 85.8405031,
+    "wikidata": "Q3635669",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Rajarani Temple",
+    "type": "worship",
+    "lat": 20.2434649,
+    "lon": 85.8435448,
+    "wikidata": "Q6507638",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ananta Basudeva Temple",
+    "type": "worship",
+    "lat": 20.2405801,
+    "lon": 85.8357258,
+    "wikidata": "Q2578551",
+    "sitelinks": 13,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Brahmeswar Temple",
+    "type": "worship",
+    "lat": 20.2394965,
+    "lon": 85.8517393,
+    "wikidata": "Q4955611",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  }
+]

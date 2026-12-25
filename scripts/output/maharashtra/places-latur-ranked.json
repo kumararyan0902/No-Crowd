@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Latur Airport",
+    "type": "airport",
+    "lat": 18.4127049,
+    "lon": 76.4653703,
+    "wikidata": "Q3529389",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Udgir Fort",
+    "lat": 18.4028,
+    "lon": 77.1178,
+    "wikidata": "Q7877186",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Ausa Fort",
+    "lat": 18.2411,
+    "lon": 76.49965,
+    "wikidata": "Q20639861",
+    "sitelinks": 2,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kharosa Leni",
+    "lat": 18.1594249,
+    "lon": 76.6781291,
+    "wikidata": "Q97142820",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bus Stand Udgir",
+    "type": "bus_station",
+    "lat": 18.3867149,
+    "lon": 77.1200117,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Latur Bus stand",
+    "type": "bus_station",
+    "lat": 18.4004068,
+    "lon": 76.5799875,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Majalgaon Bus Point",
+    "type": "bus_station",
+    "lat": 18.3983677,
+    "lon": 76.5729291,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "ST Workshop",
+    "type": "bus_station",
+    "lat": 18.4065377,
+    "lon": 76.566972,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shirur Anantpal Bus Stand",
+    "type": "bus_station",
+    "lat": 18.334041,
+    "lon": 76.8301381,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Abbas Complex",
+    "type": "market",
+    "lat": 18.4021999,
+    "lon": 76.5645523,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ausa Bajar Samiti",
+    "type": "market",
+    "lat": 18.2443236,
+    "lon": 76.5035393,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Galaxy Mall",
+    "type": "market",
+    "lat": 18.4022898,
+    "lon": 76.5645726,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Gul Market",
+    "type": "market",
+    "lat": 18.3964859,
+    "lon": 76.5822784,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Yuva Collection",
+    "type": "market",
+    "lat": 18.3869928,
+    "lon": 76.5666909,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Latur Road",
+    "type": "station",
+    "lat": 18.5064442,
+    "lon": 76.8451251,
+    "wikidata": "Q30623165",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Harangul",
+    "type": "station",
+    "lat": 18.390464,
+    "lon": 76.4958724,
+    "wikidata": "Q31296144",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ausa Road",
+    "type": "station",
+    "lat": 18.3783912,
+    "lon": 76.4076991,
+    "wikidata": "Q63355380",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhatangali",
+    "type": "station",
+    "lat": 18.4459325,
+    "lon": 76.6785598,
+    "wikidata": "Q63355702",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Udgir",
+    "type": "station",
+    "lat": 18.3908529,
+    "lon": 77.1098789,
+    "wikidata": "Q63355634",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Atmaram Maharaj Mandir",
+    "type": "worship",
+    "lat": 18.1993461,
+    "lon": 76.6477901,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Ganeshnath temple",
+    "type": "worship",
+    "lat": 18.2537765,
+    "lon": 76.5000607,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nilkantheshwar Temple",
+    "type": "worship",
+    "lat": 18.0419722,
+    "lon": 76.5711326,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pavansuth Hanuman Mandir",
+    "type": "worship",
+    "lat": 18.4062248,
+    "lon": 76.5479554,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shri Balaji Temple",
+    "type": "worship",
+    "lat": 18.3484772,
+    "lon": 76.8686563,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

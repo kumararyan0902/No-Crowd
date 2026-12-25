@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Kishangarh Airport",
+    "type": "airport",
+    "lat": 26.5869643,
+    "lng": 74.812602,
+    "popularity": 3
+  },
+  {
+    "name": "Adhai-din-ka-Jhonpra",
+    "type": "attraction",
+    "lat": 26.4552903,
+    "lng": 74.6253483,
+    "popularity": 3
+  },
+  {
+    "name": "Ana Sagar Lake",
+    "type": "attraction",
+    "lat": 26.475,
+    "lng": 74.625,
+    "popularity": 3
+  },
+  {
+    "name": "Taragarh Fort",
+    "type": "attraction",
+    "lat": 26.4419267,
+    "lng": 74.6178626,
+    "popularity": 3
+  },
+  {
+    "name": "Nasiyan Jain Temple",
+    "type": "attraction",
+    "lat": 26.4638873,
+    "lng": 74.6320616,
+    "popularity": 2
+  },
+  {
+    "name": "Akbar's Fort",
+    "type": "attraction",
+    "lat": 26.4607,
+    "lng": 74.6335,
+    "popularity": 2
+  },
+  {
+    "name": "Ajmer Bus Stand",
+    "type": "bus_station",
+    "lat": 26.4689596,
+    "lng": 74.6442612,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 26.3033285,
+    "lng": 74.7335781,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 25.9719647,
+    "lng": 75.1515256,
+    "popularity": 2
+  },
+  {
+    "name": "Pushkar bus stand",
+    "type": "bus_station",
+    "lat": 26.492362,
+    "lng": 74.5528238,
+    "popularity": 2
+  },
+  {
+    "name": "Savitri Mata Ropeway",
+    "type": "bus_station",
+    "lat": 26.4804146,
+    "lng": 74.5443552,
+    "popularity": 2
+  },
+  {
+    "name": "Camel Market",
+    "type": "market",
+    "lat": 26.4882784,
+    "lng": 74.54348,
+    "popularity": 1
+  },
+  {
+    "name": "City Square Mall",
+    "type": "market",
+    "lat": 26.5146721,
+    "lng": 74.6339789,
+    "popularity": 1
+  },
+  {
+    "name": "Dmart",
+    "type": "market",
+    "lat": 26.5662578,
+    "lng": 74.8197807,
+    "popularity": 1
+  },
+  {
+    "name": "Akbar's Fort & Museum",
+    "type": "museum",
+    "lat": 26.4607298,
+    "lng": 74.6336911,
+    "popularity": 1
+  },
+  {
+    "name": "Ajmer Junction",
+    "type": "station",
+    "lat": 26.4563356,
+    "lng": 74.6373478,
+    "popularity": 2
+  },
+  {
+    "name": "Daurai",
+    "type": "station",
+    "lat": 26.3956967,
+    "lng": 74.6193143,
+    "popularity": 2
+  },
+  {
+    "name": "Kishangarh",
+    "type": "station",
+    "lat": 26.575597,
+    "lng": 74.8248771,
+    "popularity": 2
+  },
+  {
+    "name": "Madar Junction",
+    "type": "station",
+    "lat": 26.4628698,
+    "lng": 74.6850428,
+    "popularity": 2
+  },
+  {
+    "name": "Nasirabad",
+    "type": "station",
+    "lat": 26.2950699,
+    "lng": 74.7173813,
+    "popularity": 2
+  },
+  {
+    "name": "Dargah-e-Khawaja Garib Nawaz Hazrat Moinuddin Chishti (RAH) - Ajmer Sharif",
+    "type": "place_of_worship",
+    "lat": 26.4563076,
+    "lng": 74.6279567,
+    "popularity": 3
+  },
+  {
+    "name": "Brahma Temple",
+    "type": "place_of_worship",
+    "lat": 26.487325,
+    "lng": 74.5489282,
+    "popularity": 3
+  },
+  {
+    "name": "Toda and Digambaro Ki Jain Chhatries",
+    "type": "place_of_worship",
+    "lat": 26.4891667,
+    "lng": 74.6316667,
+    "popularity": 2
+  },
+  {
+    "name": "Baba Ramdev Ji Temple",
+    "type": "place_of_worship",
+    "lat": 26.5777595,
+    "lng": 74.8385596,
+    "popularity": 1
+  },
+  {
+    "name": "Mominan Masjid",
+    "type": "place_of_worship",
+    "lat": 26.0622677,
+    "lng": 75.0131764,
+    "popularity": 1
+  }
+]

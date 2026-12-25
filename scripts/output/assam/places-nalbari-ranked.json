@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Nalbari",
+    "type": "station",
+    "lat": 26.4506915,
+    "lon": 91.4388694,
+    "wikidata": "Q15260860",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ghograpar",
+    "type": "station",
+    "lat": 26.4511473,
+    "lon": 91.5288433,
+    "wikidata": "Q31295171",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kaithalkuchi",
+    "type": "station",
+    "lat": 26.4508759,
+    "lon": 91.3434365,
+    "wikidata": "Q31298172",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Tihu",
+    "type": "station",
+    "lat": 26.4716298,
+    "lon": 91.2682154,
+    "wikidata": "Q63370088",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bileswar Temple",
+    "lat": 26.3818333,
+    "lon": 91.3526111,
+    "wikidata": "Q25681760",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Beno Nomaya",
+    "type": "worship",
+    "lat": 26.4985174,
+    "lon": 91.3678543,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

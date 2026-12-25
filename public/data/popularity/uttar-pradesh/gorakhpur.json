@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Gorakhpur Airport",
+    "type": "airport",
+    "lat": 26.7331535,
+    "lng": 83.4613108,
+    "popularity": 3
+  },
+  {
+    "name": "Shaheed Ashfaq Ullah Khan Prani Udyan",
+    "type": "attraction",
+    "lat": 26.7192557,
+    "lng": 83.4084214,
+    "popularity": 2
+  },
+  {
+    "name": "gorakhpur haat",
+    "type": "attraction",
+    "lat": 26.7542828,
+    "lng": 83.3743396,
+    "popularity": 1
+  },
+  {
+    "name": "Baranas Bus to Varanasi",
+    "type": "bus_station",
+    "lat": 26.7470136,
+    "lng": 83.3753018,
+    "popularity": 2
+  },
+  {
+    "name": "Bus to Varanasi",
+    "type": "bus_station",
+    "lat": 26.7468176,
+    "lng": 83.3751325,
+    "popularity": 2
+  },
+  {
+    "name": "Baldev Plaza",
+    "type": "market",
+    "lat": 26.7539732,
+    "lng": 83.3709474,
+    "popularity": 3
+  },
+  {
+    "name": "City Mall",
+    "type": "market",
+    "lat": 26.7533522,
+    "lng": 83.3751716,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 26.7661662,
+    "lng": 83.3455354,
+    "popularity": 1
+  },
+  {
+    "name": "Market Area",
+    "type": "market",
+    "lat": 26.7661876,
+    "lng": 83.3450881,
+    "popularity": 1
+  },
+  {
+    "name": "Shivoy Mart",
+    "type": "market",
+    "lat": 26.7230653,
+    "lng": 83.39001,
+    "popularity": 1
+  },
+  {
+    "name": "Gorakhpur Junction",
+    "type": "station",
+    "lat": 26.7596666,
+    "lng": 83.3819746,
+    "popularity": 3
+  },
+  {
+    "name": "Gorakhpur Cantonment",
+    "type": "station",
+    "lat": 26.7510892,
+    "lng": 83.4185338,
+    "popularity": 2
+  },
+  {
+    "name": "Chauri Chaura",
+    "type": "station",
+    "lat": 26.645012,
+    "lng": 83.5873104,
+    "popularity": 2
+  },
+  {
+    "name": "Domingarh",
+    "type": "station",
+    "lat": 26.7650138,
+    "lng": 83.3412713,
+    "popularity": 2
+  },
+  {
+    "name": "Sihapar Halt",
+    "type": "station",
+    "lat": 26.7583219,
+    "lng": 83.1651848,
+    "popularity": 2
+  },
+  {
+    "name": "Gorakhnath Temple",
+    "type": "place_of_worship",
+    "lat": 26.7739516,
+    "lng": 83.3577455,
+    "popularity": 2
+  },
+  {
+    "name": "Makki Masjid",
+    "type": "place_of_worship",
+    "lat": 26.77,
+    "lng": 83.3586111,
+    "popularity": 2
+  },
+  {
+    "name": "Bhora Baba Temple",
+    "type": "place_of_worship",
+    "lat": 26.5146328,
+    "lng": 83.2083786,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 26.7588116,
+    "lng": 83.4046088,
+    "popularity": 1
+  },
+  {
+    "name": "KALI MANDIR;KINDER GARDEN",
+    "type": "place_of_worship",
+    "lat": 26.7724487,
+    "lng": 83.4061862,
+    "popularity": 1
+  }
+]

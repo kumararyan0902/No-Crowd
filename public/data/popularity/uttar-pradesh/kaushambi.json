@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Bus Station Bharwari",
+    "type": "bus_station",
+    "lat": 25.5456173,
+    "lng": 81.4800888,
+    "popularity": 2
+  },
+  {
+    "name": "Bharwari",
+    "type": "station",
+    "lat": 25.5597881,
+    "lng": 81.4903477,
+    "popularity": 2
+  },
+  {
+    "name": "Bidanpur",
+    "type": "station",
+    "lat": 25.5851186,
+    "lng": 81.442131,
+    "popularity": 2
+  },
+  {
+    "name": "Bharwari Railway Station",
+    "type": "station",
+    "lat": 25.5596303,
+    "lng": 81.4911548,
+    "popularity": 2
+  },
+  {
+    "name": "Manoharganj",
+    "type": "station",
+    "lat": 25.5245019,
+    "lng": 81.558223,
+    "popularity": 2
+  },
+  {
+    "name": "Sirathu",
+    "type": "station",
+    "lat": 25.6488883,
+    "lng": 81.320152,
+    "popularity": 2
+  },
+  {
+    "name": "Chaura Mandir Singhiya",
+    "type": "place_of_worship",
+    "lat": 25.5570433,
+    "lng": 81.4770234,
+    "popularity": 1
+  },
+  {
+    "name": "Gayatri Mandir Bharwari",
+    "type": "place_of_worship",
+    "lat": 25.5610965,
+    "lng": 81.4910064,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid, Saiyed Sarawan",
+    "type": "place_of_worship",
+    "lat": 25.4893792,
+    "lng": 81.6271822,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Janki Mandir Bharwari",
+    "type": "place_of_worship",
+    "lat": 25.5662024,
+    "lng": 81.4893846,
+    "popularity": 1
+  },
+  {
+    "name": "Sheetla Mata Shaktipeeth, Kada",
+    "type": "place_of_worship",
+    "lat": 25.7086736,
+    "lng": 81.3622332,
+    "popularity": 1
+  }
+]

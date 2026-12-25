@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Nashik International Airport",
+    "type": "airport",
+    "lat": 20.1134525,
+    "lng": 73.8963999,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhinagar Army Airfield",
+    "type": "airport",
+    "lat": 19.965026,
+    "lng": 73.8085611,
+    "popularity": 2
+  },
+  {
+    "name": "Ojhar Air Force Station",
+    "type": "airport",
+    "lat": 20.1142131,
+    "lng": 73.9257691,
+    "popularity": 2
+  },
+  {
+    "name": "Vijay Nagar Airstrip",
+    "type": "airport",
+    "lat": 19.8835394,
+    "lng": 73.8396262,
+    "popularity": 2
+  },
+  {
+    "name": "Pandav Leni Caves",
+    "type": "attraction",
+    "lat": 19.9405513,
+    "lng": 73.7496264,
+    "popularity": 3
+  },
+  {
+    "name": "Harihar Fort",
+    "type": "attraction",
+    "lat": 19.904972,
+    "lng": 73.472,
+    "popularity": 3
+  },
+  {
+    "name": "Achala Fort",
+    "type": "attraction",
+    "lat": 20.4317222,
+    "lng": 73.81525,
+    "popularity": 2
+  },
+  {
+    "name": "Kavnai Fort",
+    "type": "attraction",
+    "lat": 19.773083,
+    "lng": 73.619389,
+    "popularity": 2
+  },
+  {
+    "name": "Kulang Fort",
+    "type": "attraction",
+    "lat": 19.5949807,
+    "lng": 73.6364865,
+    "popularity": 2
+  },
+  {
+    "name": "Nashik Road Railway Station",
+    "type": "bus_station",
+    "lat": 19.9481228,
+    "lng": 73.8412959,
+    "popularity": 2
+  },
+  {
+    "name": "Nimani Bus Station",
+    "type": "bus_station",
+    "lat": 20.0117604,
+    "lng": 73.7968414,
+    "popularity": 2
+  },
+  {
+    "name": "Niphad Bus Station",
+    "type": "bus_station",
+    "lat": 20.0765096,
+    "lng": 74.1089151,
+    "popularity": 2
+  },
+  {
+    "name": "Trimbak",
+    "type": "bus_station",
+    "lat": 19.9344279,
+    "lng": 73.5315762,
+    "popularity": 2
+  },
+  {
+    "name": "Trimbakeshwar Bus Depot",
+    "type": "bus_station",
+    "lat": 19.9381546,
+    "lng": 73.5363486,
+    "popularity": 2
+  },
+  {
+    "name": "Big Bazzar",
+    "type": "market",
+    "lat": 20.0053325,
+    "lng": 73.7662921,
+    "popularity": 1
+  },
+  {
+    "name": "Karda Constructions- Mega Commercial & Residential Projects",
+    "type": "market",
+    "lat": 19.9585083,
+    "lng": 73.8324983,
+    "popularity": 1
+  },
+  {
+    "name": "Nashik City Center Mall",
+    "type": "market",
+    "lat": 19.9905604,
+    "lng": 73.7614325,
+    "popularity": 1
+  },
+  {
+    "name": "Onion Market Ground",
+    "type": "market",
+    "lat": 20.0837398,
+    "lng": 74.1085592,
+    "popularity": 1
+  },
+  {
+    "name": "Sanjeev Nagar Vegetable Market",
+    "type": "market",
+    "lat": 19.9696665,
+    "lng": 73.7296078,
+    "popularity": 1
+  },
+  {
+    "name": "Coin Museum",
+    "type": "museum",
+    "lat": 19.9576757,
+    "lng": 73.6107481,
+    "popularity": 2
+  },
+  {
+    "name": "Pragati Aerospace Museum",
+    "type": "museum",
+    "lat": 20.1027778,
+    "lng": 73.949,
+    "popularity": 2
+  },
+  {
+    "name": "Swatantryaveer Savarkar Janmasthan Wada Bhagur",
+    "type": "museum",
+    "lat": 19.8753004,
+    "lng": 73.8333893,
+    "popularity": 1
+  },
+  {
+    "name": "Yashwantrao Chavan Planetarium",
+    "type": "museum",
+    "lat": 19.9959393,
+    "lng": 73.7750516,
+    "popularity": 1
+  },
+  {
+    "name": "Manmad Junction",
+    "type": "station",
+    "lat": 20.2501817,
+    "lng": 74.439395,
+    "popularity": 2
+  },
+  {
+    "name": "Nashik Road",
+    "type": "station",
+    "lat": 19.9480582,
+    "lng": 73.8420837,
+    "popularity": 2
+  },
+  {
+    "name": "Ankaikila",
+    "type": "station",
+    "lat": 20.1828402,
+    "lng": 74.4377106,
+    "popularity": 2
+  },
+  {
+    "name": "Igatpuri",
+    "type": "station",
+    "lat": 19.6944394,
+    "lng": 73.5638878,
+    "popularity": 2
+  },
+  {
+    "name": "Devlali",
+    "type": "station",
+    "lat": 19.8965492,
+    "lng": 73.8367402,
+    "popularity": 2
+  },
+  {
+    "name": "Trimbakeshwar Temple",
+    "type": "place_of_worship",
+    "lat": 19.9321202,
+    "lng": 73.5307549,
+    "popularity": 3
+  },
+  {
+    "name": "Mangi-Tungi",
+    "type": "place_of_worship",
+    "lat": 20.58,
+    "lng": 74.22,
+    "popularity": 2
+  },
+  {
+    "name": "Saptashurngi",
+    "type": "place_of_worship",
+    "lat": 20.3915913,
+    "lng": 73.9069383,
+    "popularity": 2
+  },
+  {
+    "name": "Gajpanth",
+    "type": "place_of_worship",
+    "lat": 20.0630539,
+    "lng": 73.7924618,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Gondeshwar Temple",
+    "type": "place_of_worship",
+    "lat": 19.8513684,
+    "lng": 74.0019227,
+    "popularity": 2
+  }
+]

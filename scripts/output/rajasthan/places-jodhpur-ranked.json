@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Jodhpur Airport",
+    "type": "airport",
+    "lat": 26.262838,
+    "lon": 73.0524368,
+    "wikidata": "Q2902692",
+    "sitelinks": 20,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jodhpur Airbase",
+    "type": "airport",
+    "lat": 26.2514367,
+    "lon": 73.050324,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chand bawri",
+    "type": "attraction",
+    "lat": 26.2978176,
+    "lon": 73.0152739,
+    "wikidata": "Q2273412",
+    "sitelinks": 33,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mehrangarh",
+    "type": "attraction",
+    "lat": 26.2980001,
+    "lon": 73.0183674,
+    "wikidata": "Q1483099",
+    "sitelinks": 30,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Osiyan",
+    "type": "attraction",
+    "lat": 26.725492,
+    "lon": 72.9087974,
+    "wikidata": "Q7106673",
+    "sitelinks": 9,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kaylana Lake",
+    "lat": 26.2854778,
+    "lon": 72.9661863,
+    "wikidata": "Q6380618",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Mandore Fort",
+    "lat": 26.3538889,
+    "lon": 73.0319444,
+    "wikidata": "Q97577184",
+    "sitelinks": 1,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bhadwasiya bus stand",
+    "type": "bus_station",
+    "lat": 26.3130219,
+    "lon": 73.0433632,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bus Stop Osian",
+    "type": "bus_station",
+    "lat": 26.7301998,
+    "lon": 72.9061736,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jodhpur Bus Stand",
+    "type": "bus_station",
+    "lat": 26.29299,
+    "lon": 73.0400025,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mathania Bus Station",
+    "type": "bus_station",
+    "lat": 26.5296422,
+    "lon": 72.9805648,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "main bus station Bucheti",
+    "type": "bus_station",
+    "lat": 26.5270955,
+    "lon": 73.3042532,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Blue City Mall",
+    "type": "market",
+    "lat": 26.2837492,
+    "lon": 73.0379767,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kapda Bazaar",
+    "type": "market",
+    "lat": 26.293698,
+    "lon": 73.0174761,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mohanlal Verhomal (MV) Spices",
+    "type": "market",
+    "lat": 26.2952242,
+    "lon": 73.02329,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sardar market",
+    "type": "market",
+    "lat": 26.2948104,
+    "lon": 73.0238553,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "inox building",
+    "type": "market",
+    "lat": 26.2894096,
+    "lon": 73.0287736,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Arna Jharna Museum",
+    "lat": 26.2964941,
+    "lon": 72.8951428,
+    "wikidata": "Q120799028",
+    "sitelinks": 4,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Devtaon Ki Sal and Hall of Heroes",
+    "type": "museum",
+    "lat": 26.3522227,
+    "lon": 73.0329223,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sardar Government Museum",
+    "type": "museum",
+    "lat": 26.2918318,
+    "lon": 73.032263,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "State Museum Mandor",
+    "type": "museum",
+    "lat": 26.3527405,
+    "lon": 73.0326026,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Umaid Bhawan Palace",
+    "type": "museum",
+    "lat": 26.2807207,
+    "lon": 73.0477046,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jodhpur",
+    "type": "station",
+    "lat": 26.2838568,
+    "lon": 73.0226947,
+    "wikidata": "Q16892939",
+    "sitelinks": 11,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Basni",
+    "type": "station",
+    "lat": 26.2230285,
+    "lon": 73.0108387,
+    "wikidata": "Q24949142",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Banar",
+    "type": "station",
+    "lat": 26.3395264,
+    "lon": 73.1470625,
+    "wikidata": "Q24949150",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bilara",
+    "type": "station",
+    "lat": 26.1861475,
+    "lon": 73.7000078,
+    "wikidata": "Q85747184",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhagat Ki Kothi",
+    "type": "station",
+    "lat": 26.2507959,
+    "lon": 73.0145331,
+    "wikidata": "Q16971508",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sahay Mata Mandir",
+    "type": "worship",
+    "lat": 26.7260972,
+    "lon": 72.9122892,
+    "wikidata": "Q7396764",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mahavari",
+    "type": "worship",
+    "lat": 26.7240344,
+    "lon": 72.9094506,
+    "wikidata": "Q60147993",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hari-Har Temple-1",
+    "lat": 26.7230556,
+    "lon": 72.9144444,
+    "wikidata": "Q97119556",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Surya Temple",
+    "lat": 26.7238889,
+    "lon": 72.9119444,
+    "wikidata": "Q97119559",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bhesad Mata Mandir",
+    "type": "worship",
+    "lat": 26.3237644,
+    "lon": 73.6714508,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Aliabad Sarai",
+    "type": "attraction",
+    "lat": 33.6416235,
+    "lng": 74.5833717,
+    "popularity": 1
+  },
+  {
+    "name": "Laroo Bus Stand",
+    "type": "bus_station",
+    "lat": 33.6542755,
+    "lng": 75.0260251,
+    "popularity": 2
+  },
+  {
+    "name": "Main Bus stand",
+    "type": "bus_station",
+    "lat": 33.6459655,
+    "lng": 75.0145235,
+    "popularity": 2
+  },
+  {
+    "name": "Qazigund Bus Stand",
+    "type": "bus_station",
+    "lat": 33.6470592,
+    "lng": 75.0213329,
+    "popularity": 2
+  },
+  {
+    "name": "Fruit and Vegetable Market",
+    "type": "market",
+    "lat": 33.6468457,
+    "lng": 75.0275636,
+    "popularity": 1
+  },
+  {
+    "name": "Anantnag",
+    "type": "station",
+    "lat": 33.7385845,
+    "lng": 75.1074346,
+    "popularity": 2
+  },
+  {
+    "name": "Jamia Masjid Paniwah",
+    "type": "place_of_worship",
+    "lat": 33.6767381,
+    "lng": 75.0217898,
+    "popularity": 1
+  },
+  {
+    "name": "Kani Masheed",
+    "type": "place_of_worship",
+    "lat": 33.6761396,
+    "lng": 75.0219174,
+    "popularity": 1
+  },
+  {
+    "name": "Khose Masjid",
+    "type": "place_of_worship",
+    "lat": 33.6772579,
+    "lng": 75.0234688,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Abu Bakr",
+    "type": "place_of_worship",
+    "lat": 33.6760675,
+    "lng": 75.024861,
+    "popularity": 1
+  },
+  {
+    "name": "Syed Afzal Saebni",
+    "type": "place_of_worship",
+    "lat": 33.6769798,
+    "lng": 75.021629,
+    "popularity": 1
+  }
+]

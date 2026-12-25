@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Bareilly Air Force Station",
+    "type": "airport",
+    "lat": 28.4209772,
+    "lng": 79.4472413,
+    "popularity": 3
+  },
+  {
+    "name": "Ahikshetra Castle",
+    "type": "attraction",
+    "lat": 28.3727548,
+    "lng": 79.1387783,
+    "popularity": 1
+  },
+  {
+    "name": "Fort of Ramnagar (Temple Mound)",
+    "type": "attraction",
+    "lat": 28.372792,
+    "lng": 79.1347,
+    "popularity": 1
+  },
+  {
+    "name": "Roadways Bus Stand",
+    "type": "bus_station",
+    "lat": 28.3582747,
+    "lng": 79.4189796,
+    "popularity": 2
+  },
+  {
+    "name": "Satellite Bus Station",
+    "type": "bus_station",
+    "lat": 28.3512891,
+    "lng": 79.4394361,
+    "popularity": 2
+  },
+  {
+    "name": "Phoenix United",
+    "type": "market",
+    "lat": 28.3946936,
+    "lng": 79.4568786,
+    "popularity": 1
+  },
+  {
+    "name": "bareilly mandi",
+    "type": "market",
+    "lat": 28.3895976,
+    "lng": 79.4401441,
+    "popularity": 1
+  },
+  {
+    "name": "Bareilly Junction",
+    "type": "station",
+    "lat": 28.3381037,
+    "lng": 79.4102663,
+    "popularity": 2
+  },
+  {
+    "name": "Bareilly Cantt. Junction (Chanehti)",
+    "type": "station",
+    "lat": 28.3109241,
+    "lng": 79.4275345,
+    "popularity": 2
+  },
+  {
+    "name": "Bareilly City",
+    "type": "station",
+    "lat": 28.3562014,
+    "lng": 79.4031723,
+    "popularity": 2
+  },
+  {
+    "name": "Baheri",
+    "type": "station",
+    "lat": 28.7781228,
+    "lng": 79.500543,
+    "popularity": 2
+  },
+  {
+    "name": "Izatnagar Junction",
+    "type": "station",
+    "lat": 28.3888591,
+    "lng": 79.4213891,
+    "popularity": 2
+  },
+  {
+    "name": "Baba Gopeshwar Nath Mandir",
+    "type": "place_of_worship",
+    "lat": 28.3927213,
+    "lng": 79.4427928,
+    "popularity": 1
+  },
+  {
+    "name": "Christ Methodist Church",
+    "type": "place_of_worship",
+    "lat": 28.3499572,
+    "lng": 79.4201817,
+    "popularity": 1
+  },
+  {
+    "name": "SANTOSHI MATA MANDIR",
+    "type": "place_of_worship",
+    "lat": 28.3840275,
+    "lng": 79.3980708,
+    "popularity": 1
+  }
+]

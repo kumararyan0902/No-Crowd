@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Cholavaram Airstrip",
+    "type": "airport",
+    "lat": 13.2082486,
+    "lng": 80.1488943,
+    "popularity": 2
+  },
+  {
+    "name": "Gudiyam Caves",
+    "type": "attraction",
+    "lat": 13.2879978,
+    "lng": 79.8086709,
+    "popularity": 2
+  },
+  {
+    "name": "EVP World Amusement Park",
+    "type": "attraction",
+    "lat": 13.0342207,
+    "lng": 80.0468438,
+    "popularity": 1
+  },
+  {
+    "name": "New Dutch Cemetery",
+    "type": "attraction",
+    "lat": 13.418752,
+    "lng": 80.3151952,
+    "popularity": 1
+  },
+  {
+    "name": "Queensland Amusement Park",
+    "type": "attraction",
+    "lat": 13.031305,
+    "lng": 80.0276094,
+    "popularity": 1
+  },
+  {
+    "name": "Calm Beach",
+    "type": "beach",
+    "lat": 13.4079683,
+    "lng": 80.3288334,
+    "popularity": 1
+  },
+  {
+    "name": "Green Beach",
+    "type": "beach",
+    "lat": 13.3634355,
+    "lng": 80.338449,
+    "popularity": 1
+  },
+  {
+    "name": "Koraikuppam Beach",
+    "type": "beach",
+    "lat": 13.3823151,
+    "lng": 80.3335171,
+    "popularity": 1
+  },
+  {
+    "name": "Pulicat Beach",
+    "type": "beach",
+    "lat": 13.4209255,
+    "lng": 80.3283291,
+    "popularity": 1
+  },
+  {
+    "name": "Avadi MTC Terminus",
+    "type": "bus_station",
+    "lat": 13.1200505,
+    "lng": 80.1021281,
+    "popularity": 2
+  },
+  {
+    "name": "Pattabiram Bus Depo",
+    "type": "bus_station",
+    "lat": 13.1229982,
+    "lng": 80.0611578,
+    "popularity": 2
+  },
+  {
+    "name": "Podaturpet bus stand",
+    "type": "bus_station",
+    "lat": 13.2832683,
+    "lng": 79.4836857,
+    "popularity": 2
+  },
+  {
+    "name": "Pulicat Bus Stand",
+    "type": "bus_station",
+    "lat": 13.4177224,
+    "lng": 80.313942,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruverkadu Bus Depot",
+    "type": "bus_station",
+    "lat": 13.0695846,
+    "lng": 80.1240223,
+    "popularity": 2
+  },
+  {
+    "name": "Avadi Market",
+    "type": "market",
+    "lat": 13.1168202,
+    "lng": 80.1032372,
+    "popularity": 1
+  },
+  {
+    "name": "Avadi Municipality Fish Market",
+    "type": "market",
+    "lat": 13.1166432,
+    "lng": 80.0640464,
+    "popularity": 1
+  },
+  {
+    "name": "Pulicat FIsh Market",
+    "type": "market",
+    "lat": 13.4194939,
+    "lng": 80.318369,
+    "popularity": 1
+  },
+  {
+    "name": "AARDE Pulicat Museum",
+    "type": "museum",
+    "lat": 13.4196041,
+    "lng": 80.3152305,
+    "popularity": 1
+  },
+  {
+    "name": "Ponneri",
+    "type": "station",
+    "lat": 13.3323374,
+    "lng": 80.1988838,
+    "popularity": 2
+  },
+  {
+    "name": "Avadi",
+    "type": "station",
+    "lat": 13.1182744,
+    "lng": 80.1015427,
+    "popularity": 2
+  },
+  {
+    "name": "Thirumullaivoyal",
+    "type": "station",
+    "lat": 13.115319,
+    "lng": 80.1371368,
+    "popularity": 2
+  },
+  {
+    "name": "Tiruvallur",
+    "type": "station",
+    "lat": 13.1161924,
+    "lng": 79.9121601,
+    "popularity": 2
+  },
+  {
+    "name": "Annanur",
+    "type": "station",
+    "lat": 13.1163563,
+    "lng": 80.1269127,
+    "popularity": 2
+  },
+  {
+    "name": "Arulmigu Thiruthani Murugan Temple",
+    "type": "place_of_worship",
+    "lat": 13.171953,
+    "lng": 79.6037797,
+    "popularity": 2
+  },
+  {
+    "name": "Bhaktavatsala Perumal Temple, Thirunindravur",
+    "type": "place_of_worship",
+    "lat": 13.1113889,
+    "lng": 80.0261111,
+    "popularity": 2
+  },
+  {
+    "name": "Veeraraghava Swamy temple",
+    "type": "place_of_worship",
+    "lat": 13.1433756,
+    "lng": 79.9067946,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvalangaadu Vadaranyeshwarar Temple",
+    "type": "place_of_worship",
+    "lat": 13.1300329,
+    "lng": 79.7748669,
+    "popularity": 2
+  },
+  {
+    "name": "Vedhapureeswarar Temple - Thiruverkadu",
+    "type": "place_of_worship",
+    "lat": 13.0716113,
+    "lng": 80.1147984,
+    "popularity": 2
+  }
+]

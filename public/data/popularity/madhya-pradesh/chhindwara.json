@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Imlikheda Airstrip",
+    "type": "airport",
+    "lat": 22.0018673,
+    "lng": 78.9181771,
+    "popularity": 2
+  },
+  {
+    "name": "Deogarh Fort",
+    "type": "attraction",
+    "lat": 21.8827778,
+    "lng": 78.7327778,
+    "popularity": 2
+  },
+  {
+    "name": "Chhindwara Bus Stand",
+    "type": "bus_station",
+    "lat": 22.0580953,
+    "lng": 78.9380484,
+    "popularity": 2
+  },
+  {
+    "name": "Neelkamal Mall",
+    "type": "market",
+    "lat": 22.198979,
+    "lng": 78.7584676,
+    "popularity": 1
+  },
+  {
+    "name": "Tribal Museum Chhindwara",
+    "type": "museum",
+    "lat": 22.0711775,
+    "lng": 78.9399907,
+    "popularity": 1
+  },
+  {
+    "name": "Chhindwara Junction",
+    "type": "station",
+    "lat": 22.0578229,
+    "lng": 78.953772,
+    "popularity": 2
+  },
+  {
+    "name": "Junnordeo",
+    "type": "station",
+    "lat": 22.1913612,
+    "lng": 78.5921339,
+    "popularity": 2
+  },
+  {
+    "name": "Khirsadoh",
+    "type": "station",
+    "lat": 22.1764703,
+    "lng": 78.7734325,
+    "popularity": 2
+  },
+  {
+    "name": "Bhandarkund",
+    "type": "station",
+    "lat": 21.8362616,
+    "lng": 78.9184378,
+    "popularity": 2
+  },
+  {
+    "name": "Hirdagarh",
+    "type": "station",
+    "lat": 22.1422333,
+    "lng": 78.5168853,
+    "popularity": 2
+  },
+  {
+    "name": "Kali Bari Chhindwara",
+    "type": "place_of_worship",
+    "lat": 22.07,
+    "lng": 78.93,
+    "popularity": 2
+  },
+  {
+    "name": "Mosque",
+    "type": "place_of_worship",
+    "lat": 21.8835632,
+    "lng": 78.7321421,
+    "popularity": 1
+  }
+]

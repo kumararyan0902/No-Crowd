@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Ulaw Aerodrome",
+    "type": "airport",
+    "lat": 25.4278751,
+    "lng": 86.0883199,
+    "popularity": 2
+  },
+  {
+    "name": "Jaimangalgarh",
+    "type": "attraction",
+    "lat": 25.5927526,
+    "lng": 86.1611406,
+    "popularity": 1
+  },
+  {
+    "name": "chaudhary tour and tour",
+    "type": "attraction",
+    "lat": 25.4171368,
+    "lng": 86.1226589,
+    "popularity": 1
+  },
+  {
+    "name": "begusarai bus station",
+    "type": "bus_station",
+    "lat": 25.423457,
+    "lng": 86.1328545,
+    "popularity": 2
+  },
+  {
+    "name": "samsa bus",
+    "type": "bus_station",
+    "lat": 25.6230038,
+    "lng": 85.9278213,
+    "popularity": 2
+  },
+  {
+    "name": "Kushwaha market",
+    "type": "market",
+    "lat": 25.5713298,
+    "lng": 86.0505404,
+    "popularity": 1
+  },
+  {
+    "name": "Suryapura market",
+    "type": "market",
+    "lat": 25.5814253,
+    "lng": 86.0490084,
+    "popularity": 1
+  },
+  {
+    "name": "fancy market",
+    "type": "market",
+    "lat": 25.5791151,
+    "lng": 86.050484,
+    "popularity": 1
+  },
+  {
+    "name": "Barauni Junction",
+    "type": "station",
+    "lat": 25.4629595,
+    "lng": 85.9879088,
+    "popularity": 2
+  },
+  {
+    "name": "Begu Sarai",
+    "type": "station",
+    "lat": 25.4251083,
+    "lng": 86.1345112,
+    "popularity": 2
+  },
+  {
+    "name": "Lakhminia",
+    "type": "station",
+    "lat": 25.4260431,
+    "lng": 86.3100328,
+    "popularity": 2
+  },
+  {
+    "name": "Sahibpur Kamal Junction",
+    "type": "station",
+    "lat": 25.4270239,
+    "lng": 86.4003789,
+    "popularity": 2
+  },
+  {
+    "name": "Bachwara Junction",
+    "type": "station",
+    "lat": 25.5836747,
+    "lng": 85.8986798,
+    "popularity": 2
+  },
+  {
+    "name": "Raja salesh mandir",
+    "type": "place_of_worship",
+    "lat": 25.6044685,
+    "lng": 85.9500223,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Janki Thakurbari Bandwar",
+    "type": "place_of_worship",
+    "lat": 25.507408,
+    "lng": 86.1573622,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir Dahiya",
+    "type": "place_of_worship",
+    "lat": 25.5377459,
+    "lng": 86.0097757,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Temple",
+    "type": "place_of_worship",
+    "lat": 25.4267469,
+    "lng": 86.1136417,
+    "popularity": 1
+  },
+  {
+    "name": "kali mandir",
+    "type": "place_of_worship",
+    "lat": 25.624555,
+    "lng": 85.9247365,
+    "popularity": 1
+  }
+]

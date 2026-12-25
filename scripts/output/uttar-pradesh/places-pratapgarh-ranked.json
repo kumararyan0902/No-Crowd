@@ -1,0 +1,119 @@
+[
+  {
+    "name": "Benti Airstrip",
+    "type": "airport",
+    "lat": 25.6740176,
+    "lon": 81.493211,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Prithviganj Airstrap",
+    "type": "airport",
+    "lat": 25.8549524,
+    "lon": 82.024881,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "bazar",
+    "type": "market",
+    "lat": 25.8520758,
+    "lon": 81.4340795,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pratapgarh Junction",
+    "type": "station",
+    "lat": 25.9115884,
+    "lon": 82.0007886,
+    "wikidata": "Q30646682",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Antu",
+    "type": "station",
+    "lat": 26.0551621,
+    "lon": 81.897788,
+    "wikidata": "Q48733108",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhupia Mau",
+    "type": "station",
+    "lat": 25.875223,
+    "lon": 81.970286,
+    "wikidata": "Q25549385",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bishnathganj",
+    "type": "station",
+    "lat": 25.8015219,
+    "lon": 81.9348733,
+    "wikidata": "Q25549443",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Garhi Manikpur",
+    "type": "station",
+    "lat": 25.7766741,
+    "lon": 81.4144936,
+    "wikidata": "Q31294926",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Belha Devi Temple",
+    "lat": 25.9338889,
+    "lon": 82.0019444,
+    "wikidata": "Q16280675",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bhakti Mandir",
+    "lat": 25.770513,
+    "lon": 81.493164,
+    "wikidata": "Q26207901",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bhayaharan Nath Mandir",
+    "lat": 25.7441667,
+    "lon": 81.8158333,
+    "wikidata": "Q17996989",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Ghuisarnath Temple",
+    "lat": 25.96055,
+    "lon": 81.6777,
+    "wikidata": "Q15221632",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Chandikan Devi Temple",
+    "lat": 25.9191667,
+    "lon": 81.9822222,
+    "wikidata": "Q18111005",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

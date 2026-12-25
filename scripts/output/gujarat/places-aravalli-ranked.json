@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Modasa Bus Station",
+    "type": "bus_station",
+    "lat": 23.4607481,
+    "lon": 73.2975687,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APMC Market Yard",
+    "type": "market",
+    "lat": 23.4581984,
+    "lon": 73.2961278,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dhansura",
+    "type": "station",
+    "lat": 23.3522002,
+    "lon": 73.1991211,
+    "wikidata": "Q5269024",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Lusadiya",
+    "type": "station",
+    "lat": 23.6856342,
+    "lon": 73.4209559,
+    "wikidata": "Q63357474",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shamlaji Road",
+    "type": "station",
+    "lat": 23.6344945,
+    "lon": 73.3426997,
+    "wikidata": "Q63357038",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Modasa",
+    "type": "station",
+    "lat": 23.4526254,
+    "lon": 73.3054469,
+    "wikidata": "Q63357500",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sunak",
+    "type": "station",
+    "lat": 23.6153449,
+    "lon": 73.2494292,
+    "wikidata": "Q63368877",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bhavnath Temple, Mau",
+    "lat": 23.7371944,
+    "lon": 73.1989167,
+    "wikidata": "Q20746083",
+    "sitelinks": 5,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Mahakali Temple Nandej",
+    "lat": 23.7016667,
+    "lon": 73.2611111,
+    "wikidata": "Q140139147",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Shamlaji Temple",
+    "lat": 23.6872222,
+    "lon": 73.3894444,
+    "wikidata": "Q134006038",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Mahakali Mandir",
+    "type": "worship",
+    "lat": 23.2180474,
+    "lon": 73.1705538,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Oldest Shiv Mahadev Temple Bhiloda",
+    "type": "worship",
+    "lat": 23.7672393,
+    "lon": 73.2542204,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

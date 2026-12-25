@@ -1,0 +1,72 @@
+[
+  {
+    "name": "BANGUS VALLEY",
+    "type": "attraction",
+    "lat": 34.3626245,
+    "lng": 74.0452144,
+    "popularity": 1
+  },
+  {
+    "name": "Badam Bagh, Hanjishart",
+    "type": "attraction",
+    "lat": 34.3976564,
+    "lng": 74.3342062,
+    "popularity": 1
+  },
+  {
+    "name": "Mankal",
+    "type": "attraction",
+    "lat": 34.3511679,
+    "lng": 74.1288247,
+    "popularity": 1
+  },
+  {
+    "name": "Handwara New Bus Stand",
+    "type": "bus_station",
+    "lat": 34.4011381,
+    "lng": 74.2857037,
+    "popularity": 2
+  },
+  {
+    "name": "Kupwara Bus Stand",
+    "type": "bus_station",
+    "lat": 34.5251584,
+    "lng": 74.2597798,
+    "popularity": 2
+  },
+  {
+    "name": "Jamia Masjid Trehgam",
+    "type": "place_of_worship",
+    "lat": 34.5114736,
+    "lng": 74.16926,
+    "popularity": 2
+  },
+  {
+    "name": "Jamia Masjid Kababmarg",
+    "type": "place_of_worship",
+    "lat": 34.5295522,
+    "lng": 74.1806244,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid Tarathpora",
+    "type": "place_of_worship",
+    "lat": 34.4660538,
+    "lng": 74.11424,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid E Murshedeen",
+    "type": "place_of_worship",
+    "lat": 34.5200743,
+    "lng": 74.2599126,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid Shareef Kralpora",
+    "type": "place_of_worship",
+    "lat": 34.5004373,
+    "lng": 74.1089353,
+    "popularity": 1
+  }
+]

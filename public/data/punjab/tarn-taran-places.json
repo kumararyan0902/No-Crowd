@@ -1,0 +1,590 @@
+[
+  {
+    "lat": 31.3810334,
+    "lng": 75.0981996,
+    "type": "attraction",
+    "name": "Abhi Jewellers",
+    "name_en": null
+  },
+  {
+    "lat": 31.1657878,
+    "lng": 74.9426834,
+    "type": "bus_station",
+    "name": "Bus Station, Harike",
+    "name_en": null
+  },
+  {
+    "lat": 31.4644886,
+    "lng": 74.9325486,
+    "type": "bus_station",
+    "name": "Bus Terminal Tarn Taran",
+    "name_en": null
+  },
+  {
+    "lat": 31.2797355,
+    "lng": 74.8554287,
+    "type": "bus_station",
+    "name": "Patti Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 31.2617557,
+    "lng": 74.994842,
+    "type": "market",
+    "name": "Dana Mandi Chola Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.1416002,
+    "lng": 74.5661826,
+    "type": "market",
+    "name": "Dana Mandi Khemkaran",
+    "name_en": null
+  },
+  {
+    "lat": 31.2759294,
+    "lng": 74.5503544,
+    "type": "market",
+    "name": "Dana Mandi Rajoke",
+    "name_en": null
+  },
+  {
+    "lat": 31.460059,
+    "lng": 74.9357709,
+    "type": "market",
+    "name": "Grain Market",
+    "name_en": null
+  },
+  {
+    "lat": 31.4319588,
+    "lng": 75.1040487,
+    "type": "market",
+    "name": "Grain Market",
+    "name_en": null
+  },
+  {
+    "lat": 31.2828861,
+    "lng": 74.5649666,
+    "type": "museum",
+    "name": "Historical Sikh Museum",
+    "name_en": null
+  },
+  {
+    "lat": 31.4256633,
+    "lng": 75.0991663,
+    "type": "museum",
+    "name": "Multimedia Talking Museum",
+    "name_en": null
+  },
+  {
+    "lat": 31.2877742,
+    "lng": 74.8554685,
+    "type": "station",
+    "name": "Patti",
+    "name_en": null
+  },
+  {
+    "lat": 31.4550382,
+    "lng": 74.9322639,
+    "type": "station",
+    "name": "Tarn Taran Junction",
+    "name_en": null
+  },
+  {
+    "lat": 31.4998081,
+    "lng": 74.909004,
+    "type": "station",
+    "name": "Dukhnawaran",
+    "name_en": null
+  },
+  {
+    "lat": 31.1677344,
+    "lng": 74.6117995,
+    "type": "station",
+    "name": "Rattoke Gurdwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.4558861,
+    "lng": 75.1867689,
+    "type": "station",
+    "name": "Saidpur Jalalabad",
+    "name_en": null
+  },
+  {
+    "lat": 31.4506942,
+    "lng": 74.9250882,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sri Tarn Taran Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.364187,
+    "lng": 75.144688,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baoli Sahib Goindwal Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.2044121,
+    "lng": 74.6416995,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Gandha Singh Ji Valtoha",
+    "name_en": null
+  },
+  {
+    "lat": 31.2062119,
+    "lng": 74.6455027,
+    "type": "place_of_worship",
+    "name": "Gurdwara baba narain ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.4821143,
+    "lng": 75.2541713,
+    "type": "place_of_worship",
+    "name": "Gurudwara Lehndi Patti Bhalojala",
+    "name_en": null
+  },
+  {
+    "lat": 31.2431026,
+    "lng": 74.7822123,
+    "type": "station",
+    "name": "Boparai",
+    "name_en": null
+  },
+  {
+    "lat": 31.2232701,
+    "lng": 74.73305,
+    "type": "station",
+    "name": "Gharyala",
+    "name_en": null
+  },
+  {
+    "lat": 31.3707229,
+    "lng": 75.1101271,
+    "type": "station",
+    "name": "Govindwal Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.3783199,
+    "lng": 74.8850175,
+    "type": "station",
+    "name": "Jandoke",
+    "name_en": null
+  },
+  {
+    "lat": 31.3359887,
+    "lng": 74.8687354,
+    "type": "station",
+    "name": "Kairon",
+    "name_en": null
+  },
+  {
+    "lat": 31.4158185,
+    "lng": 75.1165681,
+    "type": "station",
+    "name": "Khadur Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.1397825,
+    "lng": 74.5534594,
+    "type": "station",
+    "name": "Khem Karan",
+    "name_en": null
+  },
+  {
+    "lat": 31.4114307,
+    "lng": 74.9111655,
+    "type": "station",
+    "name": "Rure Asal",
+    "name_en": null
+  },
+  {
+    "lat": 31.1972854,
+    "lng": 74.6677027,
+    "type": "station",
+    "name": "Valtoha",
+    "name_en": null
+  },
+  {
+    "lat": 31.4865816,
+    "lng": 75.239531,
+    "type": "station",
+    "name": "Bhalojala",
+    "name_en": null
+  },
+  {
+    "lat": 31.3951139,
+    "lng": 75.034414,
+    "type": "station",
+    "name": "Vain Puin",
+    "name_en": null
+  },
+  {
+    "lat": 31.291297,
+    "lng": 74.9816969,
+    "type": "place_of_worship",
+    "name": "Gurdwara Rori Sahib, Mohanpura",
+    "name_en": null
+  },
+  {
+    "lat": 31.425313,
+    "lng": 75.0991315,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sri Darbar Sahib Khadoor Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.4129964,
+    "lng": 74.9942782,
+    "type": "station",
+    "name": "Malmori",
+    "name_en": null
+  },
+  {
+    "lat": 31.298332,
+    "lng": 74.9986313,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Jawaher Das ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.3005472,
+    "lng": 74.9984871,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.5126231,
+    "lng": 74.7747926,
+    "type": "place_of_worship",
+    "name": "Gurudwara Bir Baba Budha Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.4511668,
+    "lng": 74.9217158,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shaheed Baba Akali Phulla Singh Ji Gurudwara Shaheed Baba Akali Phulla Singh Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.2828925,
+    "lng": 74.5650339,
+    "type": "place_of_worship",
+    "name": "Gurdwara Pipple Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.4256788,
+    "lng": 75.0994364,
+    "type": "place_of_worship",
+    "name": "Gurdwara Thara Sahib, Sri Guru Amar Das Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.4581891,
+    "lng": 75.2270903,
+    "type": "place_of_worship",
+    "name": "Gurudwara Charn Kamal Sahib Ji Gagrewal",
+    "name_en": null
+  },
+  {
+    "lat": 31.2798356,
+    "lng": 74.5491733,
+    "type": "place_of_worship",
+    "name": "Baba Shah Akaram Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.4553371,
+    "lng": 75.2248797,
+    "type": "place_of_worship",
+    "name": "Dawat-ul-Haq Madrasa",
+    "name_en": null
+  },
+  {
+    "lat": 31.2807122,
+    "lng": 74.5493373,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Bishamber Das Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.3642622,
+    "lng": 75.1447249,
+    "type": "place_of_worship",
+    "name": "Gurdwara Bauli Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.2787531,
+    "lng": 74.9819717,
+    "type": "place_of_worship",
+    "name": "Gurudwara Gurpuri Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.2010138,
+    "lng": 74.7913253,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.4523987,
+    "lng": 74.9226858,
+    "type": "place_of_worship",
+    "name": "Gurudwara baba naina singh ji ਗੁਰੂਦੁਆਰਾ ਬਾਬਾ ਨੈਣਾ ਸਿੰਘ ਜੀ",
+    "name_en": null
+  },
+  {
+    "lat": 31.2783161,
+    "lng": 74.5521255,
+    "type": "place_of_worship",
+    "name": "Peer Baba Rodi Shah Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.2288372,
+    "lng": 74.7274432,
+    "type": "place_of_worship",
+    "name": "Baba Gher Shah Ziarat",
+    "name_en": null
+  },
+  {
+    "lat": 31.4911216,
+    "lng": 74.8920792,
+    "type": "place_of_worship",
+    "name": "Dukh Nawaran Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 31.2801557,
+    "lng": 74.5535309,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Beer Singh",
+    "name_en": null
+  },
+  {
+    "lat": 31.2517071,
+    "lng": 74.8358452,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Bir Singh Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.3892427,
+    "lng": 74.8406685,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Ram Jogi Peer Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.4819781,
+    "lng": 74.7237119,
+    "type": "place_of_worship",
+    "name": "Gurdwara Baba Sain Bhagat Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.1529575,
+    "lng": 74.6634988,
+    "type": "place_of_worship",
+    "name": "Gurdwara Jhar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.4569567,
+    "lng": 74.7808594,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.1161043,
+    "lng": 74.7050208,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.286486,
+    "lng": 74.638522,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.4277101,
+    "lng": 74.9685109,
+    "type": "place_of_worship",
+    "name": "Gurdwara Sahib, Jhander",
+    "name_en": null
+  },
+  {
+    "lat": 31.3551584,
+    "lng": 74.7504116,
+    "type": "place_of_worship",
+    "name": "Gurdwara Shri Guru Arjan Dev Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.1378473,
+    "lng": 74.5601305,
+    "type": "place_of_worship",
+    "name": "Gurdwara guru Sar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.3963009,
+    "lng": 75.0749597,
+    "type": "place_of_worship",
+    "name": "Guruduara Sri Amb Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.2599446,
+    "lng": 74.9927217,
+    "type": "place_of_worship",
+    "name": "Guruduwara Shri Dukh Niwaran Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.2479258,
+    "lng": 74.964403,
+    "type": "place_of_worship",
+    "name": "Gurudwara Akalsar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.3117094,
+    "lng": 74.7450891,
+    "type": "place_of_worship",
+    "name": "Gurudwara Baba Budha Sahib Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.2599086,
+    "lng": 74.6823937,
+    "type": "place_of_worship",
+    "name": "Gurudwara Bhai Ladha Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.3977174,
+    "lng": 74.7037223,
+    "type": "place_of_worship",
+    "name": "Gurudwara Bhai Purakh Padarath Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.2183697,
+    "lng": 75.0214908,
+    "type": "place_of_worship",
+    "name": "Gurudwara Charan Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.3211425,
+    "lng": 75.0341791,
+    "type": "place_of_worship",
+    "name": "Gurudwara Dehra Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.2349927,
+    "lng": 74.7719516,
+    "type": "place_of_worship",
+    "name": "Gurudwara Dhan Dhan Baba jagta ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.3736983,
+    "lng": 74.79317,
+    "type": "place_of_worship",
+    "name": "Gurudwara Jhar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.4213162,
+    "lng": 74.7552071,
+    "type": "place_of_worship",
+    "name": "Gurudwara Muse Khurd",
+    "name_en": null
+  },
+  {
+    "lat": 31.1947781,
+    "lng": 74.960262,
+    "type": "place_of_worship",
+    "name": "Gurudwara Ratheke Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.2715771,
+    "lng": 74.7921224,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 31.407551,
+    "lng": 74.977425,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib, Kaler",
+    "name_en": null
+  },
+  {
+    "lat": 31.3781263,
+    "lng": 74.6776991,
+    "type": "place_of_worship",
+    "name": "Gurudwra Shaheed Bhai Taru Singh",
+    "name_en": null
+  },
+  {
+    "lat": 31.2809858,
+    "lng": 74.5540217,
+    "type": "place_of_worship",
+    "name": "Valmik Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.4404181,
+    "lng": 75.059187,
+    "type": "place_of_worship",
+    "name": "lambardara di motar",
+    "name_en": null
+  },
+  {
+    "lat": 31.2845387,
+    "lng": 74.6374307,
+    "type": "place_of_worship",
+    "name": "peer baba faizel shah",
+    "name_en": null
+  },
+  {
+    "lat": 31.5179497,
+    "lng": 75.0250581,
+    "type": "place_of_worship",
+    "name": "Dargah Peer Baba Sheikh Fatta Ji",
+    "name_en": null
+  },
+  {
+    "lat": 31.2250498,
+    "lng": 74.619335,
+    "type": "market",
+    "name": "Grain Market Amarkot",
+    "name_en": null
+  },
+  {
+    "lat": 31.2728579,
+    "lng": 74.848479,
+    "type": "market",
+    "name": "Patti Grain Market",
+    "name_en": null
+  }
+]

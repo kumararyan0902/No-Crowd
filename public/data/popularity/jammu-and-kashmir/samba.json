@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Mansar Lake",
+    "type": "attraction",
+    "lat": 32.696076,
+    "lng": 75.146806,
+    "popularity": 3
+  },
+  {
+    "name": "Vijaypur Jammu",
+    "type": "station",
+    "lat": 32.5720985,
+    "lng": 75.0214426,
+    "popularity": 2
+  },
+  {
+    "name": "Bari Brahman",
+    "type": "station",
+    "lat": 32.6385839,
+    "lng": 74.9163996,
+    "popularity": 2
+  },
+  {
+    "name": "Ghagwal",
+    "type": "station",
+    "lat": 32.5051699,
+    "lng": 75.2134193,
+    "popularity": 2
+  },
+  {
+    "name": "Samba",
+    "type": "station",
+    "lat": 32.528497,
+    "lng": 75.1201349,
+    "popularity": 2
+  },
+  {
+    "name": "Block Hut Basantar",
+    "type": "station",
+    "lat": 32.5582347,
+    "lng": 75.0683324,
+    "popularity": 2
+  },
+  {
+    "name": "Sheshnag Mandir",
+    "type": "place_of_worship",
+    "lat": 32.6974794,
+    "lng": 75.1397737,
+    "popularity": 1
+  },
+  {
+    "name": "Shiva Temple",
+    "type": "place_of_worship",
+    "lat": 32.6956636,
+    "lng": 75.0608663,
+    "popularity": 1
+  }
+]

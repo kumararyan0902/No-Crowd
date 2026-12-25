@@ -1,0 +1,245 @@
+[
+  {
+    "name": "Agra Airport",
+    "type": "airport",
+    "lat": 27.1566028,
+    "lon": 77.9504958,
+    "wikidata": "Q1849321",
+    "sitelinks": 16,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Taj Mahal",
+    "type": "attraction",
+    "lat": 27.1750075,
+    "lon": 78.0421013,
+    "wikidata": "Q9141",
+    "sitelinks": 188,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Fatehpur Sikri",
+    "type": "attraction",
+    "lat": 27.0972403,
+    "lon": 77.665233,
+    "wikidata": "Q179046",
+    "sitelinks": 87,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "I'timād-ud-Daulah's Tomb",
+    "type": "attraction",
+    "lat": 27.1928682,
+    "lon": 78.0309945,
+    "wikidata": "Q1318766",
+    "sitelinks": 28,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chini Ka Rauza",
+    "lat": 27.2008333,
+    "lon": 78.0341667,
+    "wikidata": "Q5101062",
+    "sitelinks": 9,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Darwaza-i-Rauza",
+    "lat": 27.1715,
+    "lon": 78.0422,
+    "wikidata": "Q123191284",
+    "sitelinks": 2,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Balkeshwar Ghat",
+    "type": "beach",
+    "lat": 27.2202244,
+    "lon": 78.0321686,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Agra Cantonment Bus Stand",
+    "type": "bus_station",
+    "lat": 27.1593483,
+    "lon": 77.9924266,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "CNG Bus Stop for Fatehpur Sikri Parking",
+    "type": "bus_station",
+    "lat": 27.0979483,
+    "lon": 77.6675329,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fatehpur Sikri",
+    "type": "bus_station",
+    "lat": 27.0936192,
+    "lon": 77.6646254,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Inter-State Bus Terminal Agra",
+    "type": "bus_station",
+    "lat": 27.2077482,
+    "lon": 77.9775114,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "RSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 27.1662761,
+    "lon": 77.9994966,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Aadhya Ladies Corner",
+    "type": "market",
+    "lat": 27.1938254,
+    "lon": 77.9654025,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Alco Masala",
+    "type": "market",
+    "lat": 27.1932162,
+    "lon": 77.9667389,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Artified Decor",
+    "type": "market",
+    "lat": 27.1935967,
+    "lon": 77.9658032,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kinari Bazar",
+    "type": "market",
+    "lat": 27.1818958,
+    "lon": 78.011762,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Omaxe Mall",
+    "type": "market",
+    "lat": 27.2106987,
+    "lon": 77.9994855,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Agra Fort",
+    "type": "station",
+    "lat": 27.1830031,
+    "lon": 78.0187128,
+    "wikidata": "Q171857",
+    "sitelinks": 78,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Agra Cantonment",
+    "type": "station",
+    "lat": 27.1589527,
+    "lon": 77.9900478,
+    "wikidata": "Q3634740",
+    "sitelinks": 11,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mankameshwar Mandir",
+    "type": "station",
+    "lat": 27.1782863,
+    "lon": 78.0171025,
+    "wikidata": "Q124759438",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Raja Ki Mandi",
+    "type": "station",
+    "lat": 27.1940261,
+    "lon": 77.9970749,
+    "wikidata": "Q15271403",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Taj Mahal",
+    "type": "station",
+    "lat": 27.1680672,
+    "lon": 78.0359625,
+    "wikidata": "Q124759440",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "worship",
+    "lat": 27.1820265,
+    "lon": 78.0161576,
+    "wikidata": "Q6127147",
+    "sitelinks": 18,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Moti Masjid",
+    "type": "worship",
+    "lat": 27.1803423,
+    "lon": 78.0217092,
+    "wikidata": "Q4179295",
+    "sitelinks": 13,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nagina Masjid",
+    "type": "worship",
+    "lat": 27.1794172,
+    "lon": 78.0225932,
+    "wikidata": "Q6958835",
+    "sitelinks": 10,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Akbar's Church",
+    "type": "worship",
+    "lat": 27.1973316,
+    "lon": 78.0104058,
+    "wikidata": "Q3585487",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mina Mosque",
+    "lat": 27.1787222,
+    "lon": 78.0231389,
+    "wikidata": "Q16933896",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

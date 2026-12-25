@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Karad Airport",
+    "type": "airport",
+    "lat": 17.2857985,
+    "lon": 74.1577707,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Phaltan Airfield",
+    "type": "airport",
+    "lat": 17.9754267,
+    "lon": 74.4241747,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Koyna Dam",
+    "type": "attraction",
+    "lat": 17.4022795,
+    "lon": 73.7509708,
+    "wikidata": "Q1785742",
+    "sitelinks": 16,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ajinkyatara Fort",
+    "lat": 17.6723611,
+    "lon": 73.9953889,
+    "wikidata": "Q4699755",
+    "sitelinks": 8,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Karad Caves",
+    "lat": 17.2352778,
+    "lon": 74.1522222,
+    "wikidata": "Q15040926",
+    "sitelinks": 7,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kamalgad",
+    "lat": 17.9672778,
+    "lon": 73.7451944,
+    "wikidata": "Q6355699",
+    "sitelinks": 5,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Sajjangad",
+    "lat": 17.649563,
+    "lon": 73.9121681,
+    "wikidata": "Q7402696",
+    "sitelinks": 5,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Koyananagar ST Stand",
+    "type": "bus_station",
+    "lat": 17.3931159,
+    "lon": 73.7421451,
+    "wikidata": "Q3632293",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Phaltan ST Stand",
+    "type": "bus_station",
+    "lat": 17.9909049,
+    "lon": 74.4374738,
+    "wikidata": "Q3632293",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Atit ST Stand",
+    "type": "bus_station",
+    "lat": 17.52685,
+    "lon": 74.0689212,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rajwada Bustand",
+    "type": "bus_station",
+    "lat": 17.6832811,
+    "lon": 73.98878,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Tarale ST Stand",
+    "type": "bus_station",
+    "lat": 17.4984552,
+    "lon": 73.9806531,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bajar tal",
+    "type": "market",
+    "lat": 17.2337152,
+    "lon": 74.230033,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mohi Sunday Market",
+    "type": "market",
+    "lat": 17.7970353,
+    "lon": 74.6772989,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Panchgani Market",
+    "type": "market",
+    "lat": 17.9242,
+    "lon": 73.79929,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shopping Mall",
+    "type": "market",
+    "lat": 17.9526357,
+    "lon": 73.8867421,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Swapnpurti Shopping Center",
+    "type": "market",
+    "lat": 17.8186514,
+    "lon": 74.092377,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Bhavani Museum",
+    "type": "museum",
+    "lat": 17.532711,
+    "lon": 74.3225812,
+    "wikidata": "Q134290378",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chhatrapati Shivaji Museum",
+    "type": "museum",
+    "lat": 17.6874373,
+    "lon": 73.9943857,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hollywood Wax Museum",
+    "type": "museum",
+    "lat": 17.9261917,
+    "lon": 73.6588269,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "MInarals",
+    "type": "museum",
+    "lat": 17.9319881,
+    "lon": 73.8119388,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shivaji Museum Satara",
+    "type": "museum",
+    "lat": 17.6942439,
+    "lon": 74.0043915,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Karad",
+    "type": "station",
+    "lat": 17.3096343,
+    "lon": 74.2168653,
+    "wikidata": "Q24944943",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Koregaon",
+    "type": "station",
+    "lat": 17.6919946,
+    "lon": 74.1490683,
+    "wikidata": "Q24947852",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Satara",
+    "type": "station",
+    "lat": 17.6883359,
+    "lon": 74.0631835,
+    "wikidata": "Q24942870",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Taradgaon",
+    "type": "station",
+    "lat": 18.0364462,
+    "lon": 74.2540182,
+    "wikidata": "Q24948919",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Adarki",
+    "type": "station",
+    "lat": 17.9222092,
+    "lon": 74.1927629,
+    "wikidata": "Q63356825",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Yamai Temple",
+    "type": "worship",
+    "lat": 17.5280726,
+    "lon": 74.3213808,
+    "wikidata": "Q8047826",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mandhardevi Kalubai temple",
+    "lat": 18.0467235,
+    "lon": 73.8754768,
+    "wikidata": "Q6748029",
+    "sitelinks": 4,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Siddhanath Temple, Mhaswad",
+    "lat": 17.6311111,
+    "lon": 74.7875,
+    "wikidata": "Q7508080",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Dakshin Kashi Shiv Temple",
+    "lat": 17.6918187,
+    "lon": 74.0488666,
+    "wikidata": "Q99576635",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Old Temple of the River Krishna",
+    "lat": 17.9643092,
+    "lon": 73.6653893,
+    "wikidata": "Q97309144",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

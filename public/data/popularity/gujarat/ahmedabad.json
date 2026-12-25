@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Sardar Vallabhbhai Patel International Airport",
+    "type": "airport",
+    "lat": 23.0759257,
+    "lng": 72.630564,
+    "popularity": 3
+  },
+  {
+    "name": "Lothal",
+    "type": "attraction",
+    "lat": 22.5213889,
+    "lng": 72.2494444,
+    "popularity": 3
+  },
+  {
+    "name": "Narendra Modi Stadium",
+    "type": "attraction",
+    "lat": 23.0917717,
+    "lng": 72.5973345,
+    "popularity": 3
+  },
+  {
+    "name": "Sabarmati Ashram",
+    "type": "attraction",
+    "lat": 23.0601651,
+    "lng": 72.5806382,
+    "popularity": 3
+  },
+  {
+    "name": "Historic City of Ahmadabad",
+    "type": "attraction",
+    "lat": 23.0256,
+    "lng": 72.5875,
+    "popularity": 3
+  },
+  {
+    "name": "Nal Sarovar Bird Sanctuary",
+    "type": "attraction",
+    "lat": 22.8205867,
+    "lng": 72.0455369,
+    "popularity": 3
+  },
+  {
+    "name": "Metweld",
+    "type": "beach",
+    "lat": 23.0781911,
+    "lng": 72.5031213,
+    "popularity": 1
+  },
+  {
+    "name": "Lal Darwaja AMTS Bus Stop",
+    "type": "bus_station",
+    "lat": 23.0241902,
+    "lng": 72.5785562,
+    "popularity": 2
+  },
+  {
+    "name": "Bopal Appoach BRTS",
+    "type": "bus_station",
+    "lat": 23.0258468,
+    "lng": 72.4779051,
+    "popularity": 2
+  },
+  {
+    "name": "Iskcon Cross Road BRTS",
+    "type": "bus_station",
+    "lat": 23.0271533,
+    "lng": 72.5085251,
+    "popularity": 2
+  },
+  {
+    "name": "Krishna Nagar Bus Statiom",
+    "type": "bus_station",
+    "lat": 23.0770964,
+    "lng": 72.6558075,
+    "popularity": 2
+  },
+  {
+    "name": "Ranip GSRTC",
+    "type": "bus_station",
+    "lat": 23.0682059,
+    "lng": 72.5756986,
+    "popularity": 2
+  },
+  {
+    "name": "4D Square mall.",
+    "type": "market",
+    "lat": 23.1029944,
+    "lng": 72.5957915,
+    "popularity": 1
+  },
+  {
+    "name": "Akshar Arcade",
+    "type": "market",
+    "lat": 23.0455179,
+    "lng": 72.5520463,
+    "popularity": 1
+  },
+  {
+    "name": "Himalaya Mall",
+    "type": "market",
+    "lat": 23.0468119,
+    "lng": 72.5309568,
+    "popularity": 1
+  },
+  {
+    "name": "Nexus Ahmedabad One",
+    "type": "market",
+    "lat": 23.0397376,
+    "lng": 72.5319728,
+    "popularity": 1
+  },
+  {
+    "name": "Reliance mart",
+    "type": "market",
+    "lat": 23.0446678,
+    "lng": 72.5880349,
+    "popularity": 1
+  },
+  {
+    "name": "Kochrab Ashram",
+    "type": "museum",
+    "lat": 23.0156833,
+    "lng": 72.5667542,
+    "popularity": 2
+  },
+  {
+    "name": "Sanskar Kendra - City Museum",
+    "type": "museum",
+    "lat": 23.0130948,
+    "lng": 72.5694038,
+    "popularity": 2
+  },
+  {
+    "name": "Sardar Patel National Memorial",
+    "type": "museum",
+    "lat": 23.0613134,
+    "lng": 72.5911975,
+    "popularity": 2
+  },
+  {
+    "name": "Amdavad ni Gufa",
+    "type": "museum",
+    "lat": 23.0361111,
+    "lng": 72.5494444,
+    "popularity": 2
+  },
+  {
+    "name": "Calico Textile Museum",
+    "type": "museum",
+    "lat": 23.0542557,
+    "lng": 72.5924687,
+    "popularity": 2
+  },
+  {
+    "name": "Amraiwadi",
+    "type": "station",
+    "lat": 23.0076672,
+    "lng": 72.628728,
+    "popularity": 3
+  },
+  {
+    "name": "Ahmedabad Junction",
+    "type": "station",
+    "lat": 23.0263312,
+    "lng": 72.601,
+    "popularity": 3
+  },
+  {
+    "name": "Sabarmati Junction",
+    "type": "station",
+    "lat": 23.0712603,
+    "lng": 72.5870272,
+    "popularity": 2
+  },
+  {
+    "name": "Maninagar",
+    "type": "station",
+    "lat": 22.9986596,
+    "lng": 72.6114013,
+    "popularity": 2
+  },
+  {
+    "name": "Viramgam Junction",
+    "type": "station",
+    "lat": 23.1276285,
+    "lng": 72.053493,
+    "popularity": 2
+  },
+  {
+    "name": "Sidi Saiyad Mosque",
+    "type": "place_of_worship",
+    "lat": 23.0270198,
+    "lng": 72.58101,
+    "popularity": 3
+  },
+  {
+    "name": "Sidi Bashir Mosque",
+    "type": "place_of_worship",
+    "lat": 23.0277,
+    "lng": 72.6012,
+    "popularity": 3
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 23.0239578,
+    "lng": 72.5865293,
+    "popularity": 3
+  },
+  {
+    "name": "Sarkhej Roza",
+    "type": "place_of_worship",
+    "lat": 22.9936791,
+    "lng": 72.5053933,
+    "popularity": 2
+  },
+  {
+    "name": "Qutub-e-Alam's Mosque",
+    "type": "place_of_worship",
+    "lat": 22.9566,
+    "lng": 72.6136,
+    "popularity": 2
+  }
+]

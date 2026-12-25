@@ -1,0 +1,387 @@
+[
+  {
+    "lat": 13.6114523,
+    "lng": 77.5167805,
+    "type": "attraction",
+    "name": "Gauribidanuru",
+    "name_en": null
+  },
+  {
+    "lat": 13.4797229,
+    "lng": 77.7176278,
+    "type": "attraction",
+    "name": "AdiYogi Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 13.6761227,
+    "lng": 77.7013582,
+    "type": "attraction",
+    "name": "Gudibande Sunrise Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 13.3554116,
+    "lng": 77.6690473,
+    "type": "attraction",
+    "name": "Horagina Betta",
+    "name_en": null
+  },
+  {
+    "lat": 13.3549742,
+    "lng": 78.0088187,
+    "type": "attraction",
+    "name": "Kaiwara Betta",
+    "name_en": null
+  },
+  {
+    "lat": 13.4003275,
+    "lng": 78.0561454,
+    "type": "bus_station",
+    "name": "Chintamani Busstand",
+    "name_en": null
+  },
+  {
+    "lat": 13.6088361,
+    "lng": 77.5199472,
+    "type": "bus_station",
+    "name": "Gauribidanur KSRTC Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 13.3942093,
+    "lng": 77.7297279,
+    "type": "bus_station",
+    "name": "SJCIT Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.3844884,
+    "lng": 77.8623754,
+    "type": "bus_station",
+    "name": "Sidlaghatta Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.3924716,
+    "lng": 77.86437,
+    "type": "bus_station",
+    "name": "Sidlaghatta New Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.587343,
+    "lng": 77.5066643,
+    "type": "market",
+    "name": "APMC Gauribidanuru",
+    "name_en": null
+  },
+  {
+    "lat": 13.6056862,
+    "lng": 77.7868819,
+    "type": "market",
+    "name": "Big Bay",
+    "name_en": null
+  },
+  {
+    "lat": 13.4387854,
+    "lng": 77.7205744,
+    "type": "market",
+    "name": "Chickballapur Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.4011055,
+    "lng": 78.0553726,
+    "type": "market",
+    "name": "Chintamani Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.4391638,
+    "lng": 77.7201152,
+    "type": "market",
+    "name": "RMC Market Chikkaballapura",
+    "name_en": null
+  },
+  {
+    "lat": 13.4274405,
+    "lng": 77.7321433,
+    "type": "station",
+    "name": "Chikballapur",
+    "name_en": null
+  },
+  {
+    "lat": 13.4109883,
+    "lng": 78.0539956,
+    "type": "station",
+    "name": "Chintamani",
+    "name_en": null
+  },
+  {
+    "lat": 13.6134495,
+    "lng": 77.5131354,
+    "type": "station",
+    "name": "Gauribidanur",
+    "name_en": null
+  },
+  {
+    "lat": 13.3920709,
+    "lng": 77.8641538,
+    "type": "station",
+    "name": "Sidlagatta",
+    "name_en": null
+  },
+  {
+    "lat": 13.5603461,
+    "lng": 77.5127185,
+    "type": "station",
+    "name": "Someshwara",
+    "name_en": null
+  },
+  {
+    "lat": 13.3867465,
+    "lng": 77.6980619,
+    "type": "place_of_worship",
+    "name": "Bhoga Nandeeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.581287,
+    "lng": 77.4501248,
+    "type": "place_of_worship",
+    "name": "Dharmamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3988615,
+    "lng": 77.9739618,
+    "type": "place_of_worship",
+    "name": "Ruju Yogi Foundation",
+    "name_en": null
+  },
+  {
+    "lat": 13.5785074,
+    "lng": 77.4456364,
+    "type": "place_of_worship",
+    "name": "Sri Lakshminarasimha Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.368477,
+    "lng": 77.6838938,
+    "type": "place_of_worship",
+    "name": "Yoga Nandeeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.503993,
+    "lng": 77.5149549,
+    "type": "station",
+    "name": "Thondebhavi",
+    "name_en": null
+  },
+  {
+    "lat": 13.6665515,
+    "lng": 77.5094754,
+    "type": "station",
+    "name": "Viduraswattha",
+    "name_en": null
+  },
+  {
+    "lat": 13.3743013,
+    "lng": 78.1364824,
+    "type": "station",
+    "name": "Dodnatta",
+    "name_en": null
+  },
+  {
+    "lat": 13.4143262,
+    "lng": 77.8089912,
+    "type": "station",
+    "name": "Gidnahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.4003265,
+    "lng": 77.9467135,
+    "type": "station",
+    "name": "Hunasenahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.3771017,
+    "lng": 77.710801,
+    "type": "station",
+    "name": "Nandi",
+    "name_en": null
+  },
+  {
+    "lat": 13.5790086,
+    "lng": 77.4468233,
+    "type": "place_of_worship",
+    "name": "Sri Ramara Mandhira",
+    "name_en": null
+  },
+  {
+    "lat": 13.6393471,
+    "lng": 77.5250803,
+    "type": "place_of_worship",
+    "name": "Kallinatheshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3779017,
+    "lng": 77.6729492,
+    "type": "place_of_worship",
+    "name": "Kanive Basavanna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4240695,
+    "lng": 77.6910684,
+    "type": "place_of_worship",
+    "name": "Papagni Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4349121,
+    "lng": 77.7306011,
+    "type": "place_of_worship",
+    "name": "St. Francis Xavier Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.4360167,
+    "lng": 77.7276665,
+    "type": "place_of_worship",
+    "name": "Venugopala Swami",
+    "name_en": null
+  },
+  {
+    "lat": 13.3476072,
+    "lng": 77.985714,
+    "type": "place_of_worship",
+    "name": "Amaranarayanaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6435228,
+    "lng": 77.5418307,
+    "type": "place_of_worship",
+    "name": "Anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3982844,
+    "lng": 77.7262499,
+    "type": "place_of_worship",
+    "name": "Anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3490417,
+    "lng": 77.987531,
+    "type": "place_of_worship",
+    "name": "Bheemalingeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3693722,
+    "lng": 77.6860634,
+    "type": "place_of_worship",
+    "name": "Bull Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4795723,
+    "lng": 77.7219416,
+    "type": "place_of_worship",
+    "name": "Harihara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3915101,
+    "lng": 78.025448,
+    "type": "place_of_worship",
+    "name": "Kailasagiri (Cave Temple)",
+    "name_en": null
+  },
+  {
+    "lat": 13.4067504,
+    "lng": 78.0502637,
+    "type": "place_of_worship",
+    "name": "Naganatheshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.4565725,
+    "lng": 77.7011446,
+    "type": "place_of_worship",
+    "name": "Rangastala",
+    "name_en": null
+  },
+  {
+    "lat": 13.4254219,
+    "lng": 77.6912081,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.6375833,
+    "lng": 77.7884227,
+    "type": "place_of_worship",
+    "name": "Varlakonda Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.3465774,
+    "lng": 77.9843438,
+    "type": "place_of_worship",
+    "name": "Yoginarayana Mutt",
+    "name_en": null
+  },
+  {
+    "lat": 13.4888594,
+    "lng": 77.7069123,
+    "type": "place_of_worship",
+    "name": "Naga shirne",
+    "name_en": null
+  },
+  {
+    "lat": 13.3932178,
+    "lng": 77.8619558,
+    "type": "market",
+    "name": "Silk Cocoon Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.4169898,
+    "lng": 77.6832926,
+    "type": "attraction",
+    "name": "Sunrise Point",
+    "name_en": null
+  },
+  {
+    "lat": 13.3680865,
+    "lng": 77.6831678,
+    "type": "attraction",
+    "name": "Sunrise Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 13.3820972,
+    "lng": 77.663612,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3681232,
+    "lng": 77.681081,
+    "type": "attraction",
+    "name": "Tippu Drop",
+    "name_en": null
+  }
+]

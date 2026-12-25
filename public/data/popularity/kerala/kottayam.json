@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Kumarakom Bird Sanctuary",
+    "type": "attraction",
+    "lat": 9.5,
+    "lng": 76.52,
+    "popularity": 2
+  },
+  {
+    "name": "Aruvikkuzhi Waterfalls",
+    "type": "attraction",
+    "lat": 9.6033333,
+    "lng": 76.6672222,
+    "popularity": 2
+  },
+  {
+    "name": "Pathampuzha",
+    "type": "attraction",
+    "lat": 9.7551,
+    "lng": 76.64035,
+    "popularity": 2
+  },
+  {
+    "name": "Marmala waterfall",
+    "type": "attraction",
+    "lat": 9.7108333,
+    "lng": 76.8490278,
+    "popularity": 2
+  },
+  {
+    "name": "Kattikkayam Falls",
+    "type": "attraction",
+    "lat": 9.7758623,
+    "lng": 76.8084541,
+    "popularity": 2
+  },
+  {
+    "name": "kavalipuzha mini beach",
+    "type": "beach",
+    "lat": 9.6821727,
+    "lng": 76.6245828,
+    "popularity": 1
+  },
+  {
+    "name": "kavilpuzha mini beach",
+    "type": "beach",
+    "lat": 9.6843346,
+    "lng": 76.6150512,
+    "popularity": 1
+  },
+  {
+    "name": "Changanassery",
+    "type": "bus_station",
+    "lat": 9.4456858,
+    "lng": 76.5409609,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 9.7149439,
+    "lng": 76.6884147,
+    "popularity": 2
+  },
+  {
+    "name": "Kanjirappally Bus Stand",
+    "type": "bus_station",
+    "lat": 9.557953,
+    "lng": 76.79165,
+    "popularity": 2
+  },
+  {
+    "name": "Kerala State Road Transport Cooperation Office",
+    "type": "bus_station",
+    "lat": 9.4456992,
+    "lng": 76.5409538,
+    "popularity": 2
+  },
+  {
+    "name": "Medical College bus Terminal",
+    "type": "bus_station",
+    "lat": 9.632297,
+    "lng": 76.5213911,
+    "popularity": 2
+  },
+  {
+    "name": "Karshaka Market Kalaketty",
+    "type": "market",
+    "lat": 9.6161886,
+    "lng": 76.7757512,
+    "popularity": 1
+  },
+  {
+    "name": "Kottayil Square",
+    "type": "market",
+    "lat": 9.6756503,
+    "lng": 76.540516,
+    "popularity": 1
+  },
+  {
+    "name": "Mall of Joy",
+    "type": "market",
+    "lat": 9.5921763,
+    "lng": 76.5215571,
+    "popularity": 1
+  },
+  {
+    "name": "Pampady Market",
+    "type": "market",
+    "lat": 9.5695043,
+    "lng": 76.6372119,
+    "popularity": 1
+  },
+  {
+    "name": "Ulpanavipanana Kendram",
+    "type": "market",
+    "lat": 9.6645301,
+    "lng": 76.8723577,
+    "popularity": 1
+  },
+  {
+    "name": "Akshara Museum",
+    "type": "museum",
+    "lat": 9.5529082,
+    "lng": 76.5137929,
+    "popularity": 2
+  },
+  {
+    "name": "Mar Makil Museum",
+    "type": "museum",
+    "lat": 9.5991404,
+    "lng": 76.508701,
+    "popularity": 2
+  },
+  {
+    "name": "Benjamin Bailey Museum",
+    "type": "museum",
+    "lat": 9.5953147,
+    "lng": 76.5182688,
+    "popularity": 1
+  },
+  {
+    "name": "Discs & Machines: Sunny's Gramophone Museum",
+    "type": "museum",
+    "lat": 9.7072746,
+    "lng": 76.7556876,
+    "popularity": 1
+  },
+  {
+    "name": "Vaikom Sathyagraha Smarka Gandhi Museum",
+    "type": "museum",
+    "lat": 9.749154,
+    "lng": 76.3900479,
+    "popularity": 1
+  },
+  {
+    "name": "Changanasseri",
+    "type": "station",
+    "lat": 9.4488743,
+    "lng": 76.5486688,
+    "popularity": 2
+  },
+  {
+    "name": "Kottayam",
+    "type": "station",
+    "lat": 9.5944777,
+    "lng": 76.5322834,
+    "popularity": 2
+  },
+  {
+    "name": "Vaikam Road",
+    "type": "station",
+    "lat": 9.7778824,
+    "lng": 76.4744489,
+    "popularity": 2
+  },
+  {
+    "name": "Ettumanoor",
+    "type": "station",
+    "lat": 9.6751487,
+    "lng": 76.5460114,
+    "popularity": 2
+  },
+  {
+    "name": "Piravam Road",
+    "type": "station",
+    "lat": 9.8290255,
+    "lng": 76.4555856,
+    "popularity": 2
+  },
+  {
+    "name": "Malankara Orthodox Syrian Church - MOSC Headquarters, Devalokam",
+    "type": "place_of_worship",
+    "lat": 9.5764862,
+    "lng": 76.5427058,
+    "popularity": 3
+  },
+  {
+    "name": "Vazhappally Mahadeva Temple",
+    "type": "place_of_worship",
+    "lat": 9.4561454,
+    "lng": 76.5264702,
+    "popularity": 3
+  },
+  {
+    "name": "Vaikom Temple",
+    "type": "place_of_worship",
+    "lat": 9.76667,
+    "lng": 76.4,
+    "popularity": 2
+  },
+  {
+    "name": "Thazhathangady Juma Masjid",
+    "type": "place_of_worship",
+    "lat": 9.5984329,
+    "lng": 76.5054651,
+    "popularity": 2
+  },
+  {
+    "name": "St.Marys metropolitan church",
+    "type": "place_of_worship",
+    "lat": 9.4440454,
+    "lng": 76.5363946,
+    "popularity": 2
+  }
+]

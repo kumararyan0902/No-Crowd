@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Pasighat Airport",
+    "type": "airport",
+    "lat": 28.0648931,
+    "lng": 95.3363694,
+    "popularity": 3
+  },
+  {
+    "name": "APST Station",
+    "type": "bus_station",
+    "lat": 28.0701572,
+    "lng": 95.3223262,
+    "popularity": 2
+  },
+  {
+    "name": "Sumo stand",
+    "type": "bus_station",
+    "lat": 28.0590756,
+    "lng": 95.3324435,
+    "popularity": 2
+  },
+  {
+    "name": "Pasighat",
+    "type": "station",
+    "lat": 28.0273903,
+    "lng": 95.329855,
+    "popularity": 2
+  },
+  {
+    "name": "Sille",
+    "type": "station",
+    "lat": 27.937767,
+    "lng": 95.2987493,
+    "popularity": 2
+  },
+  {
+    "name": "Church",
+    "type": "place_of_worship",
+    "lat": 28.0770963,
+    "lng": 95.3200427,
+    "popularity": 1
+  },
+  {
+    "name": "Siying Gangging",
+    "type": "place_of_worship",
+    "lat": 28.0813821,
+    "lng": 95.3162258,
+    "popularity": 1
+  }
+]

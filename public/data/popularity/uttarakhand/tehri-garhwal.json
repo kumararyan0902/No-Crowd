@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Kempty Falls",
+    "type": "attraction",
+    "lat": 30.4873167,
+    "lng": 78.0362056,
+    "popularity": 2
+  },
+  {
+    "name": "Aarti",
+    "type": "attraction",
+    "lat": 30.1227279,
+    "lng": 78.3115271,
+    "popularity": 1
+  },
+  {
+    "name": "Neem Beach",
+    "type": "attraction",
+    "lat": 30.1363494,
+    "lng": 78.3920106,
+    "popularity": 1
+  },
+  {
+    "name": "Snowy peak view",
+    "type": "attraction",
+    "lat": 30.0952164,
+    "lng": 78.5778623,
+    "popularity": 1
+  },
+  {
+    "name": "Viewpoint",
+    "type": "attraction",
+    "lat": 30.3833609,
+    "lng": 78.4447237,
+    "popularity": 1
+  },
+  {
+    "name": "Neem Beach",
+    "type": "beach",
+    "lat": 30.1333155,
+    "lng": 78.3314506,
+    "popularity": 1
+  },
+  {
+    "name": "Devprayag",
+    "type": "bus_station",
+    "lat": 30.1477975,
+    "lng": 78.5965547,
+    "popularity": 2
+  },
+  {
+    "name": "New Tehri Bauradi Bus Station Building",
+    "type": "bus_station",
+    "lat": 30.3832242,
+    "lng": 78.4402014,
+    "popularity": 2
+  },
+  {
+    "name": "Surkanda Devi",
+    "type": "place_of_worship",
+    "lat": 30.4114,
+    "lng": 78.2887,
+    "popularity": 2
+  },
+  {
+    "name": "Chandrabadani Devi",
+    "type": "place_of_worship",
+    "lat": 30.38259,
+    "lng": 78.473805,
+    "popularity": 2
+  },
+  {
+    "name": "Raj Rajeshwari Temple, Ranihat Uttarakhand",
+    "type": "place_of_worship",
+    "lat": 30.2277778,
+    "lng": 78.7691667,
+    "popularity": 2
+  },
+  {
+    "name": "Ghat",
+    "type": "place_of_worship",
+    "lat": 30.1279874,
+    "lng": 78.3298244,
+    "popularity": 1
+  },
+  {
+    "name": "Jai Sem Nagraja Temple",
+    "type": "place_of_worship",
+    "lat": 30.5737199,
+    "lng": 78.4400435,
+    "popularity": 1
+  }
+]

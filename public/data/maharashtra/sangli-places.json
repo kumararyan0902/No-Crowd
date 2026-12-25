@@ -1,0 +1,912 @@
+[
+  {
+    "lat": 17.1117541,
+    "lng": 74.4477645,
+    "type": "airport",
+    "name": "Palus Airfield",
+    "name_en": null
+  },
+  {
+    "lat": 17.1635278,
+    "lng": 74.2688333,
+    "type": "attraction",
+    "name": "Machindragad",
+    "name_en": null
+  },
+  {
+    "lat": 17.0039109,
+    "lng": 74.470449,
+    "type": "attraction",
+    "name": "AUDUMBAR",
+    "name_en": null
+  },
+  {
+    "lat": 17.0373806,
+    "lng": 74.2568432,
+    "type": "attraction",
+    "name": "DATT TEKDI",
+    "name_en": null
+  },
+  {
+    "lat": 16.8347431,
+    "lng": 74.6387404,
+    "type": "attraction",
+    "name": "Sundar Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 17.1199831,
+    "lng": 74.266333,
+    "type": "attraction",
+    "name": "ramling bet",
+    "name_en": null
+  },
+  {
+    "lat": 16.9449122,
+    "lng": 74.4065323,
+    "type": "bus_station",
+    "name": "Central Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 17.0461797,
+    "lng": 74.2603597,
+    "type": "bus_station",
+    "name": "Islampur Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 17.2621404,
+    "lng": 74.7144376,
+    "type": "bus_station",
+    "name": "Main Bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 16.9902884,
+    "lng": 74.142136,
+    "type": "bus_station",
+    "name": "SHIRALA BUS STAND",
+    "name_en": null
+  },
+  {
+    "lat": 16.8528378,
+    "lng": 74.5631268,
+    "type": "bus_station",
+    "name": "Sangli Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.9466825,
+    "lng": 74.4065581,
+    "type": "market",
+    "name": "Ashta Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 16.8223283,
+    "lng": 74.650381,
+    "type": "market",
+    "name": "Miraj Market",
+    "name_en": null
+  },
+  {
+    "lat": 16.8586208,
+    "lng": 74.5658925,
+    "type": "museum",
+    "name": "Darbar Hall",
+    "name_en": null
+  },
+  {
+    "lat": 16.8582011,
+    "lng": 74.5660085,
+    "type": "museum",
+    "name": "Sangli Museum",
+    "name_en": null
+  },
+  {
+    "lat": 17.0080619,
+    "lng": 74.5155173,
+    "type": "station",
+    "name": "Bhilawadi",
+    "name_en": null
+  },
+  {
+    "lat": 17.0832291,
+    "lng": 74.4172371,
+    "type": "station",
+    "name": "Kirloskarvadi",
+    "name_en": null
+  },
+  {
+    "lat": 16.8186596,
+    "lng": 74.6397627,
+    "type": "station",
+    "name": "Miraj Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.8584407,
+    "lng": 74.5880836,
+    "type": "station",
+    "name": "Sangli",
+    "name_en": null
+  },
+  {
+    "lat": 17.1569206,
+    "lng": 74.3133283,
+    "type": "station",
+    "name": "Bhavani Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 17.3430556,
+    "lng": 74.7755556,
+    "type": "place_of_worship",
+    "name": "Sidhhanath Temple, Kharsundi",
+    "name_en": null
+  },
+  {
+    "lat": 17.0192317,
+    "lng": 74.5568498,
+    "type": "place_of_worship",
+    "name": "Jarandi appa",
+    "name_en": null
+  },
+  {
+    "lat": 17.0111446,
+    "lng": 74.0812341,
+    "type": "place_of_worship",
+    "name": "jugai devi madira",
+    "name_en": null
+  },
+  {
+    "lat": 17.0014885,
+    "lng": 74.0846288,
+    "type": "place_of_worship",
+    "name": "mahadev and hanuman mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.0111482,
+    "lng": 74.0813155,
+    "type": "place_of_worship",
+    "name": "shiddeshwar madira",
+    "name_en": null
+  },
+  {
+    "lat": 17.122421,
+    "lng": 74.99099,
+    "type": "station",
+    "name": "Dhalgaon",
+    "name_en": null
+  },
+  {
+    "lat": 17.2182545,
+    "lng": 75.1116573,
+    "type": "station",
+    "name": "Jath Road",
+    "name_en": null
+  },
+  {
+    "lat": 16.778109,
+    "lng": 74.6968655,
+    "type": "station",
+    "name": "Vijayanagar",
+    "name_en": null
+  },
+  {
+    "lat": 16.8509965,
+    "lng": 74.6028035,
+    "type": "station",
+    "name": "Vishrambag",
+    "name_en": null
+  },
+  {
+    "lat": 16.9551907,
+    "lng": 74.9216149,
+    "type": "station",
+    "name": "Agran Dhulgaon",
+    "name_en": null
+  },
+  {
+    "lat": 17.0464083,
+    "lng": 74.4641905,
+    "type": "station",
+    "name": "Amnapur",
+    "name_en": null
+  },
+  {
+    "lat": 16.8225542,
+    "lng": 74.7882614,
+    "type": "station",
+    "name": "Arag",
+    "name_en": null
+  },
+  {
+    "lat": 16.8227441,
+    "lng": 74.7280264,
+    "type": "station",
+    "name": "Bedag",
+    "name_en": null
+  },
+  {
+    "lat": 16.851938,
+    "lng": 74.8703246,
+    "type": "station",
+    "name": "Belanki",
+    "name_en": null
+  },
+  {
+    "lat": 16.8165586,
+    "lng": 74.6849581,
+    "type": "station",
+    "name": "Bolwad",
+    "name_en": null
+  },
+  {
+    "lat": 17.172758,
+    "lng": 75.0561784,
+    "type": "station",
+    "name": "Gulvanchi",
+    "name_en": null
+  },
+  {
+    "lat": 16.9933838,
+    "lng": 74.9364636,
+    "type": "station",
+    "name": "Kawathe Mahankal",
+    "name_en": null
+  },
+  {
+    "lat": 17.0839794,
+    "lng": 74.9666635,
+    "type": "station",
+    "name": "Langarpeth",
+    "name_en": null
+  },
+  {
+    "lat": 16.9634543,
+    "lng": 74.5585564,
+    "type": "station",
+    "name": "Nandre",
+    "name_en": null
+  },
+  {
+    "lat": 16.893041,
+    "lng": 74.9039016,
+    "type": "station",
+    "name": "Sulgare",
+    "name_en": null
+  },
+  {
+    "lat": 17.1330025,
+    "lng": 74.3582285,
+    "type": "station",
+    "name": "Takari",
+    "name_en": null
+  },
+  {
+    "lat": 16.8864591,
+    "lng": 74.5755071,
+    "type": "station",
+    "name": "Madhavnagar",
+    "name_en": null
+  },
+  {
+    "lat": 17.0113161,
+    "lng": 74.0801723,
+    "type": "place_of_worship",
+    "name": "thalapadar mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.2386564,
+    "lng": 74.6095911,
+    "type": "place_of_worship",
+    "name": "Dargoba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.9630042,
+    "lng": 74.3665229,
+    "type": "place_of_worship",
+    "name": "Dhayasidha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0464633,
+    "lng": 74.0020633,
+    "type": "place_of_worship",
+    "name": "Ganesh Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.0192325,
+    "lng": 74.5563588,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0197475,
+    "lng": 74.5570596,
+    "type": "place_of_worship",
+    "name": "Laxmi temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.019175,
+    "lng": 74.5559071,
+    "type": "place_of_worship",
+    "name": "Mahadev temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.2393154,
+    "lng": 74.612208,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0453342,
+    "lng": 75.221807,
+    "type": "place_of_worship",
+    "name": "ambabai mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.0013105,
+    "lng": 74.0846273,
+    "type": "place_of_worship",
+    "name": "joyatibha mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.9573989,
+    "lng": 74.3662472,
+    "type": "place_of_worship",
+    "name": "khaja bandenavj teample",
+    "name_en": null
+  },
+  {
+    "lat": 16.8198572,
+    "lng": 74.644592,
+    "type": "place_of_worship",
+    "name": "Darga Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.8327336,
+    "lng": 74.6653571,
+    "type": "place_of_worship",
+    "name": "Datta Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.9990648,
+    "lng": 74.083094,
+    "type": "place_of_worship",
+    "name": "Datta Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8651156,
+    "lng": 74.6078233,
+    "type": "place_of_worship",
+    "name": "Ganpati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8662384,
+    "lng": 74.7139407,
+    "type": "place_of_worship",
+    "name": "Hazrat Bavafan dargah",
+    "name_en": null
+  },
+  {
+    "lat": 17.0418085,
+    "lng": 73.9957453,
+    "type": "place_of_worship",
+    "name": "Kalammadevi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8464811,
+    "lng": 74.5840464,
+    "type": "place_of_worship",
+    "name": "Shani & Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.9638114,
+    "lng": 74.3689639,
+    "type": "place_of_worship",
+    "name": "vitthal rukamini teample",
+    "name_en": null
+  },
+  {
+    "lat": 17.3399863,
+    "lng": 74.6857984,
+    "type": "place_of_worship",
+    "name": "Bhoodsidhanath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8474833,
+    "lng": 74.5815119,
+    "type": "place_of_worship",
+    "name": "HANUMAN TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 17.3758635,
+    "lng": 74.4184385,
+    "type": "place_of_worship",
+    "name": "Maruti Mandir Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8618247,
+    "lng": 74.5550552,
+    "type": "place_of_worship",
+    "name": "Padmanabha Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8834207,
+    "lng": 74.5836025,
+    "type": "place_of_worship",
+    "name": "Ambabai Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.0479093,
+    "lng": 74.2744557,
+    "type": "place_of_worship",
+    "name": "Ganesh Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8379082,
+    "lng": 74.6416898,
+    "type": "place_of_worship",
+    "name": "Government Colony Madrasa Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.8460358,
+    "lng": 74.5901523,
+    "type": "place_of_worship",
+    "name": "Haji Amin Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.9715085,
+    "lng": 74.8045284,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8589272,
+    "lng": 74.5837662,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8559583,
+    "lng": 74.56695,
+    "type": "place_of_worship",
+    "name": "Hirabagh Ganpati Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.0889711,
+    "lng": 74.0613915,
+    "type": "place_of_worship",
+    "name": "Jyotirling",
+    "name_en": null
+  },
+  {
+    "lat": 16.8698348,
+    "lng": 74.6197988,
+    "type": "place_of_worship",
+    "name": "Kupwad Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.9698043,
+    "lng": 74.8034743,
+    "type": "place_of_worship",
+    "name": "Mahalaxmi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0480932,
+    "lng": 74.2557749,
+    "type": "place_of_worship",
+    "name": "Maruti Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8290658,
+    "lng": 74.6454748,
+    "type": "place_of_worship",
+    "name": "Muhammadia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.035199,
+    "lng": 74.259212,
+    "type": "place_of_worship",
+    "name": "Prathmesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8377184,
+    "lng": 74.5971977,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.9824214,
+    "lng": 74.8151897,
+    "type": "place_of_worship",
+    "name": "Sai Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.0461599,
+    "lng": 74.2697028,
+    "type": "place_of_worship",
+    "name": "Sambhuappa & Buwaphan",
+    "name_en": null
+  },
+  {
+    "lat": 16.8516506,
+    "lng": 74.5584285,
+    "type": "place_of_worship",
+    "name": "Sri. Kalavati Devi",
+    "name_en": null
+  },
+  {
+    "lat": 17.0344147,
+    "lng": 74.2581657,
+    "type": "place_of_worship",
+    "name": "Tulajabhani Aai Temple,Dattatekadi,Urun-Islampur",
+    "name_en": null
+  },
+  {
+    "lat": 17.0471771,
+    "lng": 74.2695436,
+    "type": "place_of_worship",
+    "name": "Vakoba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0467425,
+    "lng": 74.2568782,
+    "type": "place_of_worship",
+    "name": "Vinayak Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8585852,
+    "lng": 74.5598666,
+    "type": "place_of_worship",
+    "name": "Virbhadra Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.846064,
+    "lng": 74.5925752,
+    "type": "place_of_worship",
+    "name": "Vishrambag Ganpati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0285746,
+    "lng": 75.2016641,
+    "type": "place_of_worship",
+    "name": "Ambabai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.1113716,
+    "lng": 74.2768586,
+    "type": "place_of_worship",
+    "name": "Bhiroba mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8560073,
+    "lng": 74.5772225,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.83696,
+    "lng": 74.6502255,
+    "type": "place_of_worship",
+    "name": "Datta Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.863587,
+    "lng": 74.5545184,
+    "type": "place_of_worship",
+    "name": "Datta Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8423571,
+    "lng": 74.6443927,
+    "type": "place_of_worship",
+    "name": "Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8342857,
+    "lng": 74.6497309,
+    "type": "place_of_worship",
+    "name": "Ganesh Mnadir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8619058,
+    "lng": 74.5596995,
+    "type": "place_of_worship",
+    "name": "Ganpati Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8606142,
+    "lng": 74.559281,
+    "type": "place_of_worship",
+    "name": "Gopal Krushna Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8682287,
+    "lng": 74.6189657,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.9205083,
+    "lng": 74.2585525,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8136661,
+    "lng": 74.6481867,
+    "type": "place_of_worship",
+    "name": "Hazrat shah Nyamatullah dargah and masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.8144788,
+    "lng": 74.6500968,
+    "type": "place_of_worship",
+    "name": "Janasahab Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 16.8684475,
+    "lng": 74.618847,
+    "type": "place_of_worship",
+    "name": "Kupwad Darga",
+    "name_en": null
+  },
+  {
+    "lat": 16.8684013,
+    "lng": 74.6177622,
+    "type": "place_of_worship",
+    "name": "Lal Jain Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 17.1633857,
+    "lng": 74.2685817,
+    "type": "place_of_worship",
+    "name": "Machhindranath Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.819681,
+    "lng": 74.6516104,
+    "type": "place_of_worship",
+    "name": "Madhavji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0470857,
+    "lng": 74.2702683,
+    "type": "place_of_worship",
+    "name": "Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8595104,
+    "lng": 74.5559351,
+    "type": "place_of_worship",
+    "name": "Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.86107,
+    "lng": 74.5596855,
+    "type": "place_of_worship",
+    "name": "Mahalaxmi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8291603,
+    "lng": 74.6480498,
+    "type": "place_of_worship",
+    "name": "Mangalwar Peth Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.8137102,
+    "lng": 74.6485522,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.8657099,
+    "lng": 74.5496133,
+    "type": "place_of_worship",
+    "name": "Mhasoba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.868198,
+    "lng": 74.5863062,
+    "type": "place_of_worship",
+    "name": "Mohammad Angloliya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.8410035,
+    "lng": 74.6463407,
+    "type": "place_of_worship",
+    "name": "Namaj Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.8627391,
+    "lng": 74.6022382,
+    "type": "place_of_worship",
+    "name": "Parshwanath Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.7676008,
+    "lng": 74.7802464,
+    "type": "place_of_worship",
+    "name": "Pir Dargha Kasarkhind, Pathar Mala, Arag",
+    "name_en": null
+  },
+  {
+    "lat": 17.0477621,
+    "lng": 75.2151342,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8602661,
+    "lng": 74.55943,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8591564,
+    "lng": 74.5583785,
+    "type": "place_of_worship",
+    "name": "Rameshwaram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8325819,
+    "lng": 74.6570172,
+    "type": "place_of_worship",
+    "name": "Sanglikar Mala Ganesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0487176,
+    "lng": 74.2684486,
+    "type": "place_of_worship",
+    "name": "Sawakar Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 17.1183312,
+    "lng": 74.2701844,
+    "type": "place_of_worship",
+    "name": "Shree Ram Mandir Ramling Bet-Bahe",
+    "name_en": null
+  },
+  {
+    "lat": 16.9272907,
+    "lng": 74.7472897,
+    "type": "place_of_worship",
+    "name": "Shri Dandoba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.8188829,
+    "lng": 74.648978,
+    "type": "place_of_worship",
+    "name": "Shri Rammandir Miraj",
+    "name_en": null
+  },
+  {
+    "lat": 17.0490395,
+    "lng": 74.2668274,
+    "type": "place_of_worship",
+    "name": "Siddivinayak Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.0362888,
+    "lng": 75.2200265,
+    "type": "place_of_worship",
+    "name": "Yallama Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.046885,
+    "lng": 75.2153863,
+    "type": "place_of_worship",
+    "name": "Bankeshwar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 16.868652,
+    "lng": 74.6208393,
+    "type": "place_of_worship",
+    "name": "Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8163735,
+    "lng": 74.6433049,
+    "type": "bus_station",
+    "name": "Stand",
+    "name_en": null
+  },
+  {
+    "lat": 17.1404388,
+    "lng": 73.8663631,
+    "type": "attraction",
+    "name": "chandoli dam",
+    "name_en": null
+  },
+  {
+    "lat": 16.8602208,
+    "lng": 74.5571278,
+    "type": "attraction",
+    "name": "irwin bridge",
+    "name_en": null
+  },
+  {
+    "lat": 17.1455344,
+    "lng": 74.3721862,
+    "type": "attraction",
+    "name": "sagreshwar deer park",
+    "name_en": null
+  }
+]

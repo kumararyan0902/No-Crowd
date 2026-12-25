@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Dhubri",
+    "type": "station",
+    "lat": 26.0228197,
+    "lon": 89.9779442,
+    "wikidata": "Q15213906",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Golakganj Junction",
+    "type": "station",
+    "lat": 26.1081741,
+    "lon": 89.830652,
+    "wikidata": "Q15221835",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Agomoni",
+    "type": "station",
+    "lat": 26.2779157,
+    "lon": 89.7659102,
+    "wikidata": "Q19456663",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gauripur",
+    "type": "station",
+    "lat": 26.077224,
+    "lon": 89.9555665,
+    "wikidata": "Q105127300",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bidyadabri",
+    "type": "station",
+    "lat": 26.2114291,
+    "lon": 89.7822905,
+    "wikidata": "Q25549398",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Panbari Mosque",
+    "lat": 26.1551533,
+    "lon": 90.0547562,
+    "wikidata": "Q4292359",
+    "sitelinks": 13,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Gurdwara Sri Guru Tegh Bahadur Sahib Dhubri",
+    "type": "worship",
+    "lat": 26.0178963,
+    "lon": 89.9939365,
+    "wikidata": "Q5619983",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "masjid",
+    "type": "worship",
+    "lat": 26.149669,
+    "lon": 89.7970848,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

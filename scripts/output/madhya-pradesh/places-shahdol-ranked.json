@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Burhar Airstrip",
+    "type": "airport",
+    "lat": 23.2339177,
+    "lon": 81.504592,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Amlai Burhar bus stand",
+    "type": "bus_station",
+    "lat": 23.195915,
+    "lon": 81.5760637,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Burhar bus stand",
+    "type": "bus_station",
+    "lat": 23.2109433,
+    "lon": 81.5358887,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Surya Mall",
+    "type": "market",
+    "lat": 23.2061927,
+    "lon": 81.5782436,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shahdol",
+    "type": "station",
+    "lat": 23.2859237,
+    "lon": 81.3648409,
+    "wikidata": "Q61444579",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Singhpur",
+    "type": "station",
+    "lat": 23.2542449,
+    "lon": 81.4079779,
+    "wikidata": "Q63371530",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Beohari",
+    "type": "station",
+    "lat": 24.0005338,
+    "lon": 81.3800132,
+    "wikidata": "Q25549273",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Burhar",
+    "type": "station",
+    "lat": 23.2126936,
+    "lon": 81.5285687,
+    "wikidata": "Q25549485",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chhada",
+    "type": "station",
+    "lat": 23.2325523,
+    "lon": 81.4797056,
+    "wikidata": "Q63371529",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Virateshwar temple, Sohagpur",
+    "lat": 23.3204666,
+    "lon": 81.3588596,
+    "wikidata": "Q97946280",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "DEVI MANDIR",
+    "type": "worship",
+    "lat": 24.0172558,
+    "lon": 81.3795155,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "HANUMAN MANDIR",
+    "type": "worship",
+    "lat": 24.0162641,
+    "lon": 81.3797407,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "godawal mandir",
+    "type": "worship",
+    "lat": 23.9935778,
+    "lon": 81.3889545,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "radha krishan mandir",
+    "type": "worship",
+    "lat": 24.027355,
+    "lon": 81.3769107,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

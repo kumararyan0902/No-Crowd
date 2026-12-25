@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Hosur Aerodrome",
+    "type": "airport",
+    "lat": 12.6634051,
+    "lng": 77.7781757,
+    "popularity": 2
+  },
+  {
+    "name": "Krishnagiri Fort",
+    "type": "attraction",
+    "lat": 12.537721,
+    "lng": 78.214638,
+    "popularity": 2
+  },
+  {
+    "name": "Rayakottai Fort",
+    "type": "attraction",
+    "lat": 12.5213889,
+    "lng": 78.0369444,
+    "popularity": 2
+  },
+  {
+    "name": "Denkanikote Kashi Agrahara",
+    "type": "attraction",
+    "lat": 12.5745692,
+    "lng": 77.7659399,
+    "popularity": 1
+  },
+  {
+    "name": "Natesha Kalyana Madapam",
+    "type": "attraction",
+    "lat": 12.432945,
+    "lng": 78.2189061,
+    "popularity": 1
+  },
+  {
+    "name": "Bagalur bus station",
+    "type": "bus_station",
+    "lat": 12.8303187,
+    "lng": 77.866158,
+    "popularity": 2
+  },
+  {
+    "name": "Berigai bus station",
+    "type": "bus_station",
+    "lat": 12.8068062,
+    "lng": 77.9674799,
+    "popularity": 2
+  },
+  {
+    "name": "Hosur Main Bus Stand",
+    "type": "bus_station",
+    "lat": 12.7351222,
+    "lng": 77.8274146,
+    "popularity": 2
+  },
+  {
+    "name": "Kalamangalam Bus stand",
+    "type": "bus_station",
+    "lat": 12.6046735,
+    "lng": 77.8540163,
+    "popularity": 2
+  },
+  {
+    "name": "Town Bus station",
+    "type": "bus_station",
+    "lat": 12.5286397,
+    "lng": 78.217862,
+    "popularity": 2
+  },
+  {
+    "name": "Bathalapalli Vegetable Market",
+    "type": "market",
+    "lat": 12.7260477,
+    "lng": 77.8598177,
+    "popularity": 1
+  },
+  {
+    "name": "Farmer's Market",
+    "type": "market",
+    "lat": 12.7260843,
+    "lng": 77.8288382,
+    "popularity": 1
+  },
+  {
+    "name": "M.G.R Marketplace",
+    "type": "market",
+    "lat": 12.7304363,
+    "lng": 77.833107,
+    "popularity": 1
+  },
+  {
+    "name": "Rayakottai tomato market",
+    "type": "market",
+    "lat": 12.5237888,
+    "lng": 78.0219712,
+    "popularity": 1
+  },
+  {
+    "name": "Ulavar Sandhai",
+    "type": "market",
+    "lat": 12.5246354,
+    "lng": 78.2209342,
+    "popularity": 1
+  },
+  {
+    "name": "Anna museum",
+    "type": "museum",
+    "lat": 12.5241752,
+    "lng": 78.2218011,
+    "popularity": 1
+  },
+  {
+    "name": "Hosur",
+    "type": "station",
+    "lat": 12.7183361,
+    "lng": 77.8229481,
+    "popularity": 2
+  },
+  {
+    "name": "Kelamangalam",
+    "type": "station",
+    "lat": 12.6154643,
+    "lng": 77.8653569,
+    "popularity": 2
+  },
+  {
+    "name": "Rayakkottai",
+    "type": "station",
+    "lat": 12.5145014,
+    "lng": 78.027275,
+    "popularity": 2
+  },
+  {
+    "name": "Kunnattur",
+    "type": "station",
+    "lat": 12.3618522,
+    "lng": 78.4978192,
+    "popularity": 2
+  },
+  {
+    "name": "Samalpatti",
+    "type": "station",
+    "lat": 12.3109281,
+    "lng": 78.4829444,
+    "popularity": 2
+  },
+  {
+    "name": "Varadaraja Perumal Temple, Shoolagiri",
+    "type": "place_of_worship",
+    "lat": 12.664,
+    "lng": 78.012,
+    "popularity": 2
+  },
+  {
+    "name": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+    "type": "place_of_worship",
+    "lat": 12.6,
+    "lng": 77.94,
+    "popularity": 2
+  },
+  {
+    "name": "Agaram Balamurugan Temple",
+    "type": "place_of_worship",
+    "lat": 12.6357539,
+    "lng": 77.9126043,
+    "popularity": 2
+  },
+  {
+    "name": "Hosur Kalyanasudeswarar Temple",
+    "type": "place_of_worship",
+    "lat": 12.726543,
+    "lng": 77.8361502,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Kalikambal Kamateshwarar Temple",
+    "type": "place_of_worship",
+    "lat": 12.7269396,
+    "lng": 77.8374168,
+    "popularity": 2
+  }
+]

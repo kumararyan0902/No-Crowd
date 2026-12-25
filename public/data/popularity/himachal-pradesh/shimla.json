@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Bantony Castle",
+    "type": "attraction",
+    "lat": 31.1061523,
+    "lng": 77.1695597,
+    "popularity": 1
+  },
+  {
+    "name": "Cave of Nightmares",
+    "type": "attraction",
+    "lat": 30.9943394,
+    "lng": 77.2126006,
+    "popularity": 1
+  },
+  {
+    "name": "Hamberg 40rp",
+    "type": "attraction",
+    "lat": 31.1054254,
+    "lng": 77.1683782,
+    "popularity": 1
+  },
+  {
+    "name": "Himalayan Bird Park",
+    "type": "attraction",
+    "lat": 31.102903,
+    "lng": 77.1475157,
+    "popularity": 1
+  },
+  {
+    "name": "village NEEN",
+    "type": "attraction",
+    "lat": 31.0056597,
+    "lng": 77.2771921,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Station Kotkhai",
+    "type": "bus_station",
+    "lat": 31.1148591,
+    "lng": 77.5415488,
+    "popularity": 2
+  },
+  {
+    "name": "IGMC Bus Station",
+    "type": "bus_station",
+    "lat": 31.1050923,
+    "lng": 77.1859054,
+    "popularity": 2
+  },
+  {
+    "name": "ISBT Rohru",
+    "type": "bus_station",
+    "lat": 31.2010132,
+    "lng": 77.7510277,
+    "popularity": 2
+  },
+  {
+    "name": "ISBT Shimla (New Bus Stand)",
+    "type": "bus_station",
+    "lat": 31.0981406,
+    "lng": 77.1508082,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bus S tand Rampur",
+    "type": "bus_station",
+    "lat": 31.4502638,
+    "lng": 77.6314576,
+    "popularity": 2
+  },
+  {
+    "name": "Bushahr Market",
+    "type": "market",
+    "lat": 31.4501512,
+    "lng": 77.6305402,
+    "popularity": 1
+  },
+  {
+    "name": "Kasumpti market",
+    "type": "market",
+    "lat": 31.0773348,
+    "lng": 77.1831242,
+    "popularity": 1
+  },
+  {
+    "name": "MALL ROAD",
+    "type": "market",
+    "lat": 31.1036998,
+    "lng": 77.1763775,
+    "popularity": 1
+  },
+  {
+    "name": "Sanjauli Bazar",
+    "type": "market",
+    "lat": 31.1033365,
+    "lng": 77.1927119,
+    "popularity": 1
+  },
+  {
+    "name": "Shoghi Market",
+    "type": "market",
+    "lat": 31.0411597,
+    "lng": 77.1257739,
+    "popularity": 1
+  },
+  {
+    "name": "Himachal Pradesh State Museum",
+    "type": "museum",
+    "lat": 31.1031447,
+    "lng": 77.1508283,
+    "popularity": 2
+  },
+  {
+    "name": "The Army Heritage Museum",
+    "type": "museum",
+    "lat": 31.109506,
+    "lng": 77.1591381,
+    "popularity": 2
+  },
+  {
+    "name": "Shimla",
+    "type": "station",
+    "lat": 31.1024672,
+    "lng": 77.1600593,
+    "popularity": 2
+  },
+  {
+    "name": "Taradevi",
+    "type": "station",
+    "lat": 31.0761952,
+    "lng": 77.1396526,
+    "popularity": 2
+  },
+  {
+    "name": "Jutogh",
+    "type": "station",
+    "lat": 31.101442,
+    "lng": 77.1223602,
+    "popularity": 2
+  },
+  {
+    "name": "Shoghi railway station",
+    "type": "station",
+    "lat": 31.0390358,
+    "lng": 77.1247482,
+    "popularity": 2
+  },
+  {
+    "name": "Summer Hill",
+    "type": "station",
+    "lat": 31.1084158,
+    "lng": 77.1390403,
+    "popularity": 2
+  },
+  {
+    "name": "Jakhoo Temple",
+    "type": "place_of_worship",
+    "lat": 31.1011207,
+    "lng": 77.1839799,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Bhima Kali Temple",
+    "type": "place_of_worship",
+    "lat": 31.5103707,
+    "lng": 77.7951984,
+    "popularity": 2
+  },
+  {
+    "name": "Christ Church",
+    "type": "place_of_worship",
+    "lat": 31.1043094,
+    "lng": 77.1760156,
+    "popularity": 2
+  },
+  {
+    "name": "Kali Bari Temple",
+    "type": "place_of_worship",
+    "lat": 31.1060192,
+    "lng": 77.1668262,
+    "popularity": 2
+  },
+  {
+    "name": "Sanjauli Mosque",
+    "type": "place_of_worship",
+    "lat": 31.1023833,
+    "lng": 77.192625,
+    "popularity": 2
+  }
+]

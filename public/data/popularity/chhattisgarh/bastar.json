@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Jagdalpur Airport",
+    "type": "airport",
+    "lat": 19.0738998,
+    "lng": 82.0363801,
+    "popularity": 3
+  },
+  {
+    "name": "Chitrakot Waterfalls",
+    "type": "attraction",
+    "lat": 19.2064044,
+    "lng": 81.7002831,
+    "popularity": 3
+  },
+  {
+    "name": "Tamda Ghumar",
+    "type": "attraction",
+    "lat": 19.172779,
+    "lng": 81.629046,
+    "popularity": 2
+  },
+  {
+    "name": "Mandwa Waterfalls",
+    "type": "attraction",
+    "lat": 18.990814,
+    "lng": 81.793302,
+    "popularity": 2
+  },
+  {
+    "name": "Mendri Ghumar",
+    "type": "attraction",
+    "lat": 19.165234,
+    "lng": 81.663373,
+    "popularity": 2
+  },
+  {
+    "name": "Tribal Market (not sure of exact place)",
+    "type": "attraction",
+    "lat": 19.0769015,
+    "lng": 82.0159261,
+    "popularity": 1
+  },
+  {
+    "name": "Jagdalpur Bus Stand",
+    "type": "bus_station",
+    "lat": 19.0756591,
+    "lng": 82.0172515,
+    "popularity": 2
+  },
+  {
+    "name": "Dry Canteen 201 and 204",
+    "type": "market",
+    "lat": 19.1151279,
+    "lng": 82.1426792,
+    "popularity": 1
+  },
+  {
+    "name": "New Market",
+    "type": "market",
+    "lat": 19.0880311,
+    "lng": 82.0194961,
+    "popularity": 1
+  },
+  {
+    "name": "Jagdalpur",
+    "type": "station",
+    "lat": 19.0665515,
+    "lng": 82.0139086,
+    "popularity": 2
+  },
+  {
+    "name": "Amagura",
+    "type": "station",
+    "lat": 19.068894,
+    "lng": 82.1476968,
+    "popularity": 2
+  },
+  {
+    "name": "Bade Arapur",
+    "type": "station",
+    "lat": 19.0129058,
+    "lng": 81.8293448,
+    "popularity": 2
+  },
+  {
+    "name": "Dabpal",
+    "type": "station",
+    "lat": 18.9284658,
+    "lng": 81.4891675,
+    "popularity": 2
+  },
+  {
+    "name": "Dilmili",
+    "type": "station",
+    "lat": 18.9880676,
+    "lng": 81.7374672,
+    "popularity": 2
+  },
+  {
+    "name": "Narayanpal Temple",
+    "type": "place_of_worship",
+    "lat": 19.1996495,
+    "lng": 81.7405125,
+    "popularity": 2
+  },
+  {
+    "name": "Dodrepal Temple, Chhotegud Chhattisgarh",
+    "type": "place_of_worship",
+    "lat": 18.990708,
+    "lng": 81.784016,
+    "popularity": 2
+  },
+  {
+    "name": "Gadiya temple ruins, Bastar Chhattisgarh",
+    "type": "place_of_worship",
+    "lat": 19.130556,
+    "lng": 81.741884,
+    "popularity": 2
+  },
+  {
+    "name": "Gudhiyari Shiv temple, Kesharpal Chhattisgarh",
+    "type": "place_of_worship",
+    "lat": 19.387392,
+    "lng": 81.902023,
+    "popularity": 2
+  },
+  {
+    "name": "Shiva Temple, Bastar",
+    "type": "place_of_worship",
+    "lat": 19.2123098,
+    "lng": 81.9327574,
+    "popularity": 2
+  }
+]

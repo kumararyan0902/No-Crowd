@@ -1,0 +1,408 @@
+[
+  {
+    "lat": 13.1976048,
+    "lng": 77.7074856,
+    "type": "airport",
+    "name": "Kempegowda International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 13.1695215,
+    "lng": 77.2227882,
+    "type": "attraction",
+    "name": "Shivagange Betta",
+    "name_en": null
+  },
+  {
+    "lat": 13.3405911,
+    "lng": 77.6642579,
+    "type": "attraction",
+    "name": "Aanebetta",
+    "name_en": null
+  },
+  {
+    "lat": 13.2273579,
+    "lng": 77.2422311,
+    "type": "bus_station",
+    "name": "Dabaspete KSRTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.2932793,
+    "lng": 77.5422899,
+    "type": "bus_station",
+    "name": "Doddaballapura",
+    "name_en": null
+  },
+  {
+    "lat": 13.199139,
+    "lng": 77.708061,
+    "type": "bus_station",
+    "name": "Kempegowda International Airport Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 13.0977386,
+    "lng": 77.3940869,
+    "type": "bus_station",
+    "name": "Nelamangala BMTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.2456468,
+    "lng": 77.7128492,
+    "type": "bus_station",
+    "name": "New bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 13.2423285,
+    "lng": 77.7202692,
+    "type": "market",
+    "name": "Sattva Park Cubix",
+    "name_en": null
+  },
+  {
+    "lat": 13.2365043,
+    "lng": 77.7236766,
+    "type": "market",
+    "name": "The Arcade",
+    "name_en": null
+  },
+  {
+    "lat": 13.2106578,
+    "lng": 77.6761595,
+    "type": "station",
+    "name": "Kempegowda International Airport Halt",
+    "name_en": null
+  },
+  {
+    "lat": 13.2475421,
+    "lng": 77.7054075,
+    "type": "station",
+    "name": "Devanahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.2796882,
+    "lng": 77.5505054,
+    "type": "station",
+    "name": "Dodballapur",
+    "name_en": null
+  },
+  {
+    "lat": 13.2166956,
+    "lng": 77.3518686,
+    "type": "station",
+    "name": "Doddabele",
+    "name_en": null
+  },
+  {
+    "lat": 13.1458556,
+    "lng": 77.4173425,
+    "type": "station",
+    "name": "Gollahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.23,
+    "lng": 77.7,
+    "type": "place_of_worship",
+    "name": "Venugopalaswamy Temple, Devanahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.1002367,
+    "lng": 77.396122,
+    "type": "place_of_worship",
+    "name": "Hippe Anjaneya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1884486,
+    "lng": 77.2218034,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.093824,
+    "lng": 77.3907253,
+    "type": "place_of_worship",
+    "name": "Prasanna Anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1424106,
+    "lng": 77.7340989,
+    "type": "place_of_worship",
+    "name": "Sri Anjaneya Swamy Devasthana - Hanuman Temple in Bangalore",
+    "name_en": null
+  },
+  {
+    "lat": 13.2428587,
+    "lng": 77.2944316,
+    "type": "station",
+    "name": "Muddalinganahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.2446998,
+    "lng": 77.2729459,
+    "type": "station",
+    "name": "Nidvanda",
+    "name_en": null
+  },
+  {
+    "lat": 12.9851478,
+    "lng": 77.8312945,
+    "type": "station",
+    "name": "Devangonthi",
+    "name_en": null
+  },
+  {
+    "lat": 13.2989069,
+    "lng": 77.7262864,
+    "type": "station",
+    "name": "Avatihalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.1939766,
+    "lng": 77.3827897,
+    "type": "station",
+    "name": "Bhairanayakanahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.409934,
+    "lng": 77.5098199,
+    "type": "station",
+    "name": "Makalidurga",
+    "name_en": null
+  },
+  {
+    "lat": 13.3460589,
+    "lng": 77.5411191,
+    "type": "station",
+    "name": "Oddarahalli",
+    "name_en": null
+  },
+  {
+    "lat": 13.2328388,
+    "lng": 77.2489154,
+    "type": "station",
+    "name": "Dobaspet",
+    "name_en": null
+  },
+  {
+    "lat": 13.1121865,
+    "lng": 77.3925031,
+    "type": "station",
+    "name": "Nelamangala",
+    "name_en": null
+  },
+  {
+    "lat": 13.3261921,
+    "lng": 77.7312487,
+    "type": "station",
+    "name": "Venkatagirikote",
+    "name_en": null
+  },
+  {
+    "lat": 13.1362475,
+    "lng": 77.3228849,
+    "type": "place_of_worship",
+    "name": "Madina Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.2269718,
+    "lng": 77.2416889,
+    "type": "place_of_worship",
+    "name": "Noorani Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 13.296765,
+    "lng": 77.540817,
+    "type": "place_of_worship",
+    "name": "Ganesha Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1692433,
+    "lng": 77.222937,
+    "type": "place_of_worship",
+    "name": "Shivagange Betta Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2638172,
+    "lng": 77.7149841,
+    "type": "place_of_worship",
+    "name": "Adinath Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.0971702,
+    "lng": 77.3976294,
+    "type": "place_of_worship",
+    "name": "Anjaneya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2819541,
+    "lng": 77.6132322,
+    "type": "place_of_worship",
+    "name": "Beerasandra Mar Thoma Church",
+    "name_en": null
+  },
+  {
+    "lat": 13.3273776,
+    "lng": 77.7972646,
+    "type": "place_of_worship",
+    "name": "Channakeshava Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1775706,
+    "lng": 77.2249991,
+    "type": "place_of_worship",
+    "name": "Gangadhareshwar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2224934,
+    "lng": 77.6238086,
+    "type": "place_of_worship",
+    "name": "Gopalswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1172,
+    "lng": 77.3718799,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2270263,
+    "lng": 77.6252932,
+    "type": "place_of_worship",
+    "name": "Madduramma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2171254,
+    "lng": 77.2998045,
+    "type": "place_of_worship",
+    "name": "Maruthi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1463732,
+    "lng": 77.3341898,
+    "type": "place_of_worship",
+    "name": "Prasanna Gangadareswara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.3262112,
+    "lng": 77.8155883,
+    "type": "place_of_worship",
+    "name": "Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.05167,
+    "lng": 77.8330445,
+    "type": "place_of_worship",
+    "name": "Saptha Matrika",
+    "name_en": null
+  },
+  {
+    "lat": 13.2826066,
+    "lng": 77.7236433,
+    "type": "place_of_worship",
+    "name": "Shirdi Sai Baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.161328,
+    "lng": 77.7466376,
+    "type": "place_of_worship",
+    "name": "Shri Shanimahatma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1462635,
+    "lng": 77.3335621,
+    "type": "place_of_worship",
+    "name": "Sri Karithimmaraya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.1361367,
+    "lng": 77.8550126,
+    "type": "place_of_worship",
+    "name": "Sri Pillkkamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.408538,
+    "lng": 77.5281425,
+    "type": "place_of_worship",
+    "name": "Subramanya Ghati Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2492938,
+    "lng": 77.7088361,
+    "type": "place_of_worship",
+    "name": "Venugopalaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2266061,
+    "lng": 77.6207281,
+    "type": "place_of_worship",
+    "name": "Halli Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.2272053,
+    "lng": 77.7218977,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.0761354,
+    "lng": 77.8057178,
+    "type": "place_of_worship",
+    "name": "Jai Jirawala Teerth",
+    "name_en": null
+  },
+  {
+    "lat": 13.0874233,
+    "lng": 77.4181633,
+    "type": "place_of_worship",
+    "name": "Shri Muktinatheshwara Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 13.295077,
+    "lng": 77.8020673,
+    "type": "bus_station",
+    "name": "Vijayapura bus station",
+    "name_en": null
+  },
+  {
+    "lat": 13.1711209,
+    "lng": 77.2226566,
+    "type": "place_of_worship",
+    "name": "Shiva Parvathi Statue",
+    "name_en": null
+  }
+]

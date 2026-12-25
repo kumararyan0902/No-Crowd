@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Poonch Airport",
+    "type": "airport",
+    "lat": 33.7713074,
+    "lon": 74.0826525,
+    "wikidata": "Q7228710",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Noori Chamb",
+    "lat": 33.6,
+    "lon": 74.4,
+    "wikidata": "Q60753064",
+    "sitelinks": 3,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Salotri",
+    "type": "attraction",
+    "lat": 33.6910121,
+    "lon": 74.0766751,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shri Baba Buddha Amarnath Ji Temple",
+    "type": "worship",
+    "lat": 33.8023838,
+    "lon": 74.2617643,
+    "wikidata": "Q15666538",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ziarat Sharieef Hazrat Saine Llahi Baksh (Battalkote)",
+    "type": "worship",
+    "lat": 33.8276604,
+    "lon": 74.3475512,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "مسجد فضل",
+    "type": "worship",
+    "lat": 33.7698037,
+    "lon": 74.0951761,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

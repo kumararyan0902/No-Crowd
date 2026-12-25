@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Main Market",
+    "type": "market",
+    "lat": 27.2781368,
+    "lng": 74.492088,
+    "popularity": 1
+  },
+  {
+    "name": "dev mall",
+    "type": "market",
+    "lat": 26.8896541,
+    "lng": 74.7742727,
+    "popularity": 1
+  },
+  {
+    "name": "Choti Khatu",
+    "type": "station",
+    "lat": 27.1561918,
+    "lng": 74.3574386,
+    "popularity": 2
+  },
+  {
+    "name": "Didwana",
+    "type": "station",
+    "lat": 27.4061158,
+    "lng": 74.5577959,
+    "popularity": 2
+  },
+  {
+    "name": "Ladnun",
+    "type": "station",
+    "lat": 27.6433883,
+    "lng": 74.4053905,
+    "popularity": 2
+  },
+  {
+    "name": "Makrana Junction",
+    "type": "station",
+    "lat": 27.0371442,
+    "lng": 74.7251954,
+    "popularity": 2
+  },
+  {
+    "name": "Parbatsar City",
+    "type": "station",
+    "lat": 26.8885329,
+    "lng": 74.762621,
+    "popularity": 2
+  },
+  {
+    "name": "Baba Ramdev Temple Dhananwa",
+    "type": "place_of_worship",
+    "lat": 27.1531934,
+    "lng": 74.5511598,
+    "popularity": 1
+  },
+  {
+    "name": "MASJID RAHMANIYA",
+    "type": "place_of_worship",
+    "lat": 27.2769841,
+    "lng": 74.4892472,
+    "popularity": 1
+  },
+  {
+    "name": "Siv Mandir Dhananwa",
+    "type": "place_of_worship",
+    "lat": 27.1461374,
+    "lng": 74.5432285,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Goga Ji Tample Dhananwa",
+    "type": "place_of_worship",
+    "lat": 27.1527403,
+    "lng": 74.5505794,
+    "popularity": 1
+  },
+  {
+    "name": "THAKURJI MAHARAJ TEMPLE",
+    "type": "place_of_worship",
+    "lat": 27.5328898,
+    "lng": 74.6729374,
+    "popularity": 1
+  }
+]

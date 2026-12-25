@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 25.9102593,
+    "lng": 86.7785989,
+    "popularity": 2
+  },
+  {
+    "name": "Madhepura Bus Stand",
+    "type": "bus_station",
+    "lat": 25.9227483,
+    "lng": 86.7984333,
+    "popularity": 2
+  },
+  {
+    "name": "Dauram Madhepura",
+    "type": "station",
+    "lat": 25.9086941,
+    "lng": 86.7828492,
+    "popularity": 2
+  },
+  {
+    "name": "Bharopatti Station",
+    "type": "station",
+    "lat": 25.896378,
+    "lng": 86.8958284,
+    "popularity": 2
+  },
+  {
+    "name": "Bihariganj",
+    "type": "station",
+    "lat": 25.7320449,
+    "lng": 86.9924144,
+    "popularity": 2
+  },
+  {
+    "name": "Methai",
+    "type": "station",
+    "lat": 25.9066892,
+    "lng": 86.7251794,
+    "popularity": 2
+  },
+  {
+    "name": "Murliganj",
+    "type": "station",
+    "lat": 25.888377,
+    "lng": 87.0000686,
+    "popularity": 2
+  },
+  {
+    "name": "Singheshwar Sthan",
+    "type": "place_of_worship",
+    "lat": 25.983646,
+    "lng": 86.795517,
+    "popularity": 2
+  },
+  {
+    "name": "BIC Church",
+    "type": "place_of_worship",
+    "lat": 25.9059708,
+    "lng": 86.7793125,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Mandir",
+    "type": "place_of_worship",
+    "lat": 25.8929683,
+    "lng": 86.9936438,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 25.9237421,
+    "lng": 86.7930287,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 25.8988599,
+    "lng": 86.9928422,
+    "popularity": 1
+  }
+]

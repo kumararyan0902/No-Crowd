@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Saifai Airstrip",
+    "type": "airport",
+    "lat": 26.9228837,
+    "lng": 79.0610206,
+    "popularity": 2
+  },
+  {
+    "name": "Etawah Safari Park",
+    "type": "attraction",
+    "lat": 26.7703728,
+    "lng": 78.98966,
+    "popularity": 2
+  },
+  {
+    "name": "Sarsai Nawar Wetland",
+    "type": "attraction",
+    "lat": 26.966667,
+    "lng": 79.246666,
+    "popularity": 2
+  },
+  {
+    "name": "Etawah bus adda",
+    "type": "bus_station",
+    "lat": 26.7799315,
+    "lng": 79.0287313,
+    "popularity": 2
+  },
+  {
+    "name": "Etawah Junction",
+    "type": "station",
+    "lat": 26.7869304,
+    "lng": 79.0209359,
+    "popularity": 2
+  },
+  {
+    "name": "Saifai",
+    "type": "station",
+    "lat": 26.9639485,
+    "lng": 78.9516065,
+    "popularity": 2
+  },
+  {
+    "name": "Bhartana",
+    "type": "station",
+    "lat": 26.7507313,
+    "lng": 79.2171107,
+    "popularity": 2
+  },
+  {
+    "name": "Jaswantnagar",
+    "type": "station",
+    "lat": 26.872978,
+    "lng": 78.893731,
+    "popularity": 2
+  },
+  {
+    "name": "Jaitpura",
+    "type": "station",
+    "lat": 26.7493271,
+    "lng": 78.8883956,
+    "popularity": 2
+  },
+  {
+    "name": "Kalibaah Mandir",
+    "type": "place_of_worship",
+    "lat": 26.7533333,
+    "lng": 79.0038889,
+    "popularity": 2
+  },
+  {
+    "name": "Pilua Mahaveer Mandir",
+    "type": "place_of_worship",
+    "lat": 26.7966734,
+    "lng": 78.9216248,
+    "popularity": 2
+  },
+  {
+    "name": "Kaali Vahan Temple",
+    "type": "place_of_worship",
+    "lat": 26.7540653,
+    "lng": 79.0013233,
+    "popularity": 1
+  },
+  {
+    "name": "Tixi temple",
+    "type": "place_of_worship",
+    "lat": 26.7642312,
+    "lng": 79.0109802,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Vejalka",
+    "type": "attraction",
+    "lat": 22.2513976,
+    "lng": 71.8575489,
+    "popularity": 2
+  },
+  {
+    "name": "Barwala",
+    "type": "bus_station",
+    "lat": 22.1579836,
+    "lng": 71.8919929,
+    "popularity": 2
+  },
+  {
+    "name": "Botad Junction",
+    "type": "station",
+    "lat": 22.1825073,
+    "lng": 71.6655674,
+    "popularity": 2
+  },
+  {
+    "name": "Dhasa Junction",
+    "type": "station",
+    "lat": 21.7827419,
+    "lng": 71.518056,
+    "popularity": 2
+  },
+  {
+    "name": "Ranpur",
+    "type": "station",
+    "lat": 22.3598858,
+    "lng": 71.7169084,
+    "popularity": 2
+  },
+  {
+    "name": "Bhimnath",
+    "type": "station",
+    "lat": 22.2394979,
+    "lng": 71.9220762,
+    "popularity": 2
+  },
+  {
+    "name": "Jalila Road",
+    "type": "station",
+    "lat": 22.2427527,
+    "lng": 71.8033709,
+    "popularity": 2
+  },
+  {
+    "name": "Shree Kashtabhanjan dev Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 22.1588943,
+    "lng": 71.7710351,
+    "popularity": 2
+  },
+  {
+    "name": "BAPA SITARAM MADHULI LAKHANKA",
+    "type": "place_of_worship",
+    "lat": 21.9589852,
+    "lng": 71.6622469,
+    "popularity": 1
+  },
+  {
+    "name": "BAPS Pramukhswami mandir",
+    "type": "place_of_worship",
+    "lat": 22.157481,
+    "lng": 71.7666696,
+    "popularity": 1
+  },
+  {
+    "name": "BAPS Swaminarayan Temple",
+    "type": "place_of_worship",
+    "lat": 22.1570403,
+    "lng": 71.7706604,
+    "popularity": 1
+  },
+  {
+    "name": "Bhurakhiya Hanuman Temple Lakhanka",
+    "type": "place_of_worship",
+    "lat": 21.9618196,
+    "lng": 71.6604111,
+    "popularity": 1
+  }
+]

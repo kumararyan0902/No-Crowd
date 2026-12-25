@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Dr. Babasaheb Ambedkar International Airport",
+    "type": "airport",
+    "lat": 21.0895028,
+    "lng": 79.0460288,
+    "popularity": 3
+  },
+  {
+    "name": "Deekshabhoomi",
+    "type": "attraction",
+    "lat": 21.1282013,
+    "lng": 79.06693,
+    "popularity": 3
+  },
+  {
+    "name": "Gorewada Lake",
+    "type": "attraction",
+    "lat": 21.1983,
+    "lng": 79.0376,
+    "popularity": 2
+  },
+  {
+    "name": "Zero Mile Stone",
+    "type": "attraction",
+    "lat": 21.1497877,
+    "lng": 79.0806859,
+    "popularity": 2
+  },
+  {
+    "name": "Maharaj Bagh",
+    "type": "attraction",
+    "lat": 21.1437086,
+    "lng": 79.076481,
+    "popularity": 2
+  },
+  {
+    "name": "Ancient Buddhist remains",
+    "type": "attraction",
+    "lat": 21.3963429,
+    "lng": 79.2781773,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Stand City Bus",
+    "type": "bus_station",
+    "lat": 21.2370237,
+    "lng": 78.9048211,
+    "popularity": 2
+  },
+  {
+    "name": "Kamptee MSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 21.2123738,
+    "lng": 79.1977799,
+    "popularity": 2
+  },
+  {
+    "name": "Khapri Depot - Bus Terminal",
+    "type": "bus_station",
+    "lat": 21.0560173,
+    "lng": 79.05339,
+    "popularity": 2
+  },
+  {
+    "name": "Nagpur Main Bus Stand",
+    "type": "bus_station",
+    "lat": 21.1391238,
+    "lng": 79.0967925,
+    "popularity": 2
+  },
+  {
+    "name": "Parshivani Msrtc Bus Stand",
+    "type": "bus_station",
+    "lat": 21.3706436,
+    "lng": 79.1504642,
+    "popularity": 2
+  },
+  {
+    "name": "Big Bazar",
+    "type": "market",
+    "lat": 21.0859171,
+    "lng": 79.0907783,
+    "popularity": 1
+  },
+  {
+    "name": "Cotton Market",
+    "type": "market",
+    "lat": 21.1460074,
+    "lng": 79.0906452,
+    "popularity": 1
+  },
+  {
+    "name": "Empress Mall",
+    "type": "market",
+    "lat": 21.1480881,
+    "lng": 79.0932382,
+    "popularity": 1
+  },
+  {
+    "name": "Eternity Mall",
+    "type": "market",
+    "lat": 21.143152,
+    "lng": 79.0802282,
+    "popularity": 1
+  },
+  {
+    "name": "Poonam Chambers",
+    "type": "market",
+    "lat": 21.1711002,
+    "lng": 79.0793982,
+    "popularity": 1
+  },
+  {
+    "name": "Nagpur Central Museum",
+    "type": "museum",
+    "lat": 21.1509036,
+    "lng": 79.0781941,
+    "popularity": 2
+  },
+  {
+    "name": "Raman Science Centre",
+    "type": "museum",
+    "lat": 21.1460975,
+    "lng": 79.0939306,
+    "popularity": 2
+  },
+  {
+    "name": "IAF historic aircraft",
+    "type": "museum",
+    "lat": 21.1762158,
+    "lng": 79.0613661,
+    "popularity": 1
+  },
+  {
+    "name": "Narrow Guage Rail Museum",
+    "type": "museum",
+    "lat": 21.1653471,
+    "lng": 79.0904537,
+    "popularity": 1
+  },
+  {
+    "name": "Nagpur Junction railway station",
+    "type": "station",
+    "lat": 21.1523731,
+    "lng": 79.0882365,
+    "popularity": 2
+  },
+  {
+    "name": "Itwari Junction",
+    "type": "station",
+    "lat": 21.1575034,
+    "lng": 79.1188261,
+    "popularity": 2
+  },
+  {
+    "name": "Ajni",
+    "type": "station",
+    "lat": 21.1269226,
+    "lng": 79.0825751,
+    "popularity": 2
+  },
+  {
+    "name": "Bharatwada",
+    "type": "station",
+    "lat": 21.2314215,
+    "lng": 79.0167127,
+    "popularity": 2
+  },
+  {
+    "name": "Buti Bori",
+    "type": "station",
+    "lat": 20.918487,
+    "lng": 79.0132806,
+    "popularity": 2
+  },
+  {
+    "name": "Ganesha Temple",
+    "type": "place_of_worship",
+    "lat": 21.2720831,
+    "lng": 79.3968672,
+    "popularity": 3
+  },
+  {
+    "name": "Hanuman mandir Khaparkheda kirad",
+    "type": "place_of_worship",
+    "lat": 21.2722342,
+    "lng": 79.3974613,
+    "popularity": 3
+  },
+  {
+    "name": "Masjid Ghareeb Nawaz",
+    "type": "place_of_worship",
+    "lat": 21.0927,
+    "lng": 79.0542,
+    "popularity": 2
+  },
+  {
+    "name": "Shantinatha temple, Ramtek",
+    "type": "place_of_worship",
+    "lat": 21.4055556,
+    "lng": 79.3298333,
+    "popularity": 2
+  },
+  {
+    "name": "Gad Temple, Ramtek",
+    "type": "place_of_worship",
+    "lat": 21.398881,
+    "lng": 79.331511,
+    "popularity": 2
+  }
+]

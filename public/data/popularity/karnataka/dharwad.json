@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Hubballi Airport",
+    "type": "airport",
+    "lat": 15.3604784,
+    "lng": 75.0776124,
+    "popularity": 3
+  },
+  {
+    "name": "Dr. B R Ambedkar Statue",
+    "type": "attraction",
+    "lat": 15.3626106,
+    "lng": 75.1312652,
+    "popularity": 1
+  },
+  {
+    "name": "Mahatma Gandhi Statue",
+    "type": "attraction",
+    "lat": 15.3609933,
+    "lng": 75.1270404,
+    "popularity": 1
+  },
+  {
+    "name": "Navagraha Theertha",
+    "type": "attraction",
+    "lat": 15.2147442,
+    "lng": 75.1410544,
+    "popularity": 1
+  },
+  {
+    "name": "Potnis Galli Dharwad",
+    "type": "attraction",
+    "lat": 15.4603227,
+    "lng": 75.0190951,
+    "popularity": 1
+  },
+  {
+    "name": "Sangolli Rayanna",
+    "type": "attraction",
+    "lat": 15.3502394,
+    "lng": 75.1389205,
+    "popularity": 1
+  },
+  {
+    "name": "APMC BRT Station",
+    "type": "bus_station",
+    "lat": 15.3936714,
+    "lng": 75.0921536,
+    "popularity": 2
+  },
+  {
+    "name": "BVB College BRT Station",
+    "type": "bus_station",
+    "lat": 15.3676197,
+    "lng": 75.12118,
+    "popularity": 2
+  },
+  {
+    "name": "Bairidevarakoppa BRT Station",
+    "type": "bus_station",
+    "lat": 15.3870396,
+    "lng": 75.1053777,
+    "popularity": 2
+  },
+  {
+    "name": "Court Circle BRTC Station",
+    "type": "bus_station",
+    "lat": 15.4556421,
+    "lng": 75.0070253,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bus Station",
+    "type": "bus_station",
+    "lat": 15.350344,
+    "lng": 75.1360744,
+    "popularity": 2
+  },
+  {
+    "name": "Artiza",
+    "type": "market",
+    "lat": 15.3613616,
+    "lng": 75.1261309,
+    "popularity": 1
+  },
+  {
+    "name": "Bengeri Shanivara Santhe",
+    "type": "market",
+    "lat": 15.3680316,
+    "lng": 75.1493599,
+    "popularity": 1
+  },
+  {
+    "name": "Galaxy Mall",
+    "type": "market",
+    "lat": 15.3494918,
+    "lng": 75.1442453,
+    "popularity": 1
+  },
+  {
+    "name": "Janatha Bazaar",
+    "type": "market",
+    "lat": 15.3496784,
+    "lng": 75.1386322,
+    "popularity": 1
+  },
+  {
+    "name": "Navanagar Market",
+    "type": "market",
+    "lat": 15.3931413,
+    "lng": 75.0817602,
+    "popularity": 1
+  },
+  {
+    "name": "Dharwad Regional Science Centre",
+    "type": "museum",
+    "lat": 15.445232,
+    "lng": 74.981712,
+    "popularity": 2
+  },
+  {
+    "name": "District Science Center",
+    "type": "museum",
+    "lat": 15.4452838,
+    "lng": 74.9817419,
+    "popularity": 1
+  },
+  {
+    "name": "Poet Bendre's Museum",
+    "type": "museum",
+    "lat": 15.4632061,
+    "lng": 74.9878783,
+    "popularity": 1
+  },
+  {
+    "name": "Dharwad",
+    "type": "station",
+    "lat": 15.4424352,
+    "lng": 75.0019351,
+    "popularity": 2
+  },
+  {
+    "name": "Amargol",
+    "type": "station",
+    "lat": 15.4113287,
+    "lng": 75.0981742,
+    "popularity": 2
+  },
+  {
+    "name": "Annigeri",
+    "type": "station",
+    "lat": 15.4324315,
+    "lng": 75.4335393,
+    "popularity": 2
+  },
+  {
+    "name": "Kambarganvi",
+    "type": "station",
+    "lat": 15.4633718,
+    "lng": 74.8294122,
+    "popularity": 2
+  },
+  {
+    "name": "Kashanatti",
+    "type": "station",
+    "lat": 15.439419,
+    "lng": 74.7835553,
+    "popularity": 2
+  },
+  {
+    "name": "Banashankari Temple",
+    "type": "place_of_worship",
+    "lat": 15.3991,
+    "lng": 75.0873,
+    "popularity": 2
+  },
+  {
+    "name": "Chandramouleshwara Temple, Unkal",
+    "type": "place_of_worship",
+    "lat": 15.3767778,
+    "lng": 75.1166667,
+    "popularity": 2
+  },
+  {
+    "name": "Navagraha Jain Temple",
+    "type": "place_of_worship",
+    "lat": 15.2156832,
+    "lng": 75.1421335,
+    "popularity": 2
+  },
+  {
+    "name": "Amritesvara temple",
+    "type": "place_of_worship",
+    "lat": 15.4234444,
+    "lng": 75.4323056,
+    "popularity": 2
+  },
+  {
+    "name": "CSI Holy Name Cathedral",
+    "type": "place_of_worship",
+    "lat": 15.3415822,
+    "lng": 75.1487305,
+    "popularity": 1
+  }
+]

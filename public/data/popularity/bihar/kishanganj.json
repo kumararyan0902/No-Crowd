@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Kishanganj Airport",
+    "type": "airport",
+    "lat": 26.0761348,
+    "lng": 87.9399044,
+    "popularity": 2
+  },
+  {
+    "name": "Kishanganj Bus Station aka Bihar Bus Adda (Vir Kunwar Singh)",
+    "type": "bus_station",
+    "lat": 26.0944049,
+    "lng": 87.9430473,
+    "popularity": 2
+  },
+  {
+    "name": "Kishanganj",
+    "type": "station",
+    "lat": 26.0983336,
+    "lng": 87.9504424,
+    "popularity": 2
+  },
+  {
+    "name": "Dhulabari",
+    "type": "station",
+    "lat": 26.3103712,
+    "lng": 88.2058794,
+    "popularity": 2
+  },
+  {
+    "name": "Mangurjan",
+    "type": "station",
+    "lat": 26.3616494,
+    "lng": 88.231473,
+    "popularity": 2
+  },
+  {
+    "name": "Tauheed",
+    "type": "station",
+    "lat": 26.0831793,
+    "lng": 87.9295545,
+    "popularity": 2
+  },
+  {
+    "name": "Thakurganj",
+    "type": "station",
+    "lat": 26.4274675,
+    "lng": 88.1289535,
+    "popularity": 2
+  },
+  {
+    "name": "Banktoli Mosque",
+    "type": "place_of_worship",
+    "lat": 26.2165498,
+    "lng": 87.8985751,
+    "popularity": 1
+  },
+  {
+    "name": "Darul Uloom Mosque",
+    "type": "place_of_worship",
+    "lat": 26.263389,
+    "lng": 87.8354124,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid Darnia Hat",
+    "type": "place_of_worship",
+    "lat": 26.2401001,
+    "lng": 87.905576,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid Rashid Pur Altabari",
+    "type": "place_of_worship",
+    "lat": 26.2363925,
+    "lng": 87.9035521,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid-e-Umar",
+    "type": "place_of_worship",
+    "lat": 26.1092606,
+    "lng": 87.9475772,
+    "popularity": 1
+  }
+]

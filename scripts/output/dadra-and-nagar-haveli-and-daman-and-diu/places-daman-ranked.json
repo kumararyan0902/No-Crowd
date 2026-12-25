@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Daman Airport",
+    "type": "airport",
+    "lat": 20.4276958,
+    "lon": 72.8400561,
+    "wikidata": "Q1709224",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Moti Daman Fort",
+    "lat": 20.40772,
+    "lon": 72.83314,
+    "wikidata": "Q10283617",
+    "sitelinks": 4,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Saint Jeronimo's Fort",
+    "lat": 20.4136036,
+    "lon": 72.8321336,
+    "wikidata": "Q20056238",
+    "sitelinks": 2,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Small Daman Fort",
+    "type": "attraction",
+    "lat": 20.4134221,
+    "lon": 72.8321728,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jampore Beach",
+    "type": "beach",
+    "lat": 20.3908074,
+    "lon": 72.8272767,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nani Daman Bus Depot",
+    "type": "bus_station",
+    "lat": 20.4168271,
+    "lon": 72.838144,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dubai Market,Nani Daman",
+    "type": "market",
+    "lat": 20.4172042,
+    "lon": 72.8337407,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Moti Daman Market",
+    "type": "market",
+    "lat": 20.3997078,
+    "lon": 72.8318784,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 20.4167517,
+    "lon": 72.8353009,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Church of Our Lady of the Sea",
+    "lat": 20.41347,
+    "lon": 72.83176,
+    "wikidata": "Q20060430",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Ruined Church",
+    "lat": 20.407458,
+    "lon": 72.830775,
+    "wikidata": "Q97147335",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "The Church of Our Lady of Remedios",
+    "lat": 20.402856,
+    "lon": 72.832006,
+    "wikidata": "Q97147338",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bom Jesus Church",
+    "type": "worship",
+    "lat": 20.4067835,
+    "lon": 72.8342956,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shahi Masjid",
+    "type": "worship",
+    "lat": 20.4178916,
+    "lon": 72.8358719,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Vijayawada Airport",
+    "type": "airport",
+    "lat": 16.5291796,
+    "lng": 80.7987871,
+    "popularity": 3
+  },
+  {
+    "name": "Gannavaram Airport",
+    "type": "airport",
+    "lat": 16.5272362,
+    "lng": 80.7856839,
+    "popularity": 2
+  },
+  {
+    "name": "Gollapalem Island",
+    "type": "attraction",
+    "lat": 16.365,
+    "lng": 81.518,
+    "popularity": 2
+  },
+  {
+    "name": "Manginapudi Beach",
+    "type": "beach",
+    "lat": 16.2579235,
+    "lng": 81.2529454,
+    "popularity": 2
+  },
+  {
+    "name": "Hamsaladeevi / Palakayatippa Beach",
+    "type": "beach",
+    "lat": 15.9556015,
+    "lng": 81.1161612,
+    "popularity": 1
+  },
+  {
+    "name": "APSRTC Bus Station , Avanigadda",
+    "type": "bus_station",
+    "lat": 16.0253596,
+    "lng": 80.9169983,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station , Bantumilli",
+    "type": "bus_station",
+    "lat": 16.3700082,
+    "lng": 81.2734406,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station , Challapalli",
+    "type": "bus_station",
+    "lat": 16.1133446,
+    "lng": 80.9311744,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station , Gannavaram",
+    "type": "bus_station",
+    "lat": 16.5436291,
+    "lng": 80.8076558,
+    "popularity": 2
+  },
+  {
+    "name": "Kaptanupalem Bus Stop",
+    "type": "bus_station",
+    "lat": 16.0922335,
+    "lng": 80.922824,
+    "popularity": 2
+  },
+  {
+    "name": "Ramraj Cotton",
+    "type": "market",
+    "lat": 16.4777789,
+    "lng": 80.703137,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Balaji Oils And General Store",
+    "type": "market",
+    "lat": 16.477212,
+    "lng": 80.7081388,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Keerthi Selections",
+    "type": "market",
+    "lat": 16.4761909,
+    "lng": 80.7035676,
+    "popularity": 1
+  },
+  {
+    "name": "The Arvind Stores",
+    "type": "market",
+    "lat": 16.4772344,
+    "lng": 80.7043894,
+    "popularity": 1
+  },
+  {
+    "name": "raithu bazar",
+    "type": "market",
+    "lat": 16.5440129,
+    "lng": 80.8077602,
+    "popularity": 1
+  },
+  {
+    "name": "Machilipatnam",
+    "type": "station",
+    "lat": 16.1746768,
+    "lng": 81.1431048,
+    "popularity": 2
+  },
+  {
+    "name": "Gudivada Junction",
+    "type": "station",
+    "lat": 16.4305751,
+    "lng": 80.98843,
+    "popularity": 2
+  },
+  {
+    "name": "Dosapadu",
+    "type": "station",
+    "lat": 16.4689663,
+    "lng": 80.9392259,
+    "popularity": 2
+  },
+  {
+    "name": "Kavutaram",
+    "type": "station",
+    "lat": 16.3286066,
+    "lng": 81.0694237,
+    "popularity": 2
+  },
+  {
+    "name": "Pedana",
+    "type": "station",
+    "lat": 16.2517108,
+    "lng": 81.1443033,
+    "popularity": 2
+  },
+  {
+    "name": "Chinna Sivalayam",
+    "type": "place_of_worship",
+    "lat": 16.4361094,
+    "lng": 80.9946597,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 16.5194562,
+    "lng": 80.6765684,
+    "popularity": 1
+  },
+  {
+    "name": "Maha Durga Amma Temple",
+    "type": "place_of_worship",
+    "lat": 16.4885876,
+    "lng": 80.6618785,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Durga Temple",
+    "type": "place_of_worship",
+    "lat": 16.488515,
+    "lng": 80.6617592,
+    "popularity": 1
+  },
+  {
+    "name": "The Evangelical Prayer Fellowship",
+    "type": "place_of_worship",
+    "lat": 16.5164655,
+    "lng": 80.6745742,
+    "popularity": 1
+  }
+]

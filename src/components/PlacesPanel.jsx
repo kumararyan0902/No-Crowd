@@ -19,6 +19,10 @@ const STYLES = {
         background: 'var(--min-tag-calm-bg)',
         color: 'var(--min-tag-calm-text)',
       },
+      Time: {
+        background: 'rgba(255, 255, 255, 0.06)',
+        color: 'var(--min-text-2)',
+      },
     },
     rowBaseClass:
       'w-[calc(100%+0.75rem)] flex items-center justify-between gap-[0.5rem] px-[0.375rem] -mx-[0.375rem] rounded-[0.5rem] hover:bg-white/[0.06] text-left cursor-pointer bg-transparent border-none transition-colors',
@@ -112,6 +116,11 @@ const STYLES = {
         background: 'var(--calm)',
         color: 'var(--dark-text)',
       },
+      Time: {
+        background: 'transparent',
+        color: 'var(--cream)',
+        border: '1px solid var(--line)',
+      },
     },
     rowBaseClass:
       'nc-panel-row w-[calc(100%+0.75rem)] flex items-center justify-between gap-[0.5rem] px-[0.375rem] -mx-[0.375rem] rounded-none text-left cursor-pointer bg-transparent border-none transition-colors',
@@ -196,10 +205,12 @@ const STYLES = {
   },
 };
 
-function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace }) {
+function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace, badgeLabel }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
-  const pillStyle = s.levelPillStyles[spot.level] || s.levelPillStyles.Calm;
+  const pillStyle = badgeLabel
+    ? s.levelPillStyles.Time
+    : s.levelPillStyles[spot.level] || s.levelPillStyles.Calm;
   return (
     <button
       type="button"
@@ -221,9 +232,10 @@ function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace }) {
           background: pillStyle.background,
           color: pillStyle.color,
           ...(isMobileSheet ? s.rowPillMobileStyle : s.rowPillDesktopStyle),
+          ...(pillStyle.border ? { border: pillStyle.border } : {}),
         }}
       >
-        {spot.level}
+        {badgeLabel || spot.level}
       </span>
     </button>
   );
@@ -379,46 +391,51 @@ export default function PlacesPanel({
             )}
           </div>
 
-          <div aria-hidden="true" style={s.dividerStyle} />
+          {!sections.hideCalmSection && (
+            <>
+              <div aria-hidden="true" style={s.dividerStyle} />
 
-          <div>
-            <h2
-              className={`${s.headingBaseClass} ${isMobileSheet ? s.headingMobileSizeClass : s.headingDesktopSizeClass}`}
-              style={s.headingStyle}
-            >
-              {sections.calmHeading}
-            </h2>
-            {sections.calmRows.length > 0 ? (
-              <div
-                className={isMobileSheet ? s.listMobileClass : 'flex flex-col'}
-                style={isMobileSheet ? undefined : { gap: 'var(--card-row-gap)' }}
-              >
-                {sections.calmRows.map((spot, idx) => (
-                  <div key={spot.id}>
-                    {isMobileSheet && idx > 0 && (
-                      <div
-                        aria-hidden="true"
-                        style={{ height: 0, borderTop: `1px solid ${s.mobileRowDividerColor}` }}
-                      />
-                    )}
-                    <PanelRow
-                      spot={spot}
-                      isMobileSheet={isMobileSheet}
-                      tabIndex={rowTabIndex}
-                      onSelectPlace={onSelectPlace}
-                    />
+              <div>
+                <h2
+                  className={`${s.headingBaseClass} ${isMobileSheet ? s.headingMobileSizeClass : s.headingDesktopSizeClass}`}
+                  style={s.headingStyle}
+                >
+                  {sections.calmHeading}
+                </h2>
+                {sections.calmRows.length > 0 ? (
+                  <div
+                    className={isMobileSheet ? s.listMobileClass : 'flex flex-col'}
+                    style={isMobileSheet ? undefined : { gap: 'var(--card-row-gap)' }}
+                  >
+                    {sections.calmRows.map((spot, idx) => (
+                      <div key={spot.id}>
+                        {isMobileSheet && idx > 0 && (
+                          <div
+                            aria-hidden="true"
+                            style={{ height: 0, borderTop: `1px solid ${s.mobileRowDividerColor}` }}
+                          />
+                        )}
+                        <PanelRow
+                          spot={spot}
+                          isMobileSheet={isMobileSheet}
+                          tabIndex={rowTabIndex}
+                          onSelectPlace={onSelectPlace}
+                          badgeLabel={sections.isGoLaterFallback ? spot.nextCalmerTime : null}
+                        />
+                      </div>
+                    ))}
                   </div>
-                ))}
+                ) : (
+                  <p
+                    className={s.mutedBaseClass}
+                    style={isMobileSheet ? s.mutedStyle : s.emptyStyle}
+                  >
+                    {sections.calmEmptyText}
+                  </p>
+                )}
               </div>
-            ) : (
-              <p
-                className={s.mutedBaseClass}
-                style={isMobileSheet ? s.mutedStyle : s.emptyStyle}
-              >
-                {sections.calmEmptyText}
-              </p>
-            )}
-          </div>
+            </>
+          )}
 
           <p
             className={`${s.footnoteBaseClass} ${isMobileSheet ? s.footnoteMobileSizeClass : s.footnoteDesktopSizeClass}`}

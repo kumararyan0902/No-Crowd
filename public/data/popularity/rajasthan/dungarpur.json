@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Dungarpur Airstrip",
+    "type": "airport",
+    "lat": 23.8464496,
+    "lng": 73.8412722,
+    "popularity": 2
+  },
+  {
+    "name": "Gaib Sagar Lake",
+    "type": "attraction",
+    "lat": 23.839,
+    "lng": 73.719,
+    "popularity": 2
+  },
+  {
+    "name": "Dungarpur Mews Vintage Car Museum",
+    "type": "museum",
+    "lat": 23.8368551,
+    "lng": 73.7234422,
+    "popularity": 2
+  },
+  {
+    "name": "Dungarpur War Musuem",
+    "type": "museum",
+    "lat": 23.8406149,
+    "lng": 73.7151529,
+    "popularity": 1
+  },
+  {
+    "name": "Dungarpur",
+    "type": "station",
+    "lat": 23.865892,
+    "lng": 73.696834,
+    "popularity": 2
+  },
+  {
+    "name": "Bechhiwara",
+    "type": "station",
+    "lat": 23.7878716,
+    "lng": 73.5351876,
+    "popularity": 2
+  },
+  {
+    "name": "Jagabor",
+    "type": "station",
+    "lat": 23.7402458,
+    "lng": 73.453782,
+    "popularity": 2
+  },
+  {
+    "name": "Kotana",
+    "type": "station",
+    "lat": 23.9170966,
+    "lng": 73.7266859,
+    "popularity": 2
+  },
+  {
+    "name": "Shalashah Thana",
+    "type": "station",
+    "lat": 23.8363488,
+    "lng": 73.6522391,
+    "popularity": 2
+  },
+  {
+    "name": "Somnath Temple",
+    "type": "place_of_worship",
+    "lat": 23.9406083,
+    "lng": 73.861475,
+    "popularity": 2
+  },
+  {
+    "name": "Boraj Mata Temple",
+    "type": "place_of_worship",
+    "lat": 23.6659315,
+    "lng": 73.9927288,
+    "popularity": 1
+  },
+  {
+    "name": "Gafur Basti, Simalwara",
+    "type": "place_of_worship",
+    "lat": 23.5634917,
+    "lng": 73.7410233,
+    "popularity": 1
+  },
+  {
+    "name": "Ganesh Temple",
+    "type": "place_of_worship",
+    "lat": 23.6637463,
+    "lng": 73.9897368,
+    "popularity": 1
+  },
+  {
+    "name": "Radha Krishna Temple",
+    "type": "place_of_worship",
+    "lat": 23.6657943,
+    "lng": 73.9901981,
+    "popularity": 1
+  }
+]

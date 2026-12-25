@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Karkat Waterfall",
+    "type": "attraction",
+    "lat": 24.929673,
+    "lng": 83.362587,
+    "popularity": 2
+  },
+  {
+    "name": "Telhar",
+    "type": "attraction",
+    "lat": 24.832635,
+    "lng": 83.530961,
+    "popularity": 2
+  },
+  {
+    "name": "Kudra Bus Stand",
+    "type": "bus_station",
+    "lat": 25.049133,
+    "lng": 83.7900641,
+    "popularity": 2
+  },
+  {
+    "name": "Bhabua Road",
+    "type": "station",
+    "lat": 25.1725434,
+    "lng": 83.619816,
+    "popularity": 2
+  },
+  {
+    "name": "Durgauti",
+    "type": "station",
+    "lat": 25.207897,
+    "lng": 83.539684,
+    "popularity": 2
+  },
+  {
+    "name": "Dhanichha",
+    "type": "station",
+    "lat": 25.2271654,
+    "lng": 83.4908372,
+    "popularity": 2
+  },
+  {
+    "name": "Karamnasi",
+    "type": "station",
+    "lat": 25.2402344,
+    "lng": 83.4309,
+    "popularity": 2
+  },
+  {
+    "name": "Kudra",
+    "type": "station",
+    "lat": 25.0491772,
+    "lng": 83.792502,
+    "popularity": 2
+  },
+  {
+    "name": "Mundeshwari Temple",
+    "type": "place_of_worship",
+    "lat": 24.9833958,
+    "lng": 83.5646939,
+    "popularity": 3
+  },
+  {
+    "name": "Hanuman mandir",
+    "type": "place_of_worship",
+    "lat": 25.1675883,
+    "lng": 83.6189244,
+    "popularity": 1
+  },
+  {
+    "name": "Kali mata temple",
+    "type": "place_of_worship",
+    "lat": 25.0604813,
+    "lng": 83.6846241,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Janki Temple",
+    "type": "place_of_worship",
+    "lat": 25.0719199,
+    "lng": 83.3970723,
+    "popularity": 1
+  },
+  {
+    "name": "Wanspti mata temple",
+    "type": "place_of_worship",
+    "lat": 25.0542201,
+    "lng": 83.400547,
+    "popularity": 1
+  }
+]

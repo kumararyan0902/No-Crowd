@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Thiruvananthapuram International Airport",
+    "type": "airport",
+    "lat": 8.4820416,
+    "lng": 76.919059,
+    "popularity": 3
+  },
+  {
+    "name": "Vellayani Lake",
+    "type": "attraction",
+    "lat": 8.4,
+    "lng": 76.9833333,
+    "popularity": 3
+  },
+  {
+    "name": "Anchuthengu Fort",
+    "type": "attraction",
+    "lat": 8.6626751,
+    "lng": 76.7644861,
+    "popularity": 2
+  },
+  {
+    "name": "Maharaja Swathi Thirunal's Palace",
+    "type": "attraction",
+    "lat": 8.4823373,
+    "lng": 76.9454464,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvananthapuram Zoo",
+    "type": "attraction",
+    "lat": 8.5112503,
+    "lng": 76.9551985,
+    "popularity": 2
+  },
+  {
+    "name": "Crocodile Rehabilitation and Research Centre",
+    "type": "attraction",
+    "lat": 8.5341694,
+    "lng": 77.1495696,
+    "popularity": 2
+  },
+  {
+    "name": "Varkala Beach",
+    "type": "beach",
+    "lat": 8.7332572,
+    "lng": 76.7053144,
+    "popularity": 3
+  },
+  {
+    "name": "Shankhumugham Beach",
+    "type": "beach",
+    "lat": 8.4829467,
+    "lng": 76.908238,
+    "popularity": 2
+  },
+  {
+    "name": "Puthenthope Beach",
+    "type": "beach",
+    "lat": 8.5730556,
+    "lng": 76.8366667,
+    "popularity": 2
+  },
+  {
+    "name": "Papanasam Beach",
+    "type": "beach",
+    "lat": 8.7360774,
+    "lng": 76.7029692,
+    "popularity": 2
+  },
+  {
+    "name": "St.Andrews Beach",
+    "type": "beach",
+    "lat": 8.5615591,
+    "lng": 76.8438687,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Parking Area",
+    "type": "bus_station",
+    "lat": 8.6716691,
+    "lng": 76.8169982,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Terminal Varkala",
+    "type": "bus_station",
+    "lat": 8.7404049,
+    "lng": 76.7214023,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 8.7747647,
+    "lng": 76.8805894,
+    "popularity": 2
+  },
+  {
+    "name": "Palode Ksrtc Depot",
+    "type": "bus_station",
+    "lat": 8.7236056,
+    "lng": 77.0303131,
+    "popularity": 2
+  },
+  {
+    "name": "Pulimood Bus Stop",
+    "type": "bus_station",
+    "lat": 8.6486354,
+    "lng": 77.0594588,
+    "popularity": 2
+  },
+  {
+    "name": "Mall Of Travancore",
+    "type": "market",
+    "lat": 8.4872408,
+    "lng": 76.9259163,
+    "popularity": 2
+  },
+  {
+    "name": "Connemara Market",
+    "type": "market",
+    "lat": 8.5031404,
+    "lng": 76.9515321,
+    "popularity": 2
+  },
+  {
+    "name": "Lulu Mall",
+    "type": "market",
+    "lat": 8.5152288,
+    "lng": 76.8978603,
+    "popularity": 2
+  },
+  {
+    "name": "Idappazhinjin market",
+    "type": "market",
+    "lat": 8.5049387,
+    "lng": 76.9696065,
+    "popularity": 1
+  },
+  {
+    "name": "Margin Free Super Market",
+    "type": "market",
+    "lat": 8.6192841,
+    "lng": 76.8990172,
+    "popularity": 1
+  },
+  {
+    "name": "Napier Museum",
+    "type": "museum",
+    "lat": 8.5089307,
+    "lng": 76.9551433,
+    "popularity": 3
+  },
+  {
+    "name": "Kerala Soil Museum",
+    "type": "museum",
+    "lat": 8.5376059,
+    "lng": 76.9380804,
+    "popularity": 2
+  },
+  {
+    "name": "Koyikkal Palace",
+    "type": "museum",
+    "lat": 8.6091941,
+    "lng": 77.0029277,
+    "popularity": 2
+  },
+  {
+    "name": "Museum of History and Heritage",
+    "type": "museum",
+    "lat": 8.5081757,
+    "lng": 76.953793,
+    "popularity": 2
+  },
+  {
+    "name": "Palm-leaf Manuscript Museum",
+    "type": "museum",
+    "lat": 8.4862628,
+    "lng": 76.9402699,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvananthapuram Central",
+    "type": "station",
+    "lat": 8.4870167,
+    "lng": 76.9526408,
+    "popularity": 3
+  },
+  {
+    "name": "Neyyattinkara",
+    "type": "station",
+    "lat": 8.4100639,
+    "lng": 77.0816275,
+    "popularity": 2
+  },
+  {
+    "name": "Kadakavur",
+    "type": "station",
+    "lat": 8.6786987,
+    "lng": 76.7676427,
+    "popularity": 2
+  },
+  {
+    "name": "Parassala",
+    "type": "station",
+    "lat": 8.3397236,
+    "lng": 77.165665,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvananthapuram North",
+    "type": "station",
+    "lat": 8.5103341,
+    "lng": 76.8970471,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Padmanabhaswamy Temple",
+    "type": "place_of_worship",
+    "lat": 8.4827027,
+    "lng": 76.9438872,
+    "popularity": 3
+  },
+  {
+    "name": "Palayam Juma Masjid",
+    "type": "place_of_worship",
+    "lat": 8.5035726,
+    "lng": 76.9505568,
+    "popularity": 2
+  },
+  {
+    "name": "St. Mary's Malankara Syrian Catholic Cathedral",
+    "type": "place_of_worship",
+    "lat": 8.5260583,
+    "lng": 76.9380631,
+    "popularity": 2
+  },
+  {
+    "name": "Attukal Devi Temple",
+    "type": "place_of_worship",
+    "lat": 8.4697972,
+    "lng": 76.9555129,
+    "popularity": 2
+  },
+  {
+    "name": "St. Mary Queen of Peace Basilica",
+    "type": "place_of_worship",
+    "lat": 8.5029501,
+    "lng": 76.9497654,
+    "popularity": 2
+  }
+]

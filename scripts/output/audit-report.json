@@ -1,0 +1,6862 @@
+{
+  "generated_at": "2026-12-25T10:07:30.900959+00:00",
+  "meta": {
+    "pbf_path": "D:\\Projects\\osm-data\\india-latest.osm.pbf",
+    "pbf_size": 1725961393,
+    "pbf_mtime": 1798188727.9303503,
+    "extracted_at": "2026-12-25T09:00:02.310730+00:00",
+    "scan_seconds": 129.07,
+    "assign_and_export_seconds": 12.8,
+    "total_seconds": 141.88,
+    "memory": {
+      "current_ws_mib": 4722.6,
+      "peak_ws_mib": 6396.3,
+      "peak_commit_mib": 8455.5
+    },
+    "state_count": 36,
+    "district_count": 784,
+    "poi_count_total": 83605,
+    "poi_count_assigned": 82980,
+    "boundaries_exported": 754,
+    "boundaries_preserved": 30
+  },
+  "status_counts": {
+    "done": 752,
+    "no_wikidata": 2,
+    "preserved": 30
+  },
+  "state_summary": [
+    {
+      "name": "Andaman and Nicobar Islands",
+      "state_slug": "andaman-and-nicobar-islands",
+      "iso": "IN-AN",
+      "wikidata": "Q40888",
+      "admin5_count": 3,
+      "polygon_ok": true
+    },
+    {
+      "name": "Andhra Pradesh",
+      "state_slug": "andhra-pradesh",
+      "iso": "IN-AP",
+      "wikidata": "Q1159",
+      "admin5_count": 28,
+      "polygon_ok": true
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "state_slug": "arunachal-pradesh",
+      "iso": "IN-AR",
+      "wikidata": "Q1162",
+      "admin5_count": 21,
+      "polygon_ok": false
+    },
+    {
+      "name": "Assam",
+      "state_slug": "assam",
+      "iso": "IN-AS",
+      "wikidata": "Q1164",
+      "admin5_count": 35,
+      "polygon_ok": true
+    },
+    {
+      "name": "Bihar",
+      "state_slug": "bihar",
+      "iso": "IN-BR",
+      "wikidata": "Q1165",
+      "admin5_count": 38,
+      "polygon_ok": true
+    },
+    {
+      "name": "Chandigarh",
+      "state_slug": "chandigarh",
+      "iso": "IN-CH",
+      "wikidata": "Q120971341",
+      "admin5_count": 1,
+      "polygon_ok": true
+    },
+    {
+      "name": "Chhattisgarh",
+      "state_slug": "chhattisgarh",
+      "iso": "IN-CG",
+      "wikidata": "Q1168",
+      "admin5_count": 33,
+      "polygon_ok": true
+    },
+    {
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+      "iso": "IN-DH",
+      "wikidata": "Q77997266",
+      "admin5_count": 3,
+      "polygon_ok": true
+    },
+    {
+      "name": "Delhi",
+      "state_slug": "delhi",
+      "iso": "IN-DL",
+      "wikidata": "Q9357528",
+      "admin5_count": 13,
+      "polygon_ok": true
+    },
+    {
+      "name": "Goa",
+      "state_slug": "goa",
+      "iso": "IN-GA",
+      "wikidata": "Q1171",
+      "admin5_count": 3,
+      "polygon_ok": true
+    },
+    {
+      "name": "Gujarat",
+      "state_slug": "gujarat",
+      "iso": "IN-GJ",
+      "wikidata": "Q1061",
+      "admin5_count": 34,
+      "polygon_ok": true
+    },
+    {
+      "name": "Haryana",
+      "state_slug": "haryana",
+      "iso": "IN-HR",
+      "wikidata": "Q1174",
+      "admin5_count": 22,
+      "polygon_ok": true
+    },
+    {
+      "name": "Himachal Pradesh",
+      "state_slug": "himachal-pradesh",
+      "iso": "IN-HP",
+      "wikidata": "Q1177",
+      "admin5_count": 12,
+      "polygon_ok": true
+    },
+    {
+      "name": "Jammu and Kashmir",
+      "state_slug": "jammu-and-kashmir",
+      "iso": "IN-JK",
+      "wikidata": "Q66278313",
+      "admin5_count": 20,
+      "polygon_ok": true
+    },
+    {
+      "name": "Jharkhand",
+      "state_slug": "jharkhand",
+      "iso": "IN-JH",
+      "wikidata": "Q1184",
+      "admin5_count": 24,
+      "polygon_ok": true
+    },
+    {
+      "name": "Karnataka",
+      "state_slug": "karnataka",
+      "iso": "IN-KA",
+      "wikidata": "Q1185",
+      "admin5_count": 31,
+      "polygon_ok": true
+    },
+    {
+      "name": "Kerala",
+      "state_slug": "kerala",
+      "iso": "IN-KL",
+      "wikidata": "Q1186",
+      "admin5_count": 15,
+      "polygon_ok": true
+    },
+    {
+      "name": "Ladakh",
+      "state_slug": "ladakh",
+      "iso": "IN-LA",
+      "wikidata": "Q200667",
+      "admin5_count": 7,
+      "polygon_ok": true
+    },
+    {
+      "name": "Lakshadweep",
+      "state_slug": "lakshadweep",
+      "iso": "IN-LD",
+      "wikidata": "Q26927",
+      "admin5_count": 1,
+      "polygon_ok": true
+    },
+    {
+      "name": "Madhya Pradesh",
+      "state_slug": "madhya-pradesh",
+      "iso": "IN-MP",
+      "wikidata": "Q1188",
+      "admin5_count": 55,
+      "polygon_ok": true
+    },
+    {
+      "name": "Maharashtra",
+      "state_slug": "maharashtra",
+      "iso": "IN-MH",
+      "wikidata": "Q1191",
+      "admin5_count": 36,
+      "polygon_ok": true
+    },
+    {
+      "name": "Manipur",
+      "state_slug": "manipur",
+      "iso": "IN-MN",
+      "wikidata": "Q1193",
+      "admin5_count": 16,
+      "polygon_ok": true
+    },
+    {
+      "name": "Meghalaya",
+      "state_slug": "meghalaya",
+      "iso": "IN-ML",
+      "wikidata": "Q1195",
+      "admin5_count": 12,
+      "polygon_ok": true
+    },
+    {
+      "name": "Mizoram",
+      "state_slug": "mizoram",
+      "iso": "IN-MZ",
+      "wikidata": "Q1502",
+      "admin5_count": 11,
+      "polygon_ok": true
+    },
+    {
+      "name": "Nagaland",
+      "state_slug": "nagaland",
+      "iso": "IN-NL",
+      "wikidata": "Q1599",
+      "admin5_count": 17,
+      "polygon_ok": true
+    },
+    {
+      "name": "Odisha",
+      "state_slug": "odisha",
+      "iso": "IN-OD",
+      "wikidata": "Q22048",
+      "admin5_count": 30,
+      "polygon_ok": true
+    },
+    {
+      "name": "Puducherry",
+      "state_slug": "puducherry",
+      "iso": "IN-PY",
+      "wikidata": "Q66743",
+      "admin5_count": 2,
+      "polygon_ok": true
+    },
+    {
+      "name": "Punjab",
+      "state_slug": "punjab",
+      "iso": "IN-PB",
+      "wikidata": "Q22424",
+      "admin5_count": 23,
+      "polygon_ok": true
+    },
+    {
+      "name": "Rajasthan",
+      "state_slug": "rajasthan",
+      "iso": "IN-RJ",
+      "wikidata": "Q1437",
+      "admin5_count": 41,
+      "polygon_ok": true
+    },
+    {
+      "name": "Sikkim",
+      "state_slug": "sikkim",
+      "iso": "IN-SK",
+      "wikidata": "Q1505",
+      "admin5_count": 6,
+      "polygon_ok": true
+    },
+    {
+      "name": "Tamil Nadu",
+      "state_slug": "tamil-nadu",
+      "iso": "IN-TN",
+      "wikidata": "Q1445",
+      "admin5_count": 38,
+      "polygon_ok": true
+    },
+    {
+      "name": "Telangana",
+      "state_slug": "telangana",
+      "iso": "IN-TS",
+      "wikidata": "Q677037",
+      "admin5_count": 33,
+      "polygon_ok": true
+    },
+    {
+      "name": "Tripura",
+      "state_slug": "tripura",
+      "iso": "IN-TR",
+      "wikidata": "Q1363",
+      "admin5_count": 8,
+      "polygon_ok": true
+    },
+    {
+      "name": "Uttar Pradesh",
+      "state_slug": "uttar-pradesh",
+      "iso": "IN-UP",
+      "wikidata": "Q1498",
+      "admin5_count": 76,
+      "polygon_ok": true
+    },
+    {
+      "name": "Uttarakhand",
+      "state_slug": "uttarakhand",
+      "iso": "IN-UK",
+      "wikidata": "Q1499",
+      "admin5_count": 13,
+      "polygon_ok": true
+    },
+    {
+      "name": "West Bengal",
+      "state_slug": "west-bengal",
+      "iso": "IN-WB",
+      "wikidata": "Q1356",
+      "admin5_count": 23,
+      "polygon_ok": true
+    }
+  ],
+  "missing_outlines_and_metadata": {
+    "missing_boundary_files": [],
+    "missing_wikidata": [
+      {
+        "key": "kerala/alamkode-grama-panchayath-malappuram",
+        "state_name": "Kerala",
+        "district_name": "Alamkode Grama Panchayath, Malappuram",
+        "wikidata": null
+      },
+      {
+        "key": "uttar-pradesh/security-men-path-way",
+        "state_name": "Uttar Pradesh",
+        "district_name": "Security Men Path Way",
+        "wikidata": null
+      }
+    ],
+    "admin4_single_district_fallbacks": [],
+    "broken_admin4_relations": [
+      {
+        "state_slug": "arunachal-pradesh",
+        "name": "Arunachal Pradesh",
+        "iso": "IN-AR",
+        "wikidata": "Q1162",
+        "subarea_count": 25
+      }
+    ],
+    "missing_subarea_district_outlines": [
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 3841144,
+        "name": "Kurung Kumey",
+        "wikidata": "Q2449506"
+      },
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 3841145,
+        "name": "Tawang district",
+        "wikidata": "Q15449"
+      },
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 2027358,
+        "name": "Upper Subansiri",
+        "wikidata": "Q15464"
+      },
+      {
+        "state_slug": "arunachal-pradesh",
+        "state_name": "Arunachal Pradesh",
+        "rel_id": 9516202,
+        "name": "Longding",
+        "wikidata": "Q5627568"
+      }
+    ],
+    "duplicate_district_slugs": [],
+    "duplicate_admin4_slugs": [],
+    "unmatched_admin5": [
+      {
+        "rel_id": 19969417,
+        "name": "Keyi Panyor",
+        "wikidata": "Q124818540",
+        "area": 0.0771
+      },
+      {
+        "rel_id": 19969401,
+        "name": "Bichom",
+        "wikidata": "Q124811465",
+        "area": 0.151
+      }
+    ],
+    "non_india_admin4_dropped": [
+      {
+        "name": "Kaduvanur (Puducherry)",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0001
+      },
+      {
+        "name": "Nettapakkam (Puducherry)",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0014
+      },
+      {
+        "name": "Karnataka - Maharashtra border",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0014
+      },
+      {
+        "name": "Maghval – Nagar Haveli border",
+        "iso": "",
+        "wikidata": "",
+        "area": 0.0005
+      }
+    ],
+    "simplify_fallbacks": []
+  },
+  "few_or_no_places": {
+    "zero_places": [
+      {
+        "key": "arunachal-pradesh/east-kameng",
+        "ranked": 0
+      },
+      {
+        "key": "arunachal-pradesh/kamle",
+        "ranked": 0
+      },
+      {
+        "key": "arunachal-pradesh/kra-daadi",
+        "ranked": 0
+      },
+      {
+        "key": "arunachal-pradesh/lepa-rada",
+        "ranked": 0
+      },
+      {
+        "key": "assam/south-salmara-mankachar",
+        "ranked": 0
+      },
+      {
+        "key": "chhattisgarh/khairagarh-chhuikhadan-gandai",
+        "ranked": 0
+      },
+      {
+        "key": "chhattisgarh/kondagaon",
+        "ranked": 0
+      },
+      {
+        "key": "chhattisgarh/mohla-manpur-ambagarh-chowki",
+        "ranked": 0
+      },
+      {
+        "key": "chhattisgarh/narayanpur",
+        "ranked": 0
+      },
+      {
+        "key": "chhattisgarh/sarangarh-bilaigarh",
+        "ranked": 0
+      },
+      {
+        "key": "madhya-pradesh/mauganj",
+        "ranked": 0
+      },
+      {
+        "key": "manipur/chandel",
+        "ranked": 0
+      },
+      {
+        "key": "manipur/kakching",
+        "ranked": 0
+      },
+      {
+        "key": "meghalaya/south-west-garo-hills",
+        "ranked": 0
+      },
+      {
+        "key": "mizoram/hnahthial",
+        "ranked": 0
+      },
+      {
+        "key": "mizoram/khawzawl",
+        "ranked": 0
+      },
+      {
+        "key": "mizoram/lunglei",
+        "ranked": 0
+      },
+      {
+        "key": "nagaland/longleng",
+        "ranked": 0
+      },
+      {
+        "key": "nagaland/meluri",
+        "ranked": 0
+      },
+      {
+        "key": "nagaland/niuland",
+        "ranked": 0
+      },
+      {
+        "key": "nagaland/shamator",
+        "ranked": 0
+      },
+      {
+        "key": "nagaland/tuensang",
+        "ranked": 0
+      }
+    ],
+    "ranked_1_to_5": [
+      {
+        "key": "arunachal-pradesh/lohit",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 2
+        }
+      },
+      {
+        "key": "arunachal-pradesh/lower-siang",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 5,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "arunachal-pradesh/namsai",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 4,
+          "Markets": 1,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "arunachal-pradesh/pakke-kessang",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "arunachal-pradesh/siang",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 3,
+          "Markets": 0,
+          "Travel": 2
+        }
+      },
+      {
+        "key": "arunachal-pradesh/tirap",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "assam/bajali",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 4
+        }
+      },
+      {
+        "key": "assam/baksa",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 3,
+          "Markets": 2,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "assam/darrang",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 3,
+          "Markets": 1,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "assam/tamulpur",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 2
+        }
+      },
+      {
+        "key": "assam/udalguri",
+        "ranked": 5,
+        "total": 6,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 6
+        }
+      },
+      {
+        "key": "assam/west-karbi-anglong",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "bihar/arwal",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "bihar/jamui",
+        "ranked": 5,
+        "total": 10,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 10
+        }
+      },
+      {
+        "key": "bihar/sheikhpura",
+        "ranked": 5,
+        "total": 7,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 7
+        }
+      },
+      {
+        "key": "bihar/sheohar",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 2
+        }
+      },
+      {
+        "key": "chhattisgarh/balrampur",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "chhattisgarh/bemetara",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "chhattisgarh/bijapur",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "chhattisgarh/jashpur",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "chhattisgarh/kabirdham",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 3,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "chhattisgarh/koriya",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 3
+        }
+      },
+      {
+        "key": "chhattisgarh/manendragarh-chirimiri-bharatpur",
+        "ranked": 5,
+        "total": 8,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 8
+        }
+      },
+      {
+        "key": "chhattisgarh/mungeli",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 3,
+          "Markets": 1,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "chhattisgarh/surajpur",
+        "ranked": 5,
+        "total": 6,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 6
+        }
+      },
+      {
+        "key": "himachal-pradesh/hamirpur",
+        "ranked": 5,
+        "total": 8,
+        "chips": {
+          "Sights": 8,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "jharkhand/garhwa",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 4
+        }
+      },
+      {
+        "key": "jharkhand/gumla",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 3
+        }
+      },
+      {
+        "key": "jharkhand/pakur",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 3
+        }
+      },
+      {
+        "key": "jharkhand/simdega",
+        "ranked": 5,
+        "total": 6,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 6
+        }
+      },
+      {
+        "key": "ladakh/drass",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "ladakh/sankoo",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "lakshadweep/lakshadweep",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "madhya-pradesh/agar-malwa",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 3,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "madhya-pradesh/alirajpur",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 5
+        }
+      },
+      {
+        "key": "madhya-pradesh/barwani",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 3
+        }
+      },
+      {
+        "key": "madhya-pradesh/dindori",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "madhya-pradesh/jhabua",
+        "ranked": 5,
+        "total": 8,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 8
+        }
+      },
+      {
+        "key": "manipur/jiribam",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "manipur/kamjong",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 4,
+          "Markets": 1,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "manipur/pherzawl",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "manipur/senapati",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "manipur/thoubal",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 3,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "manipur/ukhrul",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "meghalaya/east-garo-hills",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "meghalaya/east-jaintia-hills",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "meghalaya/eastern-west-khasi-hills",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "meghalaya/north-garo-hills",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "meghalaya/south-garo-hills",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 5,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "meghalaya/south-west-khasi-hills",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "meghalaya/west-khasi-hills",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "mizoram/lawngtlai",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "mizoram/mamit",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "mizoram/saiha",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "mizoram/saitual",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "mizoram/serchhip",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "nagaland/kiphire",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "nagaland/mon",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 3,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "nagaland/noklak",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "nagaland/peren",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "nagaland/tseminyu",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "nagaland/wokha",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 4,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "nagaland/zunheboto",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "odisha/boudh",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 2
+        }
+      },
+      {
+        "key": "odisha/debagarh",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "odisha/kandhamal",
+        "ranked": 3,
+        "total": 3,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 3,
+          "Markets": 1,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "rajasthan/pratapgarh",
+        "ranked": 1,
+        "total": 1,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 1
+        }
+      },
+      {
+        "key": "rajasthan/salumbar",
+        "ranked": 5,
+        "total": 6,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 6
+        }
+      },
+      {
+        "key": "sikkim/soreng",
+        "ranked": 2,
+        "total": 2,
+        "chips": {
+          "Sights": 1,
+          "Markets": 1,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "tripura/khowai",
+        "ranked": 4,
+        "total": 4,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 3
+        }
+      },
+      {
+        "key": "uttar-pradesh/auraiya",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 2,
+          "Markets": 0,
+          "Travel": 3
+        }
+      },
+      {
+        "key": "uttar-pradesh/barabanki",
+        "ranked": 5,
+        "total": 17,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 17
+        }
+      },
+      {
+        "key": "uttar-pradesh/kannauj",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 1,
+          "Markets": 0,
+          "Travel": 4
+        }
+      },
+      {
+        "key": "uttar-pradesh/kasganj",
+        "ranked": 5,
+        "total": 11,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 11
+        }
+      },
+      {
+        "key": "uttar-pradesh/security-men-path-way",
+        "ranked": 5,
+        "total": 5,
+        "chips": {
+          "Sights": 4,
+          "Markets": 1,
+          "Travel": 0
+        }
+      },
+      {
+        "key": "uttar-pradesh/shamli",
+        "ranked": 5,
+        "total": 9,
+        "chips": {
+          "Sights": 0,
+          "Markets": 0,
+          "Travel": 9
+        }
+      }
+    ],
+    "total_lt_10": [
+      {
+        "key": "andaman-and-nicobar-islands/nicobar",
+        "ranked": 7,
+        "total": 8
+      },
+      {
+        "key": "arunachal-pradesh/anjaw",
+        "ranked": 7,
+        "total": 8
+      },
+      {
+        "key": "arunachal-pradesh/changlang",
+        "ranked": 9,
+        "total": 9
+      },
+      {
+        "key": "arunachal-pradesh/east-siang",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "arunachal-pradesh/lohit",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "arunachal-pradesh/lower-dibang-valley",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "arunachal-pradesh/lower-siang",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "arunachal-pradesh/lower-subansiri",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "arunachal-pradesh/namsai",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "arunachal-pradesh/pakke-kessang",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "arunachal-pradesh/shi-yomi",
+        "ranked": 8,
+        "total": 9
+      },
+      {
+        "key": "arunachal-pradesh/siang",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "arunachal-pradesh/tirap",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "arunachal-pradesh/west-siang",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "assam/bajali",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "assam/baksa",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "assam/chirang",
+        "ranked": 8,
+        "total": 8
+      },
+      {
+        "key": "assam/darrang",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "assam/nalbari",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "assam/tamulpur",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "assam/udalguri",
+        "ranked": 5,
+        "total": 6
+      },
+      {
+        "key": "assam/west-karbi-anglong",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "bihar/arwal",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "bihar/sheikhpura",
+        "ranked": 5,
+        "total": 7
+      },
+      {
+        "key": "bihar/sheohar",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "chhattisgarh/baloda-bazar",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "chhattisgarh/balrampur",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "chhattisgarh/bemetara",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "chhattisgarh/bijapur",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "chhattisgarh/dhamtari",
+        "ranked": 8,
+        "total": 9
+      },
+      {
+        "key": "chhattisgarh/gaurela-pendra-marwahi",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "chhattisgarh/jashpur",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "chhattisgarh/kabirdham",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "chhattisgarh/koriya",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "chhattisgarh/manendragarh-chirimiri-bharatpur",
+        "ranked": 5,
+        "total": 8
+      },
+      {
+        "key": "chhattisgarh/mungeli",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "chhattisgarh/surajpur",
+        "ranked": 5,
+        "total": 6
+      },
+      {
+        "key": "chhattisgarh/surguja",
+        "ranked": 7,
+        "total": 8
+      },
+      {
+        "key": "dadra-and-nagar-haveli-and-daman-and-diu/dadra-and-nagar-haveli",
+        "ranked": 6,
+        "total": 7
+      },
+      {
+        "key": "gujarat/mahisagar",
+        "ranked": 6,
+        "total": 8
+      },
+      {
+        "key": "gujarat/vav-tharad",
+        "ranked": 7,
+        "total": 8
+      },
+      {
+        "key": "haryana/charkhi-dadri",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "haryana/nuh",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "himachal-pradesh/hamirpur",
+        "ranked": 5,
+        "total": 8
+      },
+      {
+        "key": "jammu-and-kashmir/kishtwar",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "jammu-and-kashmir/poonch",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "jammu-and-kashmir/rajouri",
+        "ranked": 7,
+        "total": 8
+      },
+      {
+        "key": "jammu-and-kashmir/ramban",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "jammu-and-kashmir/samba",
+        "ranked": 8,
+        "total": 8
+      },
+      {
+        "key": "jharkhand/chatra",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "jharkhand/garhwa",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "jharkhand/godda",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "jharkhand/gumla",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "jharkhand/jamtara",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "jharkhand/khunti",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "jharkhand/lohardaga",
+        "ranked": 7,
+        "total": 8
+      },
+      {
+        "key": "jharkhand/pakur",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "jharkhand/simdega",
+        "ranked": 5,
+        "total": 6
+      },
+      {
+        "key": "ladakh/drass",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "ladakh/sankoo",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "lakshadweep/lakshadweep",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "madhya-pradesh/agar-malwa",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "madhya-pradesh/alirajpur",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "madhya-pradesh/barwani",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "madhya-pradesh/dindori",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "madhya-pradesh/jhabua",
+        "ranked": 5,
+        "total": 8
+      },
+      {
+        "key": "madhya-pradesh/sidhi",
+        "ranked": 7,
+        "total": 9
+      },
+      {
+        "key": "manipur/jiribam",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "manipur/kamjong",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "manipur/kangpokpi",
+        "ranked": 9,
+        "total": 9
+      },
+      {
+        "key": "manipur/noney",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "manipur/pherzawl",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "manipur/senapati",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "manipur/tamenglong",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "manipur/tengnoupal",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "manipur/thoubal",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "manipur/ukhrul",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "meghalaya/east-garo-hills",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "meghalaya/east-jaintia-hills",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "meghalaya/eastern-west-khasi-hills",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "meghalaya/north-garo-hills",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "meghalaya/ri-bhoi",
+        "ranked": 6,
+        "total": 7
+      },
+      {
+        "key": "meghalaya/south-garo-hills",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "meghalaya/south-west-khasi-hills",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "meghalaya/west-khasi-hills",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "mizoram/champhai",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "mizoram/kolasib",
+        "ranked": 9,
+        "total": 9
+      },
+      {
+        "key": "mizoram/lawngtlai",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "mizoram/mamit",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "mizoram/saiha",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "mizoram/saitual",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "mizoram/serchhip",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "nagaland/kiphire",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "nagaland/mon",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "nagaland/noklak",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "nagaland/peren",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "nagaland/tseminyu",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "nagaland/wokha",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "nagaland/zunheboto",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "odisha/boudh",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "odisha/debagarh",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "odisha/kandhamal",
+        "ranked": 3,
+        "total": 3
+      },
+      {
+        "key": "odisha/malkangiri",
+        "ranked": 9,
+        "total": 9
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "odisha/nuapada",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "odisha/subarnapur",
+        "ranked": 9,
+        "total": 9
+      },
+      {
+        "key": "rajasthan/pratapgarh",
+        "ranked": 1,
+        "total": 1
+      },
+      {
+        "key": "rajasthan/salumbar",
+        "ranked": 5,
+        "total": 6
+      },
+      {
+        "key": "sikkim/soreng",
+        "ranked": 2,
+        "total": 2
+      },
+      {
+        "key": "tripura/dhalai",
+        "ranked": 6,
+        "total": 7
+      },
+      {
+        "key": "tripura/gomati",
+        "ranked": 8,
+        "total": 8
+      },
+      {
+        "key": "tripura/khowai",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "key": "tripura/sipahijala",
+        "ranked": 7,
+        "total": 7
+      },
+      {
+        "key": "tripura/unakoti",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "uttar-pradesh/auraiya",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "uttar-pradesh/etah",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "uttar-pradesh/hamirpur",
+        "ranked": 7,
+        "total": 8
+      },
+      {
+        "key": "uttar-pradesh/kannauj",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "uttar-pradesh/mainpuri",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "uttar-pradesh/sambhal",
+        "ranked": 7,
+        "total": 9
+      },
+      {
+        "key": "uttar-pradesh/sant-kabir-nagar",
+        "ranked": 6,
+        "total": 6
+      },
+      {
+        "key": "uttar-pradesh/security-men-path-way",
+        "ranked": 5,
+        "total": 5
+      },
+      {
+        "key": "uttar-pradesh/shamli",
+        "ranked": 5,
+        "total": 9
+      }
+    ],
+    "empty_chips": [
+      {
+        "key": "andaman-and-nicobar-islands/nicobar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "andaman-and-nicobar-islands/north-and-middle-andaman",
+        "empty": [
+          "Markets"
+        ],
+        "total": 43
+      },
+      {
+        "key": "andhra-pradesh/alluri-sitharama-raju",
+        "empty": [
+          "Markets"
+        ],
+        "total": 110
+      },
+      {
+        "key": "andhra-pradesh/markapuram",
+        "empty": [
+          "Markets"
+        ],
+        "total": 134
+      },
+      {
+        "key": "andhra-pradesh/polavaram",
+        "empty": [
+          "Markets"
+        ],
+        "total": 77
+      },
+      {
+        "key": "arunachal-pradesh/anjaw",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "arunachal-pradesh/dibang-valley",
+        "empty": [
+          "Markets"
+        ],
+        "total": 18
+      },
+      {
+        "key": "arunachal-pradesh/east-kameng",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "arunachal-pradesh/east-siang",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "arunachal-pradesh/kamle",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "arunachal-pradesh/kra-daadi",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "arunachal-pradesh/lepa-rada",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "arunachal-pradesh/lohit",
+        "empty": [
+          "Markets"
+        ],
+        "total": 3
+      },
+      {
+        "key": "arunachal-pradesh/lower-dibang-valley",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 7
+      },
+      {
+        "key": "arunachal-pradesh/lower-siang",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 5
+      },
+      {
+        "key": "arunachal-pradesh/lower-subansiri",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "arunachal-pradesh/namsai",
+        "empty": [
+          "Travel"
+        ],
+        "total": 5
+      },
+      {
+        "key": "arunachal-pradesh/pakke-kessang",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "arunachal-pradesh/shi-yomi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "arunachal-pradesh/siang",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "arunachal-pradesh/tirap",
+        "empty": [
+          "Markets"
+        ],
+        "total": 3
+      },
+      {
+        "key": "arunachal-pradesh/upper-siang",
+        "empty": [
+          "Markets"
+        ],
+        "total": 11
+      },
+      {
+        "key": "arunachal-pradesh/west-kameng",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "assam/bajali",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 4
+      },
+      {
+        "key": "assam/baksa",
+        "empty": [
+          "Travel"
+        ],
+        "total": 5
+      },
+      {
+        "key": "assam/biswanath",
+        "empty": [
+          "Markets"
+        ],
+        "total": 13
+      },
+      {
+        "key": "assam/bongaigaon",
+        "empty": [
+          "Markets"
+        ],
+        "total": 14
+      },
+      {
+        "key": "assam/chirang",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "assam/dhubri",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "assam/kamrup",
+        "empty": [
+          "Markets"
+        ],
+        "total": 23
+      },
+      {
+        "key": "assam/karimganj",
+        "empty": [
+          "Markets"
+        ],
+        "total": 37
+      },
+      {
+        "key": "assam/lakhimpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 25
+      },
+      {
+        "key": "assam/majuli",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 11
+      },
+      {
+        "key": "assam/marigaon",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "assam/nalbari",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "assam/south-salmara-mankachar",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "assam/tamulpur",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 2
+      },
+      {
+        "key": "assam/udalguri",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "assam/west-karbi-anglong",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 1
+      },
+      {
+        "key": "bihar/arwal",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 1
+      },
+      {
+        "key": "bihar/aurangabad",
+        "empty": [
+          "Markets"
+        ],
+        "total": 30
+      },
+      {
+        "key": "bihar/banka",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "bihar/darbhanga",
+        "empty": [
+          "Markets"
+        ],
+        "total": 46
+      },
+      {
+        "key": "bihar/gopalganj",
+        "empty": [
+          "Markets"
+        ],
+        "total": 21
+      },
+      {
+        "key": "bihar/jamui",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 10
+      },
+      {
+        "key": "bihar/kaimur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 16
+      },
+      {
+        "key": "bihar/kishanganj",
+        "empty": [
+          "Markets"
+        ],
+        "total": 18
+      },
+      {
+        "key": "bihar/lakhisarai",
+        "empty": [
+          "Markets"
+        ],
+        "total": 27
+      },
+      {
+        "key": "bihar/madhepura",
+        "empty": [
+          "Markets"
+        ],
+        "total": 18
+      },
+      {
+        "key": "bihar/nawada",
+        "empty": [
+          "Markets"
+        ],
+        "total": 24
+      },
+      {
+        "key": "bihar/sheikhpura",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "bihar/sheohar",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 2
+      },
+      {
+        "key": "bihar/supaul",
+        "empty": [
+          "Markets"
+        ],
+        "total": 27
+      },
+      {
+        "key": "chhattisgarh/balod",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "chhattisgarh/baloda-bazar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "chhattisgarh/balrampur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "chhattisgarh/bemetara",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "chhattisgarh/bijapur",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "chhattisgarh/dhamtari",
+        "empty": [
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "chhattisgarh/gariaband",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "chhattisgarh/gaurela-pendra-marwahi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "chhattisgarh/janjgir-champa",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "chhattisgarh/jashpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 2
+      },
+      {
+        "key": "chhattisgarh/kabirdham",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 3
+      },
+      {
+        "key": "chhattisgarh/khairagarh-chhuikhadan-gandai",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "chhattisgarh/kondagaon",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "chhattisgarh/koriya",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 3
+      },
+      {
+        "key": "chhattisgarh/manendragarh-chirimiri-bharatpur",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "chhattisgarh/mohla-manpur-ambagarh-chowki",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "chhattisgarh/narayanpur",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "chhattisgarh/raigarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "chhattisgarh/sarangarh-bilaigarh",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "chhattisgarh/surajpur",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "chhattisgarh/surguja",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "dadra-and-nagar-haveli-and-daman-and-diu/dadra-and-nagar-haveli",
+        "empty": [
+          "Travel"
+        ],
+        "total": 7
+      },
+      {
+        "key": "delhi/outer-north-delhi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "gujarat/amreli",
+        "empty": [
+          "Markets"
+        ],
+        "total": 45
+      },
+      {
+        "key": "gujarat/bharuch",
+        "empty": [
+          "Markets"
+        ],
+        "total": 48
+      },
+      {
+        "key": "gujarat/botad",
+        "empty": [
+          "Markets"
+        ],
+        "total": 18
+      },
+      {
+        "key": "gujarat/dahod",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "gujarat/mahisagar",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 8
+      },
+      {
+        "key": "gujarat/narmada",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "gujarat/navsari",
+        "empty": [
+          "Markets"
+        ],
+        "total": 57
+      },
+      {
+        "key": "gujarat/panchmahal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 46
+      },
+      {
+        "key": "gujarat/surendranagar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 60
+      },
+      {
+        "key": "gujarat/tapi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "gujarat/valsad",
+        "empty": [
+          "Markets"
+        ],
+        "total": 33
+      },
+      {
+        "key": "gujarat/vav-tharad",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "haryana/charkhi-dadri",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "haryana/kaithal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 30
+      },
+      {
+        "key": "himachal-pradesh/bilaspur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 13
+      },
+      {
+        "key": "himachal-pradesh/hamirpur",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 8
+      },
+      {
+        "key": "himachal-pradesh/lahaul-and-spiti",
+        "empty": [
+          "Markets"
+        ],
+        "total": 72
+      },
+      {
+        "key": "himachal-pradesh/una",
+        "empty": [
+          "Markets"
+        ],
+        "total": 13
+      },
+      {
+        "key": "jammu-and-kashmir/anantnag",
+        "empty": [
+          "Markets"
+        ],
+        "total": 50
+      },
+      {
+        "key": "jammu-and-kashmir/bandipore",
+        "empty": [
+          "Travel"
+        ],
+        "total": 18
+      },
+      {
+        "key": "jammu-and-kashmir/doda",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 36
+      },
+      {
+        "key": "jammu-and-kashmir/ganderbal",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 15
+      },
+      {
+        "key": "jammu-and-kashmir/kathua",
+        "empty": [
+          "Markets"
+        ],
+        "total": 49
+      },
+      {
+        "key": "jammu-and-kashmir/kishtwar",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 6
+      },
+      {
+        "key": "jammu-and-kashmir/kupwara",
+        "empty": [
+          "Markets"
+        ],
+        "total": 31
+      },
+      {
+        "key": "jammu-and-kashmir/poonch",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "jammu-and-kashmir/rajouri",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "jammu-and-kashmir/ramban",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "jammu-and-kashmir/reasi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 11
+      },
+      {
+        "key": "jammu-and-kashmir/samba",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "jammu-and-kashmir/udhampur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 34
+      },
+      {
+        "key": "jharkhand/chatra",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "jharkhand/garhwa",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "jharkhand/giridih",
+        "empty": [
+          "Markets"
+        ],
+        "total": 39
+      },
+      {
+        "key": "jharkhand/godda",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "jharkhand/gumla",
+        "empty": [
+          "Markets"
+        ],
+        "total": 4
+      },
+      {
+        "key": "jharkhand/hazaribagh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 21
+      },
+      {
+        "key": "jharkhand/jamtara",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "jharkhand/khunti",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "jharkhand/kodarma",
+        "empty": [
+          "Markets"
+        ],
+        "total": 16
+      },
+      {
+        "key": "jharkhand/latehar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "jharkhand/lohardaga",
+        "empty": [
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "jharkhand/pakur",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 3
+      },
+      {
+        "key": "jharkhand/palamu",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "jharkhand/ramgarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 30
+      },
+      {
+        "key": "jharkhand/sahibganj",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "jharkhand/seraikela-kharsawan",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "jharkhand/simdega",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "karnataka/bagalkote",
+        "empty": [
+          "Markets"
+        ],
+        "total": 134
+      },
+      {
+        "key": "karnataka/kolar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 95
+      },
+      {
+        "key": "ladakh/drass",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "ladakh/sankoo",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "ladakh/sham",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 31
+      },
+      {
+        "key": "ladakh/zanskar",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 41
+      },
+      {
+        "key": "lakshadweep/lakshadweep",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "madhya-pradesh/agar-malwa",
+        "empty": [
+          "Markets"
+        ],
+        "total": 4
+      },
+      {
+        "key": "madhya-pradesh/alirajpur",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "madhya-pradesh/ashoknagar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "madhya-pradesh/barwani",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "madhya-pradesh/betul",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "madhya-pradesh/bhind",
+        "empty": [
+          "Markets"
+        ],
+        "total": 13
+      },
+      {
+        "key": "madhya-pradesh/burhanpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "madhya-pradesh/chhatarpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 67
+      },
+      {
+        "key": "madhya-pradesh/damoh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "madhya-pradesh/datia",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "madhya-pradesh/dindori",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "madhya-pradesh/guna",
+        "empty": [
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "madhya-pradesh/harda",
+        "empty": [
+          "Markets"
+        ],
+        "total": 11
+      },
+      {
+        "key": "madhya-pradesh/jhabua",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 8
+      },
+      {
+        "key": "madhya-pradesh/katni",
+        "empty": [
+          "Markets"
+        ],
+        "total": 31
+      },
+      {
+        "key": "madhya-pradesh/khandwa",
+        "empty": [
+          "Markets"
+        ],
+        "total": 38
+      },
+      {
+        "key": "madhya-pradesh/maihar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 10
+      },
+      {
+        "key": "madhya-pradesh/mandsaur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 23
+      },
+      {
+        "key": "madhya-pradesh/mauganj",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "madhya-pradesh/morena",
+        "empty": [
+          "Markets"
+        ],
+        "total": 29
+      },
+      {
+        "key": "madhya-pradesh/narsinghpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 13
+      },
+      {
+        "key": "madhya-pradesh/neemuch",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "madhya-pradesh/pandhurna",
+        "empty": [
+          "Markets"
+        ],
+        "total": 24
+      },
+      {
+        "key": "madhya-pradesh/raisen",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "madhya-pradesh/rajgarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 11
+      },
+      {
+        "key": "madhya-pradesh/satna",
+        "empty": [
+          "Markets"
+        ],
+        "total": 37
+      },
+      {
+        "key": "madhya-pradesh/shajapur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "madhya-pradesh/sheopur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 37
+      },
+      {
+        "key": "madhya-pradesh/shivpuri",
+        "empty": [
+          "Markets"
+        ],
+        "total": 23
+      },
+      {
+        "key": "madhya-pradesh/sidhi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "madhya-pradesh/singrauli",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "madhya-pradesh/tikamgarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 10
+      },
+      {
+        "key": "madhya-pradesh/vidisha",
+        "empty": [
+          "Markets"
+        ],
+        "total": 36
+      },
+      {
+        "key": "maharashtra/dhule",
+        "empty": [
+          "Markets"
+        ],
+        "total": 37
+      },
+      {
+        "key": "maharashtra/gondiya",
+        "empty": [
+          "Markets"
+        ],
+        "total": 31
+      },
+      {
+        "key": "maharashtra/jalgaon",
+        "empty": [
+          "Markets"
+        ],
+        "total": 122
+      },
+      {
+        "key": "maharashtra/nandurbar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 16
+      },
+      {
+        "key": "maharashtra/parbhani",
+        "empty": [
+          "Markets"
+        ],
+        "total": 49
+      },
+      {
+        "key": "manipur/bishnupur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "manipur/chandel",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "manipur/churachandpur",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 14
+      },
+      {
+        "key": "manipur/imphal-west",
+        "empty": [
+          "Markets"
+        ],
+        "total": 16
+      },
+      {
+        "key": "manipur/jiribam",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 1
+      },
+      {
+        "key": "manipur/kakching",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "manipur/kamjong",
+        "empty": [
+          "Travel"
+        ],
+        "total": 5
+      },
+      {
+        "key": "manipur/kangpokpi",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 9
+      },
+      {
+        "key": "manipur/noney",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "manipur/pherzawl",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "manipur/senapati",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "manipur/tamenglong",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "manipur/tengnoupal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "manipur/thoubal",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 3
+      },
+      {
+        "key": "manipur/ukhrul",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "meghalaya/east-garo-hills",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "meghalaya/east-jaintia-hills",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "meghalaya/eastern-west-khasi-hills",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "meghalaya/north-garo-hills",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 1
+      },
+      {
+        "key": "meghalaya/ri-bhoi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "meghalaya/south-garo-hills",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 5
+      },
+      {
+        "key": "meghalaya/south-west-garo-hills",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "meghalaya/south-west-khasi-hills",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "meghalaya/west-jaintia-hills",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 12
+      },
+      {
+        "key": "meghalaya/west-khasi-hills",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "mizoram/aizawl",
+        "empty": [
+          "Markets"
+        ],
+        "total": 43
+      },
+      {
+        "key": "mizoram/champhai",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 6
+      },
+      {
+        "key": "mizoram/hnahthial",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "mizoram/khawzawl",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "mizoram/kolasib",
+        "empty": [
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "mizoram/lawngtlai",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "mizoram/lunglei",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "mizoram/mamit",
+        "empty": [
+          "Markets"
+        ],
+        "total": 3
+      },
+      {
+        "key": "mizoram/saiha",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "mizoram/saitual",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "mizoram/serchhip",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "nagaland/kiphire",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "nagaland/longleng",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "nagaland/meluri",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "nagaland/mon",
+        "empty": [
+          "Markets"
+        ],
+        "total": 4
+      },
+      {
+        "key": "nagaland/niuland",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "nagaland/noklak",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "nagaland/peren",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "nagaland/phek",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 10
+      },
+      {
+        "key": "nagaland/shamator",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "nagaland/tseminyu",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "nagaland/tuensang",
+        "empty": [
+          "Sights",
+          "Markets",
+          "Travel"
+        ],
+        "total": 0
+      },
+      {
+        "key": "nagaland/wokha",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "nagaland/zunheboto",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 1
+      },
+      {
+        "key": "odisha/bargarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "odisha/boudh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 4
+      },
+      {
+        "key": "odisha/debagarh",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "odisha/kandhamal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 3
+      },
+      {
+        "key": "odisha/kendujhar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 26
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "empty": [
+          "Travel"
+        ],
+        "total": 4
+      },
+      {
+        "key": "odisha/nayagarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "odisha/nuapada",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "odisha/subarnapur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "puducherry/karaikal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 34
+      },
+      {
+        "key": "rajasthan/balotra",
+        "empty": [
+          "Markets"
+        ],
+        "total": 28
+      },
+      {
+        "key": "rajasthan/bundi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 38
+      },
+      {
+        "key": "rajasthan/dausa",
+        "empty": [
+          "Markets"
+        ],
+        "total": 47
+      },
+      {
+        "key": "rajasthan/deeg",
+        "empty": [
+          "Markets"
+        ],
+        "total": 43
+      },
+      {
+        "key": "rajasthan/dhaulpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 27
+      },
+      {
+        "key": "rajasthan/dungarpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 21
+      },
+      {
+        "key": "rajasthan/jalore",
+        "empty": [
+          "Markets"
+        ],
+        "total": 31
+      },
+      {
+        "key": "rajasthan/jhalawar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "rajasthan/khairthal-tijara",
+        "empty": [
+          "Markets"
+        ],
+        "total": 11
+      },
+      {
+        "key": "rajasthan/phalodi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 18
+      },
+      {
+        "key": "rajasthan/pratapgarh",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 1
+      },
+      {
+        "key": "rajasthan/salumbar",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "sikkim/gangtok",
+        "empty": [
+          "Markets"
+        ],
+        "total": 61
+      },
+      {
+        "key": "sikkim/gyalshing",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 54
+      },
+      {
+        "key": "sikkim/mangan",
+        "empty": [
+          "Markets",
+          "Travel"
+        ],
+        "total": 38
+      },
+      {
+        "key": "sikkim/soreng",
+        "empty": [
+          "Travel"
+        ],
+        "total": 2
+      },
+      {
+        "key": "tamil-nadu/ariyalur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 29
+      },
+      {
+        "key": "tamil-nadu/mayiladuthurai",
+        "empty": [
+          "Markets"
+        ],
+        "total": 101
+      },
+      {
+        "key": "tamil-nadu/perambalur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 13
+      },
+      {
+        "key": "tamil-nadu/tirupattur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 47
+      },
+      {
+        "key": "telangana/jayashankar-bhupalapally",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      },
+      {
+        "key": "telangana/kumuram-bheem-asifabad",
+        "empty": [
+          "Markets"
+        ],
+        "total": 21
+      },
+      {
+        "key": "telangana/mulugu",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "tripura/dhalai",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "tripura/khowai",
+        "empty": [
+          "Markets"
+        ],
+        "total": 4
+      },
+      {
+        "key": "tripura/north-tripura",
+        "empty": [
+          "Markets"
+        ],
+        "total": 10
+      },
+      {
+        "key": "tripura/sipahijala",
+        "empty": [
+          "Markets"
+        ],
+        "total": 7
+      },
+      {
+        "key": "tripura/south-tripura",
+        "empty": [
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "uttar-pradesh/amroha",
+        "empty": [
+          "Markets"
+        ],
+        "total": 34
+      },
+      {
+        "key": "uttar-pradesh/auraiya",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "uttar-pradesh/azamgarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 16
+      },
+      {
+        "key": "uttar-pradesh/badaun",
+        "empty": [
+          "Markets"
+        ],
+        "total": 25
+      },
+      {
+        "key": "uttar-pradesh/baghpat",
+        "empty": [
+          "Markets"
+        ],
+        "total": 21
+      },
+      {
+        "key": "uttar-pradesh/bahraich",
+        "empty": [
+          "Markets"
+        ],
+        "total": 23
+      },
+      {
+        "key": "uttar-pradesh/balrampur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "uttar-pradesh/barabanki",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "uttar-pradesh/bulandshahr",
+        "empty": [
+          "Markets"
+        ],
+        "total": 30
+      },
+      {
+        "key": "uttar-pradesh/etawah",
+        "empty": [
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "uttar-pradesh/farrukhabad",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "uttar-pradesh/fatehpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 23
+      },
+      {
+        "key": "uttar-pradesh/gonda",
+        "empty": [
+          "Markets"
+        ],
+        "total": 29
+      },
+      {
+        "key": "uttar-pradesh/hapur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "uttar-pradesh/hardoi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 20
+      },
+      {
+        "key": "uttar-pradesh/hathras",
+        "empty": [
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "uttar-pradesh/kannauj",
+        "empty": [
+          "Markets"
+        ],
+        "total": 5
+      },
+      {
+        "key": "uttar-pradesh/kanpur-dehat",
+        "empty": [
+          "Markets"
+        ],
+        "total": 15
+      },
+      {
+        "key": "uttar-pradesh/kasganj",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 11
+      },
+      {
+        "key": "uttar-pradesh/kaushambi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 18
+      },
+      {
+        "key": "uttar-pradesh/lakhimpur-kheri",
+        "empty": [
+          "Markets"
+        ],
+        "total": 29
+      },
+      {
+        "key": "uttar-pradesh/lalitpur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 35
+      },
+      {
+        "key": "uttar-pradesh/mainpuri",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "uttar-pradesh/mau",
+        "empty": [
+          "Markets"
+        ],
+        "total": 17
+      },
+      {
+        "key": "uttar-pradesh/moradabad",
+        "empty": [
+          "Markets"
+        ],
+        "total": 31
+      },
+      {
+        "key": "uttar-pradesh/pilibhit",
+        "empty": [
+          "Markets"
+        ],
+        "total": 22
+      },
+      {
+        "key": "uttar-pradesh/rampur",
+        "empty": [
+          "Markets"
+        ],
+        "total": 19
+      },
+      {
+        "key": "uttar-pradesh/sambhal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "uttar-pradesh/sant-kabir-nagar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 6
+      },
+      {
+        "key": "uttar-pradesh/security-men-path-way",
+        "empty": [
+          "Travel"
+        ],
+        "total": 5
+      },
+      {
+        "key": "uttar-pradesh/shamli",
+        "empty": [
+          "Sights",
+          "Markets"
+        ],
+        "total": 9
+      },
+      {
+        "key": "uttar-pradesh/siddharthnagar",
+        "empty": [
+          "Markets"
+        ],
+        "total": 21
+      },
+      {
+        "key": "uttar-pradesh/sonbhadra",
+        "empty": [
+          "Markets"
+        ],
+        "total": 44
+      },
+      {
+        "key": "uttar-pradesh/unnao",
+        "empty": [
+          "Markets"
+        ],
+        "total": 21
+      },
+      {
+        "key": "uttarakhand/almora",
+        "empty": [
+          "Markets"
+        ],
+        "total": 49
+      },
+      {
+        "key": "uttarakhand/chamoli",
+        "empty": [
+          "Markets"
+        ],
+        "total": 113
+      },
+      {
+        "key": "uttarakhand/champawat",
+        "empty": [
+          "Markets"
+        ],
+        "total": 24
+      },
+      {
+        "key": "uttarakhand/pithoragarh",
+        "empty": [
+          "Markets"
+        ],
+        "total": 28
+      },
+      {
+        "key": "uttarakhand/rudraprayag",
+        "empty": [
+          "Markets"
+        ],
+        "total": 36
+      },
+      {
+        "key": "uttarakhand/tehri-garhwal",
+        "empty": [
+          "Markets"
+        ],
+        "total": 67
+      },
+      {
+        "key": "uttarakhand/uttarkashi",
+        "empty": [
+          "Markets"
+        ],
+        "total": 43
+      },
+      {
+        "key": "west-bengal/bankura",
+        "empty": [
+          "Markets"
+        ],
+        "total": 154
+      },
+      {
+        "key": "west-bengal/jhargram",
+        "empty": [
+          "Markets"
+        ],
+        "total": 12
+      }
+    ],
+    "low_osm_in_cache_le_5": [
+      {
+        "key": "arunachal-pradesh/east-kameng",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/kamle",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/kra-daadi",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/lepa-rada",
+        "osm_pois": 0
+      },
+      {
+        "key": "assam/south-salmara-mankachar",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/bemetara",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/khairagarh-chhuikhadan-gandai",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/kondagaon",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/mohla-manpur-ambagarh-chowki",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/narayanpur",
+        "osm_pois": 0
+      },
+      {
+        "key": "chhattisgarh/sarangarh-bilaigarh",
+        "osm_pois": 0
+      },
+      {
+        "key": "madhya-pradesh/mauganj",
+        "osm_pois": 0
+      },
+      {
+        "key": "manipur/chandel",
+        "osm_pois": 0
+      },
+      {
+        "key": "manipur/kakching",
+        "osm_pois": 0
+      },
+      {
+        "key": "meghalaya/south-west-garo-hills",
+        "osm_pois": 0
+      },
+      {
+        "key": "mizoram/hnahthial",
+        "osm_pois": 0
+      },
+      {
+        "key": "mizoram/khawzawl",
+        "osm_pois": 0
+      },
+      {
+        "key": "mizoram/lunglei",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/longleng",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/meluri",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/niuland",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/shamator",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/tuensang",
+        "osm_pois": 0
+      },
+      {
+        "key": "nagaland/zunheboto",
+        "osm_pois": 0
+      },
+      {
+        "key": "arunachal-pradesh/pakke-kessang",
+        "osm_pois": 1
+      },
+      {
+        "key": "assam/west-karbi-anglong",
+        "osm_pois": 1
+      },
+      {
+        "key": "bihar/arwal",
+        "osm_pois": 1
+      },
+      {
+        "key": "chhattisgarh/jashpur",
+        "osm_pois": 1
+      },
+      {
+        "key": "chhattisgarh/kabirdham",
+        "osm_pois": 1
+      },
+      {
+        "key": "ladakh/drass",
+        "osm_pois": 1
+      },
+      {
+        "key": "madhya-pradesh/dindori",
+        "osm_pois": 1
+      },
+      {
+        "key": "manipur/jiribam",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/east-jaintia-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/eastern-west-khasi-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/north-garo-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/south-west-khasi-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "meghalaya/west-khasi-hills",
+        "osm_pois": 1
+      },
+      {
+        "key": "mizoram/saitual",
+        "osm_pois": 1
+      },
+      {
+        "key": "nagaland/kiphire",
+        "osm_pois": 1
+      },
+      {
+        "key": "nagaland/peren",
+        "osm_pois": 1
+      },
+      {
+        "key": "nagaland/tseminyu",
+        "osm_pois": 1
+      },
+      {
+        "key": "odisha/debagarh",
+        "osm_pois": 1
+      },
+      {
+        "key": "odisha/kandhamal",
+        "osm_pois": 1
+      },
+      {
+        "key": "rajasthan/pratapgarh",
+        "osm_pois": 1
+      },
+      {
+        "key": "andaman-and-nicobar-islands/nicobar",
+        "osm_pois": 2
+      },
+      {
+        "key": "assam/tamulpur",
+        "osm_pois": 2
+      },
+      {
+        "key": "bihar/sheohar",
+        "osm_pois": 2
+      },
+      {
+        "key": "chhattisgarh/balrampur",
+        "osm_pois": 2
+      },
+      {
+        "key": "chhattisgarh/bijapur",
+        "osm_pois": 2
+      },
+      {
+        "key": "ladakh/sankoo",
+        "osm_pois": 2
+      },
+      {
+        "key": "manipur/thoubal",
+        "osm_pois": 2
+      },
+      {
+        "key": "meghalaya/east-garo-hills",
+        "osm_pois": 2
+      },
+      {
+        "key": "mizoram/serchhip",
+        "osm_pois": 2
+      },
+      {
+        "key": "odisha/boudh",
+        "osm_pois": 2
+      },
+      {
+        "key": "sikkim/soreng",
+        "osm_pois": 2
+      },
+      {
+        "key": "arunachal-pradesh/lohit",
+        "osm_pois": 3
+      },
+      {
+        "key": "arunachal-pradesh/tirap",
+        "osm_pois": 3
+      },
+      {
+        "key": "chhattisgarh/koriya",
+        "osm_pois": 3
+      },
+      {
+        "key": "jharkhand/pakur",
+        "osm_pois": 3
+      },
+      {
+        "key": "madhya-pradesh/agar-malwa",
+        "osm_pois": 3
+      },
+      {
+        "key": "madhya-pradesh/barwani",
+        "osm_pois": 3
+      },
+      {
+        "key": "mizoram/champhai",
+        "osm_pois": 3
+      },
+      {
+        "key": "mizoram/mamit",
+        "osm_pois": 3
+      },
+      {
+        "key": "odisha/nabarangapur",
+        "osm_pois": 3
+      },
+      {
+        "key": "arunachal-pradesh/lower-siang",
+        "osm_pois": 4
+      },
+      {
+        "key": "assam/bajali",
+        "osm_pois": 4
+      },
+      {
+        "key": "chhattisgarh/baloda-bazar",
+        "osm_pois": 4
+      },
+      {
+        "key": "chhattisgarh/surguja",
+        "osm_pois": 4
+      },
+      {
+        "key": "jharkhand/gumla",
+        "osm_pois": 4
+      },
+      {
+        "key": "manipur/senapati",
+        "osm_pois": 4
+      },
+      {
+        "key": "manipur/ukhrul",
+        "osm_pois": 4
+      },
+      {
+        "key": "mizoram/lawngtlai",
+        "osm_pois": 4
+      },
+      {
+        "key": "mizoram/saiha",
+        "osm_pois": 4
+      },
+      {
+        "key": "nagaland/mon",
+        "osm_pois": 4
+      },
+      {
+        "key": "nagaland/noklak",
+        "osm_pois": 4
+      },
+      {
+        "key": "tripura/khowai",
+        "osm_pois": 4
+      },
+      {
+        "key": "arunachal-pradesh/namsai",
+        "osm_pois": 5
+      },
+      {
+        "key": "arunachal-pradesh/siang",
+        "osm_pois": 5
+      },
+      {
+        "key": "assam/darrang",
+        "osm_pois": 5
+      },
+      {
+        "key": "assam/nalbari",
+        "osm_pois": 5
+      },
+      {
+        "key": "chhattisgarh/mungeli",
+        "osm_pois": 5
+      },
+      {
+        "key": "jharkhand/garhwa",
+        "osm_pois": 5
+      },
+      {
+        "key": "jharkhand/khunti",
+        "osm_pois": 5
+      },
+      {
+        "key": "lakshadweep/lakshadweep",
+        "osm_pois": 5
+      },
+      {
+        "key": "madhya-pradesh/alirajpur",
+        "osm_pois": 5
+      },
+      {
+        "key": "manipur/kamjong",
+        "osm_pois": 5
+      },
+      {
+        "key": "manipur/pherzawl",
+        "osm_pois": 5
+      },
+      {
+        "key": "meghalaya/south-garo-hills",
+        "osm_pois": 5
+      },
+      {
+        "key": "nagaland/wokha",
+        "osm_pois": 5
+      },
+      {
+        "key": "uttar-pradesh/auraiya",
+        "osm_pois": 5
+      },
+      {
+        "key": "uttar-pradesh/kannauj",
+        "osm_pois": 5
+      },
+      {
+        "key": "uttar-pradesh/security-men-path-way",
+        "osm_pois": 5
+      }
+    ]
+  },
+  "places_outside_outline": [
+    {
+      "key": "andaman-and-nicobar-islands/north-and-middle-andaman",
+      "file": "places",
+      "name": "South Reef Island",
+      "type": "attraction",
+      "lat": 12.77208,
+      "lng": 92.65546,
+      "distance_m": 22.5
+    },
+    {
+      "key": "andaman-and-nicobar-islands/north-and-middle-andaman",
+      "file": "places",
+      "name": "Kalipur beach",
+      "type": "attraction",
+      "lat": 13.2239313,
+      "lng": 93.04483,
+      "distance_m": 7.2
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Govind Nagar Beach",
+      "type": "beach",
+      "lat": 12.0297396,
+      "lng": 93.002124,
+      "distance_m": 3.2
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Baba Lokenath Mandir",
+      "type": "place_of_worship",
+      "lat": 11.6760794,
+      "lng": 92.7476586,
+      "distance_m": 27.1
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Bharatpur Beach",
+      "type": "beach",
+      "lat": 11.8379008,
+      "lng": 93.0296445,
+      "distance_m": 2.0
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Lakshmanpur Beach 1",
+      "type": "beach",
+      "lat": 11.8478631,
+      "lng": 93.0127339,
+      "distance_m": 7.2
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Beach #5",
+      "type": "beach",
+      "lat": 12.0230457,
+      "lng": 93.0064679,
+      "distance_m": 38.6
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Natural bridge #2",
+      "type": "attraction",
+      "lat": 11.828526,
+      "lng": 93.0150888,
+      "distance_m": 5.8
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Panoramic view point",
+      "type": "attraction",
+      "lat": 11.8497207,
+      "lng": 93.0127078,
+      "distance_m": 12.6
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "places",
+      "name": "Sunset Point",
+      "type": "attraction",
+      "lat": 11.5023048,
+      "lng": 92.7009201,
+      "distance_m": 5.5
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "popularity",
+      "name": "Govind Nagar Beach",
+      "type": "beach",
+      "lat": 12.0297396,
+      "lng": 93.002124,
+      "distance_m": 3.2
+    },
+    {
+      "key": "andaman-and-nicobar-islands/south-andaman",
+      "file": "popularity",
+      "name": "Baba Lokenath Mandir",
+      "type": "place_of_worship",
+      "lat": 11.6760794,
+      "lng": 92.7476586,
+      "distance_m": 27.1
+    },
+    {
+      "key": "andhra-pradesh/anakapalli",
+      "file": "places",
+      "name": "Beach View Point",
+      "type": "beach",
+      "lat": 17.5253231,
+      "lng": 83.0661245,
+      "distance_m": 64.0
+    },
+    {
+      "key": "andhra-pradesh/anakapalli",
+      "file": "popularity",
+      "name": "Beach View Point",
+      "type": "beach",
+      "lat": 17.5253231,
+      "lng": 83.0661245,
+      "distance_m": 64.0
+    },
+    {
+      "key": "andhra-pradesh/chittoor",
+      "file": "places",
+      "name": "Kannikapuram Bus Stop",
+      "type": "bus_station",
+      "lat": 13.0863355,
+      "lng": 78.9845866,
+      "distance_m": 1.0
+    },
+    {
+      "key": "andhra-pradesh/guntur",
+      "file": "places",
+      "name": "RamaAnjaneyaSwamy temple",
+      "type": "place_of_worship",
+      "lat": 16.1910011,
+      "lng": 80.2614423,
+      "distance_m": 33.9
+    },
+    {
+      "key": "andhra-pradesh/kakinada",
+      "file": "places",
+      "name": "Uppada Beach",
+      "type": "beach",
+      "lat": 17.0823074,
+      "lng": 82.3423858,
+      "distance_m": 7.3
+    },
+    {
+      "key": "andhra-pradesh/kakinada",
+      "file": "popularity",
+      "name": "Uppada Beach",
+      "type": "beach",
+      "lat": 17.0823074,
+      "lng": 82.3423858,
+      "distance_m": 7.3
+    },
+    {
+      "key": "andhra-pradesh/krishna",
+      "file": "places",
+      "name": "Maha Durga Amma Temple",
+      "type": "place_of_worship",
+      "lat": 16.4885876,
+      "lng": 80.6618785,
+      "distance_m": 27.4
+    },
+    {
+      "key": "andhra-pradesh/krishna",
+      "file": "places",
+      "name": "Sri Durga Temple",
+      "type": "place_of_worship",
+      "lat": 16.488515,
+      "lng": 80.6617592,
+      "distance_m": 16.8
+    },
+    {
+      "key": "andhra-pradesh/krishna",
+      "file": "places",
+      "name": "Kothur Lanka Bus Stop",
+      "type": "bus_station",
+      "lat": 16.2644769,
+      "lng": 80.8014241,
+      "distance_m": 50.6
+    },
+    {
+      "key": "andhra-pradesh/krishna",
+      "file": "popularity",
+      "name": "Maha Durga Amma Temple",
+      "type": "place_of_worship",
+      "lat": 16.4885876,
+      "lng": 80.6618785,
+      "distance_m": 27.4
+    },
+    {
+      "key": "andhra-pradesh/krishna",
+      "file": "popularity",
+      "name": "Sri Durga Temple",
+      "type": "place_of_worship",
+      "lat": 16.488515,
+      "lng": 80.6617592,
+      "distance_m": 16.8
+    },
+    {
+      "key": "andhra-pradesh/ntr",
+      "file": "places",
+      "name": "Cinepolis Power One Mall",
+      "type": "market",
+      "lat": 16.488244,
+      "lng": 80.6765473,
+      "distance_m": 1.6
+    },
+    {
+      "key": "andhra-pradesh/ntr",
+      "file": "places",
+      "name": "Ganesh Temple",
+      "type": "place_of_worship",
+      "lat": 16.4862166,
+      "lng": 80.6810261,
+      "distance_m": 28.5
+    },
+    {
+      "key": "andhra-pradesh/ntr",
+      "file": "places",
+      "name": "Hanuman Temple",
+      "type": "place_of_worship",
+      "lat": 16.4837854,
+      "lng": 80.6859409,
+      "distance_m": 38.4
+    },
+    {
+      "key": "andhra-pradesh/ntr",
+      "file": "places",
+      "name": "Kanuru X Roads Bus Stop",
+      "type": "bus_station",
+      "lat": 16.4839805,
+      "lng": 80.6859178,
+      "distance_m": 55.8
+    },
+    {
+      "key": "andhra-pradesh/ntr",
+      "file": "popularity",
+      "name": "Cinepolis Power One Mall",
+      "type": "market",
+      "lat": 16.488244,
+      "lng": 80.6765473,
+      "distance_m": 1.6
+    },
+    {
+      "key": "andhra-pradesh/srikakulam",
+      "file": "places",
+      "name": "Onturu Beach",
+      "type": "beach",
+      "lat": 18.9434486,
+      "lng": 84.6588816,
+      "distance_m": 26.6
+    },
+    {
+      "key": "andhra-pradesh/visakhapatnam",
+      "file": "places",
+      "name": "Port Promenade",
+      "type": "attraction",
+      "lat": 17.6890975,
+      "lng": 83.290723,
+      "distance_m": 31.4
+    },
+    {
+      "key": "andhra-pradesh/visakhapatnam",
+      "file": "places",
+      "name": "Sri Venkateswara Swamy Temple",
+      "type": "place_of_worship",
+      "lat": 17.6892395,
+      "lng": 83.2889786,
+      "distance_m": 16.0
+    },
+    {
+      "key": "bihar/nawada",
+      "file": "places",
+      "name": "Dilwa",
+      "type": "station",
+      "lat": 24.5379761,
+      "lng": 85.4195635,
+      "distance_m": 7.5
+    },
+    {
+      "key": "chandigarh/chandigarh",
+      "file": "places",
+      "name": "Kaali Mata Mandir",
+      "type": "place_of_worship",
+      "lat": 30.7332344,
+      "lng": 76.7186937,
+      "distance_m": 13.7
+    },
+    {
+      "key": "chandigarh/chandigarh",
+      "file": "places",
+      "name": "Gurdwara Sahib",
+      "type": "place_of_worship",
+      "lat": 30.7385677,
+      "lng": 76.7148026,
+      "distance_m": 73.6
+    },
+    {
+      "key": "chhattisgarh/gaurela-pendra-marwahi",
+      "file": "places",
+      "name": "Jaleshwar Dham",
+      "type": "place_of_worship",
+      "lat": 22.7355398,
+      "lng": 81.7633622,
+      "distance_m": 80.5
+    },
+    {
+      "key": "chhattisgarh/gaurela-pendra-marwahi",
+      "file": "popularity",
+      "name": "Jaleshwar Dham",
+      "type": "place_of_worship",
+      "lat": 22.7355398,
+      "lng": 81.7633622,
+      "distance_m": 80.5
+    },
+    {
+      "key": "dadra-and-nagar-haveli-and-daman-and-diu/diu",
+      "file": "places",
+      "name": "St. Tigo Chapel",
+      "type": "place_of_worship",
+      "lat": 20.7135471,
+      "lng": 70.9963342,
+      "distance_m": 14.7
+    },
+    {
+      "key": "delhi/central-delhi",
+      "file": "places",
+      "name": "Ramesh Nagar",
+      "type": "station",
+      "lat": 28.6527444,
+      "lng": 77.1316496,
+      "distance_m": 19.1
+    },
+    {
+      "key": "delhi/central-delhi",
+      "file": "places",
+      "name": "Delhi Kishanganj",
+      "type": "station",
+      "lat": 28.6627442,
+      "lng": 77.1979077,
+      "distance_m": 75.8
+    },
+    {
+      "key": "delhi/central-delhi",
+      "file": "places",
+      "name": "Shri Laxmi Narayan Mandir",
+      "type": "place_of_worship",
+      "lat": 28.6572841,
+      "lng": 77.2034121,
+      "distance_m": 0.4
+    },
+    {
+      "key": "delhi/central-north-delhi",
+      "file": "places",
+      "name": "Haiderpur Village",
+      "type": "station",
+      "lat": 28.7248993,
+      "lng": 77.142467,
+      "distance_m": 21.8
+    },
+    {
+      "key": "delhi/central-north-delhi",
+      "file": "places",
+      "name": "Hanuman Mandir",
+      "type": "place_of_worship",
+      "lat": 28.6738932,
+      "lng": 77.2016645,
+      "distance_m": 16.6
+    },
+    {
+      "key": "delhi/central-north-delhi",
+      "file": "places",
+      "name": "Shani Mandir Roshanara Garden",
+      "type": "place_of_worship",
+      "lat": 28.6715328,
+      "lng": 77.2005269,
+      "distance_m": 7.1
+    },
+    {
+      "key": "delhi/east-delhi",
+      "file": "places",
+      "name": "Welcome (Pink Line)",
+      "type": "station",
+      "lat": 28.6724018,
+      "lng": 77.2770239,
+      "distance_m": 2.3
+    },
+    {
+      "key": "delhi/east-delhi",
+      "file": "places",
+      "name": "Shri Kshitriya Ram Mandir",
+      "type": "place_of_worship",
+      "lat": 28.6675902,
+      "lng": 77.319643,
+      "distance_m": 58.7
+    },
+    {
+      "key": "delhi/new-delhi",
+      "file": "places",
+      "name": "Durgabai Deshmukh South Campus",
+      "type": "station",
+      "lat": 28.5893722,
+      "lng": 77.1694532,
+      "distance_m": 15.1
+    },
+    {
+      "key": "delhi/new-delhi",
+      "file": "places",
+      "name": "IGI Airport",
+      "type": "station",
+      "lat": 28.5564626,
+      "lng": 77.0866995,
+      "distance_m": 9.9
+    },
+    {
+      "key": "delhi/new-delhi",
+      "file": "places",
+      "name": "Lodhi Colony",
+      "type": "station",
+      "lat": 28.5797537,
+      "lng": 77.2168728,
+      "distance_m": 9.3
+    },
+    {
+      "key": "delhi/north-delhi",
+      "file": "places",
+      "name": "Shiv Mandir",
+      "type": "place_of_worship",
+      "lat": 28.6747875,
+      "lng": 77.2017075,
+      "distance_m": 23.3
+    },
+    {
+      "key": "delhi/north-east-delhi",
+      "file": "places",
+      "name": "Shri Dwarkadhish Mandir",
+      "type": "place_of_worship",
+      "lat": 28.672509,
+      "lng": 77.2756046,
+      "distance_m": 6.8
+    },
+    {
+      "key": "delhi/north-west-delhi",
+      "file": "places",
+      "name": "Deepali Chowk",
+      "type": "station",
+      "lat": 28.6981,
+      "lng": 77.1182795,
+      "distance_m": 2.0
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "places",
+      "name": "Majnu Ka Tila",
+      "type": "bus_station",
+      "lat": 28.6965737,
+      "lng": 77.2236325,
+      "distance_m": 44.6
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "places",
+      "name": "Delhi Sarai Rohilla",
+      "type": "station",
+      "lat": 28.6627515,
+      "lng": 77.1852561,
+      "distance_m": 39.8
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "places",
+      "name": "ITO",
+      "type": "station",
+      "lat": 28.6281909,
+      "lng": 77.2410437,
+      "distance_m": 11.8
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "places",
+      "name": "Shivaji Bridge",
+      "type": "station",
+      "lat": 28.6334521,
+      "lng": 77.2266682,
+      "distance_m": 5.4
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "places",
+      "name": "श्री गोपाल मंदिर",
+      "type": "place_of_worship",
+      "lat": 28.6475751,
+      "lng": 77.2396598,
+      "distance_m": 16.2
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "places",
+      "name": "Gulabi Bagh Temple",
+      "type": "place_of_worship",
+      "lat": 28.6733832,
+      "lng": 77.187351,
+      "distance_m": 2.8
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "places",
+      "name": "Masjid Dai Wali",
+      "type": "place_of_worship",
+      "lat": 28.646861,
+      "lng": 77.239701,
+      "distance_m": 7.0
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "popularity",
+      "name": "Majnu Ka Tila",
+      "type": "bus_station",
+      "lat": 28.6965737,
+      "lng": 77.2236325,
+      "distance_m": 44.6
+    },
+    {
+      "key": "delhi/old-delhi",
+      "file": "popularity",
+      "name": "Delhi Sarai Rohilla",
+      "type": "station",
+      "lat": 28.6627515,
+      "lng": 77.1852561,
+      "distance_m": 39.8
+    },
+    {
+      "key": "delhi/outer-north-delhi",
+      "file": "places",
+      "name": "Sector-16",
+      "type": "bus_station",
+      "lat": 28.7436516,
+      "lng": 77.124499,
+      "distance_m": 4.4
+    },
+    {
+      "key": "delhi/outer-north-delhi",
+      "file": "popularity",
+      "name": "Sector-16",
+      "type": "bus_station",
+      "lat": 28.7436516,
+      "lng": 77.124499,
+      "distance_m": 4.4
+    },
+    {
+      "key": "delhi/south-delhi",
+      "file": "places",
+      "name": "Prachin Mandir",
+      "type": "place_of_worship",
+      "lat": 28.5588162,
+      "lng": 77.2409993,
+      "distance_m": 7.7
+    },
+    {
+      "key": "delhi/south-east-delhi",
+      "file": "places",
+      "name": "Khooni Darwaza",
+      "type": "attraction",
+      "lat": 28.6359941,
+      "lng": 77.2410157,
+      "distance_m": 6.4
+    },
+    {
+      "key": "delhi/south-east-delhi",
+      "file": "places",
+      "name": "Matka Peer Dargah",
+      "type": "place_of_worship",
+      "lat": 28.6140534,
+      "lng": 77.2407624,
+      "distance_m": 11.4
+    },
+    {
+      "key": "delhi/south-east-delhi",
+      "file": "places",
+      "name": "Laser Cut Steel Structure",
+      "type": "attraction",
+      "lat": 28.6166999,
+      "lng": 77.240566,
+      "distance_m": 32.9
+    },
+    {
+      "key": "delhi/south-east-delhi",
+      "file": "places",
+      "name": "Angels Wing Steel Structure",
+      "type": "attraction",
+      "lat": 28.6192692,
+      "lng": 77.2406037,
+      "distance_m": 31.6
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Querim beach",
+      "type": "beach",
+      "lat": 15.7127878,
+      "lng": 73.6915996,
+      "distance_m": 3.3
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Arambol Beach",
+      "type": "beach",
+      "lat": 15.6789562,
+      "lng": 73.7050395,
+      "distance_m": 12.9
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Aguada Rocky Beach",
+      "type": "beach",
+      "lat": 15.4918737,
+      "lng": 73.768097,
+      "distance_m": 32.2
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Siddeshwar Devasthan",
+      "type": "place_of_worship",
+      "lat": 15.608287,
+      "lng": 73.735151,
+      "distance_m": 26.6
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Earth Bowl",
+      "type": "attraction",
+      "lat": 15.5942946,
+      "lng": 73.7339229,
+      "distance_m": 28.9
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Odxel",
+      "type": "beach",
+      "lat": 15.4535402,
+      "lng": 73.8306272,
+      "distance_m": 8.1
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "places",
+      "name": "Odxel Beach",
+      "type": "beach",
+      "lat": 15.4524055,
+      "lng": 73.8330067,
+      "distance_m": 36.1
+    },
+    {
+      "key": "goa/north-goa",
+      "file": "popularity",
+      "name": "Querim beach",
+      "type": "beach",
+      "lat": 15.7127878,
+      "lng": 73.6915996,
+      "distance_m": 3.3
+    },
+    {
+      "key": "gujarat/bhavnagar",
+      "file": "places",
+      "name": "Jegri island Lighthouse Station",
+      "type": "attraction",
+      "lat": 21.0399701,
+      "lng": 71.8051963,
+      "distance_m": 11.9
+    },
+    {
+      "key": "gujarat/bhavnagar",
+      "file": "popularity",
+      "name": "Jegri island Lighthouse Station",
+      "type": "attraction",
+      "lat": 21.0399701,
+      "lng": 71.8051963,
+      "distance_m": 11.9
+    },
+    {
+      "key": "gujarat/devbhumi-dwaraka",
+      "file": "places",
+      "name": "Dwarka Scenic Point",
+      "type": "attraction",
+      "lat": 22.2349859,
+      "lng": 68.9653167,
+      "distance_m": 37.9
+    },
+    {
+      "key": "gujarat/devbhumi-dwaraka",
+      "file": "places",
+      "name": "Shree Samudra Narayan, Temple Dwarka",
+      "type": "place_of_worship",
+      "lat": 22.2353915,
+      "lng": 68.9650041,
+      "distance_m": 21.2
+    },
+    {
+      "key": "gujarat/devbhumi-dwaraka",
+      "file": "places",
+      "name": "Shri Ekadash Mahadev Mandir",
+      "type": "place_of_worship",
+      "lat": 22.2557244,
+      "lng": 68.958033,
+      "distance_m": 9.1
+    },
+    {
+      "key": "gujarat/devbhumi-dwaraka",
+      "file": "places",
+      "name": "Sea View point n°5",
+      "type": "attraction",
+      "lat": 22.2357763,
+      "lng": 68.9644258,
+      "distance_m": 21.6
+    },
+    {
+      "key": "gujarat/devbhumi-dwaraka",
+      "file": "places",
+      "name": "KM Horizon Point",
+      "type": "attraction",
+      "lat": 22.2381262,
+      "lng": 68.9584488,
+      "distance_m": 24.9
+    },
+    {
+      "key": "gujarat/devbhumi-dwaraka",
+      "file": "popularity",
+      "name": "Dwarka Scenic Point",
+      "type": "attraction",
+      "lat": 22.2349859,
+      "lng": 68.9653167,
+      "distance_m": 37.9
+    },
+    {
+      "key": "gujarat/gir-somnath",
+      "file": "places",
+      "name": "Veraval Beach",
+      "type": "beach",
+      "lat": 20.9093903,
+      "lng": 70.3532651,
+      "distance_m": 7.7
+    },
+    {
+      "key": "gujarat/gir-somnath",
+      "file": "popularity",
+      "name": "Veraval Beach",
+      "type": "beach",
+      "lat": 20.9093903,
+      "lng": 70.3532651,
+      "distance_m": 7.7
+    },
+    {
+      "key": "gujarat/porbandar",
+      "file": "places",
+      "name": "Chowpati",
+      "type": "beach",
+      "lat": 21.6305427,
+      "lng": 69.609223,
+      "distance_m": 10.3
+    },
+    {
+      "key": "gujarat/porbandar",
+      "file": "places",
+      "name": "Indreshwar Mahadev",
+      "type": "place_of_worship",
+      "lat": 21.6356932,
+      "lng": 69.6033662,
+      "distance_m": 33.2
+    },
+    {
+      "key": "gujarat/porbandar",
+      "file": "popularity",
+      "name": "Chowpati",
+      "type": "beach",
+      "lat": 21.6305427,
+      "lng": 69.609223,
+      "distance_m": 10.3
+    },
+    {
+      "key": "gujarat/surat",
+      "file": "places",
+      "name": "Suvali Beach",
+      "type": "attraction",
+      "lat": 21.1644912,
+      "lng": 72.6199695,
+      "distance_m": 10.1
+    },
+    {
+      "key": "haryana/nuh",
+      "file": "places",
+      "name": "Night sky viewing spot",
+      "type": "attraction",
+      "lat": 28.2581141,
+      "lng": 77.0215261,
+      "distance_m": 57.8
+    },
+    {
+      "key": "haryana/nuh",
+      "file": "popularity",
+      "name": "Night sky viewing spot",
+      "type": "attraction",
+      "lat": 28.2581141,
+      "lng": 77.0215261,
+      "distance_m": 57.8
+    },
+    {
+      "key": "himachal-pradesh/chamba",
+      "file": "places",
+      "name": "Baleni Pass",
+      "type": "place_of_worship",
+      "lat": 32.3604589,
+      "lng": 76.2855827,
+      "distance_m": 41.8
+    },
+    {
+      "key": "himachal-pradesh/chamba",
+      "file": "places",
+      "name": "Jota Wali Mata",
+      "type": "place_of_worship",
+      "lat": 32.3396053,
+      "lng": 76.2918937,
+      "distance_m": 78.1
+    },
+    {
+      "key": "himachal-pradesh/chamba",
+      "file": "places",
+      "name": "Sunni Bhunku Pass",
+      "type": "attraction",
+      "lat": 32.5262873,
+      "lng": 76.8696792,
+      "distance_m": 4.1
+    },
+    {
+      "key": "himachal-pradesh/kangra",
+      "file": "places",
+      "name": "Temple",
+      "type": "place_of_worship",
+      "lat": 32.0502541,
+      "lng": 76.6830346,
+      "distance_m": 20.1
+    },
+    {
+      "key": "himachal-pradesh/kangra",
+      "file": "places",
+      "name": "Mandir",
+      "type": "place_of_worship",
+      "lat": 32.2982075,
+      "lng": 76.1625371,
+      "distance_m": 43.8
+    },
+    {
+      "key": "himachal-pradesh/mandi",
+      "file": "places",
+      "name": "Flag Garden",
+      "type": "attraction",
+      "lat": 32.035158,
+      "lng": 76.7110049,
+      "distance_m": 59.9
+    },
+    {
+      "key": "himachal-pradesh/solan",
+      "file": "places",
+      "name": "Jwala Mata Temple",
+      "type": "place_of_worship",
+      "lat": 31.0045599,
+      "lng": 77.1526632,
+      "distance_m": 18.9
+    },
+    {
+      "key": "jammu-and-kashmir/pulwama",
+      "file": "places",
+      "name": "Chaar Yaar Complex",
+      "type": "market",
+      "lat": 34.0250517,
+      "lng": 74.9134248,
+      "distance_m": 14.1
+    },
+    {
+      "key": "jammu-and-kashmir/pulwama",
+      "file": "popularity",
+      "name": "Chaar Yaar Complex",
+      "type": "market",
+      "lat": 34.0250517,
+      "lng": 74.9134248,
+      "distance_m": 14.1
+    },
+    {
+      "key": "jammu-and-kashmir/srinagar",
+      "file": "places",
+      "name": "Masjid Milat",
+      "type": "place_of_worship",
+      "lat": 34.008382,
+      "lng": 74.8287845,
+      "distance_m": 0.1
+    },
+    {
+      "key": "jammu-and-kashmir/srinagar",
+      "file": "places",
+      "name": "Masjid Chaar Yaar Hanfia",
+      "type": "place_of_worship",
+      "lat": 34.0243463,
+      "lng": 74.9141895,
+      "distance_m": 4.9
+    },
+    {
+      "key": "karnataka/chamarajanagar",
+      "file": "places",
+      "name": "Mekedatu",
+      "type": "attraction",
+      "lat": 12.2584997,
+      "lng": 77.4475194,
+      "distance_m": 36.2
+    },
+    {
+      "key": "karnataka/chamarajanagar",
+      "file": "popularity",
+      "name": "Mekedatu",
+      "type": "attraction",
+      "lat": 12.2584997,
+      "lng": 77.4475194,
+      "distance_m": 36.2
+    },
+    {
+      "key": "karnataka/dakshina-kannada",
+      "file": "places",
+      "name": "Shri Ram Bajan Mandir",
+      "type": "place_of_worship",
+      "lat": 12.7574439,
+      "lng": 74.8749927,
+      "distance_m": 37.7
+    },
+    {
+      "key": "karnataka/kolar",
+      "file": "places",
+      "name": "Mallappa Konda Peak",
+      "type": "place_of_worship",
+      "lat": 12.7666392,
+      "lng": 78.237561,
+      "distance_m": 22.1
+    },
+    {
+      "key": "karnataka/udupi",
+      "file": "places",
+      "name": "Delta Beach",
+      "type": "beach",
+      "lat": 13.4458212,
+      "lng": 74.6938933,
+      "distance_m": 0.7
+    },
+    {
+      "key": "karnataka/udupi",
+      "file": "popularity",
+      "name": "Delta Beach",
+      "type": "beach",
+      "lat": 13.4458212,
+      "lng": 74.6938933,
+      "distance_m": 0.7
+    },
+    {
+      "key": "karnataka/uttara-kannada",
+      "file": "places",
+      "name": "Sri Rama Temple",
+      "type": "place_of_worship",
+      "lat": 14.5395471,
+      "lng": 74.3122505,
+      "distance_m": 5.3
+    },
+    {
+      "key": "karnataka/uttara-kannada",
+      "file": "places",
+      "name": "Holanagadde beach",
+      "type": "beach",
+      "lat": 14.4524986,
+      "lng": 74.3785545,
+      "distance_m": 1.3
+    },
+    {
+      "key": "karnataka/uttara-kannada",
+      "file": "places",
+      "name": "Road to mount",
+      "type": "attraction",
+      "lat": 14.5158959,
+      "lng": 74.3587888,
+      "distance_m": 69.8
+    },
+    {
+      "key": "karnataka/uttara-kannada",
+      "file": "places",
+      "name": "Cave Beach",
+      "type": "beach",
+      "lat": 14.5141922,
+      "lng": 74.3586583,
+      "distance_m": 56.9
+    },
+    {
+      "key": "karnataka/uttara-kannada",
+      "file": "places",
+      "name": "Secret Beach",
+      "type": "beach",
+      "lat": 14.5057005,
+      "lng": 74.3545063,
+      "distance_m": 9.9
+    },
+    {
+      "key": "karnataka/vijayanagara",
+      "file": "places",
+      "name": "Ramgad",
+      "type": "station",
+      "lat": 15.1170587,
+      "lng": 76.4492328,
+      "distance_m": 52.4
+    },
+    {
+      "key": "kerala/alamkode-grama-panchayath-malappuram",
+      "file": "places",
+      "name": "Changaramkulam Bus Stand",
+      "type": "bus_station",
+      "lat": 10.7348497,
+      "lng": 76.0277551,
+      "distance_m": 3.0
+    },
+    {
+      "key": "kerala/alamkode-grama-panchayath-malappuram",
+      "file": "places",
+      "name": "Changaramkulam Fish Market",
+      "type": "market",
+      "lat": 10.7345609,
+      "lng": 76.0281474,
+      "distance_m": 26.2
+    },
+    {
+      "key": "kerala/alamkode-grama-panchayath-malappuram",
+      "file": "places",
+      "name": "Changaramkulam Vegetable Market",
+      "type": "market",
+      "lat": 10.7344737,
+      "lng": 76.0281014,
+      "distance_m": 36.5
+    },
+    {
+      "key": "kerala/alamkode-grama-panchayath-malappuram",
+      "file": "popularity",
+      "name": "Changaramkulam Bus Stand",
+      "type": "bus_station",
+      "lat": 10.7348497,
+      "lng": 76.0277551,
+      "distance_m": 3.0
+    },
+    {
+      "key": "kerala/alamkode-grama-panchayath-malappuram",
+      "file": "popularity",
+      "name": "Changaramkulam Fish Market",
+      "type": "market",
+      "lat": 10.7345609,
+      "lng": 76.0281474,
+      "distance_m": 26.2
+    },
+    {
+      "key": "kerala/alamkode-grama-panchayath-malappuram",
+      "file": "popularity",
+      "name": "Changaramkulam Vegetable Market",
+      "type": "market",
+      "lat": 10.7344737,
+      "lng": 76.0281014,
+      "distance_m": 36.5
+    },
+    {
+      "key": "kerala/alappuzha",
+      "file": "places",
+      "name": "Thaikal Beach",
+      "type": "beach",
+      "lat": 9.7081927,
+      "lng": 76.2877623,
+      "distance_m": 17.1
+    },
+    {
+      "key": "kerala/alappuzha",
+      "file": "places",
+      "name": "Mathukkal  Sreekrishna Temple",
+      "type": "place_of_worship",
+      "lat": 9.2570251,
+      "lng": 76.4079849,
+      "distance_m": 13.7
+    },
+    {
+      "key": "kerala/alappuzha",
+      "file": "places",
+      "name": "Sree Subramanya Swami Temple Thrikkunnappuzha",
+      "type": "place_of_worship",
+      "lat": 9.267807,
+      "lng": 76.4031551,
+      "distance_m": 1.3
+    },
+    {
+      "key": "kerala/alappuzha",
+      "file": "places",
+      "name": "Perumpally Beach",
+      "type": "beach",
+      "lat": 9.1678409,
+      "lng": 76.448791,
+      "distance_m": 30.9
+    },
+    {
+      "key": "kerala/alappuzha",
+      "file": "popularity",
+      "name": "Thaikal Beach",
+      "type": "beach",
+      "lat": 9.7081927,
+      "lng": 76.2877623,
+      "distance_m": 17.1
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Valappu Beach",
+      "type": "beach",
+      "lat": 10.0083368,
+      "lng": 76.2161422,
+      "distance_m": 13.8
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Fort Vypin Walkway",
+      "type": "attraction",
+      "lat": 9.9727199,
+      "lng": 76.2417923,
+      "distance_m": 39.9
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Puthankadappuram St. Antony's Chapel",
+      "type": "place_of_worship",
+      "lat": 10.0518667,
+      "lng": 76.2027715,
+      "distance_m": 73.8
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Vypeen Beach",
+      "type": "beach",
+      "lat": 9.9727427,
+      "lng": 76.2406412,
+      "distance_m": 65.0
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Zone 1",
+      "type": "beach",
+      "lat": 9.9661831,
+      "lng": 76.238616,
+      "distance_m": 19.0
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Munambam Pulimuttu",
+      "type": "attraction",
+      "lat": 10.1763674,
+      "lng": 76.1636338,
+      "distance_m": 66.9
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Nazareth Beach",
+      "type": "beach",
+      "lat": 9.9454193,
+      "lng": 76.2412808,
+      "distance_m": 23.2
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "places",
+      "name": "Puthuvype Beach",
+      "type": "beach",
+      "lat": 9.9987422,
+      "lng": 76.2184113,
+      "distance_m": 17.9
+    },
+    {
+      "key": "kerala/ernakulam",
+      "file": "popularity",
+      "name": "Valappu Beach",
+      "type": "beach",
+      "lat": 10.0083368,
+      "lng": 76.2161422,
+      "distance_m": 13.8
+    },
+    {
+      "key": "kerala/idukki",
+      "file": "places",
+      "name": "Sri Parthasarathi Temple",
+      "type": "place_of_worship",
+      "lat": 9.5392729,
+      "lng": 76.8869066,
+      "distance_m": 35.6
+    },
+    {
+      "key": "kerala/kasaragod",
+      "file": "places",
+      "name": "Kanwathirtha beach",
+      "type": "beach",
+      "lat": 12.7428295,
+      "lng": 74.8704206,
+      "distance_m": 33.4
+    },
+    {
+      "key": "kerala/kasaragod",
+      "file": "places",
+      "name": "Chemberi Juma Masjid",
+      "type": "place_of_worship",
+      "lat": 12.4558136,
+      "lng": 75.3663883,
+      "distance_m": 50.4
+    },
+    {
+      "key": "kerala/kasaragod",
+      "file": "popularity",
+      "name": "Kanwathirtha beach",
+      "type": "beach",
+      "lat": 12.7428295,
+      "lng": 74.8704206,
+      "distance_m": 33.4
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Maruthadi Beach",
+      "type": "beach",
+      "lat": 8.9174389,
+      "lng": 76.5417892,
+      "distance_m": 1.2
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Kattil Mekkathil Devi Temple",
+      "type": "place_of_worship",
+      "lat": 9.0089929,
+      "lng": 76.5197397,
+      "distance_m": 47.5
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Salafi Jumua Musjid, Kollayil",
+      "type": "place_of_worship",
+      "lat": 8.7984269,
+      "lng": 77.0109392,
+      "distance_m": 14.5
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Meditation Beach",
+      "type": "place_of_worship",
+      "lat": 9.0878718,
+      "lng": 76.4858829,
+      "distance_m": 1.2
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Meenmutty SreeSastha Temple",
+      "type": "place_of_worship",
+      "lat": 8.7823738,
+      "lng": 76.9184995,
+      "distance_m": 2.8
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Pangode Puthanpally",
+      "type": "place_of_worship",
+      "lat": 8.7698242,
+      "lng": 76.961731,
+      "distance_m": 7.4
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Port Kollam Fish Market",
+      "type": "market",
+      "lat": 8.8804512,
+      "lng": 76.5809374,
+      "distance_m": 1.4
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Bhagavathy Madam",
+      "type": "place_of_worship",
+      "lat": 9.0835878,
+      "lng": 76.7261661,
+      "distance_m": 57.5
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Meenmootty waterfall",
+      "type": "attraction",
+      "lat": 8.78272,
+      "lng": 76.9185535,
+      "distance_m": 30.3
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "places",
+      "name": "Thangassery Breakwater",
+      "type": "attraction",
+      "lat": 8.8708756,
+      "lng": 76.5831898,
+      "distance_m": 24.5
+    },
+    {
+      "key": "kerala/kollam",
+      "file": "popularity",
+      "name": "Maruthadi Beach",
+      "type": "beach",
+      "lat": 8.9174389,
+      "lng": 76.5417892,
+      "distance_m": 1.2
+    },
+    {
+      "key": "kerala/kottayam",
+      "file": "places",
+      "name": "Mahadeva Temple",
+      "type": "place_of_worship",
+      "lat": 9.4585126,
+      "lng": 76.4991862,
+      "distance_m": 34.1
+    },
+    {
+      "key": "kerala/kozhikode",
+      "file": "places",
+      "name": "Muneerul Masjid",
+      "type": "place_of_worship",
+      "lat": 11.2400748,
+      "lng": 75.7748717,
+      "distance_m": 1.4
+    },
+    {
+      "key": "kerala/malappuram",
+      "file": "places",
+      "name": "Pulamanthol Sri Rudra Dhanvantari Temple",
+      "type": "place_of_worship",
+      "lat": 10.900026,
+      "lng": 76.1891571,
+      "distance_m": 14.8
+    },
+    {
+      "key": "kerala/malappuram",
+      "file": "places",
+      "name": "Kadalundi Beach - View point",
+      "type": "attraction",
+      "lat": 11.1232948,
+      "lng": 75.8257221,
+      "distance_m": 57.3
+    },
+    {
+      "key": "kerala/thiruvananthapuram",
+      "file": "places",
+      "name": "Black Sand Beach",
+      "type": "beach",
+      "lat": 8.7451928,
+      "lng": 76.6972031,
+      "distance_m": 3.5
+    },
+    {
+      "key": "kerala/thiruvananthapuram",
+      "file": "places",
+      "name": "Odayam Beach cliff",
+      "type": "attraction",
+      "lat": 8.7558076,
+      "lng": 76.6898277,
+      "distance_m": 36.3
+    },
+    {
+      "key": "kerala/thiruvananthapuram",
+      "file": "places",
+      "name": "Sree Eight Sun down",
+      "type": "attraction",
+      "lat": 8.7583144,
+      "lng": 76.6882046,
+      "distance_m": 33.1
+    },
+    {
+      "key": "kerala/thiruvananthapuram",
+      "file": "places",
+      "name": "Sundown view point",
+      "type": "attraction",
+      "lat": 8.755103,
+      "lng": 76.6905603,
+      "distance_m": 11.8
+    },
+    {
+      "key": "kerala/thiruvananthapuram",
+      "file": "places",
+      "name": "Fishing spot",
+      "type": "attraction",
+      "lat": 8.3756206,
+      "lng": 76.9911637,
+      "distance_m": 19.8
+    },
+    {
+      "key": "kerala/thiruvananthapuram",
+      "file": "places",
+      "name": "Varkala South Beach",
+      "type": "beach",
+      "lat": 8.7264805,
+      "lng": 76.7106195,
+      "distance_m": 17.5
+    },
+    {
+      "key": "kerala/thrissur",
+      "file": "places",
+      "name": "Chavakkad Beach",
+      "type": "beach",
+      "lat": 10.5693197,
+      "lng": 76.0091211,
+      "distance_m": 30.7
+    },
+    {
+      "key": "kerala/thrissur",
+      "file": "places",
+      "name": "kottapuram beach",
+      "type": "beach",
+      "lat": 10.5911885,
+      "lng": 75.9981547,
+      "distance_m": 66.4
+    },
+    {
+      "key": "kerala/thrissur",
+      "file": "popularity",
+      "name": "Chavakkad Beach",
+      "type": "beach",
+      "lat": 10.5693197,
+      "lng": 76.0091211,
+      "distance_m": 30.7
+    },
+    {
+      "key": "ladakh/nubra",
+      "file": "places",
+      "name": "Marsimik La viewpoint",
+      "type": "attraction",
+      "lat": 34.0931558,
+      "lng": 78.6180692,
+      "distance_m": 45.3
+    },
+    {
+      "key": "ladakh/nubra",
+      "file": "popularity",
+      "name": "Marsimik La viewpoint",
+      "type": "attraction",
+      "lat": 34.0931558,
+      "lng": 78.6180692,
+      "distance_m": 45.3
+    },
+    {
+      "key": "maharashtra/gondiya",
+      "file": "places",
+      "name": "Sarvajanik Hamuman Temple",
+      "type": "place_of_worship",
+      "lat": 20.9367091,
+      "lng": 80.0352337,
+      "distance_m": 10.8
+    },
+    {
+      "key": "maharashtra/gondiya",
+      "file": "popularity",
+      "name": "Sarvajanik Hamuman Temple",
+      "type": "place_of_worship",
+      "lat": 20.9367091,
+      "lng": 80.0352337,
+      "distance_m": 10.8
+    },
+    {
+      "key": "maharashtra/mumbai-city",
+      "file": "places",
+      "name": "Worli Fort",
+      "type": "attraction",
+      "lat": 19.0237486,
+      "lng": 72.8168362,
+      "distance_m": 2.3
+    },
+    {
+      "key": "maharashtra/mumbai-city",
+      "file": "places",
+      "name": "Haji Ali Dargah",
+      "type": "place_of_worship",
+      "lat": 18.9828229,
+      "lng": 72.8089926,
+      "distance_m": 25.8
+    },
+    {
+      "key": "maharashtra/mumbai-city",
+      "file": "places",
+      "name": "Haji Ali",
+      "type": "place_of_worship",
+      "lat": 18.9827538,
+      "lng": 72.8088873,
+      "distance_m": 12.8
+    },
+    {
+      "key": "maharashtra/mumbai-city",
+      "file": "places",
+      "name": "Maa Hajjani Masjid and Dargah",
+      "type": "place_of_worship",
+      "lat": 18.9874184,
+      "lng": 72.8114617,
+      "distance_m": 12.8
+    },
+    {
+      "key": "maharashtra/mumbai-city",
+      "file": "places",
+      "name": "Vetal Temple",
+      "type": "place_of_worship",
+      "lat": 19.0244245,
+      "lng": 72.816403,
+      "distance_m": 2.7
+    },
+    {
+      "key": "maharashtra/mumbai-city",
+      "file": "popularity",
+      "name": "Worli Fort",
+      "type": "attraction",
+      "lat": 19.0237486,
+      "lng": 72.8168362,
+      "distance_m": 2.3
+    },
+    {
+      "key": "maharashtra/mumbai-city",
+      "file": "popularity",
+      "name": "Haji Ali Dargah",
+      "type": "place_of_worship",
+      "lat": 18.9828229,
+      "lng": 72.8089926,
+      "distance_m": 25.8
+    },
+    {
+      "key": "maharashtra/mumbai-suburban",
+      "file": "places",
+      "name": "Chuna Bhatti",
+      "type": "station",
+      "lat": 19.0517703,
+      "lng": 72.8690974,
+      "distance_m": 16.7
+    },
+    {
+      "key": "maharashtra/mumbai-suburban",
+      "file": "places",
+      "name": "Prathnalaya",
+      "type": "place_of_worship",
+      "lat": 19.0533862,
+      "lng": 72.822642,
+      "distance_m": 35.4
+    },
+    {
+      "key": "maharashtra/mumbai-suburban",
+      "file": "places",
+      "name": "Sagar Vinayak Temple",
+      "type": "place_of_worship",
+      "lat": 19.069123,
+      "lng": 72.821056,
+      "distance_m": 3.8
+    },
+    {
+      "key": "maharashtra/mumbai-suburban",
+      "file": "places",
+      "name": "Hazrat Nizamuddin Hussain Shah Bagdadi Rahmatullah Alaih Mosque",
+      "type": "place_of_worship",
+      "lat": 19.1348152,
+      "lng": 72.781996,
+      "distance_m": 21.8
+    },
+    {
+      "key": "maharashtra/mumbai-suburban",
+      "file": "places",
+      "name": "Bandstand promenade",
+      "type": "attraction",
+      "lat": 19.0543481,
+      "lng": 72.8227564,
+      "distance_m": 74.0
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "Nagaon Beach",
+      "type": "beach",
+      "lat": 18.5938279,
+      "lng": 72.9029423,
+      "distance_m": 4.8
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "Revadanda Beach",
+      "type": "beach",
+      "lat": 18.5625508,
+      "lng": 72.91811,
+      "distance_m": 21.2
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "RBI Colony",
+      "type": "station",
+      "lat": 19.0229846,
+      "lng": 73.0479433,
+      "distance_m": 46.4
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "Brahma Parvat",
+      "type": "place_of_worship",
+      "lat": 17.9918038,
+      "lng": 73.0188029,
+      "distance_m": 11.9
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "Hanuman Mandir",
+      "type": "place_of_worship",
+      "lat": 18.6326565,
+      "lng": 72.8638377,
+      "distance_m": 27.0
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "Shri Pandwa Devi Mandir Awas",
+      "type": "place_of_worship",
+      "lat": 18.7609543,
+      "lng": 72.8656426,
+      "distance_m": 37.4
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "Velas Agar Beach",
+      "type": "attraction",
+      "lat": 18.2129316,
+      "lng": 72.9628694,
+      "distance_m": 50.2
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "places",
+      "name": "Awas Beach",
+      "type": "beach",
+      "lat": 18.7660584,
+      "lng": 72.8645629,
+      "distance_m": 9.8
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "popularity",
+      "name": "Nagaon Beach",
+      "type": "beach",
+      "lat": 18.5938279,
+      "lng": 72.9029423,
+      "distance_m": 4.8
+    },
+    {
+      "key": "maharashtra/raigad",
+      "file": "popularity",
+      "name": "Revadanda Beach",
+      "type": "beach",
+      "lat": 18.5625508,
+      "lng": 72.91811,
+      "distance_m": 21.2
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "places",
+      "name": "Kanakdurg fort",
+      "type": "attraction",
+      "lat": 17.809208,
+      "lng": 73.089172,
+      "distance_m": 10.0
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "places",
+      "name": "Jaigad Fort",
+      "type": "attraction",
+      "lat": 17.302115,
+      "lng": 73.2209028,
+      "distance_m": 30.5
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "places",
+      "name": "Dolphin Point",
+      "type": "attraction",
+      "lat": 17.5672532,
+      "lng": 73.1409384,
+      "distance_m": 8.2
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "places",
+      "name": "Bhairi Bhavani Mandir",
+      "type": "place_of_worship",
+      "lat": 17.7111025,
+      "lng": 73.6102121,
+      "distance_m": 75.9
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "places",
+      "name": "Shri Jholai Kedar Navlaai Prasanna",
+      "type": "place_of_worship",
+      "lat": 17.7419935,
+      "lng": 73.5771577,
+      "distance_m": 2.4
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "places",
+      "name": "GAVKHADI BEACH",
+      "type": "beach",
+      "lat": 16.8001247,
+      "lng": 73.3162489,
+      "distance_m": 0.6
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "popularity",
+      "name": "Kanakdurg fort",
+      "type": "attraction",
+      "lat": 17.809208,
+      "lng": 73.089172,
+      "distance_m": 10.0
+    },
+    {
+      "key": "maharashtra/ratnagiri",
+      "file": "popularity",
+      "name": "Jaigad Fort",
+      "type": "attraction",
+      "lat": 17.302115,
+      "lng": 73.2209028,
+      "distance_m": 30.5
+    },
+    {
+      "key": "maharashtra/sindhudurg",
+      "file": "places",
+      "name": "ACHRA BEACH",
+      "type": "beach",
+      "lat": 16.178434,
+      "lng": 73.4419682,
+      "distance_m": 46.2
+    },
+    {
+      "key": "maharashtra/sindhudurg",
+      "file": "places",
+      "name": "Bhogave/Kolwel Beach",
+      "type": "beach",
+      "lat": 15.95445,
+      "lng": 73.5025026,
+      "distance_m": 16.0
+    },
+    {
+      "key": "maharashtra/sindhudurg",
+      "file": "places",
+      "name": "Tarkarli beach",
+      "type": "beach",
+      "lat": 16.0029684,
+      "lng": 73.4893878,
+      "distance_m": 13.6
+    },
+    {
+      "key": "maharashtra/sindhudurg",
+      "file": "places",
+      "name": "be",
+      "type": "beach",
+      "lat": 16.0275741,
+      "lng": 73.4850442,
+      "distance_m": 12.6
+    },
+    {
+      "key": "manipur/imphal-west",
+      "file": "places",
+      "name": "Manipur State Transport - Bus to Moreh",
+      "type": "bus_station",
+      "lat": 24.7955653,
+      "lng": 93.9403237,
+      "distance_m": 21.4
+    },
+    {
+      "key": "manipur/imphal-west",
+      "file": "popularity",
+      "name": "Manipur State Transport - Bus to Moreh",
+      "type": "bus_station",
+      "lat": 24.7955653,
+      "lng": 93.9403237,
+      "distance_m": 21.4
+    },
+    {
+      "key": "manipur/tengnoupal",
+      "file": "places",
+      "name": "Hindu temple",
+      "type": "place_of_worship",
+      "lat": 24.2417268,
+      "lng": 94.306134,
+      "distance_m": 14.0
+    },
+    {
+      "key": "manipur/tengnoupal",
+      "file": "popularity",
+      "name": "Hindu temple",
+      "type": "place_of_worship",
+      "lat": 24.2417268,
+      "lng": 94.306134,
+      "distance_m": 14.0
+    },
+    {
+      "key": "meghalaya/west-khasi-hills",
+      "file": "places",
+      "name": "Langshiang Falls",
+      "type": "attraction",
+      "lat": 25.44521,
+      "lng": 91.22866,
+      "distance_m": 83.2
+    },
+    {
+      "key": "meghalaya/west-khasi-hills",
+      "file": "popularity",
+      "name": "Langshiang Falls",
+      "type": "attraction",
+      "lat": 25.44521,
+      "lng": 91.22866,
+      "distance_m": 83.2
+    },
+    {
+      "key": "nagaland/mon",
+      "file": "places",
+      "name": "Zero point",
+      "type": "attraction",
+      "lat": 26.6698829,
+      "lng": 95.2255619,
+      "distance_m": 9.6
+    },
+    {
+      "key": "nagaland/mon",
+      "file": "popularity",
+      "name": "Zero point",
+      "type": "attraction",
+      "lat": 26.6698829,
+      "lng": 95.2255619,
+      "distance_m": 9.6
+    },
+    {
+      "key": "puducherry/puducherry",
+      "file": "places",
+      "name": "Eden Beach - Blue flag Beach",
+      "type": "beach",
+      "lat": 11.8814489,
+      "lng": 79.8243838,
+      "distance_m": 40.1
+    },
+    {
+      "key": "puducherry/puducherry",
+      "file": "places",
+      "name": "Eden Beach",
+      "type": "attraction",
+      "lat": 11.8842785,
+      "lng": 79.8253984,
+      "distance_m": 41.2
+    },
+    {
+      "key": "puducherry/puducherry",
+      "file": "places",
+      "name": "Paradise Beach",
+      "type": "beach",
+      "lat": 11.869834,
+      "lng": 79.8198877,
+      "distance_m": 1.6
+    },
+    {
+      "key": "puducherry/puducherry",
+      "file": "popularity",
+      "name": "Eden Beach - Blue flag Beach",
+      "type": "beach",
+      "lat": 11.8814489,
+      "lng": 79.8243838,
+      "distance_m": 40.1
+    },
+    {
+      "key": "tamil-nadu/chengalpattu",
+      "file": "places",
+      "name": "Ayyappan Temple",
+      "type": "place_of_worship",
+      "lat": 12.9650235,
+      "lng": 80.1903252,
+      "distance_m": 38.3
+    },
+    {
+      "key": "tamil-nadu/chennai",
+      "file": "places",
+      "name": "Neelangarai Beach",
+      "type": "beach",
+      "lat": 12.947597,
+      "lng": 80.2614998,
+      "distance_m": 16.3
+    },
+    {
+      "key": "tamil-nadu/chennai",
+      "file": "places",
+      "name": "Srinivasa Perumal Temple",
+      "type": "place_of_worship",
+      "lat": 12.9581348,
+      "lng": 80.1883173,
+      "distance_m": 1.8
+    },
+    {
+      "key": "tamil-nadu/chennai",
+      "file": "popularity",
+      "name": "Neelangarai Beach",
+      "type": "beach",
+      "lat": 12.947597,
+      "lng": 80.2614998,
+      "distance_m": 16.3
+    },
+    {
+      "key": "tamil-nadu/cuddalore",
+      "file": "places",
+      "name": "Silver Beach - Cuddalore",
+      "type": "beach",
+      "lat": 11.7353559,
+      "lng": 79.7862113,
+      "distance_m": 25.0
+    },
+    {
+      "key": "tamil-nadu/cuddalore",
+      "file": "places",
+      "name": "Kalladikuttai Mariamman Koil",
+      "type": "place_of_worship",
+      "lat": 11.2428625,
+      "lng": 79.5009577,
+      "distance_m": 52.9
+    },
+    {
+      "key": "tamil-nadu/cuddalore",
+      "file": "popularity",
+      "name": "Silver Beach - Cuddalore",
+      "type": "beach",
+      "lat": 11.7353559,
+      "lng": 79.7862113,
+      "distance_m": 25.0
+    },
+    {
+      "key": "tamil-nadu/kallakurichi",
+      "file": "places",
+      "name": "Gnanananda Samadhi",
+      "type": "place_of_worship",
+      "lat": 11.9782522,
+      "lng": 79.184468,
+      "distance_m": 13.8
+    },
+    {
+      "key": "tamil-nadu/kanniyakumari",
+      "file": "places",
+      "name": "View Tower",
+      "type": "attraction",
+      "lat": 8.0780036,
+      "lng": 77.5462271,
+      "distance_m": 69.2
+    },
+    {
+      "key": "tamil-nadu/nagapattinam",
+      "file": "places",
+      "name": "Vellankanni Beach",
+      "type": "beach",
+      "lat": 10.6813558,
+      "lng": 79.85352,
+      "distance_m": 48.4
+    },
+    {
+      "key": "tamil-nadu/ramanathapuram",
+      "file": "places",
+      "name": "Danushkodi panorama",
+      "type": "attraction",
+      "lat": 9.1502841,
+      "lng": 79.4491703,
+      "distance_m": 15.2
+    },
+    {
+      "key": "tamil-nadu/ramanathapuram",
+      "file": "places",
+      "name": "Kasim Beach",
+      "type": "beach",
+      "lat": 9.2544986,
+      "lng": 78.9137838,
+      "distance_m": 6.0
+    },
+    {
+      "key": "tamil-nadu/ramanathapuram",
+      "file": "places",
+      "name": "Mullimunai Beach",
+      "type": "beach",
+      "lat": 9.6586239,
+      "lng": 78.9708962,
+      "distance_m": 43.9
+    },
+    {
+      "key": "tamil-nadu/ramanathapuram",
+      "file": "places",
+      "name": "Olakudda Beach",
+      "type": "attraction",
+      "lat": 9.3159526,
+      "lng": 79.3326184,
+      "distance_m": 56.1
+    },
+    {
+      "key": "tamil-nadu/ramanathapuram",
+      "file": "popularity",
+      "name": "Danushkodi panorama",
+      "type": "attraction",
+      "lat": 9.1502841,
+      "lng": 79.4491703,
+      "distance_m": 15.2
+    },
+    {
+      "key": "tamil-nadu/tenkasi",
+      "file": "places",
+      "name": "Thirumallakam paarai",
+      "type": "place_of_worship",
+      "lat": 9.4123566,
+      "lng": 77.352918,
+      "distance_m": 8.5
+    },
+    {
+      "key": "tamil-nadu/theni",
+      "file": "places",
+      "name": "Hornbill tower",
+      "type": "attraction",
+      "lat": 9.8091063,
+      "lng": 77.24607,
+      "distance_m": 8.0
+    },
+    {
+      "key": "tamil-nadu/theni",
+      "file": "popularity",
+      "name": "Hornbill tower",
+      "type": "attraction",
+      "lat": 9.8091063,
+      "lng": 77.24607,
+      "distance_m": 8.0
+    },
+    {
+      "key": "tamil-nadu/thiruvallur",
+      "file": "places",
+      "name": "Green Beach",
+      "type": "beach",
+      "lat": 13.3634355,
+      "lng": 80.338449,
+      "distance_m": 30.5
+    },
+    {
+      "key": "tamil-nadu/thiruvallur",
+      "file": "places",
+      "name": "St. Andrews Church",
+      "type": "place_of_worship",
+      "lat": 13.108934,
+      "lng": 79.7022103,
+      "distance_m": 34.2
+    },
+    {
+      "key": "tamil-nadu/thiruvallur",
+      "file": "popularity",
+      "name": "Green Beach",
+      "type": "beach",
+      "lat": 13.3634355,
+      "lng": 80.338449,
+      "distance_m": 30.5
+    },
+    {
+      "key": "tamil-nadu/thoothukudi",
+      "file": "places",
+      "name": "Kallamoli Beach",
+      "type": "beach",
+      "lat": 8.4438965,
+      "lng": 78.0837056,
+      "distance_m": 42.5
+    },
+    {
+      "key": "tamil-nadu/thoothukudi",
+      "file": "places",
+      "name": "Sippikulam Beach",
+      "type": "beach",
+      "lat": 8.994843,
+      "lng": 78.2534997,
+      "distance_m": 5.7
+    },
+    {
+      "key": "tamil-nadu/thoothukudi",
+      "file": "places",
+      "name": "Subramaniya Swamy Kovil Beach",
+      "type": "beach",
+      "lat": 8.4924758,
+      "lng": 78.1270873,
+      "distance_m": 18.8
+    },
+    {
+      "key": "tamil-nadu/thoothukudi",
+      "file": "places",
+      "name": "Thiruchendur Beach",
+      "type": "beach",
+      "lat": 8.4777233,
+      "lng": 78.1139482,
+      "distance_m": 44.5
+    },
+    {
+      "key": "tamil-nadu/thoothukudi",
+      "file": "places",
+      "name": "Vembar Beach",
+      "type": "beach",
+      "lat": 9.0774774,
+      "lng": 78.3661831,
+      "distance_m": 16.0
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "places",
+      "name": "Chettikulam Pannai Beach",
+      "type": "beach",
+      "lat": 8.148729,
+      "lng": 77.6080732,
+      "distance_m": 2.6
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "places",
+      "name": "Idinthakarai West Beach",
+      "type": "beach",
+      "lat": 8.1738601,
+      "lng": 77.7363335,
+      "distance_m": 33.0
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "places",
+      "name": "Arulmigu Sri Muppidathi Amman temple",
+      "type": "place_of_worship",
+      "lat": 8.780684,
+      "lng": 77.4288054,
+      "distance_m": 14.7
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "places",
+      "name": "Kodavilai Beach",
+      "type": "beach",
+      "lat": 8.2519063,
+      "lng": 77.8367461,
+      "distance_m": 2.7
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "places",
+      "name": "Kuttam Beach",
+      "type": "beach",
+      "lat": 8.3082201,
+      "lng": 77.9425399,
+      "distance_m": 2.1
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "places",
+      "name": "Navaladi Beach",
+      "type": "beach",
+      "lat": 8.2498517,
+      "lng": 77.8297688,
+      "distance_m": 4.2
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "popularity",
+      "name": "Chettikulam Pannai Beach",
+      "type": "beach",
+      "lat": 8.148729,
+      "lng": 77.6080732,
+      "distance_m": 2.6
+    },
+    {
+      "key": "tamil-nadu/tirunelveli",
+      "file": "popularity",
+      "name": "Idinthakarai West Beach",
+      "type": "beach",
+      "lat": 8.1738601,
+      "lng": 77.7363335,
+      "distance_m": 33.0
+    },
+    {
+      "key": "tamil-nadu/viluppuram",
+      "file": "places",
+      "name": "Serenity Beach",
+      "type": "beach",
+      "lat": 11.9705187,
+      "lng": 79.8445562,
+      "distance_m": 50.9
+    },
+    {
+      "key": "tamil-nadu/viluppuram",
+      "file": "places",
+      "name": "Marakkanam Beach",
+      "type": "beach",
+      "lat": 12.2263212,
+      "lng": 79.9901597,
+      "distance_m": 4.5
+    },
+    {
+      "key": "tamil-nadu/viluppuram",
+      "file": "places",
+      "name": "Nadukuppam Beach",
+      "type": "beach",
+      "lat": 11.9688606,
+      "lng": 79.8438627,
+      "distance_m": 20.6
+    },
+    {
+      "key": "tamil-nadu/viluppuram",
+      "file": "places",
+      "name": "Serenity",
+      "type": "beach",
+      "lat": 11.97058,
+      "lng": 79.8446243,
+      "distance_m": 56.5
+    },
+    {
+      "key": "tamil-nadu/viluppuram",
+      "file": "popularity",
+      "name": "Serenity Beach",
+      "type": "beach",
+      "lat": 11.9705187,
+      "lng": 79.8445562,
+      "distance_m": 50.9
+    },
+    {
+      "key": "telangana/hyderabad",
+      "file": "places",
+      "name": "Birappa Temple",
+      "type": "place_of_worship",
+      "lat": 17.4380496,
+      "lng": 78.4701257,
+      "distance_m": 8.5
+    },
+    {
+      "key": "telangana/hyderabad",
+      "file": "places",
+      "name": "Bilal Masjid",
+      "type": "place_of_worship",
+      "lat": 17.3654804,
+      "lng": 78.5123291,
+      "distance_m": 8.2
+    },
+    {
+      "key": "telangana/mulugu",
+      "file": "places",
+      "name": "Hanuman temple",
+      "type": "place_of_worship",
+      "lat": 18.1407324,
+      "lng": 80.633252,
+      "distance_m": 5.6
+    },
+    {
+      "key": "telangana/sangareddy",
+      "file": "places",
+      "name": "Hanuman Temple",
+      "type": "place_of_worship",
+      "lat": 17.4930766,
+      "lng": 78.3158756,
+      "distance_m": 23.4
+    },
+    {
+      "key": "uttar-pradesh/aligarh",
+      "file": "places",
+      "name": "Mandrak",
+      "type": "station",
+      "lat": 27.7683005,
+      "lng": 78.1102596,
+      "distance_m": 24.1
+    },
+    {
+      "key": "uttar-pradesh/aligarh",
+      "file": "popularity",
+      "name": "Mandrak",
+      "type": "station",
+      "lat": 27.7683005,
+      "lng": 78.1102596,
+      "distance_m": 24.1
+    },
+    {
+      "key": "uttarakhand/pithoragarh",
+      "file": "places",
+      "name": "Kailash Parvat Darshan Viewpoint",
+      "type": "attraction",
+      "lat": 30.2484918,
+      "lng": 81.0250108,
+      "distance_m": 10.7
+    },
+    {
+      "key": "uttarakhand/pithoragarh",
+      "file": "popularity",
+      "name": "Kailash Parvat Darshan Viewpoint",
+      "type": "attraction",
+      "lat": 30.2484918,
+      "lng": 81.0250108,
+      "distance_m": 10.7
+    },
+    {
+      "key": "uttarakhand/tehri-garhwal",
+      "file": "places",
+      "name": "Temple",
+      "type": "place_of_worship",
+      "lat": 30.6318419,
+      "lng": 78.0834517,
+      "distance_m": 1.9
+    },
+    {
+      "key": "west-bengal/kolkata",
+      "file": "places",
+      "name": "Bengal Chemical",
+      "type": "station",
+      "lat": 22.5800666,
+      "lng": 88.4012962,
+      "distance_m": 71.3
+    },
+    {
+      "key": "west-bengal/purba-medinipur",
+      "file": "places",
+      "name": "Mandarmani",
+      "type": "beach",
+      "lat": 21.6757714,
+      "lng": 87.7340346,
+      "distance_m": 15.9
+    },
+    {
+      "key": "west-bengal/purba-medinipur",
+      "file": "places",
+      "name": "Shankarpur",
+      "type": "beach",
+      "lat": 21.6355442,
+      "lng": 87.568286,
+      "distance_m": 19.6
+    },
+    {
+      "key": "west-bengal/purba-medinipur",
+      "file": "places",
+      "name": "Star Inn Resort",
+      "type": "beach",
+      "lat": 21.6632741,
+      "lng": 87.7043328,
+      "distance_m": 27.3
+    },
+    {
+      "key": "west-bengal/purba-medinipur",
+      "file": "popularity",
+      "name": "Mandarmani",
+      "type": "beach",
+      "lat": 21.6757714,
+      "lng": 87.7340346,
+      "distance_m": 15.9
+    }
+  ]
+}

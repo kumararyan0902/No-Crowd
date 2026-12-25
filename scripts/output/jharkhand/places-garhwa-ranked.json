@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Garwa",
+    "type": "station",
+    "lat": 24.1755303,
+    "lon": 83.8134913,
+    "wikidata": "Q29025235",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Meralgram",
+    "type": "station",
+    "lat": 24.1974389,
+    "lon": 83.7098929,
+    "wikidata": "Q63355351",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Nagar Untari",
+    "type": "station",
+    "lat": 24.2852638,
+    "lon": 83.5137138,
+    "wikidata": "Q63355390",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ramna",
+    "type": "station",
+    "lat": 24.2396797,
+    "lon": 83.6063529,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "worship",
+    "lat": 24.1404038,
+    "lon": 83.8309,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

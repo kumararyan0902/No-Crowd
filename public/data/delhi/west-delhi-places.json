@@ -1,0 +1,541 @@
+[
+  {
+    "lat": 28.6231262,
+    "lng": 77.101083,
+    "type": "bus_station",
+    "name": "Hari Nagar DTC Depot",
+    "name_en": null
+  },
+  {
+    "lat": 28.6256131,
+    "lng": 77.0654586,
+    "type": "bus_station",
+    "name": "Uttam Nagar Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6222936,
+    "lng": 77.0968526,
+    "type": "market",
+    "name": "Dilli Haat",
+    "name_en": null
+  },
+  {
+    "lat": 28.6157063,
+    "lng": 77.0945218,
+    "type": "market",
+    "name": "Kadimi Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6507435,
+    "lng": 77.0898409,
+    "type": "market",
+    "name": "Keshavpur Sabzi Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 28.631909,
+    "lng": 77.0680735,
+    "type": "market",
+    "name": "Reliance Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6284108,
+    "lng": 77.0761172,
+    "type": "market",
+    "name": "Unity One Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.61931,
+    "lng": 77.0332792,
+    "type": "station",
+    "name": "Dwarka Mor",
+    "name_en": null
+  },
+  {
+    "lat": 28.6202758,
+    "lng": 77.0450787,
+    "type": "station",
+    "name": "Nawada",
+    "name_en": null
+  },
+  {
+    "lat": 28.6490563,
+    "lng": 77.1227198,
+    "type": "station",
+    "name": "Rajouri Garden (Blue Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.6437265,
+    "lng": 77.11282,
+    "type": "station",
+    "name": "Tagore Garden",
+    "name_en": null
+  },
+  {
+    "lat": 28.6365482,
+    "lng": 77.0964961,
+    "type": "station",
+    "name": "Tilak Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6282874,
+    "lng": 77.0919301,
+    "type": "place_of_worship",
+    "name": "Arya Samaj Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6278442,
+    "lng": 77.0920034,
+    "type": "place_of_worship",
+    "name": "Mar Gregorios Orthodox",
+    "name_en": null
+  },
+  {
+    "lat": 28.6100036,
+    "lng": 77.0665146,
+    "type": "place_of_worship",
+    "name": "Peer Baba Dham",
+    "name_en": null
+  },
+  {
+    "lat": 28.6191927,
+    "lng": 77.0410235,
+    "type": "place_of_worship",
+    "name": "SHIV TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 28.6188952,
+    "lng": 77.0666034,
+    "type": "place_of_worship",
+    "name": "Shree Sanatan Dharm Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.633021,
+    "lng": 77.086757,
+    "type": "station",
+    "name": "Janakpuri East",
+    "name_en": null
+  },
+  {
+    "lat": 28.6248465,
+    "lng": 77.0652861,
+    "type": "station",
+    "name": "Uttam Nagar East",
+    "name_en": null
+  },
+  {
+    "lat": 28.621757,
+    "lng": 77.0557122,
+    "type": "station",
+    "name": "Uttam Nagar West",
+    "name_en": null
+  },
+  {
+    "lat": 28.6404593,
+    "lng": 77.1051815,
+    "type": "station",
+    "name": "Subhash Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6289471,
+    "lng": 77.0779492,
+    "type": "station",
+    "name": "Janakpuri West",
+    "name_en": null
+  },
+  {
+    "lat": 28.6727671,
+    "lng": 77.1391976,
+    "type": "station",
+    "name": "Punjabi Bagh West",
+    "name_en": null
+  },
+  {
+    "lat": 28.61572,
+    "lng": 77.0851893,
+    "type": "station",
+    "name": "Dabri Mor - Janakpuri South",
+    "name_en": null
+  },
+  {
+    "lat": 28.6580737,
+    "lng": 77.1272678,
+    "type": "station",
+    "name": "ESI - Basaidarapur",
+    "name_en": null
+  },
+  {
+    "lat": 28.6371795,
+    "lng": 77.1297333,
+    "type": "station",
+    "name": "Mayapuri",
+    "name_en": null
+  },
+  {
+    "lat": 28.6477917,
+    "lng": 77.0843425,
+    "type": "station",
+    "name": "Krishna Park Extension",
+    "name_en": null
+  },
+  {
+    "lat": 28.62855,
+    "lng": 77.0919033,
+    "type": "place_of_worship",
+    "name": "Shree Krishan Sanatan Dharam Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6281604,
+    "lng": 77.0919781,
+    "type": "place_of_worship",
+    "name": "Sri Guru Singh Sabha Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6243887,
+    "lng": 77.0913173,
+    "type": "place_of_worship",
+    "name": "Sri Raman Vihari Goudiya Math",
+    "name_en": null
+  },
+  {
+    "lat": 28.6280292,
+    "lng": 77.0911363,
+    "type": "place_of_worship",
+    "name": "Dwarkamai Sai Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6293192,
+    "lng": 77.0894832,
+    "type": "place_of_worship",
+    "name": "Prachin Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6313445,
+    "lng": 77.100874,
+    "type": "place_of_worship",
+    "name": "Gurudwara Singh Sabha, Fateh Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6163133,
+    "lng": 77.0946561,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6183114,
+    "lng": 77.032439,
+    "type": "place_of_worship",
+    "name": "Jesus Christ House Of Prayer",
+    "name_en": null
+  },
+  {
+    "lat": 28.636648,
+    "lng": 77.0804248,
+    "type": "place_of_worship",
+    "name": "Church of Our Lady of Graces",
+    "name_en": null
+  },
+  {
+    "lat": 28.6357357,
+    "lng": 77.1164108,
+    "type": "place_of_worship",
+    "name": "Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6312603,
+    "lng": 77.1107222,
+    "type": "place_of_worship",
+    "name": "Peer Baba Ji Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 28.6156073,
+    "lng": 77.0925731,
+    "type": "place_of_worship",
+    "name": "Ram Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6691241,
+    "lng": 77.1350452,
+    "type": "place_of_worship",
+    "name": "Saint Mark's Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.6266701,
+    "lng": 77.1126408,
+    "type": "place_of_worship",
+    "name": "Shri Bhagwan Mahavir Digamber jain mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6333034,
+    "lng": 77.0780895,
+    "type": "place_of_worship",
+    "name": "TEMPLE KG-3",
+    "name_en": null
+  },
+  {
+    "lat": 28.6384347,
+    "lng": 77.1142062,
+    "type": "place_of_worship",
+    "name": "Temple Ground",
+    "name_en": null
+  },
+  {
+    "lat": 28.6411561,
+    "lng": 77.0115895,
+    "type": "place_of_worship",
+    "name": "शिव मंदिर बापरोला गांव",
+    "name_en": null
+  },
+  {
+    "lat": 28.6738257,
+    "lng": 77.1367331,
+    "type": "place_of_worship",
+    "name": "Dera Baba Anand Singh Ji Maharaj Nirmal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6329725,
+    "lng": 77.0990635,
+    "type": "place_of_worship",
+    "name": "Fatehnagar Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.6701456,
+    "lng": 77.1360823,
+    "type": "place_of_worship",
+    "name": "GuruDwara Tikana Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 28.6310651,
+    "lng": 77.1155973,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 28.6096812,
+    "lng": 77.1070471,
+    "type": "place_of_worship",
+    "name": "Gurudwara Shri Guru Singh Sabha",
+    "name_en": null
+  },
+  {
+    "lat": 28.6199732,
+    "lng": 77.088561,
+    "type": "place_of_worship",
+    "name": "Kirpa Dham",
+    "name_en": null
+  },
+  {
+    "lat": 28.6424112,
+    "lng": 77.1062395,
+    "type": "market",
+    "name": "Pacific Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6498682,
+    "lng": 77.0420794,
+    "type": "place_of_worship",
+    "name": "RadheShyam Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6500264,
+    "lng": 77.0438735,
+    "type": "place_of_worship",
+    "name": "Sai Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6214742,
+    "lng": 77.1110627,
+    "type": "place_of_worship",
+    "name": "Sain Bhagat Shiv Mandir Narayani Dham",
+    "name_en": null
+  },
+  {
+    "lat": 28.654317,
+    "lng": 77.1274401,
+    "type": "place_of_worship",
+    "name": "Sanatan Dharm Mandir Raja Garden",
+    "name_en": null
+  },
+  {
+    "lat": 28.6187977,
+    "lng": 77.0749773,
+    "type": "place_of_worship",
+    "name": "Sankat Haari Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6280349,
+    "lng": 77.0919855,
+    "type": "place_of_worship",
+    "name": "Sant Nirankari Satsang Bhawan",
+    "name_en": null
+  },
+  {
+    "lat": 28.6379881,
+    "lng": 77.0662943,
+    "type": "place_of_worship",
+    "name": "Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6539755,
+    "lng": 77.127697,
+    "type": "place_of_worship",
+    "name": "Shani Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6179805,
+    "lng": 77.1110048,
+    "type": "place_of_worship",
+    "name": "Shiv Bhole Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6070091,
+    "lng": 77.0684634,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6328757,
+    "lng": 77.0854072,
+    "type": "place_of_worship",
+    "name": "Shiv Shakti Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6194355,
+    "lng": 77.0368075,
+    "type": "place_of_worship",
+    "name": "Shri Anandpur Satsang Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 28.6097662,
+    "lng": 77.1074159,
+    "type": "place_of_worship",
+    "name": "Shri Shyam Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6508907,
+    "lng": 77.120834,
+    "type": "market",
+    "name": "TDI Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6179054,
+    "lng": 77.0353898,
+    "type": "place_of_worship",
+    "name": "Usha Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6519026,
+    "lng": 77.095396,
+    "type": "place_of_worship",
+    "name": "Uttarakhand Sanatan Dharm Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6129384,
+    "lng": 77.0982871,
+    "type": "market",
+    "name": "Vikas Surya Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 28.6501489,
+    "lng": 77.1211739,
+    "type": "market",
+    "name": "Vishal Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6523146,
+    "lng": 77.0957783,
+    "type": "place_of_worship",
+    "name": "Arul Migu Muthu Mariamman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6501699,
+    "lng": 77.1234549,
+    "type": "market",
+    "name": "City Square Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6182891,
+    "lng": 77.1104645,
+    "type": "market",
+    "name": "EA Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6257674,
+    "lng": 77.1112872,
+    "type": "market",
+    "name": "Gandhi Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6705878,
+    "lng": 77.1338365,
+    "type": "market",
+    "name": "Punjabi Bagh Central Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6249433,
+    "lng": 77.1115985,
+    "type": "market",
+    "name": "Shastri Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6444566,
+    "lng": 77.0348735,
+    "type": "place_of_worship",
+    "name": "St Gregorius Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.6297388,
+    "lng": 77.0796447,
+    "type": "market",
+    "name": "WEST MALL",
+    "name_en": null
+  }
+]

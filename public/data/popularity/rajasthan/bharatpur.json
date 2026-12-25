@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Bijai Garh",
+    "type": "attraction",
+    "lat": 26.8844667,
+    "lng": 77.2448972,
+    "popularity": 2
+  },
+  {
+    "name": "Asht",
+    "type": "attraction",
+    "lat": 27.2229843,
+    "lng": 77.4955077,
+    "popularity": 1
+  },
+  {
+    "name": "Ganga mandir",
+    "type": "attraction",
+    "lat": 27.2168179,
+    "lng": 77.4958994,
+    "popularity": 1
+  },
+  {
+    "name": "Jawahar",
+    "type": "attraction",
+    "lat": 27.2232576,
+    "lng": 77.4944671,
+    "popularity": 1
+  },
+  {
+    "name": "Rajendrasuri",
+    "type": "attraction",
+    "lat": 27.1992619,
+    "lng": 77.4604058,
+    "popularity": 1
+  },
+  {
+    "name": "Bayana Bus Stand",
+    "type": "bus_station",
+    "lat": 26.9164519,
+    "lng": 77.2941354,
+    "popularity": 2
+  },
+  {
+    "name": "Chonkarwada bus stand",
+    "type": "bus_station",
+    "lat": 27.098571,
+    "lng": 77.0679568,
+    "popularity": 2
+  },
+  {
+    "name": "Hiradas - Bharatpur Bus station",
+    "type": "bus_station",
+    "lat": 27.2115971,
+    "lng": 77.4796728,
+    "popularity": 2
+  },
+  {
+    "name": "Roopbas",
+    "type": "bus_station",
+    "lat": 26.9940686,
+    "lng": 77.5930125,
+    "popularity": 2
+  },
+  {
+    "name": "Saaras Chauraha/ Saras Circle",
+    "type": "bus_station",
+    "lat": 27.2063528,
+    "lng": 77.5129407,
+    "popularity": 2
+  },
+  {
+    "name": "Gramin Haat",
+    "type": "market",
+    "lat": 27.2209917,
+    "lng": 77.5071029,
+    "popularity": 1
+  },
+  {
+    "name": "Bharatpur Museum",
+    "type": "museum",
+    "lat": 27.2219329,
+    "lng": 77.4937377,
+    "popularity": 1
+  },
+  {
+    "name": "Bayana Junction",
+    "type": "station",
+    "lat": 26.9160529,
+    "lng": 77.2964189,
+    "popularity": 2
+  },
+  {
+    "name": "Bharatpur Junction",
+    "type": "station",
+    "lat": 27.2364861,
+    "lng": 77.4875907,
+    "popularity": 2
+  },
+  {
+    "name": "Nadbai",
+    "type": "station",
+    "lat": 27.213498,
+    "lng": 77.2065312,
+    "popularity": 2
+  },
+  {
+    "name": "Rupbas",
+    "type": "station",
+    "lat": 26.9898115,
+    "lng": 77.590514,
+    "popularity": 2
+  },
+  {
+    "name": "Bandh Baretha",
+    "type": "station",
+    "lat": 26.9104798,
+    "lng": 77.3642764,
+    "popularity": 2
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 27.2151518,
+    "lng": 77.4928108,
+    "popularity": 1
+  },
+  {
+    "name": "Laxman temple",
+    "type": "place_of_worship",
+    "lat": 27.214829,
+    "lng": 77.4904508,
+    "popularity": 1
+  },
+  {
+    "name": "Seetharam Temple",
+    "type": "place_of_worship",
+    "lat": 27.1905773,
+    "lng": 77.5160567,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Ganga Maharani",
+    "type": "place_of_worship",
+    "lat": 27.2159962,
+    "lng": 77.4954218,
+    "popularity": 1
+  }
+]

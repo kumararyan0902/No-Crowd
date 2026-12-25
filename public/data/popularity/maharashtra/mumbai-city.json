@@ -1,0 +1,254 @@
+[
+  {
+    "name": "INS Shikra",
+    "type": "airport",
+    "lat": 18.9140728,
+    "lng": 72.8289,
+    "popularity": 2
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "type": "attraction",
+    "lat": 18.939856,
+    "lng": 72.8355191,
+    "popularity": 3
+  },
+  {
+    "name": "Nariman Point",
+    "type": "attraction",
+    "lat": 18.9253433,
+    "lng": 72.8180282,
+    "popularity": 3
+  },
+  {
+    "name": "Mahim Fort",
+    "type": "attraction",
+    "lat": 19.0420113,
+    "lng": 72.8381267,
+    "popularity": 3
+  },
+  {
+    "name": "Mazagaon",
+    "type": "attraction",
+    "lat": 18.97,
+    "lng": 72.85,
+    "popularity": 3
+  },
+  {
+    "name": "Worli Fort",
+    "type": "attraction",
+    "lat": 19.0237486,
+    "lng": 72.8168362,
+    "popularity": 2
+  },
+  {
+    "name": "Mahim Beach",
+    "type": "beach",
+    "lat": 19.0338015,
+    "lng": 72.8379778,
+    "popularity": 2
+  },
+  {
+    "name": "Dadar Beach",
+    "type": "beach",
+    "lat": 19.0217653,
+    "lng": 72.8305319,
+    "popularity": 1
+  },
+  {
+    "name": "Girgaum Chowpatty Beach",
+    "type": "beach",
+    "lat": 18.9543589,
+    "lng": 72.8128787,
+    "popularity": 1
+  },
+  {
+    "name": "Mahim Beach",
+    "type": "beach",
+    "lat": 19.0440726,
+    "lng": 72.8387676,
+    "popularity": 1
+  },
+  {
+    "name": "Prabhadevi Beach",
+    "type": "beach",
+    "lat": 19.0185726,
+    "lng": 72.825782,
+    "popularity": 1
+  },
+  {
+    "name": "Backbay Bus Depot",
+    "type": "bus_station",
+    "lat": 18.9097665,
+    "lng": 72.816998,
+    "popularity": 3
+  },
+  {
+    "name": "P.Thakre Bus Station",
+    "type": "bus_station",
+    "lat": 18.9978288,
+    "lng": 72.8525007,
+    "popularity": 3
+  },
+  {
+    "name": "Vasantrao Naik Chowk Tardeo Bus Station",
+    "type": "bus_station",
+    "lat": 18.9697532,
+    "lng": 72.8154928,
+    "popularity": 3
+  },
+  {
+    "name": "Mahim Bus Depot",
+    "type": "bus_station",
+    "lat": 19.0430923,
+    "lng": 72.840539,
+    "popularity": 2
+  },
+  {
+    "name": "Rani Laxmibai Chowk (Sion)",
+    "type": "bus_station",
+    "lat": 19.0437448,
+    "lng": 72.8636383,
+    "popularity": 2
+  },
+  {
+    "name": "Crawford Market",
+    "type": "market",
+    "lat": 18.9473499,
+    "lng": 72.8345108,
+    "popularity": 3
+  },
+  {
+    "name": "Chor Bazaar, Mumbai",
+    "type": "market",
+    "lat": 18.9603,
+    "lng": 72.8272,
+    "popularity": 2
+  },
+  {
+    "name": "Palladium",
+    "type": "market",
+    "lat": 18.9941708,
+    "lng": 72.8241403,
+    "popularity": 1
+  },
+  {
+    "name": "Sahkari Bhandar Mall",
+    "type": "market",
+    "lat": 19.0188151,
+    "lng": 72.8328546,
+    "popularity": 1
+  },
+  {
+    "name": "orbits mall",
+    "type": "market",
+    "lat": 18.9687093,
+    "lng": 72.8073895,
+    "popularity": 1
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+    "type": "museum",
+    "lat": 18.9269267,
+    "lng": 72.8326498,
+    "popularity": 3
+  },
+  {
+    "name": "Mani Bhavan",
+    "type": "museum",
+    "lat": 18.9598898,
+    "lng": 72.8114984,
+    "popularity": 3
+  },
+  {
+    "name": "Asiatic Society of Mumbai",
+    "type": "museum",
+    "lat": 18.9321667,
+    "lng": 72.8362194,
+    "popularity": 2
+  },
+  {
+    "name": "National Gallery of Modern Art",
+    "type": "museum",
+    "lat": 18.9258376,
+    "lng": 72.8313854,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Science Centre",
+    "type": "museum",
+    "lat": 18.9906985,
+    "lng": 72.8182906,
+    "popularity": 2
+  },
+  {
+    "name": "Mumbai Central",
+    "type": "station",
+    "lat": 18.9695855,
+    "lng": 72.8193152,
+    "popularity": 3
+  },
+  {
+    "name": "Churchgate",
+    "type": "station",
+    "lat": 18.9354797,
+    "lng": 72.8271741,
+    "popularity": 2
+  },
+  {
+    "name": "Charni Road",
+    "type": "station",
+    "lat": 18.9518437,
+    "lng": 72.8182401,
+    "popularity": 2
+  },
+  {
+    "name": "Masjid",
+    "type": "station",
+    "lat": 18.9522949,
+    "lng": 72.8381771,
+    "popularity": 2
+  },
+  {
+    "name": "Prabhadevi",
+    "type": "station",
+    "lat": 19.0074717,
+    "lng": 72.8358965,
+    "popularity": 2
+  },
+  {
+    "name": "Haji Ali Dargah",
+    "type": "place_of_worship",
+    "lat": 18.9828229,
+    "lng": 72.8089926,
+    "popularity": 3
+  },
+  {
+    "name": "Siddhivinayak Temple, Mumbai",
+    "type": "place_of_worship",
+    "lat": 19.01692,
+    "lng": 72.830409,
+    "popularity": 3
+  },
+  {
+    "name": "Keneseth Eliyahoo Synagogue",
+    "type": "place_of_worship",
+    "lat": 18.9281112,
+    "lng": 72.8326041,
+    "popularity": 3
+  },
+  {
+    "name": "Cathedral of the Holy Name",
+    "type": "place_of_worship",
+    "lat": 18.9233592,
+    "lng": 72.8306699,
+    "popularity": 3
+  },
+  {
+    "name": "Walkeshwar Temple",
+    "type": "place_of_worship",
+    "lat": 18.9456145,
+    "lng": 72.7932007,
+    "popularity": 3
+  }
+]

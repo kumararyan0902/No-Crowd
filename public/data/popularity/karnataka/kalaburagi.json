@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Kalaburagi Airport",
+    "type": "airport",
+    "lat": 17.3064903,
+    "lng": 76.9599716,
+    "popularity": 3
+  },
+  {
+    "name": "Basaveshewara Statue",
+    "type": "attraction",
+    "lat": 17.3338976,
+    "lng": 76.8359936,
+    "popularity": 1
+  },
+  {
+    "name": "Haft Gumbad",
+    "type": "attraction",
+    "lat": 17.3420751,
+    "lng": 76.8451049,
+    "popularity": 1
+  },
+  {
+    "name": "Aland Bus Station",
+    "type": "bus_station",
+    "lat": 17.5635504,
+    "lng": 76.5640384,
+    "popularity": 2
+  },
+  {
+    "name": "Chaudapura Bus Stand",
+    "type": "bus_station",
+    "lat": 17.2362813,
+    "lng": 76.5536546,
+    "popularity": 2
+  },
+  {
+    "name": "Chincholi",
+    "type": "bus_station",
+    "lat": 17.4574312,
+    "lng": 77.4200575,
+    "popularity": 2
+  },
+  {
+    "name": "Chittapura Bus Stand",
+    "type": "bus_station",
+    "lat": 17.123331,
+    "lng": 77.0862033,
+    "popularity": 2
+  },
+  {
+    "name": "Kalaburagi Bus Station",
+    "type": "bus_station",
+    "lat": 17.326096,
+    "lng": 76.8176582,
+    "popularity": 2
+  },
+  {
+    "name": "Asian commercial complex",
+    "type": "market",
+    "lat": 17.3253117,
+    "lng": 76.8342664,
+    "popularity": 1
+  },
+  {
+    "name": "Big Bazar",
+    "type": "market",
+    "lat": 17.3339213,
+    "lng": 76.8393517,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Nagar",
+    "type": "market",
+    "lat": 17.3651442,
+    "lng": 76.843687,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Ram Market",
+    "type": "market",
+    "lat": 17.5629354,
+    "lng": 76.5677168,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 17.3408181,
+    "lng": 76.8372062,
+    "popularity": 1
+  },
+  {
+    "name": "Government Museum, Kalaburagi",
+    "type": "museum",
+    "lat": 17.3303,
+    "lng": 76.8416,
+    "popularity": 2
+  },
+  {
+    "name": "MSK Mill Road",
+    "type": "museum",
+    "lat": 17.3297672,
+    "lng": 76.8159861,
+    "popularity": 1
+  },
+  {
+    "name": "Planetarium",
+    "type": "museum",
+    "lat": 17.3334921,
+    "lng": 76.8315552,
+    "popularity": 1
+  },
+  {
+    "name": "Science Museum",
+    "type": "museum",
+    "lat": 17.3354737,
+    "lng": 76.8288266,
+    "popularity": 1
+  },
+  {
+    "name": "Kalaburagi Junction",
+    "type": "station",
+    "lat": 17.3149291,
+    "lng": 76.8256326,
+    "popularity": 2
+  },
+  {
+    "name": "Wadi Junction",
+    "type": "station",
+    "lat": 17.0522945,
+    "lng": 76.9918953,
+    "popularity": 2
+  },
+  {
+    "name": "Sedam",
+    "type": "station",
+    "lat": 17.1812073,
+    "lng": 77.2856943,
+    "popularity": 2
+  },
+  {
+    "name": "Chittapura",
+    "type": "station",
+    "lat": 17.1198421,
+    "lng": 77.0905343,
+    "popularity": 2
+  },
+  {
+    "name": "Shahabad",
+    "type": "station",
+    "lat": 17.1219321,
+    "lng": 76.9433966,
+    "popularity": 2
+  },
+  {
+    "name": "Jama Masjid Gulbarga",
+    "type": "place_of_worship",
+    "lat": 17.3405,
+    "lng": 76.8311111,
+    "popularity": 3
+  },
+  {
+    "name": "Manyakheta",
+    "type": "place_of_worship",
+    "lat": 17.195,
+    "lng": 77.1608333,
+    "popularity": 2
+  },
+  {
+    "name": "Langar Ki Masjid",
+    "type": "place_of_worship",
+    "lat": 17.3645833,
+    "lng": 76.8318333,
+    "popularity": 2
+  },
+  {
+    "name": "Ali Farhad Khan's Mosque",
+    "type": "place_of_worship",
+    "lat": 17.5569444,
+    "lng": 76.5588889,
+    "popularity": 2
+  },
+  {
+    "name": "Dargah of Bande Nawaz",
+    "type": "place_of_worship",
+    "lat": 17.344002,
+    "lng": 76.8508979,
+    "popularity": 2
+  }
+]

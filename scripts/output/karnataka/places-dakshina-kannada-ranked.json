@@ -1,0 +1,335 @@
+[
+  {
+    "name": "Mangalore International Airport",
+    "type": "airport",
+    "lat": 12.9546178,
+    "lon": 74.8847182,
+    "wikidata": "Q290527",
+    "sitelinks": 33,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Coast Guard Air enclave",
+    "type": "airport",
+    "lat": 12.9631611,
+    "lon": 74.8901344,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Cashew Plant - Achal Industries",
+    "type": "attraction",
+    "lat": 12.9528679,
+    "lon": 74.820926,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chowta Palace",
+    "type": "attraction",
+    "lat": 13.0716349,
+    "lon": 74.996381,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dr Soans / diSoans Farm",
+    "type": "attraction",
+    "lat": 13.0987438,
+    "lon": 75.0001098,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kudroli Temple Complex",
+    "type": "attraction",
+    "lat": 12.8759448,
+    "lon": 74.8313888,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mantra Surf Club",
+    "type": "attraction",
+    "lat": 13.0828799,
+    "lon": 74.7805124,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chithrapura Beach",
+    "type": "beach",
+    "lat": 12.9510946,
+    "lon": 74.8012858,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "New Thannirbhavi Beach",
+    "type": "beach",
+    "lat": 12.8852319,
+    "lon": 74.8152887,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Panambur Beach",
+    "type": "beach",
+    "lat": 12.9373062,
+    "lon": 74.8042355,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sasihitlu Beach",
+    "type": "beach",
+    "lat": 13.0590048,
+    "lon": 74.7788613,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Surathkal Beach",
+    "type": "beach",
+    "lat": 12.9994746,
+    "lon": 74.7912849,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 12.5571791,
+    "lon": 75.3934171,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 12.759678,
+    "lon": 75.1031902,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KSRTC Bus Terminal",
+    "type": "bus_station",
+    "lat": 12.8818241,
+    "lon": 75.0275947,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 12.7636733,
+    "lon": 75.1025394,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Uppinangadi Bus Stand",
+    "type": "bus_station",
+    "lat": 12.8398234,
+    "lon": 75.2488618,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fiza by Nexus",
+    "type": "market",
+    "lat": 12.8576356,
+    "lon": 74.8382586,
+    "wikidata": "Q28173289",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Empire Mall",
+    "type": "market",
+    "lat": 12.7632874,
+    "lon": 75.1029143,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Moti City Mall",
+    "type": "market",
+    "lat": 12.7636477,
+    "lon": 75.1004838,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Smart City",
+    "type": "market",
+    "lat": 12.7638172,
+    "lon": 75.1037941,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vitla Market",
+    "type": "market",
+    "lat": 12.7638972,
+    "lon": 75.1035267,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Manjusha Museum",
+    "type": "museum",
+    "lat": 12.9511698,
+    "lon": 75.3821343,
+    "wikidata": "Q6750466",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Swami Vivekananda Planetarium",
+    "lat": 12.8686971,
+    "lon": 74.8384518,
+    "wikidata": "Q55634471",
+    "sitelinks": 5,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Aloyseum",
+    "lat": 12.8576963,
+    "lon": 74.8714508,
+    "wikidata": "Q85741013",
+    "sitelinks": 4,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Pilikula Gutthu Mane",
+    "type": "museum",
+    "lat": 12.9279017,
+    "lon": 74.9048008,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rani Abbakka Tulu Adhyayana Kendra",
+    "type": "museum",
+    "lat": 12.8835053,
+    "lon": 75.0240211,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mangaluru Junction",
+    "type": "station",
+    "lat": 12.866628,
+    "lon": 74.8792308,
+    "wikidata": "Q16894563",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mangaluru Central",
+    "type": "station",
+    "lat": 12.8634037,
+    "lon": 74.8432387,
+    "wikidata": "Q4855803",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mulki",
+    "type": "station",
+    "lat": 13.068958,
+    "lon": 74.8052727,
+    "wikidata": "Q25573871",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Thokur",
+    "type": "station",
+    "lat": 12.9634227,
+    "lon": 74.8295413,
+    "wikidata": "Q24945212",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Surathkal",
+    "type": "station",
+    "lat": 12.9902433,
+    "lon": 74.8053518,
+    "wikidata": "Q25573877",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kukke Subrahmanya Temple",
+    "type": "worship",
+    "lat": 12.6634204,
+    "lon": 75.615833,
+    "wikidata": "Q3630887",
+    "sitelinks": 9,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Savira Khambada Basadi",
+    "type": "worship",
+    "lat": 13.0741732,
+    "lon": 74.9977182,
+    "wikidata": "Q7395749",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dharmasthala Temple",
+    "lat": 12.96012,
+    "lon": 75.37836,
+    "wikidata": "Q15213882",
+    "sitelinks": 7,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kadri Manjunatha Temple",
+    "type": "worship",
+    "lat": 12.8858853,
+    "lon": 74.8556002,
+    "wikidata": "Q6345684",
+    "sitelinks": 7,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Mangaladevi Temple",
+    "lat": 12.8491,
+    "lon": 74.8432,
+    "wikidata": "Q6748666",
+    "sitelinks": 7,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

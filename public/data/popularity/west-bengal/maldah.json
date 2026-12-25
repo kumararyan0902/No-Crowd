@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Malda Airport",
+    "type": "airport",
+    "lat": 25.0099,
+    "lng": 88.1251341,
+    "popularity": 3
+  },
+  {
+    "name": "Pandua",
+    "type": "attraction",
+    "lat": 25.13,
+    "lng": 88.16,
+    "popularity": 3
+  },
+  {
+    "name": "Bhutni Island",
+    "type": "attraction",
+    "lat": 25.130714,
+    "lng": 87.870934,
+    "popularity": 2
+  },
+  {
+    "name": "Jagjivanpur",
+    "type": "attraction",
+    "lat": 25.04,
+    "lng": 88.3744444,
+    "popularity": 2
+  },
+  {
+    "name": "Baish Gazi Wall",
+    "type": "attraction",
+    "lat": 25.0206,
+    "lng": 88.1516,
+    "popularity": 2
+  },
+  {
+    "name": "Bhita of Chand Sadagar",
+    "type": "attraction",
+    "lat": 24.8664722,
+    "lng": 88.1423694,
+    "popularity": 2
+  },
+  {
+    "name": "Bazaar Kolkata",
+    "type": "market",
+    "lat": 25.0055252,
+    "lng": 88.1365326,
+    "popularity": 1
+  },
+  {
+    "name": "Style Bazar",
+    "type": "market",
+    "lat": 25.0010401,
+    "lng": 88.1391829,
+    "popularity": 1
+  },
+  {
+    "name": "Malda Museum",
+    "type": "museum",
+    "lat": 24.9969441,
+    "lng": 88.1463193,
+    "popularity": 2
+  },
+  {
+    "name": "Malda Town",
+    "type": "station",
+    "lat": 25.0159641,
+    "lng": 88.1305759,
+    "popularity": 2
+  },
+  {
+    "name": "Bhaluka Road",
+    "type": "station",
+    "lat": 25.3315296,
+    "lng": 87.9226515,
+    "popularity": 2
+  },
+  {
+    "name": "Harishchandrapur",
+    "type": "station",
+    "lat": 25.4037586,
+    "lng": 87.8685152,
+    "popularity": 2
+  },
+  {
+    "name": "Khaltipur",
+    "type": "station",
+    "lat": 24.8750732,
+    "lng": 88.0212969,
+    "popularity": 2
+  },
+  {
+    "name": "Kumedpur Junction",
+    "type": "station",
+    "lat": 25.4280163,
+    "lng": 87.8067067,
+    "popularity": 2
+  },
+  {
+    "name": "Baro Shona Masjid",
+    "type": "place_of_worship",
+    "lat": 24.8828812,
+    "lng": 88.1280289,
+    "popularity": 2
+  },
+  {
+    "name": "Qadam Rasul Mosque",
+    "type": "place_of_worship",
+    "lat": 24.8690758,
+    "lng": 88.1316071,
+    "popularity": 2
+  },
+  {
+    "name": "Ramkeli Madanmohan Jiu temple",
+    "type": "place_of_worship",
+    "lat": 24.8894498,
+    "lng": 88.1287061,
+    "popularity": 2
+  },
+  {
+    "name": "Cicka Masjid",
+    "type": "place_of_worship",
+    "lat": 24.8676548,
+    "lng": 88.1313495,
+    "popularity": 2
+  },
+  {
+    "name": "Lotan Masjid",
+    "type": "place_of_worship",
+    "lat": 24.8549699,
+    "lng": 88.1396703,
+    "popularity": 2
+  }
+]

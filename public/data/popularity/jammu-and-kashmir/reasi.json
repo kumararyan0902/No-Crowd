@@ -1,0 +1,79 @@
+[
+  {
+    "name": "HRTC Volvo Bus Stand",
+    "type": "bus_station",
+    "lat": 32.9892547,
+    "lng": 74.9267036,
+    "popularity": 2
+  },
+  {
+    "name": "Katra Bus Stand",
+    "type": "bus_station",
+    "lat": 32.9928553,
+    "lng": 74.9305529,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Mata Vaishno Devi Katra",
+    "type": "station",
+    "lat": 32.9830373,
+    "lng": 74.934995,
+    "popularity": 2
+  },
+  {
+    "name": "Reasi Road",
+    "type": "station",
+    "lat": 33.0912325,
+    "lng": 74.8759611,
+    "popularity": 2
+  },
+  {
+    "name": "Bakkal",
+    "type": "station",
+    "lat": 33.1411016,
+    "lng": 74.8952927,
+    "popularity": 2
+  },
+  {
+    "name": "Basindahar",
+    "type": "station",
+    "lat": 33.1701279,
+    "lng": 75.0389502,
+    "popularity": 2
+  },
+  {
+    "name": "Dugga",
+    "type": "station",
+    "lat": 33.1776707,
+    "lng": 74.9387768,
+    "popularity": 2
+  },
+  {
+    "name": "Vaishno Devi Temple",
+    "type": "place_of_worship",
+    "lat": 33.0301412,
+    "lng": 74.9479292,
+    "popularity": 3
+  },
+  {
+    "name": "Shivkhori",
+    "type": "place_of_worship",
+    "lat": 33.17,
+    "lng": 74.6,
+    "popularity": 2
+  },
+  {
+    "name": "Bhairon Temple",
+    "type": "place_of_worship",
+    "lat": 33.0249166,
+    "lng": 74.9447663,
+    "popularity": 1
+  },
+  {
+    "name": "Kalidhar Mandir",
+    "type": "place_of_worship",
+    "lat": 33.0510931,
+    "lng": 74.6436576,
+    "popularity": 1
+  }
+]

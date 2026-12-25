@@ -1,0 +1,212 @@
+[
+  {
+    "name": "INS Parundu",
+    "type": "airport",
+    "lat": 9.325677,
+    "lng": 78.9708845,
+    "popularity": 2
+  },
+  {
+    "name": "Rameshwaram Airport (u/c)",
+    "type": "airport",
+    "lat": 9.2434544,
+    "lng": 78.7423278,
+    "popularity": 2
+  },
+  {
+    "name": "Ervadi Dargah Sharif",
+    "type": "attraction",
+    "lat": 9.25,
+    "lng": 78.851,
+    "popularity": 2
+  },
+  {
+    "name": "Palai park",
+    "type": "attraction",
+    "lat": 9.31367,
+    "lng": 78.8308,
+    "popularity": 2
+  },
+  {
+    "name": "Danushkodi panorama",
+    "type": "attraction",
+    "lat": 9.1502841,
+    "lng": 79.4491703,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhamadhana Parvatham",
+    "type": "attraction",
+    "lat": 9.3028028,
+    "lng": 79.3053324,
+    "popularity": 1
+  },
+  {
+    "name": "Pretty Old House Nice Woodwork",
+    "type": "attraction",
+    "lat": 9.2900156,
+    "lng": 79.3198759,
+    "popularity": 1
+  },
+  {
+    "name": "Agni Teertham",
+    "type": "beach",
+    "lat": 9.2894206,
+    "lng": 79.3210047,
+    "popularity": 1
+  },
+  {
+    "name": "Alagankulam Beach",
+    "type": "beach",
+    "lat": 9.3685464,
+    "lng": 78.9744212,
+    "popularity": 1
+  },
+  {
+    "name": "Ariyaman Beach",
+    "type": "beach",
+    "lat": 9.2934581,
+    "lng": 79.0892165,
+    "popularity": 1
+  },
+  {
+    "name": "Athiyuthu Beach Area",
+    "type": "beach",
+    "lat": 9.4171307,
+    "lng": 78.9308504,
+    "popularity": 1
+  },
+  {
+    "name": "Attangarai Beach",
+    "type": "beach",
+    "lat": 9.3491096,
+    "lng": 78.9952408,
+    "popularity": 1
+  },
+  {
+    "name": "Paramakudi Bus Station",
+    "type": "bus_station",
+    "lat": 9.5400381,
+    "lng": 78.5935831,
+    "popularity": 2
+  },
+  {
+    "name": "Parthibanur Bus Stand",
+    "type": "bus_station",
+    "lat": 9.5876255,
+    "lng": 78.453985,
+    "popularity": 2
+  },
+  {
+    "name": "Ramanathapuram Bus Station",
+    "type": "bus_station",
+    "lat": 9.3603855,
+    "lng": 78.8374921,
+    "popularity": 2
+  },
+  {
+    "name": "Sayalgudi",
+    "type": "bus_station",
+    "lat": 9.1702565,
+    "lng": 78.443636,
+    "popularity": 2
+  },
+  {
+    "name": "TNSTC and Private Bus Stand  Rameswaram",
+    "type": "bus_station",
+    "lat": 9.2860012,
+    "lng": 79.2979673,
+    "popularity": 2
+  },
+  {
+    "name": "GSM Shopping Mall",
+    "type": "market",
+    "lat": 9.3593593,
+    "lng": 78.8435945,
+    "popularity": 1
+  },
+  {
+    "name": "House of Kalam (APJ Abdul Kalam House/Museum)",
+    "type": "museum",
+    "lat": 9.284696,
+    "lng": 79.312316,
+    "popularity": 1
+  },
+  {
+    "name": "Ramalinga Vilasam",
+    "type": "museum",
+    "lat": 9.3712771,
+    "lng": 78.8268783,
+    "popularity": 1
+  },
+  {
+    "name": "Ramanathapuram",
+    "type": "station",
+    "lat": 9.3588632,
+    "lng": 78.8375276,
+    "popularity": 2
+  },
+  {
+    "name": "Mandapam",
+    "type": "station",
+    "lat": 9.280778,
+    "lng": 79.157276,
+    "popularity": 2
+  },
+  {
+    "name": "Pamban",
+    "type": "station",
+    "lat": 9.280194,
+    "lng": 79.2138929,
+    "popularity": 2
+  },
+  {
+    "name": "Paramakkudi",
+    "type": "station",
+    "lat": 9.5394619,
+    "lng": 78.5910826,
+    "popularity": 2
+  },
+  {
+    "name": "Uchippuli",
+    "type": "station",
+    "lat": 9.308832,
+    "lng": 79.0124293,
+    "popularity": 2
+  },
+  {
+    "name": "Rameshwaram Ramanathaswamy Temple",
+    "type": "place_of_worship",
+    "lat": 9.2880628,
+    "lng": 79.3171533,
+    "popularity": 3
+  },
+  {
+    "name": "Mangalanatha Swamy Temple",
+    "type": "place_of_worship",
+    "lat": 9.3159251,
+    "lng": 78.738102,
+    "popularity": 2
+  },
+  {
+    "name": "Kothandaramaswamy Temple",
+    "type": "place_of_worship",
+    "lat": 9.232943,
+    "lng": 79.3476224,
+    "popularity": 2
+  },
+  {
+    "name": "Ekambaranathar Temple, Tiruvekambathur",
+    "type": "place_of_worship",
+    "lat": 9.8316,
+    "lng": 78.7833,
+    "popularity": 2
+  },
+  {
+    "name": "Basilica of St. John de Britto",
+    "type": "place_of_worship",
+    "lat": 9.8507034,
+    "lng": 79.0495628,
+    "popularity": 2
+  }
+]

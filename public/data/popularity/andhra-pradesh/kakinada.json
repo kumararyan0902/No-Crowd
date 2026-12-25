@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Heliport",
+    "type": "airport",
+    "lat": 16.7434027,
+    "lng": 82.2921129,
+    "popularity": 2
+  },
+  {
+    "name": "Hope Island",
+    "type": "attraction",
+    "lat": 16.97,
+    "lng": 82.35,
+    "popularity": 2
+  },
+  {
+    "name": "Kakinada Room",
+    "type": "attraction",
+    "lat": 16.9641319,
+    "lng": 82.237668,
+    "popularity": 1
+  },
+  {
+    "name": "Kakinada beach",
+    "type": "attraction",
+    "lat": 17.0235542,
+    "lng": 82.2929813,
+    "popularity": 1
+  },
+  {
+    "name": "Korangi bridge",
+    "type": "attraction",
+    "lat": 16.8086191,
+    "lng": 82.2304524,
+    "popularity": 1
+  },
+  {
+    "name": "Kovvada",
+    "type": "attraction",
+    "lat": 16.9655093,
+    "lng": 82.1969603,
+    "popularity": 1
+  },
+  {
+    "name": "Kakinada Beach Park",
+    "type": "beach",
+    "lat": 17.0207822,
+    "lng": 82.2920367,
+    "popularity": 1
+  },
+  {
+    "name": "Uppada Beach",
+    "type": "beach",
+    "lat": 17.0823074,
+    "lng": 82.3423858,
+    "popularity": 1
+  },
+  {
+    "name": "ADB Road Junction Bus Stop",
+    "type": "bus_station",
+    "lat": 17.0339096,
+    "lng": 82.1851432,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station  , Annavaram",
+    "type": "bus_station",
+    "lat": 17.2803494,
+    "lng": 82.403694,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station  , Pithapuram",
+    "type": "bus_station",
+    "lat": 17.1228517,
+    "lng": 82.2556834,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Station  , Tuni",
+    "type": "bus_station",
+    "lat": 17.3685636,
+    "lng": 82.5432265,
+    "popularity": 2
+  },
+  {
+    "name": "Yerravaram Bus Stop",
+    "type": "bus_station",
+    "lat": 17.2301815,
+    "lng": 82.1263508,
+    "popularity": 2
+  },
+  {
+    "name": "Big Market",
+    "type": "market",
+    "lat": 16.9473882,
+    "lng": 82.2353232,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 16.9468648,
+    "lng": 82.23531,
+    "popularity": 1
+  },
+  {
+    "name": "MARKET AREA",
+    "type": "market",
+    "lat": 17.3607802,
+    "lng": 82.5468955,
+    "popularity": 1
+  },
+  {
+    "name": "Market Yard Tuni",
+    "type": "market",
+    "lat": 17.353811,
+    "lng": 82.5400956,
+    "popularity": 1
+  },
+  {
+    "name": "SRMT Mall",
+    "type": "market",
+    "lat": 16.9980696,
+    "lng": 82.2434891,
+    "popularity": 1
+  },
+  {
+    "name": "Kakinada Town Junction",
+    "type": "station",
+    "lat": 16.9672966,
+    "lng": 82.2334774,
+    "popularity": 2
+  },
+  {
+    "name": "Pithapuram",
+    "type": "station",
+    "lat": 17.1108821,
+    "lng": 82.2570259,
+    "popularity": 2
+  },
+  {
+    "name": "Gudaparti",
+    "type": "station",
+    "lat": 17.0277019,
+    "lng": 82.130801,
+    "popularity": 2
+  },
+  {
+    "name": "Kakinada Port",
+    "type": "station",
+    "lat": 16.9537208,
+    "lng": 82.2409302,
+    "popularity": 2
+  },
+  {
+    "name": "Ravikampadu",
+    "type": "station",
+    "lat": 17.2292299,
+    "lng": 82.3668548,
+    "popularity": 2
+  },
+  {
+    "name": "Annavaram Satyanarayana Temple",
+    "type": "place_of_worship",
+    "lat": 17.28328,
+    "lng": 82.40256,
+    "popularity": 2
+  },
+  {
+    "name": "Kumararama Bhimeswara Temple",
+    "type": "place_of_worship",
+    "lat": 17.0421818,
+    "lng": 82.1713115,
+    "popularity": 2
+  },
+  {
+    "name": "Talupulamma Lova Temple",
+    "type": "place_of_worship",
+    "lat": 17.3756701,
+    "lng": 82.4954926,
+    "popularity": 2
+  },
+  {
+    "name": "Holly Temple Ministers church",
+    "type": "place_of_worship",
+    "lat": 17.1534429,
+    "lng": 82.1296473,
+    "popularity": 1
+  },
+  {
+    "name": "SRI MARIDAMMA VAARI AALAYAM",
+    "type": "place_of_worship",
+    "lat": 17.3603642,
+    "lng": 82.540521,
+    "popularity": 1
+  }
+]

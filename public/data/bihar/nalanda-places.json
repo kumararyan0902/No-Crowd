@@ -1,0 +1,471 @@
+[
+  {
+    "lat": 25.1364914,
+    "lng": 85.4436546,
+    "type": "attraction",
+    "name": "Nalanda",
+    "name_en": null
+  },
+  {
+    "lat": 25.007175,
+    "lng": 85.410792,
+    "type": "attraction",
+    "name": "Saptaparni Cave",
+    "name_en": null
+  },
+  {
+    "lat": 25.0177,
+    "lng": 85.4954,
+    "type": "attraction",
+    "name": "Ghora Katora",
+    "name_en": null
+  },
+  {
+    "lat": 25.0181672,
+    "lng": 85.4207702,
+    "type": "attraction",
+    "name": "Ajatashatru stupa",
+    "name_en": null
+  },
+  {
+    "lat": 24.9994939,
+    "lng": 85.4120287,
+    "type": "attraction",
+    "name": "Battle Ground of Jarasandh",
+    "name_en": null
+  },
+  {
+    "lat": 25.189035,
+    "lng": 85.5161944,
+    "type": "bus_station",
+    "name": "Bus station",
+    "name_en": null
+  },
+  {
+    "lat": 25.2014066,
+    "lng": 85.5206311,
+    "type": "market",
+    "name": "Nalanda V2 mall",
+    "name_en": null
+  },
+  {
+    "lat": 25.3462244,
+    "lng": 85.389046,
+    "type": "market",
+    "name": "madhopur bazar",
+    "name_en": null
+  },
+  {
+    "lat": 25.0050332,
+    "lng": 85.4452671,
+    "type": "museum",
+    "name": "Buddhist museum",
+    "name_en": null
+  },
+  {
+    "lat": 25.135701,
+    "lng": 85.4483223,
+    "type": "museum",
+    "name": "Nalanda museum",
+    "name_en": null
+  },
+  {
+    "lat": 25.0327006,
+    "lng": 85.4150197,
+    "type": "station",
+    "name": "Rajgir",
+    "name_en": null
+  },
+  {
+    "lat": 25.2032668,
+    "lng": 85.5395233,
+    "type": "station",
+    "name": "Bihar Sharif Junction",
+    "name_en": null
+  },
+  {
+    "lat": 25.1374471,
+    "lng": 85.2171487,
+    "type": "station",
+    "name": "Islampur",
+    "name_en": null
+  },
+  {
+    "lat": 25.1227387,
+    "lng": 85.46313,
+    "type": "station",
+    "name": "Nalanda",
+    "name_en": null
+  },
+  {
+    "lat": 25.3716815,
+    "lng": 85.5406184,
+    "type": "station",
+    "name": "Harnaut",
+    "name_en": null
+  },
+  {
+    "lat": 25.0045076,
+    "lng": 85.4445276,
+    "type": "place_of_worship",
+    "name": "Vishwa Shanti Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 25.0914335,
+    "lng": 85.538894,
+    "type": "place_of_worship",
+    "name": "Jal Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.1281817,
+    "lng": 85.4428641,
+    "type": "place_of_worship",
+    "name": "Wat Thai Nalanda",
+    "name_en": null
+  },
+  {
+    "lat": 25.3771128,
+    "lng": 85.3928056,
+    "type": "place_of_worship",
+    "name": "Devi Sthan Mandir (Bhatna Bigha)",
+    "name_en": null
+  },
+  {
+    "lat": 25.0016888,
+    "lng": 85.4466441,
+    "type": "place_of_worship",
+    "name": "Griddhakuta",
+    "name_en": null
+  },
+  {
+    "lat": 25.3173575,
+    "lng": 85.2770406,
+    "type": "station",
+    "name": "Hilsa",
+    "name_en": null
+  },
+  {
+    "lat": 25.1596108,
+    "lng": 85.5117016,
+    "type": "station",
+    "name": "Pawapuri Road",
+    "name_en": null
+  },
+  {
+    "lat": 25.2224815,
+    "lng": 85.2322638,
+    "type": "station",
+    "name": "Ekangarsarai",
+    "name_en": null
+  },
+  {
+    "lat": 25.3263216,
+    "lng": 85.5322009,
+    "type": "station",
+    "name": "Wena",
+    "name_en": null
+  },
+  {
+    "lat": 25.2735612,
+    "lng": 85.5307405,
+    "type": "station",
+    "name": "Rahui Road",
+    "name_en": null
+  },
+  {
+    "lat": 25.2647312,
+    "lng": 85.5300688,
+    "type": "station",
+    "name": "Ambapendarpur Halt",
+    "name_en": null
+  },
+  {
+    "lat": 25.1913312,
+    "lng": 85.2263187,
+    "type": "station",
+    "name": "Aungari Dham",
+    "name_en": null
+  },
+  {
+    "lat": 25.1441439,
+    "lng": 85.4858862,
+    "type": "station",
+    "name": "Deepnagar Halt",
+    "name_en": null
+  },
+  {
+    "lat": 25.4081322,
+    "lng": 85.545553,
+    "type": "station",
+    "name": "Kharuara Halt",
+    "name_en": null
+  },
+  {
+    "lat": 25.0841223,
+    "lng": 85.4373092,
+    "type": "station",
+    "name": "Silao",
+    "name_en": null
+  },
+  {
+    "lat": 25.2296402,
+    "lng": 85.539064,
+    "type": "station",
+    "name": "Sohsarai",
+    "name_en": null
+  },
+  {
+    "lat": 25.3811835,
+    "lng": 85.2834618,
+    "type": "station",
+    "name": "Diyawan",
+    "name_en": null
+  },
+  {
+    "lat": 25.0021103,
+    "lng": 85.4468737,
+    "type": "place_of_worship",
+    "name": "Sukarakhata Cave",
+    "name_en": null
+  },
+  {
+    "lat": 25.0018926,
+    "lng": 85.4223606,
+    "type": "place_of_worship",
+    "name": "Maniyar Math",
+    "name_en": null
+  },
+  {
+    "lat": 25.2978195,
+    "lng": 85.4238081,
+    "type": "station",
+    "name": "Badhauna Halt",
+    "name_en": null
+  },
+  {
+    "lat": 25.3216063,
+    "lng": 85.3904682,
+    "type": "station",
+    "name": "Chandi",
+    "name_en": null
+  },
+  {
+    "lat": 25.3173804,
+    "lng": 85.2797648,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.3173024,
+    "lng": 85.2772677,
+    "type": "station",
+    "name": "Hilsa Station",
+    "name_en": null
+  },
+  {
+    "lat": 25.1473071,
+    "lng": 85.4479987,
+    "type": "place_of_worship",
+    "name": "Jain temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0708289,
+    "lng": 85.433722,
+    "type": "station",
+    "name": "Karahdih",
+    "name_en": null
+  },
+  {
+    "lat": 25.0841483,
+    "lng": 85.2238201,
+    "type": "station",
+    "name": "Khudaganj Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 25.353383,
+    "lng": 85.2795104,
+    "type": "station",
+    "name": "Lohanda",
+    "name_en": null
+  },
+  {
+    "lat": 25.3350179,
+    "lng": 85.3793263,
+    "type": "station",
+    "name": "Rukhai Halt",
+    "name_en": null
+  },
+  {
+    "lat": 25.0063759,
+    "lng": 85.4372324,
+    "type": "place_of_worship",
+    "name": "Bhagwan MuniSuvratnath temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.2483325,
+    "lng": 85.5310079,
+    "type": "station",
+    "name": "Dekpura Halt",
+    "name_en": null
+  },
+  {
+    "lat": 25.0918659,
+    "lng": 85.5409216,
+    "type": "place_of_worship",
+    "name": "Digambar Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.3130576,
+    "lng": 85.2802304,
+    "type": "place_of_worship",
+    "name": "Hanuman's Bihari road Temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.0168792,
+    "lng": 85.4185637,
+    "type": "place_of_worship",
+    "name": "Kalandakanivapa",
+    "name_en": null
+  },
+  {
+    "lat": 25.3190366,
+    "lng": 85.2793035,
+    "type": "place_of_worship",
+    "name": "Kali Sthan, hilsa",
+    "name_en": null
+  },
+  {
+    "lat": 25.3106075,
+    "lng": 85.2877478,
+    "type": "place_of_worship",
+    "name": "Mahadev Sthan",
+    "name_en": null
+  },
+  {
+    "lat": 25.2830315,
+    "lng": 85.4591468,
+    "type": "station",
+    "name": "Noorsarai",
+    "name_en": null
+  },
+  {
+    "lat": 25.0059531,
+    "lng": 85.435926,
+    "type": "place_of_worship",
+    "name": "Panch Pahadi Toonk 2",
+    "name_en": null
+  },
+  {
+    "lat": 25.0935452,
+    "lng": 85.5386118,
+    "type": "place_of_worship",
+    "name": "Samosaran",
+    "name_en": null
+  },
+  {
+    "lat": 25.006973,
+    "lng": 85.4106523,
+    "type": "place_of_worship",
+    "name": "Sattapanniguha (Saptparni) Caves",
+    "name_en": null
+  },
+  {
+    "lat": 25.0156609,
+    "lng": 85.415582,
+    "type": "place_of_worship",
+    "name": "Venuvan Japanese temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.314565,
+    "lng": 85.4944011,
+    "type": "place_of_worship",
+    "name": "Birnawan Devi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.3904926,
+    "lng": 85.4899093,
+    "type": "place_of_worship",
+    "name": "Devi Sthan",
+    "name_en": null
+  },
+  {
+    "lat": 25.3205499,
+    "lng": 85.2790641,
+    "type": "place_of_worship",
+    "name": "Devi Sthan",
+    "name_en": null
+  },
+  {
+    "lat": 25.0964759,
+    "lng": 85.5399194,
+    "type": "place_of_worship",
+    "name": "Gaon Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.3133242,
+    "lng": 85.2778467,
+    "type": "place_of_worship",
+    "name": "Hilsa Chhath Talab",
+    "name_en": null
+  },
+  {
+    "lat": 25.385605,
+    "lng": 85.4908373,
+    "type": "place_of_worship",
+    "name": "Mahadev Sthan",
+    "name_en": null
+  },
+  {
+    "lat": 25.3209444,
+    "lng": 85.2790126,
+    "type": "place_of_worship",
+    "name": "Shiv and parvati",
+    "name_en": null
+  },
+  {
+    "lat": 25.3252827,
+    "lng": 85.4051252,
+    "type": "place_of_worship",
+    "name": "chandi sthan",
+    "name_en": null
+  },
+  {
+    "lat": 25.3250144,
+    "lng": 85.4045645,
+    "type": "place_of_worship",
+    "name": "durga temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.382753,
+    "lng": 85.5043343,
+    "type": "place_of_worship",
+    "name": "hindu temple",
+    "name_en": null
+  },
+  {
+    "lat": 25.3214199,
+    "lng": 85.2798154,
+    "type": "place_of_worship",
+    "name": "God Shiv's Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.3132451,
+    "lng": 85.2786671,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  }
+]

@@ -11,6 +11,33 @@ export function getDistrictSlug(districtName) {
     .replace(/^-|-$/g, '');
 }
 
+/**
+ * Normalizes a state, UT, or district name into a canonical ASCII URL/file slug.
+ * Strips diacritics, converts '&' to 'and', and removes generic admin affixes.
+ */
+export function slugifySegment(value) {
+  const normalized = String(value || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^(?:nct of|union territory of|state of|district)\s+/, '')
+    .replace(/\s+district$/, '');
+
+  return normalized
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+export function getStateDistrictKey(stateName, districtName) {
+  const stateSlug = slugifySegment(stateName);
+  const districtSlug = slugifySegment(districtName);
+  if (!stateSlug || !districtSlug) return '';
+  return `${stateSlug}/${districtSlug}`;
+}
+
 export const SHORT_MONTHS = [
   'Jan',
   'Feb',
@@ -103,6 +130,16 @@ export function formatTopBarDate(dateStr, currentYear = new Date().getFullYear()
   const ddd = WEEKDAYS_SHORT[dt.getDay()];
   const mon = SHORT_MONTHS[month] || SHORT_MONTHS[0];
   return year === currentYear ? `${ddd}, ${day} ${mon}` : `${ddd}, ${day} ${mon} ${year}`;
+}
+
+/**
+ * Compact mobile top-bar date readout: "{D} {Mon}" (e.g. "25 Dec") for current year,
+ * or "{D} {Mon} {YYYY}" for another year.
+ */
+export function formatTopBarDateShort(dateStr, currentYear = new Date().getFullYear()) {
+  const { year, month, day } = parseDateParts(dateStr);
+  const mon = SHORT_MONTHS[month] || SHORT_MONTHS[0];
+  return year === currentYear ? `${day} ${mon}` : `${day} ${mon} ${year}`;
 }
 
 /**

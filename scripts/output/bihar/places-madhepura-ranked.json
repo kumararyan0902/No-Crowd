@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Bus Stand",
+    "type": "bus_station",
+    "lat": 25.9102593,
+    "lon": 86.7785989,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Madhepura Bus Stand",
+    "type": "bus_station",
+    "lat": 25.9227483,
+    "lon": 86.7984333,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dauram Madhepura",
+    "type": "station",
+    "lat": 25.9086941,
+    "lon": 86.7828492,
+    "wikidata": "Q31292945",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bharopatti Station",
+    "type": "station",
+    "lat": 25.896378,
+    "lon": 86.8958284,
+    "wikidata": "Q63361104",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bihariganj",
+    "type": "station",
+    "lat": 25.7320449,
+    "lon": 86.9924144,
+    "wikidata": "Q63356034",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Methai",
+    "type": "station",
+    "lat": 25.9066892,
+    "lon": 86.7251794,
+    "wikidata": "Q63356672",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Murliganj",
+    "type": "station",
+    "lat": 25.888377,
+    "lon": 87.0000686,
+    "wikidata": "Q63355372",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Singheshwar Sthan",
+    "lat": 25.983646,
+    "lon": 86.795517,
+    "wikidata": "Q141504924",
+    "sitelinks": 2,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "BIC Church",
+    "type": "worship",
+    "lat": 25.9059708,
+    "lon": 86.7793125,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Durga Mandir",
+    "type": "worship",
+    "lat": 25.8929683,
+    "lon": 86.9936438,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "worship",
+    "lat": 25.9237421,
+    "lon": 86.7930287,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "worship",
+    "lat": 25.8988599,
+    "lon": 86.9928422,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

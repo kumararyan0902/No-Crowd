@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Mau Bus Stand",
+    "type": "bus_station",
+    "lat": 25.9365118,
+    "lon": 83.5679702,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mau Junction",
+    "type": "station",
+    "lat": 25.9380732,
+    "lon": 83.5633778,
+    "wikidata": "Q19893827",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Indara Junction",
+    "type": "station",
+    "lat": 25.9875451,
+    "lon": 83.6198284,
+    "wikidata": "Q31296841",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dohrighat",
+    "type": "station",
+    "lat": 26.2684052,
+    "lon": 83.5134471,
+    "wikidata": "Q104381908",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Khurahat",
+    "type": "station",
+    "lat": 25.9852592,
+    "lon": 83.4553541,
+    "wikidata": "Q63370022",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Muhammadabad",
+    "type": "station",
+    "lat": 26.0263318,
+    "lon": 83.3758514,
+    "wikidata": "Q63370023",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Brahmbaba Temple",
+    "type": "worship",
+    "lat": 25.9292913,
+    "lon": 83.5714005,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "baram baba temple",
+    "type": "worship",
+    "lat": 26.1174243,
+    "lon": 83.6898213,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

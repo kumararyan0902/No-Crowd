@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Kailashahar Airport",
+    "type": "airport",
+    "lat": 24.3085982,
+    "lng": 92.0070367,
+    "popularity": 2
+  },
+  {
+    "name": "Kailashahar market",
+    "type": "market",
+    "lat": 24.3190775,
+    "lng": 91.9972165,
+    "popularity": 1
+  },
+  {
+    "name": "Kumarghat",
+    "type": "station",
+    "lat": 24.1511427,
+    "lng": 92.035408,
+    "popularity": 2
+  },
+  {
+    "name": "Pencharthal",
+    "type": "station",
+    "lat": 24.1959036,
+    "lng": 92.1090201,
+    "popularity": 2
+  },
+  {
+    "name": "Bhabatarini Mondir",
+    "type": "place_of_worship",
+    "lat": 24.1618136,
+    "lng": 92.0428181,
+    "popularity": 1
+  },
+  {
+    "name": "Kali Mondir",
+    "type": "place_of_worship",
+    "lat": 24.1292994,
+    "lng": 92.007112,
+    "popularity": 1
+  }
+]

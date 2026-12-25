@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Neyveli Airport",
+    "type": "airport",
+    "lat": 11.6131558,
+    "lng": 79.5273978,
+    "popularity": 2
+  },
+  {
+    "name": "Veeranam Lake",
+    "type": "attraction",
+    "lat": 11.3361111,
+    "lng": 79.5444444,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi park",
+    "type": "attraction",
+    "lat": 11.7147879,
+    "lng": 79.7682248,
+    "popularity": 1
+  },
+  {
+    "name": "Pichavaram Boathouse",
+    "type": "attraction",
+    "lat": 11.4314962,
+    "lng": 79.7808703,
+    "popularity": 1
+  },
+  {
+    "name": "Singarathoppu bridge",
+    "type": "attraction",
+    "lat": 11.718009,
+    "lng": 79.7758528,
+    "popularity": 1
+  },
+  {
+    "name": "Watch Tower",
+    "type": "attraction",
+    "lat": 11.4319138,
+    "lng": 79.7820988,
+    "popularity": 1
+  },
+  {
+    "name": "Alapakkam Beach",
+    "type": "beach",
+    "lat": 11.5982565,
+    "lng": 79.7582418,
+    "popularity": 1
+  },
+  {
+    "name": "Alapakkam Private Beach",
+    "type": "beach",
+    "lat": 11.6098779,
+    "lng": 79.7590188,
+    "popularity": 1
+  },
+  {
+    "name": "Annapan Pettai Beach",
+    "type": "beach",
+    "lat": 11.5735297,
+    "lng": 79.7575874,
+    "popularity": 1
+  },
+  {
+    "name": "Ayyampettai Beach",
+    "type": "beach",
+    "lat": 11.5881871,
+    "lng": 79.75752,
+    "popularity": 1
+  },
+  {
+    "name": "Silver Beach - Cuddalore",
+    "type": "beach",
+    "lat": 11.7353559,
+    "lng": 79.7862113,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Stand, Neyveli-2",
+    "type": "bus_station",
+    "lat": 11.5406431,
+    "lng": 79.4640516,
+    "popularity": 2
+  },
+  {
+    "name": "Chidambaram Bus Stand",
+    "type": "bus_station",
+    "lat": 11.3968705,
+    "lng": 79.7006526,
+    "popularity": 2
+  },
+  {
+    "name": "Cuddalore",
+    "type": "bus_station",
+    "lat": 11.7462161,
+    "lng": 79.7555239,
+    "popularity": 2
+  },
+  {
+    "name": "NLC Central Bus Stand",
+    "type": "bus_station",
+    "lat": 11.6053297,
+    "lng": 79.507189,
+    "popularity": 2
+  },
+  {
+    "name": "Vadalur Bus Stand",
+    "type": "bus_station",
+    "lat": 11.555689,
+    "lng": 79.5554041,
+    "popularity": 2
+  },
+  {
+    "name": "Banbury market",
+    "type": "market",
+    "lat": 11.7463324,
+    "lng": 79.7536529,
+    "popularity": 1
+  },
+  {
+    "name": "Thiruppapuliyur Market",
+    "type": "market",
+    "lat": 11.7457415,
+    "lng": 79.7533767,
+    "popularity": 1
+  },
+  {
+    "name": "Thursday Marketplace",
+    "type": "market",
+    "lat": 11.6260636,
+    "lng": 79.5103318,
+    "popularity": 1
+  },
+  {
+    "name": "Tuesday Marketplace",
+    "type": "market",
+    "lat": 11.6131517,
+    "lng": 79.4805839,
+    "popularity": 1
+  },
+  {
+    "name": "V Square Mall",
+    "type": "market",
+    "lat": 11.7539288,
+    "lng": 79.7618296,
+    "popularity": 1
+  },
+  {
+    "name": "Cuddalore Museum",
+    "type": "museum",
+    "lat": 11.757363,
+    "lng": 79.7612601,
+    "popularity": 2
+  },
+  {
+    "name": "Cuddalore Port Junction",
+    "type": "station",
+    "lat": 11.7159501,
+    "lng": 79.7670526,
+    "popularity": 2
+  },
+  {
+    "name": "Parangipettai",
+    "type": "station",
+    "lat": 11.4770472,
+    "lng": 79.7368465,
+    "popularity": 2
+  },
+  {
+    "name": "Tiruppadirippuliyur",
+    "type": "station",
+    "lat": 11.748206,
+    "lng": 79.7540567,
+    "popularity": 2
+  },
+  {
+    "name": "Vriddhachalam Junction",
+    "type": "station",
+    "lat": 11.5333359,
+    "lng": 79.3165229,
+    "popularity": 2
+  },
+  {
+    "name": "Chidambaram",
+    "type": "station",
+    "lat": 11.3920706,
+    "lng": 79.703025,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Sabhanayagar Temple",
+    "type": "place_of_worship",
+    "lat": 11.4007433,
+    "lng": 79.6936148,
+    "popularity": 3
+  },
+  {
+    "name": "Sri Padaleeswarar Temple",
+    "type": "place_of_worship",
+    "lat": 11.7484175,
+    "lng": 79.7483572,
+    "popularity": 2
+  },
+  {
+    "name": "Thiruvadigai Temple, Panruti",
+    "type": "place_of_worship",
+    "lat": 11.46,
+    "lng": 79.33,
+    "popularity": 2
+  },
+  {
+    "name": "Bhuvaraha Swamy",
+    "type": "place_of_worship",
+    "lat": 11.4018596,
+    "lng": 79.4059622,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Devanadha Swamy Koil",
+    "type": "place_of_worship",
+    "lat": 11.7450855,
+    "lng": 79.7091476,
+    "popularity": 2
+  }
+]

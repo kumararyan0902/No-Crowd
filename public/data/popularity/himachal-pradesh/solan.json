@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Shimla Airport",
+    "type": "airport",
+    "lat": 31.0831899,
+    "lng": 77.0669155,
+    "popularity": 3
+  },
+  {
+    "name": "Chail Palace",
+    "type": "attraction",
+    "lat": 30.9737303,
+    "lng": 77.1990246,
+    "popularity": 1
+  },
+  {
+    "name": "Kali Tibba",
+    "type": "attraction",
+    "lat": 30.9339888,
+    "lng": 77.2047625,
+    "popularity": 1
+  },
+  {
+    "name": "Monkey Point Kasauli",
+    "type": "attraction",
+    "lat": 30.8785422,
+    "lng": 76.9749487,
+    "popularity": 1
+  },
+  {
+    "name": "Monkey point (entry)",
+    "type": "attraction",
+    "lat": 30.8839747,
+    "lng": 76.974465,
+    "popularity": 1
+  },
+  {
+    "name": "Mountains",
+    "type": "attraction",
+    "lat": 30.9636183,
+    "lng": 77.2058527,
+    "popularity": 1
+  },
+  {
+    "name": "Chail Bus Stand",
+    "type": "bus_station",
+    "lat": 30.9686425,
+    "lng": 77.1983775,
+    "popularity": 2
+  },
+  {
+    "name": "Kandaghat Bus Station",
+    "type": "bus_station",
+    "lat": 30.9668359,
+    "lng": 77.1078559,
+    "popularity": 2
+  },
+  {
+    "name": "Kasauli Bus Stand",
+    "type": "bus_station",
+    "lat": 30.9011109,
+    "lng": 76.964741,
+    "popularity": 2
+  },
+  {
+    "name": "Solan Bus Station",
+    "type": "bus_station",
+    "lat": 30.9099998,
+    "lng": 77.0968155,
+    "popularity": 2
+  },
+  {
+    "name": "Apple Mandi",
+    "type": "market",
+    "lat": 30.8375647,
+    "lng": 76.9720073,
+    "popularity": 1
+  },
+  {
+    "name": "Tethys Fossil Museum",
+    "type": "museum",
+    "lat": 30.9232109,
+    "lng": 77.0199071,
+    "popularity": 1
+  },
+  {
+    "name": "Barog",
+    "type": "station",
+    "lat": 30.8899327,
+    "lng": 77.0823928,
+    "popularity": 2
+  },
+  {
+    "name": "Dharampur Himachal",
+    "type": "station",
+    "lat": 30.9000422,
+    "lng": 77.0238599,
+    "popularity": 2
+  },
+  {
+    "name": "Kumarhatti",
+    "type": "station",
+    "lat": 30.889192,
+    "lng": 77.0561745,
+    "popularity": 2
+  },
+  {
+    "name": "Solan",
+    "type": "station",
+    "lat": 30.9084118,
+    "lng": 77.0983488,
+    "popularity": 2
+  },
+  {
+    "name": "Koti",
+    "type": "station",
+    "lat": 30.8521234,
+    "lng": 76.9940495,
+    "popularity": 2
+  },
+  {
+    "name": "Kali Tibba",
+    "type": "place_of_worship",
+    "lat": 30.9338128,
+    "lng": 77.2046982,
+    "popularity": 2
+  },
+  {
+    "name": "Baba BalakNath Temple",
+    "type": "place_of_worship",
+    "lat": 30.9025356,
+    "lng": 77.0851373,
+    "popularity": 1
+  },
+  {
+    "name": "Naina Mata Mandir",
+    "type": "place_of_worship",
+    "lat": 31.2583715,
+    "lng": 76.9423271,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv mandir ranguwal",
+    "type": "place_of_worship",
+    "lat": 31.0400801,
+    "lng": 76.6899656,
+    "popularity": 1
+  },
+  {
+    "name": "nagar khera ranguwal",
+    "type": "place_of_worship",
+    "lat": 31.0400106,
+    "lng": 76.6895008,
+    "popularity": 1
+  }
+]

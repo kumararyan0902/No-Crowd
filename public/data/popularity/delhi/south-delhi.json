@@ -1,0 +1,205 @@
+[
+  {
+    "name": "iron pillar of Delhi",
+    "type": "attraction",
+    "lat": 28.5246556,
+    "lng": 77.1850694,
+    "popularity": 3
+  },
+  {
+    "name": "Qutub Minar Complex",
+    "type": "attraction",
+    "lat": 28.5247852,
+    "lng": 77.1862227,
+    "popularity": 3
+  },
+  {
+    "name": "Siri Fort",
+    "type": "attraction",
+    "lat": 28.5524,
+    "lng": 77.2235,
+    "popularity": 3
+  },
+  {
+    "name": "Khirki Masjid",
+    "type": "attraction",
+    "lat": 28.5314562,
+    "lng": 77.2197454,
+    "popularity": 2
+  },
+  {
+    "name": "Chor Minar",
+    "type": "attraction",
+    "lat": 28.5476606,
+    "lng": 77.2056423,
+    "popularity": 2
+  },
+  {
+    "name": "Aya Nagar Bus Terminal",
+    "type": "bus_station",
+    "lat": 28.4768282,
+    "lng": 77.1304909,
+    "popularity": 2
+  },
+  {
+    "name": "Chirag Dilli Metro Station Gate no.2",
+    "type": "bus_station",
+    "lat": 28.5419799,
+    "lng": 77.2300458,
+    "popularity": 2
+  },
+  {
+    "name": "Dhaula Kuan",
+    "type": "bus_station",
+    "lat": 28.5904623,
+    "lng": 77.1683941,
+    "popularity": 2
+  },
+  {
+    "name": "Lado Sarai Bus Terminal",
+    "type": "bus_station",
+    "lat": 28.5236355,
+    "lng": 77.1911671,
+    "popularity": 2
+  },
+  {
+    "name": "Mehrauli Bus Terminal",
+    "type": "bus_station",
+    "lat": 28.5224689,
+    "lng": 77.1823531,
+    "popularity": 2
+  },
+  {
+    "name": "Ambience Mall",
+    "type": "market",
+    "lat": 28.5411684,
+    "lng": 77.1547579,
+    "popularity": 1
+  },
+  {
+    "name": "BogoBazaar.com",
+    "type": "market",
+    "lat": 28.5489973,
+    "lng": 77.2357403,
+    "popularity": 1
+  },
+  {
+    "name": "DDA Market",
+    "type": "market",
+    "lat": 28.5650654,
+    "lng": 77.1636167,
+    "popularity": 1
+  },
+  {
+    "name": "DLF Emporio",
+    "type": "market",
+    "lat": 28.5435507,
+    "lng": 77.1567713,
+    "popularity": 1
+  },
+  {
+    "name": "DLF Promenade",
+    "type": "market",
+    "lat": 28.5424726,
+    "lng": 77.1558057,
+    "popularity": 1
+  },
+  {
+    "name": "Sanskriti Museums",
+    "type": "museum",
+    "lat": 28.538457,
+    "lng": 77.18464,
+    "popularity": 2
+  },
+  {
+    "name": "Titus Museum",
+    "type": "museum",
+    "lat": 28.4565736,
+    "lng": 77.156653,
+    "popularity": 2
+  },
+  {
+    "name": "ASI Children's Museum",
+    "type": "museum",
+    "lat": 28.5524671,
+    "lng": 77.2151031,
+    "popularity": 1
+  },
+  {
+    "name": "Sanskriti Kendra",
+    "type": "museum",
+    "lat": 28.4879067,
+    "lng": 77.1277713,
+    "popularity": 1
+  },
+  {
+    "name": "Arjan Garh",
+    "type": "station",
+    "lat": 28.4807352,
+    "lng": 77.1257622,
+    "popularity": 3
+  },
+  {
+    "name": "Ghitorni",
+    "type": "station",
+    "lat": 28.493751,
+    "lng": 77.1491866,
+    "popularity": 3
+  },
+  {
+    "name": "Chhatarpur",
+    "type": "station",
+    "lat": 28.5067242,
+    "lng": 77.1750019,
+    "popularity": 2
+  },
+  {
+    "name": "Qutab Minar",
+    "type": "station",
+    "lat": 28.512951,
+    "lng": 77.1864532,
+    "popularity": 2
+  },
+  {
+    "name": "Saket",
+    "type": "station",
+    "lat": 28.521168,
+    "lng": 77.2022237,
+    "popularity": 2
+  },
+  {
+    "name": "Jagannath Temple",
+    "type": "place_of_worship",
+    "lat": 28.5533439,
+    "lng": 77.1999605,
+    "popularity": 2
+  },
+  {
+    "name": "Moti Masjid",
+    "type": "place_of_worship",
+    "lat": 28.519191,
+    "lng": 77.1801843,
+    "popularity": 2
+  },
+  {
+    "name": "Ahinsa Sthal",
+    "type": "place_of_worship",
+    "lat": 28.5202778,
+    "lng": 77.19,
+    "popularity": 2
+  },
+  {
+    "name": "Moth Ki Masjid",
+    "type": "place_of_worship",
+    "lat": 28.5626385,
+    "lng": 77.2179673,
+    "popularity": 2
+  },
+  {
+    "name": "Yogmaya Temple",
+    "type": "place_of_worship",
+    "lat": 28.5257019,
+    "lng": 77.1822181,
+    "popularity": 2
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "lat": 20.697417,
+    "lng": 77.0613445,
+    "type": "airport",
+    "name": "Akola Airport",
+    "name_en": null
+  },
+  {
+    "lat": 20.706225,
+    "lng": 76.9900194,
+    "type": "attraction",
+    "name": "Akola Fort",
+    "name_en": null
+  },
+  {
+    "lat": 20.7000417,
+    "lng": 77.0088456,
+    "type": "attraction",
+    "name": "Nehru Park",
+    "name_en": null
+  },
+  {
+    "lat": 20.9034459,
+    "lng": 76.8707253,
+    "type": "bus_station",
+    "name": "Adsul",
+    "name_en": null
+  },
+  {
+    "lat": 20.6632083,
+    "lng": 76.7731873,
+    "type": "bus_station",
+    "name": "Balapur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.7074919,
+    "lng": 77.0037946,
+    "type": "bus_station",
+    "name": "Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.7358098,
+    "lng": 77.3567791,
+    "type": "bus_station",
+    "name": "Murtijapur Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.6982125,
+    "lng": 76.9960916,
+    "type": "bus_station",
+    "name": "Nimwadi Private Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 20.6967499,
+    "lng": 77.0119819,
+    "type": "market",
+    "name": "IT square",
+    "name_en": null
+  },
+  {
+    "lat": 20.7241686,
+    "lng": 77.0056241,
+    "type": "station",
+    "name": "Akola Junction",
+    "name_en": null
+  },
+  {
+    "lat": 20.7364495,
+    "lng": 77.3552754,
+    "type": "station",
+    "name": "Murtajapur",
+    "name_en": null
+  },
+  {
+    "lat": 21.1277952,
+    "lng": 76.943668,
+    "type": "station",
+    "name": "Adgaon Buzurg",
+    "name_en": null
+  },
+  {
+    "lat": 21.0956719,
+    "lng": 77.0467285,
+    "type": "station",
+    "name": "Akot",
+    "name_en": null
+  },
+  {
+    "lat": 20.5760223,
+    "lng": 77.0612091,
+    "type": "station",
+    "name": "Barsitakli",
+    "name_en": null
+  },
+  {
+    "lat": 20.685262,
+    "lng": 77.0094285,
+    "type": "place_of_worship",
+    "name": "Gayatri Shaktipeth",
+    "name_en": null
+  },
+  {
+    "lat": 20.6862847,
+    "lng": 77.0095779,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.6728374,
+    "lng": 77.001284,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.6798935,
+    "lng": 77.0048527,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.6743989,
+    "lng": 77.0323222,
+    "type": "place_of_worship",
+    "name": "Shri Radha krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.7283562,
+    "lng": 77.1812942,
+    "type": "station",
+    "name": "Borgaon",
+    "name_en": null
+  },
+  {
+    "lat": 20.7227763,
+    "lng": 77.0052993,
+    "type": "station",
+    "name": "Akola",
+    "name_en": null
+  },
+  {
+    "lat": 20.7208979,
+    "lng": 76.8902499,
+    "type": "station",
+    "name": "Gaigaon",
+    "name_en": null
+  },
+  {
+    "lat": 20.7247331,
+    "lng": 77.2594262,
+    "type": "station",
+    "name": "Katepurna",
+    "name_en": null
+  },
+  {
+    "lat": 20.6527592,
+    "lng": 77.4086683,
+    "type": "station",
+    "name": "Kinkhed",
+    "name_en": null
+  },
+  {
+    "lat": 20.8081222,
+    "lng": 77.5867723,
+    "type": "station",
+    "name": "Kuram",
+    "name_en": null
+  },
+  {
+    "lat": 20.8408079,
+    "lng": 77.3562139,
+    "type": "station",
+    "name": "Lakhpuri",
+    "name_en": null
+  },
+  {
+    "lat": 20.4680386,
+    "lng": 77.0790219,
+    "type": "station",
+    "name": "Lohagad",
+    "name_en": null
+  },
+  {
+    "lat": 20.7616169,
+    "lng": 77.4690683,
+    "type": "station",
+    "name": "Mana",
+    "name_en": null
+  },
+  {
+    "lat": 20.7799231,
+    "lng": 77.5230213,
+    "type": "station",
+    "name": "Mandura",
+    "name_en": null
+  },
+  {
+    "lat": 20.7270957,
+    "lng": 77.3668909,
+    "type": "station",
+    "name": "Murtajapur Town",
+    "name_en": null
+  },
+  {
+    "lat": 20.7251105,
+    "lng": 76.8166399,
+    "type": "station",
+    "name": "Paras",
+    "name_en": null
+  },
+  {
+    "lat": 21.0036967,
+    "lng": 77.0384763,
+    "type": "station",
+    "name": "Patsul",
+    "name_en": null
+  },
+  {
+    "lat": 20.6757461,
+    "lng": 77.0481375,
+    "type": "station",
+    "name": "Shivni Shivapur",
+    "name_en": null
+  },
+  {
+    "lat": 20.8058687,
+    "lng": 77.0092342,
+    "type": "station",
+    "name": "Ugwe",
+    "name_en": null
+  },
+  {
+    "lat": 20.7248936,
+    "lng": 77.0752679,
+    "type": "station",
+    "name": "Yeulkhed",
+    "name_en": null
+  },
+  {
+    "lat": 20.8727322,
+    "lng": 77.0178789,
+    "type": "station",
+    "name": "Gandhi Smrak Road",
+    "name_en": null
+  },
+  {
+    "lat": 21.1867477,
+    "lng": 76.8747642,
+    "type": "station",
+    "name": "Hiwarkhed",
+    "name_en": null
+  },
+  {
+    "lat": 21.0248212,
+    "lng": 76.8479501,
+    "type": "place_of_worship",
+    "name": "Ganesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.4632489,
+    "lng": 76.9389011,
+    "type": "place_of_worship",
+    "name": "Sidaji Maharaj Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.7208526,
+    "lng": 77.0198387,
+    "type": "place_of_worship",
+    "name": "Sidhhi Vinayak Ganesh Temple",
+    "name_en": null
+  },
+  {
+    "lat": 20.6913346,
+    "lng": 77.0136477,
+    "type": "place_of_worship",
+    "name": "Hanuman mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.6827029,
+    "lng": 76.9079024,
+    "type": "place_of_worship",
+    "name": "Hazrat Baba Wali Shah Dargah",
+    "name_en": null
+  },
+  {
+    "lat": 20.6697748,
+    "lng": 77.0294184,
+    "type": "place_of_worship",
+    "name": "Buddha Dhamma Sanskar Sabhagruha",
+    "name_en": null
+  },
+  {
+    "lat": 20.6822326,
+    "lng": 77.0245096,
+    "type": "place_of_worship",
+    "name": "Durga Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.692374,
+    "lng": 77.015913,
+    "type": "place_of_worship",
+    "name": "Gaurakshan santhan",
+    "name_en": null
+  },
+  {
+    "lat": 20.6937392,
+    "lng": 77.0072179,
+    "type": "place_of_worship",
+    "name": "bethel church",
+    "name_en": null
+  },
+  {
+    "lat": 20.6950845,
+    "lng": 77.0124665,
+    "type": "place_of_worship",
+    "name": "shri Anandpur Trust. AKOLA(Achal Dham)",
+    "name_en": null
+  },
+  {
+    "lat": 20.7049164,
+    "lng": 76.9657825,
+    "type": "place_of_worship",
+    "name": "Annapurna Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.8445126,
+    "lng": 76.8129717,
+    "type": "bus_station",
+    "name": "Nimba",
+    "name_en": null
+  },
+  {
+    "lat": 20.7418095,
+    "lng": 76.8661053,
+    "type": "bus_station",
+    "name": "Nimkarda",
+    "name_en": null
+  },
+  {
+    "lat": 20.6900378,
+    "lng": 76.9778387,
+    "type": "place_of_worship",
+    "name": "Salasar balaji mandir akola",
+    "name_en": null
+  },
+  {
+    "lat": 20.706968,
+    "lng": 76.9734045,
+    "type": "place_of_worship",
+    "name": "Shri Salasar balaji mandir",
+    "name_en": null
+  },
+  {
+    "lat": 20.8090651,
+    "lng": 76.8305224,
+    "type": "bus_station",
+    "name": "Ural",
+    "name_en": null
+  }
+]

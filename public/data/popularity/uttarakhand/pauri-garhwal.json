@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Aarti",
+    "type": "attraction",
+    "lat": 30.1193065,
+    "lng": 78.3115142,
+    "popularity": 1
+  },
+  {
+    "name": "Bayberry Adventures LLP",
+    "type": "attraction",
+    "lat": 29.838811,
+    "lng": 78.7035409,
+    "popularity": 1
+  },
+  {
+    "name": "Beatles room",
+    "type": "attraction",
+    "lat": 30.1113983,
+    "lng": 78.312543,
+    "popularity": 1
+  },
+  {
+    "name": "Jumpin Heights",
+    "type": "attraction",
+    "lat": 30.0640866,
+    "lng": 78.4020059,
+    "popularity": 1
+  },
+  {
+    "name": "Tip In Top",
+    "type": "attraction",
+    "lat": 29.8496807,
+    "lng": 78.6790028,
+    "popularity": 1
+  },
+  {
+    "name": "Jadaukhand",
+    "type": "market",
+    "lat": 29.75098,
+    "lng": 79.04251,
+    "popularity": 1
+  },
+  {
+    "name": "Kaypride Mall",
+    "type": "market",
+    "lat": 29.7460235,
+    "lng": 78.4957175,
+    "popularity": 1
+  },
+  {
+    "name": "Khalyondanda",
+    "type": "market",
+    "lat": 29.7642705,
+    "lng": 78.9405543,
+    "popularity": 1
+  },
+  {
+    "name": "Rikhnikhal",
+    "type": "market",
+    "lat": 29.77295,
+    "lng": 78.8736,
+    "popularity": 1
+  },
+  {
+    "name": "Takolikhal",
+    "type": "market",
+    "lat": 29.7987237,
+    "lng": 78.9443365,
+    "popularity": 1
+  },
+  {
+    "name": "Beatles Ashram",
+    "type": "museum",
+    "lat": 30.1125518,
+    "lng": 78.312231,
+    "popularity": 1
+  },
+  {
+    "name": "Kotdwara",
+    "type": "station",
+    "lat": 29.7446283,
+    "lng": 78.5220345,
+    "popularity": 2
+  },
+  {
+    "name": "Dharidevi temple",
+    "type": "place_of_worship",
+    "lat": 30.2578686,
+    "lng": 78.8773866,
+    "popularity": 3
+  },
+  {
+    "name": "Neelkanth Mahadev",
+    "type": "place_of_worship",
+    "lat": 30.0811974,
+    "lng": 78.3408779,
+    "popularity": 2
+  },
+  {
+    "name": "Binsar Devta",
+    "type": "place_of_worship",
+    "lat": 30.0165,
+    "lng": 79.1621,
+    "popularity": 2
+  },
+  {
+    "name": "Devalgarh Group of Temples, Uttarakhand",
+    "type": "place_of_worship",
+    "lat": 30.2202778,
+    "lng": 78.8602778,
+    "popularity": 2
+  },
+  {
+    "name": "Kankaleshwar Temple, Pauri Uttarakhand",
+    "type": "place_of_worship",
+    "lat": 30.1577778,
+    "lng": 78.7572222,
+    "popularity": 2
+  }
+]

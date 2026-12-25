@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Aftab home",
+    "type": "attraction",
+    "lat": 25.5876846,
+    "lng": 87.6280331,
+    "popularity": 1
+  },
+  {
+    "name": "Kursela Deorhi",
+    "type": "attraction",
+    "lat": 25.4481012,
+    "lng": 87.2554124,
+    "popularity": 1
+  },
+  {
+    "name": "Katihar Bus Station",
+    "type": "bus_station",
+    "lat": 25.5418853,
+    "lng": 87.5672696,
+    "popularity": 2
+  },
+  {
+    "name": "Argara Chowk Market",
+    "type": "market",
+    "lat": 25.5336384,
+    "lng": 87.5710218,
+    "popularity": 1
+  },
+  {
+    "name": "Katihar Junction",
+    "type": "station",
+    "lat": 25.5479729,
+    "lng": 87.5652322,
+    "popularity": 2
+  },
+  {
+    "name": "Barsoi Junction",
+    "type": "station",
+    "lat": 25.6509032,
+    "lng": 87.9235811,
+    "popularity": 2
+  },
+  {
+    "name": "Bhawanipur Bihar",
+    "type": "station",
+    "lat": 25.5936887,
+    "lng": 87.8676841,
+    "popularity": 2
+  },
+  {
+    "name": "Sudhani",
+    "type": "station",
+    "lat": 25.7279064,
+    "lng": 87.879403,
+    "popularity": 2
+  },
+  {
+    "name": "Telta",
+    "type": "station",
+    "lat": 25.8005142,
+    "lng": 87.8429742,
+    "popularity": 2
+  },
+  {
+    "name": "Durga Sthan",
+    "type": "place_of_worship",
+    "lat": 25.5434431,
+    "lng": 87.5790446,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara",
+    "type": "place_of_worship",
+    "lat": 25.5434563,
+    "lng": 87.57401,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 25.5564395,
+    "lng": 87.5508602,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 25.5572717,
+    "lng": 87.5563648,
+    "popularity": 1
+  },
+  {
+    "name": "Jama-e-Masjid Katihar Medical College",
+    "type": "place_of_worship",
+    "lat": 25.5827031,
+    "lng": 87.5483111,
+    "popularity": 1
+  }
+]

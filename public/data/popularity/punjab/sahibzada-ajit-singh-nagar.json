@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Chattbir Zoo",
+    "type": "attraction",
+    "lat": 30.6032083,
+    "lng": 76.7938791,
+    "popularity": 1
+  },
+  {
+    "name": "ESM",
+    "type": "attraction",
+    "lat": 30.6580767,
+    "lng": 76.6808089,
+    "popularity": 1
+  },
+  {
+    "name": "Funcity",
+    "type": "attraction",
+    "lat": 30.636688,
+    "lng": 76.8915454,
+    "popularity": 1
+  },
+  {
+    "name": "Gillco Valley",
+    "type": "attraction",
+    "lat": 30.7433483,
+    "lng": 76.6573271,
+    "popularity": 1
+  },
+  {
+    "name": "Jagdev Engineering",
+    "type": "attraction",
+    "lat": 30.4525192,
+    "lng": 76.8005418,
+    "popularity": 1
+  },
+  {
+    "name": "Baba Banda Singh Bahadur ISBT",
+    "type": "bus_station",
+    "lat": 30.7321371,
+    "lng": 76.7057295,
+    "popularity": 2
+  },
+  {
+    "name": "Mohali",
+    "type": "bus_station",
+    "lat": 30.6965724,
+    "lng": 76.7268131,
+    "popularity": 2
+  },
+  {
+    "name": "Mohali ISBT",
+    "type": "bus_station",
+    "lat": 30.7320041,
+    "lng": 76.7059355,
+    "popularity": 2
+  },
+  {
+    "name": "Zirakpur Bus Station",
+    "type": "bus_station",
+    "lat": 30.6591847,
+    "lng": 76.8210973,
+    "popularity": 2
+  },
+  {
+    "name": "Bestech Square",
+    "type": "market",
+    "lat": 30.6735287,
+    "lng": 76.7402363,
+    "popularity": 1
+  },
+  {
+    "name": "City Heart",
+    "type": "market",
+    "lat": 30.7449112,
+    "lng": 76.6531366,
+    "popularity": 1
+  },
+  {
+    "name": "Connaught Place Extension- CPX",
+    "type": "market",
+    "lat": 30.680122,
+    "lng": 76.6677825,
+    "popularity": 1
+  },
+  {
+    "name": "Luxurio Sukh Plaza",
+    "type": "market",
+    "lat": 30.7633925,
+    "lng": 76.6045816,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 30.6637192,
+    "lng": 76.7256205,
+    "popularity": 1
+  },
+  {
+    "name": "Fateh Burj",
+    "type": "museum",
+    "lat": 30.7031,
+    "lng": 76.667,
+    "popularity": 2
+  },
+  {
+    "name": "Shaheed Dr. Diwan Singh Kalepani Museum",
+    "type": "museum",
+    "lat": 30.855901,
+    "lng": 76.7352763,
+    "popularity": 1
+  },
+  {
+    "name": "Ghagghar",
+    "type": "station",
+    "lat": 30.6102864,
+    "lng": 76.8482707,
+    "popularity": 2
+  },
+  {
+    "name": "Dapper",
+    "type": "station",
+    "lat": 30.5173904,
+    "lng": 76.8073838,
+    "popularity": 2
+  },
+  {
+    "name": "Lalru",
+    "type": "station",
+    "lat": 30.4797102,
+    "lng": 76.7944291,
+    "popularity": 2
+  },
+  {
+    "name": "Mohali",
+    "type": "station",
+    "lat": 30.6659824,
+    "lng": 76.7396095,
+    "popularity": 2
+  },
+  {
+    "name": "Kharar",
+    "type": "station",
+    "lat": 30.7266681,
+    "lng": 76.6362157,
+    "popularity": 2
+  },
+  {
+    "name": "Gurdwara Nabha Sahib",
+    "type": "place_of_worship",
+    "lat": 30.6349673,
+    "lng": 76.7980341,
+    "popularity": 2
+  },
+  {
+    "name": "Christ The King Church",
+    "type": "place_of_worship",
+    "lat": 30.7783667,
+    "lng": 76.7896936,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Sahib Shingari Wala",
+    "type": "place_of_worship",
+    "lat": 30.7926022,
+    "lng": 76.7610644,
+    "popularity": 1
+  },
+  {
+    "name": "Panchmurti Shiv Mandir Kumaun Nagar",
+    "type": "place_of_worship",
+    "lat": 30.7792241,
+    "lng": 76.7873817,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Dev Mandir",
+    "type": "place_of_worship",
+    "lat": 30.7799642,
+    "lng": 76.7886378,
+    "popularity": 1
+  }
+]

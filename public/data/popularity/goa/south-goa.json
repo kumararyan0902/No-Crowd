@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Goa International Airport",
+    "type": "airport",
+    "lat": 15.3805714,
+    "lng": 73.8317181,
+    "popularity": 3
+  },
+  {
+    "name": "Rachol Fort Gate",
+    "type": "attraction",
+    "lat": 15.3085429,
+    "lng": 74.000925,
+    "popularity": 2
+  },
+  {
+    "name": "Excavated site in Chandor",
+    "type": "attraction",
+    "lat": 15.2581221,
+    "lng": 74.0548536,
+    "popularity": 2
+  },
+  {
+    "name": "Mannawaall Waterfall",
+    "type": "attraction",
+    "lat": 15.3616745,
+    "lng": 74.0429699,
+    "popularity": 1
+  },
+  {
+    "name": "Sahakari Spice Farms",
+    "type": "attraction",
+    "lat": 15.4081501,
+    "lng": 74.0238233,
+    "popularity": 1
+  },
+  {
+    "name": "Savoi Plantation",
+    "type": "attraction",
+    "lat": 15.4927917,
+    "lng": 73.999964,
+    "popularity": 1
+  },
+  {
+    "name": "Arossim Beach",
+    "type": "beach",
+    "lat": 15.3351328,
+    "lng": 73.8929125,
+    "popularity": 2
+  },
+  {
+    "name": "Cavelossim Beach",
+    "type": "beach",
+    "lat": 15.1712405,
+    "lng": 73.9418221,
+    "popularity": 2
+  },
+  {
+    "name": "Varca Beach",
+    "type": "beach",
+    "lat": 15.2179493,
+    "lng": 73.930081,
+    "popularity": 2
+  },
+  {
+    "name": "Betalbatim Beach",
+    "type": "beach",
+    "lat": 15.2931923,
+    "lng": 73.9077452,
+    "popularity": 2
+  },
+  {
+    "name": "Grandmother's Hole Beach",
+    "type": "beach",
+    "lat": 15.4060312,
+    "lng": 73.7865805,
+    "popularity": 1
+  },
+  {
+    "name": "Colva Beach",
+    "type": "bus_station",
+    "lat": 15.2762857,
+    "lng": 73.9145714,
+    "popularity": 2
+  },
+  {
+    "name": "Cuncolim",
+    "type": "bus_station",
+    "lat": 15.182346,
+    "lng": 73.9972335,
+    "popularity": 2
+  },
+  {
+    "name": "Marcela Bus Stand",
+    "type": "bus_station",
+    "lat": 15.5159233,
+    "lng": 73.9614035,
+    "popularity": 2
+  },
+  {
+    "name": "Margao KTC Bus Stand",
+    "type": "bus_station",
+    "lat": 15.2879367,
+    "lng": 73.9561106,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bus Stand",
+    "type": "bus_station",
+    "lat": 15.2741821,
+    "lng": 73.9572573,
+    "popularity": 2
+  },
+  {
+    "name": "Margao Fish Market",
+    "type": "market",
+    "lat": 15.2860649,
+    "lng": 73.9580987,
+    "popularity": 1
+  },
+  {
+    "name": "Meat Market",
+    "type": "market",
+    "lat": 15.285558,
+    "lng": 73.9587862,
+    "popularity": 1
+  },
+  {
+    "name": "Municipal Market Vasco Da Gama",
+    "type": "market",
+    "lat": 15.3966895,
+    "lng": 73.8105445,
+    "popularity": 1
+  },
+  {
+    "name": "Umiya Marcado",
+    "type": "market",
+    "lat": 15.2645994,
+    "lng": 73.9503333,
+    "popularity": 1
+  },
+  {
+    "name": "Upper Bazzar",
+    "type": "market",
+    "lat": 15.4022173,
+    "lng": 74.0095743,
+    "popularity": 1
+  },
+  {
+    "name": "Goa Chitra Museum",
+    "type": "museum",
+    "lat": 15.2648205,
+    "lng": 73.9413442,
+    "popularity": 2
+  },
+  {
+    "name": "Naval Aviation Museum",
+    "type": "museum",
+    "lat": 15.3746661,
+    "lng": 73.8387357,
+    "popularity": 2
+  },
+  {
+    "name": "Ancestral Goa",
+    "type": "museum",
+    "lat": 15.339748,
+    "lng": 73.98668,
+    "popularity": 1
+  },
+  {
+    "name": "Ashvek Vintage world- Car Museum",
+    "type": "museum",
+    "lat": 15.3208441,
+    "lng": 73.9416552,
+    "popularity": 1
+  },
+  {
+    "name": "Braganza House",
+    "type": "museum",
+    "lat": 15.2611993,
+    "lng": 74.0435367,
+    "popularity": 1
+  },
+  {
+    "name": "Madgaon Junction",
+    "type": "station",
+    "lat": 15.2673268,
+    "lng": 73.9703441,
+    "popularity": 3
+  },
+  {
+    "name": "Vasco da Gama",
+    "type": "station",
+    "lat": 15.3953351,
+    "lng": 73.8087724,
+    "popularity": 2
+  },
+  {
+    "name": "Majorda Junction",
+    "type": "station",
+    "lat": 15.3137925,
+    "lng": 73.9219348,
+    "popularity": 2
+  },
+  {
+    "name": "Suravali",
+    "type": "station",
+    "lat": 15.2913229,
+    "lng": 73.9396519,
+    "popularity": 2
+  },
+  {
+    "name": "Chandar Goa",
+    "type": "station",
+    "lat": 15.264771,
+    "lng": 74.0476361,
+    "popularity": 2
+  },
+  {
+    "name": "Safa Masjid",
+    "type": "place_of_worship",
+    "lat": 15.4064067,
+    "lng": 73.9999837,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Manguesh Temple",
+    "type": "place_of_worship",
+    "lat": 15.4448989,
+    "lng": 73.9664142,
+    "popularity": 2
+  },
+  {
+    "name": "Rachol Church",
+    "type": "place_of_worship",
+    "lat": 15.3086768,
+    "lng": 74.0104319,
+    "popularity": 2
+  },
+  {
+    "name": "Three Kings Chapel",
+    "type": "place_of_worship",
+    "lat": 15.3604115,
+    "lng": 73.9007784,
+    "popularity": 2
+  },
+  {
+    "name": "Shree Ramnathi Temple",
+    "type": "place_of_worship",
+    "lat": 15.3988724,
+    "lng": 73.9810882,
+    "popularity": 2
+  }
+]

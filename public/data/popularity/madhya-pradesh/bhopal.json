@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Raja Bhoj Airport",
+    "type": "airport",
+    "lat": 23.2901695,
+    "lng": 77.3303476,
+    "popularity": 3
+  },
+  {
+    "name": "Bhojtal",
+    "type": "attraction",
+    "lat": 23.25,
+    "lng": 77.34,
+    "popularity": 3
+  },
+  {
+    "name": "Fort Wall",
+    "type": "attraction",
+    "lat": 23.3558333,
+    "lng": 77.4169444,
+    "popularity": 2
+  },
+  {
+    "name": "Boat Club",
+    "type": "attraction",
+    "lat": 23.2429786,
+    "lng": 77.3813092,
+    "popularity": 1
+  },
+  {
+    "name": "Premali wallance p ltd",
+    "type": "attraction",
+    "lat": 23.2415481,
+    "lng": 77.4323233,
+    "popularity": 1
+  },
+  {
+    "name": "kerwa dam",
+    "type": "attraction",
+    "lat": 23.1674306,
+    "lng": 77.3727302,
+    "popularity": 1
+  },
+  {
+    "name": "BUS STAND",
+    "type": "bus_station",
+    "lat": 23.2512559,
+    "lng": 77.5230854,
+    "popularity": 2
+  },
+  {
+    "name": "ISBT",
+    "type": "bus_station",
+    "lat": 23.2293905,
+    "lng": 77.4432292,
+    "popularity": 2
+  },
+  {
+    "name": "Inter State Bus Terminal",
+    "type": "bus_station",
+    "lat": 23.2290572,
+    "lng": 77.443682,
+    "popularity": 2
+  },
+  {
+    "name": "Nadra Bus Stand",
+    "type": "bus_station",
+    "lat": 23.2652888,
+    "lng": 77.405331,
+    "popularity": 2
+  },
+  {
+    "name": "halalpur bus stand",
+    "type": "bus_station",
+    "lat": 23.2736334,
+    "lng": 77.363288,
+    "popularity": 2
+  },
+  {
+    "name": "DB City Mall",
+    "type": "market",
+    "lat": 23.2326167,
+    "lng": 77.4299055,
+    "popularity": 2
+  },
+  {
+    "name": "C21 Mall",
+    "type": "market",
+    "lat": 23.1642029,
+    "lng": 77.4687735,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Market",
+    "type": "market",
+    "lat": 23.2389213,
+    "lng": 77.4723035,
+    "popularity": 1
+  },
+  {
+    "name": "Minal Mall",
+    "type": "market",
+    "lat": 23.2688475,
+    "lng": 77.4573907,
+    "popularity": 1
+  },
+  {
+    "name": "People's Mall",
+    "type": "market",
+    "lat": 23.3044716,
+    "lng": 77.4217577,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi Rashtriya Manav Sangrahalaya",
+    "type": "museum",
+    "lat": 23.2326231,
+    "lng": 77.3784847,
+    "popularity": 2
+  },
+  {
+    "name": "State Museum, Bhopal",
+    "type": "museum",
+    "lat": 23.247,
+    "lng": 77.3923,
+    "popularity": 2
+  },
+  {
+    "name": "Tribal museum",
+    "type": "museum",
+    "lat": 23.2346838,
+    "lng": 77.3850531,
+    "popularity": 2
+  },
+  {
+    "name": "Remember Bhopal Museum",
+    "type": "museum",
+    "lat": 23.2924467,
+    "lng": 77.4008672,
+    "popularity": 2
+  },
+  {
+    "name": "Regional Science Center",
+    "type": "museum",
+    "lat": 23.2361454,
+    "lng": 77.3898639,
+    "popularity": 1
+  },
+  {
+    "name": "Rani Kamlapati",
+    "type": "station",
+    "lat": 23.2208832,
+    "lng": 77.4393691,
+    "popularity": 3
+  },
+  {
+    "name": "Bhopal Junction",
+    "type": "station",
+    "lat": 23.2664845,
+    "lng": 77.4130845,
+    "popularity": 2
+  },
+  {
+    "name": "Sant Hirdaram Nagar Railway Station",
+    "type": "station",
+    "lat": 23.2737076,
+    "lng": 77.3358496,
+    "popularity": 2
+  },
+  {
+    "name": "Nishatpura",
+    "type": "station",
+    "lat": 23.2877133,
+    "lng": 77.4253397,
+    "popularity": 2
+  },
+  {
+    "name": "Bhad Bhada Ghat",
+    "type": "station",
+    "lat": 23.3748405,
+    "lng": 77.5354676,
+    "popularity": 2
+  },
+  {
+    "name": "Taj-ul-Masajid",
+    "type": "place_of_worship",
+    "lat": 23.2629523,
+    "lng": 77.3928153,
+    "popularity": 3
+  },
+  {
+    "name": "Moti Masjid",
+    "type": "place_of_worship",
+    "lat": 23.2556174,
+    "lng": 77.3994281,
+    "popularity": 2
+  },
+  {
+    "name": "Lakshmi Narayan Temple",
+    "type": "place_of_worship",
+    "lat": 23.2381944,
+    "lng": 77.4085556,
+    "popularity": 2
+  },
+  {
+    "name": "Anurag Steel",
+    "type": "place_of_worship",
+    "lat": 23.2669602,
+    "lng": 77.4482434,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Mandir",
+    "type": "place_of_worship",
+    "lat": 23.2682916,
+    "lng": 77.4716199,
+    "popularity": 1
+  }
+]

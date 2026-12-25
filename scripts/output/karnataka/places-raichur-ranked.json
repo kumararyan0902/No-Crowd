@@ -1,0 +1,209 @@
+[
+  {
+    "name": "Raichur Fort",
+    "lat": 16.2,
+    "lon": 77.37,
+    "wikidata": "Q15271340",
+    "sitelinks": 6,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Big Park",
+    "type": "attraction",
+    "lat": 16.1919221,
+    "lon": 76.6509039,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mudagal Fort",
+    "type": "attraction",
+    "lat": 16.0098204,
+    "lon": 76.4358422,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mudgal Fort Eastern Entrance",
+    "type": "attraction",
+    "lat": 16.0106495,
+    "lon": 76.4394824,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mudgal Fort Northern Entrance",
+    "type": "attraction",
+    "lat": 16.0141665,
+    "lon": 76.4349768,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hutti Bus Station",
+    "type": "bus_station",
+    "lat": 16.2010747,
+    "lon": 76.6663036,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hutti Camp Bus Stand",
+    "type": "bus_station",
+    "lat": 16.1956206,
+    "lon": 76.6564791,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hutti New Bus Station",
+    "type": "bus_station",
+    "lat": 16.1988121,
+    "lon": 76.6602424,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "KSRTC Shakthinagar Bus Station",
+    "type": "bus_station",
+    "lat": 16.3649018,
+    "lon": 77.3589492,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Manvi Bus Station",
+    "type": "bus_station",
+    "lat": 15.9972448,
+    "lon": 77.049118,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APMC",
+    "type": "market",
+    "lat": 15.7666493,
+    "lon": 76.7451032,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hutti Market",
+    "type": "market",
+    "lat": 16.2022029,
+    "lon": 76.6661641,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 16.2036727,
+    "lon": 77.3554835,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Raichur",
+    "type": "station",
+    "lat": 16.1928034,
+    "lon": 77.338997,
+    "wikidata": "Q16899077",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chandrabanda",
+    "type": "station",
+    "lat": 16.2365444,
+    "lon": 77.444122,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chikkasuguru",
+    "type": "station",
+    "lat": 16.3359279,
+    "lon": 77.3448444,
+    "wikidata": "Q63369682",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hanumapura",
+    "type": "station",
+    "lat": 15.9726429,
+    "lon": 77.306724,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Marichethal",
+    "type": "station",
+    "lat": 16.109887,
+    "lon": 77.3094389,
+    "wikidata": "Q63369685",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ek Minar Mosque, Raichur",
+    "lat": 16.203295,
+    "lon": 77.3526662,
+    "wikidata": "Q123662973",
+    "sitelinks": 4,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bahauddin Masjid",
+    "type": "worship",
+    "lat": 16.2027843,
+    "lon": 77.3607773,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fatima Masjid",
+    "type": "worship",
+    "lat": 16.208744,
+    "lon": 77.3450042,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Methodist Church",
+    "type": "worship",
+    "lat": 16.1999652,
+    "lon": 76.6630871,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Noorani Masjid",
+    "type": "worship",
+    "lat": 16.2031504,
+    "lon": 77.3542263,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

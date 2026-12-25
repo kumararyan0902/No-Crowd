@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Jamshedpur Airport",
+    "type": "airport",
+    "lat": 22.8136029,
+    "lon": 86.1693038,
+    "wikidata": "Q7560814",
+    "sitelinks": 12,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dimna Lake",
+    "lat": 22.863105,
+    "lon": 86.261562,
+    "wikidata": "Q41458481",
+    "sitelinks": 5,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Tata Steel Zoological Park",
+    "type": "attraction",
+    "lat": 22.8155528,
+    "lon": 86.1973043,
+    "wikidata": "Q48725172",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dalma Hill Top",
+    "type": "attraction",
+    "lat": 22.8906765,
+    "lon": 86.2187074,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Phuldungri Hillock",
+    "type": "attraction",
+    "lat": 22.5999539,
+    "lon": 86.4730741,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Tata Zoological Park",
+    "type": "attraction",
+    "lat": 22.8143479,
+    "lon": 86.1942859,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Baharagora Bus Terminal",
+    "type": "bus_station",
+    "lat": 22.2826831,
+    "lon": 86.7169314,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mango Bus Stand",
+    "type": "bus_station",
+    "lat": 22.8153862,
+    "lon": 86.2116742,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Amar Market",
+    "type": "market",
+    "lat": 22.7935618,
+    "lon": 86.1832255,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Baridih Market",
+    "type": "market",
+    "lat": 22.7947133,
+    "lon": 86.244302,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "CITI STYLE",
+    "type": "market",
+    "lat": 22.8227004,
+    "lon": 86.2192339,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Max Shopping Mall",
+    "type": "market",
+    "lat": 22.8206548,
+    "lon": 86.2127116,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Sabzi Market",
+    "type": "market",
+    "lat": 22.7948648,
+    "lon": 86.2440875,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Tribal Culture Centre",
+    "lat": 22.824055,
+    "lon": 86.179023,
+    "wikidata": "Q131329229",
+    "sitelinks": 1,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Tatanagar",
+    "type": "station",
+    "lat": 22.7682803,
+    "lon": 86.2011172,
+    "wikidata": "Q7687859",
+    "sitelinks": 8,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Asanboni",
+    "type": "station",
+    "lat": 22.7054089,
+    "lon": 86.3213825,
+    "wikidata": "Q63370305",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chakulia",
+    "type": "station",
+    "lat": 22.4784295,
+    "lon": 86.7219072,
+    "wikidata": "Q31291601",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ghatsila",
+    "type": "station",
+    "lat": 22.5859699,
+    "lon": 86.4791554,
+    "wikidata": "Q31295151",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Galudih",
+    "type": "station",
+    "lat": 22.6480073,
+    "lon": 86.4115668,
+    "wikidata": "Q63370307",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Roman Catholic Diocese of Jamshedpur",
+    "lat": 22.791825,
+    "lon": 86.225325,
+    "wikidata": "Q174428",
+    "sitelinks": 14,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Birla Mandir",
+    "lat": 22.787157,
+    "lon": 86.22407,
+    "wikidata": "Q124302320",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Golpahari Mata Temple",
+    "type": "worship",
+    "lat": 22.7616069,
+    "lon": 86.2078608,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pahari Temple",
+    "type": "worship",
+    "lat": 22.7627773,
+    "lon": 86.2167655,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "were",
+    "type": "worship",
+    "lat": 22.8023606,
+    "lon": 86.2020962,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

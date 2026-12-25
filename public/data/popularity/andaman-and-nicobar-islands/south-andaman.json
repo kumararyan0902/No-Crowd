@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Veer Savarkar International Airport",
+    "type": "airport",
+    "lat": 11.6409478,
+    "lng": 92.7305067,
+    "popularity": 3
+  },
+  {
+    "name": "South Andaman Island",
+    "type": "attraction",
+    "lat": 11.7833333,
+    "lng": 92.65,
+    "popularity": 3
+  },
+  {
+    "name": "Netaji Subhash Chandra Bose Island",
+    "type": "attraction",
+    "lat": 11.6755,
+    "lng": 92.7626,
+    "popularity": 3
+  },
+  {
+    "name": "Chatham Island",
+    "type": "attraction",
+    "lat": 11.688,
+    "lng": 92.724,
+    "popularity": 2
+  },
+  {
+    "name": "Outram Island",
+    "type": "attraction",
+    "lat": 12.23,
+    "lng": 93.09,
+    "popularity": 2
+  },
+  {
+    "name": "Port Blair Islands",
+    "type": "attraction",
+    "lat": 11.688,
+    "lng": 92.724,
+    "popularity": 2
+  },
+  {
+    "name": "Govind Nagar Beach",
+    "type": "beach",
+    "lat": 12.0297396,
+    "lng": 93.002124,
+    "popularity": 1
+  },
+  {
+    "name": "Lakshmanpur Beach 3",
+    "type": "beach",
+    "lat": 11.8262869,
+    "lng": 93.0301456,
+    "popularity": 1
+  },
+  {
+    "name": "New Wandoor beach",
+    "type": "beach",
+    "lat": 11.5987009,
+    "lng": 92.6086693,
+    "popularity": 1
+  },
+  {
+    "name": "Radhanagar Beach",
+    "type": "beach",
+    "lat": 11.9826676,
+    "lng": 92.9570783,
+    "popularity": 1
+  },
+  {
+    "name": "Sitapur Beach",
+    "type": "beach",
+    "lat": 11.8189674,
+    "lng": 93.062827,
+    "popularity": 1
+  },
+  {
+    "name": "Aberdeen Bazaar Bus Station",
+    "type": "bus_station",
+    "lat": 11.66634,
+    "lng": 92.74135,
+    "popularity": 2
+  },
+  {
+    "name": "Bus stand private buses",
+    "type": "bus_station",
+    "lat": 11.6716974,
+    "lng": 92.738929,
+    "popularity": 2
+  },
+  {
+    "name": "Central Bus Stand",
+    "type": "bus_station",
+    "lat": 11.6698455,
+    "lng": 92.7396694,
+    "popularity": 2
+  },
+  {
+    "name": "Garacharma Bus Station",
+    "type": "bus_station",
+    "lat": 11.61326,
+    "lng": 92.70298,
+    "popularity": 2
+  },
+  {
+    "name": "Radhanagar beach",
+    "type": "bus_station",
+    "lat": 11.9860795,
+    "lng": 92.9535981,
+    "popularity": 2
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 12.0302804,
+    "lng": 92.9956997,
+    "popularity": 1
+  },
+  {
+    "name": "Fish market",
+    "type": "market",
+    "lat": 11.832909,
+    "lng": 93.029738,
+    "popularity": 1
+  },
+  {
+    "name": "Main Market",
+    "type": "market",
+    "lat": 12.0304361,
+    "lng": 92.9948968,
+    "popularity": 1
+  },
+  {
+    "name": "Rathnam market",
+    "type": "market",
+    "lat": 11.6691633,
+    "lng": 92.7407266,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 11.8336007,
+    "lng": 93.0285671,
+    "popularity": 1
+  },
+  {
+    "name": "Forest Museum",
+    "type": "museum",
+    "lat": 11.6773956,
+    "lng": 92.7240092,
+    "popularity": 1
+  },
+  {
+    "name": "Samudrika marine museum",
+    "type": "museum",
+    "lat": 11.6718287,
+    "lng": 92.7259811,
+    "popularity": 1
+  },
+  {
+    "name": "Science Centre",
+    "type": "museum",
+    "lat": 11.6547385,
+    "lng": 92.7561587,
+    "popularity": 1
+  },
+  {
+    "name": "Smrutika",
+    "type": "museum",
+    "lat": 11.6738884,
+    "lng": 92.7613796,
+    "popularity": 1
+  },
+  {
+    "name": "Zonal Anthropological Museum",
+    "type": "museum",
+    "lat": 11.66438,
+    "lng": 92.7402326,
+    "popularity": 1
+  },
+  {
+    "name": "Ayyappa",
+    "type": "place_of_worship",
+    "lat": 11.6745042,
+    "lng": 92.721254,
+    "popularity": 1
+  },
+  {
+    "name": "Baba Lokenath Mandir",
+    "type": "place_of_worship",
+    "lat": 11.6760794,
+    "lng": 92.7476586,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "place_of_worship",
+    "lat": 11.6710338,
+    "lng": 92.7432361,
+    "popularity": 1
+  },
+  {
+    "name": "Mariamman Kovil",
+    "type": "place_of_worship",
+    "lat": 11.839018,
+    "lng": 92.6544935,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Veer Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 11.66763,
+    "lng": 92.7424,
+    "popularity": 1
+  }
+]

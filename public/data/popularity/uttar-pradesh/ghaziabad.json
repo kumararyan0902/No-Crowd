@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Hindon Airport",
+    "type": "airport",
+    "lat": 28.7043472,
+    "lng": 77.364806,
+    "popularity": 3
+  },
+  {
+    "name": "Aditya Mall",
+    "type": "attraction",
+    "lat": 28.638112,
+    "lng": 77.3606005,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Depot",
+    "type": "bus_station",
+    "lat": 28.6681971,
+    "lng": 77.4156707,
+    "popularity": 2
+  },
+  {
+    "name": "Ghaziabad Bus Stand",
+    "type": "bus_station",
+    "lat": 28.6692272,
+    "lng": 77.4157976,
+    "popularity": 2
+  },
+  {
+    "name": "Modinagar Bus stand",
+    "type": "bus_station",
+    "lat": 28.8319627,
+    "lng": 77.5735285,
+    "popularity": 2
+  },
+  {
+    "name": "Mohan Nagar Bus Depot",
+    "type": "bus_station",
+    "lat": 28.67722,
+    "lng": 77.3809889,
+    "popularity": 2
+  },
+  {
+    "name": "purana bus adda / old bus station",
+    "type": "bus_station",
+    "lat": 28.6698104,
+    "lng": 77.431384,
+    "popularity": 2
+  },
+  {
+    "name": "City Center Ghaziabad",
+    "type": "market",
+    "lat": 28.6794357,
+    "lng": 77.3819299,
+    "popularity": 1
+  },
+  {
+    "name": "MMX MALL",
+    "type": "market",
+    "lat": 28.6775003,
+    "lng": 77.3787459,
+    "popularity": 1
+  },
+  {
+    "name": "North India Mall",
+    "type": "market",
+    "lat": 28.6342141,
+    "lng": 77.3699126,
+    "popularity": 1
+  },
+  {
+    "name": "Panchsheel Square Mall",
+    "type": "market",
+    "lat": 28.6310439,
+    "lng": 77.4343435,
+    "popularity": 1
+  },
+  {
+    "name": "The Opulent Mall",
+    "type": "market",
+    "lat": 28.6540319,
+    "lng": 77.4368596,
+    "popularity": 1
+  },
+  {
+    "name": "Ghaziabad Junction",
+    "type": "station",
+    "lat": 28.6528563,
+    "lng": 77.4282442,
+    "popularity": 3
+  },
+  {
+    "name": "Kaushambi",
+    "type": "station",
+    "lat": 28.6452857,
+    "lng": 77.3243429,
+    "popularity": 2
+  },
+  {
+    "name": "Hindon River",
+    "type": "station",
+    "lat": 28.6734288,
+    "lng": 77.4065374,
+    "popularity": 2
+  },
+  {
+    "name": "Shaheed Sthal",
+    "type": "station",
+    "lat": 28.6706449,
+    "lng": 77.4154736,
+    "popularity": 2
+  },
+  {
+    "name": "Vaishali",
+    "type": "station",
+    "lat": 28.6496701,
+    "lng": 77.339575,
+    "popularity": 2
+  },
+  {
+    "name": "ISKCON Temple, Ghaziabad",
+    "type": "place_of_worship",
+    "lat": 28.6829733,
+    "lng": 77.4516211,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir, Nistoli",
+    "type": "place_of_worship",
+    "lat": 28.7220767,
+    "lng": 77.3451632,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Shakti Mandir",
+    "type": "place_of_worship",
+    "lat": 28.6736574,
+    "lng": 77.4646304,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Shakti Temple",
+    "type": "place_of_worship",
+    "lat": 28.6445766,
+    "lng": 77.3624484,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Mannan Dham",
+    "type": "place_of_worship",
+    "lat": 28.7211218,
+    "lng": 77.46512,
+    "popularity": 1
+  }
+]

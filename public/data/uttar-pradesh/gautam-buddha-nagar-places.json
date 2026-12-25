@@ -1,0 +1,870 @@
+[
+  {
+    "lat": 28.1716887,
+    "lng": 77.6089353,
+    "type": "airport",
+    "name": "Noida International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 28.5649332,
+    "lng": 77.3259652,
+    "type": "attraction",
+    "name": "Worlds of Wonder",
+    "name_en": null
+  },
+  {
+    "lat": 28.5618904,
+    "lng": 77.3374619,
+    "type": "bus_station",
+    "name": "Botanic Garden Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 28.5772526,
+    "lng": 77.3570017,
+    "type": "bus_station",
+    "name": "Sector 35 Bus Terminus",
+    "name_en": null
+  },
+  {
+    "lat": 28.4460383,
+    "lng": 77.5444761,
+    "type": "bus_station",
+    "name": "UP Roadways Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 28.5914028,
+    "lng": 77.3812547,
+    "type": "market",
+    "name": "A-Square Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.5674178,
+    "lng": 77.3211131,
+    "type": "market",
+    "name": "DLF Mall Of India",
+    "name_en": null
+  },
+  {
+    "lat": 28.4444047,
+    "lng": 77.5113479,
+    "type": "market",
+    "name": "Phase 1 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5117841,
+    "lng": 77.3842239,
+    "type": "market",
+    "name": "SAYA Status Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.5675234,
+    "lng": 77.325898,
+    "type": "market",
+    "name": "The Great India Place - Sector 38A",
+    "name_en": null
+  },
+  {
+    "lat": 28.568057,
+    "lng": 77.311784,
+    "type": "museum",
+    "name": "Rashtriya Dalit Prerna Sthal and Green Garden",
+    "name_en": null
+  },
+  {
+    "lat": 28.5639051,
+    "lng": 77.3338373,
+    "type": "station",
+    "name": "Botanical Garden (Magenta Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.5747334,
+    "lng": 77.3561638,
+    "type": "station",
+    "name": "Noida City Centre",
+    "name_en": null
+  },
+  {
+    "lat": 28.5848835,
+    "lng": 77.3116118,
+    "type": "station",
+    "name": "Noida Sector 15",
+    "name_en": null
+  },
+  {
+    "lat": 28.5673755,
+    "lng": 77.3463247,
+    "type": "station",
+    "name": "Noida Golf Course",
+    "name_en": null
+  },
+  {
+    "lat": 28.578081,
+    "lng": 77.3177778,
+    "type": "station",
+    "name": "Noida Sector 16",
+    "name_en": null
+  },
+  {
+    "lat": 28.5848609,
+    "lng": 77.3601866,
+    "type": "place_of_worship",
+    "name": "St. Mary's Church",
+    "name_en": null
+  },
+  {
+    "lat": 28.5897355,
+    "lng": 77.3562774,
+    "type": "place_of_worship",
+    "name": "Arya Samaj Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5173352,
+    "lng": 77.4872757,
+    "type": "place_of_worship",
+    "name": "Barahi Tample",
+    "name_en": null
+  },
+  {
+    "lat": 28.5632055,
+    "lng": 77.3891119,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5893507,
+    "lng": 77.3696447,
+    "type": "place_of_worship",
+    "name": "Hindu shiv temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5707583,
+    "lng": 77.3260756,
+    "type": "station",
+    "name": "Noida Sector 18",
+    "name_en": null
+  },
+  {
+    "lat": 28.6282627,
+    "lng": 77.3750033,
+    "type": "station",
+    "name": "Noida Electronic City",
+    "name_en": null
+  },
+  {
+    "lat": 28.5802538,
+    "lng": 77.3634917,
+    "type": "station",
+    "name": "Noida Sector 34",
+    "name_en": null
+  },
+  {
+    "lat": 28.6169861,
+    "lng": 77.3735885,
+    "type": "station",
+    "name": "Noida Sector 62",
+    "name_en": null
+  },
+  {
+    "lat": 28.5743583,
+    "lng": 77.3782348,
+    "type": "station",
+    "name": "Rainbow Metro Station",
+    "name_en": null
+  },
+  {
+    "lat": 28.5868739,
+    "lng": 77.3730237,
+    "type": "station",
+    "name": "Noida Sector 52",
+    "name_en": null
+  },
+  {
+    "lat": 28.5975854,
+    "lng": 77.3722663,
+    "type": "station",
+    "name": "Noida Sector 61",
+    "name_en": null
+  },
+  {
+    "lat": 28.4846826,
+    "lng": 77.5365039,
+    "type": "station",
+    "name": "GNIDA Office",
+    "name_en": null
+  },
+  {
+    "lat": 28.4569945,
+    "lng": 77.5001973,
+    "type": "station",
+    "name": "Knowledge Park II",
+    "name_en": null
+  },
+  {
+    "lat": 28.5560481,
+    "lng": 77.3849489,
+    "type": "station",
+    "name": "Noida Sector 101",
+    "name_en": null
+  },
+  {
+    "lat": 28.4990465,
+    "lng": 77.4127522,
+    "type": "station",
+    "name": "Noida Sector 142",
+    "name_en": null
+  },
+  {
+    "lat": 28.5653305,
+    "lng": 77.3796581,
+    "type": "station",
+    "name": "Noida Sector 76",
+    "name_en": null
+  },
+  {
+    "lat": 28.5492993,
+    "lng": 77.3899489,
+    "type": "station",
+    "name": "Noida Sector 81",
+    "name_en": null
+  },
+  {
+    "lat": 28.4631285,
+    "lng": 77.5080985,
+    "type": "station",
+    "name": "Pari Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.4710345,
+    "lng": 77.5127373,
+    "type": "station",
+    "name": "Alpha 1",
+    "name_en": null
+  },
+  {
+    "lat": 28.4784766,
+    "lng": 77.5257314,
+    "type": "station",
+    "name": "Delta 1",
+    "name_en": null
+  },
+  {
+    "lat": 28.5324041,
+    "lng": 77.3947544,
+    "type": "station",
+    "name": "NSEZ",
+    "name_en": null
+  },
+  {
+    "lat": 28.5107689,
+    "lng": 77.4036068,
+    "type": "station",
+    "name": "Noida Sector 137",
+    "name_en": null
+  },
+  {
+    "lat": 28.4942558,
+    "lng": 77.4223772,
+    "type": "station",
+    "name": "Noida Sector 143",
+    "name_en": null
+  },
+  {
+    "lat": 28.4862877,
+    "lng": 77.433077,
+    "type": "station",
+    "name": "Noida Sector 144",
+    "name_en": null
+  },
+  {
+    "lat": 28.4789957,
+    "lng": 77.44241,
+    "type": "station",
+    "name": "Noida Sector 145",
+    "name_en": null
+  },
+  {
+    "lat": 28.4688192,
+    "lng": 77.4552077,
+    "type": "station",
+    "name": "Noida Sector 146",
+    "name_en": null
+  },
+  {
+    "lat": 28.4593549,
+    "lng": 77.466115,
+    "type": "station",
+    "name": "Noida Sector 147",
+    "name_en": null
+  },
+  {
+    "lat": 28.4480552,
+    "lng": 77.4766042,
+    "type": "station",
+    "name": "Noida Sector 148",
+    "name_en": null
+  },
+  {
+    "lat": 28.5222688,
+    "lng": 77.3964456,
+    "type": "station",
+    "name": "Noida Sector 83",
+    "name_en": null
+  },
+  {
+    "lat": 28.4890137,
+    "lng": 77.5440093,
+    "type": "station",
+    "name": "Depot Station",
+    "name_en": null
+  },
+  {
+    "lat": 28.5529396,
+    "lng": 77.3215237,
+    "type": "station",
+    "name": "Okhla Bird Sanctuary",
+    "name_en": null
+  },
+  {
+    "lat": 28.5076078,
+    "lng": 77.5637441,
+    "type": "station",
+    "name": "Boraki",
+    "name_en": null
+  },
+  {
+    "lat": 28.5387298,
+    "lng": 77.5372191,
+    "type": "station",
+    "name": "Dadri",
+    "name_en": null
+  },
+  {
+    "lat": 28.4723118,
+    "lng": 77.5941289,
+    "type": "station",
+    "name": "Ajaibpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.5640067,
+    "lng": 77.3340125,
+    "type": "station",
+    "name": "Botanical Garden",
+    "name_en": null
+  },
+  {
+    "lat": 28.6065279,
+    "lng": 77.3726828,
+    "type": "station",
+    "name": "Noida Sector 59",
+    "name_en": null
+  },
+  {
+    "lat": 28.4121078,
+    "lng": 77.6450478,
+    "type": "station",
+    "name": "Dankaur",
+    "name_en": null
+  },
+  {
+    "lat": 28.5678748,
+    "lng": 77.3229846,
+    "type": "market",
+    "name": "Wave Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.512704,
+    "lng": 77.4760924,
+    "type": "place_of_worship",
+    "name": "Devi Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.509434,
+    "lng": 77.5226605,
+    "type": "station",
+    "name": "New Dadri Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.5114504,
+    "lng": 77.4786389,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5419069,
+    "lng": 77.3702863,
+    "type": "market",
+    "name": "Starling Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.3492557,
+    "lng": 77.6983675,
+    "type": "station",
+    "name": "Wair",
+    "name_en": null
+  },
+  {
+    "lat": 28.4643678,
+    "lng": 77.5079364,
+    "type": "market",
+    "name": "Ansal Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 28.5742417,
+    "lng": 77.3534047,
+    "type": "market",
+    "name": "Bhutani City Center 32",
+    "name_en": null
+  },
+  {
+    "lat": 28.6169772,
+    "lng": 77.3694874,
+    "type": "market",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5875659,
+    "lng": 77.4959882,
+    "type": "station",
+    "name": "Maripat",
+    "name_en": null
+  },
+  {
+    "lat": 28.4893333,
+    "lng": 77.5783807,
+    "type": "station",
+    "name": "New Boraki",
+    "name_en": null
+  },
+  {
+    "lat": 28.5733294,
+    "lng": 77.3485034,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6197533,
+    "lng": 77.3703883,
+    "type": "market",
+    "name": "B-block market",
+    "name_en": null
+  },
+  {
+    "lat": 28.629731,
+    "lng": 77.3723098,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5862776,
+    "lng": 77.3411924,
+    "type": "market",
+    "name": "Spice Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.6106772,
+    "lng": 77.3514627,
+    "type": "place_of_worship",
+    "name": "TPM (The Pentecostal Mission Church) khora colony",
+    "name_en": null
+  },
+  {
+    "lat": 28.5702695,
+    "lng": 77.3479565,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6093746,
+    "lng": 77.3731256,
+    "type": "place_of_worship",
+    "name": "प्राचीन शिव हनुमान मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 28.4392407,
+    "lng": 77.6133829,
+    "type": "place_of_worship",
+    "name": "Bhoja Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5656854,
+    "lng": 77.3357982,
+    "type": "place_of_worship",
+    "name": "Christ Church Noida",
+    "name_en": null
+  },
+  {
+    "lat": 28.5833211,
+    "lng": 77.3636467,
+    "type": "market",
+    "name": "Evergreen Sweets",
+    "name_en": null
+  },
+  {
+    "lat": 28.3767575,
+    "lng": 77.6750479,
+    "type": "station",
+    "name": "Fatehpur Makrandpur",
+    "name_en": null
+  },
+  {
+    "lat": 28.5662047,
+    "lng": 77.3407117,
+    "type": "place_of_worship",
+    "name": "Gurdwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.5976123,
+    "lng": 77.335535,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandif",
+    "name_en": null
+  },
+  {
+    "lat": 28.5668892,
+    "lng": 77.3414909,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.593464,
+    "lng": 77.3268906,
+    "type": "place_of_worship",
+    "name": "Jama Masjid Sector 8 noida",
+    "name_en": null
+  },
+  {
+    "lat": 28.5331222,
+    "lng": 77.5279536,
+    "type": "place_of_worship",
+    "name": "Jhidi mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.6231453,
+    "lng": 77.4463117,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5863134,
+    "lng": 77.3411619,
+    "type": "market",
+    "name": "Modi Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.5677568,
+    "lng": 77.323704,
+    "type": "place_of_worship",
+    "name": "Sector 18 Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.4732223,
+    "lng": 77.4819256,
+    "type": "place_of_worship",
+    "name": "Sharda Univeristy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6149451,
+    "lng": 77.3599203,
+    "type": "place_of_worship",
+    "name": "Shree Vinayaka temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5919304,
+    "lng": 77.3532353,
+    "type": "place_of_worship",
+    "name": "Swetamber Jain Sthanak",
+    "name_en": null
+  },
+  {
+    "lat": 28.5721607,
+    "lng": 77.3258053,
+    "type": "market",
+    "name": "Atta Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5689014,
+    "lng": 77.3576034,
+    "type": "market",
+    "name": "B-Block Market, Sector 41",
+    "name_en": null
+  },
+  {
+    "lat": 28.5074927,
+    "lng": 77.4132241,
+    "type": "market",
+    "name": "Commercial 1 , Paras Tierea",
+    "name_en": null
+  },
+  {
+    "lat": 28.5619968,
+    "lng": 77.3906937,
+    "type": "place_of_worship",
+    "name": "Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5665126,
+    "lng": 77.355836,
+    "type": "market",
+    "name": "F-Block Market, Sector 40",
+    "name_en": null
+  },
+  {
+    "lat": 28.6077722,
+    "lng": 77.4423239,
+    "type": "market",
+    "name": "Gaur World Smart Street",
+    "name_en": null
+  },
+  {
+    "lat": 28.4818983,
+    "lng": 77.4800826,
+    "type": "market",
+    "name": "Habitech Qube Crystal Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.5574168,
+    "lng": 77.3784684,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5101961,
+    "lng": 77.4151913,
+    "type": "place_of_worship",
+    "name": "Logix Blossom County Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.6081142,
+    "lng": 77.3577226,
+    "type": "place_of_worship",
+    "name": "Neelkanth Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5782752,
+    "lng": 77.3348386,
+    "type": "place_of_worship",
+    "name": "Noida Kalibari",
+    "name_en": null
+  },
+  {
+    "lat": 28.5825971,
+    "lng": 77.3079531,
+    "type": "place_of_worship",
+    "name": "Om Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.579115,
+    "lng": 77.3278022,
+    "type": "place_of_worship",
+    "name": "Sanatan Dharm Mandir (Sector 19 C Block)",
+    "name_en": null
+  },
+  {
+    "lat": 28.5691819,
+    "lng": 77.3618011,
+    "type": "market",
+    "name": "Sector 41 C-Block Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5703973,
+    "lng": 77.3621767,
+    "type": "market",
+    "name": "Sector 50 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5971402,
+    "lng": 77.364918,
+    "type": "market",
+    "name": "Shopprix Mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.612641,
+    "lng": 77.4411528,
+    "type": "place_of_worship",
+    "name": "Society Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5887253,
+    "lng": 77.4034138,
+    "type": "market",
+    "name": "aranya hot mart",
+    "name_en": null
+  },
+  {
+    "lat": 28.5886956,
+    "lng": 77.4056067,
+    "type": "market",
+    "name": "edge market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6061672,
+    "lng": 77.429513,
+    "type": "market",
+    "name": "gaur city mall",
+    "name_en": null
+  },
+  {
+    "lat": 28.5698989,
+    "lng": 77.3327254,
+    "type": "market",
+    "name": "Brahmaputra complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.5723856,
+    "lng": 77.3410051,
+    "type": "market",
+    "name": "D Block Market, Sector 30, Noida",
+    "name_en": null
+  },
+  {
+    "lat": 28.6106109,
+    "lng": 77.455893,
+    "type": "place_of_worship",
+    "name": "D2 Tower Nirala Aspire",
+    "name_en": null
+  },
+  {
+    "lat": 28.5765502,
+    "lng": 77.3350502,
+    "type": "market",
+    "name": "Jaipuriya Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 28.4381501,
+    "lng": 77.4795164,
+    "type": "market",
+    "name": "Kondli Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5744677,
+    "lng": 77.3498802,
+    "type": "market",
+    "name": "Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.4356861,
+    "lng": 77.4794687,
+    "type": "market",
+    "name": "Pradeep Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.4975334,
+    "lng": 77.5171908,
+    "type": "place_of_worship",
+    "name": "Sai Temple",
+    "name_en": null
+  },
+  {
+    "lat": 28.5880452,
+    "lng": 77.3362011,
+    "type": "market",
+    "name": "Sector 21 market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5814421,
+    "lng": 77.3395757,
+    "type": "place_of_worship",
+    "name": "Sector 25 Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 28.5808737,
+    "lng": 77.338695,
+    "type": "place_of_worship",
+    "name": "Sector 25 Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 28.5589395,
+    "lng": 77.3894355,
+    "type": "market",
+    "name": "Sector 79 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.4377275,
+    "lng": 77.480058,
+    "type": "market",
+    "name": "Shyamala Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.3908804,
+    "lng": 77.6221841,
+    "type": "market",
+    "name": "chowk Bajar",
+    "name_en": null
+  },
+  {
+    "lat": 28.570643,
+    "lng": 77.3333477,
+    "type": "market",
+    "name": "fruit stalls",
+    "name_en": null
+  },
+  {
+    "lat": 28.5873695,
+    "lng": 77.3351339,
+    "type": "market",
+    "name": "military canteen",
+    "name_en": null
+  },
+  {
+    "lat": 28.5845494,
+    "lng": 77.3379775,
+    "type": "market",
+    "name": "sec 25 market",
+    "name_en": null
+  }
+]

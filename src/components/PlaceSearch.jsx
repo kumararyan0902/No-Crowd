@@ -1,0 +1,472 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Search, X } from 'lucide-react';
+import { searchPlaces } from '../utils/placeSearch';
+import { useTheme } from '../theme/ThemeContext.jsx';
+
+function prefersReducedMotion() {
+  return (
+    typeof window !== 'undefined' &&
+    Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches)
+  );
+}
+
+const STYLES = {
+  minimal: {
+    barStyle: {
+      height: '2.5rem',
+      borderRadius: '1.25rem',
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      boxShadow: 'var(--min-shadow-soft)',
+      fontFamily: 'var(--min-font-ui)',
+    },
+    inputStyle: {
+      color: 'var(--min-text)',
+      fontFamily: 'var(--min-font-ui)',
+      fontSize: '0.84375rem',
+    },
+    iconColor: '#A3A7B0',
+    clearBtnClass:
+      'flex items-center justify-center w-[2rem] h-[2rem] rounded-full text-[var(--min-text-2)] hover:text-[var(--min-text)] bg-transparent border-none cursor-pointer shrink-0',
+    dropdownStyle: {
+      background: 'var(--min-surface)',
+      border: '1px solid var(--min-border)',
+      borderRadius: '0.875rem',
+      boxShadow: '0 1rem 2.5rem rgba(0, 0, 0, 0.55)',
+      padding: '0.25rem',
+      fontFamily: 'var(--min-font-ui)',
+    },
+    itemBaseStyle: {
+      borderRadius: '0.5rem',
+      padding: '0.5rem 0.625rem',
+      border: 'none',
+    },
+    itemActiveStyle: {
+      background: 'rgba(255, 255, 255, 0.10)',
+      color: 'var(--min-text)',
+    },
+    itemIdleStyle: {
+      background: 'transparent',
+      color: 'var(--min-text)',
+    },
+    metaActiveColor: 'var(--min-text-2)',
+    metaIdleColor: 'var(--min-text-3)',
+    emptyStyle: {
+      color: 'var(--min-text-2)',
+      fontSize: '0.8125rem',
+      padding: '0.625rem 0.75rem',
+    },
+    divider: null,
+    levelPillStyles: {
+      Busy: { background: 'var(--min-tag-busy-bg)', color: 'var(--min-tag-busy-text)' },
+      Moderate: { background: 'var(--min-tag-moderate-bg)', color: 'var(--min-tag-moderate-text)' },
+      Calm: { background: 'var(--min-tag-calm-bg)', color: 'var(--min-tag-calm-text)' },
+    },
+    pillStyle: {
+      borderRadius: '0.375rem',
+      padding: '0.15rem 0.45rem',
+      fontSize: '0.6875rem',
+      fontWeight: 600,
+      lineHeight: 1.25,
+    },
+    pillClass: '',
+  },
+  brutalist: {
+    barStyle: {
+      height: '2.5rem',
+      borderRadius: 0,
+      background: 'var(--surface)',
+      border: '0.125rem solid var(--cream)',
+      boxShadow: '0.25rem 0.25rem 0 0 var(--cream)',
+      fontFamily: 'var(--font-body)',
+    },
+    inputStyle: {
+      color: 'var(--cream)',
+      fontFamily: 'var(--font-body)',
+      fontSize: '0.875rem',
+    },
+    iconColor: 'var(--cream)',
+    clearBtnClass:
+      'flex items-center justify-center w-[2rem] h-[2rem] text-[var(--cream)] hover:bg-[var(--surface-hover)] bg-transparent border-none cursor-pointer shrink-0',
+    dropdownStyle: {
+      background: 'var(--surface)',
+      border: '0.125rem solid var(--cream)',
+      borderRadius: 0,
+      boxShadow: '0.25rem 0.25rem 0 0 var(--cream)',
+      padding: 0,
+      fontFamily: 'var(--font-body)',
+    },
+    itemBaseStyle: {
+      borderRadius: 0,
+      padding: '0.5625rem 0.625rem',
+      border: 'none',
+    },
+    itemActiveStyle: {
+      background: 'var(--cream)',
+      color: 'var(--dark-text)',
+    },
+    itemIdleStyle: {
+      background: 'var(--surface)',
+      color: 'var(--cream)',
+    },
+    metaActiveColor: '#3A3832',
+    metaIdleColor: 'var(--muted)',
+    emptyStyle: {
+      color: 'var(--muted)',
+      fontSize: '0.8125rem',
+      padding: '0.625rem 0.75rem',
+    },
+    divider: '1px solid var(--line)',
+    levelPillStyles: {
+      Busy: { background: 'var(--busy)', color: 'var(--dark-text)' },
+      Moderate: { background: 'var(--moderate)', color: 'var(--dark-text)' },
+      Calm: { background: 'var(--calm)', color: 'var(--dark-text)' },
+    },
+    pillStyle: {
+      borderRadius: 0,
+      padding: '0.15rem 0.45rem',
+      fontSize: '0.6875rem',
+      letterSpacing: '0.03125rem',
+      lineHeight: 1.25,
+    },
+    pillClass: 'nc-font-button',
+  },
+};
+
+export function PlaceSearchDropdown({
+  id,
+  items,
+  isOpen,
+  activeIndex,
+  onActiveIndexChange,
+  onSelect,
+  direction = 'up',
+  className = '',
+  style = {},
+}) {
+  const { theme } = useTheme();
+  const s = STYLES[theme];
+  const [isMounted, setIsMounted] = useState(isOpen);
+  const [isRevealed, setIsRevealed] = useState(isOpen);
+  const itemRefs = useRef([]);
+
+  useEffect(() => {
+    if (prefersReducedMotion()) {
+      setIsMounted(isOpen);
+      setIsRevealed(isOpen);
+      return undefined;
+    }
+
+    if (isOpen) {
+      setIsMounted(true);
+      let raf2 = 0;
+      const raf1 = requestAnimationFrame(() => {
+        raf2 = requestAnimationFrame(() => setIsRevealed(true));
+      });
+      return () => {
+        cancelAnimationFrame(raf1);
+        cancelAnimationFrame(raf2);
+      };
+    }
+
+    setIsRevealed(false);
+    const timer = setTimeout(() => setIsMounted(false), 160);
+    return () => clearTimeout(timer);
+  }, [isOpen]);
+
+  useEffect(() => {
+    if (!isOpen || activeIndex < 0) return;
+    itemRefs.current[activeIndex]?.scrollIntoView?.({ block: 'nearest' });
+  }, [isOpen, activeIndex]);
+
+  if (!isMounted) return null;
+
+  const reduced = prefersReducedMotion();
+  const closedShift = direction === 'up' ? 'translateY(0.375rem)' : 'translateY(-0.375rem)';
+
+  return (
+    <div
+      id={id}
+      role="listbox"
+      aria-label="Place search results"
+      data-place-search-results="true"
+      inert={!isOpen}
+      className={`nc-dropdown overflow-y-auto overscroll-contain ${className}`}
+      style={{
+        ...s.dropdownStyle,
+        ...style,
+        pointerEvents: isOpen ? 'auto' : 'none',
+        opacity: isRevealed ? 1 : 0,
+        transform: isRevealed ? 'translateY(0)' : closedShift,
+        transition: reduced
+          ? 'none'
+          : 'opacity 145ms cubic-bezier(0.22, 1, 0.36, 1), transform 145ms cubic-bezier(0.22, 1, 0.36, 1)',
+      }}
+    >
+      {items.length === 0 ? (
+        <div role="status" aria-live="polite" style={s.emptyStyle}>
+          No matching places in this district
+        </div>
+      ) : (
+        items.map((item, idx) => {
+          const isActive = idx === activeIndex;
+          const pillColor = s.levelPillStyles[item.level] || s.levelPillStyles.Calm;
+          return (
+            <button
+              key={item.key}
+              ref={(node) => {
+                itemRefs.current[idx] = node;
+              }}
+              id={`${id}-option-${idx}`}
+              type="button"
+              role="option"
+              aria-selected={isActive}
+              onMouseDown={(e) => {
+                e.preventDefault();
+              }}
+              onPointerMove={(e) => {
+                if (e.pointerType === 'mouse' && activeIndex !== idx) {
+                  onActiveIndexChange?.(idx);
+                }
+              }}
+              onClick={() => onSelect?.(item.spot)}
+              className="w-full flex items-center justify-between gap-[0.625rem] text-left cursor-pointer"
+              style={{
+                ...s.itemBaseStyle,
+                ...(isActive ? s.itemActiveStyle : s.itemIdleStyle),
+                ...(s.divider && idx > 0 ? { borderTop: s.divider } : {}),
+              }}
+            >
+              <span className="min-w-0 flex-1 flex flex-col gap-[0.125rem]">
+                <span
+                  className="font-medium truncate"
+                  style={{ fontSize: '0.84375rem', lineHeight: 1.25 }}
+                >
+                  {item.spot.place_name}
+                </span>
+                <span
+                  className="truncate"
+                  style={{
+                    fontSize: '0.71875rem',
+                    lineHeight: 1.2,
+                    color: isActive ? s.metaActiveColor : s.metaIdleColor,
+                  }}
+                >
+                  {item.matchedAltName
+                    ? `${item.categoryLabel} · ${item.matchedAltName}`
+                    : item.categoryLabel}
+                </span>
+              </span>
+              <span
+                className={`${s.pillClass} shrink-0 whitespace-nowrap`}
+                style={{
+                  ...s.pillStyle,
+                  background: pillColor.background,
+                  color: pillColor.color,
+                }}
+              >
+                {item.level}
+              </span>
+            </button>
+          );
+        })
+      )}
+    </div>
+  );
+}
+
+/**
+ * Desktop bottom-center place search bar (opens upward without overlapping legend, panel, or attribution).
+ */
+export default function PlaceSearch({
+  timeScoredHotspots = [],
+  onSelectPlace,
+  districtKey = '',
+}) {
+  const { theme } = useTheme();
+  const s = STYLES[theme];
+
+  const [isDesktop, setIsDesktop] = useState(
+    () => typeof window === 'undefined' || window.innerWidth >= 1024
+  );
+  const [searchText, setSearchText] = useState('');
+  const [isOpen, setIsOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(-1);
+  const containerRef = useRef(null);
+  const inputRef = useRef(null);
+
+  useEffect(() => {
+    const onResize = () => setIsDesktop(window.innerWidth >= 1024);
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+
+  useEffect(() => {
+    setSearchText('');
+    setIsOpen(false);
+    setActiveIndex(-1);
+  }, [districtKey]);
+
+  const results = useMemo(
+    () => searchPlaces(searchText, timeScoredHotspots),
+    [searchText, timeScoredHotspots]
+  );
+
+  const showDropdown = isOpen && Boolean(searchText.trim());
+  const listboxId = 'desktop-place-search-listbox';
+
+  useEffect(() => {
+    if (!showDropdown) return undefined;
+    const handlePointerDownOutside = (e) => {
+      if (containerRef.current?.contains(e.target)) return;
+      setIsOpen(false);
+      setActiveIndex(-1);
+    };
+    document.addEventListener('pointerdown', handlePointerDownOutside);
+    return () => document.removeEventListener('pointerdown', handlePointerDownOutside);
+  }, [showDropdown]);
+
+  if (!isDesktop) return null;
+
+  const handleSelect = (spot) => {
+    if (!spot) return;
+    setIsOpen(false);
+    setActiveIndex(-1);
+    setSearchText('');
+    inputRef.current?.blur();
+    onSelectPlace?.(spot);
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === 'ArrowDown') {
+      if (!searchText.trim() || results.length === 0) return;
+      e.preventDefault();
+      if (!isOpen) {
+        setIsOpen(true);
+        setActiveIndex(0);
+      } else {
+        setActiveIndex((prev) => (prev + 1) % results.length);
+      }
+      return;
+    }
+    if (e.key === 'ArrowUp') {
+      if (!searchText.trim() || results.length === 0) return;
+      e.preventDefault();
+      if (!isOpen) {
+        setIsOpen(true);
+        setActiveIndex(results.length - 1);
+      } else {
+        setActiveIndex((prev) => (prev <= 0 ? results.length - 1 : prev - 1));
+      }
+      return;
+    }
+    if (e.key === 'Enter') {
+      if (showDropdown && activeIndex >= 0 && results[activeIndex]) {
+        e.preventDefault();
+        handleSelect(results[activeIndex].spot);
+      } else if (showDropdown && results.length === 1) {
+        e.preventDefault();
+        handleSelect(results[0].spot);
+      }
+      return;
+    }
+    if (e.key === 'Escape') {
+      if (showDropdown) {
+        e.preventDefault();
+        e.stopPropagation();
+        setIsOpen(false);
+        setActiveIndex(-1);
+      } else if (searchText) {
+        e.preventDefault();
+        e.stopPropagation();
+        setSearchText('');
+      }
+    }
+  };
+
+  return (
+    <div
+      ref={containerRef}
+      data-place-search-desktop="true"
+      className="fixed left-1/2 pointer-events-auto"
+      style={{
+        bottom: 'var(--legend-bottom)',
+        transform: 'translateX(-50%)',
+        width:
+          'min(22rem, calc(100vw - var(--card-w) - var(--edge) - var(--legend-w) - var(--legend-left) - 2.5rem))',
+        zIndex: showDropdown ? 45 : 22,
+      }}
+    >
+      <PlaceSearchDropdown
+        id={listboxId}
+        items={results}
+        isOpen={showDropdown}
+        activeIndex={activeIndex}
+        onActiveIndexChange={setActiveIndex}
+        onSelect={handleSelect}
+        direction="up"
+        className="absolute left-0 right-0"
+        style={{
+          bottom: 'calc(100% + 0.5rem)',
+          maxHeight: 'min(19rem, calc(100dvh - var(--chips-bottom, 8.5rem) - 5.5rem))',
+        }}
+      />
+
+      <div
+        data-surface=""
+        style={s.barStyle}
+        className="flex items-center gap-[0.5rem] px-[0.75rem]"
+      >
+        <Search
+          size={15}
+          strokeWidth={1.75}
+          color={s.iconColor}
+          style={{ width: '0.9375rem', height: '0.9375rem' }}
+          className="shrink-0"
+          aria-hidden="true"
+        />
+        <input
+          ref={inputRef}
+          type="text"
+          value={searchText}
+          onChange={(e) => {
+            setSearchText(e.target.value);
+            setActiveIndex(-1);
+            setIsOpen(Boolean(e.target.value.trim()));
+          }}
+          onFocus={() => {
+            if (searchText.trim()) setIsOpen(true);
+          }}
+          onKeyDown={handleKeyDown}
+          placeholder="Search places in district..."
+          aria-label="Search places in current district"
+          autoComplete="off"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded={showDropdown}
+          aria-controls={showDropdown ? listboxId : undefined}
+          aria-activedescendant={
+            showDropdown && activeIndex >= 0 ? `${listboxId}-option-${activeIndex}` : undefined
+          }
+          style={s.inputStyle}
+          className="flex-1 min-w-0 bg-transparent border-none outline-none placeholder:opacity-60"
+        />
+        {searchText && (
+          <button
+            type="button"
+            aria-label="Clear place search"
+            onClick={() => {
+              setSearchText('');
+              setActiveIndex(-1);
+              setIsOpen(false);
+              inputRef.current?.focus();
+            }}
+            className={s.clearBtnClass}
+          >
+            <X size={14} strokeWidth={2} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}

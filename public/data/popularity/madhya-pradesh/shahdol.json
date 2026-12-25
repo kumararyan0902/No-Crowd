@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Burhar Airstrip",
+    "type": "airport",
+    "lat": 23.2339177,
+    "lng": 81.504592,
+    "popularity": 2
+  },
+  {
+    "name": "Amlai Burhar bus stand",
+    "type": "bus_station",
+    "lat": 23.195915,
+    "lng": 81.5760637,
+    "popularity": 2
+  },
+  {
+    "name": "Burhar bus stand",
+    "type": "bus_station",
+    "lat": 23.2109433,
+    "lng": 81.5358887,
+    "popularity": 2
+  },
+  {
+    "name": "Surya Mall",
+    "type": "market",
+    "lat": 23.2061927,
+    "lng": 81.5782436,
+    "popularity": 1
+  },
+  {
+    "name": "Shahdol",
+    "type": "station",
+    "lat": 23.2859237,
+    "lng": 81.3648409,
+    "popularity": 2
+  },
+  {
+    "name": "Singhpur",
+    "type": "station",
+    "lat": 23.2542449,
+    "lng": 81.4079779,
+    "popularity": 2
+  },
+  {
+    "name": "Beohari",
+    "type": "station",
+    "lat": 24.0005338,
+    "lng": 81.3800132,
+    "popularity": 2
+  },
+  {
+    "name": "Burhar",
+    "type": "station",
+    "lat": 23.2126936,
+    "lng": 81.5285687,
+    "popularity": 2
+  },
+  {
+    "name": "Chhada",
+    "type": "station",
+    "lat": 23.2325523,
+    "lng": 81.4797056,
+    "popularity": 2
+  },
+  {
+    "name": "Virateshwar temple, Sohagpur",
+    "type": "place_of_worship",
+    "lat": 23.3204666,
+    "lng": 81.3588596,
+    "popularity": 2
+  },
+  {
+    "name": "DEVI MANDIR",
+    "type": "place_of_worship",
+    "lat": 24.0172558,
+    "lng": 81.3795155,
+    "popularity": 1
+  },
+  {
+    "name": "HANUMAN MANDIR",
+    "type": "place_of_worship",
+    "lat": 24.0162641,
+    "lng": 81.3797407,
+    "popularity": 1
+  },
+  {
+    "name": "godawal mandir",
+    "type": "place_of_worship",
+    "lat": 23.9935778,
+    "lng": 81.3889545,
+    "popularity": 1
+  },
+  {
+    "name": "radha krishan mandir",
+    "type": "place_of_worship",
+    "lat": 24.027355,
+    "lng": 81.3769107,
+    "popularity": 1
+  }
+]

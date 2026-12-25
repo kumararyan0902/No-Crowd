@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Mysore Mandakalli Airport",
+    "type": "airport",
+    "lat": 12.230206,
+    "lng": 76.6526593,
+    "popularity": 3
+  },
+  {
+    "name": "Sri Chamarajendra Zoological Garden",
+    "type": "attraction",
+    "lat": 12.3006384,
+    "lng": 76.6682663,
+    "popularity": 2
+  },
+  {
+    "name": "Lingambudhi Lake",
+    "type": "attraction",
+    "lat": 12.2693722,
+    "lng": 76.6119778,
+    "popularity": 2
+  },
+  {
+    "name": "Harohalli Kere, Mysore Taluk",
+    "type": "attraction",
+    "lat": 12.31639,
+    "lng": 76.7877,
+    "popularity": 2
+  },
+  {
+    "name": "Chamundi Hill",
+    "type": "attraction",
+    "lat": 12.2724017,
+    "lng": 76.6703937,
+    "popularity": 1
+  },
+  {
+    "name": "GRS Fantasy Park",
+    "type": "attraction",
+    "lat": 12.3540981,
+    "lng": 76.6338102,
+    "popularity": 1
+  },
+  {
+    "name": "Infosys Bus Station",
+    "type": "bus_station",
+    "lat": 12.3581765,
+    "lng": 76.5993942,
+    "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 12.3126826,
+    "lng": 76.658418,
+    "popularity": 2
+  },
+  {
+    "name": "Mallinatha Pura",
+    "type": "bus_station",
+    "lat": 12.3415003,
+    "lng": 76.4397433,
+    "popularity": 2
+  },
+  {
+    "name": "Mysore City Bus Stand",
+    "type": "bus_station",
+    "lat": 12.3079885,
+    "lng": 76.653633,
+    "popularity": 2
+  },
+  {
+    "name": "Mysore Suburban Bus Stand",
+    "type": "bus_station",
+    "lat": 12.3076162,
+    "lng": 76.65327,
+    "popularity": 2
+  },
+  {
+    "name": "Devaraja Market",
+    "type": "market",
+    "lat": 12.3108551,
+    "lng": 76.6520287,
+    "popularity": 1
+  },
+  {
+    "name": "Government Shopping Complex",
+    "type": "market",
+    "lat": 12.3264262,
+    "lng": 76.6172074,
+    "popularity": 1
+  },
+  {
+    "name": "Kaveripatnam Market",
+    "type": "market",
+    "lat": 12.3107014,
+    "lng": 76.6555273,
+    "popularity": 1
+  },
+  {
+    "name": "Nanjumalige",
+    "type": "market",
+    "lat": 12.2920439,
+    "lng": 76.6472878,
+    "popularity": 1
+  },
+  {
+    "name": "Nexus Centre City",
+    "type": "market",
+    "lat": 12.318098,
+    "lng": 76.6654785,
+    "popularity": 1
+  },
+  {
+    "name": "University Folklore Museum",
+    "type": "museum",
+    "lat": 12.3133629,
+    "lng": 76.6224301,
+    "popularity": 2
+  },
+  {
+    "name": "Mysuru Rail Museum",
+    "type": "museum",
+    "lat": 12.3158751,
+    "lng": 76.643859,
+    "popularity": 2
+  },
+  {
+    "name": "Regional Museum of Natural History Mysore",
+    "type": "museum",
+    "lat": 12.3057492,
+    "lng": 76.6743727,
+    "popularity": 2
+  },
+  {
+    "name": "House of R. K. Narayan",
+    "type": "museum",
+    "lat": 12.3279317,
+    "lng": 76.6407055,
+    "popularity": 1
+  },
+  {
+    "name": "Melody World Wax Museum",
+    "type": "museum",
+    "lat": 12.3023964,
+    "lng": 76.6777198,
+    "popularity": 1
+  },
+  {
+    "name": "Nanjangud Town",
+    "type": "station",
+    "lat": 12.1220681,
+    "lng": 76.6843409,
+    "popularity": 2
+  },
+  {
+    "name": "Narasambudhi",
+    "type": "station",
+    "lat": 12.0755193,
+    "lng": 76.7495015,
+    "popularity": 2
+  },
+  {
+    "name": "Ashokapuram",
+    "type": "station",
+    "lat": 12.2740878,
+    "lng": 76.6360115,
+    "popularity": 2
+  },
+  {
+    "name": "Kadakola",
+    "type": "station",
+    "lat": 12.1908198,
+    "lng": 76.663885,
+    "popularity": 2
+  },
+  {
+    "name": "Chamarajapuram",
+    "type": "station",
+    "lat": 12.2981544,
+    "lng": 76.6378623,
+    "popularity": 2
+  },
+  {
+    "name": "Chennakesava Temple at Somanathapura Mysore",
+    "type": "place_of_worship",
+    "lat": 12.2757368,
+    "lng": 76.8815557,
+    "popularity": 3
+  },
+  {
+    "name": "St. Philomena's Church",
+    "type": "place_of_worship",
+    "lat": 12.3209949,
+    "lng": 76.6582822,
+    "popularity": 3
+  },
+  {
+    "name": "Sri Chamundeshwari Temple",
+    "type": "place_of_worship",
+    "lat": 12.2724724,
+    "lng": 76.6707019,
+    "popularity": 3
+  },
+  {
+    "name": "Srikanteshwara Temple",
+    "type": "place_of_worship",
+    "lat": 12.1189701,
+    "lng": 76.6926058,
+    "popularity": 2
+  },
+  {
+    "name": "St. Anthony's Basilica",
+    "type": "place_of_worship",
+    "lat": 12.4105706,
+    "lng": 76.4217651,
+    "popularity": 2
+  }
+]

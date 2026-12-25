@@ -1,0 +1,331 @@
+[
+  {
+    "lat": 31.0831899,
+    "lng": 77.0669155,
+    "type": "airport",
+    "name": "Shimla Airport",
+    "name_en": null
+  },
+  {
+    "lat": 30.9737303,
+    "lng": 77.1990246,
+    "type": "attraction",
+    "name": "Chail Palace",
+    "name_en": null
+  },
+  {
+    "lat": 30.9339888,
+    "lng": 77.2047625,
+    "type": "attraction",
+    "name": "Kali Tibba",
+    "name_en": null
+  },
+  {
+    "lat": 30.8785422,
+    "lng": 76.9749487,
+    "type": "attraction",
+    "name": "Monkey Point Kasauli",
+    "name_en": null
+  },
+  {
+    "lat": 30.8839747,
+    "lng": 76.974465,
+    "type": "attraction",
+    "name": "Monkey point (entry)",
+    "name_en": null
+  },
+  {
+    "lat": 30.9636183,
+    "lng": 77.2058527,
+    "type": "attraction",
+    "name": "Mountains",
+    "name_en": null
+  },
+  {
+    "lat": 30.9686425,
+    "lng": 77.1983775,
+    "type": "bus_station",
+    "name": "Chail Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 30.9668359,
+    "lng": 77.1078559,
+    "type": "bus_station",
+    "name": "Kandaghat Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 30.9011109,
+    "lng": 76.964741,
+    "type": "bus_station",
+    "name": "Kasauli Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 30.9099998,
+    "lng": 77.0968155,
+    "type": "bus_station",
+    "name": "Solan Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 30.8375647,
+    "lng": 76.9720073,
+    "type": "market",
+    "name": "Apple Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 30.9232109,
+    "lng": 77.0199071,
+    "type": "museum",
+    "name": "Tethys Fossil Museum",
+    "name_en": null
+  },
+  {
+    "lat": 30.8899327,
+    "lng": 77.0823928,
+    "type": "station",
+    "name": "Barog",
+    "name_en": null
+  },
+  {
+    "lat": 30.9000422,
+    "lng": 77.0238599,
+    "type": "station",
+    "name": "Dharampur Himachal",
+    "name_en": null
+  },
+  {
+    "lat": 30.889192,
+    "lng": 77.0561745,
+    "type": "station",
+    "name": "Kumarhatti",
+    "name_en": null
+  },
+  {
+    "lat": 30.9084118,
+    "lng": 77.0983488,
+    "type": "station",
+    "name": "Solan",
+    "name_en": null
+  },
+  {
+    "lat": 30.8521234,
+    "lng": 76.9940495,
+    "type": "station",
+    "name": "Koti",
+    "name_en": null
+  },
+  {
+    "lat": 30.9338128,
+    "lng": 77.2046982,
+    "type": "place_of_worship",
+    "name": "Kali Tibba",
+    "name_en": null
+  },
+  {
+    "lat": 30.9025356,
+    "lng": 77.0851373,
+    "type": "place_of_worship",
+    "name": "Baba BalakNath Temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.2583715,
+    "lng": 76.9423271,
+    "type": "place_of_worship",
+    "name": "Naina Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.0400801,
+    "lng": 76.6899656,
+    "type": "place_of_worship",
+    "name": "Shiv mandir ranguwal",
+    "name_en": null
+  },
+  {
+    "lat": 31.0400106,
+    "lng": 76.6895008,
+    "type": "place_of_worship",
+    "name": "nagar khera ranguwal",
+    "name_en": null
+  },
+  {
+    "lat": 30.8422079,
+    "lng": 76.9717678,
+    "type": "station",
+    "name": "Gumman",
+    "name_en": null
+  },
+  {
+    "lat": 30.9662763,
+    "lng": 77.1075184,
+    "type": "station",
+    "name": "Kandaghat",
+    "name_en": null
+  },
+  {
+    "lat": 30.9918762,
+    "lng": 77.117454,
+    "type": "station",
+    "name": "Kanoh",
+    "name_en": null
+  },
+  {
+    "lat": 31.0220107,
+    "lng": 77.1035189,
+    "type": "station",
+    "name": "Kathleeghat",
+    "name_en": null
+  },
+  {
+    "lat": 30.882141,
+    "lng": 76.9920345,
+    "type": "station",
+    "name": "Jabli",
+    "name_en": null
+  },
+  {
+    "lat": 30.934895,
+    "lng": 77.1308917,
+    "type": "station",
+    "name": "Salogra",
+    "name_en": null
+  },
+  {
+    "lat": 30.8944372,
+    "lng": 77.004641,
+    "type": "station",
+    "name": "Sonwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.844939,
+    "lng": 76.9540411,
+    "type": "station",
+    "name": "Taksal",
+    "name_en": null
+  },
+  {
+    "lat": 30.9291649,
+    "lng": 77.1143745,
+    "type": "station",
+    "name": "Solan Brewery",
+    "name_en": null
+  },
+  {
+    "lat": 30.9681948,
+    "lng": 77.199745,
+    "type": "place_of_worship",
+    "name": "Gurudwara Sahib Chail",
+    "name_en": null
+  },
+  {
+    "lat": 30.878517,
+    "lng": 76.9750624,
+    "type": "place_of_worship",
+    "name": "Hanuman temple",
+    "name_en": null
+  },
+  {
+    "lat": 31.2537297,
+    "lng": 76.9178353,
+    "type": "place_of_worship",
+    "name": "Jalpa Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.2567756,
+    "lng": 76.9228416,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.9625462,
+    "lng": 77.2030807,
+    "type": "place_of_worship",
+    "name": "Sidh Baba Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 31.2556494,
+    "lng": 76.9232415,
+    "type": "place_of_worship",
+    "name": "Vishveshwar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.8316117,
+    "lng": 77.0743422,
+    "type": "place_of_worship",
+    "name": "joharji gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 30.8245176,
+    "lng": 77.0245111,
+    "type": "place_of_worship",
+    "name": "Banasar Fort",
+    "name_en": null
+  },
+  {
+    "lat": 30.9120745,
+    "lng": 77.0592335,
+    "type": "place_of_worship",
+    "name": "Nagarkoti Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.9623193,
+    "lng": 77.2027016,
+    "type": "place_of_worship",
+    "name": "Orange Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.9100835,
+    "lng": 77.0658466,
+    "type": "place_of_worship",
+    "name": "Shiv Dhank",
+    "name_en": null
+  },
+  {
+    "lat": 30.9009725,
+    "lng": 76.9651165,
+    "type": "place_of_worship",
+    "name": "Christ church kasauli",
+    "name_en": null
+  },
+  {
+    "lat": 31.0045599,
+    "lng": 77.1526632,
+    "type": "place_of_worship",
+    "name": "Jwala Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 30.8917716,
+    "lng": 76.971174,
+    "type": "attraction",
+    "name": "Sunset point",
+    "name_en": null
+  },
+  {
+    "lat": 30.9073551,
+    "lng": 77.0966846,
+    "type": "place_of_worship",
+    "name": "kali mata mandir",
+    "name_en": null
+  },
+  {
+    "lat": 30.9030157,
+    "lng": 77.099118,
+    "type": "place_of_worship",
+    "name": "mandir",
+    "name_en": null
+  }
+]

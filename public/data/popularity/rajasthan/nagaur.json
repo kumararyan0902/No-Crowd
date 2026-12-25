@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Nagaur Airstrip",
+    "type": "airport",
+    "lat": 27.2067174,
+    "lng": 73.7137029,
+    "popularity": 2
+  },
+  {
+    "name": "Nagaur Fort",
+    "type": "attraction",
+    "lat": 27.1992488,
+    "lng": 73.7379412,
+    "popularity": 2
+  },
+  {
+    "name": "Naguar Fort",
+    "type": "attraction",
+    "lat": 27.1989142,
+    "lng": 73.7377604,
+    "popularity": 1
+  },
+  {
+    "name": "Bus Station Merta",
+    "type": "bus_station",
+    "lat": 26.6508932,
+    "lng": 74.0367788,
+    "popularity": 2
+  },
+  {
+    "name": "Bhati Towar",
+    "type": "market",
+    "lat": 27.1971251,
+    "lng": 73.7342709,
+    "popularity": 1
+  },
+  {
+    "name": "Rao Amar Singh Rathore Panroma",
+    "type": "museum",
+    "lat": 27.1965882,
+    "lng": 73.7271238,
+    "popularity": 1
+  },
+  {
+    "name": "Degana Junction",
+    "type": "station",
+    "lat": 26.8970658,
+    "lng": 74.316992,
+    "popularity": 2
+  },
+  {
+    "name": "Gotan",
+    "type": "station",
+    "lat": 26.6526809,
+    "lng": 73.7379902,
+    "popularity": 2
+  },
+  {
+    "name": "Merta Road Junction",
+    "type": "station",
+    "lat": 26.7276268,
+    "lng": 73.9174103,
+    "popularity": 2
+  },
+  {
+    "name": "Nagaur",
+    "type": "station",
+    "lat": 27.2000117,
+    "lng": 73.7237044,
+    "popularity": 2
+  },
+  {
+    "name": "Merta City",
+    "type": "station",
+    "lat": 26.6515047,
+    "lng": 74.0352687,
+    "popularity": 2
+  },
+  {
+    "name": "Dadhimati Mata Temple",
+    "type": "place_of_worship",
+    "lat": 27.2373,
+    "lng": 74.0755,
+    "popularity": 2
+  },
+  {
+    "name": "Akabari Maszid or Shahi Maszid",
+    "type": "place_of_worship",
+    "lat": 27.2011111,
+    "lng": 73.7422222,
+    "popularity": 2
+  },
+  {
+    "name": "Badleshwar Mahadev Mandir",
+    "type": "place_of_worship",
+    "lat": 27.2056056,
+    "lng": 73.7268167,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir (Hindu Temple)",
+    "type": "place_of_worship",
+    "lat": 27.2044413,
+    "lng": 73.7286301,
+    "popularity": 1
+  },
+  {
+    "name": "Santoshi Mata Mandir (Temple)",
+    "type": "place_of_worship",
+    "lat": 27.2045847,
+    "lng": 73.7289042,
+    "popularity": 1
+  }
+]

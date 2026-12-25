@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Abhaipur",
+    "type": "station",
+    "lat": 25.2157447,
+    "lon": 86.3228783,
+    "wikidata": "Q25551287",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kiul Junction",
+    "type": "station",
+    "lat": 25.171587,
+    "lon": 86.1056672,
+    "wikidata": "Q6418712",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Barhiya",
+    "type": "station",
+    "lat": 25.2824883,
+    "lon": 86.0154682,
+    "wikidata": "Q4860659",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Luckeesarai Junction",
+    "type": "station",
+    "lat": 25.1719353,
+    "lon": 86.0944367,
+    "wikidata": "Q6479568",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Karota Patri Halt",
+    "type": "station",
+    "lat": 25.1526472,
+    "lon": 86.0373825,
+    "wikidata": "Q63356541",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ashokdham Temple",
+    "lat": 25.19325,
+    "lon": 86.0733056,
+    "wikidata": "Q28172714",
+    "sitelinks": 6,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "श्री पंचमुखी हनुमान जी जगन्नाथ मंदिर",
+    "type": "worship",
+    "lat": 25.2825278,
+    "lon": 86.0174419,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "सूर्य मंदिर बड़हिया",
+    "type": "worship",
+    "lat": 25.2833658,
+    "lon": 86.0233679,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

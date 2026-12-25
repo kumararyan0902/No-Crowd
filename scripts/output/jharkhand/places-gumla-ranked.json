@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Kurkura",
+    "type": "station",
+    "lat": 22.7908732,
+    "lon": 84.9271756,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pakra",
+    "type": "station",
+    "lat": 22.8576643,
+    "lon": 84.9493951,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Pokla",
+    "type": "station",
+    "lat": 22.9195303,
+    "lon": 84.9510436,
+    "wikidata": "Q63371714",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kali Mata Temple",
+    "type": "worship",
+    "lat": 23.0306078,
+    "lon": 84.5374785,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

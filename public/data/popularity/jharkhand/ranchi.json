@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Ranchi Birsa Munda Airport",
+    "type": "airport",
+    "lat": 23.3145823,
+    "lng": 85.3255462,
+    "popularity": 3
+  },
+  {
+    "name": "Hundru Falls",
+    "type": "attraction",
+    "lat": 23.45,
+    "lng": 85.65,
+    "popularity": 3
+  },
+  {
+    "name": "Jonha Falls",
+    "type": "attraction",
+    "lat": 23.3416667,
+    "lng": 85.6083333,
+    "popularity": 3
+  },
+  {
+    "name": "Sita Falls",
+    "type": "attraction",
+    "lat": 23.3416667,
+    "lng": 85.6438889,
+    "popularity": 2
+  },
+  {
+    "name": "Tagore hill",
+    "type": "attraction",
+    "lat": 23.4014335,
+    "lng": 85.3380287,
+    "popularity": 2
+  },
+  {
+    "name": "RL Queen",
+    "type": "attraction",
+    "lat": 23.3498591,
+    "lng": 85.3355594,
+    "popularity": 1
+  },
+  {
+    "name": "Government Bus Stop",
+    "type": "bus_station",
+    "lat": 23.3502468,
+    "lng": 85.327963,
+    "popularity": 2
+  },
+  {
+    "name": "ITI Bus Stand",
+    "type": "bus_station",
+    "lat": 23.3761473,
+    "lng": 85.2832189,
+    "popularity": 2
+  },
+  {
+    "name": "Khadgara Bus Stand",
+    "type": "bus_station",
+    "lat": 23.3618966,
+    "lng": 85.3457296,
+    "popularity": 2
+  },
+  {
+    "name": "Transport Department",
+    "type": "bus_station",
+    "lat": 23.4115388,
+    "lng": 85.4419255,
+    "popularity": 2
+  },
+  {
+    "name": "Astitva Complex",
+    "type": "market",
+    "lat": 23.3763871,
+    "lng": 85.318877,
+    "popularity": 1
+  },
+  {
+    "name": "Mall of Ranchi",
+    "type": "market",
+    "lat": 23.378367,
+    "lng": 85.3147209,
+    "popularity": 1
+  },
+  {
+    "name": "Nucleus Mall",
+    "type": "market",
+    "lat": 23.3774719,
+    "lng": 85.331617,
+    "popularity": 1
+  },
+  {
+    "name": "Pantaloons, RANCHI",
+    "type": "market",
+    "lat": 23.3330255,
+    "lng": 85.3174188,
+    "popularity": 1
+  },
+  {
+    "name": "R.Ali's Grand Mall",
+    "type": "market",
+    "lat": 23.3615947,
+    "lng": 85.325103,
+    "popularity": 1
+  },
+  {
+    "name": "State Museum Hotwar",
+    "type": "museum",
+    "lat": 23.3835361,
+    "lng": 85.3854556,
+    "popularity": 2
+  },
+  {
+    "name": "Morabadi Museum",
+    "type": "museum",
+    "lat": 23.3940188,
+    "lng": 85.3334658,
+    "popularity": 1
+  },
+  {
+    "name": "State Museum",
+    "type": "museum",
+    "lat": 23.3835543,
+    "lng": 85.3857435,
+    "popularity": 1
+  },
+  {
+    "name": "Ranchi",
+    "type": "station",
+    "lat": 23.3493186,
+    "lng": 85.3355688,
+    "popularity": 2
+  },
+  {
+    "name": "Hatia",
+    "type": "station",
+    "lat": 23.3094048,
+    "lng": 85.3084951,
+    "popularity": 2
+  },
+  {
+    "name": "Muri Junction",
+    "type": "station",
+    "lat": 23.3776965,
+    "lng": 85.8669546,
+    "popularity": 2
+  },
+  {
+    "name": "Namkom Railway Station",
+    "type": "station",
+    "lat": 23.3516539,
+    "lng": 85.3762764,
+    "popularity": 2
+  },
+  {
+    "name": "Tatisilwai Railway Station",
+    "type": "station",
+    "lat": 23.3699409,
+    "lng": 85.436613,
+    "popularity": 2
+  },
+  {
+    "name": "Jagannath Temple",
+    "type": "place_of_worship",
+    "lat": 23.3168885,
+    "lng": 85.2818038,
+    "popularity": 2
+  },
+  {
+    "name": "Saint Mary's Cathedral",
+    "type": "place_of_worship",
+    "lat": 23.3678071,
+    "lng": 85.3302162,
+    "popularity": 2
+  },
+  {
+    "name": "Basilica of the Divine Motherhood of Our Lady",
+    "type": "place_of_worship",
+    "lat": 23.2933349,
+    "lng": 85.4403059,
+    "popularity": 2
+  },
+  {
+    "name": "Maa Dewri Temple",
+    "type": "place_of_worship",
+    "lat": 23.0461111,
+    "lng": 85.6827778,
+    "popularity": 2
+  },
+  {
+    "name": "Pahadi Mandir",
+    "type": "place_of_worship",
+    "lat": 23.3753951,
+    "lng": 85.3107032,
+    "popularity": 2
+  }
+]

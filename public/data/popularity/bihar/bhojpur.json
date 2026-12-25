@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Arrah Airstrip",
+    "type": "airport",
+    "lat": 25.5659945,
+    "lng": 84.6500309,
+    "popularity": 2
+  },
+  {
+    "name": "Masarh lion",
+    "type": "attraction",
+    "lat": 25.557722,
+    "lng": 84.578016,
+    "popularity": 2
+  },
+  {
+    "name": "ganga",
+    "type": "attraction",
+    "lat": 25.7060977,
+    "lng": 84.6115381,
+    "popularity": 1
+  },
+  {
+    "name": "Gola Market",
+    "type": "market",
+    "lat": 25.497837,
+    "lng": 84.6514662,
+    "popularity": 1
+  },
+  {
+    "name": "Ara Junction",
+    "type": "station",
+    "lat": 25.5484661,
+    "lng": 84.6616316,
+    "popularity": 2
+  },
+  {
+    "name": "Banahi",
+    "type": "station",
+    "lat": 25.5613457,
+    "lng": 84.3911004,
+    "popularity": 2
+  },
+  {
+    "name": "Bihiya",
+    "type": "station",
+    "lat": 25.5586379,
+    "lng": 84.4488679,
+    "popularity": 2
+  },
+  {
+    "name": "Jagjeevan Halt",
+    "type": "station",
+    "lat": 25.5479996,
+    "lng": 84.6291449,
+    "popularity": 2
+  },
+  {
+    "name": "Jamira Halt",
+    "type": "station",
+    "lat": 25.5575436,
+    "lng": 84.7055929,
+    "popularity": 2
+  },
+  {
+    "name": "Parashanatha Temple, Arrah",
+    "type": "place_of_worship",
+    "lat": 25.5616667,
+    "lng": 84.6730556,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Mandir",
+    "type": "place_of_worship",
+    "lat": 25.4989646,
+    "lng": 84.6512696,
+    "popularity": 1
+  },
+  {
+    "name": "Kali Mandir",
+    "type": "place_of_worship",
+    "lat": 25.4996783,
+    "lng": 84.6577891,
+    "popularity": 1
+  },
+  {
+    "name": "Langta Baba Mandir",
+    "type": "place_of_worship",
+    "lat": 25.4985303,
+    "lng": 84.653731,
+    "popularity": 1
+  },
+  {
+    "name": "Mathiyaa",
+    "type": "place_of_worship",
+    "lat": 25.4952951,
+    "lng": 84.6531804,
+    "popularity": 1
+  }
+]

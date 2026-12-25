@@ -1,0 +1,513 @@
+[
+  {
+    "lat": 17.4281111,
+    "lng": 79.4704167,
+    "type": "attraction",
+    "name": "Phanigiri",
+    "name_en": null
+  },
+  {
+    "lat": 16.996907,
+    "lng": 79.96595,
+    "type": "bus_station",
+    "name": "TGSRTC Bus Station , Kodada",
+    "name_en": null
+  },
+  {
+    "lat": 17.1522008,
+    "lng": 79.6200314,
+    "type": "bus_station",
+    "name": "TGSRTC Hi-Tech Bus Stand , Suryapeta",
+    "name_en": null
+  },
+  {
+    "lat": 17.1504929,
+    "lng": 79.6225876,
+    "type": "bus_station",
+    "name": "TGSRTC New Bus Stand , Suryapeta",
+    "name_en": null
+  },
+  {
+    "lat": 16.9030549,
+    "lng": 79.8766808,
+    "type": "bus_station",
+    "name": "TSRTC - New Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 16.8942496,
+    "lng": 79.8722146,
+    "type": "bus_station",
+    "name": "TSRTC - Old Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 17.1491706,
+    "lng": 79.6257946,
+    "type": "market",
+    "name": "CMR",
+    "name_en": null
+  },
+  {
+    "lat": 17.1388651,
+    "lng": 79.6257567,
+    "type": "market",
+    "name": "D Mart",
+    "name_en": null
+  },
+  {
+    "lat": 17.1478621,
+    "lng": 79.627273,
+    "type": "market",
+    "name": "Maangalya Shopping Mall",
+    "name_en": null
+  },
+  {
+    "lat": 17.1364306,
+    "lng": 79.6415827,
+    "type": "market",
+    "name": "New Market Yard",
+    "name_en": null
+  },
+  {
+    "lat": 17.149002,
+    "lng": 79.6259771,
+    "type": "market",
+    "name": "Vasundhara Shopping Mall",
+    "name_en": null
+  },
+  {
+    "lat": 16.7247572,
+    "lng": 79.703836,
+    "type": "station",
+    "name": "Janpahad",
+    "name_en": null
+  },
+  {
+    "lat": 16.7827279,
+    "lng": 79.8563038,
+    "type": "station",
+    "name": "Mattampally",
+    "name_en": null
+  },
+  {
+    "lat": 16.8126123,
+    "lng": 79.936508,
+    "type": "station",
+    "name": "Mellacheruvu",
+    "name_en": null
+  },
+  {
+    "lat": 16.8520083,
+    "lng": 80.006795,
+    "type": "station",
+    "name": "Revur Ramapuram",
+    "name_en": null
+  },
+  {
+    "lat": 16.7712989,
+    "lng": 79.7975957,
+    "type": "station",
+    "name": "Sri Santh Sevalal Maharaj",
+    "name_en": null
+  },
+  {
+    "lat": 17.169683,
+    "lng": 79.582198,
+    "type": "place_of_worship",
+    "name": "Erakeswara Temple, Pillalamarri",
+    "name_en": null
+  },
+  {
+    "lat": 17.106011,
+    "lng": 79.699482,
+    "type": "place_of_worship",
+    "name": "Undrugonda Lakshmi Narasimhaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8946522,
+    "lng": 79.8438463,
+    "type": "place_of_worship",
+    "name": "Mutyalamma & Kanakadurga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8364234,
+    "lng": 79.7014237,
+    "type": "place_of_worship",
+    "name": "Sai baba Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.1364841,
+    "lng": 79.6290536,
+    "type": "place_of_worship",
+    "name": "Smyrna Ministries, Full Gospel Church.",
+    "name_en": null
+  },
+  {
+    "lat": 16.9152361,
+    "lng": 79.6244605,
+    "type": "place_of_worship",
+    "name": "Somaram Somappa Temple(Sri Bhrigu Malikeswara Swamy)",
+    "name_en": null
+  },
+  {
+    "lat": 17.464732,
+    "lng": 79.4764672,
+    "type": "place_of_worship",
+    "name": "yallaiah",
+    "name_en": null
+  },
+  {
+    "lat": 16.9097301,
+    "lng": 79.6354787,
+    "type": "place_of_worship",
+    "name": "Banjara Baptist Church",
+    "name_en": null
+  },
+  {
+    "lat": 17.1788972,
+    "lng": 79.6045188,
+    "type": "place_of_worship",
+    "name": "Church",
+    "name_en": null
+  },
+  {
+    "lat": 16.9272495,
+    "lng": 79.9275157,
+    "type": "place_of_worship",
+    "name": "Gangamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.9378266,
+    "lng": 79.9211133,
+    "type": "place_of_worship",
+    "name": "Katamaiah Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.934187,
+    "lng": 79.9257213,
+    "type": "place_of_worship",
+    "name": "Raamalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.9294875,
+    "lng": 79.9181298,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.8875112,
+    "lng": 79.8805709,
+    "type": "place_of_worship",
+    "name": "Sri anjanaya swamy temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8862988,
+    "lng": 79.7845418,
+    "type": "place_of_worship",
+    "name": "Thirupathamma  devalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.1672945,
+    "lng": 79.8014022,
+    "type": "place_of_worship",
+    "name": "Anjaneyaswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8487471,
+    "lng": 79.9967874,
+    "type": "place_of_worship",
+    "name": "Bethel Prayer House",
+    "name_en": null
+  },
+  {
+    "lat": 17.1687735,
+    "lng": 79.5840068,
+    "type": "place_of_worship",
+    "name": "Chennakeshava Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.1781081,
+    "lng": 79.6066249,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.7413765,
+    "lng": 79.8977062,
+    "type": "place_of_worship",
+    "name": "RAMALAYAM TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 16.8412296,
+    "lng": 79.988663,
+    "type": "place_of_worship",
+    "name": "Rama Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8870253,
+    "lng": 79.7807446,
+    "type": "place_of_worship",
+    "name": "Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.9627314,
+    "lng": 79.9082374,
+    "type": "place_of_worship",
+    "name": "Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.1768543,
+    "lng": 79.6065942,
+    "type": "place_of_worship",
+    "name": "Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.2114684,
+    "lng": 79.5969065,
+    "type": "place_of_worship",
+    "name": "Sri Abhaya Anjaneya Swamy Temple -BALEMLA",
+    "name_en": null
+  },
+  {
+    "lat": 16.964779,
+    "lng": 79.9223098,
+    "type": "place_of_worship",
+    "name": "Sri Anjanaya Swami Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 17.1690129,
+    "lng": 79.5834719,
+    "type": "place_of_worship",
+    "name": "Sri Anjaneya Swami Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.3937174,
+    "lng": 79.664047,
+    "type": "place_of_worship",
+    "name": "Sri Venkateswara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.7639477,
+    "lng": 80.0247093,
+    "type": "place_of_worship",
+    "name": "Venkateswarla Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8882566,
+    "lng": 79.8773252,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 16.9611412,
+    "lng": 79.9090471,
+    "type": "place_of_worship",
+    "name": "shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.9621218,
+    "lng": 79.909545,
+    "type": "place_of_worship",
+    "name": "temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.9889139,
+    "lng": 79.9495637,
+    "type": "place_of_worship",
+    "name": "Ayyappa Swami Dhevalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.3923371,
+    "lng": 79.6651944,
+    "type": "place_of_worship",
+    "name": "Bodrai",
+    "name_en": null
+  },
+  {
+    "lat": 16.9980674,
+    "lng": 79.9729402,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 16.9609315,
+    "lng": 79.9119509,
+    "type": "place_of_worship",
+    "name": "Misama gudi",
+    "name_en": null
+  },
+  {
+    "lat": 17.3422812,
+    "lng": 79.7337873,
+    "type": "place_of_worship",
+    "name": "Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.9807848,
+    "lng": 79.9418272,
+    "type": "place_of_worship",
+    "name": "Ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 16.9988025,
+    "lng": 79.9640689,
+    "type": "place_of_worship",
+    "name": "Ramula Vari Gudi",
+    "name_en": null
+  },
+  {
+    "lat": 17.3922421,
+    "lng": 79.6669926,
+    "type": "place_of_worship",
+    "name": "Shivalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.392472,
+    "lng": 79.6668006,
+    "type": "place_of_worship",
+    "name": "Sri Anjaneya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.9870943,
+    "lng": 79.9493902,
+    "type": "place_of_worship",
+    "name": "Sri Jaggaih Swamy Sri Nagendra Swamy Sri Yellamma Thalli temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.3946783,
+    "lng": 79.6611036,
+    "type": "place_of_worship",
+    "name": "Sri Muthyalamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 16.8144551,
+    "lng": 79.9291719,
+    "type": "place_of_worship",
+    "name": "Swayambhu Shambu Lingeswar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.1658952,
+    "lng": 79.5443202,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.1707517,
+    "lng": 79.5389433,
+    "type": "place_of_worship",
+    "name": "church",
+    "name_en": null
+  },
+  {
+    "lat": 17.172395,
+    "lng": 79.5357026,
+    "type": "place_of_worship",
+    "name": "hamuman",
+    "name_en": null
+  },
+  {
+    "lat": 17.1712975,
+    "lng": 79.5376836,
+    "type": "place_of_worship",
+    "name": "hanuman tempel",
+    "name_en": null
+  },
+  {
+    "lat": 17.1718972,
+    "lng": 79.5365467,
+    "type": "place_of_worship",
+    "name": "lordshiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.1391683,
+    "lng": 79.6399863,
+    "type": "place_of_worship",
+    "name": "ramalayam",
+    "name_en": null
+  },
+  {
+    "lat": 17.1374833,
+    "lng": 79.6138031,
+    "type": "place_of_worship",
+    "name": "saibaba kalyana mandapam",
+    "name_en": null
+  },
+  {
+    "lat": 17.1373454,
+    "lng": 79.6140938,
+    "type": "place_of_worship",
+    "name": "saibaba temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.1706594,
+    "lng": 79.5375646,
+    "type": "place_of_worship",
+    "name": "sri ram temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.1409812,
+    "lng": 79.6166954,
+    "type": "place_of_worship",
+    "name": "sri venkateshwara  temple",
+    "name_en": null
+  },
+  {
+    "lat": 17.3340151,
+    "lng": 79.7311166,
+    "type": "place_of_worship",
+    "name": "ST.MARY'S CHURCH",
+    "name_en": null
+  },
+  {
+    "lat": 16.9993848,
+    "lng": 79.9621666,
+    "type": "market",
+    "name": "Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 17.1412345,
+    "lng": 79.6181248,
+    "type": "market",
+    "name": "suryapet  market  place",
+    "name_en": null
+  }
+]

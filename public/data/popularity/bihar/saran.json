@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Chapra Airfield",
+    "type": "airport",
+    "lat": 25.7826446,
+    "lng": 84.7630787,
+    "popularity": 2
+  },
+  {
+    "name": "chhath ghat",
+    "type": "beach",
+    "lat": 25.7258534,
+    "lng": 85.1805293,
+    "popularity": 1
+  },
+  {
+    "name": "Chapra Bus Stand",
+    "type": "bus_station",
+    "lat": 25.7836966,
+    "lng": 84.7331553,
+    "popularity": 2
+  },
+  {
+    "name": "City Style",
+    "type": "market",
+    "lat": 25.8531991,
+    "lng": 84.6357831,
+    "popularity": 1
+  },
+  {
+    "name": "Ekma Chatti",
+    "type": "market",
+    "lat": 25.9645714,
+    "lng": 84.5373429,
+    "popularity": 1
+  },
+  {
+    "name": "Hathua Market",
+    "type": "market",
+    "lat": 25.7783826,
+    "lng": 84.7424734,
+    "popularity": 1
+  },
+  {
+    "name": "Lakshmin store",
+    "type": "market",
+    "lat": 25.6984337,
+    "lng": 85.1658565,
+    "popularity": 1
+  },
+  {
+    "name": "Maheshwari chauk",
+    "type": "market",
+    "lat": 25.6932207,
+    "lng": 85.186134,
+    "popularity": 1
+  },
+  {
+    "name": "Chhapra Junction",
+    "type": "station",
+    "lat": 25.7872602,
+    "lng": 84.7250566,
+    "popularity": 2
+  },
+  {
+    "name": "Bharpura Pahleza Ghat Junction",
+    "type": "station",
+    "lat": 25.6996142,
+    "lng": 85.1352099,
+    "popularity": 2
+  },
+  {
+    "name": "Sonpur Junction",
+    "type": "station",
+    "lat": 25.6972618,
+    "lng": 85.1669651,
+    "popularity": 2
+  },
+  {
+    "name": "Nayagaon",
+    "type": "station",
+    "lat": 25.762793,
+    "lng": 85.0982194,
+    "popularity": 2
+  },
+  {
+    "name": "Dighwara",
+    "type": "station",
+    "lat": 25.7441541,
+    "lng": 85.0038851,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 25.7889735,
+    "lng": 84.7026625,
+    "popularity": 1
+  },
+  {
+    "name": "Kalyani Temple",
+    "type": "place_of_worship",
+    "lat": 25.7851536,
+    "lng": 84.7434349,
+    "popularity": 1
+  },
+  {
+    "name": "Mahadev Temple",
+    "type": "place_of_worship",
+    "lat": 25.7857246,
+    "lng": 84.749295,
+    "popularity": 1
+  },
+  {
+    "name": "Mahavir Temple",
+    "type": "place_of_worship",
+    "lat": 25.7770094,
+    "lng": 84.7528917,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Temple",
+    "type": "place_of_worship",
+    "lat": 25.7783357,
+    "lng": 84.7452548,
+    "popularity": 1
+  }
+]

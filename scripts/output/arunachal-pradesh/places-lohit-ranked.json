@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Tezu",
+    "type": "airport",
+    "lat": 27.9426344,
+    "lon": 96.1348731,
+    "wikidata": "Q6588390",
+    "sitelinks": 14,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Short arms firing range",
+    "type": "attraction",
+    "lat": 28.0129908,
+    "lon": 96.2040405,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APSTS Counter",
+    "type": "bus_station",
+    "lat": 27.9248086,
+    "lon": 96.1639168,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

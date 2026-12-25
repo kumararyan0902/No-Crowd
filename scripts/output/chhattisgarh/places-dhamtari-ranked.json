@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Dhamtari",
+    "type": "station",
+    "lat": 20.7151908,
+    "lon": 81.5510027,
+    "wikidata": "Q29026266",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chataud",
+    "type": "station",
+    "lat": 20.9905615,
+    "lon": 81.7316803,
+    "wikidata": "Q63356029",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kurud",
+    "type": "station",
+    "lat": 20.8496568,
+    "lon": 81.7006485,
+    "wikidata": "Q63356549",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sarsonpuri",
+    "type": "station",
+    "lat": 20.7811554,
+    "lon": 81.6386868,
+    "wikidata": "Q63360894",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sirry",
+    "type": "station",
+    "lat": 20.9496044,
+    "lon": 81.7225528,
+    "wikidata": "Q63360790",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Karneshwar Mahadev Temple, Sihawa Dhamtari",
+    "lat": 20.315531,
+    "lon": 81.927506,
+    "wikidata": "Q118112092",
+    "sitelinks": 1,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Sankat Mochan Hanuman Mandir",
+    "type": "worship",
+    "lat": 20.7100649,
+    "lon": 81.5483025,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "danteshwari mata mandir",
+    "type": "worship",
+    "lat": 20.3240065,
+    "lon": 81.8690707,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

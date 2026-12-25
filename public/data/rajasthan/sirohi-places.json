@@ -1,0 +1,674 @@
+[
+  {
+    "lat": 24.4936542,
+    "lng": 72.7808974,
+    "type": "airport",
+    "name": "Abu Road",
+    "name_en": null
+  },
+  {
+    "lat": 24.8952003,
+    "lng": 72.8469015,
+    "type": "airport",
+    "name": "Sirohi",
+    "name_en": null
+  },
+  {
+    "lat": 24.592433,
+    "lng": 72.7081876,
+    "type": "attraction",
+    "name": "Mount Abu",
+    "name_en": null
+  },
+  {
+    "lat": 24.5930417,
+    "lng": 72.7018901,
+    "type": "attraction",
+    "name": "Bayani rock",
+    "name_en": null
+  },
+  {
+    "lat": 24.5927839,
+    "lng": 72.7012645,
+    "type": "attraction",
+    "name": "Big rock",
+    "name_en": null
+  },
+  {
+    "lat": 24.5937548,
+    "lng": 72.7061227,
+    "type": "attraction",
+    "name": "Boat rides",
+    "name_en": null
+  },
+  {
+    "lat": 24.6601952,
+    "lng": 72.9317876,
+    "type": "attraction",
+    "name": "Meghrajji Sethiya Hathiwale",
+    "name_en": null
+  },
+  {
+    "lat": 24.4854612,
+    "lng": 72.7877398,
+    "type": "bus_station",
+    "name": "Bus Station Mount Abu",
+    "name_en": null
+  },
+  {
+    "lat": 24.5892391,
+    "lng": 72.7131264,
+    "type": "bus_station",
+    "name": "Mt Abu Bus",
+    "name_en": null
+  },
+  {
+    "lat": 25.1426154,
+    "lng": 73.0596116,
+    "type": "bus_station",
+    "name": "RSRTC Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 24.659248,
+    "lng": 72.9309222,
+    "type": "market",
+    "name": "Main market",
+    "name_en": null
+  },
+  {
+    "lat": 24.5940437,
+    "lng": 72.7100424,
+    "type": "museum",
+    "name": "Government Museum",
+    "name_en": null
+  },
+  {
+    "lat": 24.4812736,
+    "lng": 72.7852867,
+    "type": "station",
+    "name": "Abu Road",
+    "name_en": null
+  },
+  {
+    "lat": 24.7138224,
+    "lng": 72.9895061,
+    "type": "station",
+    "name": "Banas",
+    "name_en": null
+  },
+  {
+    "lat": 24.5958322,
+    "lng": 72.8868292,
+    "type": "station",
+    "name": "Bhimana",
+    "name_en": null
+  },
+  {
+    "lat": 24.7893617,
+    "lng": 73.038478,
+    "type": "station",
+    "name": "Pindwara",
+    "name_en": null
+  },
+  {
+    "lat": 24.8565919,
+    "lng": 73.0719761,
+    "type": "station",
+    "name": "Keshavganj",
+    "name_en": null
+  },
+  {
+    "lat": 24.6093056,
+    "lng": 72.7230556,
+    "type": "place_of_worship",
+    "name": "Dilwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.615589,
+    "lng": 72.7665303,
+    "type": "place_of_worship",
+    "name": "Achaleshwar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.9124734,
+    "lng": 72.6747907,
+    "type": "place_of_worship",
+    "name": "ब्रहमधाम कालन्द्री",
+    "name_en": null
+  },
+  {
+    "lat": 24.4825921,
+    "lng": 72.7831551,
+    "type": "place_of_worship",
+    "name": "Abu Road Gurudwara",
+    "name_en": null
+  },
+  {
+    "lat": 24.6091788,
+    "lng": 72.7249594,
+    "type": "place_of_worship",
+    "name": "Ambe Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.5397188,
+    "lng": 72.8421844,
+    "type": "station",
+    "name": "Kivarli",
+    "name_en": null
+  },
+  {
+    "lat": 24.4317886,
+    "lng": 72.7115342,
+    "type": "station",
+    "name": "Maval",
+    "name_en": null
+  },
+  {
+    "lat": 24.5029322,
+    "lng": 72.8036186,
+    "type": "station",
+    "name": "Morthala",
+    "name_en": null
+  },
+  {
+    "lat": 24.6598363,
+    "lng": 72.9328566,
+    "type": "station",
+    "name": "Swarupganj",
+    "name_en": null
+  },
+  {
+    "lat": 24.5811154,
+    "lng": 72.7394195,
+    "type": "place_of_worship",
+    "name": "Bhimali Mata Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.9033027,
+    "lng": 72.5657572,
+    "type": "place_of_worship",
+    "name": "Deveshwar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.4802428,
+    "lng": 72.7807169,
+    "type": "place_of_worship",
+    "name": "Gurunanak Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.6082989,
+    "lng": 72.7162202,
+    "type": "place_of_worship",
+    "name": "Gyan Gufa",
+    "name_en": null
+  },
+  {
+    "lat": 24.8962318,
+    "lng": 72.5723413,
+    "type": "place_of_worship",
+    "name": "Hanhuman Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.8930639,
+    "lng": 72.5700892,
+    "type": "place_of_worship",
+    "name": "Hanumaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.8994578,
+    "lng": 72.572937,
+    "type": "place_of_worship",
+    "name": "Hanumaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6084838,
+    "lng": 72.7255854,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.8998106,
+    "lng": 72.5660731,
+    "type": "place_of_worship",
+    "name": "Hanumanji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.8930203,
+    "lng": 72.5698975,
+    "type": "place_of_worship",
+    "name": "Jujar Bavsi",
+    "name_en": null
+  },
+  {
+    "lat": 24.9032772,
+    "lng": 72.5753356,
+    "type": "place_of_worship",
+    "name": "Khetlaji mandir noon",
+    "name_en": null
+  },
+  {
+    "lat": 24.8963873,
+    "lng": 72.5650261,
+    "type": "place_of_worship",
+    "name": "Khimaj Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6096122,
+    "lng": 72.7215945,
+    "type": "place_of_worship",
+    "name": "Kunwari Kanya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.8993132,
+    "lng": 72.5729103,
+    "type": "place_of_worship",
+    "name": "Ramdev Ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.910327,
+    "lng": 72.567925,
+    "type": "place_of_worship",
+    "name": "Sangeshwar Mahadev Mandir Noon",
+    "name_en": null
+  },
+  {
+    "lat": 24.8992815,
+    "lng": 72.5717515,
+    "type": "place_of_worship",
+    "name": "Thakur ji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.898847,
+    "lng": 72.574893,
+    "type": "place_of_worship",
+    "name": "Vejnath Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.8961705,
+    "lng": 72.5725732,
+    "type": "place_of_worship",
+    "name": "आशापुरा माताजी मंदिर",
+    "name_en": null
+  },
+  {
+    "lat": 24.6048937,
+    "lng": 72.7129209,
+    "type": "place_of_worship",
+    "name": "Adhar Devi",
+    "name_en": null
+  },
+  {
+    "lat": 24.6129063,
+    "lng": 72.7139753,
+    "type": "place_of_worship",
+    "name": "Agneshwar Ji",
+    "name_en": null
+  },
+  {
+    "lat": 24.7326335,
+    "lng": 72.4443567,
+    "type": "place_of_worship",
+    "name": "Arbuda Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7451287,
+    "lng": 72.4404375,
+    "type": "place_of_worship",
+    "name": "Bhual Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6027404,
+    "lng": 72.7163145,
+    "type": "place_of_worship",
+    "name": "Durga Devi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.6057573,
+    "lng": 72.7260231,
+    "type": "place_of_worship",
+    "name": "Goa Gaon Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.5887291,
+    "lng": 72.7108258,
+    "type": "place_of_worship",
+    "name": "Gurudwara Nanak Darshan",
+    "name_en": null
+  },
+  {
+    "lat": 24.6619797,
+    "lng": 72.9311651,
+    "type": "place_of_worship",
+    "name": "Hanuman Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.608248,
+    "lng": 72.7242622,
+    "type": "place_of_worship",
+    "name": "Kanch Ka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7323503,
+    "lng": 72.4448395,
+    "type": "place_of_worship",
+    "name": "Khetlaji mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6120638,
+    "lng": 72.7148051,
+    "type": "place_of_worship",
+    "name": "Krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.611181,
+    "lng": 72.7256631,
+    "type": "place_of_worship",
+    "name": "Lal Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7293209,
+    "lng": 72.4449241,
+    "type": "place_of_worship",
+    "name": "Maa Aashapura  Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.7457019,
+    "lng": 72.4468815,
+    "type": "place_of_worship",
+    "name": "Mahadev Temple Anapur",
+    "name_en": null
+  },
+  {
+    "lat": 24.7327097,
+    "lng": 72.4441354,
+    "type": "place_of_worship",
+    "name": "Mataji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7488552,
+    "lng": 72.4513795,
+    "type": "place_of_worship",
+    "name": "Momaji Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.6057702,
+    "lng": 72.7223236,
+    "type": "place_of_worship",
+    "name": "Pavneshwar Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7463231,
+    "lng": 72.4469579,
+    "type": "place_of_worship",
+    "name": "Ramdev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.5967865,
+    "lng": 72.7020357,
+    "type": "place_of_worship",
+    "name": "Red Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.6095448,
+    "lng": 72.7212922,
+    "type": "place_of_worship",
+    "name": "Sankatmochan Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7344028,
+    "lng": 72.4434749,
+    "type": "place_of_worship",
+    "name": "Shree Gogaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7349235,
+    "lng": 72.4431027,
+    "type": "place_of_worship",
+    "name": "Shree Ramdevji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.7351491,
+    "lng": 72.4432332,
+    "type": "place_of_worship",
+    "name": "Shree mahadev ji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.5918022,
+    "lng": 72.7088465,
+    "type": "place_of_worship",
+    "name": "Shri Dharadareshwar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.5924445,
+    "lng": 72.7070978,
+    "type": "place_of_worship",
+    "name": "Shri Duleshwar Mahadev Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.6057868,
+    "lng": 72.7184845,
+    "type": "place_of_worship",
+    "name": "Shri Somnath Mahadev Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.5933869,
+    "lng": 72.7121276,
+    "type": "place_of_worship",
+    "name": "St Saviour's Church",
+    "name_en": null
+  },
+  {
+    "lat": 24.730126,
+    "lng": 72.4389621,
+    "type": "place_of_worship",
+    "name": "Veer Bavasi Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6590993,
+    "lng": 72.9307361,
+    "type": "place_of_worship",
+    "name": "ambe maa temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.7315528,
+    "lng": 72.4439308,
+    "type": "place_of_worship",
+    "name": "shree hanuman mandir",
+    "name_en": null
+  },
+  {
+    "lat": 25.0371935,
+    "lng": 72.6799812,
+    "type": "place_of_worship",
+    "name": "Ashapura Balaji Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.5982694,
+    "lng": 72.7163563,
+    "type": "place_of_worship",
+    "name": "Budheswer mahadev",
+    "name_en": null
+  },
+  {
+    "lat": 24.5933229,
+    "lng": 72.7035419,
+    "type": "attraction",
+    "name": "Champaa cave",
+    "name_en": null
+  },
+  {
+    "lat": 24.6480024,
+    "lng": 72.7702541,
+    "type": "place_of_worship",
+    "name": "Dattatreya, charan paduka Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6092707,
+    "lng": 72.7238009,
+    "type": "place_of_worship",
+    "name": "Delwara Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.5915889,
+    "lng": 72.7080618,
+    "type": "place_of_worship",
+    "name": "Gateway to Paradise",
+    "name_en": null
+  },
+  {
+    "lat": 24.5941798,
+    "lng": 72.7078688,
+    "type": "attraction",
+    "name": "Gumamela Garden",
+    "name_en": null
+  },
+  {
+    "lat": 24.8874996,
+    "lng": 72.862345,
+    "type": "place_of_worship",
+    "name": "HANUMANJI TEMPLE",
+    "name_en": null
+  },
+  {
+    "lat": 24.594765,
+    "lng": 72.7080701,
+    "type": "attraction",
+    "name": "Horse Riding",
+    "name_en": null
+  },
+  {
+    "lat": 24.6507594,
+    "lng": 72.9253306,
+    "type": "place_of_worship",
+    "name": "Kuldevi mata temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.591648,
+    "lng": 72.7101341,
+    "type": "attraction",
+    "name": "Shantinvijayaji garden",
+    "name_en": null
+  },
+  {
+    "lat": 24.6552126,
+    "lng": 72.9259097,
+    "type": "place_of_worship",
+    "name": "Shitla Mata Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6081408,
+    "lng": 72.7308945,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 24.6179484,
+    "lng": 72.7660208,
+    "type": "place_of_worship",
+    "name": "Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.5932187,
+    "lng": 72.7008378,
+    "type": "attraction",
+    "name": "Sleeping Ghost rock",
+    "name_en": null
+  },
+  {
+    "lat": 24.7529183,
+    "lng": 72.716727,
+    "type": "place_of_worship",
+    "name": "Sri Pavapuri Jain Temple, Sirohi",
+    "name_en": null
+  },
+  {
+    "lat": 24.585235,
+    "lng": 72.6953497,
+    "type": "attraction",
+    "name": "Sunset Point",
+    "name_en": null
+  },
+  {
+    "lat": 24.5926698,
+    "lng": 72.7031429,
+    "type": "attraction",
+    "name": "Toad Rock",
+    "name_en": null
+  },
+  {
+    "lat": 24.5990067,
+    "lng": 72.7085458,
+    "type": "place_of_worship",
+    "name": "Universal peace hall Brahma Kumaris",
+    "name_en": null
+  },
+  {
+    "lat": 24.6433418,
+    "lng": 72.7785596,
+    "type": "attraction",
+    "name": "Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 24.6093442,
+    "lng": 72.7229398,
+    "type": "attraction",
+    "name": "Vimala-Vasahi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.6598069,
+    "lng": 72.9322028,
+    "type": "place_of_worship",
+    "name": "chamunda mata mandir",
+    "name_en": null
+  }
+]

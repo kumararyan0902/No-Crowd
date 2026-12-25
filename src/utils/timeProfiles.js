@@ -1,6 +1,72 @@
 import { haversineKm } from './geoHelpers.js';
 
 export const CHIP_GROUPS = ['Sights', 'Markets', 'Travel'];
+export const ALL_FILTER = 'All';
+export const FILTER_GROUPS = [ALL_FILTER, ...CHIP_GROUPS];
+export const MAX_GLOW_PLACES_PER_CATEGORY = 40;
+
+const LANDMARK_SOURCE_TYPES = new Set([
+  'attraction',
+  'museum',
+  'beach',
+  'park',
+  'mall',
+  'market',
+  'marketplace',
+  'airport',
+  'station',
+  'bus_station',
+  'highway',
+]);
+
+export function isCrowdHub(spot) {
+  if (!spot) return false;
+  if (Boolean(spot.isHub)) return true;
+  const srcType = String(spot.sourceType || spot.type || '').trim().toLowerCase();
+  if (srcType === 'highway') return true;
+  return Boolean(spot.isListed) && Number(spot.popularity) >= 3;
+}
+
+function getNextCalmerWindow(spot, selectedDate, selectedHour) {
+  if (!spot) return null;
+  const startHour = Math.max(6, Math.floor(Number(selectedHour) || 0));
+  if (startHour >= 21) return null;
+
+  const dayScore = Number(
+    spot.dayScore ?? spot.crowd_score ?? spot.base_crowd_score ?? spot.timeScore ?? 40
+  );
+  const category = spot.category || spot.profileType;
+  const currentScore = Number(spot.timeScore ?? computeTimeScore(dayScore, category, startHour));
+
+  let laterMinScore = Infinity;
+  for (let h = startHour + 1; h <= 21; h++) {
+    const s = computeTimeScore(dayScore, category, h);
+    if (s < laterMinScore) laterMinScore = s;
+  }
+  if (!Number.isFinite(laterMinScore) || laterMinScore >= currentScore) {
+    return null;
+  }
+
+  const rawBestTime = computeBestTime({
+    dayScore,
+    category,
+    selectedDate,
+    todayStr: selectedDate,
+    realCurrentHour: startHour,
+  });
+  const windowText = rawBestTime.includes(': ')
+    ? rawBestTime.split(': ').slice(1).join(': ').trim()
+    : '';
+  if (
+    !windowText ||
+    windowText === 'any time' ||
+    windowText === 'visit tomorrow' ||
+    windowText.startsWith('now until')
+  ) {
+    return null;
+  }
+  return windowText.charAt(0).toUpperCase() + windowText.slice(1);
+}
 
 export const TIME_MULTIPLIERS = {
   temple: {
@@ -503,6 +569,8 @@ export function buildPanelSections({
       busiestRows: [],
       calmRows: [],
       calmEmptyText: '',
+      hideCalmSection: false,
+      isGoLaterFallback: false,
     };
   }
 
@@ -514,7 +582,7 @@ export function buildPanelSections({
 
   const groupListedNamed = (timeScoredHotspots || []).filter(
     (spot) =>
-      spot.chipGroup === activeChip &&
+      (activeChip === ALL_FILTER || spot.chipGroup === activeChip) &&
       Boolean(spot.isListed) &&
       Boolean(spot.isNamed)
   );
@@ -527,6 +595,8 @@ export function buildPanelSections({
       busiestRows: [],
       calmRows: [],
       calmEmptyText: '',
+      hideCalmSection: false,
+      isGoLaterFallback: false,
     };
   }
 
@@ -555,6 +625,8 @@ export function buildPanelSections({
       busiestEmptyText,
       calmRows: [],
       calmEmptyText: 'Most places are closed or quiet now',
+      hideCalmSection: false,
+      isGoLaterFallback: false,
     };
   }
 
@@ -568,27 +640,134 @@ export function buildPanelSections({
     })
     .slice(0, 2);
 
+  if (calmRows.length > 0) {
+    return {
+      mode: 'ready',
+      busiestHeading,
+      calmHeading,
+      busiestRows,
+      busiestEmptyText,
+      calmRows,
+      calmEmptyText: '',
+      hideCalmSection: false,
+      isGoLaterFallback: false,
+    };
+  }
+
+  // Nothing is truly calm: replace with "Go later" showing up to 3 well-known places
+  // with their next calmer window using the existing Best time logic; hide if none has one.
+  const goLaterRows = [...groupListedNamed]
+    .sort((a, b) => {
+      const popDiff = Number(b.popularity || 0) - Number(a.popularity || 0);
+      if (popDiff !== 0) return popDiff;
+      if (b.timeScore !== a.timeScore) return b.timeScore - a.timeScore;
+      return String(a.place_name).localeCompare(String(b.place_name));
+    })
+    .map((spot) => ({
+      ...spot,
+      nextCalmerTime: getNextCalmerWindow(spot, selectedDate, selectedHour),
+    }))
+    .filter((spot) => Boolean(spot.nextCalmerTime))
+    .slice(0, 3);
+
+  if (goLaterRows.length > 0) {
+    return {
+      mode: 'ready',
+      busiestHeading,
+      calmHeading: 'Go later',
+      busiestRows,
+      busiestEmptyText,
+      calmRows: goLaterRows,
+      calmEmptyText: '',
+      hideCalmSection: false,
+      isGoLaterFallback: true,
+    };
+  }
+
   return {
     mode: 'ready',
     busiestHeading,
-    calmHeading,
+    calmHeading: '',
     busiestRows,
     busiestEmptyText,
-    calmRows,
-    calmEmptyText: calmRows.length === 0 ? 'Nothing calm at this hour' : '',
+    calmRows: [],
+    calmEmptyText: '',
+    hideCalmSection: true,
+    isGoLaterFallback: false,
   };
 }
 
 /**
- * Scales point-heatmap intensity by clamp(maxListedTimeScore / 85, 0.1, 1), or 1 if none listed.
+ * Selects up to maxCount best-known places in a category for heatmap glow rendering,
+ * always including crowd hubs and an optional selectedId.
  */
-export function computeHeatmapIntensityScale(spots = []) {
-  const listed = (spots || []).filter((spot) => Boolean(spot?.isListed));
-  if (listed.length === 0) return 1;
-  let maxScore = 0;
-  for (const spot of listed) {
-    const score = Number(spot.timeScore ?? spot.crowd_score ?? 0);
-    if (score > maxScore) maxScore = score;
+export function selectHeatmapGlowPlaces(
+  spots = [],
+  maxCount = MAX_GLOW_PLACES_PER_CATEGORY,
+  options = {}
+) {
+  const limit = Math.max(0, Math.floor(Number(maxCount) || 0));
+  if (!Array.isArray(spots) || spots.length === 0) return [];
+
+  const valid = spots.filter(
+    (spot) => spot && Number.isFinite(Number(spot.lat)) && Number.isFinite(Number(spot.lng))
+  );
+  if (valid.length === 0) return [];
+
+  const getKey = (spot) => String(spot.id ?? spot.place_name ?? '');
+  const selectedId =
+    options?.selectedId != null && options.selectedId !== ''
+      ? String(options.selectedId)
+      : null;
+
+  const isLandmark = (spot) => {
+    const srcType = String(spot.sourceType || spot.type || '').trim().toLowerCase();
+    return LANDMARK_SOURCE_TYPES.has(srcType);
+  };
+
+  const ranked = [...valid].sort((a, b) => {
+    const listedDiff = Number(Boolean(b.isListed)) - Number(Boolean(a.isListed));
+    if (listedDiff !== 0) return listedDiff;
+    const popDiff = Number(b.popularity || 0) - Number(a.popularity || 0);
+    if (popDiff !== 0) return popDiff;
+    const namedDiff = Number(Boolean(b.isNamed)) - Number(Boolean(a.isNamed));
+    if (namedDiff !== 0) return namedDiff;
+    const landmarkDiff = Number(isLandmark(b)) - Number(isLandmark(a));
+    if (landmarkDiff !== 0) return landmarkDiff;
+    const scoreDiff =
+      Number(b.timeScore ?? b.crowd_score ?? 0) - Number(a.timeScore ?? a.crowd_score ?? 0);
+    if (scoreDiff !== 0) return scoreDiff;
+    return String(a.place_name || '').localeCompare(String(b.place_name || ''));
+  });
+
+  const picked = [];
+  const pickedKeys = new Set();
+
+  // Always include crowd hubs
+  for (const spot of ranked) {
+    if (!isCrowdHub(spot)) continue;
+    const key = getKey(spot);
+    if (pickedKeys.has(key)) continue;
+    pickedKeys.add(key);
+    picked.push(spot);
   }
-  return Math.max(0.1, Math.min(1, maxScore / 85));
+
+  // Fill remaining slots up to limit with best-known places
+  for (const spot of ranked) {
+    if (picked.length >= limit) break;
+    const key = getKey(spot);
+    if (pickedKeys.has(key)) continue;
+    pickedKeys.add(key);
+    picked.push(spot);
+  }
+
+  // Always include selected place even if outside the top limit
+  if (selectedId && !pickedKeys.has(selectedId)) {
+    const selectedSpot = valid.find((spot) => getKey(spot) === selectedId);
+    if (selectedSpot) {
+      picked.push(selectedSpot);
+    }
+  }
+
+  return picked;
 }

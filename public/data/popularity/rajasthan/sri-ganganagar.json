@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Lalgarh Airstrip",
+    "type": "airport",
+    "lat": 29.8505883,
+    "lng": 74.025958,
+    "popularity": 2
+  },
+  {
+    "name": "Anupgarh Fort",
+    "type": "attraction",
+    "lat": 29.1895779,
+    "lng": 73.2099444,
+    "popularity": 1
+  },
+  {
+    "name": "Kishan Chand Sita Ram",
+    "type": "attraction",
+    "lat": 29.8402054,
+    "lng": 73.4530059,
+    "popularity": 1
+  },
+  {
+    "name": "Sadul Shahar",
+    "type": "bus_station",
+    "lat": 29.9089805,
+    "lng": 74.1763847,
+    "popularity": 2
+  },
+  {
+    "name": "Krishi Upaj Mandi Samiti",
+    "type": "market",
+    "lat": 29.5262039,
+    "lng": 73.4476639,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 29.9134812,
+    "lng": 73.8701595,
+    "popularity": 1
+  },
+  {
+    "name": "Ridhi Sidhi Mall",
+    "type": "market",
+    "lat": 29.8933426,
+    "lng": 73.8965709,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Ganganagar sub mandi yard",
+    "type": "market",
+    "lat": 29.8791185,
+    "lng": 73.9326765,
+    "popularity": 1
+  },
+  {
+    "name": "धान मंडी (Grains)",
+    "type": "market",
+    "lat": 29.8461431,
+    "lng": 74.0307414,
+    "popularity": 1
+  },
+  {
+    "name": "Anupgarh",
+    "type": "station",
+    "lat": 29.1967444,
+    "lng": 73.2046162,
+    "popularity": 2
+  },
+  {
+    "name": "Sarupsar Junction",
+    "type": "station",
+    "lat": 29.3549028,
+    "lng": 73.7005694,
+    "popularity": 2
+  },
+  {
+    "name": "Biradhwal",
+    "type": "station",
+    "lat": 29.1744875,
+    "lng": 73.8965688,
+    "popularity": 2
+  },
+  {
+    "name": "Sriganganagar Junction",
+    "type": "station",
+    "lat": 29.9319645,
+    "lng": 73.8723448,
+    "popularity": 2
+  },
+  {
+    "name": "Suratgarh Junction",
+    "type": "station",
+    "lat": 29.3233801,
+    "lng": 73.907064,
+    "popularity": 2
+  },
+  {
+    "name": "Gurudwara Buddha Johad",
+    "type": "place_of_worship",
+    "lat": 29.284234,
+    "lng": 73.384223,
+    "popularity": 2
+  },
+  {
+    "name": "15bb",
+    "type": "place_of_worship",
+    "lat": 29.7318832,
+    "lng": 73.7009435,
+    "popularity": 1
+  },
+  {
+    "name": "Balaji dham",
+    "type": "place_of_worship",
+    "lat": 29.8989577,
+    "lng": 73.8934521,
+    "popularity": 1
+  },
+  {
+    "name": "Khatu Shyam Mandir",
+    "type": "place_of_worship",
+    "lat": 29.900261,
+    "lng": 73.8943671,
+    "popularity": 1
+  },
+  {
+    "name": "Maa Chintpurni Durga Mandir",
+    "type": "place_of_worship",
+    "lat": 29.9002668,
+    "lng": 73.8931277,
+    "popularity": 1
+  }
+]

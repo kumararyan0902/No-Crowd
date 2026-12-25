@@ -1,0 +1,1430 @@
+[
+  {
+    "lat": 34.13526,
+    "lng": 77.5470913,
+    "type": "airport",
+    "name": "Leh Kushok Bakula Rimpochee Airport",
+    "name_en": null
+  },
+  {
+    "lat": 32.9408415,
+    "lng": 79.2098842,
+    "type": "airport",
+    "name": "Fukche Advanced Landing Ground",
+    "name_en": null
+  },
+  {
+    "lat": 34.1298036,
+    "lng": 77.5549494,
+    "type": "airport",
+    "name": "IAF helicopter base",
+    "name_en": null
+  },
+  {
+    "lat": 33.8385806,
+    "lng": 78.324187,
+    "type": "airport",
+    "name": "Parma Valley ALG",
+    "name_en": null
+  },
+  {
+    "lat": 34.0834952,
+    "lng": 77.6112224,
+    "type": "airport",
+    "name": "Sindhu Ghat Heliport",
+    "name_en": null
+  },
+  {
+    "lat": 34.1659475,
+    "lng": 77.5862029,
+    "type": "attraction",
+    "name": "Leh Palace",
+    "name_en": null
+  },
+  {
+    "lat": 33.3111111,
+    "lng": 77.9897222,
+    "type": "attraction",
+    "name": "Tso Kar",
+    "name_en": null
+  },
+  {
+    "lat": 34.0730265,
+    "lng": 77.5486514,
+    "type": "attraction",
+    "name": "Stok Palace",
+    "name_en": null
+  },
+  {
+    "lat": 33.1069444,
+    "lng": 78.3041667,
+    "type": "attraction",
+    "name": "Kiāgar Tso",
+    "name_en": null
+  },
+  {
+    "lat": 34.1853897,
+    "lng": 77.567228,
+    "type": "attraction",
+    "name": "Chham Kangri / Bakula Peak",
+    "name_en": null
+  },
+  {
+    "lat": 34.1561126,
+    "lng": 77.5834375,
+    "type": "bus_station",
+    "name": "Local Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 34.1567977,
+    "lng": 77.5829019,
+    "type": "bus_station",
+    "name": "New Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 34.1433322,
+    "lng": 77.5861119,
+    "type": "bus_station",
+    "name": "New share taxi stand",
+    "name_en": null
+  },
+  {
+    "lat": 34.1578121,
+    "lng": 77.5852545,
+    "type": "market",
+    "name": "KiguTak Market",
+    "name_en": null
+  },
+  {
+    "lat": 34.1655223,
+    "lng": 77.583286,
+    "type": "market",
+    "name": "Tibetan Refugee Market",
+    "name_en": null
+  },
+  {
+    "lat": 34.1634319,
+    "lng": 77.58389,
+    "type": "market",
+    "name": "Tibetian Market",
+    "name_en": null
+  },
+  {
+    "lat": 34.1621349,
+    "lng": 77.5839805,
+    "type": "market",
+    "name": "Tibetian Market Main Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 34.1539777,
+    "lng": 77.573246,
+    "type": "market",
+    "name": "Veg & Fruit Market",
+    "name_en": null
+  },
+  {
+    "lat": 34.1652367,
+    "lng": 77.5848945,
+    "type": "museum",
+    "name": "Central Asian Museum",
+    "name_en": null
+  },
+  {
+    "lat": 34.1390963,
+    "lng": 77.5411863,
+    "type": "museum",
+    "name": "Hall of Fame",
+    "name_en": null
+  },
+  {
+    "lat": 34.17546,
+    "lng": 77.5851025,
+    "type": "museum",
+    "name": "Ladakh House",
+    "name_en": null
+  },
+  {
+    "lat": 34.0385266,
+    "lng": 77.2038383,
+    "type": "museum",
+    "name": "Serzo Museum",
+    "name_en": null
+  },
+  {
+    "lat": 34.0563614,
+    "lng": 77.6672279,
+    "type": "museum",
+    "name": "Thiksey Museum",
+    "name_en": null
+  },
+  {
+    "lat": 34.0565625,
+    "lng": 77.6667387,
+    "type": "place_of_worship",
+    "name": "Thiksey Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.9126881,
+    "lng": 77.7031542,
+    "type": "place_of_worship",
+    "name": "Hemis Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1255108,
+    "lng": 77.5262396,
+    "type": "place_of_worship",
+    "name": "Spituk Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.9666667,
+    "lng": 77.8,
+    "type": "place_of_worship",
+    "name": "Chemrey Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 33.9076098,
+    "lng": 76.8292578,
+    "type": "place_of_worship",
+    "name": "Lingshed Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1865107,
+    "lng": 77.4894777,
+    "type": "place_of_worship",
+    "name": "Phyang Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 34.0056214,
+    "lng": 77.8202111,
+    "type": "place_of_worship",
+    "name": "Takthog Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1741844,
+    "lng": 77.5855914,
+    "type": "place_of_worship",
+    "name": "Samkar Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.16742,
+    "lng": 77.59032,
+    "type": "place_of_worship",
+    "name": "Namgyal Tsemo Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 34.0051082,
+    "lng": 77.6849473,
+    "type": "place_of_worship",
+    "name": "Stakna Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.0657621,
+    "lng": 77.5420402,
+    "type": "place_of_worship",
+    "name": "Stok Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1643941,
+    "lng": 77.5846958,
+    "type": "place_of_worship",
+    "name": "Soma Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1753272,
+    "lng": 77.5828572,
+    "type": "place_of_worship",
+    "name": "Yurthung Gyalmo",
+    "name_en": null
+  },
+  {
+    "lat": 33.8659809,
+    "lng": 77.6593862,
+    "type": "place_of_worship",
+    "name": "Do Nak Chan",
+    "name_en": null
+  },
+  {
+    "lat": 34.165245,
+    "lng": 77.5851214,
+    "type": "place_of_worship",
+    "name": "Gurdwara",
+    "name_en": null
+  },
+  {
+    "lat": 33.8671344,
+    "lng": 77.6607136,
+    "type": "place_of_worship",
+    "name": "Gyalu Tungkar",
+    "name_en": null
+  },
+  {
+    "lat": 34.1737628,
+    "lng": 77.5749375,
+    "type": "place_of_worship",
+    "name": "Shanti Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 33.867049,
+    "lng": 77.6723782,
+    "type": "place_of_worship",
+    "name": "Tandin",
+    "name_en": null
+  },
+  {
+    "lat": 34.165787,
+    "lng": 77.5879478,
+    "type": "place_of_worship",
+    "name": "Chandazik Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1863223,
+    "lng": 77.593812,
+    "type": "place_of_worship",
+    "name": "Mandala",
+    "name_en": null
+  },
+  {
+    "lat": 34.1687321,
+    "lng": 77.585267,
+    "type": "place_of_worship",
+    "name": "Prayer Wheel",
+    "name_en": null
+  },
+  {
+    "lat": 34.162954,
+    "lng": 77.5868897,
+    "type": "place_of_worship",
+    "name": "Prayer Wheel",
+    "name_en": null
+  },
+  {
+    "lat": 34.1816912,
+    "lng": 77.584061,
+    "type": "place_of_worship",
+    "name": "Tisuru Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1712289,
+    "lng": 77.5795757,
+    "type": "place_of_worship",
+    "name": "Gomang Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1650577,
+    "lng": 77.5856005,
+    "type": "place_of_worship",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 33.9400727,
+    "lng": 77.7607523,
+    "type": "place_of_worship",
+    "name": "Kharu Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1137133,
+    "lng": 77.5899189,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 34.1474402,
+    "lng": 77.5847692,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 33.9226474,
+    "lng": 77.7460543,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 33.9213465,
+    "lng": 77.7428337,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 33.9291429,
+    "lng": 77.7313709,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 34.1653336,
+    "lng": 77.5850034,
+    "type": "place_of_worship",
+    "name": "Masjid Shareef",
+    "name_en": null
+  },
+  {
+    "lat": 34.0755393,
+    "lng": 77.6449432,
+    "type": "place_of_worship",
+    "name": "Naropa Photang",
+    "name_en": null
+  },
+  {
+    "lat": 34.0705202,
+    "lng": 77.6327831,
+    "type": "place_of_worship",
+    "name": "Shey Bodh Montessori",
+    "name_en": null
+  },
+  {
+    "lat": 34.14829,
+    "lng": 77.5557849,
+    "type": "place_of_worship",
+    "name": "St. Peters Catholic Church",
+    "name_en": null
+  },
+  {
+    "lat": 34.1880022,
+    "lng": 77.5936166,
+    "type": "attraction",
+    "name": "Stupa Viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 34.1672708,
+    "lng": 77.5899355,
+    "type": "place_of_worship",
+    "name": "Tsemo Maitreya Temple",
+    "name_en": null
+  },
+  {
+    "lat": 34.0793965,
+    "lng": 77.6435863,
+    "type": "place_of_worship",
+    "name": "1000 arms Chenrezig Tample",
+    "name_en": null
+  },
+  {
+    "lat": 34.1880627,
+    "lng": 77.5917915,
+    "type": "place_of_worship",
+    "name": "3 Stupas",
+    "name_en": null
+  },
+  {
+    "lat": 34.0762046,
+    "lng": 77.6415483,
+    "type": "place_of_worship",
+    "name": "Ancient Stupas field",
+    "name_en": null
+  },
+  {
+    "lat": 32.6699248,
+    "lng": 78.5958932,
+    "type": "place_of_worship",
+    "name": "Chumur Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 32.6612954,
+    "lng": 78.576612,
+    "type": "place_of_worship",
+    "name": "Chumur Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1610623,
+    "lng": 77.5824717,
+    "type": "place_of_worship",
+    "name": "Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.8058919,
+    "lng": 78.5856904,
+    "type": "place_of_worship",
+    "name": "Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1916705,
+    "lng": 77.3758776,
+    "type": "place_of_worship",
+    "name": "Gurdwara Pathar Sahib",
+    "name_en": null
+  },
+  {
+    "lat": 33.8578121,
+    "lng": 77.6283465,
+    "type": "attraction",
+    "name": "Gyuncho La",
+    "name_en": null
+  },
+  {
+    "lat": 34.2371895,
+    "lng": 77.6142467,
+    "type": "attraction",
+    "name": "KHARDUNGLA TOP",
+    "name_en": null
+  },
+  {
+    "lat": 34.1811188,
+    "lng": 77.5886699,
+    "type": "place_of_worship",
+    "name": "Korean Temple",
+    "name_en": null
+  },
+  {
+    "lat": 33.3026049,
+    "lng": 78.500073,
+    "type": "place_of_worship",
+    "name": "Mahe Nunnery",
+    "name_en": null
+  },
+  {
+    "lat": 34.1531267,
+    "lng": 77.5838023,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 34.0512038,
+    "lng": 77.6676204,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 33.8870784,
+    "lng": 77.4234617,
+    "type": "place_of_worship",
+    "name": "Markha Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.170744,
+    "lng": 77.5781552,
+    "type": "place_of_worship",
+    "name": "Prayer Wheel",
+    "name_en": null
+  },
+  {
+    "lat": 34.1761198,
+    "lng": 77.5840788,
+    "type": "place_of_worship",
+    "name": "Prayer wheel",
+    "name_en": null
+  },
+  {
+    "lat": 34.1723334,
+    "lng": 77.590401,
+    "type": "place_of_worship",
+    "name": "Prayer wheel",
+    "name_en": null
+  },
+  {
+    "lat": 33.2229602,
+    "lng": 78.3149559,
+    "type": "attraction",
+    "name": "Puga Hot Spring",
+    "name_en": null
+  },
+  {
+    "lat": 34.0688475,
+    "lng": 77.632978,
+    "type": "place_of_worship",
+    "name": "SH Hamdan Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 34.1257566,
+    "lng": 77.6273912,
+    "type": "place_of_worship",
+    "name": "Saboo Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1872399,
+    "lng": 77.5862375,
+    "type": "place_of_worship",
+    "name": "Stone carved buddha",
+    "name_en": null
+  },
+  {
+    "lat": 34.1729141,
+    "lng": 77.5852099,
+    "type": "place_of_worship",
+    "name": "Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1707073,
+    "lng": 77.5921097,
+    "type": "place_of_worship",
+    "name": "Stupas",
+    "name_en": null
+  },
+  {
+    "lat": 34.1161439,
+    "lng": 77.0883156,
+    "type": "place_of_worship",
+    "name": "Sumda Chemno Gonpa",
+    "name_en": null
+  },
+  {
+    "lat": 33.3616169,
+    "lng": 78.0247896,
+    "type": "place_of_worship",
+    "name": "Thukje Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 34.1673673,
+    "lng": 77.590073,
+    "type": "place_of_worship",
+    "name": "Tsemo Goenkhang",
+    "name_en": null
+  },
+  {
+    "lat": 33.1381232,
+    "lng": 77.818211,
+    "type": "attraction",
+    "name": "Wayland (Natural Wind Sculptures)",
+    "name_en": null
+  },
+  {
+    "lat": 34.0983393,
+    "lng": 77.5985993,
+    "type": "place_of_worship",
+    "name": "Yungdrung Lhatse Bön Gonpa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1752354,
+    "lng": 77.5905161,
+    "type": "place_of_worship",
+    "name": "7 stupas",
+    "name_en": null
+  },
+  {
+    "lat": 33.6268558,
+    "lng": 77.7617144,
+    "type": "attraction",
+    "name": "Ancient wall",
+    "name_en": null
+  },
+  {
+    "lat": 34.0964304,
+    "lng": 77.6015774,
+    "type": "attraction",
+    "name": "Arch & Buddhist writtings on stone",
+    "name_en": null
+  },
+  {
+    "lat": 34.1270313,
+    "lng": 77.614719,
+    "type": "place_of_worship",
+    "name": "Ayu Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.2243449,
+    "lng": 77.2765768,
+    "type": "place_of_worship",
+    "name": "Basgo Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.3574105,
+    "lng": 78.3690752,
+    "type": "attraction",
+    "name": "Cake Mountains",
+    "name_en": null
+  },
+  {
+    "lat": 34.1046852,
+    "lng": 77.5986936,
+    "type": "place_of_worship",
+    "name": "Central Institute Of Buddhist Studies",
+    "name_en": null
+  },
+  {
+    "lat": 34.1907302,
+    "lng": 77.3759213,
+    "type": "attraction",
+    "name": "Chardi Kala",
+    "name_en": null
+  },
+  {
+    "lat": 33.9590737,
+    "lng": 77.789021,
+    "type": "place_of_worship",
+    "name": "Chemre Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.3638172,
+    "lng": 78.3419305,
+    "type": "place_of_worship",
+    "name": "Chumathang Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.5094646,
+    "lng": 77.5050603,
+    "type": "place_of_worship",
+    "name": "Dad Gonpa",
+    "name_en": null
+  },
+  {
+    "lat": 32.6836453,
+    "lng": 79.4352975,
+    "type": "attraction",
+    "name": "Demchock Hot Spring",
+    "name_en": null
+  },
+  {
+    "lat": 33.1853957,
+    "lng": 77.7831084,
+    "type": "attraction",
+    "name": "Dinosaur Mountain",
+    "name_en": null
+  },
+  {
+    "lat": 33.2476637,
+    "lng": 77.8434906,
+    "type": "attraction",
+    "name": "Dry Lake Bed",
+    "name_en": null
+  },
+  {
+    "lat": 33.3280399,
+    "lng": 78.8482762,
+    "type": "place_of_worship",
+    "name": "Gandpa Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.8902378,
+    "lng": 77.7670271,
+    "type": "attraction",
+    "name": "Gompa and mani wall!!",
+    "name_en": null
+  },
+  {
+    "lat": 34.2079362,
+    "lng": 77.4336565,
+    "type": "place_of_worship",
+    "name": "Gonpa",
+    "name_en": null
+  },
+  {
+    "lat": 33.9147542,
+    "lng": 77.693732,
+    "type": "attraction",
+    "name": "Gotsang Phuk",
+    "name_en": null
+  },
+  {
+    "lat": 34.1363206,
+    "lng": 77.504447,
+    "type": "attraction",
+    "name": "Ice Hockey Lake",
+    "name_en": null
+  },
+  {
+    "lat": 33.875509,
+    "lng": 77.6348763,
+    "type": "place_of_worship",
+    "name": "Jomo Shukpa",
+    "name_en": null
+  },
+  {
+    "lat": 33.0942225,
+    "lng": 77.7344175,
+    "type": "attraction",
+    "name": "Kangla Arch",
+    "name_en": null
+  },
+  {
+    "lat": 34.278101,
+    "lng": 77.6048274,
+    "type": "place_of_worship",
+    "name": "Khardung-La Chorten.",
+    "name_en": null
+  },
+  {
+    "lat": 33.9621269,
+    "lng": 77.8450736,
+    "type": "place_of_worship",
+    "name": "Khaspang Ritrod",
+    "name_en": null
+  },
+  {
+    "lat": 34.05747,
+    "lng": 77.6663771,
+    "type": "place_of_worship",
+    "name": "Large Prayer Wheel",
+    "name_en": null
+  },
+  {
+    "lat": 33.6711075,
+    "lng": 77.7314675,
+    "type": "attraction",
+    "name": "Mani walls!!",
+    "name_en": null
+  },
+  {
+    "lat": 34.1571801,
+    "lng": 77.5850231,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 33.9092143,
+    "lng": 77.6981395,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 34.0536226,
+    "lng": 77.6656599,
+    "type": "place_of_worship",
+    "name": "Mani-wall",
+    "name_en": null
+  },
+  {
+    "lat": 34.1596878,
+    "lng": 77.5862428,
+    "type": "attraction",
+    "name": "Mani-wall and gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.0438882,
+    "lng": 77.3926267,
+    "type": "place_of_worship",
+    "name": "Maniwall",
+    "name_en": null
+  },
+  {
+    "lat": 34.0363413,
+    "lng": 77.3393147,
+    "type": "place_of_worship",
+    "name": "Maniwall",
+    "name_en": null
+  },
+  {
+    "lat": 33.9988346,
+    "lng": 77.6309812,
+    "type": "place_of_worship",
+    "name": "Matho Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1908504,
+    "lng": 77.3761812,
+    "type": "attraction",
+    "name": "Nanak Hill",
+    "name_en": null
+  },
+  {
+    "lat": 33.8210504,
+    "lng": 78.6087514,
+    "type": "attraction",
+    "name": "Pangong Lake",
+    "name_en": null
+  },
+  {
+    "lat": 33.0476294,
+    "lng": 77.3359412,
+    "type": "attraction",
+    "name": "Phritse La",
+    "name_en": null
+  },
+  {
+    "lat": 33.143797,
+    "lng": 78.3570511,
+    "type": "place_of_worship",
+    "name": "Prayer Flags",
+    "name_en": null
+  },
+  {
+    "lat": 34.1767503,
+    "lng": 77.5785704,
+    "type": "place_of_worship",
+    "name": "Prayer wheel",
+    "name_en": null
+  },
+  {
+    "lat": 34.1736392,
+    "lng": 77.5853573,
+    "type": "place_of_worship",
+    "name": "Prayer wheel",
+    "name_en": null
+  },
+  {
+    "lat": 33.2227622,
+    "lng": 78.326382,
+    "type": "attraction",
+    "name": "Puga Geothermal Valley",
+    "name_en": null
+  },
+  {
+    "lat": 33.6560293,
+    "lng": 77.7359829,
+    "type": "attraction",
+    "name": "Ram horns!!",
+    "name_en": null
+  },
+  {
+    "lat": 33.6265381,
+    "lng": 77.7606997,
+    "type": "attraction",
+    "name": "Rumtse old gompa walls!!",
+    "name_en": null
+  },
+  {
+    "lat": 34.096067,
+    "lng": 77.6177183,
+    "type": "place_of_worship",
+    "name": "Sambodhi Retreat Centre",
+    "name_en": null
+  },
+  {
+    "lat": 33.9889184,
+    "lng": 78.1075097,
+    "type": "place_of_worship",
+    "name": "Shachukul Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.8659395,
+    "lng": 77.6762917,
+    "type": "place_of_worship",
+    "name": "Shang Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1453658,
+    "lng": 77.5669907,
+    "type": "place_of_worship",
+    "name": "Skalzangling Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.8213803,
+    "lng": 77.6852383,
+    "type": "place_of_worship",
+    "name": "Skidchen Taktsan",
+    "name_en": null
+  },
+  {
+    "lat": 33.9834574,
+    "lng": 77.5277767,
+    "type": "attraction",
+    "name": "SlynteR la Pass (5007m)",
+    "name_en": null
+  },
+  {
+    "lat": 34.0666234,
+    "lng": 77.5438051,
+    "type": "place_of_worship",
+    "name": "Stok Buddha",
+    "name_en": null
+  },
+  {
+    "lat": 33.6564483,
+    "lng": 77.7357842,
+    "type": "attraction",
+    "name": "Stone carved tibetan scriptures",
+    "name_en": null
+  },
+  {
+    "lat": 33.6404193,
+    "lng": 77.7429549,
+    "type": "attraction",
+    "name": "Stone carving",
+    "name_en": null
+  },
+  {
+    "lat": 34.1716746,
+    "lng": 77.5794779,
+    "type": "place_of_worship",
+    "name": "Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 32.9672729,
+    "lng": 78.2628248,
+    "type": "place_of_worship",
+    "name": "Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 33.259783,
+    "lng": 78.1855615,
+    "type": "place_of_worship",
+    "name": "Stupa/Mani",
+    "name_en": null
+  },
+  {
+    "lat": 33.8743284,
+    "lng": 77.4524628,
+    "type": "place_of_worship",
+    "name": "Tacha Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.9510832,
+    "lng": 77.5837727,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 33.5601638,
+    "lng": 78.0216679,
+    "type": "place_of_worship",
+    "name": "Teri Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 34.1687073,
+    "lng": 77.5805277,
+    "type": "place_of_worship",
+    "name": "The Mahabodhi International meditation centre",
+    "name_en": null
+  },
+  {
+    "lat": 34.1012122,
+    "lng": 77.6042995,
+    "type": "place_of_worship",
+    "name": "Zhangsdog Palri",
+    "name_en": null
+  },
+  {
+    "lat": 34.2487089,
+    "lng": 77.5270073,
+    "type": "place_of_worship",
+    "name": "prayer flags",
+    "name_en": null
+  },
+  {
+    "lat": 33.9847965,
+    "lng": 77.4573214,
+    "type": "place_of_worship",
+    "name": "prayer flags",
+    "name_en": null
+  },
+  {
+    "lat": 33.9229565,
+    "lng": 77.1644593,
+    "type": "attraction",
+    "name": "Bakula Cave",
+    "name_en": null
+  },
+  {
+    "lat": 34.168821,
+    "lng": 77.5821983,
+    "type": "attraction",
+    "name": "Cemetery",
+    "name_en": null
+  },
+  {
+    "lat": 33.8985201,
+    "lng": 76.8277367,
+    "type": "place_of_worship",
+    "name": "Chomo Gompa - Nunnery",
+    "name_en": null
+  },
+  {
+    "lat": 33.3604542,
+    "lng": 78.3237728,
+    "type": "attraction",
+    "name": "Chumathang Hot Spring",
+    "name_en": null
+  },
+  {
+    "lat": 34.1655995,
+    "lng": 77.3324226,
+    "type": "attraction",
+    "name": "Confluence",
+    "name_en": null
+  },
+  {
+    "lat": 34.0876131,
+    "lng": 77.6082789,
+    "type": "attraction",
+    "name": "Curved Buddha",
+    "name_en": null
+  },
+  {
+    "lat": 33.9123583,
+    "lng": 77.0558725,
+    "type": "attraction",
+    "name": "Day 2 Lunch Break",
+    "name_en": null
+  },
+  {
+    "lat": 34.1621176,
+    "lng": 77.585862,
+    "type": "market",
+    "name": "Dry Fruit Market",
+    "name_en": null
+  },
+  {
+    "lat": 33.9086241,
+    "lng": 78.4633099,
+    "type": "attraction",
+    "name": "Frozen Panggong",
+    "name_en": null
+  },
+  {
+    "lat": 34.1463217,
+    "lng": 77.5684285,
+    "type": "market",
+    "name": "Fruit & vegetable market",
+    "name_en": null
+  },
+  {
+    "lat": 34.1690956,
+    "lng": 77.5793961,
+    "type": "market",
+    "name": "G K Tibetan Handicraft Market",
+    "name_en": null
+  },
+  {
+    "lat": 34.0417303,
+    "lng": 77.3627241,
+    "type": "attraction",
+    "name": "Gandala Pass 4900m",
+    "name_en": null
+  },
+  {
+    "lat": 33.0336323,
+    "lng": 77.5947591,
+    "type": "attraction",
+    "name": "Gata Loops (22 loops)",
+    "name_en": null
+  },
+  {
+    "lat": 34.054959,
+    "lng": 77.4311064,
+    "type": "place_of_worship",
+    "name": "Gompa",
+    "name_en": null
+  },
+  {
+    "lat": 33.224273,
+    "lng": 78.3390256,
+    "type": "attraction",
+    "name": "Ground mirror",
+    "name_en": null
+  },
+  {
+    "lat": 33.9111797,
+    "lng": 77.0669809,
+    "type": "attraction",
+    "name": "Hortong",
+    "name_en": null
+  },
+  {
+    "lat": 34.1409483,
+    "lng": 77.4831011,
+    "type": "attraction",
+    "name": "Indus Valley",
+    "name_en": null
+  },
+  {
+    "lat": 34.1474554,
+    "lng": 77.4708339,
+    "type": "attraction",
+    "name": "Indus valley viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 33.8691302,
+    "lng": 76.8846167,
+    "type": "attraction",
+    "name": "Junction to Lingsed",
+    "name_en": null
+  },
+  {
+    "lat": 34.0963564,
+    "lng": 77.6018101,
+    "type": "place_of_worship",
+    "name": "Karma Dupgyud Choeling Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 33.1364443,
+    "lng": 78.0626691,
+    "type": "attraction",
+    "name": "Kyamayur La",
+    "name_en": null
+  },
+  {
+    "lat": 34.1742835,
+    "lng": 77.5856883,
+    "type": "museum",
+    "name": "Ladakh Rocks & Minerals museum",
+    "name_en": null
+  },
+  {
+    "lat": 34.1689447,
+    "lng": 77.5795206,
+    "type": "market",
+    "name": "Lhasa Tibetan Market & Restaurant",
+    "name_en": null
+  },
+  {
+    "lat": 33.9275341,
+    "lng": 77.1814295,
+    "type": "attraction",
+    "name": "Lower Shingra",
+    "name_en": null
+  },
+  {
+    "lat": 34.1709853,
+    "lng": 77.3524824,
+    "type": "attraction",
+    "name": "Magnetic Hill",
+    "name_en": null
+  },
+  {
+    "lat": 33.9173907,
+    "lng": 77.1513824,
+    "type": "attraction",
+    "name": "Makalaka Campsite",
+    "name_en": null
+  },
+  {
+    "lat": 33.9794286,
+    "lng": 77.2615218,
+    "type": "place_of_worship",
+    "name": "Monastery",
+    "name_en": null
+  },
+  {
+    "lat": 34.0190944,
+    "lng": 78.2823918,
+    "type": "attraction",
+    "name": "Mongoose Point",
+    "name_en": null
+  },
+  {
+    "lat": 34.1598393,
+    "lng": 77.5861909,
+    "type": "market",
+    "name": "Moti Market",
+    "name_en": null
+  },
+  {
+    "lat": 33.9084532,
+    "lng": 77.1243697,
+    "type": "attraction",
+    "name": "Nabuk Chumik",
+    "name_en": null
+  },
+  {
+    "lat": 34.0261463,
+    "lng": 77.5038262,
+    "type": "attraction",
+    "name": "Network Point",
+    "name_en": null
+  },
+  {
+    "lat": 33.9364238,
+    "lng": 77.5572042,
+    "type": "attraction",
+    "name": "Network Point",
+    "name_en": null
+  },
+  {
+    "lat": 33.8877645,
+    "lng": 76.9136426,
+    "type": "attraction",
+    "name": "Nyerak Village Campsite",
+    "name_en": null
+  },
+  {
+    "lat": 33.8924668,
+    "lng": 76.9269344,
+    "type": "attraction",
+    "name": "Nyerak Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 33.8900493,
+    "lng": 76.921727,
+    "type": "attraction",
+    "name": "Nyeraks Village Entrance",
+    "name_en": null
+  },
+  {
+    "lat": 33.8784136,
+    "lng": 76.895959,
+    "type": "attraction",
+    "name": "Omaa Gordg",
+    "name_en": null
+  },
+  {
+    "lat": 33.9336116,
+    "lng": 78.4522605,
+    "type": "attraction",
+    "name": "Pangong View Point",
+    "name_en": null
+  },
+  {
+    "lat": 33.8875395,
+    "lng": 76.8011245,
+    "type": "attraction",
+    "name": "Pass",
+    "name_en": null
+  },
+  {
+    "lat": 33.5697828,
+    "lng": 78.2372106,
+    "type": "place_of_worship",
+    "name": "Prayer flags",
+    "name_en": null
+  },
+  {
+    "lat": 34.2253208,
+    "lng": 77.6162144,
+    "type": "attraction",
+    "name": "Snow Mountain View Point",
+    "name_en": null
+  },
+  {
+    "lat": 34.1070341,
+    "lng": 77.5420307,
+    "type": "attraction",
+    "name": "Spituk Parka lookout",
+    "name_en": null
+  },
+  {
+    "lat": 34.0347228,
+    "lng": 77.4742683,
+    "type": "attraction",
+    "name": "Stok La Pass 4846m",
+    "name_en": null
+  },
+  {
+    "lat": 33.8832659,
+    "lng": 77.7782254,
+    "type": "attraction",
+    "name": "Stone carved scriptures",
+    "name_en": null
+  },
+  {
+    "lat": 33.8507839,
+    "lng": 77.6409128,
+    "type": "place_of_worship",
+    "name": "Temple",
+    "name_en": null
+  },
+  {
+    "lat": 33.9138483,
+    "lng": 77.0317727,
+    "type": "attraction",
+    "name": "Tibb Cave",
+    "name_en": null
+  },
+  {
+    "lat": 33.325234,
+    "lng": 77.957143,
+    "type": "attraction",
+    "name": "Tso Kar View",
+    "name_en": null
+  },
+  {
+    "lat": 33.0116676,
+    "lng": 78.283118,
+    "type": "attraction",
+    "name": "Tso Moriri viewpoint",
+    "name_en": null
+  },
+  {
+    "lat": 33.875761,
+    "lng": 76.8450716,
+    "type": "attraction",
+    "name": "Tunnel to Lingshed",
+    "name_en": null
+  },
+  {
+    "lat": 33.9157968,
+    "lng": 77.1413895,
+    "type": "attraction",
+    "name": "Upper Shingra",
+    "name_en": null
+  },
+  {
+    "lat": 33.9949344,
+    "lng": 77.6998763,
+    "type": "attraction",
+    "name": "View on Shey Palace",
+    "name_en": null
+  },
+  {
+    "lat": 34.0932327,
+    "lng": 77.8342984,
+    "type": "attraction",
+    "name": "Wari La",
+    "name_en": null
+  },
+  {
+    "lat": 33.22586,
+    "lng": 78.3437453,
+    "type": "attraction",
+    "name": "Warm river",
+    "name_en": null
+  },
+  {
+    "lat": 33.9091136,
+    "lng": 77.1335197,
+    "type": "attraction",
+    "name": "Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 33.9147667,
+    "lng": 77.0395309,
+    "type": "attraction",
+    "name": "Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 34.1667487,
+    "lng": 77.33508,
+    "type": "attraction",
+    "name": "Zanskar-Indus joint viewpoint",
+    "name_en": null
+  }
+]

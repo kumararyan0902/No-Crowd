@@ -1,0 +1,989 @@
+[
+  {
+    "lat": 22.5850914,
+    "lng": 88.346825,
+    "type": "attraction",
+    "name": "Howrah Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 22.5608404,
+    "lng": 88.2866657,
+    "type": "attraction",
+    "name": "The Great Banyan Tree",
+    "name_en": null
+  },
+  {
+    "lat": 22.4752092,
+    "lng": 87.906948,
+    "type": "attraction",
+    "name": "Sarat Chandra Kuthi",
+    "name_en": null
+  },
+  {
+    "lat": 22.5827943,
+    "lng": 88.3423933,
+    "type": "attraction",
+    "name": "Howrah Junction Railway Station",
+    "name_en": null
+  },
+  {
+    "lat": 22.559186,
+    "lng": 88.2905571,
+    "type": "attraction",
+    "name": "Large palm house",
+    "name_en": null
+  },
+  {
+    "lat": 22.6314049,
+    "lng": 88.3520589,
+    "type": "bus_station",
+    "name": "Belur Math Bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 22.5861787,
+    "lng": 88.3429845,
+    "type": "bus_station",
+    "name": "Howrah Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 22.5773465,
+    "lng": 88.3342436,
+    "type": "bus_station",
+    "name": "Howrah CSTC",
+    "name_en": null
+  },
+  {
+    "lat": 22.5659628,
+    "lng": 88.3131508,
+    "type": "bus_station",
+    "name": "Nabanna Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 22.5631999,
+    "lng": 88.323604,
+    "type": "market",
+    "name": "Avani Riverside",
+    "name_en": null
+  },
+  {
+    "lat": 22.4648749,
+    "lng": 87.9679929,
+    "type": "market",
+    "name": "Cosmo Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 22.5786933,
+    "lng": 88.3404447,
+    "type": "museum",
+    "name": "Regional Railway Museum",
+    "name_en": null
+  },
+  {
+    "lat": 22.4630587,
+    "lng": 87.9426438,
+    "type": "museum",
+    "name": "Bagnan Ananda Niketan Kirtishala",
+    "name_en": null
+  },
+  {
+    "lat": 22.5784928,
+    "lng": 88.3401376,
+    "type": "museum",
+    "name": "Eastern Railway Museum",
+    "name_en": null
+  },
+  {
+    "lat": 22.5828709,
+    "lng": 88.3428112,
+    "type": "station",
+    "name": "Howrah Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.5551538,
+    "lng": 88.3153898,
+    "type": "station",
+    "name": "Shalimar",
+    "name_en": null
+  },
+  {
+    "lat": 22.5478712,
+    "lng": 88.1995212,
+    "type": "station",
+    "name": "Abada",
+    "name_en": null
+  },
+  {
+    "lat": 22.5830476,
+    "lng": 88.3407284,
+    "type": "station",
+    "name": "Howrah",
+    "name_en": null
+  },
+  {
+    "lat": 22.5846995,
+    "lng": 88.2830722,
+    "type": "station",
+    "name": "Santragachi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.6326095,
+    "lng": 88.3559855,
+    "type": "place_of_worship",
+    "name": "Belur Math",
+    "name_en": null
+  },
+  {
+    "lat": 22.4655556,
+    "lng": 87.9033333,
+    "type": "place_of_worship",
+    "name": "Madangopal-jiu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4672222,
+    "lng": 88.1138889,
+    "type": "place_of_worship",
+    "name": "Anandamoyee Kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7361583,
+    "lng": 87.9827333,
+    "type": "place_of_worship",
+    "name": "Aatchala Shiva temple of Pal family",
+    "name_en": null
+  },
+  {
+    "lat": 22.5746218,
+    "lng": 88.3146492,
+    "type": "place_of_worship",
+    "name": "Hajarhat Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.6550647,
+    "lng": 88.3403033,
+    "type": "station",
+    "name": "Bally",
+    "name_en": null
+  },
+  {
+    "lat": 22.5838737,
+    "lng": 88.3340252,
+    "type": "station",
+    "name": "Howrah Maidan",
+    "name_en": null
+  },
+  {
+    "lat": 22.6357323,
+    "lng": 88.3398223,
+    "type": "station",
+    "name": "Belur",
+    "name_en": null
+  },
+  {
+    "lat": 22.4722227,
+    "lng": 88.0938448,
+    "type": "station",
+    "name": "Uluberia",
+    "name_en": null
+  },
+  {
+    "lat": 22.5979973,
+    "lng": 88.3084038,
+    "type": "station",
+    "name": "Dashnagar",
+    "name_en": null
+  },
+  {
+    "lat": 22.529101,
+    "lng": 88.1860611,
+    "type": "station",
+    "name": "Nalpur",
+    "name_en": null
+  },
+  {
+    "lat": 22.6612335,
+    "lng": 88.3170788,
+    "type": "station",
+    "name": "Belanagar",
+    "name_en": null
+  },
+  {
+    "lat": 22.4533543,
+    "lng": 87.9146643,
+    "type": "station",
+    "name": "Deulti",
+    "name_en": null
+  },
+  {
+    "lat": 22.472091,
+    "lng": 88.0205997,
+    "type": "station",
+    "name": "Kulgachia",
+    "name_en": null
+  },
+  {
+    "lat": 22.5886606,
+    "lng": 88.2966655,
+    "type": "station",
+    "name": "Ramrajatala",
+    "name_en": null
+  },
+  {
+    "lat": 22.5623444,
+    "lng": 88.2104459,
+    "type": "station",
+    "name": "Sankrail",
+    "name_en": null
+  },
+  {
+    "lat": 22.598577,
+    "lng": 88.324035,
+    "type": "station",
+    "name": "Tikiapara",
+    "name_en": null
+  },
+  {
+    "lat": 22.6313023,
+    "lng": 88.3505828,
+    "type": "station",
+    "name": "Belur Math",
+    "name_en": null
+  },
+  {
+    "lat": 22.5757025,
+    "lng": 88.2394462,
+    "type": "station",
+    "name": "Andul",
+    "name_en": null
+  },
+  {
+    "lat": 22.6209027,
+    "lng": 88.3394035,
+    "type": "station",
+    "name": "Liluah",
+    "name_en": null
+  },
+  {
+    "lat": 22.4625633,
+    "lng": 87.970121,
+    "type": "station",
+    "name": "Bagnan",
+    "name_en": null
+  },
+  {
+    "lat": 22.6523276,
+    "lng": 88.3385375,
+    "type": "station",
+    "name": "Bally Halt",
+    "name_en": null
+  },
+  {
+    "lat": 22.4863905,
+    "lng": 88.1389532,
+    "type": "station",
+    "name": "Chengail",
+    "name_en": null
+  },
+  {
+    "lat": 22.5802652,
+    "lng": 88.2560296,
+    "type": "station",
+    "name": "Mourigram",
+    "name_en": null
+  },
+  {
+    "lat": 22.6529137,
+    "lng": 88.3213135,
+    "type": "station",
+    "name": "Rajchandrapur",
+    "name_en": null
+  },
+  {
+    "lat": 22.5744025,
+    "lng": 88.0188847,
+    "type": "station",
+    "name": "Amta",
+    "name_en": null
+  },
+  {
+    "lat": 22.5025222,
+    "lng": 88.1632882,
+    "type": "station",
+    "name": "Bauria",
+    "name_en": null
+  },
+  {
+    "lat": 22.6524304,
+    "lng": 88.3479091,
+    "type": "station",
+    "name": "Bally Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 22.6327475,
+    "lng": 88.3054766,
+    "type": "station",
+    "name": "Bhattanagar",
+    "name_en": null
+  },
+  {
+    "lat": 22.6431635,
+    "lng": 88.2095491,
+    "type": "station",
+    "name": "Domjur",
+    "name_en": null
+  },
+  {
+    "lat": 22.5954208,
+    "lng": 88.2775579,
+    "type": "station",
+    "name": "Banka Nayabaz",
+    "name_en": null
+  },
+  {
+    "lat": 22.6667486,
+    "lng": 88.1380703,
+    "type": "station",
+    "name": "Bargachia",
+    "name_en": null
+  },
+  {
+    "lat": 22.6221236,
+    "lng": 88.2661126,
+    "type": "station",
+    "name": "Dansi",
+    "name_en": null
+  },
+  {
+    "lat": 22.6275266,
+    "lng": 88.2521723,
+    "type": "station",
+    "name": "Jhaluarbar",
+    "name_en": null
+  },
+  {
+    "lat": 22.6286882,
+    "lng": 88.2366824,
+    "type": "station",
+    "name": "Makardaha",
+    "name_en": null
+  },
+  {
+    "lat": 22.4740072,
+    "lng": 88.0537726,
+    "type": "station",
+    "name": "Birshibpur",
+    "name_en": null
+  },
+  {
+    "lat": 22.4774357,
+    "lng": 88.1156438,
+    "type": "station",
+    "name": "Fuleswar",
+    "name_en": null
+  },
+  {
+    "lat": 22.6667194,
+    "lng": 88.1193694,
+    "type": "place_of_worship",
+    "name": "Bankul Atchala Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6367556,
+    "lng": 88.1099806,
+    "type": "place_of_worship",
+    "name": "Bhubaneshwar Shiva Temple of Manna family",
+    "name_en": null
+  },
+  {
+    "lat": 22.55295,
+    "lng": 87.9786806,
+    "type": "place_of_worship",
+    "name": "Bhubanesvari temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.66515,
+    "lng": 88.0992917,
+    "type": "place_of_worship",
+    "name": "Bishalakshi temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6502472,
+    "lng": 88.0227889,
+    "type": "place_of_worship",
+    "name": "Bishweshwar Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6251111,
+    "lng": 88.09015,
+    "type": "place_of_worship",
+    "name": "Biswanath Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6397278,
+    "lng": 88.2185667,
+    "type": "place_of_worship",
+    "name": "Chamunda temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6443444,
+    "lng": 88.0888444,
+    "type": "place_of_worship",
+    "name": "Chandrachur Shiva temple of Chowdhury family",
+    "name_en": null
+  },
+  {
+    "lat": 22.6082667,
+    "lng": 87.9231306,
+    "type": "place_of_worship",
+    "name": "Dadhimadhab temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6602389,
+    "lng": 88.2500083,
+    "type": "place_of_worship",
+    "name": "Dakshina Kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4556972,
+    "lng": 87.9764583,
+    "type": "place_of_worship",
+    "name": "Dakshina Kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6202861,
+    "lng": 87.9167417,
+    "type": "place_of_worship",
+    "name": "Damodar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6618806,
+    "lng": 88.004525,
+    "type": "place_of_worship",
+    "name": "Damodarjiu temple of Dwari family",
+    "name_en": null
+  },
+  {
+    "lat": 22.7259111,
+    "lng": 87.9796639,
+    "type": "place_of_worship",
+    "name": "Dharmaraj temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5987111,
+    "lng": 87.9819806,
+    "type": "place_of_worship",
+    "name": "Dharmaraj temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6084667,
+    "lng": 87.9218083,
+    "type": "place_of_worship",
+    "name": "Gajalakshmi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6878583,
+    "lng": 88.1029222,
+    "type": "place_of_worship",
+    "name": "Garhchandi temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5662611,
+    "lng": 87.9758806,
+    "type": "place_of_worship",
+    "name": "Gobindarayjiu temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6442611,
+    "lng": 88.0880861,
+    "type": "place_of_worship",
+    "name": "Gopinath Jiu temple of Chowdhury family",
+    "name_en": null
+  },
+  {
+    "lat": 22.6551278,
+    "lng": 87.9675806,
+    "type": "place_of_worship",
+    "name": "Gopinathjiu temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7687806,
+    "lng": 87.9711,
+    "type": "place_of_worship",
+    "name": "Hara Sundar Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6501722,
+    "lng": 88.0227833,
+    "type": "place_of_worship",
+    "name": "Harishwar Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5817889,
+    "lng": 87.9328889,
+    "type": "place_of_worship",
+    "name": "Jalesvara temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5537694,
+    "lng": 87.9335694,
+    "type": "place_of_worship",
+    "name": "Khateshwar Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.55465,
+    "lng": 87.93145,
+    "type": "place_of_worship",
+    "name": "Krishna Ray Jiu Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.3511222,
+    "lng": 88.0233139,
+    "type": "place_of_worship",
+    "name": "Lakshmi-Janardan temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6822111,
+    "lng": 88.1129306,
+    "type": "place_of_worship",
+    "name": "Mahendreshwar Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.653725,
+    "lng": 87.9665028,
+    "type": "place_of_worship",
+    "name": "Maninath Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5789,
+    "lng": 88.007875,
+    "type": "place_of_worship",
+    "name": "Melai Chandi Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.4654611,
+    "lng": 87.9032611,
+    "type": "place_of_worship",
+    "name": "Mrityunjay Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6386194,
+    "lng": 88.1149111,
+    "type": "place_of_worship",
+    "name": "Nijbalia At-chala Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6547889,
+    "lng": 88.12455,
+    "type": "place_of_worship",
+    "name": "Pancharatna Temple of Majumder family",
+    "name_en": null
+  },
+  {
+    "lat": 22.6618944,
+    "lng": 88.0045611,
+    "type": "place_of_worship",
+    "name": "Pareshnath Shiva temple of Dwari family",
+    "name_en": null
+  },
+  {
+    "lat": 22.6544806,
+    "lng": 88.1244194,
+    "type": "place_of_worship",
+    "name": "Patihal At-chala temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6400111,
+    "lng": 88.1146194,
+    "type": "place_of_worship",
+    "name": "Pipileshwar Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5611694,
+    "lng": 87.8669333,
+    "type": "place_of_worship",
+    "name": "Radhashyamjiu temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6670694,
+    "lng": 87.9712139,
+    "type": "place_of_worship",
+    "name": "Raghunathjiu temple of Singha Roy family",
+    "name_en": null
+  },
+  {
+    "lat": 22.6808611,
+    "lng": 88.1112889,
+    "type": "place_of_worship",
+    "name": "Shiva temple of Pal family",
+    "name_en": null
+  },
+  {
+    "lat": 22.5880111,
+    "lng": 87.9295806,
+    "type": "place_of_worship",
+    "name": "Shridhar temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6513917,
+    "lng": 88.0230694,
+    "type": "place_of_worship",
+    "name": "Shridharjiu temple of Chattopadhyay family",
+    "name_en": null
+  },
+  {
+    "lat": 22.6397111,
+    "lng": 88.1143611,
+    "type": "place_of_worship",
+    "name": "Singhabahini temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.6874389,
+    "lng": 87.96725,
+    "type": "place_of_worship",
+    "name": "Singti Pancharatna temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7687806,
+    "lng": 87.9712,
+    "type": "place_of_worship",
+    "name": "Sridhar Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.7259111,
+    "lng": 87.9796639,
+    "type": "place_of_worship",
+    "name": "Udaynarayanpur Aatchala Shiva temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5682566,
+    "lng": 88.3057431,
+    "type": "station",
+    "name": "Padmapukur",
+    "name_en": null
+  },
+  {
+    "lat": 22.6560704,
+    "lng": 88.1824997,
+    "type": "station",
+    "name": "Dakshinbar",
+    "name_en": null
+  },
+  {
+    "lat": 22.6360129,
+    "lng": 88.221501,
+    "type": "station",
+    "name": "Domjur Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.4581121,
+    "lng": 87.9438261,
+    "type": "station",
+    "name": "Ghoraghata",
+    "name_en": null
+  },
+  {
+    "lat": 22.5749669,
+    "lng": 88.0435713,
+    "type": "station",
+    "name": "Harishdapur",
+    "name_en": null
+  },
+  {
+    "lat": 22.5881659,
+    "lng": 88.0577628,
+    "type": "station",
+    "name": "Jalasi",
+    "name_en": null
+  },
+  {
+    "lat": 22.6184662,
+    "lng": 88.2968751,
+    "type": "station",
+    "name": "Kona",
+    "name_en": null
+  },
+  {
+    "lat": 22.6435085,
+    "lng": 88.0914836,
+    "type": "station",
+    "name": "Mahendralalnagar",
+    "name_en": null
+  },
+  {
+    "lat": 22.6160083,
+    "lng": 88.0788343,
+    "type": "station",
+    "name": "Maju",
+    "name_en": null
+  },
+  {
+    "lat": 22.6490336,
+    "lng": 88.0954532,
+    "type": "station",
+    "name": "Munsirhat",
+    "name_en": null
+  },
+  {
+    "lat": 22.6588954,
+    "lng": 88.1134609,
+    "type": "station",
+    "name": "Pantihal",
+    "name_en": null
+  },
+  {
+    "lat": 22.5900953,
+    "lng": 88.334688,
+    "type": "station",
+    "name": "Howrah Goods",
+    "name_en": null
+  },
+  {
+    "lat": 22.6595198,
+    "lng": 88.2496954,
+    "type": "place_of_worship",
+    "name": "Narna Kali Bari Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5699577,
+    "lng": 88.3174226,
+    "type": "place_of_worship",
+    "name": "Mandirtala Mondir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5878302,
+    "lng": 88.3015564,
+    "type": "place_of_worship",
+    "name": "Ram Mondir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5925806,
+    "lng": 88.2983181,
+    "type": "place_of_worship",
+    "name": "Shiv mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5911591,
+    "lng": 88.3116808,
+    "type": "place_of_worship",
+    "name": "Anadamoyee Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 22.5649996,
+    "lng": 88.3132271,
+    "type": "place_of_worship",
+    "name": "Dakshinpara Durga Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5680271,
+    "lng": 88.3203651,
+    "type": "place_of_worship",
+    "name": "Dharmaraj Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5642562,
+    "lng": 88.2963886,
+    "type": "place_of_worship",
+    "name": "Dinanta Ashar Kali Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5971898,
+    "lng": 88.3011097,
+    "type": "place_of_worship",
+    "name": "Hanuman Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5637048,
+    "lng": 88.2962304,
+    "type": "place_of_worship",
+    "name": "Lokenath Baba Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5653795,
+    "lng": 88.2970492,
+    "type": "place_of_worship",
+    "name": "Radha Krishna Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.564842,
+    "lng": 88.3131139,
+    "type": "place_of_worship",
+    "name": "Sarbamangala Kali Bari",
+    "name_en": null
+  },
+  {
+    "lat": 22.5925324,
+    "lng": 88.3130384,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5817747,
+    "lng": 88.2949064,
+    "type": "place_of_worship",
+    "name": "hanuman mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5932619,
+    "lng": 88.2956887,
+    "type": "place_of_worship",
+    "name": "shri kali shitla mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5608717,
+    "lng": 88.2687045,
+    "type": "place_of_worship",
+    "name": "Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5607801,
+    "lng": 88.2696111,
+    "type": "place_of_worship",
+    "name": "Kali Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5625225,
+    "lng": 88.3097023,
+    "type": "place_of_worship",
+    "name": "Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5600902,
+    "lng": 88.3106482,
+    "type": "place_of_worship",
+    "name": "Nirbak Ashram",
+    "name_en": null
+  },
+  {
+    "lat": 22.5605951,
+    "lng": 88.2720673,
+    "type": "place_of_worship",
+    "name": "Podra More Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5667327,
+    "lng": 88.2700383,
+    "type": "place_of_worship",
+    "name": "Satsang Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 22.5645078,
+    "lng": 88.2726259,
+    "type": "place_of_worship",
+    "name": "Shibtala Baroari Durga Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5721579,
+    "lng": 88.3223973,
+    "type": "place_of_worship",
+    "name": "Shibtala Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5882884,
+    "lng": 88.3009052,
+    "type": "place_of_worship",
+    "name": "Shiv Mandir",
+    "name_en": null
+  },
+  {
+    "lat": 22.5598116,
+    "lng": 88.268152,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5542435,
+    "lng": 88.0815513,
+    "type": "place_of_worship",
+    "name": "kali temple",
+    "name_en": null
+  },
+  {
+    "lat": 22.5594773,
+    "lng": 88.2907526,
+    "type": "attraction",
+    "name": "Giant lilly garden",
+    "name_en": null
+  },
+  {
+    "lat": 22.5574044,
+    "lng": 88.2873381,
+    "type": "attraction",
+    "name": "Guard house",
+    "name_en": null
+  },
+  {
+    "lat": 22.5125102,
+    "lng": 88.1301225,
+    "type": "place_of_worship",
+    "name": "Khalisani Kali Temple",
+    "name_en": null
+  }
+]

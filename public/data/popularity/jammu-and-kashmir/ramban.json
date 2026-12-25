@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Nathatop",
+    "type": "attraction",
+    "lat": 33.0921187,
+    "lng": 75.2768876,
+    "popularity": 1
+  },
+  {
+    "name": "Banihal",
+    "type": "station",
+    "lat": 33.450759,
+    "lng": 75.1891375,
+    "popularity": 2
+  },
+  {
+    "name": "Sangaldan",
+    "type": "station",
+    "lat": 33.2444471,
+    "lng": 75.0876729,
+    "popularity": 2
+  },
+  {
+    "name": "Khari",
+    "type": "station",
+    "lat": 33.3877995,
+    "lng": 75.1404573,
+    "popularity": 2
+  },
+  {
+    "name": "Sumber",
+    "type": "station",
+    "lat": 33.2983934,
+    "lng": 75.1169406,
+    "popularity": 2
+  },
+  {
+    "name": "Jamia Masjid Chanderkote",
+    "type": "place_of_worship",
+    "lat": 33.2034602,
+    "lng": 75.2902156,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Masjid Salfia Upper Maitra",
+    "type": "place_of_worship",
+    "lat": 33.2237359,
+    "lng": 75.2406482,
+    "popularity": 1
+  }
+]

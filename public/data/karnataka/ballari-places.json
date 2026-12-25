@@ -1,0 +1,632 @@
+[
+  {
+    "lat": 15.1728288,
+    "lng": 76.6365308,
+    "type": "airport",
+    "name": "Vidyanagar Jindal Airport",
+    "name_en": null
+  },
+  {
+    "lat": 15.1622025,
+    "lng": 76.8815329,
+    "type": "airport",
+    "name": "Bellary Airport",
+    "name_en": null
+  },
+  {
+    "lat": 15.1751365,
+    "lng": 76.6332705,
+    "type": "airport",
+    "name": "Jindal Vijaynagar Airport",
+    "name_en": null
+  },
+  {
+    "lat": 15.1446995,
+    "lng": 76.9037958,
+    "type": "attraction",
+    "name": "Ballari Zoo",
+    "name_en": null
+  },
+  {
+    "lat": 15.1463617,
+    "lng": 76.9277114,
+    "type": "bus_station",
+    "name": "Ballari Local Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 15.0788833,
+    "lng": 76.5410702,
+    "type": "bus_station",
+    "name": "KSRTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.343468,
+    "lng": 76.8326483,
+    "type": "bus_station",
+    "name": "Kurugodu Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 15.1549272,
+    "lng": 76.8989917,
+    "type": "bus_station",
+    "name": "OPD City Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 15.1387589,
+    "lng": 76.9161329,
+    "type": "bus_station",
+    "name": "Private Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 15.1548337,
+    "lng": 76.9356609,
+    "type": "market",
+    "name": "Gandhinagar Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.079731,
+    "lng": 76.5414414,
+    "type": "market",
+    "name": "Sandur Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.1582519,
+    "lng": 76.8835118,
+    "type": "station",
+    "name": "Ballari Cantonment",
+    "name_en": null
+  },
+  {
+    "lat": 15.1505266,
+    "lng": 76.8949599,
+    "type": "station",
+    "name": "Ballari Cantonment",
+    "name_en": null
+  },
+  {
+    "lat": 15.1455319,
+    "lng": 76.9235821,
+    "type": "station",
+    "name": "Ballari Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.1529042,
+    "lng": 76.9827935,
+    "type": "station",
+    "name": "Haddinagundu",
+    "name_en": null
+  },
+  {
+    "lat": 15.214703,
+    "lng": 76.7633856,
+    "type": "station",
+    "name": "Kudatini",
+    "name_en": null
+  },
+  {
+    "lat": 15.3444444,
+    "lng": 76.8344444,
+    "type": "place_of_worship",
+    "name": "Dodda Basaveshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4948033,
+    "lng": 76.8810458,
+    "type": "place_of_worship",
+    "name": "Devamma temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1518487,
+    "lng": 76.9298507,
+    "type": "place_of_worship",
+    "name": "Durgamma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.494669,
+    "lng": 76.8811753,
+    "type": "place_of_worship",
+    "name": "Shiva Temple",
+    "name_en": null
+  },
+  {
+    "lat": 14.9308259,
+    "lng": 76.5720883,
+    "type": "place_of_worship",
+    "name": "Sri Hulikunteraya",
+    "name_en": null
+  },
+  {
+    "lat": 15.2266609,
+    "lng": 76.7011143,
+    "type": "station",
+    "name": "Daroji",
+    "name_en": null
+  },
+  {
+    "lat": 15.1510967,
+    "lng": 77.0552612,
+    "type": "station",
+    "name": "Hagari",
+    "name_en": null
+  },
+  {
+    "lat": 15.1588657,
+    "lng": 77.1320096,
+    "type": "station",
+    "name": "Virapur",
+    "name_en": null
+  },
+  {
+    "lat": 15.2029326,
+    "lng": 76.6631417,
+    "type": "station",
+    "name": "Toranagallu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.1444664,
+    "lng": 76.6223608,
+    "type": "station",
+    "name": "Bannihatti",
+    "name_en": null
+  },
+  {
+    "lat": 15.0561105,
+    "lng": 76.5995537,
+    "type": "station",
+    "name": "Ranjitpura",
+    "name_en": null
+  },
+  {
+    "lat": 14.9761504,
+    "lng": 76.6089027,
+    "type": "station",
+    "name": "Swamihalli",
+    "name_en": null
+  },
+  {
+    "lat": 15.0393103,
+    "lng": 76.5027083,
+    "type": "station",
+    "name": "Yeshwanthnagar",
+    "name_en": null
+  },
+  {
+    "lat": 15.1580068,
+    "lng": 76.943124,
+    "type": "place_of_worship",
+    "name": "Ganesha Devasthana",
+    "name_en": null
+  },
+  {
+    "lat": 15.1466985,
+    "lng": 76.9184292,
+    "type": "place_of_worship",
+    "name": "Bellary Youth Prayer Fellowship Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1434786,
+    "lng": 76.9145821,
+    "type": "place_of_worship",
+    "name": "CSI Telugu Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1335234,
+    "lng": 76.9212632,
+    "type": "place_of_worship",
+    "name": "Madeena Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1399403,
+    "lng": 76.9293329,
+    "type": "place_of_worship",
+    "name": "Masjid-e-Ibrahim",
+    "name_en": null
+  },
+  {
+    "lat": 15.1472019,
+    "lng": 76.93696,
+    "type": "place_of_worship",
+    "name": "Sri Raghavendra Swamy Mutt",
+    "name_en": null
+  },
+  {
+    "lat": 15.1542793,
+    "lng": 76.9400252,
+    "type": "place_of_worship",
+    "name": "Sri Ramakrishna Ashrama",
+    "name_en": null
+  },
+  {
+    "lat": 15.1401343,
+    "lng": 76.8989602,
+    "type": "place_of_worship",
+    "name": "St. Anthony's Cathedral",
+    "name_en": null
+  },
+  {
+    "lat": 15.2400381,
+    "lng": 76.8995207,
+    "type": "place_of_worship",
+    "name": "Darga",
+    "name_en": null
+  },
+  {
+    "lat": 15.2554701,
+    "lng": 76.6890955,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.0783247,
+    "lng": 76.538525,
+    "type": "place_of_worship",
+    "name": "Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.6501529,
+    "lng": 76.8681709,
+    "type": "place_of_worship",
+    "name": "Jamiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.4806263,
+    "lng": 76.9525535,
+    "type": "place_of_worship",
+    "name": "Juma Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1328256,
+    "lng": 76.9019758,
+    "type": "place_of_worship",
+    "name": "Madeena Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.0581863,
+    "lng": 76.913405,
+    "type": "place_of_worship",
+    "name": "Madeena Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.4036279,
+    "lng": 76.6071527,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1999593,
+    "lng": 76.658485,
+    "type": "place_of_worship",
+    "name": "Madina Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 14.9906081,
+    "lng": 76.452522,
+    "type": "place_of_worship",
+    "name": "Madina Masjid Bandri",
+    "name_en": null
+  },
+  {
+    "lat": 15.1503771,
+    "lng": 76.9163293,
+    "type": "place_of_worship",
+    "name": "Makkah Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1398639,
+    "lng": 76.9054593,
+    "type": "place_of_worship",
+    "name": "Masjid e Bilal",
+    "name_en": null
+  },
+  {
+    "lat": 15.4010562,
+    "lng": 76.7043496,
+    "type": "place_of_worship",
+    "name": "Masjid-E-Bilaal",
+    "name_en": null
+  },
+  {
+    "lat": 15.3980854,
+    "lng": 76.7062336,
+    "type": "place_of_worship",
+    "name": "Masjid-e-bilaal",
+    "name_en": null
+  },
+  {
+    "lat": 15.2766393,
+    "lng": 76.6958738,
+    "type": "place_of_worship",
+    "name": "Mavinahalli mosque",
+    "name_en": null
+  },
+  {
+    "lat": 15.0842797,
+    "lng": 76.5447444,
+    "type": "place_of_worship",
+    "name": "Noorani Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.3484315,
+    "lng": 76.8344579,
+    "type": "place_of_worship",
+    "name": "Sunni Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.2094439,
+    "lng": 76.9368056,
+    "type": "place_of_worship",
+    "name": "Sunni Jamia Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1468674,
+    "lng": 76.9335485,
+    "type": "place_of_worship",
+    "name": "Venkateshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.4506089,
+    "lng": 77.0051463,
+    "type": "place_of_worship",
+    "name": "Ahalee Hadis Jamiya Masjid Uttanur",
+    "name_en": null
+  },
+  {
+    "lat": 15.1598636,
+    "lng": 76.8755395,
+    "type": "place_of_worship",
+    "name": "Allipur Matha",
+    "name_en": null
+  },
+  {
+    "lat": 15.1569203,
+    "lng": 76.939702,
+    "type": "place_of_worship",
+    "name": "Anjaneya Devasthana",
+    "name_en": null
+  },
+  {
+    "lat": 15.1421275,
+    "lng": 76.949776,
+    "type": "place_of_worship",
+    "name": "Ayyappa Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1050216,
+    "lng": 76.5345393,
+    "type": "place_of_worship",
+    "name": "Dowlathpur Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.3985282,
+    "lng": 76.6116732,
+    "type": "place_of_worship",
+    "name": "Farooqiya Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1083758,
+    "lng": 76.8763989,
+    "type": "place_of_worship",
+    "name": "Honnali Anjaneya Devasthana",
+    "name_en": null
+  },
+  {
+    "lat": 15.1367038,
+    "lng": 76.899032,
+    "type": "place_of_worship",
+    "name": "Khuni Thana Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1479034,
+    "lng": 76.8961261,
+    "type": "place_of_worship",
+    "name": "Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 15.1382188,
+    "lng": 76.8993766,
+    "type": "place_of_worship",
+    "name": "Masjid Abdussalaam Rahimahullaah",
+    "name_en": null
+  },
+  {
+    "lat": 15.4082184,
+    "lng": 76.6074169,
+    "type": "place_of_worship",
+    "name": "Masjid E Mohammadiya",
+    "name_en": null
+  },
+  {
+    "lat": 15.1316081,
+    "lng": 76.9341287,
+    "type": "place_of_worship",
+    "name": "Masjid E Mustafa",
+    "name_en": null
+  },
+  {
+    "lat": 15.2014208,
+    "lng": 76.6570676,
+    "type": "place_of_worship",
+    "name": "Masjid-e Sattar Shah",
+    "name_en": null
+  },
+  {
+    "lat": 15.130685,
+    "lng": 76.9512332,
+    "type": "place_of_worship",
+    "name": "Mauneshwara Devasthana",
+    "name_en": null
+  },
+  {
+    "lat": 15.4514717,
+    "lng": 76.6785545,
+    "type": "place_of_worship",
+    "name": "Mehaboob Subani Dargha",
+    "name_en": null
+  },
+  {
+    "lat": 15.1605166,
+    "lng": 76.9482811,
+    "type": "place_of_worship",
+    "name": "Mehaboobia Mosque",
+    "name_en": null
+  },
+  {
+    "lat": 15.1395072,
+    "lng": 76.9062853,
+    "type": "place_of_worship",
+    "name": "Pakali Masjeed. Cowl Bazar.",
+    "name_en": null
+  },
+  {
+    "lat": 15.1424128,
+    "lng": 76.9046821,
+    "type": "place_of_worship",
+    "name": "Sara Bee Jamath Masjid.",
+    "name_en": null
+  },
+  {
+    "lat": 15.1548925,
+    "lng": 76.9437013,
+    "type": "place_of_worship",
+    "name": "Shiva Devasthana",
+    "name_en": null
+  },
+  {
+    "lat": 15.1533868,
+    "lng": 76.8861775,
+    "type": "place_of_worship",
+    "name": "Taha Masjid Ahle Hadees Ballari",
+    "name_en": null
+  },
+  {
+    "lat": 15.1442474,
+    "lng": 76.9169971,
+    "type": "place_of_worship",
+    "name": "CSI All Souls Tamil Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1470207,
+    "lng": 76.9175372,
+    "type": "place_of_worship",
+    "name": "CSI Holy Trinity English Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.146596,
+    "lng": 76.9178991,
+    "type": "place_of_worship",
+    "name": "Christian Brethren Assembly",
+    "name_en": null
+  },
+  {
+    "lat": 15.1304641,
+    "lng": 76.9062116,
+    "type": "place_of_worship",
+    "name": "Church of El-Shaddai",
+    "name_en": null
+  },
+  {
+    "lat": 15.1649626,
+    "lng": 76.8981431,
+    "type": "place_of_worship",
+    "name": "Full Gospel Assembly of God Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1564561,
+    "lng": 76.9024724,
+    "type": "place_of_worship",
+    "name": "Holy Trinity Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1536035,
+    "lng": 76.9137276,
+    "type": "place_of_worship",
+    "name": "Kumaraswamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1538083,
+    "lng": 76.9131186,
+    "type": "place_of_worship",
+    "name": "Maramma Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1460008,
+    "lng": 76.9174277,
+    "type": "place_of_worship",
+    "name": "CSI All Souls Telugu",
+    "name_en": null
+  },
+  {
+    "lat": 15.1397155,
+    "lng": 76.9226936,
+    "type": "place_of_worship",
+    "name": "CSI John Hand Memorial Kannada Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1530524,
+    "lng": 76.8991497,
+    "type": "place_of_worship",
+    "name": "Christ the King Church",
+    "name_en": null
+  },
+  {
+    "lat": 15.1439399,
+    "lng": 76.9193931,
+    "type": "place_of_worship",
+    "name": "Kote Anjaneya Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 15.1373424,
+    "lng": 76.9188146,
+    "type": "bus_station",
+    "name": "Ballari New Bus Terminal",
+    "name_en": null
+  },
+  {
+    "lat": 15.1235173,
+    "lng": 76.929496,
+    "type": "place_of_worship",
+    "name": "Ram",
+    "name_en": null
+  }
+]

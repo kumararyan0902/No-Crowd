@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Pathsala",
+    "type": "station",
+    "lat": 26.497126,
+    "lon": 91.1777196,
+    "wikidata": "Q16871378",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Guagachha Halt",
+    "type": "station",
+    "lat": 26.5008122,
+    "lon": 91.0240781,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Nizsariha Halt",
+    "type": "station",
+    "lat": 26.4856384,
+    "lon": 91.2221217,
+    "wikidata": "Q63370086",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sorupeta",
+    "type": "station",
+    "lat": 26.4996415,
+    "lon": 91.0772008,
+    "wikidata": "Q63370084",
+    "sitelinks": 0,
+    "source": "osm+wikidata"
+  }
+]

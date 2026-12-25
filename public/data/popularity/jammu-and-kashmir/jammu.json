@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Jammu Airport",
+    "type": "airport",
+    "lat": 32.6880231,
+    "lng": 74.8386521,
+    "popularity": 3
+  },
+  {
+    "name": "Akhnoor Fort",
+    "type": "attraction",
+    "lat": 32.8960381,
+    "lng": 74.7400583,
+    "popularity": 3
+  },
+  {
+    "name": "Manda, Jammu",
+    "type": "attraction",
+    "lat": 32.9333333,
+    "lng": 74.8,
+    "popularity": 2
+  },
+  {
+    "name": "Valley Viewpoint",
+    "type": "attraction",
+    "lat": 32.7772901,
+    "lng": 74.981216,
+    "popularity": 1
+  },
+  {
+    "name": "War Memorial",
+    "type": "attraction",
+    "lat": 32.7178923,
+    "lng": 74.8777601,
+    "popularity": 1
+  },
+  {
+    "name": "Domel",
+    "type": "bus_station",
+    "lat": 32.8941578,
+    "lng": 74.9539941,
+    "popularity": 2
+  },
+  {
+    "name": "General Bus Stand Jammu",
+    "type": "bus_station",
+    "lat": 32.7296473,
+    "lng": 74.8594142,
+    "popularity": 2
+  },
+  {
+    "name": "Kargil House Jammu",
+    "type": "bus_station",
+    "lat": 32.7045476,
+    "lng": 74.871206,
+    "popularity": 2
+  },
+  {
+    "name": "Local Bus Stand",
+    "type": "bus_station",
+    "lat": 32.7279668,
+    "lng": 74.8595285,
+    "popularity": 2
+  },
+  {
+    "name": "RS Pura Bus Stand",
+    "type": "bus_station",
+    "lat": 32.6065199,
+    "lng": 74.7353723,
+    "popularity": 2
+  },
+  {
+    "name": "Bahu Plaza",
+    "type": "market",
+    "lat": 32.7047372,
+    "lng": 74.8722588,
+    "popularity": 1
+  },
+  {
+    "name": "KC Central",
+    "type": "market",
+    "lat": 32.7274327,
+    "lng": 74.8456904,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 32.7116447,
+    "lng": 74.8888272,
+    "popularity": 1
+  },
+  {
+    "name": "Palm Island",
+    "type": "market",
+    "lat": 32.7289303,
+    "lng": 74.8473294,
+    "popularity": 1
+  },
+  {
+    "name": "Wave Mall",
+    "type": "market",
+    "lat": 32.7096429,
+    "lng": 74.8928731,
+    "popularity": 1
+  },
+  {
+    "name": "Dogra Art Museum",
+    "type": "museum",
+    "lat": 32.7388073,
+    "lng": 74.8749129,
+    "popularity": 2
+  },
+  {
+    "name": "Amar Mahal Museum & Library",
+    "type": "museum",
+    "lat": 32.7477541,
+    "lng": 74.872527,
+    "popularity": 1
+  },
+  {
+    "name": "Amar Singh Museum",
+    "type": "museum",
+    "lat": 32.7476703,
+    "lng": 74.872282,
+    "popularity": 1
+  },
+  {
+    "name": "Ambaran Buddhist Site Museum",
+    "type": "museum",
+    "lat": 32.9035627,
+    "lng": 74.7629184,
+    "popularity": 1
+  },
+  {
+    "name": "Wadia Museum of Natural History",
+    "type": "museum",
+    "lat": 32.7204976,
+    "lng": 74.8702727,
+    "popularity": 1
+  },
+  {
+    "name": "Jammu Tawi",
+    "type": "station",
+    "lat": 32.7060401,
+    "lng": 74.8799925,
+    "popularity": 3
+  },
+  {
+    "name": "Bajalta",
+    "type": "station",
+    "lat": 32.7620549,
+    "lng": 74.9521235,
+    "popularity": 2
+  },
+  {
+    "name": "Sangar",
+    "type": "station",
+    "lat": 32.8047074,
+    "lng": 75.0501682,
+    "popularity": 2
+  },
+  {
+    "name": "Manwal",
+    "type": "station",
+    "lat": 32.7689671,
+    "lng": 75.132188,
+    "popularity": 2
+  },
+  {
+    "name": "Raghunath Mandir",
+    "type": "place_of_worship",
+    "lat": 32.7304946,
+    "lng": 74.8619082,
+    "popularity": 2
+  },
+  {
+    "name": "Ahmadiyya Mosque Jammu",
+    "type": "place_of_worship",
+    "lat": 32.7307043,
+    "lng": 74.8699703,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Mandir, Patoli",
+    "type": "place_of_worship",
+    "lat": 32.8717484,
+    "lng": 74.7868488,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Temple",
+    "type": "place_of_worship",
+    "lat": 32.7452472,
+    "lng": 74.8487635,
+    "popularity": 1
+  },
+  {
+    "name": "Tawi Masjid Jammu",
+    "type": "place_of_worship",
+    "lat": 32.7218018,
+    "lng": 74.8570252,
+    "popularity": 1
+  }
+]

@@ -1,0 +1,245 @@
+[
+  {
+    "name": "Belgaum Airport",
+    "type": "airport",
+    "lat": 15.8593476,
+    "lon": 74.6142405,
+    "wikidata": "Q1657741",
+    "sitelinks": 15,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Vajrapoha Falls",
+    "lat": 15.6238889,
+    "lon": 74.3319444,
+    "wikidata": "Q7908950",
+    "sitelinks": 4,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Bhimgad Fort",
+    "lat": 15.525,
+    "lon": 74.2825,
+    "wikidata": "Q4901776",
+    "sitelinks": 3,
+    "type": "attraction",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kitturu Fort",
+    "type": "attraction",
+    "lat": 15.6005335,
+    "lon": 74.7909315,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Military Mahadev Zoo",
+    "type": "attraction",
+    "lat": 15.8468416,
+    "lon": 74.5050636,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Mudakavi Fort",
+    "type": "attraction",
+    "lat": 15.9698505,
+    "lon": 75.3812412,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Abbihal",
+    "type": "bus_station",
+    "lat": 16.7900203,
+    "lon": 75.0329899,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Athani Bus station",
+    "type": "bus_station",
+    "lat": 16.7221439,
+    "lon": 75.0648388,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Belgavi KSRTC Central Bus Stand",
+    "type": "bus_station",
+    "lat": 15.8615949,
+    "lon": 74.5202379,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Hukkeri Bus Station",
+    "type": "bus_station",
+    "lat": 16.231688,
+    "lon": 74.6037298,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Kadamba Bus Stand",
+    "type": "bus_station",
+    "lat": 15.8503424,
+    "lon": 74.5084009,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "APMC Market Yard",
+    "type": "market",
+    "lat": 15.8869592,
+    "lon": 74.5029607,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Central Warehouse",
+    "type": "market",
+    "lat": 15.8847306,
+    "lon": 74.5057869,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Chinchani",
+    "type": "market",
+    "lat": 16.4205345,
+    "lon": 74.5308528,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 15.8542871,
+    "lon": 74.5062684,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Subhash Market",
+    "type": "market",
+    "lat": 15.83868,
+    "lon": 74.5111937,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Government Museum, Kittur",
+    "lat": 15.6006278,
+    "lon": 74.7901056,
+    "wikidata": "Q60618090",
+    "sitelinks": 1,
+    "type": "museum",
+    "source": "wikidata"
+  },
+  {
+    "name": "Belagavi",
+    "type": "station",
+    "lat": 15.8490568,
+    "lon": 74.5089431,
+    "wikidata": "Q19891746",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chikodi Road",
+    "type": "station",
+    "lat": 16.3719952,
+    "lon": 74.769678,
+    "wikidata": "Q31292054",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Chinchli",
+    "type": "station",
+    "lat": 16.5658466,
+    "lon": 74.8534502,
+    "wikidata": "Q31292085",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Ghataprabha",
+    "type": "station",
+    "lat": 16.2409832,
+    "lon": 74.7599301,
+    "wikidata": "Q31295145",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Gokak Road",
+    "type": "station",
+    "lat": 16.2053739,
+    "lon": 74.7390834,
+    "wikidata": "Q31295371",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kamala Narayana Temple, Degaon",
+    "lat": 15.5705833,
+    "lon": 74.7524167,
+    "wikidata": "Q12060946",
+    "sitelinks": 7,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Kamal Basti",
+    "type": "worship",
+    "lat": 15.8580149,
+    "lon": 74.5213877,
+    "wikidata": "Q97096042",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shri Yellamma Devi Temple",
+    "type": "worship",
+    "lat": 15.7544715,
+    "lon": 75.153885,
+    "wikidata": "Q24952148",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Shri Kalika Devi Temple",
+    "lat": 15.85,
+    "lon": 75.25,
+    "wikidata": "Q7530625",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  },
+  {
+    "name": "Veerbhadra Temple",
+    "lat": 16.5667,
+    "lon": 74.65,
+    "wikidata": "Q8046601",
+    "sitelinks": 3,
+    "type": "worship",
+    "source": "wikidata"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Surat Airport",
+    "type": "airport",
+    "lat": 21.1162883,
+    "lon": 72.7417269,
+    "wikidata": "Q2775871",
+    "sitelinks": 18,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "ARISTRON INSTRUMENTION",
+    "type": "attraction",
+    "lat": 21.2098332,
+    "lon": 72.8445614,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jahangirpura SMC Garden",
+    "type": "attraction",
+    "lat": 21.2345515,
+    "lon": 72.7881897,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Raaj Hotel",
+    "type": "attraction",
+    "lat": 21.0812809,
+    "lon": 72.7157264,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "SHREENIKETAN",
+    "type": "attraction",
+    "lat": 21.2127026,
+    "lon": 72.8556562,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Vasanjipark",
+    "type": "attraction",
+    "lat": 21.2267483,
+    "lon": 72.8299567,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Dumas Beach",
+    "lat": 21.0791667,
+    "lon": 72.7152778,
+    "wikidata": "Q2877673",
+    "sitelinks": 8,
+    "type": "beach",
+    "source": "wikidata"
+  },
+  {
+    "name": "custom",
+    "type": "beach",
+    "lat": 21.2017711,
+    "lon": 72.8388582,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Surat Central Bus Station (GSRTC)",
+    "type": "bus_station",
+    "lat": 21.2038344,
+    "lon": 72.8396626,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Surat City Bus Station (Sitilink)",
+    "type": "bus_station",
+    "lat": 21.2035652,
+    "lon": 72.8391345,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "\"Shanivari\" Saturday Market",
+    "type": "market",
+    "lat": 21.1948624,
+    "lon": 72.8165691,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "D-Mart",
+    "type": "market",
+    "lat": 21.195421,
+    "lon": 72.792736,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Geeta Mandir Textile",
+    "type": "market",
+    "lat": 21.1778093,
+    "lon": 72.8304622,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Homeland City",
+    "type": "market",
+    "lat": 21.1530535,
+    "lon": 72.7755017,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Prime Shoppers",
+    "type": "market",
+    "lat": 21.1473113,
+    "lon": 72.7658518,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Surat",
+    "type": "station",
+    "lat": 21.2050293,
+    "lon": 72.8407427,
+    "wikidata": "Q1851275",
+    "sitelinks": 9,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Kosamba Junction",
+    "type": "station",
+    "lat": 21.4647981,
+    "lon": 72.9549409,
+    "wikidata": "Q60368380",
+    "sitelinks": 5,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bardoli",
+    "type": "station",
+    "lat": 21.1338291,
+    "lon": 73.1053896,
+    "wikidata": "Q25549184",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sachin",
+    "type": "station",
+    "lat": 21.0778781,
+    "lon": 72.8744643,
+    "wikidata": "Q24948841",
+    "sitelinks": 4,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Sayan",
+    "type": "station",
+    "lat": 21.3174619,
+    "lon": 72.8900005,
+    "wikidata": "Q60368375",
+    "sitelinks": 3,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Cremio1",
+    "type": "worship",
+    "lat": 21.2096367,
+    "lon": 72.8501527,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Karuna Sagar Mandir",
+    "type": "worship",
+    "lat": 21.1905408,
+    "lon": 72.8607853,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Masjid e Aarifiya (Maslak e Ahle Sunnat Wal Jama'at)",
+    "type": "worship",
+    "lat": 21.2030082,
+    "lon": 72.8065581,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Perrian.com",
+    "type": "worship",
+    "lat": 21.2041296,
+    "lon": 72.830902,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Tinyten",
+    "type": "worship",
+    "lat": 21.2644087,
+    "lon": 72.8318784,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Chandravalli",
+    "type": "attraction",
+    "lat": 14.2088889,
+    "lng": 76.3861111,
+    "popularity": 2
+  },
+  {
+    "name": "Bus Station",
+    "type": "bus_station",
+    "lat": 13.941614,
+    "lng": 76.6199365,
+    "popularity": 2
+  },
+  {
+    "name": "Challakere KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 14.3152288,
+    "lng": 76.6522853,
+    "popularity": 2
+  },
+  {
+    "name": "Chitradurga KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 14.2265532,
+    "lng": 76.3963049,
+    "popularity": 2
+  },
+  {
+    "name": "Hiriyuru",
+    "type": "bus_station",
+    "lat": 13.9416714,
+    "lng": 76.6198139,
+    "popularity": 2
+  },
+  {
+    "name": "Holalkere Bus Station",
+    "type": "bus_station",
+    "lat": 14.0423383,
+    "lng": 76.1839449,
+    "popularity": 2
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 13.7961552,
+    "lng": 76.2845007,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Brahmesh Traders",
+    "type": "market",
+    "lat": 13.7957372,
+    "lng": 76.2946757,
+    "popularity": 1
+  },
+  {
+    "name": "Chikjajur Junction",
+    "type": "station",
+    "lat": 14.1238212,
+    "lng": 76.1398932,
+    "popularity": 2
+  },
+  {
+    "name": "Chitradurga",
+    "type": "station",
+    "lat": 14.2307965,
+    "lng": 76.3864729,
+    "popularity": 2
+  },
+  {
+    "name": "Hosadurga Road",
+    "type": "station",
+    "lat": 13.8626439,
+    "lng": 76.1331193,
+    "popularity": 2
+  },
+  {
+    "name": "Molakalmuru",
+    "type": "station",
+    "lat": 14.7096429,
+    "lng": 76.746219,
+    "popularity": 2
+  },
+  {
+    "name": "Ramagiri",
+    "type": "station",
+    "lat": 13.9482742,
+    "lng": 76.1254906,
+    "popularity": 2
+  },
+  {
+    "name": "Teru Malleshvara Temple",
+    "type": "place_of_worship",
+    "lat": 13.9462346,
+    "lng": 76.6152902,
+    "popularity": 2
+  },
+  {
+    "name": "Chitradurga hill fortress & temples",
+    "type": "place_of_worship",
+    "lat": 14.21584,
+    "lng": 76.3959191,
+    "popularity": 2
+  },
+  {
+    "name": "Anjaneya Temple",
+    "type": "place_of_worship",
+    "lat": 13.7973334,
+    "lng": 76.2868914,
+    "popularity": 1
+  },
+  {
+    "name": "Bilal Masjid",
+    "type": "place_of_worship",
+    "lat": 14.2219953,
+    "lng": 76.3969775,
+    "popularity": 1
+  },
+  {
+    "name": "Hirematha",
+    "type": "place_of_worship",
+    "lat": 14.7215738,
+    "lng": 76.748882,
+    "popularity": 1
+  }
+]

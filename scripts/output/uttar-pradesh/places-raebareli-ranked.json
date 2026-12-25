@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Raebareli Bus Stand",
+    "type": "bus_station",
+    "lat": 26.2259897,
+    "lon": 81.234279,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Jila Parishad Market",
+    "type": "market",
+    "lat": 26.4701034,
+    "lon": 81.1121442,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Rae Bareli Junction",
+    "type": "station",
+    "lat": 26.2313438,
+    "lon": 81.2403133,
+    "wikidata": "Q24947996",
+    "sitelinks": 6,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Unchahar Junction",
+    "type": "station",
+    "lat": 25.9032351,
+    "lon": 81.2999494,
+    "wikidata": "Q63355676",
+    "sitelinks": 2,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Bachhrawan",
+    "type": "station",
+    "lat": 26.4766008,
+    "lon": 81.1049522,
+    "wikidata": "Q25549045",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Dalmau Junction",
+    "type": "station",
+    "lat": 26.075646,
+    "lon": 81.0544333,
+    "wikidata": "Q31292700",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Daryapur Junction",
+    "type": "station",
+    "lat": 26.1825848,
+    "lon": 81.2484241,
+    "wikidata": "Q31292858",
+    "sitelinks": 1,
+    "source": "osm+wikidata"
+  },
+  {
+    "name": "Hanuman Ji Mandir",
+    "type": "worship",
+    "lat": 26.2207984,
+    "lon": 81.2369719,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "Temple",
+    "type": "worship",
+    "lat": 26.231519,
+    "lon": 81.236954,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  },
+  {
+    "name": "mehboob-a-alam",
+    "type": "worship",
+    "lat": 26.2234723,
+    "lon": 81.2339641,
+    "wikidata": null,
+    "sitelinks": 0,
+    "source": "osm"
+  }
+]

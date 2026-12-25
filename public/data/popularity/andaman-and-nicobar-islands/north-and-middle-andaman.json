@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Diglipur INS Kohasa",
+    "type": "airport",
+    "lat": 13.2362823,
+    "lng": 93.0495988,
+    "popularity": 2
+  },
+  {
+    "name": "Narcondam Island",
+    "type": "attraction",
+    "lat": 13.4472,
+    "lng": 94.2632,
+    "popularity": 3
+  },
+  {
+    "name": "North Andaman Island",
+    "type": "attraction",
+    "lat": 13.2333333,
+    "lng": 92.9333333,
+    "popularity": 3
+  },
+  {
+    "name": "Interview Island",
+    "type": "attraction",
+    "lat": 12.8877,
+    "lng": 92.6856,
+    "popularity": 3
+  },
+  {
+    "name": "Anderson Island",
+    "type": "attraction",
+    "lat": 12.7745,
+    "lng": 92.7098,
+    "popularity": 2
+  },
+  {
+    "name": "Bluff Island",
+    "type": "attraction",
+    "lat": 12.247376,
+    "lng": 92.69798,
+    "popularity": 2
+  },
+  {
+    "name": "Balu Dera",
+    "type": "beach",
+    "lat": 12.1318987,
+    "lng": 92.8021104,
+    "popularity": 1
+  },
+  {
+    "name": "Dhani Nallah beach",
+    "type": "beach",
+    "lat": 12.6197165,
+    "lng": 92.9582141,
+    "popularity": 1
+  },
+  {
+    "name": "Lalaji Beach",
+    "type": "beach",
+    "lat": 12.402055,
+    "lng": 92.9433031,
+    "popularity": 1
+  },
+  {
+    "name": "Mark Bay beach",
+    "type": "beach",
+    "lat": 12.2887455,
+    "lng": 92.9335005,
+    "popularity": 1
+  },
+  {
+    "name": "Diglipur bus stand",
+    "type": "bus_station",
+    "lat": 13.2461132,
+    "lng": 92.9731291,
+    "popularity": 2
+  },
+  {
+    "name": "Rangat Bus Station",
+    "type": "bus_station",
+    "lat": 12.5049742,
+    "lng": 92.9167384,
+    "popularity": 2
+  },
+  {
+    "name": "Diglipur Church",
+    "type": "place_of_worship",
+    "lat": 13.2446916,
+    "lng": 92.9716839,
+    "popularity": 1
+  },
+  {
+    "name": "Masjid e asqua",
+    "type": "place_of_worship",
+    "lat": 12.3662506,
+    "lng": 92.9196836,
+    "popularity": 1
+  },
+  {
+    "name": "Saint Francis Xavier catholic church",
+    "type": "place_of_worship",
+    "lat": 12.5033129,
+    "lng": 92.9133822,
+    "popularity": 1
+  },
+  {
+    "name": "Samaddar's Maa Kali Temple",
+    "type": "place_of_worship",
+    "lat": 12.8387999,
+    "lng": 92.8528684,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Ganesh temple",
+    "type": "place_of_worship",
+    "lat": 13.2437535,
+    "lng": 92.971519,
+    "popularity": 1
+  }
+]

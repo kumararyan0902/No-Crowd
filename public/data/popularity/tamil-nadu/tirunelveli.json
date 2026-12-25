@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Agasthyar Falls",
+    "type": "attraction",
+    "lat": 8.7040092,
+    "lng": 77.3639265,
+    "popularity": 2
+  },
+  {
+    "name": "Ancient Site",
+    "type": "attraction",
+    "lat": 8.6972222,
+    "lng": 77.6722222,
+    "popularity": 2
+  },
+  {
+    "name": "Iranyankudiyiruppu - Rajakhalmankalam Sculpture Site",
+    "type": "attraction",
+    "lat": 8.4308473,
+    "lng": 77.6635673,
+    "popularity": 2
+  },
+  {
+    "name": "Veinthaan Kulam",
+    "type": "attraction",
+    "lat": 8.70406,
+    "lng": 77.72608,
+    "popularity": 2
+  },
+  {
+    "name": "Mundathurai Scantuary",
+    "type": "attraction",
+    "lat": 8.6798128,
+    "lng": 77.3454183,
+    "popularity": 1
+  },
+  {
+    "name": "Chettikulam Anuvijay Beach",
+    "type": "beach",
+    "lat": 8.1558865,
+    "lng": 77.6345854,
+    "popularity": 1
+  },
+  {
+    "name": "Chettikulam Beach",
+    "type": "beach",
+    "lat": 8.1512275,
+    "lng": 77.6163656,
+    "popularity": 1
+  },
+  {
+    "name": "Chettikulam Pannai Beach",
+    "type": "beach",
+    "lat": 8.148729,
+    "lng": 77.6080732,
+    "popularity": 1
+  },
+  {
+    "name": "Idinthakarai West Beach",
+    "type": "beach",
+    "lat": 8.1738601,
+    "lng": 77.7363335,
+    "popularity": 1
+  },
+  {
+    "name": "Tōṭṭaviḷai Beach",
+    "type": "beach",
+    "lat": 8.237437,
+    "lng": 77.7997144,
+    "popularity": 1
+  },
+  {
+    "name": "Nanguneri Main Bus Station",
+    "type": "bus_station",
+    "lat": 8.4897313,
+    "lng": 77.6617648,
+    "popularity": 2
+  },
+  {
+    "name": "Palay Bus Stand",
+    "type": "bus_station",
+    "lat": 8.7182468,
+    "lng": 77.7332024,
+    "popularity": 2
+  },
+  {
+    "name": "Tirunelveli Junction Old Bus Stand",
+    "type": "bus_station",
+    "lat": 8.7311156,
+    "lng": 77.7109257,
+    "popularity": 2
+  },
+  {
+    "name": "Tirunelveli New Bus Stand",
+    "type": "bus_station",
+    "lat": 8.7027218,
+    "lng": 77.7277144,
+    "popularity": 2
+  },
+  {
+    "name": "Tirunelveli Town city Bus Stand( Exhibition Ground)",
+    "type": "bus_station",
+    "lat": 8.7293765,
+    "lng": 77.6974442,
+    "popularity": 2
+  },
+  {
+    "name": "BMC Complex",
+    "type": "market",
+    "lat": 8.3352398,
+    "lng": 77.8672042,
+    "popularity": 1
+  },
+  {
+    "name": "Palay Market",
+    "type": "market",
+    "lat": 8.726742,
+    "lng": 77.7367493,
+    "popularity": 1
+  },
+  {
+    "name": "Sector Market",
+    "type": "market",
+    "lat": 8.1624404,
+    "lng": 77.6337623,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 8.1626545,
+    "lng": 77.6302606,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetables-Whole Sale",
+    "type": "market",
+    "lat": 8.2765675,
+    "lng": 77.5683592,
+    "popularity": 1
+  },
+  {
+    "name": "District Science Centre",
+    "type": "museum",
+    "lat": 8.7265477,
+    "lng": 77.7164463,
+    "popularity": 1
+  },
+  {
+    "name": "Tirunelveli Junction",
+    "type": "station",
+    "lat": 8.7312234,
+    "lng": 77.708336,
+    "popularity": 2
+  },
+  {
+    "name": "Ambasamudram",
+    "type": "station",
+    "lat": 8.7082538,
+    "lng": 77.4382732,
+    "popularity": 2
+  },
+  {
+    "name": "Cheranmahadevi",
+    "type": "station",
+    "lat": 8.6793185,
+    "lng": 77.5617186,
+    "popularity": 2
+  },
+  {
+    "name": "Kila Kadaiyam",
+    "type": "station",
+    "lat": 8.8186023,
+    "lng": 77.380938,
+    "popularity": 2
+  },
+  {
+    "name": "Valliyur",
+    "type": "station",
+    "lat": 8.3768343,
+    "lng": 77.6142866,
+    "popularity": 2
+  },
+  {
+    "name": "Nellaiappar Temple",
+    "type": "place_of_worship",
+    "lat": 8.727858,
+    "lng": 77.687156,
+    "popularity": 3
+  },
+  {
+    "name": "Papanasanathar Sivan Koil",
+    "type": "place_of_worship",
+    "lat": 8.7134859,
+    "lng": 77.3687003,
+    "popularity": 2
+  },
+  {
+    "name": "Arulmigu Sri Soundranayaki Ambal Sametha Valeeswarar Temple",
+    "type": "place_of_worship",
+    "lat": 8.7394568,
+    "lng": 77.4398398,
+    "popularity": 2
+  },
+  {
+    "name": "Arultharum Paramakalyani Ambal Utanaya Arulmigu Sivasailanatha Swami Temple",
+    "type": "place_of_worship",
+    "lat": 8.7879159,
+    "lng": 77.3467844,
+    "popularity": 2
+  },
+  {
+    "name": "Suyambulingaswamy Temple, Uvari",
+    "type": "place_of_worship",
+    "lat": 8.2861111,
+    "lng": 77.8991667,
+    "popularity": 2
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Narnaul Airport",
+    "type": "airport",
+    "lat": 28.0743192,
+    "lng": 76.2050454,
+    "popularity": 2
+  },
+  {
+    "name": "Chor Gumbad",
+    "type": "attraction",
+    "lat": 28.0572048,
+    "lng": 76.1030093,
+    "popularity": 1
+  },
+  {
+    "name": "ISBT Narnaul",
+    "type": "bus_station",
+    "lat": 28.0534094,
+    "lng": 76.1116727,
+    "popularity": 2
+  },
+  {
+    "name": "Mahendragarh Bus Station",
+    "type": "bus_station",
+    "lat": 28.270957,
+    "lng": 76.143382,
+    "popularity": 2
+  },
+  {
+    "name": "Narnaul InterState Bus Terminal",
+    "type": "bus_station",
+    "lat": 28.0537111,
+    "lng": 76.1121675,
+    "popularity": 2
+  },
+  {
+    "name": "Apna Bazar",
+    "type": "market",
+    "lat": 28.0386622,
+    "lng": 76.1041622,
+    "popularity": 1
+  },
+  {
+    "name": "CMD Mall",
+    "type": "market",
+    "lat": 28.0563462,
+    "lng": 76.1082424,
+    "popularity": 1
+  },
+  {
+    "name": "HSAMB Market",
+    "type": "market",
+    "lat": 28.0228303,
+    "lng": 76.100365,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi",
+    "type": "market",
+    "lat": 28.1012023,
+    "lng": 76.2499191,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 28.0238667,
+    "lng": 76.0991839,
+    "popularity": 1
+  },
+  {
+    "name": "Mahendragarh",
+    "type": "station",
+    "lat": 28.2808597,
+    "lng": 76.1480985,
+    "popularity": 2
+  },
+  {
+    "name": "Narnaul",
+    "type": "station",
+    "lat": 28.0447722,
+    "lng": 76.1232728,
+    "popularity": 2
+  },
+  {
+    "name": "Ateli",
+    "type": "station",
+    "lat": 28.1006591,
+    "lng": 76.2535322,
+    "popularity": 2
+  },
+  {
+    "name": "Amarpur Jorasi",
+    "type": "station",
+    "lat": 28.0095592,
+    "lng": 76.0550815,
+    "popularity": 2
+  },
+  {
+    "name": "Bojawas",
+    "type": "station",
+    "lat": 28.2951488,
+    "lng": 76.2132757,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Ji Khalda",
+    "type": "place_of_worship",
+    "lat": 28.0709286,
+    "lng": 76.0732897,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Ji Mandir",
+    "type": "place_of_worship",
+    "lat": 28.0482456,
+    "lng": 76.0650206,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Ji Mandir, Gulawala",
+    "type": "place_of_worship",
+    "lat": 28.1526118,
+    "lng": 76.1125437,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Temple",
+    "type": "place_of_worship",
+    "lat": 28.0646879,
+    "lng": 76.1037386,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir",
+    "type": "place_of_worship",
+    "lat": 28.0638463,
+    "lng": 76.0963823,
+    "popularity": 1
+  }
+]
