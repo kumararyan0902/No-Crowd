@@ -3,7 +3,11 @@ import * as maplibregl from 'maplibre-gl';
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { buildInvertedMask, getBoundingBox, haversineKm } from '../utils/geoHelpers';
-import { computeHeatmapIntensityScale } from '../utils/timeProfiles';
+import {
+  getCrowdLevel,
+  MAX_GLOW_PLACES_PER_CATEGORY,
+  selectHeatmapGlowPlaces,
+} from '../utils/timeProfiles';
 import {
   HIT_RADIUS,
   LEAVE_CLOSE_DELAY,
@@ -12,10 +16,6 @@ import {
   TAP_RADIUS,
   pickHoverTarget,
 } from '../utils/hoverTarget';
-import {
-  generateDistrictViridisHeatmap,
-  getViridisStyleForScore,
-} from '../utils/viridisHeatmap';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 if (typeof window !== 'undefined' && maplibreWorkerUrl) {
@@ -31,11 +31,14 @@ const EMPTY_FEATURE_COLLECTION = {
 };
 
 const PLACE_LABEL_IDS = ['place_village', 'place_town', 'place_city', 'place_city_large'];
-const POINT_HEATMAP_LAYER_IDS = [
+const PLACE_MAP_LAYER_IDS = [
   'point-base-tint',
-  'point-soft-glow-heatmap',
-  'point-hotspot-heatmap',
-  'point-places-hit-area',
+  'heatmap-calm',
+  'heatmap-moderate',
+  'heatmap-busy',
+  'status-dots',
+  'glow-dots',
+  'selected-dot',
 ];
 const SHARED_BORDER_LINE_WIDTH = ['interpolate', ['linear'], ['zoom'], 8, 1.1, 12, 1.5, 15, 1.8];
 const SHARED_MASK_FILL_COLOR = '#050506';
@@ -53,34 +56,71 @@ const SHARED_ROAD_MID_WIDTH = ['interpolate', ['linear'], ['zoom'], 8, 0.6, 11, 
 const SHARED_ROAD_MINOR_COLOR = '#25282E';
 const SHARED_ROAD_MINOR_OPACITY = 0.75;
 const SHARED_ROAD_MINOR_WIDTH = ['interpolate', ['linear'], ['zoom'], 10, 0.4, 13, 0.8, 16, 1.4];
-const SHARED_SOFT_GLOW_RADIUS = [
+const GLOW_RADIUS = [
   'interpolate',
   ['linear'],
   ['zoom'],
   9,
-  40,
+  28,
   11,
-  70,
+  46,
   13,
-  120,
+  72,
   15,
-  180,
+  108,
 ];
-const SHARED_HOTSPOT_RADIUS = [
-  'interpolate',
-  ['linear'],
-  ['zoom'],
-  9,
-  10,
-  11,
-  16,
-  13,
-  24,
-  15,
-  32,
+const CALM_HEATMAP_FILTER = ['<', ['coalesce', ['get', 'timeScore'], 0], 35];
+const MODERATE_HEATMAP_FILTER = [
+  'all',
+  ['>=', ['coalesce', ['get', 'timeScore'], 0], 35],
+  ['<', ['coalesce', ['get', 'timeScore'], 0], 60],
 ];
+const BUSY_HEATMAP_FILTER = ['>=', ['coalesce', ['get', 'timeScore'], 0], 60];
 const SHARED_HIT_AREA_RADIUS = ['interpolate', ['linear'], ['zoom'], 8, 16, 12, 22, 15, 28];
-const SHARED_POINT_HIT_AREA_RADIUS = ['interpolate', ['linear'], ['zoom'], 8, 14, 12, 18, 15, 24];
+
+const STATUS_COLORS = {
+  minimal: {
+    Calm: { rgb: '94, 221, 168', hex: '#5EDDA8' },
+    Moderate: { rgb: '234, 185, 58', hex: '#EAB93A' },
+    Busy: { rgb: '255, 107, 134', hex: '#FF6B86' },
+  },
+  brutalist: {
+    Calm: { rgb: '134, 239, 172', hex: '#86EFAC' },
+    Moderate: { rgb: '165, 180, 252', hex: '#A5B4FC' },
+    Busy: { rgb: '232, 121, 249', hex: '#E879F9' },
+  },
+};
+
+function buildSoftGlowColor(rgb) {
+  return [
+    'interpolate',
+    ['linear'],
+    ['heatmap-density'],
+    0,
+    `rgba(${rgb}, 0)`,
+    0.2,
+    `rgba(${rgb}, 0.25)`,
+    0.55,
+    `rgba(${rgb}, 0.72)`,
+    1,
+    `rgba(${rgb}, 0.95)`,
+  ];
+}
+
+function getSpotKey(spot) {
+  return String(spot?.id ?? spot?.place_name ?? '');
+}
+
+function getStatusLevelForSpot(spot) {
+  const score = Number(spot?.timeScore ?? spot?.crowd_score ?? 0);
+  return spot?.level || getCrowdLevel(score);
+}
+
+function getStatusHexForSpot(spot, activeTheme) {
+  const palette = STATUS_COLORS[activeTheme] || STATUS_COLORS.brutalist;
+  const level = getStatusLevelForSpot(spot);
+  return (palette[level] || palette.Calm).hex;
+}
 
 const ENGLISH_PLACE_TEXT_FIELD = [
   'coalesce',
@@ -107,23 +147,13 @@ const MAP_STYLES = {
   minimal: {
     mapBackgroundColor: '#121317',
     borderLineColor: 'rgba(255, 255, 255, 0.28)',
-    pointBaseTintOpacity: 0.08,
-    pointSoftGlowOpacity: 0.35,
-    pointSoftGlowHeatmapColor: [
-      'interpolate',
-      ['linear'],
-      ['heatmap-density'],
-      0,
-      'rgba(0, 0, 0, 0)',
-      0.1,
-      '#86EFAC',
-      0.4,
-      '#14B8A6',
-      0.7,
-      '#4F46E5',
-      1,
-      '#5B21B6',
-    ],
+    pointBaseTintOpacity: 0.05,
+    calmGlowOpacity: 0.34,
+    moderateGlowOpacity: 0.42,
+    busyGlowOpacity: 0.5,
+    calmGlowColor: buildSoftGlowColor(STATUS_COLORS.minimal.Calm.rgb),
+    moderateGlowColor: buildSoftGlowColor(STATUS_COLORS.minimal.Moderate.rgb),
+    busyGlowColor: buildSoftGlowColor(STATUS_COLORS.minimal.Busy.rgb),
     labelTextColor: '#ECEDEF',
     labelTextHaloColor: '#121317',
     labelTextFont: ['Noto Sans Regular'],
@@ -131,29 +161,13 @@ const MAP_STYLES = {
   brutalist: {
     mapBackgroundColor: '#141417',
     borderLineColor: '#F0E6D2',
-    pointBaseTintOpacity: 0.14,
-    pointSoftGlowOpacity: 0.5,
-    pointSoftGlowHeatmapColor: [
-      'interpolate',
-      ['linear'],
-      ['heatmap-density'],
-      0,
-      'rgba(134,239,172,0)',
-      0.12,
-      'rgba(134,239,172,0)',
-      0.1201,
-      '#86EFAC',
-      0.4,
-      '#86EFAC',
-      0.4001,
-      '#A5B4FC',
-      0.7,
-      '#A5B4FC',
-      0.7001,
-      '#E879F9',
-      1,
-      '#E879F9',
-    ],
+    pointBaseTintOpacity: 0.09,
+    calmGlowOpacity: 0.38,
+    moderateGlowOpacity: 0.44,
+    busyGlowOpacity: 0.52,
+    calmGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Calm.rgb),
+    moderateGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Moderate.rgb),
+    busyGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Busy.rgb),
     labelTextColor: '#F0E6D2',
     labelTextHaloColor: '#141417',
     labelTextFont: ['Noto Sans Bold'],
@@ -265,7 +279,6 @@ function toGeoJsonFeature(geojson) {
 export default function CrowdMap({
   viewMode,
   district,
-  hasRichPlaces = false,
   scoredHotspots,
   activeHotspot,
   isHotspotPinned = false,
@@ -287,8 +300,6 @@ export default function CrowdMap({
   themeRef.current = theme;
   const styleLoadedRef = useRef(false);
   const bboxBoundsRef = useRef(null);
-  const districtRef = useRef(district);
-  districtRef.current = district;
   const styleLayersRef = useRef({
     backgroundIds: [],
     oceanWaterIds: [],
@@ -302,8 +313,6 @@ export default function CrowdMap({
     placeLabelIds: [],
   });
   const placeLabelDefaultsRef = useRef({});
-  const hasRichPlacesRef = useRef(false);
-  hasRichPlacesRef.current = viewMode === 'district' && Boolean(hasRichPlaces);
   const viewModeRef = useRef(viewMode);
   viewModeRef.current = viewMode;
   const [isStyleReady, setIsStyleReady] = useState(false);
@@ -369,19 +378,20 @@ export default function CrowdMap({
       ...waterwayIds,
       ...roadIds,
       'point-base-tint',
-      'point-soft-glow-heatmap',
-      'point-hotspot-heatmap',
+      'heatmap-calm',
+      'heatmap-moderate',
+      'heatmap-busy',
       'district-mask-fill',
-      'district-viridis-heatmap-layer',
       ...oceanWaterIds,
       ...bridgeLineIds,
       'district-border-line',
-      'hotspots-faint-dots',
+      'status-dots',
+      'glow-dots',
       'hotspots-selection-glow',
       'hotspots-selection-ring',
+      'selected-dot',
       ...placeLabelIds,
       'hotspots-hit-area',
-      'point-places-hit-area',
     ];
 
     for (const layerId of orderedLayerIds) {
@@ -470,17 +480,19 @@ export default function CrowdMap({
       map.setPaintProperty('point-base-tint', 'fill-opacity', activeStyle.pointBaseTintOpacity);
     }
 
-    if (map.getLayer('point-soft-glow-heatmap')) {
-      map.setPaintProperty(
-        'point-soft-glow-heatmap',
-        'heatmap-opacity',
-        activeStyle.pointSoftGlowOpacity
-      );
-      map.setPaintProperty(
-        'point-soft-glow-heatmap',
-        'heatmap-color',
-        activeStyle.pointSoftGlowHeatmapColor
-      );
+    if (map.getLayer('heatmap-calm')) {
+      map.setPaintProperty('heatmap-calm', 'heatmap-opacity', activeStyle.calmGlowOpacity);
+      map.setPaintProperty('heatmap-calm', 'heatmap-color', activeStyle.calmGlowColor);
+    }
+
+    if (map.getLayer('heatmap-moderate')) {
+      map.setPaintProperty('heatmap-moderate', 'heatmap-opacity', activeStyle.moderateGlowOpacity);
+      map.setPaintProperty('heatmap-moderate', 'heatmap-color', activeStyle.moderateGlowColor);
+    }
+
+    if (map.getLayer('heatmap-busy')) {
+      map.setPaintProperty('heatmap-busy', 'heatmap-opacity', activeStyle.busyGlowOpacity);
+      map.setPaintProperty('heatmap-busy', 'heatmap-color', activeStyle.busyGlowColor);
     }
 
     for (const id of placeLabelIds) {
@@ -701,11 +713,7 @@ export default function CrowdMap({
         },
       });
 
-      // 1b. Generic score-weighted point heatmap layers & click targets (for {district-slug}-places.json districts)
-      map.addSource('point-places-source', {
-        type: 'geojson',
-        data: EMPTY_FEATURE_COLLECTION,
-      });
+      // 1b. District base tint + soft status-colored glows (best-known ~40, crowd hubs, and selected place)
       map.addLayer({
         id: 'point-base-tint',
         type: 'fill',
@@ -718,102 +726,105 @@ export default function CrowdMap({
           'fill-opacity': activeStyle.pointBaseTintOpacity,
         },
       });
+      map.addSource('place-glow-source', {
+        type: 'geojson',
+        data: EMPTY_FEATURE_COLLECTION,
+      });
       map.addLayer({
-        id: 'point-soft-glow-heatmap',
+        id: 'heatmap-calm',
         type: 'heatmap',
-        source: 'point-places-source',
+        source: 'place-glow-source',
+        filter: CALM_HEATMAP_FILTER,
         layout: {
           visibility: 'none',
         },
         paint: {
-          'heatmap-weight': [
-            'interpolate',
-            ['linear'],
-            ['coalesce', ['get', 'timeScore'], 0],
-            0,
-            0.1,
-            20,
-            0.5,
-            50,
-            1,
-            100,
-            1.6,
-          ],
-          'heatmap-opacity': activeStyle.pointSoftGlowOpacity,
-          'heatmap-radius': SHARED_SOFT_GLOW_RADIUS,
-          'heatmap-intensity': [
-            'interpolate',
-            ['linear'],
-            ['zoom'],
-            9,
-            0.35,
-            13,
-            0.7,
-          ],
-          'heatmap-color': activeStyle.pointSoftGlowHeatmapColor,
+          'heatmap-weight': 1,
+          'heatmap-opacity': activeStyle.calmGlowOpacity,
+          'heatmap-radius': GLOW_RADIUS,
+          'heatmap-intensity': ['interpolate', ['linear'], ['zoom'], 9, 0.95, 13, 1.25],
+          'heatmap-color': activeStyle.calmGlowColor,
         },
       });
       map.addLayer({
-        id: 'point-hotspot-heatmap',
+        id: 'heatmap-moderate',
         type: 'heatmap',
-        source: 'point-places-source',
+        source: 'place-glow-source',
+        filter: MODERATE_HEATMAP_FILTER,
         layout: {
           visibility: 'none',
         },
         paint: {
-          'heatmap-weight': [
-            'interpolate',
-            ['linear'],
-            ['coalesce', ['get', 'timeScore'], 0],
-            0,
-            0.1,
-            20,
-            0.5,
-            50,
-            1,
-            100,
-            1.6,
-          ],
-          'heatmap-opacity': 1,
-          'heatmap-radius': SHARED_HOTSPOT_RADIUS,
-          'heatmap-intensity': [
-            'interpolate',
-            ['linear'],
-            ['zoom'],
-            9,
-            0.6,
-            13,
-            1.2,
-          ],
-          'heatmap-color': [
-            'interpolate',
-            ['linear'],
-            ['heatmap-density'],
-            0,
-            'rgba(0, 0, 0, 0)',
-            0.1,
-            '#F5D0FE',
-            0.5,
-            '#E879F9',
-            1,
-            '#FFFFFF',
-          ],
+          'heatmap-weight': 1,
+          'heatmap-opacity': activeStyle.moderateGlowOpacity,
+          'heatmap-radius': GLOW_RADIUS,
+          'heatmap-intensity': ['interpolate', ['linear'], ['zoom'], 9, 0.95, 13, 1.25],
+          'heatmap-color': activeStyle.moderateGlowColor,
+        },
+      });
+      map.addLayer({
+        id: 'heatmap-busy',
+        type: 'heatmap',
+        source: 'place-glow-source',
+        filter: BUSY_HEATMAP_FILTER,
+        layout: {
+          visibility: 'none',
+        },
+        paint: {
+          'heatmap-weight': 1,
+          'heatmap-opacity': activeStyle.busyGlowOpacity,
+          'heatmap-radius': GLOW_RADIUS,
+          'heatmap-intensity': ['interpolate', ['linear'], ['zoom'], 9, 1, 13, 1.3],
+          'heatmap-color': activeStyle.busyGlowColor,
         },
       });
 
-      // 2. Hotspot click targets + faint 4px spot dots + open-card selection ring
+      // 2. Every place as a status-colored dot + larger glow dots + selection ring/dot + click target
       map.addSource('hotspots-source', {
         type: 'geojson',
         data: EMPTY_FEATURE_COLLECTION,
       });
       map.addLayer({
-        id: 'hotspots-faint-dots',
+        id: 'status-dots',
         type: 'circle',
         source: 'hotspots-source',
+        filter: ['!=', ['get', 'isGlow'], true],
+        layout: {
+          visibility: 'none',
+        },
         paint: {
-          'circle-radius': 4,
-          'circle-color': 'rgba(255, 255, 255, 0.55)',
+          'circle-radius': [
+            'interpolate',
+            ['linear'],
+            ['zoom'],
+            9,
+            1.5,
+            11,
+            2.2,
+            13,
+            3,
+            15,
+            4,
+          ],
+          'circle-color': ['get', 'statusColor'],
+          'circle-opacity': ['interpolate', ['linear'], ['zoom'], 9, 0.78, 11, 0.84, 13, 0.9],
           'circle-stroke-width': 0,
+        },
+      });
+      map.addLayer({
+        id: 'glow-dots',
+        type: 'circle',
+        source: 'hotspots-source',
+        filter: ['==', ['get', 'isGlow'], true],
+        layout: {
+          visibility: 'none',
+        },
+        paint: {
+          'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 3.2, 12, 4, 15, 5],
+          'circle-color': ['get', 'statusColor'],
+          'circle-opacity': 0.96,
+          'circle-stroke-width': 1.25,
+          'circle-stroke-color': 'rgba(18, 19, 23, 0.85)',
         },
       });
       const emptyRingFilter = ['==', ['to-string', ['get', 'id']], '__none__'];
@@ -847,6 +858,22 @@ export default function CrowdMap({
         },
       });
       map.addLayer({
+        id: 'selected-dot',
+        type: 'circle',
+        source: 'hotspots-source',
+        filter: emptyRingFilter,
+        layout: {
+          visibility: 'none',
+        },
+        paint: {
+          'circle-radius': 5.5,
+          'circle-color': '#FFFFFF',
+          'circle-opacity': 1,
+          'circle-stroke-width': 1.75,
+          'circle-stroke-color': 'rgba(18, 19, 23, 0.9)',
+        },
+      });
+      map.addLayer({
         id: 'hotspots-hit-area',
         type: 'circle',
         source: 'hotspots-source',
@@ -854,19 +881,6 @@ export default function CrowdMap({
           'circle-opacity': 0,
           'circle-stroke-opacity': 0,
           'circle-radius': SHARED_HIT_AREA_RADIUS,
-        },
-      });
-      map.addLayer({
-        id: 'point-places-hit-area',
-        type: 'circle',
-        source: 'point-places-source',
-        layout: {
-          visibility: 'none',
-        },
-        paint: {
-          'circle-opacity': 0,
-          'circle-stroke-opacity': 0,
-          'circle-radius': SHARED_POINT_HIT_AREA_RADIUS,
         },
       });
 
@@ -1153,18 +1167,11 @@ export default function CrowdMap({
       let matchedSpot = pickHoverTarget(e.point, points, tapRadius)?.spot || null;
 
       if (!matchedSpot && !desktopHoverEnabledRef.current && points.length === 0) {
-        const pointHits =
-          hasRichPlacesRef.current && map.getLayer('point-places-hit-area')
-            ? map.queryRenderedFeatures(e.point, { layers: ['point-places-hit-area'] })
-            : [];
         const hotspotHits = map.getLayer('hotspots-hit-area')
           ? map.queryRenderedFeatures(e.point, { layers: ['hotspots-hit-area'] })
           : [];
 
-        if (pointHits.length > 0) {
-          const nearestPointFeature = findNearestFeature(pointHits, e.lngLat);
-          matchedSpot = matchHotspotFromFeature(nearestPointFeature);
-        } else if (hotspotHits.length > 0) {
+        if (hotspotHits.length > 0) {
           const nearestHotspotFeature = findNearestFeature(hotspotHits, e.lngLat);
           matchedSpot = matchHotspotFromFeature(nearestHotspotFeature);
         }
@@ -1245,25 +1252,6 @@ export default function CrowdMap({
     if (!map || !styleLoadedRef.current) return;
 
     applyMapThemeRef.current?.(map, theme);
-
-    // Fallback Viridis districts only: swap only the raster PNG when theme LUT changes
-    if (
-      !hasRichPlacesRef.current &&
-      viewModeRef.current === 'district' &&
-      districtRef.current?.boundary_geojson
-    ) {
-      const existingSource = map.getSource('district-viridis-heatmap-source');
-      if (existingSource) {
-        const heatmap = generateDistrictViridisHeatmap(
-          districtRef.current.boundary_geojson,
-          scoredHotspotsRef.current,
-          theme
-        );
-        if (heatmap) {
-          existingSource.updateImage({ url: heatmap.url });
-        }
-      }
-    }
   }, [theme]);
 
   // Update district inverted mask, border outline, and camera bounds
@@ -1306,74 +1294,12 @@ export default function CrowdMap({
     }
   }, [isStyleReady, viewMode, district]);
 
-  // Update continuous district-clipped Reversed Viridis surface heat map (when not using point-heatmap dataset)
-  useEffect(() => {
-    const map = mapRef.current;
-    if (!map || !isStyleReady) return;
-
-    if (viewMode !== 'district' || !district?.boundary_geojson || hasRichPlaces) {
-      if (map.getLayer('district-viridis-heatmap-layer')) {
-        map.setLayoutProperty('district-viridis-heatmap-layer', 'visibility', 'none');
-      }
-      return;
-    }
-
-    const heatmap = generateDistrictViridisHeatmap(
-      district.boundary_geojson,
-      scoredHotspots,
-      themeRef.current
-    );
-    if (!heatmap) {
-      if (map.getLayer('district-viridis-heatmap-layer')) {
-        map.setLayoutProperty('district-viridis-heatmap-layer', 'visibility', 'none');
-      }
-      return;
-    }
-
-    const existingSource = map.getSource('district-viridis-heatmap-source');
-    if (existingSource) {
-      existingSource.updateImage({
-        url: heatmap.url,
-        coordinates: heatmap.coordinates,
-      });
-      if (map.getLayer('district-viridis-heatmap-layer')) {
-        map.setLayoutProperty('district-viridis-heatmap-layer', 'visibility', 'visible');
-      }
-    } else {
-      map.addSource('district-viridis-heatmap-source', {
-        type: 'image',
-        url: heatmap.url,
-        coordinates: heatmap.coordinates,
-      });
-      map.addLayer({
-        id: 'district-viridis-heatmap-layer',
-        type: 'raster',
-        source: 'district-viridis-heatmap-source',
-        paint: {
-          'raster-opacity': 1,
-          'raster-resampling': 'linear',
-          'raster-fade-duration': 0,
-        },
-      });
-      enforceLayerOrderRef.current?.(map);
-    }
-  }, [
-    isStyleReady,
-    viewMode,
-    hasRichPlaces,
-    district?.district_name,
-    district?.state_name,
-    district?.boundary_geojson,
-    scoredHotspots,
-  ]);
-
-  // Active-district English place labels + generic score-weighted point heatmap stack
+  // Active-district English place labels + unified dot/glow layer visibility
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !isStyleReady) return;
 
     const isDistrictActive = viewMode === 'district' && Boolean(district);
-    const usePointHeatmap = isDistrictActive && Boolean(hasRichPlaces);
     const { placeLabelIds } = styleLayersRef.current;
     const withinBoundary = isDistrictActive
       ? getWithinBoundaryGeoJson(district?.boundary_geojson)
@@ -1400,80 +1326,60 @@ export default function CrowdMap({
       }
     }
 
-    const pointSource = map.getSource('point-places-source');
-    if (!usePointHeatmap) {
-      for (const layerId of POINT_HEATMAP_LAYER_IDS) {
-        if (map.getLayer(layerId)) {
-          map.setLayoutProperty(layerId, 'visibility', 'none');
-        }
-      }
-      pointSource?.setData(EMPTY_FEATURE_COLLECTION);
-      enforceLayerOrderRef.current?.(map);
-      return;
-    }
-
-    const features = (scoredHotspots || [])
-      .filter((spot) => Number.isFinite(Number(spot.lat)) && Number.isFinite(Number(spot.lng)))
-      .map((spot) => ({
-        type: 'Feature',
-        properties: {
-          id: spot.id ?? spot.place_name,
-          place_name: spot.place_name,
-          timeScore: Number(spot.timeScore ?? spot.crowd_score ?? 0),
-          category: spot.category || '',
-          chipGroup: spot.chipGroup || '',
-        },
-        geometry: {
-          type: 'Point',
-          coordinates: [Number(spot.lng), Number(spot.lat)],
-        },
-      }));
-
-    const intensityScale = computeHeatmapIntensityScale(scoredHotspots);
-    if (map.getLayer('point-soft-glow-heatmap')) {
-      map.setPaintProperty('point-soft-glow-heatmap', 'heatmap-intensity', [
-        'interpolate',
-        ['linear'],
-        ['zoom'],
-        9,
-        0.35 * intensityScale,
-        13,
-        0.7 * intensityScale,
-      ]);
-    }
-    if (map.getLayer('point-hotspot-heatmap')) {
-      map.setPaintProperty('point-hotspot-heatmap', 'heatmap-intensity', [
-        'interpolate',
-        ['linear'],
-        ['zoom'],
-        9,
-        0.6 * intensityScale,
-        13,
-        1.2 * intensityScale,
-      ]);
-    }
-
-    pointSource?.setData({
-      type: 'FeatureCollection',
-      features,
-    });
-    for (const layerId of POINT_HEATMAP_LAYER_IDS) {
+    const visibility = isDistrictActive ? 'visible' : 'none';
+    for (const layerId of PLACE_MAP_LAYER_IDS) {
       if (map.getLayer(layerId)) {
-        map.setLayoutProperty(layerId, 'visibility', 'visible');
+        map.setLayoutProperty(layerId, 'visibility', visibility);
       }
     }
     enforceLayerOrderRef.current?.(map);
   }, [
     isStyleReady,
     viewMode,
-    hasRichPlaces,
     district?.district_name,
     district?.state_name,
     district?.boundary_geojson,
-    scoredHotspots,
   ]);
 
-  // Update invisible clickable hotspots GeoJSON source
+  // Populate soft-glow source (~40 best-known places, crowd hubs, and selected place)
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+
+    const glowSource = map.getSource('place-glow-source');
+    if (!glowSource) return;
+
+    if (viewMode !== 'district' || !Array.isArray(scoredHotspots) || scoredHotspots.length === 0) {
+      glowSource.setData(EMPTY_FEATURE_COLLECTION);
+      return;
+    }
+
+    const selectedId = activeHotspot ? getSpotKey(activeHotspot) : null;
+    const glowPlaces = selectHeatmapGlowPlaces(scoredHotspots, MAX_GLOW_PLACES_PER_CATEGORY, {
+      selectedId,
+    });
+    const features = glowPlaces.map((spot) => ({
+      type: 'Feature',
+      properties: {
+        id: spot.id ?? spot.place_name,
+        place_name: spot.place_name,
+        timeScore: Number(spot.timeScore ?? spot.crowd_score ?? 0),
+        category: spot.category || '',
+        chipGroup: spot.chipGroup || '',
+      },
+      geometry: {
+        type: 'Point',
+        coordinates: [Number(spot.lng), Number(spot.lat)],
+      },
+    }));
+
+    glowSource.setData({
+      type: 'FeatureCollection',
+      features,
+    });
+  }, [isStyleReady, viewMode, scoredHotspots, activeHotspot]);
+
+  // Populate hotspots source with every place as a status-colored dot + click target
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !isStyleReady) return;
@@ -1486,20 +1392,29 @@ export default function CrowdMap({
       return;
     }
 
+    const glowIdSet = new Set(
+      selectHeatmapGlowPlaces(scoredHotspots, MAX_GLOW_PLACES_PER_CATEGORY).map((spot) =>
+        getSpotKey(spot)
+      )
+    );
+
     const features = scoredHotspots
       .filter((spot) => Number.isFinite(Number(spot.lat)) && Number.isFinite(Number(spot.lng)))
       .map((spot) => {
         const score = Number(spot.crowd_score);
-        const viridis = getViridisStyleForScore(score, theme);
+        const isGlow = glowIdSet.has(getSpotKey(spot));
+        const statusColor = getStatusHexForSpot(spot, theme);
         return {
           type: 'Feature',
           properties: {
             id: spot.id ?? spot.place_name,
             place_name: spot.place_name,
             crowd_score: score,
+            timeScore: Number(spot.timeScore ?? score),
             reason: spot.reason || '',
             category: spot.category || '',
-            swatchColor: viridis.dotHex,
+            statusColor,
+            isGlow,
           },
           geometry: {
             type: 'Point',
@@ -1519,9 +1434,9 @@ export default function CrowdMap({
     }
     hoverCandidateIdRef.current = null;
     lastRestPointerRef.current = null;
-  }, [isStyleReady, viewMode, scoredHotspots]);
+  }, [isStyleReady, viewMode, theme, scoredHotspots]);
 
-  // Selection ring around whichever dot has an open place card (pan/zoom synced via MapLibre layer)
+  // Selection ring, glow, and dot colored to match the status on the open card
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !isStyleReady) return;
@@ -1540,6 +1455,9 @@ export default function CrowdMap({
       prevRingTargetIdRef.current = null;
       map.setFilter('hotspots-selection-ring', emptyFilter);
       map.setFilter('hotspots-selection-glow', emptyFilter);
+      if (map.getLayer('selected-dot')) {
+        map.setFilter('selected-dot', emptyFilter);
+      }
       map.setPaintProperty('hotspots-selection-ring', 'circle-stroke-opacity', 0);
       map.setPaintProperty('hotspots-selection-glow', 'circle-stroke-opacity', 0);
       map.setPaintProperty('hotspots-selection-ring', 'circle-radius', 10);
@@ -1552,10 +1470,21 @@ export default function CrowdMap({
       prevRingTargetIdRef.current = null;
       map.setFilter('hotspots-selection-ring', emptyFilter);
       map.setFilter('hotspots-selection-glow', emptyFilter);
+      if (map.getLayer('selected-dot')) {
+        map.setFilter('selected-dot', emptyFilter);
+      }
       return;
     }
 
+    const selectionColor = getStatusHexForSpot(activeHotspot, theme);
     const spotFilter = ['==', ['to-string', ['get', 'id']], selectedId];
+    map.setPaintProperty('hotspots-selection-ring', 'circle-stroke-color', selectionColor);
+    map.setPaintProperty('hotspots-selection-glow', 'circle-stroke-color', selectionColor);
+    if (map.getLayer('selected-dot')) {
+      map.setPaintProperty('selected-dot', 'circle-color', selectionColor);
+      map.setFilter('selected-dot', spotFilter);
+    }
+
     map.setFilter('hotspots-selection-ring', spotFilter);
     map.setFilter('hotspots-selection-glow', spotFilter);
 
@@ -1629,7 +1558,7 @@ export default function CrowdMap({
         ringAnimFrameRef.current = null;
       }
     };
-  }, [isStyleReady, viewMode, activeHotspot]);
+  }, [isStyleReady, viewMode, theme, activeHotspot]);
 
   // Keep screen coordinates synced when activeHotspot changes
   useEffect(() => {
