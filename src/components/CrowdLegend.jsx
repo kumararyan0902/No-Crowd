@@ -4,14 +4,11 @@ import ThemeSlider from './ThemeSlider';
 const STYLES = {
   minimal: {
     containerClass:
-      'nc-layout-legend mobile-legend-pill pointer-events-none select-none inline-flex items-center justify-between',
+      'nc-layout-legend mobile-legend-pill min-crowd-legend pointer-events-none select-none inline-flex items-center justify-between',
     containerStyle: {
       '--i': 3,
-      background: 'var(--min-surface)',
-      border: '1px solid var(--min-border)',
       borderRadius: '0.75rem',
       padding: '0 16px',
-      boxShadow: 'var(--min-shadow-soft)',
       fontFamily: 'var(--min-font-ui)',
       fontWeight: 500,
       color: 'var(--min-text-2)',

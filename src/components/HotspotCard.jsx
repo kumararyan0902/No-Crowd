@@ -44,19 +44,31 @@ const STYLES = {
       boxShadow: 'var(--min-shadow-soft)',
       fontFamily: 'var(--min-font-ui)',
     },
-    desktopTitleClass: 'font-semibold text-[var(--min-text)] m-0',
-    desktopTitleStyle: { fontSize: 'var(--place-title)', letterSpacing: '-0.01em', lineHeight: 1.2 },
+    desktopTitleClass: 'text-[var(--min-text)] m-0',
+    desktopTitleStyle: {
+      fontFamily: 'var(--min-font-wordmark)',
+      fontStyle: 'normal',
+      fontWeight: 700,
+      fontSize: 'var(--place-title)',
+      lineHeight: 1.15,
+      letterSpacing: '-0.02em',
+      textAlign: 'center',
+    },
     desktopTagStyle: {
       '--i': 3,
-      display: 'inline-flex',
+      display: 'flex',
       alignItems: 'center',
       width: 'fit-content',
       maxWidth: '100%',
-      marginTop: '0.625rem',
+      marginTop: '0.5rem',
+      marginLeft: 'auto',
+      marginRight: 'auto',
       borderRadius: '0.375rem',
       padding: '0.25rem 0.625rem',
       fontSize: 'var(--place-meta)',
       fontWeight: 600,
+      letterSpacing: '0.05em',
+      fontVariantNumeric: 'tabular-nums',
       lineHeight: 1.2,
       border: '0.125rem solid transparent',
       boxShadow: 'var(--min-shadow-none)',
@@ -67,6 +79,13 @@ const STYLES = {
       alignItems: 'flex-start',
       gap: '0.5rem',
       marginTop: '1rem',
+    },
+    desktopDetailStackStyle: {
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'stretch',
+      gap: '0.4375rem',
+      marginTop: '0.8125rem',
     },
     detailBoxStyle: {
       '--i': 3,
@@ -86,13 +105,32 @@ const STYLES = {
       fontFamily: 'var(--min-font-ui)',
       boxShadow: 'var(--min-shadow-none)',
     },
+    desktopDetailBoxStyle: {
+      '--i': 3,
+      display: 'inline-flex',
+      alignItems: 'center',
+      gap: '0.5rem',
+      width: '100%',
+      maxWidth: '100%',
+      background: 'rgba(255, 255, 255, 0.03)',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderRadius: '0.5rem',
+      padding: 'calc(0.5rem + var(--min-border-comp, 0px)) calc(0.75rem + var(--min-border-comp, 0px))',
+      fontSize: 'var(--box-text)',
+      fontWeight: 400,
+      lineHeight: 1.35,
+      color: '#E8E9EC',
+      fontFamily: 'var(--min-font-ui)',
+      boxShadow: 'var(--min-shadow-none)',
+    },
     detailIconColor: '#A3A7B0',
     detailIconStroke: 1.75,
-    desktopDirectionsWrapStyle: { marginTop: '1.25rem' },
+    desktopDirectionsWrapStyle: { marginTop: '1rem' },
     desktopDirectionsClass:
       'inline-flex items-center justify-center gap-[0.5rem] no-underline bg-[#F4F4F5] hover:bg-white text-[#0B0C0F] font-semibold transition-colors cursor-pointer',
     desktopDirectionsStyle: {
       '--i': 3,
+      width: '100%',
       borderRadius: '0.625rem',
       height: '2.75rem',
       padding: '0 1.25rem',
@@ -571,8 +609,8 @@ export default function HotspotCard({
             {cardCopy.statusLine}
           </span>
 
-          <div style={s.detailStackStyle}>
-            <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
+          <div style={s.desktopDetailStackStyle || s.detailStackStyle}>
+            <div data-surface="" data-detail-box="true" style={s.desktopDetailBoxStyle || s.detailBoxStyle}>
               <Check
                 size={16}
                 strokeWidth={s.detailIconStroke}
@@ -584,7 +622,7 @@ export default function HotspotCard({
               <span>{cardCopy.bestTimeBoxText}</span>
             </div>
             {cardCopy.altBoxText && (
-              <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
+              <div data-surface="" data-detail-box="true" style={s.desktopDetailBoxStyle || s.detailBoxStyle}>
                 <Sparkles
                   size={16}
                   strokeWidth={s.detailIconStroke}

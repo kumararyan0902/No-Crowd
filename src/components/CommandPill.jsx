@@ -61,20 +61,20 @@ const STYLES = {
       'fixed inset-0 z-20 flex flex-col items-center justify-center pointer-events-none px-4',
     homeInnerStyle: { marginTop: '-1.5rem' },
     homeFormClass:
-      'bg-[#111216] border border-[rgba(255,255,255,0.07)] rounded-[1.625rem] p-[0.375rem] flex items-center',
+      'bg-[#111216] border border-[rgba(255,255,255,0.07)] rounded-[1.7875rem] p-[0.4125rem] flex items-center',
     homeFormStyle: {
       '--i': 1,
-      width: 'min(92vw, 38.75rem)',
-      height: '3.25rem',
+      width: 'min(92vw, 42.625rem)',
+      height: '3.575rem',
       fontFamily: 'var(--min-font-ui)',
       boxShadow: 'var(--min-shadow-none)',
     },
     homeDetectClass:
-      'min-home-detect h-[2.375rem] px-[0.875rem] rounded-[1.1875rem] flex items-center gap-[0.375rem] text-[0.8125rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
+      'min-home-detect h-[2.6125rem] px-[0.9625rem] rounded-[1.30625rem] flex items-center gap-[0.4125rem] text-[0.89375rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
     homeInputClass:
-      'flex-1 min-w-0 bg-transparent border-none outline-none text-[0.84375rem] font-normal text-[var(--min-text)] placeholder:text-[var(--min-text-3)] pr-2',
+      'flex-1 min-w-0 bg-transparent border-none outline-none text-[0.928125rem] font-normal text-[var(--min-text)] placeholder:text-[var(--min-text-3)] pr-[0.55rem]',
     homeEnterClass:
-      'min-home-enter h-[2.375rem] px-[0.875rem] rounded-[1.1875rem] flex items-center gap-[0.3125rem] text-[0.78125rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
+      'min-home-enter h-[2.6125rem] px-[0.9625rem] rounded-[1.30625rem] flex items-center gap-[0.34375rem] text-[0.859375rem] leading-none shrink-0 cursor-pointer disabled:opacity-60',
     homeErrorClass:
       'mt-4 text-[0.78125rem] text-red-400 bg-[var(--min-surface)] border border-[var(--min-border)] px-[0.875rem] py-[0.375rem] rounded-[1rem]',
     mobileBarStyle: {
@@ -148,9 +148,9 @@ const STYLES = {
       width: 'auto',
       maxWidth: 'calc(100vw - 2 * var(--edge) - var(--toggle-w) - var(--pill-gap))',
       borderRadius: 'calc(var(--row-h) / 2)',
-      background: 'var(--min-surface)',
-      border: '1px solid var(--min-border)',
-      boxShadow: 'var(--min-shadow-soft)',
+      background: 'var(--min-control-bg)',
+      border: '1px solid var(--min-control-border)',
+      boxShadow: 'var(--min-control-shadow)',
       fontFamily: 'var(--min-font-ui)',
       overflow: 'visible',
     },
@@ -401,6 +401,8 @@ export default function CommandPill({
 
   const [isPickerOpen, setIsPickerOpen] = useState(false);
   const [isPickerMounted, setIsPickerMounted] = useState(false);
+  const isPickerOpenRef = useRef(isPickerOpen);
+  isPickerOpenRef.current = isPickerOpen;
   const [isCategoryOpen, setIsCategoryOpen] = useState(false);
   const [isCategoryMounted, setIsCategoryMounted] = useState(false);
   const [isCategoryRevealed, setIsCategoryRevealed] = useState(false);
@@ -467,8 +469,6 @@ export default function CommandPill({
     }
     if (isPickerOpen) {
       setIsPickerMounted(true);
-    } else if (!isMobileBar) {
-      setIsPickerMounted(false);
     }
     if (!isMobileBar) {
       setIsCategoryOpen(false);
@@ -829,7 +829,7 @@ export default function CommandPill({
                 onChange={(e) => handleDistrictInputChange(e.target.value)}
                 onFocus={handleDistrictInputFocus}
                 onKeyDown={handleDistrictKeyDown}
-                placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
+                placeholder="Search district, city or region..."
                 aria-label="Search district, city or region"
                 autoComplete="off"
                 {...districtInputAriaProps}
@@ -892,12 +892,12 @@ export default function CommandPill({
                 aria-label="Detect"
                 className={s.homeDetectClass}
               >
-                <LocateFixed size={14} style={{ width: '0.875rem', height: '0.875rem' }} aria-hidden="true" />
+                <LocateFixed size={15} style={{ width: '0.9625rem', height: '0.9625rem' }} aria-hidden="true" />
                 <span>Detect</span>
               </button>
 
               <div
-                className="w-[1px] h-[1.375rem] bg-[rgba(255,255,255,0.07)] mx-[0.75rem] shrink-0"
+                className="w-[1px] h-[1.5125rem] bg-[rgba(255,255,255,0.07)] mx-[0.825rem] shrink-0"
                 aria-hidden="true"
               />
 
@@ -908,7 +908,7 @@ export default function CommandPill({
                 onChange={(e) => handleDistrictInputChange(e.target.value)}
                 onFocus={handleDistrictInputFocus}
                 onKeyDown={handleDistrictKeyDown}
-                placeholder="Search district, city or region (e.g., Puri, Khordha, Panjim)..."
+                placeholder="Search district, city or region..."
                 aria-label="Search district, city or region"
                 autoComplete="off"
                 {...districtInputAriaProps}
@@ -921,7 +921,7 @@ export default function CommandPill({
                 disabled={isLoading}
                 className={s.homeEnterClass}
               >
-                <CornerDownLeft size={13} style={{ width: '0.8125rem', height: '0.8125rem' }} aria-hidden="true" />
+                <CornerDownLeft size={14} style={{ width: '0.89375rem', height: '0.89375rem' }} aria-hidden="true" />
                 <span>Enter</span>
               </button>
             </form>
@@ -1960,7 +1960,7 @@ export default function CommandPill({
                 width: '0.875rem',
                 height: '0.875rem',
                 transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                transition: 'transform 150ms ease',
+                transition: 'transform 180ms cubic-bezier(0.16, 1, 0.3, 1)',
               }}
             />
           </button>
@@ -1975,7 +1975,9 @@ export default function CommandPill({
               triggerRefs={[dateTriggerRef, timeTriggerRef]}
               onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
               onClose={() => setIsPickerOpen(false)}
-              onExited={() => setIsPickerMounted(false)}
+              onExited={() => {
+                if (!isPickerOpenRef.current) setIsPickerMounted(false);
+              }}
             />
           )}
         </div>
@@ -2024,7 +2026,7 @@ export default function CommandPill({
           style={{
             width: '1px',
             height: '1.125rem',
-            backgroundColor: 'rgba(255, 255, 255, 0.12)',
+            backgroundColor: 'var(--min-control-divider)',
             flexShrink: 0,
             pointerEvents: 'none',
           }}
@@ -2130,7 +2132,7 @@ export default function CommandPill({
           style={{
             width: '1px',
             height: '1.125rem',
-            backgroundColor: 'rgba(255, 255, 255, 0.12)',
+            backgroundColor: 'var(--min-control-divider)',
             flexShrink: 0,
             pointerEvents: 'none',
           }}
@@ -2182,7 +2184,7 @@ export default function CommandPill({
           style={{
             width: '1px',
             height: '1.125rem',
-            backgroundColor: 'var(--min-border)',
+            backgroundColor: 'var(--min-control-divider)',
             flexShrink: 0,
             pointerEvents: 'none',
           }}
@@ -2222,7 +2224,7 @@ export default function CommandPill({
               width: '0.875rem',
               height: '0.875rem',
               transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-              transition: 'transform 150ms ease',
+              transition: 'transform 180ms cubic-bezier(0.16, 1, 0.3, 1)',
             }}
           />
           <span
@@ -2252,7 +2254,9 @@ export default function CommandPill({
             triggerRefs={[dateTriggerRef, timeTriggerRef]}
             onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
             onClose={() => setIsPickerOpen(false)}
-            onExited={() => setIsPickerMounted(false)}
+            onExited={() => {
+              if (!isPickerOpenRef.current) setIsPickerMounted(false);
+            }}
           />
         )}
       </div>

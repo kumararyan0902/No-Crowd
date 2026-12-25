@@ -22,6 +22,7 @@ const STYLES = {
       borderRadius: '0.5rem',
       padding: '0.5625rem 0.75rem',
       border: 'none',
+      transition: 'background-color 120ms ease, color 120ms ease',
     },
     itemActiveStyle: {
       background: 'rgba(255, 255, 255, 0.10)',
