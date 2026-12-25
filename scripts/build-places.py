@@ -1,3 +1,4 @@
+import argparse
 import json
 import math
 import re
@@ -13,8 +14,14 @@ import shapely
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-pbf = sys.argv[1]
-district = sys.argv[2] if len(sys.argv) > 2 else "Puri"
+parser = argparse.ArgumentParser()
+parser.add_argument("pbf")
+parser.add_argument("district", nargs="?", default="Puri")
+parser.add_argument("--out-dir", type=Path, default=None)
+args = parser.parse_args()
+pbf = args.pbf
+district = args.district
+out_dir = args.out_dir
 here = Path(__file__).parent
 TOP = 5
 STOP_WORDS = {"shree", "shri", "sri", "temple", "mandir", "the", district.lower()}
@@ -29,7 +36,7 @@ TYPES = [
 wkb = osmium.geom.WKBFactory()
 overrides_file = here / "overrides.json"
 overrides = json.loads(overrides_file.read_text(encoding="utf-8")).get(district, {}) if overrides_file.exists() else {}
-wanted = {a["osm"] for a in overrides.get("add", [])}
+wanted = {a["osm"] for a in overrides.get("add", []) if a.get("osm")}
 
 
 def find_boundary():
@@ -73,27 +80,33 @@ def osm_type(tags):
 containers = []
 def read_osm(boundary):
     places, by_id = [], {}
-    reader = osmium.FileProcessor(pbf).with_areas().with_filter(osmium.filter.KeyFilter("tourism", "natural", "amenity", "place", "shop", "landuse", "railway", "aeroway"))
+    reader = osmium.FileProcessor(pbf).with_areas().with_filter(osmium.filter.KeyFilter("tourism", "natural", "amenity", "place", "shop", "landuse", "railway", "aeroway", "highway", "junction"))
     for o in reader:
+        if o.is_node():
+            key = f"node/{o.id}"
+        elif o.is_area():
+            key = f"{'way' if o.from_way() else 'relation'}/{o.orig_id()}"
+        elif o.is_way() and (not o.is_closed() or f"way/{o.id}" in wanted):
+            key = f"way/{o.id}"
+        else:
+            continue
+        kind = None if (o.is_way() and o.is_closed()) else osm_type(o.tags)
+        name = o.tags.get("name:en") or o.tags.get("name")
+        if key not in wanted and not (kind and name):
+            continue
         try:
             if o.is_node():
-                key, point = f"node/{o.id}", shapely.Point(o.location.lon, o.location.lat)
+                point = shapely.Point(o.location.lon, o.location.lat)
             elif o.is_area():
-                key = f"{'way' if o.from_way() else 'relation'}/{o.orig_id()}"
                 point = shapely.from_wkb(wkb.create_multipolygon(o)).representative_point()
-            elif o.is_way() and not o.is_closed():
-                key = f"way/{o.id}"
-                point = shapely.MultiPoint([(n.lon, n.lat) for n in o.nodes if n.location.valid()]).centroid
             else:
-                continue
+                point = shapely.MultiPoint([(n.lon, n.lat) for n in o.nodes if n.location.valid()]).centroid
         except RuntimeError:
             continue
         if point.is_empty or not boundary.covers(point):
             continue
-        if key in wanted:
+        if key in wanted and (o.is_area() or key not in by_id):
             by_id[key] = (point.y, point.x)
-        kind = osm_type(o.tags)
-        name = o.tags.get("name:en") or o.tags.get("name")
         if kind and name:
             places.append({"name": name, "type": kind, "lat": point.y, "lon": point.x,
                            "wikidata": o.tags.get("wikidata"), "sitelinks": 0,
@@ -227,12 +240,21 @@ for place in unique:
     final.append(place)
 
 for extra in overrides.get("add", []):
-    if extra["osm"] not in by_id:
-        print(f"Override skipped, id not found in district: {extra['name']} ({extra['osm']})")
+    if extra.get("lat") is not None and extra.get("lng") is not None:
+        lat, lon = float(extra["lat"]), float(extra["lng"])
+        if not boundary.covers(shapely.Point(lon, lat)):
+            print(f"Warning: override outside {district} boundary: {extra['name']} ({lat}, {lon})")
+    elif extra.get("osm") in by_id:
+        lat, lon = by_id[extra["osm"]]
+    else:
+        print(f"Override skipped, id not found in district: {extra['name']} ({extra.get('osm')})")
         continue
-    lat, lon = by_id[extra["osm"]]
     place = {"name": extra["name"], "type": extra["type"], "lat": lat, "lon": lon,
              "wikidata": None, "sitelinks": 0, "source": "override"}
+    if "popularity" in extra:
+        place["popularity"] = int(extra["popularity"])
+    if extra.get("note"):
+        place["note"] = extra["note"]
     final = [p for p in final if not same_place(p, place, 300, 0.8)] + [place]
 
 renames = overrides.get("rename", {})
@@ -245,13 +267,13 @@ final.sort(key=lambda p: (p["type"], -p["sitelinks"], p["name"]))
 for p in final:
     print(f"{p['type']:11} {p['sitelinks']:3} {p['source']:13} {p['name']}")
 print(f"{len(final)} places")
-out = here / "output" / f"places-{district}-ranked.json"
+out = (out_dir / "output" if out_dir else here / "output") / f"places-{district}-ranked.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps(final, indent=2, ensure_ascii=False), encoding="utf-8")
 print(f"Saved {out}")
 
 # App export: never overwrites existing district files
-public = here.parent / "public" / "data"
+public = out_dir / "data" if out_dir else here.parent / "public" / "data"
 places_file = public / f"{district.lower()}-places.json"
 popularity_file = public / "popularity" / f"{district.lower()}.json"
 if places_file.exists() or popularity_file.exists():
@@ -261,6 +283,8 @@ else:
         return "place_of_worship" if p["type"] == "worship" else p["type"]
 
     def popularity(p):
+        if "popularity" in p:
+            return p["popularity"]
         if p["sitelinks"] >= 10:
             return 3
         if p["type"] in ("station", "bus_station", "airport"):

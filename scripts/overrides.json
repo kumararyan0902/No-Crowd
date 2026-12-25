@@ -11,9 +11,30 @@
   },
   "Khordha": {
     "add": [
-      { "name": "Ekamra Haat", "type": "market", "osm": "way/421695074" }
+      { "name": "Ekamra Haat", "type": "market", "osm": "way/421695074" },
+      { "name": "Master Canteen Square", "type": "highway", "osm": "node/1051669720", "popularity": 3 },
+      { "name": "Jaydev Vihar Square", "type": "highway", "osm": "node/3141329291", "popularity": 3 },
+      { "name": "Rasulgarh Square", "type": "highway", "osm": "way/874624727", "popularity": 3 },
+      { "name": "Acharya Vihar Square", "type": "highway", "osm": "node/3141329288", "popularity": 3 },
+      { "name": "Rajmahal Square", "type": "highway", "osm": "node/12307438050", "popularity": 3 },
+      { "name": "Kalpana Square", "type": "highway", "osm": "node/1051794831", "popularity": 3 },
+      { "name": "CRP Square", "type": "highway", "osm": "node/2449516666", "popularity": 2 },
+      { "name": "Fire Station Square", "type": "highway", "osm": "node/3141329289", "popularity": 2 },
+      { "name": "AG Square", "type": "highway", "osm": "node/2999157406", "popularity": 2 },
+      { "name": "Rupali Square", "type": "highway", "osm": "node/11601044037", "popularity": 2 }
     ],
     "hide": ["Banpur", "Kalabhoomi", "Tribal Museum", "Market Building", "Hathigumpha inscription", "Bhaiji Hotel"],
+    "rename": {}
+  },
+  "Cuttack": {
+    "add": [
+      { "name": "Dolamundai Square", "type": "highway", "osm": "way/489199360", "popularity": 3 },
+      { "name": "Jobra Circle", "type": "highway", "osm": "way/77355855", "popularity": 2 },
+      { "name": "Sati-Choura Chhak", "type": "highway", "osm": "node/13130970456", "popularity": 2 },
+      { "name": "Biju Patnaik Chhak", "type": "highway", "osm": "node/13131019343", "popularity": 2 },
+      { "name": "Manguli Square", "type": "highway", "osm": "node/2959941946", "popularity": 2 }
+    ],
+    "hide": [],
     "rename": {}
   }
 }
