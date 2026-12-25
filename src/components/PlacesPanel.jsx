@@ -26,10 +26,14 @@ const STYLES = {
     },
     rowBaseClass:
       'w-[calc(100%+0.75rem)] flex items-center justify-between gap-[0.5rem] px-[0.375rem] -mx-[0.375rem] rounded-[0.5rem] hover:bg-white/[0.06] text-left cursor-pointer bg-transparent border-none transition-colors',
+    rowBaseDesktopClass:
+      'w-[calc(100%+0.75rem)] flex items-center justify-between gap-[0.5rem] px-[0.375rem] -mx-[0.375rem] rounded-[0.5rem] hover:bg-white/[0.06] text-left cursor-pointer bg-transparent border-none transition-colors duration-150',
+    rowDesktopPyClass: 'py-[0.3125rem]',
     rowNameBaseClass: 'font-normal text-[#E8E9EC] truncate min-w-0 leading-snug',
     rowNameMobileSizeClass: '',
     rowNameDesktopSizeClass: '',
     rowNameStyle: { fontSize: 'var(--min-card-row, var(--card-row))' },
+    rowNameDesktopStyle: null,
     rowPillClass: '',
     rowPillMobileStyle: {
       borderRadius: '0.375rem',
@@ -57,20 +61,41 @@ const STYLES = {
     emptyTextDesktopSizeClass: '',
     mutedStyle: { fontSize: 'var(--card-muted)' },
     emptyStyle: { fontSize: 'var(--card-empty)' },
-    headingBaseClass: 'font-semibold text-[var(--min-text)] m-0 mb-[0.5rem]',
-    headingMobileSizeClass: '',
+    headingBaseClass: 'text-[var(--min-text)] m-0',
+    headingMobileSizeClass: 'font-semibold mb-[0.5rem]',
     headingDesktopSizeClass: '',
     headingStyle: { fontSize: 'var(--card-heading)' },
+    headingDesktopStyle: {
+      fontFamily: 'var(--min-font-wordmark)',
+      fontStyle: 'normal',
+      fontWeight: 700,
+      fontSize: '1.0625rem',
+      lineHeight: 1.25,
+      letterSpacing: '-0.02em',
+      textAlign: 'left',
+      marginBottom: '0.5rem',
+    },
     listMobileClass: 'flex flex-col',
     dividerStyle: {
       height: 0,
       borderTop: '0.125rem solid rgba(255, 255, 255, 0.07)',
       margin: 'var(--card-divider-gap) 0',
     },
-    footnoteBaseClass: 'mb-0 text-[var(--min-text-3)] leading-snug',
-    footnoteMobileSizeClass: '',
+    dividerDesktopStyle: null,
+    footnoteBaseClass: 'mb-0 text-[var(--min-text-3)]',
+    footnoteMobileSizeClass: 'leading-snug',
     footnoteDesktopSizeClass: '',
     footnoteStyle: { marginTop: 'var(--card-divider-gap)', fontSize: 'var(--card-footnote)' },
+    footnoteDesktopStyle: {
+      fontFamily: 'var(--min-font-serif)',
+      fontStyle: 'italic',
+      fontWeight: 400,
+      fontSize: '0.9375rem',
+      lineHeight: 1.15,
+      letterSpacing: '0.015em',
+      textAlign: 'left',
+      marginTop: 'var(--card-divider-gap)',
+    },
     mobileSheetStyle: {
       '--i': 2,
       background: 'var(--min-surface)',
@@ -124,10 +149,13 @@ const STYLES = {
     },
     rowBaseClass:
       'nc-panel-row w-[calc(100%+0.75rem)] flex items-center justify-between gap-[0.5rem] px-[0.375rem] -mx-[0.375rem] rounded-none text-left cursor-pointer bg-transparent border-none transition-colors',
+    rowBaseDesktopClass: null,
+    rowDesktopPyClass: 'py-[0.3125rem]',
     rowNameBaseClass: 'font-medium min-w-0 leading-snug',
     rowNameMobileSizeClass: '',
     rowNameDesktopSizeClass: '',
     rowNameStyle: { fontFamily: 'var(--font-body)', fontSize: 'var(--card-row)' },
+    rowNameDesktopStyle: null,
     rowPillClass: 'nc-font-button',
     rowPillMobileStyle: {
       borderRadius: 0,
@@ -157,12 +185,14 @@ const STYLES = {
     headingMobileSizeClass: '',
     headingDesktopSizeClass: '',
     headingStyle: { fontWeight: 400, letterSpacing: '0.03125rem', fontSize: 'var(--card-heading)' },
+    headingDesktopStyle: null,
     listMobileClass: 'flex flex-col',
     dividerStyle: {
       height: 0,
       borderTop: '0.125rem solid var(--line)',
       margin: 'var(--card-divider-gap) 0',
     },
+    dividerDesktopStyle: null,
     footnoteBaseClass: 'mb-0 text-[var(--muted)] leading-snug',
     footnoteMobileSizeClass: '',
     footnoteDesktopSizeClass: '',
@@ -172,6 +202,7 @@ const STYLES = {
       fontStyle: 'italic',
       fontSize: 'var(--card-footnote)',
     },
+    footnoteDesktopStyle: null,
     mobileSheetStyle: {
       '--i': 2,
       background: 'var(--surface)',
@@ -211,16 +242,18 @@ function PanelRow({ spot, isMobileSheet, tabIndex, onSelectPlace, badgeLabel }) 
   const pillStyle = badgeLabel
     ? s.levelPillStyles.Time
     : s.levelPillStyles[spot.level] || s.levelPillStyles.Calm;
+  const rowClass = !isMobileSheet && s.rowBaseDesktopClass ? s.rowBaseDesktopClass : s.rowBaseClass;
+  const rowNameStyle = !isMobileSheet && s.rowNameDesktopStyle ? s.rowNameDesktopStyle : s.rowNameStyle;
   return (
     <button
       type="button"
       tabIndex={tabIndex}
       onClick={() => onSelectPlace?.(spot)}
-      className={`${s.rowBaseClass} ${isMobileSheet ? 'min-h-[2.75rem] py-[0.5rem]' : 'py-[0.3125rem]'}`}
+      className={`${rowClass} ${isMobileSheet ? 'min-h-[2.75rem] py-[0.5rem]' : s.rowDesktopPyClass}`}
     >
       <span
         className={`${s.rowNameBaseClass} ${isMobileSheet ? s.rowNameMobileSizeClass : s.rowNameDesktopSizeClass}`}
-        style={s.rowNameStyle}
+        style={rowNameStyle}
       >
         {spot.place_name}
       </span>
@@ -355,7 +388,7 @@ export default function PlacesPanel({
           <div>
             <h2
               className={`${s.headingBaseClass} ${isMobileSheet ? s.headingMobileSizeClass : s.headingDesktopSizeClass}`}
-              style={s.headingStyle}
+              style={!isMobileSheet && s.headingDesktopStyle ? s.headingDesktopStyle : s.headingStyle}
             >
               {sections.busiestHeading}
             </h2>
@@ -393,12 +426,15 @@ export default function PlacesPanel({
 
           {!sections.hideCalmSection && (
             <>
-              <div aria-hidden="true" style={s.dividerStyle} />
+              <div
+                aria-hidden="true"
+                style={!isMobileSheet && s.dividerDesktopStyle ? s.dividerDesktopStyle : s.dividerStyle}
+              />
 
               <div>
                 <h2
                   className={`${s.headingBaseClass} ${isMobileSheet ? s.headingMobileSizeClass : s.headingDesktopSizeClass}`}
-                  style={s.headingStyle}
+                  style={!isMobileSheet && s.headingDesktopStyle ? s.headingDesktopStyle : s.headingStyle}
                 >
                   {sections.calmHeading}
                 </h2>
@@ -439,7 +475,7 @@ export default function PlacesPanel({
 
           <p
             className={`${s.footnoteBaseClass} ${isMobileSheet ? s.footnoteMobileSizeClass : s.footnoteDesktopSizeClass}`}
-            style={s.footnoteStyle}
+            style={!isMobileSheet && s.footnoteDesktopStyle ? s.footnoteDesktopStyle : s.footnoteStyle}
           >
             Expected, not a live count
           </p>

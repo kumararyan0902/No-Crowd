@@ -14,25 +14,15 @@ const STYLES = {
       fontFamily: 'var(--min-font-ui)',
     },
     chipClass:
-      'inline-flex items-center justify-center shrink-0 font-medium leading-none cursor-pointer',
+      'min-cat-chip inline-flex items-center justify-center shrink-0 font-medium leading-none cursor-pointer',
     chipBaseStyle: {
       height: 'var(--chip-h)',
       padding: '0 1.25rem',
       fontSize: 'var(--chip-text)',
       borderRadius: 'calc(var(--chip-h) / 2)',
     },
-    chipSelectedStyle: {
-      background: '#F4F4F5',
-      color: 'var(--min-page)',
-      border: '1px solid #FFFFFF',
-      boxShadow: 'var(--min-shadow-chip-active)',
-    },
-    chipUnselectedStyle: {
-      background: 'var(--min-surface)',
-      color: 'var(--min-text)',
-      border: '1px solid var(--min-border)',
-      boxShadow: 'var(--min-shadow-soft)',
-    },
+    chipSelectedStyle: {},
+    chipUnselectedStyle: {},
   },
   brutalist: {
     containerClass:

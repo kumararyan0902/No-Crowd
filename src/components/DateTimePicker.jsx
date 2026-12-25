@@ -93,7 +93,7 @@ const STYLES = {
     periodBtnDesktopHeight: '1.875rem',
     periodBtnMobileFontSize: '0.875rem',
     periodBtnDesktopFontSize: '0.71875rem',
-    desktopPopoverClass: 'dtp-popover',
+    desktopPopoverClass: 'dtp-popover dtp-popover--desktop',
     desktopPopoverStyle: {
       '--i': 2,
       position: 'absolute',
@@ -222,7 +222,7 @@ const STYLES = {
     periodBtnDesktopHeight: '2rem',
     periodBtnMobileFontSize: '0.875rem',
     periodBtnDesktopFontSize: '0.875rem',
-    desktopPopoverClass: 'nc-box dtp-popover',
+    desktopPopoverClass: 'nc-box dtp-popover dtp-popover--desktop',
     desktopPopoverStyle: {
       '--i': 2,
       position: 'absolute',
@@ -316,7 +316,7 @@ export default function DateTimePicker({
     () => typeof window !== 'undefined' && window.innerWidth < 1024
   );
   const [isRevealed, setIsRevealed] = useState(
-    () => (!isMobileSheet || prefersReducedMotion() ? isOpen : false)
+    () => (prefersReducedMotion() ? isOpen : false)
   );
   const [isDrumPointerFocused, setIsDrumPointerFocused] = useState(false);
 
@@ -333,7 +333,7 @@ export default function DateTimePicker({
   }, []);
 
   useEffect(() => {
-    if (!isMobileSheet || prefersReducedMotion()) {
+    if (prefersReducedMotion()) {
       setIsRevealed(isOpen);
       if (!isOpen) onExitedRef.current?.();
       return undefined;
@@ -353,7 +353,7 @@ export default function DateTimePicker({
     setIsRevealed(false);
     const timer = setTimeout(() => {
       onExitedRef.current?.();
-    }, 235);
+    }, isMobileSheet ? 235 : 165);
     return () => clearTimeout(timer);
   }, [isOpen, isMobileSheet]);
 
@@ -1345,6 +1345,18 @@ export default function DateTimePicker({
     );
   }
 
+  const reducedMotion = prefersReducedMotion();
+  const desktopTransition = reducedMotion
+    ? 'none'
+    : isRevealed
+    ? 'opacity 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 220ms cubic-bezier(0.16, 1, 0.3, 1)'
+    : 'opacity 150ms ease-in, transform 155ms ease-in';
+  const desktopTransform = isRevealed
+    ? 'translateY(0) scale(1)'
+    : isOpen
+    ? 'translateY(-0.5rem) scale(0.985)'
+    : 'translateY(-0.375rem) scale(0.988)';
+
   return (
     <div
       ref={popoverRef}
@@ -1356,7 +1368,14 @@ export default function DateTimePicker({
       onWheel={(e) => e.stopPropagation()}
       onKeyDown={handlePopoverKeyDown}
       className={s.desktopPopoverClass}
-      style={s.desktopPopoverStyle}
+      style={{
+        ...s.desktopPopoverStyle,
+        transformOrigin: 'top right',
+        opacity: isRevealed ? 1 : 0,
+        transform: desktopTransform,
+        pointerEvents: isRevealed ? 'auto' : 'none',
+        transition: desktopTransition,
+      }}
     >
       {/* Two-Column Body: 264px Calendar | 1px Divider | Time Column */}
       <div

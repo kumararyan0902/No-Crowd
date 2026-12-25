@@ -12,12 +12,10 @@ function prefersReducedMotion() {
 
 const STYLES = {
   minimal: {
+    barClass: 'min-place-search-bar',
     barStyle: {
       height: '2.5rem',
       borderRadius: '1.25rem',
-      background: 'var(--min-surface)',
-      border: '1px solid var(--min-border)',
-      boxShadow: 'var(--min-shadow-soft)',
       fontFamily: 'var(--min-font-ui)',
     },
     inputStyle: {
@@ -27,7 +25,7 @@ const STYLES = {
     },
     iconColor: '#A3A7B0',
     clearBtnClass:
-      'flex items-center justify-center w-[2rem] h-[2rem] rounded-full text-[var(--min-text-2)] hover:text-[var(--min-text)] bg-transparent border-none cursor-pointer shrink-0',
+      'flex items-center justify-center w-[2rem] h-[2rem] rounded-full text-[var(--min-text-2)] hover:text-[var(--min-text)] hover:bg-white/[0.09] transition-colors bg-transparent border-none cursor-pointer shrink-0',
     dropdownStyle: {
       background: 'var(--min-surface)',
       border: '1px solid var(--min-border)',
@@ -36,10 +34,15 @@ const STYLES = {
       padding: '0.25rem',
       fontFamily: 'var(--min-font-ui)',
     },
+    dropdownDesktopOverride: {
+      background: 'var(--min-control-bg)',
+      border: '1px solid var(--min-control-border)',
+    },
     itemBaseStyle: {
       borderRadius: '0.5rem',
       padding: '0.5rem 0.625rem',
       border: 'none',
+      transition: 'background-color 120ms ease, color 120ms ease',
     },
     itemActiveStyle: {
       background: 'rgba(255, 255, 255, 0.10)',
@@ -72,12 +75,12 @@ const STYLES = {
     pillClass: '',
   },
   brutalist: {
+    barClass: '',
     barStyle: {
       height: '2.5rem',
       borderRadius: 0,
       background: 'var(--surface)',
       border: '0.125rem solid var(--cream)',
-      boxShadow: '0.25rem 0.25rem 0 0 var(--cream)',
       fontFamily: 'var(--font-body)',
     },
     inputStyle: {
@@ -96,6 +99,7 @@ const STYLES = {
       padding: 0,
       fontFamily: 'var(--font-body)',
     },
+    dropdownDesktopOverride: null,
     itemBaseStyle: {
       borderRadius: 0,
       padding: '0.5625rem 0.625rem',
@@ -194,6 +198,7 @@ export function PlaceSearchDropdown({
       className={`nc-dropdown overflow-y-auto overscroll-contain ${className}`}
       style={{
         ...s.dropdownStyle,
+        ...(direction === 'up' && s.dropdownDesktopOverride ? s.dropdownDesktopOverride : {}),
         ...style,
         pointerEvents: isOpen ? 'auto' : 'none',
         opacity: isRevealed ? 1 : 0,
@@ -291,6 +296,7 @@ export default function PlaceSearch({
   );
   const [searchText, setSearchText] = useState('');
   const [isOpen, setIsOpen] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const containerRef = useRef(null);
   const inputRef = useRef(null);
@@ -304,6 +310,7 @@ export default function PlaceSearch({
   useEffect(() => {
     setSearchText('');
     setIsOpen(false);
+    setIsFocused(false);
     setActiveIndex(-1);
   }, [districtKey]);
 
@@ -313,6 +320,7 @@ export default function PlaceSearch({
   );
 
   const showDropdown = isOpen && Boolean(searchText.trim());
+  const isActivated = isFocused || showDropdown;
   const listboxId = 'desktop-place-search-listbox';
 
   useEffect(() => {
@@ -333,6 +341,7 @@ export default function PlaceSearch({
     setIsOpen(false);
     setActiveIndex(-1);
     setSearchText('');
+    setIsFocused(false);
     inputRef.current?.blur();
     onSelectPlace?.(spot);
   };
@@ -371,16 +380,15 @@ export default function PlaceSearch({
       return;
     }
     if (e.key === 'Escape') {
-      if (showDropdown) {
+      if (showDropdown || isFocused) {
         e.preventDefault();
         e.stopPropagation();
         setIsOpen(false);
         setActiveIndex(-1);
-      } else if (searchText) {
-        e.preventDefault();
-        e.stopPropagation();
-        setSearchText('');
+        setIsFocused(false);
+        inputRef.current?.blur();
       }
+      return;
     }
   };
 
@@ -388,13 +396,19 @@ export default function PlaceSearch({
     <div
       ref={containerRef}
       data-place-search-desktop="true"
-      className="fixed left-1/2 pointer-events-auto"
+      className="nc-place-search-wrap fixed left-1/2 pointer-events-auto"
       style={{
         bottom: 'var(--legend-bottom)',
-        transform: 'translateX(-50%)',
+        transformOrigin: 'center bottom',
+        transform: isActivated
+          ? 'translateX(-50%) translateY(-0.55rem) scale(1.065)'
+          : 'translateX(-50%) translateY(0) scale(1)',
+        transition: isActivated
+          ? 'transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1)'
+          : 'transform 180ms cubic-bezier(0.22, 1, 0.36, 1)',
         width:
           'min(22rem, calc(100vw - var(--card-w) - var(--edge) - var(--legend-w) - var(--legend-left) - 2.5rem))',
-        zIndex: showDropdown ? 45 : 22,
+        zIndex: isActivated ? 45 : 22,
       }}
     >
       <PlaceSearchDropdown
@@ -414,8 +428,11 @@ export default function PlaceSearch({
 
       <div
         data-surface=""
+        data-active={isActivated ? 'true' : 'false'}
+        data-place-search-bar="true"
+        onClick={() => inputRef.current?.focus()}
         style={s.barStyle}
-        className="flex items-center gap-[0.5rem] px-[0.75rem]"
+        className={`flex items-center gap-[0.5rem] px-[0.75rem] ${s.barClass}`.trim()}
       >
         <Search
           size={15}
@@ -435,7 +452,13 @@ export default function PlaceSearch({
             setIsOpen(Boolean(e.target.value.trim()));
           }}
           onFocus={() => {
+            setIsFocused(true);
             if (searchText.trim()) setIsOpen(true);
+          }}
+          onBlur={() => {
+            setIsFocused(false);
+            setIsOpen(false);
+            setActiveIndex(-1);
           }}
           onKeyDown={handleKeyDown}
           placeholder="Search places in district..."
@@ -455,7 +478,9 @@ export default function PlaceSearch({
           <button
             type="button"
             aria-label="Clear place search"
-            onClick={() => {
+            onMouseDown={(e) => e.preventDefault()}
+            onClick={(e) => {
+              e.stopPropagation();
               setSearchText('');
               setActiveIndex(-1);
               setIsOpen(false);
