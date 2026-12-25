@@ -15,7 +15,7 @@ import {
   slugifySegment,
   getStateDistrictKey,
 } from './utils/dateTimeHelpers';
-import { prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
+import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
 import { resolveDistrict, resolveDistrictByCoords } from './services/districtService';
 import { getDistrictHotspots } from './services/hotspotService';
 import { getStateHolidays } from './services/holidayService';
@@ -127,7 +127,7 @@ export default function App() {
   const [popularityEntries, setPopularityEntries] = useState(null);
   const [holidays, setHolidays] = useState([]);
   const [liveAlerts, setLiveAlerts] = useState(null);
-  const [activeChip, setActiveChip] = useState('Sights');
+  const [activeChip, setActiveChip] = useState(ALL_FILTER);
   const [flyToTarget, setFlyToTarget] = useState(null);
 
   const [activeHotspot, setActiveHotspot] = useState(null);
@@ -171,26 +171,26 @@ export default function App() {
 
   const scoredHotspots = useMemo(
     () =>
-      timeScoredHotspots
-        .filter((spot) => spot.chipGroup === activeChip)
-        .map((spot) => ({
-          ...spot,
-          crowd_score: spot.timeScore,
-        })),
+      (activeChip === ALL_FILTER
+        ? timeScoredHotspots
+        : timeScoredHotspots.filter((spot) => spot.chipGroup === activeChip)
+      ).map((spot) => ({
+        ...spot,
+        crowd_score: spot.timeScore,
+      })),
     [timeScoredHotspots, activeChip]
   );
 
   // Keep activeHotspot synced with updated score when date or time changes
   const activeScoredHotspot = useMemo(() => {
     if (!activeHotspot) return null;
-    return (
-      scoredHotspots.find(
-        (s) =>
-          (activeHotspot.id && s.id === activeHotspot.id) ||
-          s.place_name === activeHotspot.place_name
-      ) || activeHotspot
+    const match = timeScoredHotspots.find(
+      (s) =>
+        (activeHotspot.id != null && s.id != null && String(s.id) === String(activeHotspot.id)) ||
+        s.place_name === activeHotspot.place_name
     );
-  }, [activeHotspot, scoredHotspots]);
+    return match ? { ...match, crowd_score: match.timeScore } : activeHotspot;
+  }, [activeHotspot, timeScoredHotspots]);
 
   const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate) => {
     const targetYear = Number((targetDate || todayStr).slice(0, 4)) || new Date().getFullYear();
@@ -316,7 +316,7 @@ export default function App() {
     setRawHotspots([]);
     setRichPlaces(null);
     setPopularityEntries(null);
-    setActiveChip('Sights');
+    setActiveChip(ALL_FILTER);
     setFlyToTarget(null);
     setActiveHotspot(null);
     setIsHotspotPinned(false);

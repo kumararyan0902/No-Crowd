@@ -1,6 +1,8 @@
 import { haversineKm } from './geoHelpers.js';
 
 export const CHIP_GROUPS = ['Sights', 'Markets', 'Travel'];
+export const ALL_FILTER = 'All';
+export const FILTER_GROUPS = [ALL_FILTER, ...CHIP_GROUPS];
 export const MAX_GLOW_PLACES_PER_CATEGORY = 40;
 
 const LANDMARK_SOURCE_TYPES = new Set([
@@ -580,7 +582,7 @@ export function buildPanelSections({
 
   const groupListedNamed = (timeScoredHotspots || []).filter(
     (spot) =>
-      spot.chipGroup === activeChip &&
+      (activeChip === ALL_FILTER || spot.chipGroup === activeChip) &&
       Boolean(spot.isListed) &&
       Boolean(spot.isNamed)
   );

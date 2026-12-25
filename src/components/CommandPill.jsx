@@ -13,7 +13,7 @@ import {
   formatTopBarDate,
   formatTopBarTime,
 } from '../utils/dateTimeHelpers';
-import { CHIP_GROUPS } from '../utils/timeProfiles';
+import { ALL_FILTER, FILTER_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 const POPULAR_DISTRICTS = ['Puri', 'Cuttack', 'Khordha', 'Ganjam'];
@@ -391,7 +391,7 @@ export default function CommandPill({
   onResetToLanding,
   isLoading,
   errorMessage,
-  activeChip = CHIP_GROUPS[0],
+  activeChip = ALL_FILTER,
   onSelectChip,
 }) {
   const { theme } = useTheme();
@@ -911,7 +911,7 @@ export default function CommandPill({
                           : 'clip-path 160ms ease-out',
                       }}
                     >
-                      {CHIP_GROUPS.map((group, idx) => {
+                      {FILTER_GROUPS.map((group, idx) => {
                         const isSelected = activeChip === group;
                         return (
                           <button
@@ -1207,7 +1207,7 @@ export default function CommandPill({
                       : 'clip-path 160ms ease-out',
                   }}
                 >
-                  {CHIP_GROUPS.map((group) => {
+                  {FILTER_GROUPS.map((group) => {
                     const isSelected = activeChip === group;
                     return (
                       <button

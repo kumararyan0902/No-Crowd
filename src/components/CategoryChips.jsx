@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { CHIP_GROUPS } from '../utils/timeProfiles';
+import { FILTER_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 const STYLES = {
@@ -139,7 +139,7 @@ export default function CategoryChips({ activeChip, onSelectChip }) {
       className={s.containerClass}
       style={s.containerStyle}
     >
-      {CHIP_GROUPS.map((group) => {
+      {FILTER_GROUPS.map((group) => {
         const isSelected = activeChip === group;
         return (
           <button
