@@ -17,21 +17,21 @@
 | **Current Branch** | `feature/district-places` (tracking `origin/feature/district-places`) | `CONFIRMED` |
 | **Latest Commit (`HEAD`)** | `94a7cc0` — `Add Khordha app data export` (`2026-12-23`) | `CONFIRMED` |
 | **`main` Branch Pointer** | `f03b9cf` — `Merge branch 'fix/a11y-focus-warnings'` (`2026-12-21`) | `CONFIRMED` |
-| **Working Tree State** | **DIRTY**: 4 modified tracked files (`public/data/khordha-places.json`, `public/data/popularity/khordha.json`, `scripts/build-places.py`, `scripts/output/places-Khordha-ranked.json`) + 1 untracked file (`implementation.md`) | `CONFIRMED` |
+| **Working Tree State** | *(Snapshot of `2026-12-24` before later merges; legacy `scripts/build-all.py`, `scripts/build-places.py`, `scripts/export-boundaries.py`, `scripts/fetch-puri.mjs`, `implementation.md`, and `setup/` were removed on `chore/cleanup`.)* | `CONFIRMED` |
 | **Existing Git Tags** | `stage-one-ui` (`c186f10`), `toggle-verified` (`5b6d1e2`), `brutalist-baseline` (`9e1af4e`), `minimal-baseline` (`f697490`) | `CONFIRMED` |
 | **Missing Prompt-Referenced Tag/Branch** | Tag `pre-theme-toggle` and branch `feature/unlock-districts` **do not exist** in this repo | `CONFIRMED` |
 | **Node Runtime Verified** | `v22.17.1` (ran `npm test` → **45/45 passed**) | `CONFIRMED` |
 | **Deployment Target** | GitHub remote confirmed; **no Wrangler config, Cloudflare Worker, or CI workflow exists in this repo** (`npx wrangler deploy` target is outside/absent from repo) | `UNKNOWN` |
 
 ### Executive Summary
-**No Crowd** (*No Crowd — District Crowd Radar*) is a dark-mode, client-side React 19 + Vite 6 + Tailwind CSS v4 + **MapLibre GL** web app that estimates and visualizes outdoor crowd levels across administrative districts (primarily Indian districts, with Puri and Khordha in Odisha having bundled static place/popularity datasets) for any selected date (`2026-01-01` to `2028-12-31`) and hour (`12 AM`–`11 PM`). Rather than ingesting live cell-tower footfall, it runs a two-stage heuristic scoring model—combining static or Supabase/Overpass POIs, Calendarific + Gemini-tagged holidays, and Open-Meteo + NewsData.io near-term disruption signals into a day score, then multiplying by category-specific hour-of-day curves—to render either a WebGL point heatmap (when `public/data/{slug}-places.json` exists) or a clipped two-canvas Reversed Viridis raster PNG. Both themes (**Brutalist** default and **Minimal** on toggle) are merged into `main` via PR #1 (`e681db0`) plus accessibility fixes (`f03b9cf`), while active unmerged work on `feature/district-places` builds an offline OSM PBF + Wikidata Python pipeline (`scripts/build-places.py`) and exports Khordha data.
+**No Crowd** (*No Crowd — District Crowd Radar*) is a dark-mode, client-side React 19 + Vite 6 + Tailwind CSS v4 + **MapLibre GL** web app that estimates and visualizes outdoor crowd levels across administrative districts (primarily Indian districts, with Puri and Khordha in Odisha having bundled static place/popularity datasets) for any selected date (`2026-01-01` to `2028-12-31`) and hour (`12 AM`–`11 PM`). Rather than ingesting live cell-tower footfall, it runs a two-stage heuristic scoring model—combining static or Supabase/Overpass POIs, Calendarific + Gemini-tagged holidays, and Open-Meteo + NewsData.io near-term disruption signals into a day score, then multiplying by category-specific hour-of-day curves—to render either a WebGL point heatmap (when `public/data/{slug}-places.json` exists) or a clipped two-canvas Reversed Viridis raster PNG. Both themes (**Brutalist** default and **Minimal** on toggle) are merged into `main` via PR #1 (`e681db0`) plus accessibility fixes (`f03b9cf`), while offline OSM PBF + Wikidata district data generation now uses `scripts/build-india.py` (earlier `scripts/build-places.py` was removed on `chore/cleanup`).
 
 ### Read This First Before Editing Anything
 1. **Stack reality check:** The live map engine is **MapLibre GL** (`maplibre-gl@^6.21.0`), **NOT** Leaflet.js. Weather comes from **Open-Meteo**, **NOT** OpenWeather. There is **no Cloudflare Worker, no `wrangler.toml`, no SQL migration folder, and no audio subsystem** inside this repository. All external API calls execute directly in the browser.
 2. **Trust code, not old docs:** Both `ARCHITECTURE.md` (First Commit era: describes OSRM corridors, Montserrat, Plus Jakarta Sans, radial hotspot glows) and `HOW_IT_WORKS.md` (pre-theme-toggle era: describes single dark theme, no Khordha JSON, 30 tests) are **stale**. Always verify against `src/`.
-3. **Current phase & dirty tree:** You are on `feature/district-places` (2 commits ahead of `main`, with uncommitted edits to `scripts/build-places.py` and Khordha JSON exports, plus untracked `implementation.md`). Do not discard or overwrite those changes without explicit approval.
+3. **Historical phase note:** The `2026-12-24` snapshot originally noted `feature/district-places` edits; legacy scripts and `implementation.md` were later removed on `chore/cleanup` in favor of `scripts/build-india.py`.
 4. **Dual-theme contract:** `brutalist` is the default (`DEFAULT_THEME = 'brutalist'`); `minimal` is the secondary theme. Geometry is shared via `src/styles/layout.css` (with `font-size: 90%` root scaling at `>= 768px` for **both** themes), skins are scoped under `[data-theme="minimal"]` and `[data-theme="brutalist"]` in `src/index.css` plus per-component `STYLES[theme]` maps, and `<CrowdMap key={theme} />` **intentionally remounts** on theme switches.
-5. **Top risk areas:** (a) Browser-exposed API keys (`VITE_*`) and unthrottled client-side Nominatim/Overpass calls; (b) `khordha-places.json` contains **zero** `station`/`bus_station`/`bus_stop`/`highway` entries, leaving the `Travel` chip empty; (c) `dist/` is stale (`2026-12-21`, missing Khordha JSON); (d) `CrowdMap.jsx` passes `attributionControl: false` while dead CSS/JS still expects OpenFreeMap attribution controls; (e) uncommitted `build-places.py` container-absorption logic dropped `Kanjia lake`, `Kala Bhoomi Odisha Crafts Museum`, and `Tribal Research Institute Museum` from Khordha's ranked top 20.
+5. **Top risk areas:** (a) Browser-exposed API keys (`VITE_*`) and unthrottled client-side Nominatim/Overpass calls; (b) `khordha-places.json` contains **zero** `station`/`bus_station`/`bus_stop`/`highway` entries, leaving the `Travel` chip empty; (c) `dist/` is gitignored build output (rebuild with `npm run build`); (d) `CrowdMap.jsx` passes `attributionControl: false` while dead CSS/JS still expects OpenFreeMap attribution controls; (e) historical container-absorption logic in the removed `scripts/build-places.py` had dropped `Kanjia lake`, `Kala Bhoomi Odisha Crafts Museum`, and `Tribal Research Institute Museum` from Khordha's ranked top 20.
 
 ---
 
@@ -39,10 +39,10 @@
 
 ### Sources Inspected
 - **Configs & manifests:** `package.json`, `vite.config.js`, `index.html`, `.gitignore`, `.env` (**variable names only; values redacted**).
-- **Docs & specs in repo:** `ARCHITECTURE.md`, `HOW_IT_WORKS.md`, `implementation.md` (untracked).
+- **Docs & specs in repo:** `ARCHITECTURE.md`, `HOW_IT_WORKS.md` (`implementation.md` was removed on `chore/cleanup`).
 - **Frontend source (`src/`):** `main.jsx`, `App.jsx`, `index.css`, `styles/layout.css`, `theme/ThemeContext.jsx`, `theme/themeStorage.js`, all 11 components in `src/components/`, all 5 services in `src/services/`, all 7 utils in `src/utils/`.
-- **Scripts & static data:** `scripts/build-places.py`, `scripts/fetch-puri.mjs`, `scripts/overrides.json`, `scripts/output/places-Puri-ranked.json`, `scripts/output/places-Khordha-ranked.json`, `public/data/popularity/puri.json`, `public/data/popularity/khordha.json`, schema/type counts of `public/data/puri-places.json` and `public/data/khordha-places.json`.
-- **Visual-cue folder (`setup/`):** Directory listing and file sizes of `setup/district_pageUI/ai_generated_district_page_ui.png` (5.40 MB), `setup/landing_page_ui/ai_generated_landing_page_ui.jpg` (2.30 MB), `setup/landing_page_ui/landing_page_background.avif` (994 KB). Confirmed via grep that **none** are imported by `src/` or `index.html`.
+- **Scripts & static data:** `scripts/build-india.py`, `scripts/overrides.json`, `scripts/output/*`, `public/data/*`. *(Legacy `scripts/build-all.py`, `scripts/build-places.py`, `scripts/export-boundaries.py`, and `scripts/fetch-puri.mjs` were removed on `chore/cleanup`.)*
+- **Visual-cue folder (`setup/`):** Removed on `chore/cleanup` (previously held 3 unused design-reference images; none were imported by `src/` or `index.html`).
 - **Build output (`dist/`):** File listing and modification timestamps (`dist/index.html` = `2026-12-21 23:25:40`, `dist/assets/index-DoAkSFAq.js` = `1,720,900` bytes, `dist/assets/index-kZTRLitA.css` = `122,828` bytes, `dist/assets/maplibre-gl-worker-BIfDCW5g.mjs` = `524,310` bytes, bundled Inter & Space Grotesk font files; contains `puri` data only, **no `khordha` data**).
 - **Tests (`tests/`):** Test counts across all 9 `*.test.js` files and live execution of `npm test` (45/45 passing).
 - **Git history:** `git status`, `git branch -a -vv`, `git tag -l -n3`, `git remote -v`, `git log --all --graph --decorate`, `git log --stat`, `git log --summary --diff-filter=ADR`, `git diff`, and targeted diffs/shows (`9451a8d`, `c073b86`, `f697490`, `6f9a990`, `4a74ab9`, `9e1af4e`, `c86aaac`, `b43ea2f`, `5b6d1e2`, `c186f10`, `e681db0`, `6cd5f90`, `943f259`, `f03b9cf`, `94a7cc0`).
@@ -54,18 +54,18 @@
 
 #### `INFERRED`
 - **Database table schemas (types, PKs, FKs, indexes):** Only column names queried/inserted/updated by `src/services/*.js` are confirmed; SQL types (e.g., `uuid`/`bigint`, `jsonb`, `timestamptz`) and uniqueness constraints are inferred from JS usage.
-- **Reason for uncommitted `build-places.py` diff:** The added `# One venue, one dot` container-absorption pass was clearly written to prevent duplicate dots inside large venues (zoos, museums, temple complexes), though its 10 km² area threshold had side effects on Khordha (see Sections 8 & 9).
+- **Historical container-absorption diff (removed script):** The removed `scripts/build-places.py` had a `# One venue, one dot` container-absorption pass to prevent duplicate dots inside large venues, with a 10 km² area threshold side effect on Khordha (superseded by `scripts/build-india.py`).
 - **Reason `key={theme}` was placed on `<CrowdMap />`:** `MAP_STYLES[theme]` is read inside `useEffect([], ...)` `style.load` once per mount, so remounting avoids stale closure styles.
-- **Remote `.osm.pbf` input file:** `scripts/build-places.py` reads `sys.argv[1]`, implying an external Odisha/India OSM PBF dump (stored outside the repo) is passed manually.
+- **Remote `.osm.pbf` input file:** `scripts/build-india.py` takes an external all-India OSM PBF dump (stored outside the repo; earlier `scripts/build-places.py` was removed on `chore/cleanup`).
 
 #### `UNKNOWN` / Missing Context
 - **Remote Supabase configuration:** Exact DDL/column types, indexes, triggers, views, RPC functions, RLS policies, anon/publishable insert/update grants, project region, and current cached row counts/size.
 - **Cloudflare Pages/Workers deployment:** No `wrangler.toml`, `wrangler.jsonc`, `functions/`, `_redirects`, `_headers`, or GitHub Actions workflow exists in this repo. Any live deployment URL, build command, env var setup, or `npx wrangler deploy` script lives outside this repo.
 - **External API quotas & key validity:** Actual tier limits, remaining credits, and billing alerts for Calendarific, Gemini (`gemini-3.5-flash-lite` / `gemini-2.5-flash`), NewsData.io, and Supabase.
 - **Live browser QA & responsive matrix:** No 190-case QA matrix, Playwright/Cypress artifacts, screenshots, or pass/fail counts across `360×640`, `768×1024`, `1023×768`, `1024×768`, `1440×900` exist in this repo. Live rendering checks for Puri (desktop/mobile) and mobile place names are `UNVERIFIED`.
-- **Historical items mentioned in handoff prompt but absent from repo:** `pre-theme-toggle` tag, `feature/unlock-districts` branch, Leaflet.js, OpenWeather API, audio cues/files, `Plus Jakarta Sans` in active code (removed in `c186f10`), and landing page background image wiring (`setup/landing_page_ui/landing_page_background.avif` is unused).
-- **Uncommitted `implementation.md` status:** File describes creating `scripts/fetch-places.mjs` (Overpass-based), which was **never created**; the repo instead implemented `scripts/build-places.py` (offline PBF + Wikidata). Whether `implementation.md` is obsolete or awaiting cleanup is `UNKNOWN`.
-- **Visual design images in `setup/`:** Binary images were cataloged by path/size only; visual pixel content was not audited.
+- **Historical items mentioned in handoff prompt but absent from repo:** `pre-theme-toggle` tag, `feature/unlock-districts` branch, Leaflet.js, OpenWeather API, audio cues/files, `Plus Jakarta Sans` in active code (removed in `c186f10`), and landing page background image wiring (the unused `setup/` folder was removed on `chore/cleanup`).
+- **Removed obsolete plan (`implementation.md`):** Described creating an Overpass-based `scripts/fetch-places.mjs` (never created); removed on `chore/cleanup` along with legacy `scripts/build-places.py`.
+- **Removed visual design folder (`setup/`):** Previously held unused design mockups; removed on `chore/cleanup`.
 
 ---
 
@@ -116,7 +116,6 @@ mark6_no_crowd/
 ├── vite.config.js                          # Minimal Vite 6 config (@vitejs/plugin-react + @tailwindcss/vite)
 ├── ARCHITECTURE.md                         # [STALE] Audit from initial commit (describes OSRM corridors & old fonts)
 ├── HOW_IT_WORKS.md                         # [STALE] Audit from minimal-baseline era (pre-theme-toggle, pre-Khordha)
-├── implementation.md                       # [UNTRACKED / SUPERSEDED] Prompt plan for unbuilt scripts/fetch-places.mjs
 │
 ├── dist/                                   # [GITIGNORED / STALE 2026-12-21] Built bundle (missing khordha JSONs)
 │   ├── index.html                          # Compiled HTML entry
@@ -132,19 +131,11 @@ mark6_no_crowd/
 │           └── khordha.json                # [MODIFIED] 20 entries (all exact matches to khordha-places.json)
 │
 ├── scripts/
-│   ├── build-places.py                     # [MODIFIED] Offline OSM PBF + Wikidata SPARQL ranker & non-overwriting exporter
-│   ├── fetch-puri.mjs                      # [LEGACY / ONE-OFF] Nominatim + Overpass fetcher that created puri-places.json
+│   ├── build-india.py                      # Offline all-India OSM PBF + Wikidata SPARQL pipeline & exporter
 │   ├── overrides.json                      # Manual add/hide/rename rules for Puri and Khordha
 │   └── output/
 │       ├── places-Puri-ranked.json         # Ranked top-N inspection output for Puri (22 entries)
-│       └── places-Khordha-ranked.json      # [MODIFIED] Ranked top-N output for Khordha (20 entries)
-│
-├── setup/                                  # [UNUSED AT RUNTIME] AI design reference images (not imported anywhere)
-│   ├── district_pageUI/
-│   │   └── ai_generated_district_page_ui.png  # 5.40 MB district UI visual cue
-│   └── landing_page_ui/
-│       ├── ai_generated_landing_page_ui.jpg   # 2.30 MB landing UI visual cue
-│       └── landing_page_background.avif       # 994 KB landing background image (NOT wired into app!)
+│       └── ...                             # Ranked district JSON outputs (scripts/output/)
 │
 ├── src/
 │   ├── main.jsx                            # React 19 createRoot entry; imports @fontsource Inter/Space Grotesk & ThemeProvider
@@ -245,7 +236,7 @@ mark6_no_crowd/
                                               +--------------------+
   Offline Build Pipeline (manual CLI, Python):
   [Local .osm.pbf] + [Wikidata SPARQL] + [scripts/overrides.json]
-         --> scripts/build-places.py
+         --> scripts/build-india.py
          --> scripts/output/places-{District}-ranked.json
          --> public/data/{district}-places.json + public/data/popularity/{district}.json
              (non-overwriting export; committed manually)
@@ -297,7 +288,7 @@ mark6_no_crowd/
 | **NewsData.io** (`liveAlertsService.js`) | `GET https://newsdata.io/api/1/news` | `apikey=...&q="<district>" (traffic OR festival OR roadblock OR protest)&country=in` (top 5 kept) | Cached 3h in Supabase | Missing key or error → `[]` |
 | **OpenFreeMap** (`CrowdMap.jsx`) | `https://tiles.openfreemap.org/styles/dark` | Vector style + tiles via MapLibre GL | Browser HTTP cache | Map tiles fail to render (`UNVERIFIED` offline behavior) |
 | **Google Maps Dir.** (`HotspotCard.jsx`) | `https://www.google.com/maps/dir/?api=1&destination={lat},{lng}` | External `<a target="_blank" rel="noopener noreferrer">` | Only on click | `'#'` if lat/lng non-finite |
-| **Wikidata SPARQL** (`scripts/build-places.py` CLI only) | `GET/POST https://query.wikidata.org/sparql` | `wdt:P131+ wd:{qid}` + extra sitelinks batch POST; `User-Agent: NoCrowd-student-project/0.1` | 3 retries, `30s * attempt` backoff, `90s` timeout | `sys.exit(...)` |
+| **Wikidata SPARQL** (`scripts/build-india.py` CLI only) | `GET/POST https://query.wikidata.org/sparql` | `wdt:P131+ wd:{qid}` + extra sitelinks batch POST; `User-Agent: NoCrowd-student-project/0.1` | 3 retries, `30s * attempt` backoff, `90s` timeout | `sys.exit(...)` |
 
 ##### Two-Stage Crowd Score Formula
 1. **Static preparation & popularity (`prepareDistrictPlaces` in `src/utils/timeProfiles.js`):**
@@ -422,9 +413,9 @@ mark6_no_crowd/
 
 > **Note:** `Montserrat` and `Plus Jakarta Sans` are **no longer loaded or used** (dropped in `c186f10`), though `.font-montserrat` utility class aliases remain in `src/index.css`.
 
-### Landing Page & Visual-Cue Folder (`setup/`)
+### Landing Page Visual Background
 - **Live Landing Page:** Centered search form + 4 `Popular` chips (`Puri`, `Khordha`, `Panjim`, `Margao`) + fixed bottom `NO CROWD.` wordmark (`LandingFooter.jsx`) + top-right `ThemeSlider`. Pure solid/radial dark background — **no background image**.
-- **`setup/` folder:** Contains `setup/district_pageUI/ai_generated_district_page_ui.png`, `setup/landing_page_ui/ai_generated_landing_page_ui.jpg`, and `setup/landing_page_ui/landing_page_background.avif`. **Zero references exist in `src/` or `index.html`**; they are static design-reference mockups only.
+- *Note:* The unused `setup/` design-mockup folder was removed on `chore/cleanup`.
 
 ### Motion, Interaction States, Audio & Mobile Behavior
 - **Animations & Transitions:**
@@ -457,8 +448,8 @@ mark6_no_crowd/
 | **Time Drum, Calendar & Responsive Controls** | Done | `src/components/DateTimePicker.jsx`, `CommandPill.jsx`, `CategoryChips.jsx`, `PlacesPanel.jsx`, `HotspotCard.jsx` | `main` (`173321b`, `c073b86`, `f697490`, `5b6d1e2`) | Unit tests for `dateTimeHelpers` (5/5), `hoverTarget` (3/3), `placeCardLayout` (5/5) passing. |
 | **Dual-Theme Toggle (`feature/theme-toggle`)** | **Merged to `main`** | `src/theme/*`, `src/styles/layout.css`, `src/index.css`, `ThemeSlider.jsx`, `DistrictShadow.jsx`, all UI components | PR #1 merge `e681db0` (`2026-12-21`), tip `c186f10` (tag `stage-one-ui`) | **Merged cleanly into `main`.** `themeStorage.test.js` (7/7) passing. `toggle-verified` tag at `5b6d1e2`. |
 | **A11y Focus Warnings Fix (`fix/a11y-focus-warnings`)** | **Merged to `main`** | `src/components/CommandPill.jsx`, `src/components/PlacesPanel.jsx` | Merge `f03b9cf` (`6cd5f90`, `943f259`) | Replaced `aria-hidden` with `inert` on hidden sheet/dropdown + restored trigger focus on selection. |
-| **Puri Static Dataset & Popularity** | Done | `public/data/puri-places.json`, `public/data/popularity/puri.json`, `scripts/fetch-puri.mjs` | `main` (`9451a8d`) | 600 POIs + 13 popularity entries (10 matched, 3 inline). Verified by `timeProfiles.test.js`. |
-| **Offline District Places Pipeline (`feature/district-places`)** | **In Progress (Unmerged + Dirty)** | `scripts/build-places.py`, `scripts/overrides.json`, `scripts/output/*`, `public/data/khordha-places.json`, `public/data/popularity/khordha.json` | `feature/district-places` (`8ac2273`, `94a7cc0` + uncommitted diff) | Khordha popularity merge check: 0 missing, 0 duplicates (20/20 match). **0 transit/highway POIs exported.** |
+| **Puri Static Dataset & Popularity** | Done | `public/data/odisha/puri-places.json`, `public/data/popularity/odisha/puri.json` (`scripts/fetch-puri.mjs` removed on `chore/cleanup`) | `main` (`9451a8d`) | 600 POIs + 13 popularity entries (10 matched, 3 inline). Verified by `timeProfiles.test.js`. |
+| **Offline District Places Pipeline (`feature/district-places` → `feature/all-india`)** | **Superseded by `scripts/build-india.py`** | `scripts/build-india.py`, `scripts/overrides.json`, `scripts/output/*`, `public/data/*` | `main` (`scripts/build-places.py` removed on `chore/cleanup`) | All-India pipeline covers 36 states/UTs & 784 districts. |
 | **Unit Test Suite (`npm test`)** | **Verified Passing** | `tests/*.test.js` (9 files) | `HEAD` working tree (`2026-12-24`) | Executed `npm test`: **45/45 pass, 0 fail, 0 skipped, ~492ms**. |
 | **Build / Deploy Pipeline** | **Stale / `UNKNOWN`** | `dist/` (gitignored), `package.json` | Built `2026-12-21 23:25:40` (pre-`943f259`, pre-Khordha) | No `wrangler.toml` / CI / Pages config in repo; `npx wrangler deploy` status is `UNKNOWN`. |
 | **Live Checks (Puri Heatmap, Mobile Place Names)** | **`UNVERIFIED`** | N/A | N/A | No logs, screenshots, or browser test reports stored in repo. |
@@ -481,7 +472,7 @@ mark6_no_crowd/
 | `2026-12-21` / `c186f10` | Landing footer | `<nav>` with `Portfolio`, `LinkedIn`, `WhatsApp`, `About Us` (`Minimal` only) | Stripped `<nav>` completely; renders `"NO CROWD."` `<h1>` only | Simplified landing chrome | **`LandingFooter.jsx`** retains dead `preventNav`, `onOpenAbout`, and unused nav styles; **`AboutModal.jsx`** unreachable |
 | `2026-12-21` / `c186f10` | MapLibre attribution | `attributionControl: { compact: true }` | Switched to `attributionControl: false` | Likely decluttering mobile bottom corner (`INFERRED`) | Dead `.maplibregl-ctrl-attrib` JS cleanup in `CrowdMap.jsx`, CSS in `index.css`/`layout.css`, obstacle query in `HotspotCard.jsx` |
 | `2026-12-21` / `6cd5f90`–`943f259` | Accessibility | `aria-hidden` on hidden mobile sheet & category dropdown | `inert` attribute + `categoryTriggerRef.current?.focus()` on selection + dropped redundant `aria-hidden` on scroll area | Fixed browser console warnings for focused descendants inside `aria-hidden` | None |
-| `2026-12-22`–`23` / `8ac2273`, `94a7cc0` (vs `implementation.md`) | District place fetching | `scripts/fetch-puri.mjs` (live Overpass) & planned `scripts/fetch-places.mjs` (`implementation.md`) | `scripts/build-places.py` (offline OSM `.osm.pbf` + Wikidata SPARQL sitelinks ranking + `overrides.json`) | Live Overpass timed out / lacked popularity ranking signals (`INFERRED`) | Untracked **`implementation.md`**; legacy `scripts/fetch-puri.mjs` |
+| `2026-12-22`–`25` / `8ac2273`, `94a7cc0`, `chore/cleanup` | District place fetching | Live Overpass `scripts/fetch-puri.mjs`, planned `scripts/fetch-places.mjs` (`implementation.md`), and Odisha-only `scripts/build-all.py` / `scripts/build-places.py` / `scripts/export-boundaries.py` | `scripts/build-india.py` (all-India offline OSM `.osm.pbf` + Wikidata SPARQL sitelinks ranking + `overrides.json`) | Live Overpass timed out / lacked popularity ranking signals; single-state scripts superseded | All 4 legacy scripts and `implementation.md` removed on `chore/cleanup` |
 | `2026-12-23` / **Uncommitted diff** | Venue deduplication | Raw OSM + Wikidata merge kept nested POIs | Added `tourism=theme_park` + `# One venue, one dot` container absorption (`<= 10 km²`, `type != market`, `sitelinks <= parent`) | Prevented duplicate dots inside zoos/temples/parks | **Side effect:** Khordha dropped 14 POIs (`258→244`), losing `Kanjia lake`, `Kala Bhoomi Odisha Crafts Museum`, and `Tribal Research Institute Museum` from ranked top 20 (replaced by `Golabai` & `Regional Science Center`) |
 
 ---
@@ -493,8 +484,8 @@ mark6_no_crowd/
 ### P0 — Blockers / Broken Behavior
 1. **Khordha `Travel` chip is completely empty (`public/data/khordha-places.json`):**
    - *Symptom:* Dataset has `attraction: 13`, `market: 10`, `museum: 4`, `place_of_worship: 217` — **zero** `station`, `halt`, `bus_station`, `bus_stop`, or `highway` entries. Selecting `Travel` on Khordha shows 0 dots and `"No places in this group yet"`.
-   - *Fix:* Extend `osm_type()` in `scripts/build-places.py` to also capture `railway in ("station","halt")`, `amenity="bus_station"`, `highway="bus_stop"` (plus optionally `highway="toll_booth"` / junctions) into the exported `{district}-places.json` (and decide whether transit should rank separately from `TOP = 5`).
-2. **Uncommitted `build-places.py` container-absorption over-merges distinct museums/lakes (`scripts/build-places.py:189-202`):**
+   - *Fix:* Ensure `scripts/build-india.py` captures transit types (`railway in ("station","halt")`, `amenity="bus_station"`, `highway="bus_stop"`) for districts missing them. *(Earlier `scripts/build-places.py` was removed on `chore/cleanup`.)*
+2. **Historical `build-places.py` container-absorption note (superseded):** The removed `scripts/build-places.py` had a container-absorption side effect on Khordha; `scripts/build-india.py` replaced it (legacy script removed on `chore/cleanup`).
    - *Symptom:* Working-tree diff swallows `Kanjia lake`, `Kala Bhoomi Odisha Crafts Museum`, and `Tribal Research Institute Museum` whenever they fall inside an OSM area polygon `<= 10 km²` with `>=` sitelinks (even when a separate attraction/museum is a major venue). `khordha-places.json` shrinks `258 → 244`.
    - *Fix:* Before committing, inspect which `parent` container absorbed each of those 3 venues (run script locally with logging), and restrict absorption to same-category or low-sitelink sub-features (e.g., `sitelinks == 0` or `parent.type == p.type`).
 3. **Client-side API keys exposed in public Vite bundle (`src/services/holidayService.js:3-4`, `liveAlertsService.js:3`, `supabaseClient.js:3-5`):**
@@ -502,7 +493,7 @@ mark6_no_crowd/
    - *Fix:* Before scaling/public promotion, move Calendarific, Gemini, NewsData, and Nominatim/Overpass cache-miss writes behind a server-side endpoint (e.g., Cloudflare Worker or Supabase Edge Function) and revoke/rotate client-exposed keys.
 
 ### P1 — Must Fix Before Next Feature Branch
-4. **Dirty working tree & untracked `implementation.md`:** Resolve uncommitted edits on `feature/district-places` and remove or archive `implementation.md` before merging or branching.
+4. **Removed `implementation.md`:** Done on `chore/cleanup` (along with unused `setup/` and legacy scripts).
 5. **Stale `dist/` build:** `dist/` was built `2026-12-21 23:25:40` (missing `943f259`, `khordha-places.json`, and `popularity/khordha.json`). Run `npm run build` before any manual deploy/preview.
 6. **Disabled OpenFreeMap attribution vs dead attribution code (`CrowdMap.jsx:403, 888-896`, `index.css:235-256`, `layout.css:296-326`, `HotspotCard.jsx:337-349`):**
    - *Symptom:* `new maplibregl.Map({ attributionControl: false })` disables tile attribution entirely (potential OpenFreeMap/OSM attribution license violation!) while leaving dead DOM queries, CSS rules, and obstacle math.
@@ -544,15 +535,15 @@ mark6_no_crowd/
 
 ## 10. Future Roadmap & Expected Direction
 
-> **Note:** No formal roadmap document exists in the repo; items below are derived from active branch state, `scripts/build-places.py`, `implementation.md`, and handoff scope.
+> **Note:** No formal roadmap document exists in the repo; items below are derived from active codebase state and `scripts/build-india.py` (earlier `scripts/build-places.py` and `implementation.md` were removed on `chore/cleanup`).
 
 1. **Finish & merge `feature/district-places` cleanly into `main`:**
-   - Audit & fix the uncommitted `# One venue, one dot` absorption rule in `scripts/build-places.py` (preserve `Kanjia lake`, `Kala Bhoomi`, `Tribal Research Institute Museum` if desired).
+   - Audit venue deduplication / container absorption in `scripts/build-india.py` as needed.
    - Export transit/highway POIs so `Travel` works for Khordha and future districts.
    - Commit, verify `npm test` + `npm run build`, merge to `main`, and push.
    - Sync `main` cleanly (`git checkout main && git pull`) before creating the next feature branch (e.g., `feature/unlock-districts`, which does **not** exist yet).
 2. **Unlock & validate more districts (beyond Puri & Khordha):**
-   - Run `scripts/build-places.py` over additional Odisha districts (e.g., Cuttack, Bhubaneswar/Khordha refinement, Ganjam, Koraput) and preset chips (`Panjim` / North Goa, `Margao` / South Goa).
+   - Run `scripts/build-india.py` over additional districts or refresh exports as needed.
    - Document reproducible OSM PBF source + `overrides.json` curation conventions.
    - Consider state-qualified slugs (`{state}-{district}`) before expanding nationally.
 3. **Architecture hardening before public scaling:**
@@ -595,11 +586,8 @@ npm run preview
 
 ### Offline District Data Pipeline (Python — requires `osmium` & `shapely`)
 ```powershell
-# Usage: python scripts/build-places.py <path-to-region.osm.pbf> <DistrictName>
-# Writes scripts/output/places-<District>-ranked.json
-# Exports public/data/<district>-places.json & public/data/popularity/<district>.json
-# ONLY IF those two files do NOT already exist (non-overwriting safeguard).
-python scripts/build-places.py C:\path\to\odisha.osm.pbf Khordha
+# Current offline pipeline: scripts/build-india.py (see file docstring for subcommands).
+# Legacy scripts/build-places.py, build-all.py, export-boundaries.py, and fetch-puri.mjs were removed on chore/cleanup.
 ```
 
 ### Deployment Status
@@ -646,11 +634,11 @@ git revert -m 1 <merge-commit-hash>
 6. **Preserve the null-client Supabase fallback.** Every service in `src/services/` must continue working cleanly when `supabase === null` or when API keys are blank, returning synthetic IDs (`local-*`, `temp-spot-*`) and deterministic fallbacks rather than crashing.
 7. **Respect the `1024px` / `768px` responsive split & `inert` accessibility rules.** Do not reintroduce `aria-hidden` on containers holding focusable elements (`PlacesPanel` hidden sheet, `CommandPill` category listbox); keep `inert` and focus restoration intact, and keep `--mobile-dock-clearance` / `--chips-bottom` / `--topbar-bottom` CSS vars updated via `ResizeObserver`.
 8. **Respect free-API limits & caching keys.** Do not bypass Supabase caches on repeated opens, do not add polling loops, do not lower `live_alerts` 3-hour TTL unnecessarily, and never add unrequested calls to `overpass-api.de` or `nominatim.openstreetmap.org`.
-9. **Respect `scripts/build-places.py`'s non-overwrite safeguard.** Never overwrite hand-curated `public/data/puri-places.json` or `public/data/popularity/puri.json` (which contain 3 inline coordinate overrides and custom labels) blindly.
+9. **Respect `scripts/build-india.py`'s preserved-district safeguard.** Never overwrite hand-curated Odisha files (`public/data/odisha/puri-places.json`, `public/data/popularity/odisha/puri.json`, etc.) blindly.
 10. **Keep `popularity/{slug}.json` keys exact.** `prepareDistrictPlaces` joins by exact `name`/`name_en` + `type` (`place_of_worship`, not `worship`). Always verify `0` missing/duplicate matches after editing any dataset.
 11. **Protect inland water underlay vs ocean z-order.** Inland water (`class != 'ocean'`) must remain beneath heatmap layers; ocean (`class == 'ocean'`) remains above heatmaps; `building` and `fill-extrusion` stay hidden so dark polygons never occlude glows.
 12. **Never commit secrets or edit `.env`.** Only document `VITE_*` variable names; never print or hardcode key values, and never introduce privileged Supabase service-role keys in client code.
-13. **Never discard uncommitted work or assume missing infrastructure.** Before modifying `scripts/build-places.py` or Khordha JSONs, check `git diff`. Do not write code assuming Leaflet, OpenWeather, Cloudflare Workers, or a `pre-theme-toggle` tag exist unless the user adds them.
+13. **Never discard uncommitted work or assume missing infrastructure.** Before modifying pipeline scripts or district JSONs, check `git diff`. Do not write code assuming Leaflet, OpenWeather, Cloudflare Workers, or a `pre-theme-toggle` tag exist unless the user adds them.
 
 ---
 

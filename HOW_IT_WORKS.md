@@ -143,7 +143,7 @@ Starting from `base_crowd_score` (`default 35` if falsy):
 - `placeCardLayout.js`: Pure screen math for desktop edge/panel mirroring and mobile compact card placement + minimal `easeTo` pan calculation.
 - `viridisHeatmap.js`: Continuous Gaussian density grid (`max 320px`), 256-entry Reversed Viridis LUT, polygon clip PNG generator (`max 1024px`), and score-to-color mapper (used when a district lacks `{slug}-places.json`).
 - `public/data/puri-places.json` & `public/data/popularity/puri.json`: 600 pre-fetched OSM places for Puri + 13 curated popularity rules (`10` exact `(name, type)` matches + `3` inline coordinate POIs).
-- `scripts/fetch-puri.mjs`: One-time Node script that queried Nominatim + Overpass to build `public/data/puri-places.json`.
+- `scripts/build-india.py`: Offline Osmium + Wikidata pipeline that generates district place, popularity, boundary, and index JSONs under `public/data/`. *(Earlier one-off script `scripts/fetch-puri.mjs` was removed on `chore/cleanup`.)*
 - `tests/*.test.js`: 6 Node native test suites (`30` tests total) covering `crowdScoring`, `geoHelpers`, `dateTimeHelpers`, `hoverTarget`, `placeCardLayout`, `timeProfiles`, and `viridisHeatmap`.
 
 ---
