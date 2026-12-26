@@ -4,3 +4,4 @@ dist/
 .env.*
 API_Keys.txt
 supabase/.temp/
+private/
