@@ -11,22 +11,21 @@
 **No Crowd** helps people see how busy places in an Indian district might be for a chosen date and time.
 
 - **Two screens & two themes:** Built with **React** (splits UI into reusable pieces called *components*), **Vite** (dev server and build tool), and **Tailwind CSS** (styling). Screen 1 is a search box (or GPS **Detect**). Screen 2 shows an interactive dark map with a side panel of top **Calm** places (or **Go later** suggestions when nothing is calm), a date/time picker, category chips (**All**, **Sights**, **Markets**, **Travel**), and an in-district place search bar. **Brutalist** (default) and **Minimal** themes share `layout.css` and switch in place using `ThemeSlider` without reloading the map.
-- **Map style & attribution:** **MapLibre GL** draws shapes (roads, water, borders) from OpenFreeMap Dark tiles. Every place in the chosen category appears as a status-colored dot; only the ~40 best-known places, crowd hubs, and the selected place get a soft glow (no white blob overlaps). OpenStreetMap's attribution button is currently turned off (`attributionControl: false`, reverted in `bb43078`).
+- **Map style & attribution:** **MapLibre GL** draws shapes (roads, water, borders) from OpenFreeMap Dark tiles. Every place in the chosen category appears as a status-colored dot; only the ~40 best-known places, crowd hubs, and the selected place get a soft glow (no white blob overlaps). Visible **MapLibre · © OpenStreetMap contributors · Wikidata** attribution is restored (expanded on desktop `>= 1024px`, compact `(i)` button on smaller screens; visual check confirmed by me on 26 Dec).
 - **Static district data (784 districts):** `scripts/build-india.py` ran once offline against `india-latest.osm.pbf` (OpenStreetMap) and **Wikidata** to generate `public/data/{state}/{district}-places.json`, popularity rankings, simplified outlines, and `public/data/index.json` (used for autocomplete with `districtAliases.js`). The 30 Odisha districts keep their earlier crowdsourced hubs (`overrides.json`). Lookups are **India-only** and show a yellow warning for confirmed foreign places.
 - **Live data & security (Supabase):** **Supabase** hosts the database and two server programs called **Edge Functions** (`holidays` and `live-alerts`). The browser holds only the public Supabase URL and publishable key, reads cached `districts`/`hotspots` (read-only — no browser inserts), and skips hotspot fetches whenever static places exist. Secret keys for **Calendarific**, **Gemini**, and **NewsData** live only on the server, guarded by `guard.ts` (origin check, `apikey` check, 1 KB limit) and `quota.ts` (daily caps and cooldowns). SQL files `001`–`003` cover cache/quota tables, seeding 782 clean districts, and locking down **Row Level Security** (database rules controlling who can read or change rows).
-- **Scoring & tests:** `crowdScoring.js` and `timeProfiles.js` calculate 10–98 busyness scores right in the browser, so changing dates or times updates dots instantly. Automated checks live in 13 files under `tests/` (`npm test`, last reported `80/80` passing in Chat 35; not re-run in this chat).
+- **Scoring & tests:** `crowdScoring.js` and `timeProfiles.js` calculate 10–98 busyness scores right in the browser, so changing dates or times updates dots instantly. Automated checks live in 13 files under `tests/` (`npm test`: `80/80` passed `2026-12-26`).
 
 ---
 
 ## Open items
 
 - **Old keys & security setup:** Revoking old **Gemini**, **Calendarific**, and **NewsData** keys, testing, and securing remote services — **Confirmed by me on 26 Dec** *(not independently verified by AI from this repo)*.
-- **Hidden map attribution:** `CrowdMap.jsx` still sets `attributionControl: false` (reverted in `bb43078`), hiding OpenStreetMap credit.
 - **Placeholder & unused code:** `AboutModal.jsx` still says `"blahhh.. blah blah blah"`; `LandingFooter.jsx` has unused `onOpenAbout`/`preventNav`; `package.json` lists unused `framer-motion` (`0` imports in `src/`).
 - **Weather-code bug:** `supabase/functions/live-alerts/index.ts` still has `code >= 65 && code <= 82` swallowing codes `80..81` (kept intentionally for a separate commit).
 - **Stale docs:** `ARCHITECTURE.md` and `HOW_IT_WORKS.md` still mention removed `VITE_*` browser keys and deleted `viridisHeatmap.js`.
 - **Minor data & branch cleanup:** `KIIT Square` and `College Square` hubs were skipped (no coordinates pasted); 2 odd OpenStreetMap entries (`Alamkode Grama Panchayath`, `Security Men Path Way`) are hidden in search; remote `holidays` snapshot had a stray `Rhineland-Palatinate` (`2026`) row; local branch `chore/post-rls` remains after merging into `main`; minor `districtService.js` punctuation/alias quirks noted in Chat 35.
-- **AI test/build check:** `npm test` and `npm run build` were not re-run by AI during this documentation chat.
+- **Attribution visual check:** Restored map attribution passed `npm test` (`80/80`) and `npm run build` (`2026-12-26`); **Visual check confirmed by me on 26 Dec**.
 
 ---
 
@@ -419,21 +418,30 @@
 - **Lesson:** **Row Level Security** fails if `TRUNCATE` or open policies stay. *Q:* Why skip `boundary_geojson` in Supabase?
 - **Details:** `2026-12-26` · Chat 35 (`11846e6e`) · `fc88963`, `ebf0e05` · `002_*`, `003_*`.
 
-#### D-045 — India-only warning and attribution revert *(Active)*
-- **What we did:** Blocked non-India lookups with a yellow `"India only, buddy"` warning (`fa917ee`), then reverted MapLibre's attribution back to hidden (`bb43078`).
-- **Why:** Friendly boundary notice; user requested hiding `(i)` button — *Discussed at the time*.
-- **Other option:** Show red errors for foreign searches; keep OSM credit visible — *Discussed at the time*.
-- **What broke:** Hiding attribution leaves OpenStreetMap credit off the map (open item).
-- **Lesson:** Check license rules before hiding map credits on public apps. *Q:* Why confirm foreign searches before showing the warning?
+#### D-045 — India-only warning and attribution revert *(Attribution part replaced by [D-047](#d-047))*
+- **What we did:** Blocked non-India lookups with a yellow `"India only, buddy"` warning (`fa917ee`), then hid MapLibre's attribution (`bb43078`).
+- **Why:** Friendly boundary notice; user asked to hide `(i)` — *Discussed at the time*.
+- **Other option:** Red error for foreign search; keep credit visible — *Discussed at the time*.
+- **What broke:** Left OpenStreetMap credit hidden (restored in D-047).
+- **Lesson:** Check license rules before hiding map credits. *Q:* Why confirm foreign searches before showing the warning?
 - **Details:** `2026-12-26` · Chat 35 (`11846e6e`) · `fa917ee`, `bb43078` · `districtService.js`, `CrowdMap.jsx` (`80/80`).
 
 #### D-046 — Decision log and agent rules *(Active)*
 - **What we did:** Read all 35 past chats in 8 batches, checked code and git, added `AGENTS.md`, git-ignored `private/`, and wrote this log.
 - **Why:** Learn the project and track future changes — *Discussed at the time*.
 - **Other option:** Rely on scattered chats — *Discussed at the time*.
-- **What broke:** Nothing committed yet; waiting on diff review. Keys revoked & tested: **Confirmed by me on 26 Dec**.
+- **What broke:** Committed docs only (`6fec4f4`, not pushed). Keys revoked & tested: **Confirmed by me on 26 Dec**.
 - **Lesson:** Record *why* choices happened right away, without secrets. *Q:* Why add `private/` to `.gitignore` *before* writing there?
-- **Details:** `2026-12-26` · This chat (`953850a8`) · Uncommitted · `AGENTS.md`, `docs/DECISIONS.md`, `.gitignore`.
+- **Details:** `2026-12-26` · This chat (`953850a8`) · `6fec4f4` · `AGENTS.md`, `docs/DECISIONS.md`, `.gitignore`.
+
+<a id="d-047"></a>
+#### D-047 — Restored visible OpenStreetMap attribution *(Active)*
+- **What we did:** Undid `bb43078` so the map shows **MapLibre · © OpenStreetMap contributors · Wikidata** (expanded on desktop, compact `(i)` button on smaller screens, above phone slider).
+- **Why:** Meet OpenStreetMap license rules — *Discussed at the time*.
+- **Other option:** Keep attribution hidden — *Discussed at the time*.
+- **What broke:** `npm test` (`80/80`) and `npm run build` passed. **Visual check confirmed by me on 26 Dec**.
+- **Lesson:** Open map data requires visible credit, even in minimal dark UIs. *Q:* Why collapse it on phones?
+- **Details:** `2026-12-26` · This chat (`953850a8`) · `CrowdMap.jsx`, `index.css`, `ARCHITECTURE.md`, `edgeFunctions.test.js`.
 
 ---
 
@@ -500,3 +508,4 @@
 - **D-044:** `boundary_geojson` already ships as fast static files, so leaving it out of Supabase saved ~9.8 MB.
 - **D-045:** A second lightweight lookup distinguishes real foreign places (yellow warning) from typos or gibberish (not-found error).
 - **D-046:** Confirming `.gitignore` first guarantees private notes can never accidentally slip into a public commit.
+- **D-047:** Collapsing to a compact `(i)` button saves scarce screen space on narrow phones while keeping credit accessible.
