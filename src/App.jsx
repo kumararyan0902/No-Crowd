@@ -19,7 +19,11 @@ import {
 import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
 import { buildDistrictCatalog, resolveSingleTargetAlias } from './utils/districtSearch';
 import { getDataIndex } from './services/dataIndex';
-import { resolveDistrict, resolveDistrictByCoords } from './services/districtService';
+import {
+  OutsideIndiaError,
+  resolveDistrict,
+  resolveDistrictByCoords,
+} from './services/districtService';
 import { getDistrictHotspots } from './services/hotspotService';
 import { getStateHolidays } from './services/holidayService';
 import { getLiveAlerts } from './services/liveAlertsService';
@@ -129,6 +133,7 @@ export default function App() {
 
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
+  const [errorTone, setErrorTone] = useState('error');
   const [dataIndex, setDataIndex] = useState(null);
   const loadTokenRef = useRef(0);
   const holidayYearTokenRef = useRef(0);
@@ -284,6 +289,7 @@ export default function App() {
 
   const handleSubmitSearch = async (searchText, stateOverride = '') => {
     setErrorMessage('');
+    setErrorTone('error');
     setIsLoading(true);
 
     try {
@@ -299,6 +305,7 @@ export default function App() {
       }
       await loadDistrictPipeline(resolved, selectedDate);
     } catch (err) {
+      setErrorTone(err instanceof OutsideIndiaError ? 'warning' : 'error');
       setErrorMessage(err?.message || 'Unable to load district data. Please try again.');
     } finally {
       setIsLoading(false);
@@ -307,11 +314,13 @@ export default function App() {
 
   const handleDetectGps = () => {
     if (!navigator.geolocation) {
+      setErrorTone('error');
       setErrorMessage('Geolocation is not supported by your browser.');
       return;
     }
 
     setErrorMessage('');
+    setErrorTone('error');
     setIsLoading(true);
 
     navigator.geolocation.getCurrentPosition(
@@ -323,6 +332,7 @@ export default function App() {
           );
           await loadDistrictPipeline(resolved, selectedDate);
         } catch (err) {
+          setErrorTone(err instanceof OutsideIndiaError ? 'warning' : 'error');
           setErrorMessage(err?.message || 'Could not detect district from GPS coordinates.');
         } finally {
           setIsLoading(false);
@@ -330,6 +340,7 @@ export default function App() {
       },
       (geoErr) => {
         setIsLoading(false);
+        setErrorTone('error');
         setErrorMessage(
           geoErr.code === 1
             ? 'Location permission denied. Enter a district name manually.'
@@ -391,6 +402,7 @@ export default function App() {
     pendingMobileFlyNonceRef.current = null;
     setSheetPref('expanded');
     setErrorMessage('');
+    setErrorTone('error');
     setQuery('');
   };
 
@@ -599,6 +611,7 @@ export default function App() {
         onResetToLanding={handleResetToLanding}
         isLoading={isLoading}
         errorMessage={errorMessage}
+        errorTone={errorTone}
         activeChip={activeChip}
         onSelectChip={handleSelectChip}
         districtCatalog={districtCatalog}

@@ -333,15 +333,17 @@ const STYLES = {
   },
 };
 
-function ErrorBanner({ message, className = '', style }) {
+function ErrorBanner({ message, tone = 'error', className = '', style }) {
   if (!message) return null;
+  const isWarning = tone === 'warning';
+  const accentColor = isWarning ? '#FACC15' : 'var(--danger)';
   return (
     <div
-      role="alert"
+      role={isWarning ? 'status' : 'alert'}
       className={`nc-lift flex items-center ${className}`}
       style={{
-        borderColor: 'var(--danger)',
-        '--lift-shadow-color': 'var(--danger)',
+        borderColor: accentColor,
+        '--lift-shadow-color': accentColor,
         padding: '0.625rem 0.875rem',
         gap: '0.625rem',
         maxWidth: 'calc(100% - 2rem)',
@@ -352,22 +354,24 @@ function ErrorBanner({ message, className = '', style }) {
         ...style,
       }}
     >
-      <span
-        aria-hidden="true"
-        className="inline-flex items-center justify-center shrink-0 select-none"
-        style={{
-          width: '1.25rem',
-          height: '1.25rem',
-          backgroundColor: 'var(--danger)',
-          color: 'var(--dark-text)',
-          fontFamily: 'var(--font-body)',
-          fontWeight: 600,
-          fontSize: '0.8125rem',
-          lineHeight: 1,
-        }}
-      >
-        !
-      </span>
+      {!isWarning && (
+        <span
+          aria-hidden="true"
+          className="inline-flex items-center justify-center shrink-0 select-none"
+          style={{
+            width: '1.25rem',
+            height: '1.25rem',
+            backgroundColor: accentColor,
+            color: 'var(--dark-text)',
+            fontFamily: 'var(--font-body)',
+            fontWeight: 600,
+            fontSize: '0.8125rem',
+            lineHeight: 1,
+          }}
+        >
+          !
+        </span>
+      )}
       <span className="min-w-0" style={{ overflowWrap: 'anywhere' }}>
         {message}
       </span>
@@ -389,6 +393,7 @@ export default function CommandPill({
   onResetToLanding,
   isLoading,
   errorMessage,
+  errorTone = 'error',
   activeChip = ALL_FILTER,
   onSelectChip,
   districtCatalog = [],
@@ -865,7 +870,7 @@ export default function CommandPill({
             />
           </div>
 
-          <ErrorBanner message={errorMessage} className={s.homeErrorClass} />
+          <ErrorBanner message={errorMessage} tone={errorTone} className={s.homeErrorClass} />
         </div>
       </div>
     ) : (
@@ -942,7 +947,18 @@ export default function CommandPill({
             />
           </div>
 
-          {errorMessage && <p className={s.homeErrorClass}>{errorMessage}</p>}
+          {errorMessage && (
+            <p
+              role={errorTone === 'warning' ? 'status' : 'alert'}
+              className={
+                errorTone === 'warning'
+                  ? s.homeErrorClass.replace('text-red-400', 'text-yellow-300')
+                  : s.homeErrorClass
+              }
+            >
+              {errorMessage}
+            </p>
+          )}
         </div>
       </div>
     );
@@ -1337,7 +1353,7 @@ export default function CommandPill({
 
         {errorMessage && (
           <div className={s.mobileErrorClass} style={s.mobileErrorStyle}>
-            <ErrorBanner message={errorMessage} className="pointer-events-auto" />
+            <ErrorBanner message={errorMessage} tone={errorTone} className="pointer-events-auto" />
           </div>
         )}
       </>
@@ -1773,7 +1789,15 @@ export default function CommandPill({
         )}
 
         {errorMessage && (
-          <p style={s.mobileErrorStyle} className={s.mobileErrorClass}>
+          <p
+            role={errorTone === 'warning' ? 'status' : 'alert'}
+            style={s.mobileErrorStyle}
+            className={
+              errorTone === 'warning'
+                ? s.mobileErrorClass.replace('text-red-400', 'text-yellow-300')
+                : s.mobileErrorClass
+            }
+          >
             {errorMessage}
           </p>
         )}
@@ -2262,7 +2286,15 @@ export default function CommandPill({
       </div>
 
       {errorMessage && (
-        <p style={s.desktopErrorStyle} className={s.desktopErrorClass}>
+        <p
+          role={errorTone === 'warning' ? 'status' : 'alert'}
+          style={s.desktopErrorStyle}
+          className={
+            errorTone === 'warning'
+              ? s.desktopErrorClass.replace('text-red-400', 'text-yellow-300')
+              : s.desktopErrorClass
+          }
+        >
           {errorMessage}
         </p>
       )}

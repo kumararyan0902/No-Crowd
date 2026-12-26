@@ -22,6 +22,62 @@ function parseSearchInput(query) {
   };
 }
 
+export const OUTSIDE_INDIA_MESSAGE = '⚠️ India only, buddy 😅 (for now… 😉)';
+
+export class OutsideIndiaError extends Error {
+  constructor() {
+    super(OUTSIDE_INDIA_MESSAGE);
+    this.name = 'OutsideIndiaError';
+    this.code = 'OUTSIDE_INDIA';
+  }
+}
+
+const PLACE_ADDRESSTYPES = new Set([
+  'country',
+  'state',
+  'region',
+  'province',
+  'state_district',
+  'county',
+  'district',
+  'municipality',
+  'city',
+  'town',
+  'borough',
+  'suburb',
+  'village',
+]);
+
+function isConfirmedForeignPlace(item) {
+  const cc = String(item?.address?.country_code || '').toLowerCase();
+  if (!cc || cc === 'in') return false;
+  const addrType = String(item?.addresstype || item?.type || '').toLowerCase();
+  return (
+    item?.class === 'boundary' ||
+    item?.class === 'place' ||
+    PLACE_ADDRESSTYPES.has(addrType)
+  );
+}
+
+async function isConfirmedOutsideIndia(searchQuery) {
+  try {
+    const params = new URLSearchParams({
+      format: 'json',
+      addressdetails: '1',
+      limit: '3',
+      q: searchQuery,
+    });
+    const res = await fetch(`https://nominatim.openstreetmap.org/search?${params.toString()}`, {
+      headers: { Accept: 'application/json' },
+    });
+    if (!res.ok) return false;
+    const results = await res.json();
+    return Array.isArray(results) && results.some(isConfirmedForeignPlace);
+  } catch {
+    return false;
+  }
+}
+
 async function fetchNominatimCandidates(searchQuery) {
   const params = new URLSearchParams({
     format: 'json',
@@ -40,9 +96,14 @@ async function fetchNominatimCandidates(searchQuery) {
   }
   const results = await res.json();
   if (!Array.isArray(results)) return [];
-  return results.filter(
+  const indiaResults = results.filter(
     (item) => String(item?.address?.country_code || '').toLowerCase() === 'in'
   );
+  if (indiaResults.length > 0) return indiaResults;
+  if (results.some(isConfirmedForeignPlace)) {
+    throw new OutsideIndiaError();
+  }
+  return [];
 }
 
 function pickBestCandidate(candidates) {
@@ -158,6 +219,9 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
 
   const best = pickBestCandidate(candidates);
   if (!best) {
+    if (await isConfirmedOutsideIndia(queryString)) {
+      throw new OutsideIndiaError();
+    }
     throw new Error(`Could not find district "${fullQuery}". Try another district name.`);
   }
 
@@ -206,7 +270,11 @@ export async function resolveDistrictByCoords(lat, lng) {
 
   const data = await res.json();
   const addr = data?.address || {};
-  if (String(addr.country_code || '').toLowerCase() !== 'in') {
+  const countryCode = String(addr.country_code || '').toLowerCase();
+  if (countryCode && countryCode !== 'in') {
+    throw new OutsideIndiaError();
+  }
+  if (countryCode !== 'in') {
     throw new Error('Could not detect a district in India from GPS coordinates.');
   }
   const districtName =
