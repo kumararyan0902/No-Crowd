@@ -130,7 +130,7 @@ When a user submits a search (`handleSubmitSearch`), clicks a `Popular` chip (`h
 - **Map Options:**
   - `center`: `[Number(district.center_lng) || 85.8245, Number(district.center_lat) || 20.2961]` (`INITIAL_CENTER = [85.8245, 20.2961]`)
   - `zoom`: `INITIAL_ZOOM = 11.5`
-  - `attributionControl: { compact: true }` (collapsed on `map.once('load')` by removing `maplibregl-compact-show` and `open` attributes; styled dark in `src/index.css`)
+  - `attributionControl: { compact: true, customAttribution: 'MapLibre · © OpenStreetMap contributors · Wikidata' }` (with links; expanded by default on `>= 1024px` desktop, collapsed on `< 1024px` and offset above the inline theme slider on `<= 767px` phones; styled dark in `src/index.css`)
   - Rotation and pitch disabled: `pitchWithRotate: false`, `dragRotate: false`, `touchPitch: false`, `map.touchZoomRotate.disableRotation()`.
 
 #### Vector Clutter Removal & Style Overrides (`map.on('style.load')`)
@@ -229,18 +229,18 @@ export const supabase =
 
 ### Supabase Tables, Queries, Writes & Cache Lifetimes
 
-| Table | Service File | Columns Queried / Written | Query Filters | Insert / Update Behavior | Cache Lifetime |
+| Table | Service / Function | Columns Queried / Written | Query Filters | Write Behavior | Cache Lifetime |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `districts` | `districtService.js` | `select('*')`; writes `district_name`, `state_name`, `center_lat`, `center_lng`, `boundary_geojson` (expects DB-assigned `id`) | 1) `.ilike('district_name', '%<primary>%').limit(5)` + JS match on `state_name` or exact `district_name`<br>2) Pre-insert check: `.ilike('district_name', canonical.district_name).ilike('state_name', canonical.state_name).limit(1)`<br>3) Post-error retry: `.ilike('district_name', canonical.district_name).limit(1)` | `.insert(canonical).select('*').single()` (no `.upsert()`). On insert conflict/error, retries select; fallback returns `{ id: 'local-<slug>', ...canonical }`. | **Permanent** (no TTL) |
-| `hotspots` | `hotspotService.js` | `select('*')`; writes `district_id`, `place_name`, `category`, `lat`, `lng`, `base_crowd_score` (expects `id`) | `.eq('district_id', district.id)` (skipped if `!supabase` or `district.id` starts with `'local-'`) | Batch `.insert(curated).select('*')` (no `.upsert()`). Fallback attaches `id: 'temp-spot-<idx>'`. | **Permanent** per `district_id` (no TTL) |
-| `holidays` | `holidayService.js` | `select('*')`; writes `state_name`, `year`, `holiday_date`, `holiday_name`, `affected_districts`, `affected_categories`, `crowd_boost` | `.eq('state_name', cleanState).eq('year', numericYear)` | Batch `.insert(taggedRows).select('*')` when `taggedRows.length > 0` (no `.upsert()`). Returns `taggedRows` in memory on insert error. | **1-year state-scoped** (keyed by `state_name` + `year`) |
-| `live_alerts` | `liveAlertsService.js` | `select('*')` or `select('id')`; writes `district_id`, `fetched_at`, `weather_severity`, `weather_summary`, `news_headlines` | Fresh hit: `.eq('district_id', district.id).gt('fetched_at', cutoffIso).order('fetched_at', { ascending: false }).limit(1)`<br>Existence check: `.select('id').eq('district_id', district.id).limit(1)` | Manual check-then-mutate (no `.upsert()`): if row exists, `.update(record).eq('id', existing[0].id).select('*').single()`; otherwise `.insert(record).select('*').single()`. | **3-hour TTL** (`THREE_HOURS_MS = 3 * 60 * 60 * 1000`) |
+| `districts` | `districtService.js` (browser `SELECT` only) / `live-alerts` (`service_role` `SELECT`) | `select('*')` (browser); `select('id, district_name, center_lat, center_lng')` (Edge Function) | 1) `.ilike('district_name', '%<primary>%')` (+ optional `.ilike('state_name', ...)`) `.limit(10/20)`<br>2) Canonical re-check: `.ilike('district_name', canonical.district_name).ilike('state_name', canonical.state_name).limit(1)` | **No browser writes** (RLS read-only). Seeded via `supabase/sql/002_seed_india_districts.sql` (782 Indian districts, no `boundary_geojson`). Cache miss returns `{ id: 'local-<state>--<district>', ...canonical }`. | Seeded / static |
+| `hotspots` | `hotspotService.js` (browser `SELECT` only; skipped when rich place data exists) | `select('*')` | `.eq('district_id', district.id)` (skipped if `!supabase` or `district.id` starts with `'local-'`) | **No browser writes** (RLS read-only). Cache miss falls back to Overpass / 5 synthetic spots with `id: 'temp-spot-<idx>'`. | Read-only cache |
+| `holidays` | `supabase/functions/holidays` (`service_role` only; browser uses `holidayService.js` → `functions.invoke('holidays')`) | `select('*')`; writes `state_name`, `year`, `holiday_date`, `holiday_name`, `affected_districts`, `affected_categories`, `crowd_boost` | `.eq('state_name', canonicalState).eq('year', year)` | Server-side `.insert(tagged.rows).select('*')` for Gemini-tagged rows only. Browser has zero table access. | **1-year state-scoped** (keyed by `state_name` + `year`) |
+| `live_alerts` | `supabase/functions/live-alerts` (`service_role` only; browser uses `liveAlertsService.js` → `functions.invoke('live-alerts')`) | `select('*')`; writes `district_id`, `fetched_at`, `weather_severity`, `weather_summary`, `news_headlines` | Fresh hit: `.eq('district_id', district.id).gt('fetched_at', cutoffIso).order('fetched_at', { ascending: false }).limit(1)` | Server-side `.upsert(record, { onConflict: 'district_id' }).select('*').single()`. Browser has zero table access. | **3-hour TTL** (`LIVE_ALERTS_TTL_HOURS`, default `3`) |
 
 ### External Services & Exact API Contracts
 
 1. **Nominatim Search (`districtService.js` — `fetchNominatimCandidates`)**
    - **Endpoint:** `GET https://nominatim.openstreetmap.org/search`
-   - **Parameters:** `format=json`, `polygon_geojson=1`, `addressdetails=1`, `limit=6`, `q=<query>`, and `countrycodes=in` on pass 1 (if empty, pass 2 retries without `countrycodes`).
+   - **Parameters:** `format=json`, `polygon_geojson=1`, `addressdetails=1`, `limit=6`, `q=<query>`, and **always** `countrycodes=in` (responses are also filtered to `address.country_code === 'in'`; no worldwide fallback).
    - **Headers:** `Accept: application/json`
    - **Parsing:** `pickBestCandidate` scores results (`+50` for `Polygon`/`MultiPolygon`, `+30` for `class === 'boundary' && type === 'administrative'`, `+25` for `addresstype` `state_district`/`county`, `+15` for `city`/`town`, `+ importance * 10`). `extractCanonicalLocation` strips leading `"district "` / trailing `" district"`, resolves `state_name` (default `'India'`), and replaces missing/non-polygon geometries with `createFallbackPolygon(lat, lng, 14, 36)` (14 km radius, 36-step polygon).
 
@@ -248,7 +248,7 @@ export const supabase =
    - **Endpoint:** `GET https://nominatim.openstreetmap.org/reverse`
    - **Parameters:** `format=json`, `lat`, `lon`, `zoom=10`, `addressdetails=1`.
    - **Headers:** `Accept: application/json`
-   - **Parsing:** Extracts `address.state_district || county || city || town || village` (cleaned, defaulting to `'Khordha'`) and `address.state || ''`, then passes both into `resolveDistrict(districtName, stateName)`.
+   - **Parsing:** Rejects any response whose `address.country_code` is not `'in'` (throws `'Could not detect a district in India from GPS coordinates.'`). Otherwise extracts `address.state_district || county || city || town || village` (cleaned, defaulting to `'Khordha'`) and `address.state || ''`, then passes both into `resolveDistrict(districtName, stateName)`.
 
 3. **Overpass API (`hotspotService.js` — `getDistrictHotspots`)**
    - **Endpoint:** `POST https://overpass-api.de/api/interpreter`

@@ -22,17 +22,71 @@ function parseSearchInput(query) {
   };
 }
 
-async function fetchNominatimCandidates(searchQuery, restrictIndia = true) {
+export const OUTSIDE_INDIA_MESSAGE = '⚠️ India only, buddy 😅 (for now… 😉)';
+
+export class OutsideIndiaError extends Error {
+  constructor() {
+    super(OUTSIDE_INDIA_MESSAGE);
+    this.name = 'OutsideIndiaError';
+    this.code = 'OUTSIDE_INDIA';
+  }
+}
+
+const PLACE_ADDRESSTYPES = new Set([
+  'country',
+  'state',
+  'region',
+  'province',
+  'state_district',
+  'county',
+  'district',
+  'municipality',
+  'city',
+  'town',
+  'borough',
+  'suburb',
+  'village',
+]);
+
+function isConfirmedForeignPlace(item) {
+  const cc = String(item?.address?.country_code || '').toLowerCase();
+  if (!cc || cc === 'in') return false;
+  const addrType = String(item?.addresstype || item?.type || '').toLowerCase();
+  return (
+    item?.class === 'boundary' ||
+    item?.class === 'place' ||
+    PLACE_ADDRESSTYPES.has(addrType)
+  );
+}
+
+async function isConfirmedOutsideIndia(searchQuery) {
+  try {
+    const params = new URLSearchParams({
+      format: 'json',
+      addressdetails: '1',
+      limit: '3',
+      q: searchQuery,
+    });
+    const res = await fetch(`https://nominatim.openstreetmap.org/search?${params.toString()}`, {
+      headers: { Accept: 'application/json' },
+    });
+    if (!res.ok) return false;
+    const results = await res.json();
+    return Array.isArray(results) && results.some(isConfirmedForeignPlace);
+  } catch {
+    return false;
+  }
+}
+
+async function fetchNominatimCandidates(searchQuery) {
   const params = new URLSearchParams({
     format: 'json',
     polygon_geojson: '1',
     addressdetails: '1',
     limit: '6',
+    countrycodes: 'in',
     q: searchQuery,
   });
-  if (restrictIndia) {
-    params.set('countrycodes', 'in');
-  }
 
   const res = await fetch(`https://nominatim.openstreetmap.org/search?${params.toString()}`, {
     headers: { Accept: 'application/json' },
@@ -40,7 +94,16 @@ async function fetchNominatimCandidates(searchQuery, restrictIndia = true) {
   if (!res.ok) {
     throw new Error(`Nominatim search failed (${res.status})`);
   }
-  return res.json();
+  const results = await res.json();
+  if (!Array.isArray(results)) return [];
+  const indiaResults = results.filter(
+    (item) => String(item?.address?.country_code || '').toLowerCase() === 'in'
+  );
+  if (indiaResults.length > 0) return indiaResults;
+  if (results.some(isConfirmedForeignPlace)) {
+    throw new OutsideIndiaError();
+  }
+  return [];
 }
 
 function pickBestCandidate(candidates) {
@@ -150,21 +213,21 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
     }
   }
 
-  // 2. Cache miss -> Nominatim Geocoding
+  // 2. Cache miss -> India-only Nominatim Geocoding (no worldwide fallback)
   const queryString = stateOverride ? `${primary}, ${stateOverride}` : fullQuery;
-  let candidates = await fetchNominatimCandidates(queryString, true);
-  if (!candidates || candidates.length === 0) {
-    candidates = await fetchNominatimCandidates(queryString, false);
-  }
+  const candidates = await fetchNominatimCandidates(queryString);
 
   const best = pickBestCandidate(candidates);
   if (!best) {
+    if (await isConfirmedOutsideIndia(queryString)) {
+      throw new OutsideIndiaError();
+    }
     throw new Error(`Could not find district "${fullQuery}". Try another district name.`);
   }
 
   const canonical = extractCanonicalLocation(best, primary, effectiveStateHint);
 
-  // 3. Re-check canonical name in Supabase before inserting
+  // 3. Read-only canonical check in Supabase (RLS blocks browser inserts).
   if (supabase) {
     const { data: existing } = await supabase
       .from('districts')
@@ -175,28 +238,6 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
 
     if (existing && existing.length > 0) {
       return existing[0];
-    }
-
-    const { data: inserted, error: insertErr } = await supabase
-      .from('districts')
-      .insert(canonical)
-      .select('*')
-      .single();
-
-    if (!insertErr && inserted) {
-      return inserted;
-    }
-
-    // Handle race or duplicate key by re-querying within the same state
-    const { data: retry } = await supabase
-      .from('districts')
-      .select('*')
-      .ilike('district_name', canonical.district_name)
-      .ilike('state_name', canonical.state_name)
-      .limit(1);
-
-    if (retry && retry.length > 0) {
-      return retry[0];
     }
   }
 
@@ -229,6 +270,13 @@ export async function resolveDistrictByCoords(lat, lng) {
 
   const data = await res.json();
   const addr = data?.address || {};
+  const countryCode = String(addr.country_code || '').toLowerCase();
+  if (countryCode && countryCode !== 'in') {
+    throw new OutsideIndiaError();
+  }
+  if (countryCode !== 'in') {
+    throw new Error('Could not detect a district in India from GPS coordinates.');
+  }
   const districtName =
     cleanDistrictName(addr.state_district || addr.county || addr.city || addr.town || addr.village) ||
     'Khordha';

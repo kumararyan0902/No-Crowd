@@ -220,17 +220,7 @@ export async function getDistrictHotspots(district) {
     curated = buildFallbackHotspots(district);
   }
 
-  if (supabase && isPersistedDistrict && curated.length > 0) {
-    const { data: inserted, error: insertErr } = await supabase
-      .from('hotspots')
-      .insert(curated)
-      .select('*');
-
-    if (!insertErr && Array.isArray(inserted) && inserted.length > 0) {
-      return inserted;
-    }
-  }
-
+  // Read-only DB policy (RLS blocks browser inserts); return client-local spots.
   return curated.map((spot, idx) => ({
     id: `temp-spot-${idx}`,
     ...spot,

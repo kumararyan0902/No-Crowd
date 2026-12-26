@@ -12,15 +12,15 @@
 
 2. **Finding the District & Its Border (`src/services/districtService.js`):**
    - `resolveDistrict` checks the Supabase `districts` table first using the entered district name (and optional state).
-   - If the district is not cached yet, it queries OpenStreetMap **Nominatim** (`countrycodes=in` first, then worldwide fallback), picks the highest-ranking boundary match, saves it to Supabase (if configured), and falls back to a `14 km` circular polygon (`createFallbackPolygon` in `geoHelpers.js`) if Nominatim returns a point without polygon geometry.
-   - If you clicked **Detect**, `resolveDistrictByCoords` reverse-geocodes your GPS `(lat, lng)` with Nominatim first and passes the resulting district name into `resolveDistrict`.
+   - If the district is not cached yet, it queries OpenStreetMap **Nominatim** strictly within India (`countrycodes=in` and `address.country_code === 'in'`, with no worldwide fallback), checks Supabase read-only for the canonical name, and otherwise returns a client-local record (`id: "local-<state>--<district>"`) without inserting into Supabase (falling back to a `14 km` circular polygon via `createFallbackPolygon` in `geoHelpers.js` if Nominatim omits polygon geometry).
+   - If you clicked **Detect**, `resolveDistrictByCoords` reverse-geocodes your GPS `(lat, lng)` with Nominatim, rejects coordinates outside India, and passes the resulting Indian district name into `resolveDistrict`.
 
-3. **Switching Immediately to Map View & Fetching 4 Things in Parallel (`loadDistrictPipeline` in `src/App.jsx`):**
-   - As soon as the district record exists, React switches `viewMode` to `'district'`, mounts `<CrowdMap />`, frames the map around the district bounding box, and runs 4 async calls at once:
-     1. `getDistrictHotspots(district)` — base POIs from Supabase `hotspots` or **Overpass API**.
-     2. `getStateHolidays(state_name, year)` — annual holidays from Supabase `holidays` or **Calendarific + Gemini**.
-     3. `getLiveAlerts(district)` — weather & local headlines from Supabase `live_alerts` (if newer than 3 hours) or **Open-Meteo + NewsData.io**.
-     4. `loadDistrictStaticData(district_name)` — optional static files `public/data/{slug}-places.json` (OSM dump) and `public/data/popularity/{slug}.json` (hand-tuned popularity list), cached in memory (`districtStaticCache`).
+3. **Switching Immediately to Map View & Loading Data (`loadDistrictPipeline` in `src/App.jsx`):**
+   - As soon as the district record exists, React switches `viewMode` to `'district'`, mounts `<CrowdMap />`, frames the map around the district bounding box, and kicks off independent hydration:
+     1. `getStateHolidays(state_name, year)` — via the `holidays` Supabase Edge Function (`service_role` reads/writes `holidays`).
+     2. `getLiveAlerts(district)` — via the `live-alerts` Supabase Edge Function (`service_role` reads `districts` and reads/upserts `live_alerts` with a 3-hour TTL).
+     3. `loadDistrictStaticData(state_name, district_name, indexEntry)` — loads bundled `public/data/{stateSlug}/{districtSlug}-places.json` (OSM + Wikidata) and `public/data/popularity/{stateSlug}/{districtSlug}.json`, cached in memory (`districtStaticCache`).
+     4. `getDistrictHotspots(district)` — **skipped when rich place data exists**; only called for districts without bundled places (read-only Supabase `hotspots` lookup -> **Overpass API** -> client-local `temp-spot-*` fallback; zero browser inserts).
 
 4. **Cleaning, Filtering & Grouping Places (`prepareDistrictPlaces` in `src/utils/timeProfiles.js`):**
    - If `public/data/{slug}-places.json` exists (for example, `puri-places.json` has 600 OSM places), the app uses it instead of `rawHotspots`. Otherwise (for example, **Khordha**), it uses the smaller `rawHotspots` list from Supabase/Overpass.
@@ -129,10 +129,10 @@ Starting from `base_crowd_score` (`default 35` if falsy):
 
 ### Data Services (`src/services/`)
 - `supabaseClient.js`: Initializes Supabase JS client if `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` exist in `.env`.
-- `districtService.js`: Resolves district search strings and GPS coordinates using Supabase `districts` + Nominatim.
-- `hotspotService.js`: Fetches fallback POIs from Supabase `hotspots` -> Overpass API -> hardcoded 5-spot synthetic district offsets.
-- `holidayService.js`: Fetches annual holidays from Supabase `holidays` -> Calendarific -> Gemini tagging -> keyword fallback.
-- `liveAlertsService.js`: Fetches live weather and news with a **3-hour TTL** from Supabase `live_alerts` -> Open-Meteo + NewsData.io.
+- `districtService.js`: Resolves Indian district search strings and GPS coordinates via read-only Supabase `districts` lookup + India-only Nominatim (`local-*` fallback; no browser inserts).
+- `hotspotService.js`: Fetches fallback POIs only when rich static places are absent via read-only Supabase `hotspots` lookup -> Overpass API -> 5 synthetic `temp-spot-*` fallbacks (no browser inserts).
+- `holidayService.js`: Invokes the `holidays` Supabase Edge Function (no direct browser access to `holidays`).
+- `liveAlertsService.js`: Invokes the `live-alerts` Supabase Edge Function (no direct browser access to `live_alerts`).
 
 ### Pure Utilities (`src/utils/`), Static Data (`public/data/`, `scripts/`), & Tests (`tests/`)
 - `timeProfiles.js`: Type mapping (`Rule C`), popularity override merger, hourly multipliers, `timeScore`, crowd levels, `Best time`, `Calmer option`, panel section builder, and night intensity scale.
@@ -144,7 +144,9 @@ Starting from `base_crowd_score` (`default 35` if falsy):
 - `viridisHeatmap.js`: Continuous Gaussian density grid (`max 320px`), 256-entry Reversed Viridis LUT, polygon clip PNG generator (`max 1024px`), and score-to-color mapper (used when a district lacks `{slug}-places.json`).
 - `public/data/puri-places.json` & `public/data/popularity/puri.json`: 600 pre-fetched OSM places for Puri + 13 curated popularity rules (`10` exact `(name, type)` matches + `3` inline coordinate POIs).
 - `scripts/build-india.py`: Offline Osmium + Wikidata pipeline that generates district place, popularity, boundary, and index JSONs under `public/data/`. *(Earlier one-off script `scripts/fetch-puri.mjs` was removed on `chore/cleanup`.)*
-- `tests/*.test.js`: 6 Node native test suites (`30` tests total) covering `crowdScoring`, `geoHelpers`, `dateTimeHelpers`, `hoverTarget`, `placeCardLayout`, `timeProfiles`, and `viridisHeatmap`.
+- `scripts/generate-district-seed.mjs`: Deterministically regenerates `supabase/sql/002_seed_india_districts.sql` (782 clean Indian districts, no `boundary_geojson`, no keys).
+- `supabase/sql/002_seed_india_districts.sql`, `003_lock_down_rls.sql`, `003_lock_down_rls_undo.sql`: Idempotent district seed, least-privilege RLS lockdown (`districts`/`hotspots` public read-only; `holidays`/`live_alerts` Edge Functions only), and exact PG17 rollback template filled from the Step 0 snapshot.
+- `tests/*.test.js`: Node native test suites (`npm test`) covering scoring, helpers, UI math, search, Edge Functions, post-RLS SQL invariants, India-only lookup, and read-only browser services.
 
 ---
 
@@ -153,13 +155,14 @@ Starting from `base_crowd_score` (`default 35` if falsy):
 | Service / Endpoint | File | When It Is Called | Cached Where? |
 | :--- | :--- | :--- | :--- |
 | **Static JSON** (`/data/{slug}-places.json`, `/data/popularity/{slug}.json`) | `App.jsx` | Once per district open (if file exists locally) | In-memory `districtStaticCache` `Map` |
-| **Supabase** (`districts`, `hotspots`, `holidays`, `live_alerts`) | `services/*.js` | First check on district open (and `holidays` again only if user switches to a different calendar year) | Persistent PostgreSQL (`live_alerts` expires after **3 hours**) |
-| **OSM Nominatim** (`/search`, `/reverse`) | `districtService.js` | Only on cache miss for a new district search, or on **Detect** (GPS reverse geocode) | Stored in Supabase `districts` |
-| **Overpass API** (`/api/interpreter`) | `hotspotService.js` | Only on Supabase `hotspots` cache miss when loading a district (still called alongside `loadDistrictPipeline` in case fallback hotspots are needed) | Stored in Supabase `hotspots` |
-| **Calendarific API v2** (`/holidays`) | `holidayService.js` | Only on Supabase `holidays` cache miss for `(state_name, year)` (requires `VITE_CALENDARIFIC_API_KEY`) | Stored in Supabase `holidays` |
-| **Google Gemini API** (`gemini-3.5-flash-lite`, fallback `gemini-2.5-flash`) | `holidayService.js` | Runs right after Calendarific misses to tag districts, categories, and `25–55` boosts (requires `VITE_GEMINI_API_KEY`) | Stored in Supabase `holidays` |
-| **Open-Meteo Forecast API** | `liveAlertsService.js` | When Supabase `live_alerts` has no row for that district newer than 3 hours | Supabase `live_alerts` (3-hour TTL) |
-| **NewsData.io API** | `liveAlertsService.js` | Same trigger as Open-Meteo (requires `VITE_NEWSDATA_API_KEY`) | Supabase `live_alerts` (3-hour TTL) |
+| **Supabase** (`districts`, `hotspots` read-only) | `districtService.js`, `hotspotService.js` | Browser `SELECT` only (no browser `INSERT`/`UPDATE`/`DELETE`). `hotspotService.js` is skipped when bundled rich place data exists. | Seeded via `supabase/sql/002_seed_india_districts.sql` |
+| **Supabase Edge Functions** (`holidays`, `live-alerts`) | `holidayService.js`, `liveAlertsService.js` | `holidays` on district open / year switch; `live-alerts` on district open for persisted UUIDs. | Edge Functions use `service_role` (`holidays`, `live_alerts`, 3-hour TTL) |
+| **OSM Nominatim** (`/search`, `/reverse`) | `districtService.js` | Only on cache miss (India-only `countrycodes=in` + `country_code === 'in'`), or on **Detect** (rejects non-India GPS). | Not written by browser (`local-*` fallback) |
+| **Overpass API** (`/api/interpreter`) | `hotspotService.js` | Only when bundled rich place data is absent and Supabase `hotspots` misses. | Not written by browser (`temp-spot-*` fallback) |
+| **Calendarific API v2** (`/holidays`) | `supabase/functions/holidays` | Server-side only on cache miss for `(state_name, year)` (`CALENDARIFIC_API_KEY` secret). | Supabase `calendarific_raw_cache` & `holidays` |
+| **Google Gemini API** (`gemini-3.5-flash-lite`, fallback `gemini-2.5-flash`) | `supabase/functions/holidays` | Server-side only to tag Calendarific holidays (`GEMINI_API_KEY` secret, quota-capped). | Supabase `holidays` |
+| **Open-Meteo Forecast API** | `supabase/functions/live-alerts` | Server-side only when `live_alerts` has no row newer than 3 hours. | Supabase `live_alerts` (3-hour TTL) |
+| **NewsData.io API** | `supabase/functions/live-alerts` | Server-side only alongside Open-Meteo (`NEWSDATA_API_KEY` secret, quota-capped). | Supabase `live_alerts` (3-hour TTL) |
 | **OpenFreeMap Vector Tiles** (`tiles.openfreemap.org/styles/dark`) | `CrowdMap.jsx` | When Screen 2 mounts (`<CrowdMap />`), plus tile panning/zooming | Browser HTTP/tile cache |
 | **Google Fonts** (`fonts.googleapis.com`) | `index.html` | Once at initial page load (`Montserrat`, `Plus Jakarta Sans`) | Browser cache |
 | **Google Maps Directions** (`google.com/maps/dir/?api=1&destination=...`) | `HotspotCard.jsx` | Only when you click the **Directions** link on a place card (`target="_blank"`) | External browser tab |

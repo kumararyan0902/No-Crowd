@@ -532,7 +532,11 @@ export default function CrowdMap({
       center: initialCenter,
       zoom: INITIAL_ZOOM,
       renderWorldCopies: false,
-      attributionControl: false,
+      attributionControl: {
+        compact: true,
+        customAttribution:
+          '<a href="https://maplibre.org/" target="_blank" rel="noopener noreferrer">MapLibre</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://www.wikidata.org/" target="_blank" rel="noopener noreferrer">Wikidata</a>',
+      },
       pitchWithRotate: false,
       dragRotate: false,
       touchPitch: false,
@@ -891,14 +895,18 @@ export default function CrowdMap({
       setIsStyleReady(true);
     });
 
-    // Start compact attribution collapsed as an unobtrusive icon in bottom-right
+    // Keep attribution visible on desktop; start collapsed on tablet/mobile
     map.once('load', () => {
       const attribEl = containerRef.current?.querySelector(
         '.maplibregl-ctrl-attrib.maplibregl-compact'
       );
-      if (attribEl) {
+      if (!attribEl) return;
+      if (typeof window !== 'undefined' && window.innerWidth < 1024) {
         attribEl.classList.remove('maplibregl-compact-show');
         attribEl.removeAttribute('open');
+      } else {
+        attribEl.classList.add('maplibregl-compact-show');
+        attribEl.setAttribute('open', '');
       }
     });
 
