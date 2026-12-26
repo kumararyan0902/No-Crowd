@@ -130,7 +130,7 @@ When a user submits a search (`handleSubmitSearch`), clicks a `Popular` chip (`h
 - **Map Options:**
   - `center`: `[Number(district.center_lng) || 85.8245, Number(district.center_lat) || 20.2961]` (`INITIAL_CENTER = [85.8245, 20.2961]`)
   - `zoom`: `INITIAL_ZOOM = 11.5`
-  - `attributionControl: { compact: true, customAttribution: 'MapLibre · © OpenStreetMap contributors · Wikidata' }` (with links; expanded by default on `>= 1024px` desktop, collapsed on `< 1024px` and offset above the inline theme slider on `<= 767px` phones; styled dark in `src/index.css`)
+  - `attributionControl: false` (styled dark rules remain in `src/index.css` / `src/styles/layout.css` and are hidden on `<= 767px`)
   - Rotation and pitch disabled: `pitchWithRotate: false`, `dragRotate: false`, `touchPitch: false`, `map.touchZoomRotate.disableRotation()`.
 
 #### Vector Clutter Removal & Style Overrides (`map.on('style.load')`)

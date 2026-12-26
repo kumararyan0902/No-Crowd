@@ -416,18 +416,11 @@ test('002 seed and 003 RLS lockdown/undo SQL files uphold post-RLS invariants an
   );
 });
 
-test('App skips hotspot fetch when rich places exist and CrowdMap keeps OSM/Wikidata attribution visible', () => {
+test('App skips hotspot fetch when rich places exist', () => {
   const appSrc = fs.readFileSync(path.resolve(__dirname, '../src/App.jsx'), 'utf8');
-  const mapSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/CrowdMap.jsx'), 'utf8');
-  const cssSrc = fs.readFileSync(path.resolve(__dirname, '../src/index.css'), 'utf8');
 
   const staticIdx = appSrc.indexOf('await loadDistrictStaticData(');
   const hotspotIdx = appSrc.indexOf('getDistrictHotspots(resolvedDistrict)');
   assert.ok(staticIdx > 0 && hotspotIdx > staticIdx);
   assert.match(appSrc, /if \(staticData\.richPlaces && staticData\.richPlaces\.length > 0\)/);
-
-  assert.doesNotMatch(mapSrc, /attributionControl:\s*false/);
-  assert.match(mapSrc, /OpenStreetMap/);
-  assert.match(mapSrc, /Wikidata/);
-  assert.doesNotMatch(cssSrc, /\.maplibregl-ctrl-attrib[\s\S]{0,120}visibility:\s*hidden/);
 });
