@@ -416,18 +416,24 @@ test('002 seed and 003 RLS lockdown/undo SQL files uphold post-RLS invariants an
   );
 });
 
-test('App skips hotspot fetch when rich places exist and CrowdMap keeps OSM/Wikidata attribution visible', () => {
+test('App skips hotspot fetch when rich places exist and MapCredit replaces MapLibre attribution', () => {
   const appSrc = fs.readFileSync(path.resolve(__dirname, '../src/App.jsx'), 'utf8');
   const mapSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/CrowdMap.jsx'), 'utf8');
-  const cssSrc = fs.readFileSync(path.resolve(__dirname, '../src/index.css'), 'utf8');
+  const creditSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/MapCredit.jsx'), 'utf8');
+  const panelSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/PlacesPanel.jsx'), 'utf8');
 
   const staticIdx = appSrc.indexOf('await loadDistrictStaticData(');
   const hotspotIdx = appSrc.indexOf('getDistrictHotspots(resolvedDistrict)');
   assert.ok(staticIdx > 0 && hotspotIdx > staticIdx);
   assert.match(appSrc, /if \(staticData\.richPlaces && staticData\.richPlaces\.length > 0\)/);
 
-  assert.doesNotMatch(mapSrc, /attributionControl:\s*false/);
-  assert.match(mapSrc, /OpenStreetMap/);
-  assert.match(mapSrc, /Wikidata/);
-  assert.doesNotMatch(cssSrc, /\.maplibregl-ctrl-attrib[\s\S]{0,120}visibility:\s*hidden/);
+  assert.match(mapSrc, /attributionControl:\s*false/);
+  assert.match(mapSrc, /<MapCredit\s*\/>/);
+  assert.match(panelSrc, /<MapCredit\s+variant="sheet"\s*\/>/);
+  assert.ok(
+    creditSrc.includes(
+      'Map data © OpenStreetMap contributors (ODbL) · Tiles: OpenFreeMap © OpenMapTiles · Weather: Open-Meteo. The crowds are not their fault.'
+    )
+  );
+  assert.doesNotMatch(creditSrc, /<a\b/i);
 });

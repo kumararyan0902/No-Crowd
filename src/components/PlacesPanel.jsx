@@ -3,6 +3,7 @@ import { ChevronUp } from 'lucide-react';
 import { getTodayDateString } from '../utils/crowdScoring';
 import { buildPanelSections } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
+import MapCredit from './MapCredit';
 
 const STYLES = {
   minimal: {
@@ -291,11 +292,15 @@ export default function PlacesPanel({
   const [isMobileSheet, setIsMobileSheet] = useState(
     () => typeof window !== 'undefined' && window.innerWidth < 1024
   );
+  const [isPhone, setIsPhone] = useState(
+    () => typeof window !== 'undefined' && window.innerWidth < 768
+  );
   const sheetRef = useRef(null);
 
   useEffect(() => {
     const onResize = () => {
       setIsMobileSheet(window.innerWidth < 1024);
+      setIsPhone(window.innerWidth < 768);
     };
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
@@ -557,6 +562,7 @@ export default function PlacesPanel({
           }}
         >
           {panelBody}
+          {isPhone && sheetPref === 'expanded' && <MapCredit variant="sheet" />}
         </div>
       </aside>
     );
