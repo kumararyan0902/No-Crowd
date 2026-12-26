@@ -22,6 +22,7 @@ const rows = [
 ];
 
 let lastQueries = [];
+let insertCalls = 0;
 const supabaseStubSource = `
 export const supabase = {
   from(table) {
@@ -40,13 +41,8 @@ export const supabase = {
         return Promise.resolve({ data: matched.slice(0, n), error: null });
       },
       insert() {
-        return {
-          select() {
-            return {
-              single() { return Promise.resolve({ data: null, error: { message: 'dup' } }); },
-            };
-          },
-        };
+        globalThis.__districtTestInsertCalls += 1;
+        throw new Error('Browser must not insert into districts');
       },
     };
     return chain;
@@ -56,6 +52,7 @@ export const supabase = {
 
 globalThis.__districtTestRows = rows;
 globalThis.__districtTestQueries = lastQueries;
+globalThis.__districtTestInsertCalls = insertCalls;
 
 registerHooks({
   resolve(specifier, context, nextResolve) {
@@ -82,7 +79,9 @@ registerHooks({
   },
 });
 
-const { resolveDistrict } = await import(pathToFileURL(districtServicePath).href);
+const { resolveDistrict, resolveDistrictByCoords } = await import(
+  pathToFileURL(districtServicePath).href
+);
 
 test('resolveDistrict filters Supabase cache by both district and state', async () => {
   lastQueries.length = 0;
@@ -99,26 +98,37 @@ test('resolveDistrict filters Supabase cache by both district and state', async 
   );
 });
 
-test('resolveDistrict uses state-namespaced local fallback ID when Supabase misses', async () => {
+test('resolveDistrict uses state-namespaced local fallback ID without inserting when Supabase misses', async () => {
   const originalFetch = globalThis.fetch;
-  globalThis.fetch = async () => ({
-    ok: true,
-    json: async () => [
-      {
-        lat: '31.34',
-        lon: '76.75',
-        class: 'boundary',
-        type: 'administrative',
-        addresstype: 'state_district',
-        importance: 0.5,
-        address: { state_district: 'Bilaspur district', state: 'Himachal Pradesh' },
-      },
-    ],
-  });
+  const fetchUrls = [];
+  globalThis.fetch = async (url) => {
+    fetchUrls.push(String(url));
+    return {
+      ok: true,
+      json: async () => [
+        {
+          lat: '31.34',
+          lon: '76.75',
+          class: 'boundary',
+          type: 'administrative',
+          addresstype: 'state_district',
+          importance: 0.5,
+          address: {
+            state_district: 'Bilaspur district',
+            state: 'Himachal Pradesh',
+            country_code: 'in',
+          },
+        },
+      ],
+    };
+  };
   try {
-    // Make Supabase miss so Nominatim + race retry run and return null, falling back to local id
     globalThis.__districtTestRows = [];
+    globalThis.__districtTestInsertCalls = 0;
     const res = await resolveDistrict('Bilaspur, Himachal Pradesh');
+    assert.equal(fetchUrls.length, 1);
+    assert.match(fetchUrls[0], /countrycodes=in/);
+    assert.equal(globalThis.__districtTestInsertCalls, 0);
     assert.equal(res.id, 'local-himachal-pradesh--bilaspur');
     assert.equal(res.district_name, 'Bilaspur');
     assert.equal(res.state_name, 'Himachal Pradesh');
@@ -126,6 +136,81 @@ test('resolveDistrict uses state-namespaced local fallback ID when Supabase miss
     globalThis.fetch = originalFetch;
     globalThis.__districtTestRows = rows;
   }
+});
+
+test('resolveDistrict rejects non-India searches with the existing not-found error and no worldwide fallback', async () => {
+  const originalFetch = globalThis.fetch;
+  const fetchUrls = [];
+  globalThis.fetch = async (url) => {
+    fetchUrls.push(String(url));
+    return {
+      ok: true,
+      json: async () => [
+        {
+          lat: '51.5074',
+          lon: '-0.1278',
+          class: 'boundary',
+          type: 'administrative',
+          addresstype: 'city',
+          importance: 0.9,
+          address: { city: 'London', country_code: 'gb' },
+        },
+      ],
+    };
+  };
+  try {
+    globalThis.__districtTestRows = [];
+    globalThis.__districtTestInsertCalls = 0;
+    await assert.rejects(
+      () => resolveDistrict('London'),
+      /Could not find district "London"\. Try another district name\./
+    );
+    assert.equal(fetchUrls.length, 1);
+    assert.match(fetchUrls[0], /countrycodes=in/);
+    assert.equal(globalThis.__districtTestInsertCalls, 0);
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.__districtTestRows = rows;
+  }
+});
+
+test('resolveDistrictByCoords rejects non-India GPS coordinates and never falls back to Khordha', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => ({
+    ok: true,
+    json: async () => ({
+      address: { city: 'Tokyo', country_code: 'jp' },
+    }),
+  });
+  try {
+    await assert.rejects(
+      () => resolveDistrictByCoords(35.6762, 139.6503),
+      /India/i
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test('resolveDistrictByCoords resolves India GPS coordinates via cache', async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => ({
+    ok: true,
+    json: async () => ({
+      address: { state_district: 'New Delhi', state: 'NCT of Delhi', country_code: 'in' },
+    }),
+  });
+  try {
+    const res = await resolveDistrictByCoords(28.6139, 77.209);
+    assert.equal(res.id, 'dl-1');
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test('districtService contains no browser write calls to districts', () => {
+  const source = fs.readFileSync(districtServicePath, 'utf8');
+  assert.doesNotMatch(source, /\.(insert|update|delete|upsert)\s*\(/);
 });
 
 test('resolveDistrict never overrides an explicit state with Sonepur/Deogarh remaps and matches exact district', async () => {

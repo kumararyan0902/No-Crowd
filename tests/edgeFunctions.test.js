@@ -353,3 +353,81 @@ test('src files never reference bare import.meta.env (prevents Vite from inlinin
     }
   }
 });
+
+test('002 seed and 003 RLS lockdown/undo SQL files uphold post-RLS invariants and contain no keys', () => {
+  const seedSql = fs.readFileSync(
+    path.resolve(__dirname, '../supabase/sql/002_seed_india_districts.sql'),
+    'utf8'
+  );
+  const lockSql = fs.readFileSync(
+    path.resolve(__dirname, '../supabase/sql/003_lock_down_rls.sql'),
+    'utf8'
+  );
+  const undoSql = fs.readFileSync(
+    path.resolve(__dirname, '../supabase/sql/003_lock_down_rls_undo.sql'),
+    'utf8'
+  );
+  const seedGen = fs.readFileSync(
+    path.resolve(__dirname, '../scripts/generate-district-seed.mjs'),
+    'utf8'
+  );
+
+  // 002 seed invariants
+  const insBlock = seedSql.split('INSERT INTO _seed_districts')[1].split(';\n\n-- 3.')[0];
+  const valueRows = insBlock.split('\n').filter((l) => l.startsWith('  ('));
+  assert.equal(valueRows.length, 782);
+  assert.match(seedSql, /ON CONFLICT \(district_name, state_name\) DO NOTHING/);
+  assert.match(seedSql, /_seed_report[\s\S]*ON COMMIT PRESERVE ROWS/);
+  const commitIdx = seedSql.lastIndexOf('COMMIT;');
+  const selectIdx = seedSql.lastIndexOf('SELECT seed_report FROM pg_temp._seed_report;');
+  assert.ok(commitIdx > 0 && selectIdx > commitIdx);
+  assert.ok(seedSql.trim().endsWith('SELECT seed_report FROM pg_temp._seed_report;'));
+  assert.doesNotMatch(seedSql, /INSERT INTO public\.districts\s*\([^)]*boundary_geojson/i);
+
+  // 003 lockdown invariants
+  for (const tbl of ['districts', 'hotspots', 'holidays', 'live_alerts']) {
+    assert.match(lockSql, new RegExp(`DROP POLICY IF EXISTS "Public cache access ${tbl}"`));
+    assert.match(
+      lockSql,
+      new RegExp(`REVOKE ALL ON TABLE public\\.${tbl}\\s+FROM PUBLIC, anon, authenticated, service_role;`)
+    );
+  }
+  assert.match(lockSql, /GRANT SELECT\s+ON TABLE public\.districts\s+TO anon, authenticated, service_role;/);
+  assert.match(lockSql, /GRANT SELECT\s+ON TABLE public\.hotspots\s+TO anon, authenticated, service_role;/);
+  assert.match(lockSql, /GRANT SELECT, INSERT\s+ON TABLE public\.holidays\s+TO service_role;/);
+  assert.match(lockSql, /GRANT SELECT, INSERT, UPDATE\s+ON TABLE public\.live_alerts\s+TO service_role;/);
+  assert.equal((lockSql.match(/CREATE POLICY /g) || []).length, 2);
+  assert.doesNotMatch(lockSql, /CREATE POLICY .* ON public\.(holidays|live_alerts)/i);
+
+  // 003 undo invariants (exact rollback, no commented-out placeholders, RLS stays enabled)
+  assert.doesNotMatch(undoSql, /--\s*(CREATE POLICY|ALTER TABLE|GRANT |REVOKE )/i);
+  assert.equal((undoSql.match(/CREATE POLICY "Public cache access/g) || []).length, 4);
+  assert.equal(
+    (undoSql.match(/GRANT SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES, TRIGGER, MAINTAIN/g) || []).length,
+    4
+  );
+  assert.equal((undoSql.match(/ENABLE ROW LEVEL SECURITY/g) || []).length, 4);
+  assert.doesNotMatch(undoSql, /DISABLE ROW LEVEL SECURITY/i);
+
+  // No embedded keys in SQL files or generator script
+  assert.doesNotMatch(
+    seedSql + lockSql + undoSql + seedGen,
+    /sb_secret_|sb_publishable_|eyJ[A-Za-z0-9_-]{10,}/
+  );
+});
+
+test('App skips hotspot fetch when rich places exist and CrowdMap keeps OSM/Wikidata attribution visible', () => {
+  const appSrc = fs.readFileSync(path.resolve(__dirname, '../src/App.jsx'), 'utf8');
+  const mapSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/CrowdMap.jsx'), 'utf8');
+  const cssSrc = fs.readFileSync(path.resolve(__dirname, '../src/index.css'), 'utf8');
+
+  const staticIdx = appSrc.indexOf('await loadDistrictStaticData(');
+  const hotspotIdx = appSrc.indexOf('getDistrictHotspots(resolvedDistrict)');
+  assert.ok(staticIdx > 0 && hotspotIdx > staticIdx);
+  assert.match(appSrc, /if \(staticData\.richPlaces && staticData\.richPlaces\.length > 0\)/);
+
+  assert.doesNotMatch(mapSrc, /attributionControl:\s*false/);
+  assert.match(mapSrc, /OpenStreetMap/);
+  assert.match(mapSrc, /Wikidata/);
+  assert.doesNotMatch(cssSrc, /\.maplibregl-ctrl-attrib[\s\S]{0,120}visibility:\s*hidden/);
+});

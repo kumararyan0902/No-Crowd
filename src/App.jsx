@@ -222,9 +222,10 @@ export default function App() {
         ? `${resolvedDistrict.district_name}, ${resolvedDistrict.state_name}`
         : resolvedDistrict.district_name
     );
-    // Clear previous district alerts/holidays so stale data never bleeds across districts.
+    // Clear previous district alerts/holidays/hotspots so stale data never bleeds across districts.
     setHolidays([]);
     setLiveAlerts(null);
+    setRawHotspots([]);
     setActiveHotspot(null);
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
@@ -260,27 +261,25 @@ export default function App() {
         }
       });
 
-    const [spotsResult, staticResult] = await Promise.allSettled([
-      getDistrictHotspots(resolvedDistrict),
-      loadDistrictStaticData(
-        resolvedDistrict.state_name,
-        resolvedDistrict.district_name,
-        dataIndex ? indexEntry ?? { hasPlaces: false, hasPopularity: false } : null
-      ),
-    ]);
-
-    if (loadTokenRef.current !== loadToken) return;
-    setRawHotspots(
-      spotsResult.status === 'fulfilled' && Array.isArray(spotsResult.value)
-        ? spotsResult.value
-        : []
+    const staticData = await loadDistrictStaticData(
+      resolvedDistrict.state_name,
+      resolvedDistrict.district_name,
+      dataIndex ? indexEntry ?? { hasPlaces: false, hasPopularity: false } : null
     );
-    const staticData =
-      staticResult.status === 'fulfilled' && staticResult.value
-        ? staticResult.value
-        : { richPlaces: null, popularityEntries: null };
+    if (loadTokenRef.current !== loadToken) return;
+
     setRichPlaces(staticData.richPlaces);
     setPopularityEntries(staticData.popularityEntries);
+
+    // Skip Supabase hotspots + Overpass when bundled rich place data exists.
+    if (staticData.richPlaces && staticData.richPlaces.length > 0) {
+      setRawHotspots([]);
+      return;
+    }
+
+    const fallbackSpots = await getDistrictHotspots(resolvedDistrict).catch(() => []);
+    if (loadTokenRef.current !== loadToken) return;
+    setRawHotspots(Array.isArray(fallbackSpots) ? fallbackSpots : []);
   }, [todayStr]);
 
   const handleSubmitSearch = async (searchText, stateOverride = '') => {
