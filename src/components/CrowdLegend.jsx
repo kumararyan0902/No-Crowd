@@ -44,19 +44,19 @@ export default function CrowdLegend() {
           className={s.containerClass}
           style={s.containerStyle}
         >
-          <span>Calm</span>
+          <span className="whitespace-nowrap shrink-0">Calm</span>
           <span
             aria-hidden="true"
             style={{
               display: 'inline-block',
-              width: '3.75rem',
+              width: '3.5rem',
               height: '0.625rem',
               background:
                 'linear-gradient(90deg, var(--calm) 0 25%, var(--moderate) 25% 50%, var(--busy) 50% 75%, var(--super-packed) 75% 100%)',
               flexShrink: 0,
             }}
           />
-          <span>Packed</span>
+          <span className="whitespace-nowrap shrink-0">Super Packed</span>
         </div>
       ) : (
         <div
@@ -66,12 +66,12 @@ export default function CrowdLegend() {
           className={s.containerClass}
           style={{ ...s.containerStyle, gap: '0.5rem' }}
         >
-          <span>Calm</span>
+          <span className="whitespace-nowrap shrink-0">Calm</span>
           <span
             aria-hidden="true"
             style={{
               display: 'inline-block',
-              width: '3.5rem',
+              width: '3.25rem',
               height: '0.5rem',
               borderRadius: '0.25rem',
               background:
@@ -79,7 +79,7 @@ export default function CrowdLegend() {
               flexShrink: 0,
             }}
           />
-          <span>Packed</span>
+          <span className="whitespace-nowrap shrink-0">Super Packed</span>
         </div>
       )}
 

@@ -55,6 +55,7 @@ test('src/data/mega-events.json passes schema validation and matches existing Pu
   const beach = puriPop.find((p) => p.name === 'Puri Beach');
   const station = puriPlaces.find((p) => p.name === 'Puri' && p.type === 'station');
   const busStand = puriPlaces.find((p) => p.name === 'Puri Bus Station' && p.type === 'bus_station');
+  const swargadwar = puriPop.find((p) => p.name === 'Swargadwar Market');
 
   assert.deepEqual(ev.venues, [
     { name: 'Jagannath Temple', lat: temple.lat, lng: temple.lng, radius_km: 0.5 },
@@ -63,6 +64,7 @@ test('src/data/mega-events.json passes schema validation and matches existing Pu
     { name: 'Puri Beach', lat: beach.lat, lng: beach.lng, radius_km: 1 },
     { name: 'Puri Railway Station', lat: station.lat, lng: station.lng, radius_km: 0.5 },
     { name: 'Puri Bus Stand', lat: busStand.lat, lng: busStand.lng, radius_km: 0.5 },
+    { name: 'Swargadwar Market', lat: swargadwar.lat, lng: swargadwar.lng, radius_km: 0.5 },
   ]);
 
   // Validator rejects bad inputs
@@ -140,6 +142,19 @@ test('mega event rules: venue Super Packed, route hubs x1.4 event / x1.3 return,
     lat: 19.8147662,
     lng: 85.8391133,
   };
+  const swargadwar = {
+    id: 'swargadwar-market',
+    place_name: 'Swargadwar Market',
+    category: 'market',
+    profileType: 'market',
+    chipGroup: 'Markets',
+    isListed: true,
+    isNamed: true,
+    popularity: 2,
+    base_crowd_score: 40,
+    lat: 19.79478022846069,
+    lng: 85.8147254819937,
+  };
   const distantTemple = {
     id: 'konark',
     place_name: 'Konark Sun Temple',
@@ -170,7 +185,7 @@ test('mega event rules: venue Super Packed, route hubs x1.4 event / x1.3 return,
   // - Puri Station (hub_event): 40 * 1.4 = 56 (transit has no weekend boost, NO holiday boost!)
   // - Konark (outside all radii): 40 + 15 weekend + 35 holiday = 90
   const eventDay = scoreHotspots({
-    hotspots: [temple, beach, station, busStand, distantTemple],
+    hotspots: [temple, beach, station, busStand, swargadwar, distantTemple],
     holidays: holiday,
     selectedDate: '2027-01-01',
     districtName: 'Puri',
@@ -189,14 +204,18 @@ test('mega event rules: venue Super Packed, route hubs x1.4 event / x1.3 return,
   assert.equal(byId.get('puri-beach').event_id, 'puri-new-year-2027');
   assert.equal(byId.get('puri-station').dayScore, 56);
   assert.equal(byId.get('puri-bus').dayScore, 56);
+  // Swargadwar Market (hub_event): (40 + 15 weekend, NO holiday boost!) * 1.4 = 77
+  assert.equal(byId.get('swargadwar-market').dayScore, 77);
+  assert.equal(byId.get('swargadwar-market').event_id, 'puri-new-year-2027');
+  assert.notEqual(byId.get('swargadwar-market').level, 'Super Packed');
   assert.equal(byId.get('konark').dayScore, 90);
   assert.equal(byId.get('konark').event_id, null);
 
   // Return day (Monday 2027-01-04 = end_date + 1):
   // - Jagannath Temple: normal (70, no event)
-  // - Puri Station / Bus Stand: 40 * 1.3 = 52
+  // - Puri Station / Bus Stand / Swargadwar Market: 40 * 1.3 = 52
   const returnDay = scoreHotspots({
-    hotspots: [temple, beach, station, busStand],
+    hotspots: [temple, beach, station, busStand, swargadwar],
     holidays: [],
     selectedDate: '2027-01-04',
     districtName: 'Puri',
@@ -208,6 +227,8 @@ test('mega event rules: venue Super Packed, route hubs x1.4 event / x1.3 return,
   assert.equal(retById.get('jagannath').event_id, null);
   assert.equal(retById.get('puri-station').crowd_score, 52);
   assert.equal(retById.get('puri-station').event_id, 'puri-new-year-2027');
+  assert.equal(retById.get('swargadwar-market').crowd_score, 52);
+  assert.equal(retById.get('swargadwar-market').event_id, 'puri-new-year-2027');
   assert.equal(retById.get('puri-beach').crowd_score, Math.round(50 * 1.3));
 
   // Day before (2026-12-30) and day after return_days (2027-01-05): no effect
