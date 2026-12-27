@@ -68,6 +68,7 @@ function buildFallbackHotspots(district) {
       lat: cLat + 0.006,
       lng: cLng - 0.005,
       base_crowd_score: 38,
+      isSynthetic: true,
     },
     {
       district_id: district.id,
@@ -76,6 +77,7 @@ function buildFallbackHotspots(district) {
       lat: cLat - 0.004,
       lng: cLng + 0.007,
       base_crowd_score: 42,
+      isSynthetic: true,
     },
     {
       district_id: district.id,
@@ -84,6 +86,7 @@ function buildFallbackHotspots(district) {
       lat: cLat + 0.011,
       lng: cLng + 0.009,
       base_crowd_score: 40,
+      isSynthetic: true,
     },
     {
       district_id: district.id,
@@ -92,6 +95,7 @@ function buildFallbackHotspots(district) {
       lat: cLat - 0.014,
       lng: cLng - 0.011,
       base_crowd_score: 32,
+      isSynthetic: true,
     },
     {
       district_id: district.id,
@@ -100,6 +104,7 @@ function buildFallbackHotspots(district) {
       lat: cLat + 0.016,
       lng: cLng - 0.013,
       base_crowd_score: 26,
+      isSynthetic: true,
     },
   ];
 }
@@ -148,6 +153,7 @@ export function curateHotspots(elements, district) {
       lat,
       lng,
       base_crowd_score,
+      isFallback: true,
     });
   }
 

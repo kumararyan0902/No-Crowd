@@ -11,6 +11,7 @@ import HotspotCard from './components/HotspotCard';
 import ThemeSlider from './components/ThemeSlider';
 import { useTheme } from './theme/ThemeContext.jsx';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
+import { getCurrentKolkataDateTime } from './utils/crowdReport';
 import {
   getCurrentHourTimeString,
   slugifySegment,
@@ -116,6 +117,7 @@ export default function App() {
   const [richPlaces, setRichPlaces] = useState(null);
   const [popularityEntries, setPopularityEntries] = useState(null);
   const [holidays, setHolidays] = useState([]);
+  const [currentIstHolidays, setCurrentIstHolidays] = useState([]);
   const [liveAlerts, setLiveAlerts] = useState(null);
   const [activeChip, setActiveChip] = useState(ALL_FILTER);
   const [flyToTarget, setFlyToTarget] = useState(null);
@@ -137,6 +139,7 @@ export default function App() {
   const [dataIndex, setDataIndex] = useState(null);
   const loadTokenRef = useRef(0);
   const holidayYearTokenRef = useRef(0);
+  const currentIstHolidaysYearRef = useRef(null);
 
   useEffect(() => {
     let active = true;
@@ -206,7 +209,9 @@ export default function App() {
   const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate) => {
     const loadToken = ++loadTokenRef.current;
     holidayYearTokenRef.current += 1;
-    const targetYear = Number((targetDate || todayStr).slice(0, 4)) || new Date().getFullYear();
+    const istYear = getCurrentKolkataDateTime().year;
+    const targetYear = Number((targetDate || todayStr).slice(0, 4)) || istYear;
+    currentIstHolidaysYearRef.current = null;
 
     const stateSlug = slugifySegment(resolvedDistrict.state_name);
     const districtSlug = slugifySegment(resolvedDistrict.district_name);
@@ -229,6 +234,7 @@ export default function App() {
     );
     // Clear previous district alerts/holidays/hotspots so stale data never bleeds across districts.
     setHolidays([]);
+    setCurrentIstHolidays([]);
     setLiveAlerts(null);
     setRawHotspots([]);
     setActiveHotspot(null);
@@ -244,14 +250,40 @@ export default function App() {
       .then(() => getStateHolidays(resolvedDistrict.state_name, targetYear))
       .then((stateHolidays) => {
         if (loadTokenRef.current === loadToken) {
-          setHolidays(Array.isArray(stateHolidays) ? stateHolidays : []);
+          const rows = Array.isArray(stateHolidays) ? stateHolidays : [];
+          setHolidays(rows);
+          if (targetYear === istYear) {
+            currentIstHolidaysYearRef.current = istYear;
+            setCurrentIstHolidays(rows);
+          }
         }
       })
       .catch(() => {
         if (loadTokenRef.current === loadToken) {
           setHolidays([]);
+          if (targetYear === istYear) {
+            currentIstHolidaysYearRef.current = istYear;
+            setCurrentIstHolidays([]);
+          }
         }
       });
+
+    if (targetYear !== istYear) {
+      Promise.resolve()
+        .then(() => getStateHolidays(resolvedDistrict.state_name, istYear))
+        .then((istRows) => {
+          if (loadTokenRef.current === loadToken) {
+            currentIstHolidaysYearRef.current = istYear;
+            setCurrentIstHolidays(Array.isArray(istRows) ? istRows : []);
+          }
+        })
+        .catch(() => {
+          if (loadTokenRef.current === loadToken) {
+            currentIstHolidaysYearRef.current = istYear;
+            setCurrentIstHolidays([]);
+          }
+        });
+    }
 
     Promise.resolve()
       .then(() => getLiveAlerts(resolvedDistrict))
@@ -393,6 +425,8 @@ export default function App() {
     setRichPlaces(null);
     setPopularityEntries(null);
     setHolidays([]);
+    setCurrentIstHolidays([]);
+    currentIstHolidaysYearRef.current = null;
     setLiveAlerts(null);
     setActiveChip(ALL_FILTER);
     setFlyToTarget(null);
@@ -496,6 +530,24 @@ export default function App() {
   const handleCloseHotspotCard = useCallback(() => {
     setActiveHotspot(null);
   }, []);
+
+  const resolveCurrentIstHolidays = useCallback(
+    async (istYear) => {
+      if (!district?.state_name) return [];
+      if (currentIstHolidaysYearRef.current === istYear) {
+        return currentIstHolidays;
+      }
+      const expectedLoadToken = loadTokenRef.current;
+      const rows = await getStateHolidays(district.state_name, istYear).catch(() => []);
+      const safeRows = Array.isArray(rows) ? rows : [];
+      if (loadTokenRef.current === expectedLoadToken) {
+        currentIstHolidaysYearRef.current = istYear;
+        setCurrentIstHolidays(safeRows);
+      }
+      return safeRows;
+    },
+    [district, currentIstHolidays]
+  );
 
   const handleOpenAbout = () => {
     setAboutOpen(true);
@@ -664,6 +716,10 @@ export default function App() {
 
           <HotspotCard
             hotspot={activeScoredHotspot}
+            district={district}
+            hasRichPlaces={hasRichPlaces}
+            liveAlerts={liveAlerts}
+            onResolveCurrentIstHolidays={resolveCurrentIstHolidays}
             screenPoint={hotspotScreenPoint}
             timeScoredHotspots={timeScoredHotspots}
             hasPopularityData={hasPopularityData}
