@@ -3,3 +3,6 @@ verify_jwt = false
 
 [functions.holidays]
 verify_jwt = false
+
+[functions.submit-report]
+verify_jwt = false
