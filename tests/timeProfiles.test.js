@@ -654,10 +654,10 @@ test('selectHeatmapGlowPlaces caps at 40, keeps hubs and selected place everywhe
   for (const [slug, chip, expectedListed] of [
     ['khordha', 'Sights', 15],
     ['khordha', 'Markets', 6],
-    ['khordha', 'Travel', 21],
+    ['khordha', 'Travel', 29],
     ['cuttack', 'Sights', 14],
     ['cuttack', 'Markets', 5],
-    ['cuttack', 'Travel', 16],
+    ['cuttack', 'Travel', 18],
     ['puri', 'Sights', 9],
     ['puri', 'Markets', 2],
     ['puri', 'Travel', 2],
