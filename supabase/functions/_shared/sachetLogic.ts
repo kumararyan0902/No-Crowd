@@ -3,7 +3,7 @@ import { normalizeIndianState } from './holidaysLogic.ts';
 export const SACHET_ORIGIN = 'https://sachet.ndma.gov.in';
 export const SACHET_RSS_URL =
   'https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml';
-export const MAX_CAP_FETCHES_PER_REQUEST = 12;
+export const MAX_CAP_FETCHES_PER_REQUEST = 25;
 export const MAX_POLYGON_FETCHES_PER_REQUEST = 4;
 export const MAX_POLYGON_BYTES = 1_500_000;
 export const FEED_REFRESH_INTERVAL_MS = 15 * 60 * 1000;
@@ -506,6 +506,50 @@ function extractOuterRingsFromGeoJson(geoJson: unknown): Ring[] {
     }
   }
   return out;
+}
+
+/**
+ * Prioritizes the newest feed entries NOT already stored (so backlogs drain cleanly),
+ * filling any remaining request budget with existing entries for ETag revalidation.
+ */
+export function selectFeedEntriesToFetch(
+  feedEntries: FeedEntry[],
+  existingSourceUrls: Set<string>,
+  maxCount = MAX_CAP_FETCHES_PER_REQUEST
+): FeedEntry[] {
+  const limit = Math.max(0, Math.floor(Number(maxCount) || 0));
+  if (limit === 0 || !Array.isArray(feedEntries) || feedEntries.length === 0) return [];
+
+  const unseen: FeedEntry[] = [];
+  const seen: FeedEntry[] = [];
+  for (const entry of feedEntries) {
+    if (!entry || !isOfficialSachetUrl(entry.url)) continue;
+    if (existingSourceUrls.has(entry.url)) {
+      seen.push(entry);
+    } else {
+      unseen.push(entry);
+    }
+  }
+  return [...unseen, ...seen].slice(0, limit);
+}
+
+/**
+ * Returns true when an alert with no name matches needs a polygon fetch that cannot run
+ * yet due to the per-request polygon cap; callers must skip upserting it so it retries next refresh.
+ */
+export function shouldDeferAlertForPolygon(
+  nameMatchCount: number,
+  stateName: string | null,
+  hasPolygonSource: boolean,
+  polygonFetchesUsed: number,
+  maxPolygonFetches = MAX_POLYGON_FETCHES_PER_REQUEST
+): boolean {
+  return (
+    nameMatchCount === 0 &&
+    Boolean(stateName) &&
+    hasPolygonSource &&
+    polygonFetchesUsed >= maxPolygonFetches
+  );
 }
 
 /**

@@ -237,12 +237,36 @@ test('009_sachet_alerts SQL, Edge Function, banner plain-text safety, and score 
   assert.match(undoSql, /DROP TABLE IF EXISTS public\.sachet_alerts;/);
   assert.match(configSrc, /\[functions\.sachet-alerts\]\s*verify_jwt\s*=\s*false/);
 
-  // Edge Function enforces fetch caps, ETag, and official domain
+  // Edge Function enforces fetch caps, backlog drain, polygon retry deferral, ETag, and official domain
+  assert.equal(sachet.MAX_CAP_FETCHES_PER_REQUEST, 25);
+  assert.match(fnSrc, /selectFeedEntriesToFetch/);
+  assert.match(fnSrc, /shouldDeferAlertForPolygon/);
   assert.match(fnSrc, /MAX_CAP_FETCHES_PER_REQUEST/);
   assert.match(fnSrc, /MAX_POLYGON_FETCHES_PER_REQUEST/);
   assert.match(fnSrc, /If-None-Match/);
   assert.match(fnSrc, /isOfficialSachetUrl/);
   assert.match(fnSrc, /isValidPublishableApiKey/);
+
+  // Backlog drain prioritizes newest unstored entries before revalidating seen ones
+  const baseUrl = 'https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=';
+  const entries = [
+    { url: `${baseUrl}101`, title: 'Newest stored', pubDate: null },
+    { url: `${baseUrl}102`, title: 'Unstored A', pubDate: null },
+    { url: `${baseUrl}103`, title: 'Stored B', pubDate: null },
+    { url: `${baseUrl}104`, title: 'Unstored C', pubDate: null },
+  ];
+  const storedSet = new Set([`${baseUrl}101`, `${baseUrl}103`]);
+  assert.deepEqual(
+    sachet.selectFeedEntriesToFetch(entries, storedSet, 3).map((e) => e.title),
+    ['Unstored A', 'Unstored C', 'Newest stored']
+  );
+
+  // Pending-polygon retry deferral skips storing as unmatched when polygon cap is exhausted
+  assert.equal(sachet.shouldDeferAlertForPolygon(0, 'Jammu and Kashmir', true, 4, 4), true);
+  assert.equal(sachet.shouldDeferAlertForPolygon(0, 'Jammu and Kashmir', true, 3, 4), false);
+  assert.equal(sachet.shouldDeferAlertForPolygon(2, 'Rajasthan', true, 4, 4), false);
+  assert.equal(sachet.shouldDeferAlertForPolygon(0, null, true, 4, 4), false);
+  assert.equal(sachet.shouldDeferAlertForPolygon(0, 'Jammu and Kashmir', false, 4, 4), false);
 
   // Banner renders plain text only (no dangerouslySetInnerHTML) and shows attribution link
   assert.doesNotMatch(bannerSrc, /dangerouslySetInnerHTML/);

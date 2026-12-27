@@ -7,6 +7,7 @@ import {
   parseKeyDict,
   readJsonObject,
 } from '../_shared/guard.ts';
+import { normalizeIndianState } from '../_shared/holidaysLogic.ts';
 import {
   capRingsMatchDistrictCenter,
   computeSupersededIds,
@@ -21,6 +22,8 @@ import {
   parsePolygonXml,
   parseSachetFeed,
   SACHET_RSS_URL,
+  selectFeedEntriesToFetch,
+  shouldDeferAlertForPolygon,
   type DistrictRowLike,
 } from '../_shared/sachetLogic.ts';
 
@@ -129,8 +132,8 @@ async function refreshSachetFeedIfStale(
     { onConflict: 'feed_key' }
   );
 
-  const feedEntries = parseSachetFeed(feedRes.text).slice(0, MAX_CAP_FETCHES_PER_REQUEST);
-  if (feedEntries.length === 0) return 'MISS';
+  const allFeedEntries = parseSachetFeed(feedRes.text);
+  if (allFeedEntries.length === 0) return 'MISS';
 
   const { data: districtRows } = await admin
     .from('districts')
@@ -147,6 +150,15 @@ async function refreshSachetFeedIfStale(
   for (const row of existingRows || []) {
     if (row?.source_url) existingBySourceUrl.set(String(row.source_url), row as Record<string, unknown>);
   }
+
+  // Always process newest unstored entries first so backlogs drain completely across refreshes.
+  const existingSourceUrls = new Set(existingBySourceUrl.keys());
+  const feedEntries = selectFeedEntriesToFetch(
+    allFeedEntries,
+    existingSourceUrls,
+    MAX_CAP_FETCHES_PER_REQUEST
+  );
+  if (feedEntries.length === 0) return 'MISS';
 
   let polygonFetches = 0;
 
@@ -179,40 +191,63 @@ async function refreshSachetFeedIfStale(
     let matchedDistrictIds = matchDistrictsByName(parsed, allDistricts);
     let polygonEtag: string | null = typeof prev?.polygon_etag === 'string' ? prev.polygon_etag : null;
 
-    // Fall back to polygon centroid matching when names were absent (e.g. LGD-code-only CAPs)
-    // and we still have polygon download budget left in this request.
-    if (
+    // Fall back to polygon centroid matching when names were absent (e.g. LGD-code-only CAPs).
+    // If waiting on a polygon due to the per-request cap or a transient fetch failure, skip
+    // storing this alert so it stays unseen and is retried on the next refresh.
+    const needsExternalPolygon =
       matchedDistrictIds.length === 0 &&
-      parsed.stateName &&
-      polygonFetches < MAX_POLYGON_FETCHES_PER_REQUEST
+      Boolean(parsed.stateName) &&
+      parsed.inlinePolygons.length === 0 &&
+      Boolean(parsed.polygonUrl && isOfficialSachetUrl(parsed.polygonUrl));
+
+    if (
+      shouldDeferAlertForPolygon(
+        matchedDistrictIds.length,
+        parsed.stateName,
+        needsExternalPolygon,
+        polygonFetches,
+        MAX_POLYGON_FETCHES_PER_REQUEST
+      )
     ) {
+      continue;
+    }
+
+    if (matchedDistrictIds.length === 0 && parsed.stateName) {
       let rings = parsed.inlinePolygons;
       if (rings.length === 0 && parsed.polygonUrl && isOfficialSachetUrl(parsed.polygonUrl)) {
         const capNumId = getIdentifierFromFetchUrl(entry.url);
         const polyNumId = getIdentifierFromFetchUrl(parsed.polygonUrl);
         if (!capNumId || !polyNumId || capNumId === polyNumId) {
           polygonFetches++;
+          let polyRes: { status: number; text: string | null; etag: string | null };
           try {
-            const polyRes = await fetchBoundedText(
+            polyRes = await fetchBoundedText(
               parsed.polygonUrl,
               MAX_POLYGON_BYTES,
               polygonEtag
             );
-            if (polyRes.status === 200 && polyRes.text) {
-              rings = parsePolygonXml(polyRes.text, 400);
-              polygonEtag = polyRes.etag;
-            }
           } catch {
-            rings = [];
+            continue;
+          }
+          if (polyRes.status === 304) {
+            continue;
+          }
+          if (polyRes.status >= 500 || polyRes.status === 429 || polyRes.status === 0) {
+            continue;
+          }
+          if (polyRes.status === 200 && polyRes.text) {
+            rings = parsePolygonXml(polyRes.text, 400);
+            polygonEtag = polyRes.etag;
           }
         }
       }
 
       if (rings.length > 0) {
         const stateNorm = parsed.stateName.toLowerCase();
-        const stateDists = allDistricts.filter(
-          (d) => String(d.state_name || '').toLowerCase() === stateNorm
-        );
+        const stateDists = allDistricts.filter((d) => {
+          const canon = normalizeIndianState(d.state_name) || d.state_name;
+          return String(canon || '').toLowerCase() === stateNorm;
+        });
         matchedDistrictIds = stateDists
           .filter((d) => capRingsMatchDistrictCenter(rings, d.center_lat, d.center_lng))
           .map((d) => d.id);
