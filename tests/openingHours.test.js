@@ -259,4 +259,68 @@ test('opening_hours library is lazy-loaded and never statically imported in src/
   assert.match(cardSrc, /Closed at this time/);
   assert.match(cardSrc, /evaluateOpeningHoursAtInstant/);
   assert.match(cardSrc, /!isClosedNow/);
+  assert.match(cardSrc, /!\(hotspot\.opening_hours && openingHoursLib\)/);
+  assert.match(helperSrc, /typeof ctor !== 'function'/);
+});
+
+test('when opening_hours library fails to load, places behave as Normal with report buttons available', () => {
+  const spotsWithHours = [
+    {
+      id: 'museum-1',
+      place_name: 'Closed On Monday Museum',
+      category: 'sight',
+      profileType: 'sight',
+      chipGroup: 'Sights',
+      isListed: true,
+      isNamed: true,
+      popularity: 2,
+      lat: 20.25,
+      lng: 85.82,
+      crowd_score: 50,
+      opening_hours: 'Tu-Su 10:00-17:30',
+    },
+  ];
+
+  // openingHoursLib = null simulates failed lazy chunk load on Monday 12 PM (normally closed)
+  const scored = applyTimeProfile(spotsWithHours, '12:00', {
+    selectedDate: '2026-12-28',
+    openingHoursLib: null,
+  });
+  assert.equal(scored[0].openingStatus, 'unknown');
+  assert.equal(scored[0].isClosed, false);
+  assert.equal(scored[0].timeScore, 50);
+  assert.equal(scored[0].level, 'Moderate');
+
+  // Best time behaves identically to missing hours when library fails to load
+  assert.equal(
+    computeBestTime({
+      dayScore: 40,
+      category: 'temple',
+      selectedDate: '2026-12-28',
+      todayStr: '2026-12-27',
+      realCurrentHour: 8,
+      openingHours: 'Tu-Su 10:00-17:30',
+      openingHoursLib: null,
+    }),
+    computeBestTime({
+      dayScore: 40,
+      category: 'temple',
+      selectedDate: '2026-12-28',
+      todayStr: '2026-12-27',
+      realCurrentHour: 8,
+      openingHours: null,
+      openingHoursLib: null,
+    })
+  );
+
+  // App sets openingHoursState='error' on null or rejected load so openingHoursPending becomes false
+  const appSrc = fs.readFileSync(path.join(repoRoot, 'src/App.jsx'), 'utf8');
+  assert.match(appSrc, /setOpeningHoursState\('error'\)/);
+  assert.match(appSrc, /\.catch\(\(\) => \{\s*if \(active\) setOpeningHoursState\('error'\);/);
+  assert.match(appSrc, /openingHoursState !== 'error'/);
+
+  // HotspotCard keeps canReport true when openingHoursLib=null and openingHoursPending=false
+  const cardSrc = fs.readFileSync(path.join(repoRoot, 'src/components/HotspotCard.jsx'), 'utf8');
+  assert.match(cardSrc, /const isHoursPendingForSpot = hasPlaceHours && openingHoursPending;/);
+  assert.match(cardSrc, /openingHoursLib &&\s*evaluateOpeningHoursAtInstant/);
 });

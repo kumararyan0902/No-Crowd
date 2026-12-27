@@ -61,6 +61,10 @@ const STYLES = {
     },
     divider: null,
     levelPillStyles: {
+      'Super Packed': {
+        background: 'var(--min-tag-super-packed-bg)',
+        color: 'var(--min-tag-super-packed-text)',
+      },
       Busy: { background: 'var(--min-tag-busy-bg)', color: 'var(--min-tag-busy-text)' },
       Moderate: { background: 'var(--min-tag-moderate-bg)', color: 'var(--min-tag-moderate-text)' },
       Calm: { background: 'var(--min-tag-calm-bg)', color: 'var(--min-tag-calm-text)' },
@@ -123,6 +127,7 @@ const STYLES = {
     },
     divider: '1px solid var(--line)',
     levelPillStyles: {
+      'Super Packed': { background: 'var(--super-packed)', color: 'var(--dark-text)' },
       Busy: { background: 'var(--busy)', color: 'var(--dark-text)' },
       Moderate: { background: 'var(--moderate)', color: 'var(--dark-text)' },
       Calm: { background: 'var(--calm)', color: 'var(--dark-text)' },

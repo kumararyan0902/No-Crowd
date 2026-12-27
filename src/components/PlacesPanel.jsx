@@ -8,6 +8,10 @@ import MapCredit from './MapCredit';
 const STYLES = {
   minimal: {
     levelPillStyles: {
+      'Super Packed': {
+        background: 'var(--min-tag-super-packed-bg)',
+        color: 'var(--min-tag-super-packed-text)',
+      },
       Busy: {
         background: 'var(--min-tag-busy-bg)',
         color: 'var(--min-tag-busy-text)',
@@ -130,6 +134,10 @@ const STYLES = {
   },
   brutalist: {
     levelPillStyles: {
+      'Super Packed': {
+        background: 'var(--super-packed)',
+        color: 'var(--dark-text)',
+      },
       Busy: {
         background: 'var(--busy)',
         color: 'var(--dark-text)',

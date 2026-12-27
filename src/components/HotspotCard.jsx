@@ -33,6 +33,10 @@ const STYLES = {
     leaderStroke: 'rgba(255, 255, 255, 0.38)',
     leaderDotFill: '#A3A7B0',
     tagStyles: {
+      'Super Packed': {
+        background: 'var(--min-tag-super-packed-bg)',
+        color: 'var(--min-tag-super-packed-text)',
+      },
       Busy: {
         background: 'var(--min-tag-busy-bg)',
         color: 'var(--min-tag-busy-text)',
@@ -259,6 +263,11 @@ const STYLES = {
     leaderStroke: 'var(--cream)',
     leaderDotFill: 'var(--cream)',
     tagStyles: {
+      'Super Packed': {
+        background: 'rgba(255, 92, 92, 0.14)',
+        border: '0.125rem solid var(--super-packed)',
+        color: 'var(--super-packed)',
+      },
       Busy: {
         background: 'rgba(232, 121, 249, 0.12)',
         border: '0.125rem solid var(--busy)',
@@ -737,12 +746,13 @@ export default function HotspotCard({
       todayStr,
       openingHours: hotspot.opening_hours,
       openingHoursLib,
+      isMegaEventVenue: Boolean(hotspot.megaEvent?.isSuperPacked),
     });
     const bestTimeWindow = rawBestTime.includes(': ')
       ? rawBestTime.split(': ').slice(1).join(': ')
       : rawBestTime;
     const bestTimeBoxText =
-      level === 'Calm' && !hotspot.opening_hours
+      level === 'Calm' && !(hotspot.opening_hours && openingHoursLib)
         ? 'Best time: any time'
         : `Best time: ${bestTimeWindow}`;
 

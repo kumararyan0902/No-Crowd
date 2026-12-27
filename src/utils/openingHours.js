@@ -17,15 +17,29 @@ const kolkataWallFormatter = new Intl.DateTimeFormat('en-CA', {
 
 /**
  * Lazy-loads the `opening_hours` library so it stays out of the initial bundle.
+ * Returns `null` if loading fails so callers safely treat hours as unknown/normal.
  */
 export function loadOpeningHoursLib() {
   if (!cachedLibPromise) {
-    cachedLibPromise = import('opening_hours')
-      .then((mod) => mod?.default || mod)
-      .catch(() => {
-        cachedLibPromise = null;
-        return null;
-      });
+    try {
+      cachedLibPromise = Promise.resolve()
+        .then(() => import('opening_hours'))
+        .then((mod) => {
+          const ctor = mod?.default || mod;
+          if (typeof ctor !== 'function') {
+            cachedLibPromise = null;
+            return null;
+          }
+          return ctor;
+        })
+        .catch(() => {
+          cachedLibPromise = null;
+          return null;
+        });
+    } catch {
+      cachedLibPromise = null;
+      return Promise.resolve(null);
+    }
   }
   return cachedLibPromise;
 }

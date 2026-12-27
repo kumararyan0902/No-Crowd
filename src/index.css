@@ -545,6 +545,8 @@
   --min-text-3: #6B6F78;
   --min-tag-busy-bg: rgba(244, 63, 94, 0.15);
   --min-tag-busy-text: #FF6B86;
+  --min-tag-super-packed-bg: rgba(192, 132, 252, 0.18);
+  --min-tag-super-packed-text: #D8B4FE;
   --min-tag-moderate-bg: rgba(234, 179, 8, 0.15);
   --min-tag-moderate-text: #EAB93A;
   --min-tag-calm-bg: rgba(52, 211, 153, 0.15);
@@ -825,6 +827,7 @@ html[data-theme="minimal"],
   --calm: #86efac;
   --moderate: #a5b4fc;
   --busy: #e879f9;
+  --super-packed: #ff5c5c;
   --font-display: 'Bowlby One', sans-serif;
   --font-body: 'Inter', sans-serif;
   --font-button: 'Oswald', sans-serif;
