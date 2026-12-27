@@ -95,7 +95,7 @@ export function searchPlaces(query, timeScoredHotspots = [], options = {}) {
         : '';
 
     const timeScore = Number(spot.timeScore ?? spot.crowd_score ?? 0);
-    const level = spot.level || getCrowdLevel(timeScore);
+    const level = spot.isClosed ? 'Closed' : spot.level || getCrowdLevel(timeScore);
 
     matches.push({
       spot,

@@ -64,6 +64,7 @@ const STYLES = {
       Busy: { background: 'var(--min-tag-busy-bg)', color: 'var(--min-tag-busy-text)' },
       Moderate: { background: 'var(--min-tag-moderate-bg)', color: 'var(--min-tag-moderate-text)' },
       Calm: { background: 'var(--min-tag-calm-bg)', color: 'var(--min-tag-calm-text)' },
+      Closed: { background: 'rgba(255, 255, 255, 0.08)', color: 'var(--min-text-2)' },
     },
     pillStyle: {
       borderRadius: '0.375rem',
@@ -125,6 +126,7 @@ const STYLES = {
       Busy: { background: 'var(--busy)', color: 'var(--dark-text)' },
       Moderate: { background: 'var(--moderate)', color: 'var(--dark-text)' },
       Calm: { background: 'var(--calm)', color: 'var(--dark-text)' },
+      Closed: { background: 'var(--line)', color: 'var(--cream)' },
     },
     pillStyle: {
       borderRadius: 0,

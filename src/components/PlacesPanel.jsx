@@ -281,6 +281,7 @@ export default function PlacesPanel({
   hasPopularityData,
   selectedDate,
   selectedTime,
+  openingHoursLib = null,
   onSelectPlace,
   sheetPref = 'expanded',
   isSheetHidden = false,
@@ -344,8 +345,9 @@ export default function PlacesPanel({
         selectedDate,
         selectedTime,
         todayStr: getTodayDateString(),
+        openingHoursLib,
       }),
-    [timeScoredHotspots, activeChip, hasPopularityData, selectedDate, selectedTime]
+    [timeScoredHotspots, activeChip, hasPopularityData, selectedDate, selectedTime, openingHoursLib]
   );
 
   const collapsedSummaryText = useMemo(() => {

@@ -46,7 +46,13 @@ function readGitJson(commit, relPath) {
   }
 }
 
-test('all existing places and popularity entries in Khordha, Cuttack, and Puri are preserved unchanged (before vs after)', () => {
+function stripAllowedAddedFields(place) {
+  const copy = { ...place };
+  delete copy.opening_hours;
+  return copy;
+}
+
+test('all existing places and popularity entries in Khordha, Cuttack, and Puri are preserved unchanged (allowing only opening_hours)', () => {
   for (const slug of ['khordha', 'cuttack', 'puri']) {
     const placesRel = `public/data/odisha/${slug}-places.json`;
     const popRel = `public/data/popularity/odisha/${slug}.json`;
@@ -60,12 +66,28 @@ test('all existing places and popularity entries in Khordha, Cuttack, and Puri a
     const afterPop = readJson(popRel);
 
     // Every single pre-existing place entry must remain intact with exact coordinates, name, name_en, and type.
-    const afterPlaceSignatures = new Set(afterPlaces.map((p) => JSON.stringify(p)));
+    // Only the optional `opening_hours` string field may be added (Phase 4).
+    const afterPlaceSignatures = new Set(
+      afterPlaces.map((p) => JSON.stringify(stripAllowedAddedFields(p)))
+    );
     for (const oldPlace of beforePlaces) {
       assert.ok(
         afterPlaceSignatures.has(JSON.stringify(oldPlace)),
         `Existing place altered or removed in ${slug}: ${JSON.stringify(oldPlace)}`
       );
+    }
+
+    // Validate only `opening_hours` was added (no unexpected extra keys on any place).
+    for (const p of afterPlaces) {
+      const keys = Object.keys(p).sort();
+      const allowed = keys.filter(
+        (k) => !['lat', 'lng', 'name', 'name_en', 'type', 'opening_hours'].includes(k)
+      );
+      assert.deepEqual(allowed, [], `Unexpected field(s) in ${slug}: ${allowed.join(',')}`);
+      if ('opening_hours' in p) {
+        assert.equal(typeof p.opening_hours, 'string');
+        assert.ok(p.opening_hours.trim().length > 0);
+      }
     }
 
     // Every single pre-existing popularity entry must remain intact verbatim.
@@ -84,7 +106,7 @@ test('all existing places and popularity entries in Khordha, Cuttack, and Puri a
     assert.equal(afterPop.length - beforePop.length, EXPECTED_NEW_HUBS[slug].length);
 
     if (slug === 'puri') {
-      assert.deepEqual(afterPlaces, beforePlaces);
+      assert.deepEqual(afterPlaces.map(stripAllowedAddedFields), beforePlaces);
       assert.deepEqual(afterPop, beforePop);
     }
   }

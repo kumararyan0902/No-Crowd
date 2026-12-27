@@ -12,6 +12,7 @@ import ThemeSlider from './components/ThemeSlider';
 import { useTheme } from './theme/ThemeContext.jsx';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
 import { getCurrentKolkataDateTime } from './utils/crowdReport';
+import { hasAnyOpeningHours, loadOpeningHoursLib } from './utils/openingHours';
 import {
   getCurrentHourTimeString,
   slugifySegment,
@@ -137,6 +138,8 @@ export default function App() {
   const [errorMessage, setErrorMessage] = useState('');
   const [errorTone, setErrorTone] = useState('error');
   const [dataIndex, setDataIndex] = useState(null);
+  const [openingHoursLib, setOpeningHoursLib] = useState(null);
+  const [openingHoursState, setOpeningHoursState] = useState('idle');
   const loadTokenRef = useRef(0);
   const holidayYearTokenRef = useRef(0);
   const currentIstHolidaysYearRef = useRef(null);
@@ -160,6 +163,30 @@ export default function App() {
 
   const hasRichPlaces = Boolean(richPlaces && richPlaces.length > 0);
   const sourcePlaces = hasRichPlaces ? richPlaces : rawHotspots;
+  const districtHasOpeningHours = useMemo(
+    () => hasAnyOpeningHours(sourcePlaces),
+    [sourcePlaces]
+  );
+
+  useEffect(() => {
+    if (!districtHasOpeningHours || openingHoursLib || openingHoursState === 'error') {
+      return undefined;
+    }
+    let active = true;
+    setOpeningHoursState('loading');
+    loadOpeningHoursLib().then((lib) => {
+      if (!active) return;
+      if (lib) {
+        setOpeningHoursLib(() => lib);
+        setOpeningHoursState('ready');
+      } else {
+        setOpeningHoursState('error');
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [districtHasOpeningHours, openingHoursLib, openingHoursState]);
 
   // Step 1-2: Popularity override -> day scoring -> time multiplier -> chip filter
   const { places: preparedPlaces, hasPopularityData } = useMemo(
@@ -179,8 +206,12 @@ export default function App() {
   }, [preparedPlaces, holidays, liveAlerts, selectedDate, district, todayStr]);
 
   const timeScoredHotspots = useMemo(
-    () => applyTimeProfile(dayScoredHotspots, selectedTime),
-    [dayScoredHotspots, selectedTime]
+    () =>
+      applyTimeProfile(dayScoredHotspots, selectedTime, {
+        selectedDate,
+        openingHoursLib,
+      }),
+    [dayScoredHotspots, selectedTime, selectedDate, openingHoursLib]
   );
 
   const scoredHotspots = useMemo(
@@ -688,6 +719,7 @@ export default function App() {
             hasPopularityData={hasPopularityData}
             selectedDate={selectedDate}
             selectedTime={selectedTime}
+            openingHoursLib={openingHoursLib}
             onSelectPlace={handlePanelSelectPlace}
             sheetPref={sheetPref}
             isSheetHidden={isMobileSheetHidden}
@@ -719,6 +751,12 @@ export default function App() {
             district={district}
             hasRichPlaces={hasRichPlaces}
             liveAlerts={liveAlerts}
+            openingHoursLib={openingHoursLib}
+            openingHoursPending={
+              districtHasOpeningHours &&
+              openingHoursState !== 'ready' &&
+              openingHoursState !== 'error'
+            }
             onResolveCurrentIstHolidays={resolveCurrentIstHolidays}
             screenPoint={hotspotScreenPoint}
             timeScoredHotspots={timeScoredHotspots}
