@@ -1,0 +1,63 @@
+<cap:alert xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+<cap:identifier>IN-1798201912111014_14</cap:identifier>
+<cap:sender>Himachal-Pradesh-SDMA</cap:sender>
+<cap:sent>2026-12-25T18:05:36+05:30</cap:sent>
+<cap:status>Actual</cap:status>
+<cap:msgType>Update</cap:msgType>
+<cap:scope>Public</cap:scope>
+<cap:restriction/>
+<cap:addresses/>
+<cap:note/>
+<cap:references>IMD-Shimla,IN-1798201912111014_62,2026-12-25T18:01:34+05:30</cap:references>
+<cap:incidents/>
+<cap:info>
+<cap:language>en-IN</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Heavy Snow</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Severe</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-12-25T18:00:00+05:30</cap:effective>
+<cap:onset>2026-12-25T18:05:36+05:30</cap:onset>
+<cap:expires>2026-12-26T18:55:00+05:30</cap:expires>
+<cap:headline>Light to moderate precipitation at most places with one or two intense spells at a few places over Chamba, Kangra, Kinnaur, Kullu, Lahul and Spiti, Shimla districts in next 12 hours.</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1798201912111014</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Lahaul-Spiti, Kinnaur, Chamba, Kangra, Kullu, Shimla</cap:areaDesc>
+<cap:altitude>0</cap:altitude>
+<cap:ceiling>0</cap:ceiling>
+</cap:area>
+</cap:info>
+<cap:info>
+<cap:language>HI</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Heavy Snow</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Severe</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-12-25T18:00:00+05:30</cap:effective>
+<cap:onset>2026-12-25T18:05:36+05:30</cap:onset>
+<cap:expires>2026-12-26T18:55:00+05:30</cap:expires>
+<cap:headline>अगले 12 घंटों के दौरान चंबा,कांगड़ा,किन्नौर,कुल्लू,लाहौल-स्पीति,शिमला जिलों में ज़्यादातर जगहों पर हल्की से मध्यम बारिश/बर्फबारी होने व कुछ जगहों पर एक-दो बार तेज़ बारिश/बर्फबारी की संभावना है</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1798201912111014</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Lahaul-Spiti, Kinnaur, Chamba, Kangra, Kullu, Shimla</cap:areaDesc>
+<cap:altitude>0</cap:altitude>
+<cap:ceiling>0</cap:ceiling>
+</cap:area>
+</cap:info>
+</cap:alert>

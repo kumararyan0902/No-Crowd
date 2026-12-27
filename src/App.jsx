@@ -4,6 +4,7 @@ import CommandPill from './components/CommandPill';
 import CategoryChips from './components/CategoryChips';
 import PlacesPanel from './components/PlacesPanel';
 import PlaceSearch from './components/PlaceSearch';
+import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
@@ -30,6 +31,7 @@ import {
 import { getDistrictHotspots } from './services/hotspotService';
 import { getStateHolidays } from './services/holidayService';
 import { getLiveAlerts } from './services/liveAlertsService';
+import { getSachetAlerts } from './services/sachetAlertsService';
 
 const districtStaticCache = new Map();
 
@@ -121,6 +123,7 @@ export default function App() {
   const [holidays, setHolidays] = useState([]);
   const [currentIstHolidays, setCurrentIstHolidays] = useState([]);
   const [liveAlerts, setLiveAlerts] = useState(null);
+  const [sachetAlerts, setSachetAlerts] = useState([]);
   const [activeChip, setActiveChip] = useState(ALL_FILTER);
   const [flyToTarget, setFlyToTarget] = useState(null);
 
@@ -274,6 +277,7 @@ export default function App() {
     setHolidays([]);
     setCurrentIstHolidays([]);
     setLiveAlerts(null);
+    setSachetAlerts([]);
     setRawHotspots([]);
     setActiveHotspot(null);
     setIsHotspotPinned(false);
@@ -333,6 +337,20 @@ export default function App() {
       .catch(() => {
         if (loadTokenRef.current === loadToken) {
           setLiveAlerts(null);
+        }
+      });
+
+    // SACHET warnings are display-only and never fed into scoreHotspots or predictions.
+    Promise.resolve()
+      .then(() => getSachetAlerts(resolvedDistrict))
+      .then((alerts) => {
+        if (loadTokenRef.current === loadToken) {
+          setSachetAlerts(Array.isArray(alerts) ? alerts : []);
+        }
+      })
+      .catch(() => {
+        if (loadTokenRef.current === loadToken) {
+          setSachetAlerts([]);
         }
       });
 
@@ -466,6 +484,7 @@ export default function App() {
     setCurrentIstHolidays([]);
     currentIstHolidaysYearRef.current = null;
     setLiveAlerts(null);
+    setSachetAlerts([]);
     setActiveChip(ALL_FILTER);
     setFlyToTarget(null);
     setActiveHotspot(null);
@@ -672,6 +691,8 @@ export default function App() {
       {viewMode === 'district' && (
         <>
           <CategoryChips activeChip={activeChip} onSelectChip={handleSelectChip} />
+
+          <SachetAlertBanner alerts={sachetAlerts} districtKey={activeDistrictLabel} />
 
           <PlacesPanel
             timeScoredHotspots={timeScoredHotspots}
