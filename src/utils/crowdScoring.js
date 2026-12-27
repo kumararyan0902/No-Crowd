@@ -1,8 +1,8 @@
 import { matchesDistrict } from './dateTimeHelpers.js';
 import { resolveMegaEventEffect } from './megaEvents.js';
+import { getHourlyWeather, getRainMultiplier, getWeatherGroup } from './weatherTypes.js';
 
 const WEEKEND_CATEGORIES = new Set(['market', 'beach', 'temple', 'highway', 'sight']);
-const WEATHER_CATEGORIES = new Set(['highway', 'transit']);
 const NEWS_CATEGORIES = new Set(['highway', 'transit', 'market']);
 const NEWS_KEYWORDS =
   /\b(traffic|jam|congestion|protest|bandh|roadblock|closure|diversion|rally|crowd|festival|procession|yatra|flood|waterlogging)\b/i;
@@ -86,6 +86,7 @@ export function scoreHotspots({
   holidays = [],
   liveAlerts = null,
   selectedDate = getTodayDateString(),
+  selectedHour = null,
   districtName = '',
   todayStr = getTodayDateString(),
   megaEvents = [],
@@ -106,10 +107,16 @@ export function scoreHotspots({
   const weatherSeverity = (liveAlerts?.weather_severity || 'normal').toLowerCase();
   const headlines = Array.isArray(liveAlerts?.news_headlines) ? liveAlerts.news_headlines : [];
   const disruptionHeadline = headlines.find((item) => NEWS_KEYWORDS.test(item?.title || ''));
+  const hasSelectedHour =
+    selectedHour !== null && selectedHour !== undefined && Number.isFinite(Number(selectedHour));
+  const hourlyWeather = hasSelectedHour
+    ? getHourlyWeather(liveAlerts, selectedDate, Number(selectedHour))
+    : { rain_mm: null, temp_c: null };
 
   const scored = hotspots.map((spot) => {
     const category = (spot.category || 'market').toLowerCase();
     const megaEvent = resolveMegaEventEffect(spot, selectedDate, megaEvents);
+    const weatherGroup = getWeatherGroup(spot);
     let score = Number(spot.base_crowd_score) || 35;
     const reasons = [];
 
@@ -118,7 +125,7 @@ export function scoreHotspots({
       reasons.push({ priority: 2, text: 'Weekend Evening Rush' });
     }
 
-    // For affected places, a mega event replaces the holiday boost.
+    // Order: base score, holiday (skipped for mega-event places), news, rain, mega event, clamp.
     if (!megaEvent) {
       for (const holiday of activeHolidays) {
         const cats = Array.isArray(holiday.affected_categories)
@@ -136,15 +143,6 @@ export function scoreHotspots({
       }
     }
 
-    if (isNearTerm && weatherSeverity !== 'normal' && WEATHER_CATEGORIES.has(category)) {
-      const weatherBoost = weatherSeverity === 'severe' ? 35 : 20;
-      score += weatherBoost;
-      reasons.push({
-        priority: 3,
-        text: 'Weather Bottleneck Alert',
-      });
-    }
-
     if (isNearTerm && disruptionHeadline && NEWS_CATEGORIES.has(category)) {
       score += 20;
       const cleanTitle = String(disruptionHeadline.title || '').slice(0, 52);
@@ -152,6 +150,22 @@ export function scoreHotspots({
         priority: 3,
         text: cleanTitle.length === 52 ? `${cleanTitle}...` : cleanTitle,
       });
+    }
+
+    // Phase 6: hourly rain multiplier by place type (skipped for mega-event places).
+    let rainMultiplier = 1.0;
+    if (!megaEvent && hourlyWeather.rain_mm !== null && hourlyWeather.rain_mm > 0) {
+      rainMultiplier = getRainMultiplier(weatherGroup, hourlyWeather.rain_mm);
+      if (rainMultiplier !== 1.0) {
+        score = score * rainMultiplier;
+        reasons.push({
+          priority: 3,
+          text:
+            rainMultiplier < 1.0
+              ? `Rain Dip (${hourlyWeather.rain_mm} mm/h)`
+              : `Rain Shift Indoors (${hourlyWeather.rain_mm} mm/h)`,
+        });
+      }
     }
 
     if (megaEvent?.isSuperPacked) {
@@ -192,6 +206,8 @@ export function scoreHotspots({
       reason: primaryReason,
       megaEvent: megaEvent || null,
       event_id: megaEvent?.id || null,
+      weatherGroup,
+      rainMultiplier,
     };
   });
 

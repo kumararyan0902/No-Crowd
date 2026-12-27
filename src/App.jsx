@@ -18,7 +18,7 @@ import {
   slugifySegment,
   getStateDistrictKey,
 } from './utils/dateTimeHelpers';
-import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
+import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile, parseHour24 } from './utils/timeProfiles';
 import { MEGA_EVENTS } from './utils/megaEvents';
 import { buildDistrictCatalog, resolveSingleTargetAlias } from './utils/districtSearch';
 import { getDataIndex } from './services/dataIndex';
@@ -205,11 +205,12 @@ export default function App() {
       holidays,
       liveAlerts,
       selectedDate,
+      selectedHour: parseHour24(selectedTime),
       districtName: district?.district_name || '',
       todayStr,
       megaEvents: MEGA_EVENTS,
     });
-  }, [preparedPlaces, holidays, liveAlerts, selectedDate, district, todayStr]);
+  }, [preparedPlaces, holidays, liveAlerts, selectedDate, selectedTime, district, todayStr]);
 
   const timeScoredHotspots = useMemo(
     () =>

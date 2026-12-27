@@ -230,8 +230,31 @@ test('validateReportPayload validates strict report contract and rejects invalid
     false
   );
   assert.equal(reportLogic.validateReportPayload({ ...base, rules_version: 'v99' }).ok, false);
-  assert.deepEqual(reportLogic.ALLOWED_RULES_VERSIONS, ['v1', 'v2']);
-  assert.equal(reportLogic.CURRENT_RULES_VERSION, 'v2');
+  assert.deepEqual(reportLogic.ALLOWED_RULES_VERSIONS, ['v1', 'v2', 'v3']);
+  assert.equal(reportLogic.CURRENT_RULES_VERSION, 'v3');
+  // v3 allows Super Packed only with predicted_score=100 and event_id
+  assert.equal(
+    reportLogic.validateReportPayload({
+      ...base,
+      rules_version: 'v3',
+      predicted_score: 100,
+      predicted_level: 'Super Packed',
+      reported_level: 2,
+      event_id: 'puri-new-year-2027',
+    }).ok,
+    true
+  );
+  assert.equal(
+    reportLogic.validateReportPayload({
+      ...base,
+      rules_version: 'v3',
+      predicted_score: 100,
+      predicted_level: 'Super Packed',
+      reported_level: 2,
+      event_id: null,
+    }).ok,
+    false
+  );
   // v1 rejects Super Packed; v2 allows Super Packed only with predicted_score=100 and event_id
   assert.equal(
     reportLogic.validateReportPayload({
@@ -378,7 +401,7 @@ test('computeCurrentKolkataPrediction computes current IST score independent of 
   assert.equal(predWithHoliday.event_id, null);
   assert.equal(predWithHoliday.rain_mm, null);
   assert.equal(predWithHoliday.temp_c, null);
-  assert.equal(predWithHoliday.rules_version, 'v2');
+  assert.equal(predWithHoliday.rules_version, 'v3');
 
   // Holiday only targeting temple must not set holiday_name on a market spot
   const predNoMatch = computeCurrentKolkataPrediction({

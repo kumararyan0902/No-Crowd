@@ -294,8 +294,8 @@ test('Super Packed UI surfaces, reports (v2, event_id, counts as Busy), and 006 
     megaEvents: MEGA_EVENTS,
     now: new Date('2027-01-01T04:30:00Z'),
   });
-  assert.equal(REPORT_RULES_VERSION, 'v2');
-  assert.equal(pred.rules_version, 'v2');
+  assert.equal(REPORT_RULES_VERSION, 'v3');
+  assert.equal(pred.rules_version, 'v3');
   assert.equal(pred.predicted_score, 100);
   assert.equal(pred.predicted_level, 'Super Packed');
   assert.equal(pred.event_id, 'puri-new-year-2027');

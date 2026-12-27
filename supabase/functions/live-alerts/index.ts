@@ -61,17 +61,89 @@ function classifyWeather(weatherCode: unknown, precipSum: unknown) {
   };
 }
 
+const HOURLY_CACHE_TTL_MS = 30 * 60 * 1000;
+const HOURLY_CACHE_MAX_ENTRIES = 200;
+
+interface HourlyWeather {
+  timezone: 'Asia/Kolkata';
+  time: string[];
+  precipitation: Array<number | null>;
+  temperature_2m: Array<number | null>;
+}
+
+const hourlyWeatherCache = new Map<string, { expiresAt: number; data: HourlyWeather | null }>();
+
+function getCachedHourlyWeather(districtId: string): HourlyWeather | null | undefined {
+  const entry = hourlyWeatherCache.get(districtId);
+  if (!entry) return undefined;
+  if (Date.now() > entry.expiresAt) {
+    hourlyWeatherCache.delete(districtId);
+    return undefined;
+  }
+  return entry.data;
+}
+
+function setCachedHourlyWeather(districtId: string, data: HourlyWeather | null) {
+  if (hourlyWeatherCache.size >= HOURLY_CACHE_MAX_ENTRIES) {
+    hourlyWeatherCache.clear();
+  }
+  hourlyWeatherCache.set(districtId, {
+    expiresAt: Date.now() + HOURLY_CACHE_TTL_MS,
+    data,
+  });
+}
+
+function normalizeHourlyWeather(rawHourly: unknown): HourlyWeather | null {
+  if (!rawHourly || typeof rawHourly !== 'object' || Array.isArray(rawHourly)) return null;
+  const h = rawHourly as Record<string, unknown>;
+  if (!Array.isArray(h.time) || !Array.isArray(h.precipitation)) return null;
+  const len = h.time.length;
+  if (len === 0 || h.precipitation.length !== len) return null;
+
+  const time: string[] = [];
+  const precipitation: Array<number | null> = [];
+  const temperature_2m: Array<number | null> = [];
+  const rawTemps = Array.isArray(h.temperature_2m) && h.temperature_2m.length === len
+    ? h.temperature_2m
+    : null;
+
+  for (let i = 0; i < len; i++) {
+    const t = typeof h.time[i] === 'string' ? h.time[i].trim() : '';
+    if (!t) return null;
+    time.push(t);
+    const pVal = Number(h.precipitation[i]);
+    precipitation.push(
+      h.precipitation[i] !== null && h.precipitation[i] !== undefined && Number.isFinite(pVal) && pVal >= 0
+        ? pVal
+        : null
+    );
+    if (rawTemps) {
+      const tempVal = Number(rawTemps[i]);
+      temperature_2m.push(
+        rawTemps[i] !== null && rawTemps[i] !== undefined && Number.isFinite(tempVal)
+          ? tempVal
+          : null
+      );
+    } else {
+      temperature_2m.push(null);
+    }
+  }
+
+  return { timezone: 'Asia/Kolkata', time, precipitation, temperature_2m };
+}
+
 interface WeatherResult {
   ok: boolean;
   severity: string;
   summary: string;
+  hourly_weather: HourlyWeather | null;
 }
 
 async function fetchOpenMeteo(lat: unknown, lng: unknown): Promise<WeatherResult> {
   const latNum = Number(lat);
   const lngNum = Number(lng);
   if (!Number.isFinite(latNum) || !Number.isFinite(lngNum)) {
-    return { ok: false, severity: 'normal', summary: 'Clear Weather' };
+    return { ok: false, severity: 'normal', summary: 'Clear Weather', hourly_weather: null };
   }
 
   try {
@@ -79,21 +151,22 @@ async function fetchOpenMeteo(lat: unknown, lng: unknown): Promise<WeatherResult
       latNum
     )}&longitude=${encodeURIComponent(
       lngNum
-    )}&current=weather_code,precipitation&daily=weather_code,precipitation_sum&timezone=auto`;
+    )}&current=weather_code,precipitation,temperature_2m&daily=weather_code,precipitation_sum&hourly=precipitation,temperature_2m&timezone=Asia%2FKolkata&forecast_days=7`;
 
     const res = await fetch(url, { signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS) });
     if (!res.ok) {
       console.warn(`live-alerts: Open-Meteo returned ${res.status}`);
-      return { ok: false, severity: 'normal', summary: 'Clear Weather' };
+      return { ok: false, severity: 'normal', summary: 'Clear Weather', hourly_weather: null };
     }
     const data = await res.json();
 
     const code = data?.current?.weather_code ?? data?.daily?.weather_code?.[0] ?? 0;
     const precip = data?.daily?.precipitation_sum?.[0] ?? data?.current?.precipitation ?? 0;
-    return { ok: true, ...classifyWeather(code, precip) };
+    const hourly_weather = normalizeHourlyWeather(data?.hourly);
+    return { ok: true, ...classifyWeather(code, precip), hourly_weather };
   } catch (err) {
     console.warn('live-alerts: Open-Meteo fallback:', err instanceof Error ? err.name : 'unknown');
-    return { ok: false, severity: 'normal', summary: 'Clear Weather' };
+    return { ok: false, severity: 'normal', summary: 'Clear Weather', hourly_weather: null };
   }
 }
 
@@ -281,7 +354,20 @@ Deno.serve(async (req: Request): Promise<Response> => {
     .maybeSingle();
 
   if (!cacheErr && freshRow) {
-    return jsonResponse(freshRow, 200, corsHeaders, { 'X-Cache': 'HIT' });
+    let hourlyWeather = getCachedHourlyWeather(district.id);
+    if (hourlyWeather === undefined) {
+      const meteo = await fetchOpenMeteo(district.center_lat, district.center_lng);
+      hourlyWeather = meteo.hourly_weather;
+      if (meteo.ok) {
+        setCachedHourlyWeather(district.id, hourlyWeather);
+      }
+    }
+    return jsonResponse(
+      { ...freshRow, hourly_weather: hourlyWeather ?? null },
+      200,
+      corsHeaders,
+      { 'X-Cache': 'HIT' }
+    );
   }
   if (cacheErr) {
     console.warn('live-alerts: cache lookup warning:', cacheErr.code || 'unknown');
@@ -349,5 +435,14 @@ Deno.serve(async (req: Request): Promise<Response> => {
     extraHeaders['X-News-Fallback'] = '1';
   }
 
-  return jsonResponse(savedRow || record, 200, corsHeaders, extraHeaders);
+  if (weatherResult.ok) {
+    setCachedHourlyWeather(district.id, weatherResult.hourly_weather);
+  }
+
+  return jsonResponse(
+    { ...(savedRow || record), hourly_weather: weatherResult.hourly_weather ?? null },
+    200,
+    corsHeaders,
+    extraHeaders
+  );
 });
