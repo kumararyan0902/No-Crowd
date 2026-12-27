@@ -309,32 +309,55 @@ export default function PlacesPanel({
 
   const sheetState = isMobileSheet ? (isSheetHidden ? 'hidden' : sheetPref) : 'expanded';
 
-  // Keep --mobile-sheet-height synced with rendered sheet box so legend and attribution move in lockstep
+  // Keep --mobile-sheet-height and --mobile-dock-clearance synced with rendered sheet box
+  // directly from PlacesPanel so desktop->phone resizes never fall back to a stale/missing dock query.
   useLayoutEffect(() => {
     if (!isMobileSheet || typeof document === 'undefined') return undefined;
     const el = sheetRef.current;
     if (!el) return undefined;
 
-    const syncSheetHeight = () => {
+    const syncSheetMetrics = () => {
+      if (window.innerWidth >= 1024) return;
+      const isCompactMobile = window.innerWidth <= 767;
       const h = Math.round(el.getBoundingClientRect().height);
       if (h > 0) {
         document.documentElement.style.setProperty('--mobile-sheet-height', `${h}px`);
       }
+
+      if (sheetState === 'hidden') {
+        document.documentElement.style.setProperty(
+          '--mobile-dock-clearance',
+          isCompactMobile ? '12px' : 'calc(12px + env(safe-area-inset-bottom, 0px))'
+        );
+        return;
+      }
+      if (sheetState === 'collapsed') {
+        document.documentElement.style.setProperty(
+          '--mobile-dock-clearance',
+          isCompactMobile ? '64px' : 'calc(64px + env(safe-area-inset-bottom, 0px))'
+        );
+        return;
+      }
+      const dockHeight = h > 0 ? h : 280;
+      document.documentElement.style.setProperty(
+        '--mobile-dock-clearance',
+        `${dockHeight + 8}px`
+      );
     };
 
-    syncSheetHeight();
+    syncSheetMetrics();
     const observer =
       typeof ResizeObserver !== 'undefined'
-        ? new ResizeObserver(() => syncSheetHeight())
+        ? new ResizeObserver(() => syncSheetMetrics())
         : null;
     observer?.observe(el);
-    window.addEventListener('resize', syncSheetHeight);
+    window.addEventListener('resize', syncSheetMetrics);
 
     return () => {
       observer?.disconnect();
-      window.removeEventListener('resize', syncSheetHeight);
+      window.removeEventListener('resize', syncSheetMetrics);
     };
-  }, [isMobileSheet, timeScoredHotspots, activeChip, hasPopularityData, sheetState]);
+  }, [isMobileSheet, isPhone, theme, timeScoredHotspots, activeChip, hasPopularityData, sheetState]);
 
   const sections = useMemo(
     () =>
