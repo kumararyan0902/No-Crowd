@@ -23,6 +23,7 @@ import {
   REPORT_LEVEL_OPTIONS,
   REPORT_MESSAGES,
 } from '../utils/crowdReport';
+import { evaluateOpeningHoursAtInstant } from '../utils/openingHours';
 import { requestUserLocation, submitCrowdReport } from '../services/crowdReportService';
 import { supabase } from '../services/supabaseClient';
 import { useTheme } from '../theme/ThemeContext.jsx';
@@ -43,6 +44,10 @@ const STYLES = {
       Calm: {
         background: 'var(--min-tag-calm-bg)',
         color: 'var(--min-tag-calm-text)',
+      },
+      Closed: {
+        background: 'rgba(255, 255, 255, 0.08)',
+        color: 'var(--min-text-2)',
       },
     },
     desktopCardClass: 'nc-layout-place-card fixed z-30 pointer-events-auto',
@@ -268,6 +273,11 @@ const STYLES = {
         background: 'rgba(134, 239, 172, 0.12)',
         border: '0.125rem solid var(--calm)',
         color: 'var(--calm)',
+      },
+      Closed: {
+        background: 'rgba(92, 88, 79, 0.2)',
+        border: '0.125rem solid var(--line)',
+        color: 'var(--muted)',
       },
     },
     desktopCardClass: 'nc-layout-place-card nc-box fixed z-30 pointer-events-auto',
@@ -535,6 +545,8 @@ export default function HotspotCard({
   district,
   hasRichPlaces = false,
   liveAlerts,
+  openingHoursLib = null,
+  openingHoursPending = false,
   onResolveCurrentIstHolidays,
   screenPoint,
   timeScoredHotspots,
@@ -568,7 +580,20 @@ export default function HotspotCard({
   const hasScreenPoint = Boolean(screenPoint);
   const activeHotspotKeyRef = useRef(hotspotKey);
   activeHotspotKeyRef.current = hotspotKey;
-  const canReport = canReportAtSpot(district, hotspot, Boolean(supabase), hasRichPlaces);
+  const hasPlaceHours = Boolean(
+    hotspot && typeof hotspot.opening_hours === 'string' && hotspot.opening_hours.trim()
+  );
+  const isClosedNow = Boolean(
+    hasPlaceHours &&
+      openingHoursLib &&
+      evaluateOpeningHoursAtInstant(hotspot.opening_hours, new Date(), openingHoursLib) ===
+        'closed'
+  );
+  const isHoursPendingForSpot = hasPlaceHours && openingHoursPending;
+  const canReport =
+    canReportAtSpot(district, hotspot, Boolean(supabase), hasRichPlaces) &&
+    !isClosedNow &&
+    !isHoursPendingForSpot;
 
   // Reset mobile accordion collapsed state and report feedback whenever a new place card opens
   useEffect(() => {
@@ -672,10 +697,28 @@ export default function HotspotCard({
     updateMetrics();
     window.addEventListener('resize', updateMetrics);
     return () => window.removeEventListener('resize', updateMetrics);
-  }, [hotspot, hasScreenPoint, theme, timeScoredHotspots, isMobileExpanded, canReport, reportFeedback, isSubmittingReport]);
+  }, [hotspot, hasScreenPoint, theme, timeScoredHotspots, isMobileExpanded, canReport, reportFeedback, isSubmittingReport, openingHoursLib]);
 
   const cardCopy = useMemo(() => {
     if (!hotspot) return null;
+
+    const lat = Number(hotspot.lat);
+    const lng = Number(hotspot.lng);
+    const directionsUrl =
+      Number.isFinite(lat) && Number.isFinite(lng)
+        ? `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`
+        : '#';
+
+    if (hotspot.isClosed) {
+      return {
+        isClosed: true,
+        level: 'Closed',
+        statusLine: 'Closed at this time',
+        bestTimeBoxText: null,
+        altBoxText: null,
+        directionsUrl,
+      };
+    }
 
     const hour24 = parseHour24(selectedTime);
     const weekday = formatWeekdayShort(selectedDate);
@@ -692,12 +735,16 @@ export default function HotspotCard({
       category: hotspot.category || hotspot.profileType,
       selectedDate,
       todayStr,
+      openingHours: hotspot.opening_hours,
+      openingHoursLib,
     });
     const bestTimeWindow = rawBestTime.includes(': ')
       ? rawBestTime.split(': ').slice(1).join(': ')
       : rawBestTime;
     const bestTimeBoxText =
-      level === 'Calm' ? 'Best time: any time' : `Best time: ${bestTimeWindow}`;
+      level === 'Calm' && !hotspot.opening_hours
+        ? 'Best time: any time'
+        : `Best time: ${bestTimeWindow}`;
 
     const calmerOptionLine = findCalmerOption(
       {
@@ -718,21 +765,15 @@ export default function HotspotCard({
       }
     }
 
-    const lat = Number(hotspot.lat);
-    const lng = Number(hotspot.lng);
-    const directionsUrl =
-      Number.isFinite(lat) && Number.isFinite(lng)
-        ? `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`
-        : '#';
-
     return {
+      isClosed: false,
       level,
       statusLine,
       bestTimeBoxText,
       altBoxText,
       directionsUrl,
     };
-  }, [hotspot, selectedDate, selectedTime, todayStr, timeScoredHotspots, hasPopularityData]);
+  }, [hotspot, selectedDate, selectedTime, todayStr, timeScoredHotspots, hasPopularityData, openingHoursLib]);
 
   if (!hotspot || !cardCopy || !screenPoint) return null;
 
@@ -847,21 +888,10 @@ export default function HotspotCard({
             {cardCopy.statusLine}
           </span>
 
-          <div style={s.desktopDetailStackStyle || s.detailStackStyle}>
-            <div data-surface="" data-detail-box="true" style={s.desktopDetailBoxStyle || s.detailBoxStyle}>
-              <Check
-                size={16}
-                strokeWidth={s.detailIconStroke}
-                color={s.detailIconColor}
-                style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
-                className="shrink-0"
-                aria-hidden="true"
-              />
-              <span>{cardCopy.bestTimeBoxText}</span>
-            </div>
-            {cardCopy.altBoxText && (
+          {!cardCopy.isClosed && (
+            <div style={s.desktopDetailStackStyle || s.detailStackStyle}>
               <div data-surface="" data-detail-box="true" style={s.desktopDetailBoxStyle || s.detailBoxStyle}>
-                <Sparkles
+                <Check
                   size={16}
                   strokeWidth={s.detailIconStroke}
                   color={s.detailIconColor}
@@ -869,10 +899,23 @@ export default function HotspotCard({
                   className="shrink-0"
                   aria-hidden="true"
                 />
-                <span>{cardCopy.altBoxText}</span>
+                <span>{cardCopy.bestTimeBoxText}</span>
               </div>
-            )}
-          </div>
+              {cardCopy.altBoxText && (
+                <div data-surface="" data-detail-box="true" style={s.desktopDetailBoxStyle || s.detailBoxStyle}>
+                  <Sparkles
+                    size={16}
+                    strokeWidth={s.detailIconStroke}
+                    color={s.detailIconColor}
+                    style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                    className="shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>{cardCopy.altBoxText}</span>
+                </div>
+              )}
+            </div>
+          )}
 
           <div style={s.desktopDirectionsWrapStyle}>
             <a
@@ -1041,21 +1084,10 @@ export default function HotspotCard({
                 paddingTop: isShortHeight ? '0.5rem' : '0.75rem',
               }}
             >
-              <div style={{ ...s.detailStackStyle, marginTop: 0 }}>
-                <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
-                  <Check
-                    size={16}
-                    strokeWidth={s.detailIconStroke}
-                    color={s.detailIconColor}
-                    style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
-                    className="shrink-0"
-                    aria-hidden="true"
-                  />
-                  <span>{cardCopy.bestTimeBoxText}</span>
-                </div>
-                {cardCopy.altBoxText && (
+              {!cardCopy.isClosed && (
+                <div style={{ ...s.detailStackStyle, marginTop: 0 }}>
                   <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
-                    <Sparkles
+                    <Check
                       size={16}
                       strokeWidth={s.detailIconStroke}
                       color={s.detailIconColor}
@@ -1063,12 +1095,25 @@ export default function HotspotCard({
                       className="shrink-0"
                       aria-hidden="true"
                     />
-                    <span>{cardCopy.altBoxText}</span>
+                    <span>{cardCopy.bestTimeBoxText}</span>
                   </div>
-                )}
-              </div>
+                  {cardCopy.altBoxText && (
+                    <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
+                      <Sparkles
+                        size={16}
+                        strokeWidth={s.detailIconStroke}
+                        color={s.detailIconColor}
+                        style={s.iconRemSize ? { width: s.iconRemSize, height: s.iconRemSize } : undefined}
+                        className="shrink-0"
+                        aria-hidden="true"
+                      />
+                      <span>{cardCopy.altBoxText}</span>
+                    </div>
+                  )}
+                </div>
+              )}
 
-              <div style={{ marginTop: isShortHeight ? '0.625rem' : '0.875rem' }}>
+              <div style={{ marginTop: cardCopy.isClosed ? 0 : isShortHeight ? '0.625rem' : '0.875rem' }}>
                 <a
                   href={cardCopy.directionsUrl}
                   target="_blank"

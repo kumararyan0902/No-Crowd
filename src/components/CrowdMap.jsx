@@ -143,11 +143,13 @@ const STATUS_COLORS = {
     Calm: { rgb: "94, 221, 168", hex: "#5EDDA8" },
     Moderate: { rgb: "234, 185, 58", hex: "#EAB93A" },
     Busy: { rgb: "255, 107, 134", hex: "#FF6B86" },
+    Closed: { rgb: "82, 86, 96", hex: "#525660" },
   },
   brutalist: {
     Calm: { rgb: "134, 239, 172", hex: "#86EFAC" },
     Moderate: { rgb: "165, 180, 252", hex: "#A5B4FC" },
     Busy: { rgb: "232, 121, 249", hex: "#E879F9" },
+    Closed: { rgb: "92, 88, 79", hex: "#5C584F" },
   },
 };
 
@@ -178,6 +180,7 @@ function getStatusLevelForSpot(spot) {
 
 function getStatusHexForSpot(spot, activeTheme) {
   const palette = STATUS_COLORS[activeTheme] || STATUS_COLORS.brutalist;
+  if (spot?.isClosed) return palette.Closed.hex;
   const level = getStatusLevelForSpot(spot);
   return (palette[level] || palette.Calm).hex;
 }

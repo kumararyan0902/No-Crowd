@@ -1,4 +1,5 @@
 import { haversineKm } from './geoHelpers.js';
+import { evaluateOpeningHours } from './openingHours.js';
 
 export const CHIP_GROUPS = ['Sights', 'Markets', 'Travel'];
 export const ALL_FILTER = 'All';
@@ -27,7 +28,7 @@ export function isCrowdHub(spot) {
   return Boolean(spot.isListed) && Number(spot.popularity) >= 3;
 }
 
-function getNextCalmerWindow(spot, selectedDate, selectedHour) {
+function getNextCalmerWindow(spot, selectedDate, selectedHour, openingHoursLib = null) {
   if (!spot) return null;
   const startHour = Math.max(6, Math.floor(Number(selectedHour) || 0));
   if (startHour >= 21) return null;
@@ -40,6 +41,13 @@ function getNextCalmerWindow(spot, selectedDate, selectedHour) {
 
   let laterMinScore = Infinity;
   for (let h = startHour + 1; h <= 21; h++) {
+    if (
+      openingHoursLib &&
+      spot.opening_hours &&
+      evaluateOpeningHours(spot.opening_hours, selectedDate, h, openingHoursLib) === 'closed'
+    ) {
+      continue;
+    }
     const s = computeTimeScore(dayScore, category, h);
     if (s < laterMinScore) laterMinScore = s;
   }
@@ -53,6 +61,8 @@ function getNextCalmerWindow(spot, selectedDate, selectedHour) {
     selectedDate,
     todayStr: selectedDate,
     realCurrentHour: startHour,
+    openingHours: spot.opening_hours,
+    openingHoursLib,
   });
   const windowText = rawBestTime.includes(': ')
     ? rawBestTime.split(': ').slice(1).join(': ').trim()
@@ -408,10 +418,13 @@ export function prepareDistrictPlaces(rawPlaces = [], popularityEntries = null) 
 }
 
 /**
- * Applies selected hour multiplier to dayScoredPlaces (output of scoreHotspots).
+ * Applies selected hour multiplier (and optional Asia/Kolkata opening_hours status)
+ * to dayScoredPlaces (output of scoreHotspots).
  */
-export function applyTimeProfile(dayScoredPlaces = [], selectedTime = '12:00') {
+export function applyTimeProfile(dayScoredPlaces = [], selectedTime = '12:00', options = {}) {
   const hour24 = parseHour24(selectedTime);
+  const selectedDate = options?.selectedDate || null;
+  const openingHoursLib = options?.openingHoursLib || null;
 
   return dayScoredPlaces.map((spot) => {
     const dayScore = Number(spot.crowd_score ?? spot.base_crowd_score ?? 40);
@@ -419,6 +432,11 @@ export function applyTimeProfile(dayScoredPlaces = [], selectedTime = '12:00') {
     const chipGroup = spot.chipGroup || getChipGroup(spot.category);
     const timeScore = computeTimeScore(dayScore, spot.category || profileType, hour24);
     const level = getCrowdLevel(timeScore);
+    const openingStatus =
+      openingHoursLib && selectedDate && spot.opening_hours
+        ? evaluateOpeningHours(spot.opening_hours, selectedDate, hour24, openingHoursLib)
+        : 'unknown';
+    const isClosed = openingStatus === 'closed';
 
     return {
       ...spot,
@@ -427,6 +445,8 @@ export function applyTimeProfile(dayScoredPlaces = [], selectedTime = '12:00') {
       level,
       profileType,
       chipGroup,
+      openingStatus,
+      isClosed,
     };
   });
 }
@@ -440,6 +460,8 @@ export function computeBestTime({
   selectedDate,
   todayStr,
   realCurrentHour = new Date().getHours(),
+  openingHours = null,
+  openingHoursLib = null,
 }) {
   const isToday = Boolean(selectedDate && todayStr && selectedDate === todayStr);
   const labelPrefix = isToday
@@ -455,16 +477,30 @@ export function computeBestTime({
 
   const candidates = [];
   let minScore = Infinity;
+  let sawClosedHour = false;
   for (let h = startHour; h <= endLimit; h++) {
+    if (
+      openingHoursLib &&
+      openingHours &&
+      selectedDate &&
+      evaluateOpeningHours(openingHours, selectedDate, h, openingHoursLib) === 'closed'
+    ) {
+      sawClosedHour = true;
+      continue;
+    }
     const s = computeTimeScore(dayScore, category, h);
     if (s < minScore) minScore = s;
     candidates.push({ hour: h, score: s });
   }
 
+  if (candidates.length === 0) {
+    return `${labelPrefix} closed`;
+  }
+
   const goodThreshold = minScore + 10;
   const goodHours = candidates.filter((c) => c.score <= goodThreshold).map((c) => c.hour);
 
-  if (goodHours.length === candidates.length) {
+  if (goodHours.length === candidates.length && !sawClosedHour) {
     return `${labelPrefix} any time`;
   }
 
@@ -512,7 +548,10 @@ export function findCalmerOption(targetSpot, allTimeScoredPlaces = [], hasPopula
   if (!hasPopularityData) {
     return 'Calmer option: not available yet';
   }
-  if (!targetSpot || targetSpot.level === 'Calm') {
+  if (!targetSpot || targetSpot.isClosed) {
+    return 'Closed at this time';
+  }
+  if (targetSpot.level === 'Calm') {
     return 'Already a calm choice';
   }
 
@@ -522,6 +561,7 @@ export function findCalmerOption(targetSpot, allTimeScoredPlaces = [], hasPopula
   const candidates = [];
   for (const candidate of allTimeScoredPlaces) {
     if (!candidate || candidate.id === targetSpot.id) continue;
+    if (candidate.isClosed) continue;
     if (!candidate.isListed || !candidate.isNamed) continue;
 
     const candProfile = candidate.profileType || getProfileType(candidate.category);
@@ -560,6 +600,7 @@ export function buildPanelSections({
   selectedTime,
   todayStr,
   currentHour = new Date().getHours(),
+  openingHoursLib = null,
 }) {
   if (!hasPopularityData) {
     return {
@@ -584,7 +625,8 @@ export function buildPanelSections({
     (spot) =>
       (activeChip === ALL_FILTER || spot.chipGroup === activeChip) &&
       Boolean(spot.isListed) &&
-      Boolean(spot.isNamed)
+      Boolean(spot.isNamed) &&
+      !spot.isClosed
   );
 
   if (groupListedNamed.length === 0) {
@@ -665,7 +707,7 @@ export function buildPanelSections({
     })
     .map((spot) => ({
       ...spot,
-      nextCalmerTime: getNextCalmerWindow(spot, selectedDate, selectedHour),
+      nextCalmerTime: getNextCalmerWindow(spot, selectedDate, selectedHour, openingHoursLib),
     }))
     .filter((spot) => Boolean(spot.nextCalmerTime))
     .slice(0, 3);
@@ -710,7 +752,11 @@ export function selectHeatmapGlowPlaces(
   if (!Array.isArray(spots) || spots.length === 0) return [];
 
   const valid = spots.filter(
-    (spot) => spot && Number.isFinite(Number(spot.lat)) && Number.isFinite(Number(spot.lng))
+    (spot) =>
+      spot &&
+      !spot.isClosed &&
+      Number.isFinite(Number(spot.lat)) &&
+      Number.isFinite(Number(spot.lng))
   );
   if (valid.length === 0) return [];
 
