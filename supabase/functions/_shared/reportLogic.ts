@@ -2,7 +2,7 @@ import { normalizeIndianState } from './holidaysLogic.ts';
 
 export const MAX_REPORT_BODY_BYTES = 2048;
 export const MAX_REPORT_DISTANCE_METERS = 500;
-export const CURRENT_RULES_VERSION = 'v2';
+export const CURRENT_RULES_VERSION = 'v3';
 
 export const ALLOWED_REPORT_FIELDS: readonly string[] = [
   'district_id',
@@ -22,7 +22,7 @@ export const ALLOWED_REPORT_FIELDS: readonly string[] = [
 
 const ALLOWED_PREDICTED_LEVELS = new Set(['Calm', 'Moderate', 'Busy', 'Super Packed']);
 // Append newer versions here and keep earlier ones so cached clients still work.
-export const ALLOWED_RULES_VERSIONS: readonly string[] = ['v1', 'v2'];
+export const ALLOWED_RULES_VERSIONS: readonly string[] = ['v1', 'v2', 'v3'];
 const ALLOWED_RULES_VERSION_SET = new Set<string>(ALLOWED_RULES_VERSIONS);
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const SYNTHETIC_ID_REGEX = /^(place|popularity-place|temp-spot)-\d+$/;
@@ -342,7 +342,7 @@ export function validateReportPayload(data: Record<string, unknown>): Validation
     if (predictedLevel === 'Super Packed' || scoreToExpectedLevel(predictedScore) !== predictedLevel) {
       return { ok: false, error: 'predicted_level does not match predicted_score' };
     }
-  } else if (rulesVersion === 'v2') {
+  } else if (rulesVersion === 'v2' || rulesVersion === 'v3') {
     if (predictedLevel === 'Super Packed') {
       if (predictedScore !== 100 || !eventResult.value) {
         return { ok: false, error: 'Super Packed requires predicted_score 100 and event_id' };

@@ -1,8 +1,9 @@
 import { scoreHotspots } from './crowdScoring.js';
 import { MEGA_EVENTS } from './megaEvents.js';
 import { applyTimeProfile } from './timeProfiles.js';
+import { getHourlyWeather } from './weatherTypes.js';
 
-export const REPORT_RULES_VERSION = 'v2';
+export const REPORT_RULES_VERSION = 'v3';
 export const DEVICE_ID_STORAGE_KEY = 'nocrowd_device_id';
 
 export function mapPredictedLevelToReportLevel(level) {
@@ -122,11 +123,13 @@ export function computeCurrentKolkataPrediction({
   now = new Date(),
 }) {
   const ist = getCurrentKolkataDateTime(now);
+  const currentWeather = getHourlyWeather(liveAlerts, ist.dateStr, ist.hour24);
   const { scoredHotspots, activeHolidays } = scoreHotspots({
     hotspots: [spot],
     holidays,
     liveAlerts,
     selectedDate: ist.dateStr,
+    selectedHour: ist.hour24,
     districtName,
     todayStr: ist.dateStr,
     megaEvents,
@@ -150,8 +153,8 @@ export function computeCurrentKolkataPrediction({
     holiday_name: matchedHoliday?.holiday_name ? String(matchedHoliday.holiday_name) : null,
     event_id: timeScored?.event_id ?? null,
     rules_version: REPORT_RULES_VERSION,
-    rain_mm: null,
-    temp_c: null,
+    rain_mm: currentWeather.rain_mm,
+    temp_c: currentWeather.temp_c,
     ist,
   };
 }
@@ -176,8 +179,14 @@ export function buildReportPayload({
     predicted_score: prediction.predicted_score,
     predicted_level: prediction.predicted_level,
     rules_version: prediction.rules_version || REPORT_RULES_VERSION,
-    rain_mm: null,
-    temp_c: null,
+    rain_mm:
+      typeof prediction.rain_mm === 'number' && Number.isFinite(prediction.rain_mm)
+        ? prediction.rain_mm
+        : null,
+    temp_c:
+      typeof prediction.temp_c === 'number' && Number.isFinite(prediction.temp_c)
+        ? prediction.temp_c
+        : null,
     holiday_name: prediction.holiday_name ?? null,
     event_id: prediction.event_id ?? null,
     device_id: deviceId,
