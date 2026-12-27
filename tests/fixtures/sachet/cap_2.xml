@@ -1,0 +1,63 @@
+<cap:alert xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+<cap:identifier>IN-1798389444017013_13</cap:identifier>
+<cap:sender>Uttar-Pradesh-SDMA</cap:sender>
+<cap:sent>2026-12-27T22:14:43+05:30</cap:sent>
+<cap:status>Actual</cap:status>
+<cap:msgType>Update</cap:msgType>
+<cap:scope>Public</cap:scope>
+<cap:restriction/>
+<cap:addresses/>
+<cap:note/>
+<cap:references>IMD-Lucknow,IN-1798389444017013_58,2026-12-27T22:07:04+05:30</cap:references>
+<cap:incidents/>
+<cap:info>
+<cap:language>HI</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Moderate Rain</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Severe</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-12-27T22:05:00+05:30</cap:effective>
+<cap:onset>2026-12-27T22:14:43+05:30</cap:onset>
+<cap:expires>2026-12-28T01:05:00+05:30</cap:expires>
+<cap:headline>अगले 3 घंटों के दौरान अमरोहा, बिजनौर, मेरठ, मुरादाबाद, मुजफ्फरनगर, रामपुर, सहारनपुर और शामली के कुछ इलाकों में हल्की से मध्यम बारिश के साथ आंधी-तूफान/बिजली गिरने की संभावना है।</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1798389444017013</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>NW up</cap:areaDesc>
+<cap:altitude>0</cap:altitude>
+<cap:ceiling>0</cap:ceiling>
+</cap:area>
+</cap:info>
+<cap:info>
+<cap:language>en-IN</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Moderate Rain</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Severe</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-12-27T22:05:00+05:30</cap:effective>
+<cap:onset>2026-12-27T22:14:43+05:30</cap:onset>
+<cap:expires>2026-12-28T01:05:00+05:30</cap:expires>
+<cap:headline>Thunderstorm/Lightning with Light to Moderate Rain is possible to occur at a few places over Amroha, Bijnor, Meerut, Moradabad, Muzaffarnagar, Rampur, Saharanpur, Shamli in next 3 hours.</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1798389444017013</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>NW up</cap:areaDesc>
+<cap:altitude>0</cap:altitude>
+<cap:ceiling>0</cap:ceiling>
+</cap:area>
+</cap:info>
+</cap:alert>

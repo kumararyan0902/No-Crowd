@@ -6,3 +6,6 @@ verify_jwt = false
 
 [functions.submit-report]
 verify_jwt = false
+
+[functions.sachet-alerts]
+verify_jwt = false

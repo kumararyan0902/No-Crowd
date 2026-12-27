@@ -390,3 +390,21 @@
     transition: none !important;
   }
 }
+
+/* Display-only NDMA SACHET alert banner positioning (both themes) */
+.sachet-alert-banner {
+  top: calc(var(--edge) + var(--row-h) + var(--chip-row-gap) + var(--chip-h) + 0.75rem);
+  left: var(--edge);
+  width: min(24rem, calc(100vw - var(--card-w) - 3 * var(--edge)));
+}
+
+@media (max-width: 1023.98px) {
+  .sachet-alert-banner {
+    top: calc(var(--topbar-bottom, 7.5rem) + 0.5rem);
+    left: max(var(--edge), env(safe-area-inset-left, 0px));
+    right: max(var(--edge), env(safe-area-inset-right, 0px));
+    width: auto;
+    max-height: 7.5rem;
+    overflow-y: auto;
+  }
+}
