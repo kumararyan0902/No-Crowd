@@ -17,7 +17,7 @@
   --card-pad: 1rem;
   --card-row-gap: 0.25rem;
   --legend-h: 1.8125rem;
-  --legend-w: 10.875rem;
+  --legend-w: 15.5rem;
   --legend-left: 1rem;
   --legend-bottom: 1rem;
   --toggle-w: 4.25rem;
@@ -89,7 +89,7 @@
     --card-pad: 1rem;             /* 14.4px */
     --card-row-gap: 0.25rem;      /* 3.6px */
     --legend-h: 1.8125rem;        /* 26.1px */
-    --legend-w: 10.875rem;        /* 156.6px */
+    --legend-w: 15.5rem;          /* 223.2px */
     --legend-left: 1rem;          /* 14.4px */
     --legend-bottom: 1rem;        /* 14.4px */
     --toggle-w: 4.25rem;          /* 61.2px */
@@ -127,7 +127,7 @@
     --card-pad: 1rem;             /* 14.4px */
     --card-row-gap: 0.25rem;      /* 3.6px */
     --legend-h: 1.8125rem;        /* 26.1px */
-    --legend-w: 10.875rem;        /* 156.6px */
+    --legend-w: 15.5rem;          /* 223.2px */
     --legend-left: 1rem;          /* 14.4px */
     --legend-bottom: 1rem;        /* 14.4px */
     --toggle-w: 4.25rem;          /* 61.2px */
@@ -165,7 +165,7 @@
     --card-pad: 1rem;             /* 14.4px */
     --card-row-gap: 0;            /* 0px */
     --legend-h: 1.8125rem;        /* 26.1px */
-    --legend-w: 10.875rem;        /* 156.6px */
+    --legend-w: 15.5rem;          /* 223.2px */
     --legend-left: 0.75rem;       /* 10.8px */
     --legend-bottom: 0.75rem;     /* 10.8px */
     --toggle-w: 4.25rem;          /* 61.2px */
@@ -205,7 +205,7 @@
     --card-pad: 1rem;             /* 16px */
     --card-row-gap: 0;            /* 0px */
     --legend-h: 1.9375rem;        /* 31px */
-    --legend-w: 10.875rem;        /* 174px */
+    --legend-w: 15.5rem;          /* 248px */
     --legend-left: 0.75rem;       /* 12px */
     --legend-bottom: 0.75rem;     /* 12px */
     --toggle-w: 3.5rem;           /* 56px */
@@ -245,7 +245,7 @@
     --card-pad: 1rem;             /* 16px */
     --card-row-gap: 0;            /* 0px */
     --legend-h: 1.9375rem;        /* 31px */
-    --legend-w: 10.875rem;        /* 174px */
+    --legend-w: 15.5rem;          /* 248px */
     --legend-left: 0.75rem;       /* 12px */
     --legend-bottom: 0.75rem;     /* 12px */
     --toggle-w: 3.5rem;           /* 56px */

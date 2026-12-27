@@ -38,46 +38,48 @@ export default function CrowdLegend() {
     <div className="mobile-bottom-controls fixed z-20 flex items-center justify-between pointer-events-none">
       {theme === 'brutalist' ? (
         <div
-          aria-label="Crowd level legend"
+          aria-label="Crowd level legend: Calm, Moderate, Busy, Super Packed"
+          title="Calm · Moderate · Busy · Super Packed"
           data-surface=""
           className={s.containerClass}
           style={s.containerStyle}
         >
-          <span>Calm</span>
+          <span className="whitespace-nowrap shrink-0">Calm</span>
           <span
             aria-hidden="true"
             style={{
               display: 'inline-block',
-              width: '4rem',
+              width: '3.5rem',
               height: '0.625rem',
               background:
-                'linear-gradient(90deg, var(--calm) 0 33.33%, var(--moderate) 33.33% 66.66%, var(--busy) 66.66% 100%)',
+                'linear-gradient(90deg, var(--calm) 0 25%, var(--moderate) 25% 50%, var(--busy) 50% 75%, var(--super-packed) 75% 100%)',
               flexShrink: 0,
             }}
           />
-          <span>Busy</span>
+          <span className="whitespace-nowrap shrink-0">Super Packed</span>
         </div>
       ) : (
         <div
-          aria-label="Crowd level legend"
+          aria-label="Crowd level legend: Calm, Moderate, Busy, Super Packed"
+          title="Calm · Moderate · Busy · Super Packed"
           data-surface=""
           className={s.containerClass}
           style={{ ...s.containerStyle, gap: '0.5rem' }}
         >
-          <span>Calm</span>
+          <span className="whitespace-nowrap shrink-0">Calm</span>
           <span
             aria-hidden="true"
             style={{
               display: 'inline-block',
-              width: '3.75rem',
+              width: '3.25rem',
               height: '0.5rem',
               borderRadius: '0.25rem',
               background:
-                'linear-gradient(90deg, #5EDDA8 0%, #EAB93A 50%, #FF6B86 100%)',
+                'linear-gradient(90deg, #5EDDA8 0%, #EAB93A 38%, #FF6B86 70%, #C084FC 100%)',
               flexShrink: 0,
             }}
           />
-          <span>Busy</span>
+          <span className="whitespace-nowrap shrink-0">Super Packed</span>
         </div>
       )}
 

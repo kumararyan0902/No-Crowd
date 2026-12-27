@@ -19,6 +19,7 @@ import {
   getStateDistrictKey,
 } from './utils/dateTimeHelpers';
 import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile } from './utils/timeProfiles';
+import { MEGA_EVENTS } from './utils/megaEvents';
 import { buildDistrictCatalog, resolveSingleTargetAlias } from './utils/districtSearch';
 import { getDataIndex } from './services/dataIndex';
 import {
@@ -174,15 +175,19 @@ export default function App() {
     }
     let active = true;
     setOpeningHoursState('loading');
-    loadOpeningHoursLib().then((lib) => {
-      if (!active) return;
-      if (lib) {
-        setOpeningHoursLib(() => lib);
-        setOpeningHoursState('ready');
-      } else {
-        setOpeningHoursState('error');
-      }
-    });
+    loadOpeningHoursLib()
+      .then((lib) => {
+        if (!active) return;
+        if (lib) {
+          setOpeningHoursLib(() => lib);
+          setOpeningHoursState('ready');
+        } else {
+          setOpeningHoursState('error');
+        }
+      })
+      .catch(() => {
+        if (active) setOpeningHoursState('error');
+      });
     return () => {
       active = false;
     };
@@ -202,6 +207,7 @@ export default function App() {
       selectedDate,
       districtName: district?.district_name || '',
       todayStr,
+      megaEvents: MEGA_EVENTS,
     });
   }, [preparedPlaces, holidays, liveAlerts, selectedDate, district, todayStr]);
 

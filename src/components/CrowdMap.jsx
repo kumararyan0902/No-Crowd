@@ -46,6 +46,7 @@ const PLACE_MAP_LAYER_IDS = [
   "heatmap-calm",
   "heatmap-moderate",
   "heatmap-busy",
+  "heatmap-super-packed",
   "status-dots",
   "glow-dots",
   "selected-dot",
@@ -125,7 +126,12 @@ const MODERATE_HEATMAP_FILTER = [
   [">=", ["coalesce", ["get", "timeScore"], 0], 35],
   ["<", ["coalesce", ["get", "timeScore"], 0], 60],
 ];
-const BUSY_HEATMAP_FILTER = [">=", ["coalesce", ["get", "timeScore"], 0], 60];
+const BUSY_HEATMAP_FILTER = [
+  "all",
+  [">=", ["coalesce", ["get", "timeScore"], 0], 60],
+  ["!=", ["get", "level"], "Super Packed"],
+];
+const SUPER_PACKED_HEATMAP_FILTER = ["==", ["get", "level"], "Super Packed"];
 const SHARED_HIT_AREA_RADIUS = [
   "interpolate",
   ["linear"],
@@ -143,12 +149,14 @@ const STATUS_COLORS = {
     Calm: { rgb: "94, 221, 168", hex: "#5EDDA8" },
     Moderate: { rgb: "234, 185, 58", hex: "#EAB93A" },
     Busy: { rgb: "255, 107, 134", hex: "#FF6B86" },
+    "Super Packed": { rgb: "192, 132, 252", hex: "#C084FC" },
     Closed: { rgb: "82, 86, 96", hex: "#525660" },
   },
   brutalist: {
     Calm: { rgb: "134, 239, 172", hex: "#86EFAC" },
     Moderate: { rgb: "165, 180, 252", hex: "#A5B4FC" },
     Busy: { rgb: "232, 121, 249", hex: "#E879F9" },
+    "Super Packed": { rgb: "255, 92, 92", hex: "#FF5C5C" },
     Closed: { rgb: "92, 88, 79", hex: "#5C584F" },
   },
 };
@@ -214,9 +222,13 @@ const MAP_STYLES = {
     calmGlowOpacity: 0.34,
     moderateGlowOpacity: 0.42,
     busyGlowOpacity: 0.5,
+    superPackedGlowOpacity: 0.6,
     calmGlowColor: buildSoftGlowColor(STATUS_COLORS.minimal.Calm.rgb),
     moderateGlowColor: buildSoftGlowColor(STATUS_COLORS.minimal.Moderate.rgb),
     busyGlowColor: buildSoftGlowColor(STATUS_COLORS.minimal.Busy.rgb),
+    superPackedGlowColor: buildSoftGlowColor(
+      STATUS_COLORS.minimal["Super Packed"].rgb,
+    ),
     labelTextColor: "#ECEDEF",
     labelTextHaloColor: "#121317",
     labelTextFont: ["Noto Sans Regular"],
@@ -228,9 +240,13 @@ const MAP_STYLES = {
     calmGlowOpacity: 0.38,
     moderateGlowOpacity: 0.44,
     busyGlowOpacity: 0.52,
+    superPackedGlowOpacity: 0.62,
     calmGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Calm.rgb),
     moderateGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Moderate.rgb),
     busyGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Busy.rgb),
+    superPackedGlowColor: buildSoftGlowColor(
+      STATUS_COLORS.brutalist["Super Packed"].rgb,
+    ),
     labelTextColor: "#F0E6D2",
     labelTextHaloColor: "#141417",
     labelTextFont: ["Noto Sans Bold"],
@@ -619,6 +635,19 @@ export default function CrowdMap({
       );
     }
 
+    if (map.getLayer("heatmap-super-packed")) {
+      map.setPaintProperty(
+        "heatmap-super-packed",
+        "heatmap-opacity",
+        activeStyle.superPackedGlowOpacity,
+      );
+      map.setPaintProperty(
+        "heatmap-super-packed",
+        "heatmap-color",
+        activeStyle.superPackedGlowColor,
+      );
+    }
+
     for (const id of placeLabelIds) {
       if (!map.getLayer(id)) continue;
       for (const [prop, val] of Object.entries(SHARED_PLACE_LABEL_LAYOUT)) {
@@ -941,6 +970,30 @@ export default function CrowdMap({
             1.3,
           ],
           "heatmap-color": activeStyle.busyGlowColor,
+        },
+      });
+      map.addLayer({
+        id: "heatmap-super-packed",
+        type: "heatmap",
+        source: "place-glow-source",
+        filter: SUPER_PACKED_HEATMAP_FILTER,
+        layout: {
+          visibility: "none",
+        },
+        paint: {
+          "heatmap-weight": 1,
+          "heatmap-opacity": activeStyle.superPackedGlowOpacity,
+          "heatmap-radius": GLOW_RADIUS,
+          "heatmap-intensity": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            9,
+            1.1,
+            13,
+            1.4,
+          ],
+          "heatmap-color": activeStyle.superPackedGlowColor,
         },
       });
 
@@ -1577,6 +1630,7 @@ export default function CrowdMap({
         id: spot.id ?? spot.place_name,
         place_name: spot.place_name,
         timeScore: Number(spot.timeScore ?? spot.crowd_score ?? 0),
+        level: getStatusLevelForSpot(spot),
         category: spot.category || "",
         chipGroup: spot.chipGroup || "",
       },

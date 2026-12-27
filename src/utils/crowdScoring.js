@@ -1,4 +1,5 @@
 import { matchesDistrict } from './dateTimeHelpers.js';
+import { resolveMegaEventEffect } from './megaEvents.js';
 
 const WEEKEND_CATEGORIES = new Set(['market', 'beach', 'temple', 'highway', 'sight']);
 const WEATHER_CATEGORIES = new Set(['highway', 'transit']);
@@ -87,6 +88,7 @@ export function scoreHotspots({
   selectedDate = getTodayDateString(),
   districtName = '',
   todayStr = getTodayDateString(),
+  megaEvents = [],
 }) {
   const dateObj = parseLocalDate(selectedDate);
   const dayOfWeek = dateObj.getDay(); // 0=Sun, 5=Fri, 6=Sat
@@ -107,6 +109,7 @@ export function scoreHotspots({
 
   const scored = hotspots.map((spot) => {
     const category = (spot.category || 'market').toLowerCase();
+    const megaEvent = resolveMegaEventEffect(spot, selectedDate, megaEvents);
     let score = Number(spot.base_crowd_score) || 35;
     const reasons = [];
 
@@ -115,18 +118,21 @@ export function scoreHotspots({
       reasons.push({ priority: 2, text: 'Weekend Evening Rush' });
     }
 
-    for (const holiday of activeHolidays) {
-      const cats = Array.isArray(holiday.affected_categories)
-        ? holiday.affected_categories.map((c) => String(c).toLowerCase())
-        : [];
-      if (cats.length === 0 || cats.includes(category)) {
-        const boost = Number(holiday.crowd_boost) || 35;
-        score += boost;
-        reasons.push({
-          priority: 4,
-          text: `Festival Surge: ${holiday.holiday_name}`,
-        });
-        break;
+    // For affected places, a mega event replaces the holiday boost.
+    if (!megaEvent) {
+      for (const holiday of activeHolidays) {
+        const cats = Array.isArray(holiday.affected_categories)
+          ? holiday.affected_categories.map((c) => String(c).toLowerCase())
+          : [];
+        if (cats.length === 0 || cats.includes(category)) {
+          const boost = Number(holiday.crowd_boost) || 35;
+          score += boost;
+          reasons.push({
+            priority: 4,
+            text: `Festival Surge: ${holiday.holiday_name}`,
+          });
+          break;
+        }
       }
     }
 
@@ -145,6 +151,23 @@ export function scoreHotspots({
       reasons.push({
         priority: 3,
         text: cleanTitle.length === 52 ? `${cleanTitle}...` : cleanTitle,
+      });
+    }
+
+    if (megaEvent?.isSuperPacked) {
+      score = 98;
+      reasons.push({
+        priority: 5,
+        text: `Mega Event: ${megaEvent.name}`,
+      });
+    } else if (megaEvent?.multiplier) {
+      score = Math.round(score * megaEvent.multiplier);
+      reasons.push({
+        priority: 4,
+        text:
+          megaEvent.kind === 'hub_return'
+            ? `Post-Event Return: ${megaEvent.name}`
+            : `Mega Event Route: ${megaEvent.name}`,
       });
     }
 
@@ -167,6 +190,8 @@ export function scoreHotspots({
       crowd_score: finalScore,
       tier,
       reason: primaryReason,
+      megaEvent: megaEvent || null,
+      event_id: megaEvent?.id || null,
     };
   });
 

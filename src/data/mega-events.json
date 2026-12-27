@@ -1,0 +1,44 @@
+[
+  {
+    "id": "puri-new-year-2027",
+    "name": "Puri New Year Rush",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-03",
+    "venues": [
+      {
+        "name": "Jagannath Temple",
+        "lat": 19.804765,
+        "lng": 85.8180771,
+        "radius_km": 0.5
+      }
+    ],
+    "route_hubs": [
+      {
+        "name": "Puri Beach",
+        "lat": 19.800287489705532,
+        "lng": 85.84375434054706,
+        "radius_km": 1
+      },
+      {
+        "name": "Puri Railway Station",
+        "lat": 19.8079337,
+        "lng": 85.8377905,
+        "radius_km": 0.5
+      },
+      {
+        "name": "Puri Bus Stand",
+        "lat": 19.8147662,
+        "lng": 85.8391133,
+        "radius_km": 0.5
+      },
+      {
+        "name": "Swargadwar Market",
+        "lat": 19.79478022846069,
+        "lng": 85.8147254819937,
+        "radius_km": 0.5
+      }
+    ],
+    "return_days": 1,
+    "source_url": "https://odishatv.in/odisha/puri-srimandir-gears-up-for-new-year-rush-special-darshan-arrangements-from-dec-31-to-jan-3-12946907"
+  }
+]

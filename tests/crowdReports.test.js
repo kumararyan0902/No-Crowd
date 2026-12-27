@@ -230,7 +230,60 @@ test('validateReportPayload validates strict report contract and rejects invalid
     false
   );
   assert.equal(reportLogic.validateReportPayload({ ...base, rules_version: 'v99' }).ok, false);
-  assert.deepEqual(reportLogic.ALLOWED_RULES_VERSIONS, ['v1']);
+  assert.deepEqual(reportLogic.ALLOWED_RULES_VERSIONS, ['v1', 'v2']);
+  assert.equal(reportLogic.CURRENT_RULES_VERSION, 'v2');
+  // v1 rejects Super Packed; v2 allows Super Packed only with predicted_score=100 and event_id
+  assert.equal(
+    reportLogic.validateReportPayload({
+      ...base,
+      rules_version: 'v1',
+      predicted_score: 100,
+      predicted_level: 'Super Packed',
+      event_id: 'puri-new-year-2027',
+    }).ok,
+    false
+  );
+  const superPackedOk = reportLogic.validateReportPayload({
+    ...base,
+    rules_version: 'v2',
+    predicted_score: 100,
+    predicted_level: 'Super Packed',
+    reported_level: 2,
+    event_id: 'puri-new-year-2027',
+  });
+  assert.equal(superPackedOk.ok, true);
+  assert.equal(superPackedOk.value.predicted_level, 'Super Packed');
+  assert.equal(superPackedOk.value.event_id, 'puri-new-year-2027');
+  assert.equal(
+    reportLogic.validateReportPayload({
+      ...base,
+      rules_version: 'v2',
+      predicted_score: 90,
+      predicted_level: 'Super Packed',
+      event_id: 'puri-new-year-2027',
+    }).ok,
+    false
+  );
+  assert.equal(
+    reportLogic.validateReportPayload({
+      ...base,
+      rules_version: 'v2',
+      predicted_score: 100,
+      predicted_level: 'Super Packed',
+      event_id: null,
+    }).ok,
+    false
+  );
+  assert.equal(
+    reportLogic.validateReportPayload({
+      ...base,
+      rules_version: 'v2',
+      predicted_score: 75,
+      predicted_level: 'Busy',
+      event_id: 'puri-new-year-2027',
+    }).ok,
+    true
+  );
   assert.equal(reportLogic.validateReportPayload({ ...base, place_key: 'place-0' }).ok, false);
   assert.equal(
     reportLogic.validateReportPayload({ ...base, place_key: 'popularity-place-2' }).ok,
@@ -325,7 +378,7 @@ test('computeCurrentKolkataPrediction computes current IST score independent of 
   assert.equal(predWithHoliday.event_id, null);
   assert.equal(predWithHoliday.rain_mm, null);
   assert.equal(predWithHoliday.temp_c, null);
-  assert.equal(predWithHoliday.rules_version, 'v1');
+  assert.equal(predWithHoliday.rules_version, 'v2');
 
   // Holiday only targeting temple must not set holiday_name on a market spot
   const predNoMatch = computeCurrentKolkataPrediction({

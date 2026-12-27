@@ -1,8 +1,15 @@
 import { scoreHotspots } from './crowdScoring.js';
+import { MEGA_EVENTS } from './megaEvents.js';
 import { applyTimeProfile } from './timeProfiles.js';
 
-export const REPORT_RULES_VERSION = 'v1';
+export const REPORT_RULES_VERSION = 'v2';
 export const DEVICE_ID_STORAGE_KEY = 'nocrowd_device_id';
+
+export function mapPredictedLevelToReportLevel(level) {
+  if (level === 'Super Packed' || level === 'Busy') return 2;
+  if (level === 'Moderate') return 1;
+  return 0;
+}
 
 export const REPORT_LEVEL_OPTIONS = [
   { level: 0, label: 'Calm' },
@@ -111,6 +118,7 @@ export function computeCurrentKolkataPrediction({
   holidays = [],
   liveAlerts = null,
   districtName = '',
+  megaEvents = MEGA_EVENTS,
   now = new Date(),
 }) {
   const ist = getCurrentKolkataDateTime(now);
@@ -121,22 +129,26 @@ export function computeCurrentKolkataPrediction({
     selectedDate: ist.dateStr,
     districtName,
     todayStr: ist.dateStr,
+    megaEvents,
   });
 
   const [timeScored] = applyTimeProfile(scoredHotspots, ist.timeStr);
   const category = String(spot?.category || 'market').toLowerCase();
-  const matchedHoliday = (activeHolidays || []).find((h) => {
-    const cats = Array.isArray(h?.affected_categories)
-      ? h.affected_categories.map((c) => String(c).toLowerCase())
-      : [];
-    return cats.length === 0 || cats.includes(category);
-  });
+  const hasMegaEvent = Boolean(timeScored?.megaEvent);
+  const matchedHoliday = hasMegaEvent
+    ? null
+    : (activeHolidays || []).find((h) => {
+        const cats = Array.isArray(h?.affected_categories)
+          ? h.affected_categories.map((c) => String(c).toLowerCase())
+          : [];
+        return cats.length === 0 || cats.includes(category);
+      });
 
   return {
     predicted_score: Number(timeScored?.timeScore ?? 0),
     predicted_level: timeScored?.level || 'Calm',
     holiday_name: matchedHoliday?.holiday_name ? String(matchedHoliday.holiday_name) : null,
-    event_id: null,
+    event_id: timeScored?.event_id ?? null,
     rules_version: REPORT_RULES_VERSION,
     rain_mm: null,
     temp_c: null,

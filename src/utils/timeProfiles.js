@@ -29,7 +29,7 @@ export function isCrowdHub(spot) {
 }
 
 function getNextCalmerWindow(spot, selectedDate, selectedHour, openingHoursLib = null) {
-  if (!spot) return null;
+  if (!spot || spot.megaEvent?.isSuperPacked) return null;
   const startHour = Math.max(6, Math.floor(Number(selectedHour) || 0));
   if (startHour >= 21) return null;
 
@@ -430,8 +430,11 @@ export function applyTimeProfile(dayScoredPlaces = [], selectedTime = '12:00', o
     const dayScore = Number(spot.crowd_score ?? spot.base_crowd_score ?? 40);
     const profileType = spot.profileType || getProfileType(spot.category);
     const chipGroup = spot.chipGroup || getChipGroup(spot.category);
-    const timeScore = computeTimeScore(dayScore, spot.category || profileType, hour24);
-    const level = getCrowdLevel(timeScore);
+    const isSuperPacked = Boolean(spot.megaEvent?.isSuperPacked);
+    const timeScore = isSuperPacked
+      ? 100
+      : computeTimeScore(dayScore, spot.category || profileType, hour24);
+    const level = isSuperPacked ? 'Super Packed' : getCrowdLevel(timeScore);
     const openingStatus =
       openingHoursLib && selectedDate && spot.opening_hours
         ? evaluateOpeningHours(spot.opening_hours, selectedDate, hour24, openingHoursLib)
@@ -462,11 +465,16 @@ export function computeBestTime({
   realCurrentHour = new Date().getHours(),
   openingHours = null,
   openingHoursLib = null,
+  isMegaEventVenue = false,
 }) {
   const isToday = Boolean(selectedDate && todayStr && selectedDate === todayStr);
   const labelPrefix = isToday
     ? 'Best time today:'
     : `Best time on ${formatWeekdayShort(selectedDate)}:`;
+
+  if (isMegaEventVenue) {
+    return `${labelPrefix} peak crowds all day`;
+  }
 
   const startHour = isToday ? Math.max(6, Math.floor(Number(realCurrentHour))) : 6;
   const endLimit = 21;
@@ -643,7 +651,12 @@ export function buildPanelSections({
   }
 
   const busiestRows = [...groupListedNamed]
-    .filter((spot) => spot.level === 'Busy' || spot.level === 'Moderate')
+    .filter(
+      (spot) =>
+        spot.level === 'Super Packed' ||
+        spot.level === 'Busy' ||
+        spot.level === 'Moderate'
+    )
     .sort((a, b) => {
       if (b.timeScore !== a.timeScore) return b.timeScore - a.timeScore;
       return String(a.place_name).localeCompare(String(b.place_name));
@@ -789,9 +802,9 @@ export function selectHeatmapGlowPlaces(
   const picked = [];
   const pickedKeys = new Set();
 
-  // Always include crowd hubs
+  // Always include crowd hubs and Super Packed mega-event venues
   for (const spot of ranked) {
-    if (!isCrowdHub(spot)) continue;
+    if (!isCrowdHub(spot) && spot.level !== 'Super Packed') continue;
     const key = getKey(spot);
     if (pickedKeys.has(key)) continue;
     pickedKeys.add(key);

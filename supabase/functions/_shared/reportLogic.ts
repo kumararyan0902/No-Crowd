@@ -2,7 +2,7 @@ import { normalizeIndianState } from './holidaysLogic.ts';
 
 export const MAX_REPORT_BODY_BYTES = 2048;
 export const MAX_REPORT_DISTANCE_METERS = 500;
-export const CURRENT_RULES_VERSION = 'v1';
+export const CURRENT_RULES_VERSION = 'v2';
 
 export const ALLOWED_REPORT_FIELDS: readonly string[] = [
   'district_id',
@@ -20,9 +20,9 @@ export const ALLOWED_REPORT_FIELDS: readonly string[] = [
   'user_lng',
 ];
 
-const ALLOWED_PREDICTED_LEVELS = new Set(['Calm', 'Moderate', 'Busy']);
+const ALLOWED_PREDICTED_LEVELS = new Set(['Calm', 'Moderate', 'Busy', 'Super Packed']);
 // Append newer versions here and keep earlier ones so cached clients still work.
-export const ALLOWED_RULES_VERSIONS: readonly string[] = ['v1'];
+export const ALLOWED_RULES_VERSIONS: readonly string[] = ['v1', 'v2'];
 const ALLOWED_RULES_VERSION_SET = new Set<string>(ALLOWED_RULES_VERSIONS);
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const SYNTHETIC_ID_REGEX = /^(place|popularity-place|temp-spot)-\d+$/;
@@ -247,7 +247,7 @@ export interface ValidatedReportPayload {
   place_key: string;
   reported_level: 0 | 1 | 2;
   predicted_score: number;
-  predicted_level: 'Calm' | 'Moderate' | 'Busy';
+  predicted_level: 'Calm' | 'Moderate' | 'Busy' | 'Super Packed';
   rules_version: string;
   rain_mm: number | null;
   temp_c: number | null;
@@ -335,8 +335,21 @@ export function validateReportPayload(data: Record<string, unknown>): Validation
     return { ok: false, error: 'Invalid rules_version' };
   }
 
-  if (rulesVersion === 'v1' && scoreToExpectedLevel(predictedScore) !== predictedLevel) {
-    return { ok: false, error: 'predicted_level does not match predicted_score' };
+  const eventResult = readNullableText(data.event_id, 'event_id', 100);
+  if (!eventResult.ok) return eventResult;
+
+  if (rulesVersion === 'v1') {
+    if (predictedLevel === 'Super Packed' || scoreToExpectedLevel(predictedScore) !== predictedLevel) {
+      return { ok: false, error: 'predicted_level does not match predicted_score' };
+    }
+  } else if (rulesVersion === 'v2') {
+    if (predictedLevel === 'Super Packed') {
+      if (predictedScore !== 100 || !eventResult.value) {
+        return { ok: false, error: 'Super Packed requires predicted_score 100 and event_id' };
+      }
+    } else if (scoreToExpectedLevel(predictedScore) !== predictedLevel) {
+      return { ok: false, error: 'predicted_level does not match predicted_score' };
+    }
   }
 
   const rainResult = readNullableNumber(data.rain_mm, 'rain_mm', 0, 1000);
@@ -347,9 +360,6 @@ export function validateReportPayload(data: Record<string, unknown>): Validation
 
   const holidayResult = readNullableText(data.holiday_name, 'holiday_name', 200);
   if (!holidayResult.ok) return holidayResult;
-
-  const eventResult = readNullableText(data.event_id, 'event_id', 100);
-  if (!eventResult.ok) return eventResult;
 
   const deviceId = typeof data.device_id === 'string' ? data.device_id.trim().toLowerCase() : '';
   if (!UUID_REGEX.test(deviceId)) {
@@ -382,7 +392,7 @@ export function validateReportPayload(data: Record<string, unknown>): Validation
       place_key: placeKey,
       reported_level: reportedLevel as 0 | 1 | 2,
       predicted_score: predictedScore,
-      predicted_level: predictedLevel as 'Calm' | 'Moderate' | 'Busy',
+      predicted_level: predictedLevel as 'Calm' | 'Moderate' | 'Busy' | 'Super Packed',
       rules_version: rulesVersion,
       rain_mm: rainResult.value,
       temp_c: tempResult.value,
