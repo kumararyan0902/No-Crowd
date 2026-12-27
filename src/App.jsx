@@ -1,4 +1,4 @@
-import { useState, useEffect, useLayoutEffect, useMemo, useCallback, useRef } from 'react';
+import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import CrowdMap from './components/CrowdMap';
 import CommandPill from './components/CommandPill';
 import CategoryChips from './components/CategoryChips';
@@ -606,53 +606,6 @@ export default function App() {
   }, [aboutOpen, activeHotspot, pendingMobileSpot]);
 
   const isMobileSheetHidden = Boolean(activeScoredHotspot) || Boolean(pendingMobileSpot);
-  const mobileSheetState = isMobileSheetHidden ? 'hidden' : sheetPref;
-
-  // Keep mobile Legend and MapLibre attribution synced cleanly 8px above visible sheet top (or 12px + safe area when hidden)
-  useLayoutEffect(() => {
-    if (viewMode !== 'district' || typeof document === 'undefined') return undefined;
-
-    const updateDockClearance = () => {
-      if (window.innerWidth >= 1024) return;
-      const isCompactMobile = window.innerWidth <= 767;
-      if (mobileSheetState === 'hidden') {
-        document.documentElement.style.setProperty(
-          '--mobile-dock-clearance',
-          isCompactMobile ? '12px' : 'calc(12px + env(safe-area-inset-bottom, 0px))'
-        );
-        return;
-      }
-      if (mobileSheetState === 'collapsed') {
-        document.documentElement.style.setProperty(
-          '--mobile-dock-clearance',
-          isCompactMobile ? '64px' : 'calc(64px + env(safe-area-inset-bottom, 0px))'
-        );
-        return;
-      }
-      const dockEl = document.querySelector('[data-mobile-bottom-dock="sheet"]');
-      const dockHeight = dockEl ? Math.round(dockEl.getBoundingClientRect().height) : 280;
-      document.documentElement.style.setProperty(
-        '--mobile-dock-clearance',
-        `${dockHeight + 8}px`
-      );
-    };
-
-    updateDockClearance();
-    window.addEventListener('resize', updateDockClearance);
-    const dockEl = document.querySelector('[data-mobile-bottom-dock="sheet"]');
-    const observer =
-      typeof ResizeObserver !== 'undefined' && dockEl
-        ? new ResizeObserver(() => updateDockClearance())
-        : null;
-    if (observer && dockEl) {
-      observer.observe(dockEl);
-    }
-
-    return () => {
-      window.removeEventListener('resize', updateDockClearance);
-      observer?.disconnect();
-    };
-  }, [viewMode, mobileSheetState, scoredHotspots, activeChip, hasPopularityData, theme]);
 
   return (
     <main
