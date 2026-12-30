@@ -559,9 +559,13 @@ test('004_crowd_reports SQL and submit-report Edge Function uphold security and 
   assert.match(configSrc, /\[functions\.submit-report\]\s*verify_jwt\s*=\s*false/);
 });
 
-test('HotspotCard renders exact Phase 2 copy, guards visibility, and requests location only on button click', () => {
+test('SuggestModal and HotspotCard uphold Phase 2 crowd-report copy, guards, and location-on-click', () => {
   const cardSrc = fs.readFileSync(
     path.join(repoRoot, 'src/components/HotspotCard.jsx'),
+    'utf8'
+  );
+  const modalSrc = fs.readFileSync(
+    path.join(repoRoot, 'src/components/SuggestModal.jsx'),
     'utf8'
   );
   const serviceSrc = fs.readFileSync(
@@ -570,32 +574,34 @@ test('HotspotCard renders exact Phase 2 copy, guards visibility, and requests lo
   );
   const appSrc = fs.readFileSync(path.join(repoRoot, 'src/App.jsx'), 'utf8');
 
-  assert.match(cardSrc, /How crowded is it right now\?/);
-  assert.match(cardSrc, /Anonymous\. Location is only used to check you are nearby\./);
+  // Phase 4 moved inline report controls off HotspotCard into SuggestModal behind Suggest.
+  assert.doesNotMatch(cardSrc, /How crowded is it right now\?/);
+  assert.match(cardSrc, /Suggest/);
+  assert.match(modalSrc, /How busy is it now\?/);
+  assert.match(modalSrc, /Anonymous\. Location is only used to check you are nearby\./);
   assert.equal(REPORT_MESSAGES.saved, 'Thanks! Report saved.');
   assert.equal(REPORT_MESSAGES.location_denied, 'Allow location to report.');
   assert.equal(REPORT_MESSAGES.too_far, 'You need to be near this place to report.');
   assert.equal(REPORT_MESSAGES.rate_limited, 'You have already reported. Try again later.');
   assert.equal(REPORT_MESSAGES.error, 'Could not save. Please try again.');
 
-  // Rendered in both desktop and mobile branches, guarded by canReport
-  assert.equal((cardSrc.match(/\{reportSection\}/g) || []).length, 2);
-  assert.match(cardSrc, /const reportSection = canReport \?/);
-  assert.match(cardSrc, /disabled=\{isSubmittingReport\}/);
+  // Guarded by canSubmitCrowdReport and disabled while submitting
+  assert.match(modalSrc, /canReportAtSpot\(/);
+  assert.match(modalSrc, /disabled=\{isSubmittingReport\}/);
 
-  // Location requested only inside handleSubmitReport (never inside useEffect)
-  const effectBlocks = cardSrc.split('useEffect(').slice(1);
+  // Location requested only inside handleSubmitCrowdReport (never inside useEffect)
+  const effectBlocks = modalSrc.split('useEffect(').slice(1);
   for (const block of effectBlocks) {
     assert.doesNotMatch(block.split('}, [')[0], /requestUserLocation/);
   }
-  assert.match(cardSrc, /const handleSubmitReport = async[\s\S]*requestUserLocation\(\)/);
+  assert.match(modalSrc, /const handleSubmitCrowdReport = async[\s\S]*requestUserLocation\(\)/);
 
   // No browser direct inserts into crowd_reports
-  assert.doesNotMatch(cardSrc + serviceSrc + appSrc, /\.from\(['"]crowd_reports['"]\)/);
+  assert.doesNotMatch(cardSrc + modalSrc + serviceSrc + appSrc, /\.from\(['"]crowd_reports['"]\)/);
 
   // App tracks IST-year holidays independently of picker year and passes hasRichPlaces
   assert.match(appSrc, /currentIstHolidays/);
   assert.match(appSrc, /onResolveCurrentIstHolidays=\{resolveCurrentIstHolidays\}/);
   assert.match(appSrc, /hasRichPlaces=\{hasRichPlaces\}/);
-  assert.match(cardSrc, /canReportAtSpot\(district,\s*hotspot,\s*Boolean\(supabase\),\s*hasRichPlaces\)/);
+  assert.match(modalSrc, /canReportAtSpot\([\s\S]*Boolean\(supabase\),\s*hasRichPlaces/);
 });

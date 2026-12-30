@@ -14,18 +14,6 @@ import {
   DEFAULT_PLACE_CARD_HEIGHT,
   PLACE_CARD_WIDTH,
 } from '../utils/placeCardLayout';
-import {
-  buildReportPayload,
-  canReportAtSpot,
-  computeCurrentKolkataPrediction,
-  getCurrentKolkataDateTime,
-  getOrCreateDeviceId,
-  REPORT_LEVEL_OPTIONS,
-  REPORT_MESSAGES,
-} from '../utils/crowdReport';
-import { evaluateOpeningHoursAtInstant } from '../utils/openingHours';
-import { requestUserLocation, submitCrowdReport } from '../services/crowdReportService';
-import { supabase } from '../services/supabaseClient';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 const STYLES = {
@@ -536,19 +524,15 @@ function prefersReducedMotion() {
 
 export default function HotspotCard({
   hotspot,
-  district,
-  hasRichPlaces = false,
-  liveAlerts,
-  openingHoursLib = null,
-  openingHoursPending = false,
-  onResolveCurrentIstHolidays,
   screenPoint,
   timeScoredHotspots,
   hasPopularityData,
   selectedDate,
   selectedTime,
   todayStr,
+  openingHoursLib = null,
   onRequestPan,
+  onOpenSuggest,
 }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
@@ -567,87 +551,14 @@ export default function HotspotCard({
   );
   const [safeInsets, setSafeInsets] = useState({ top: 0, right: 0, bottom: 0, left: 0 });
   const [mobileObstacles, setMobileObstacles] = useState([]);
-  const [isSubmittingReport, setIsSubmittingReport] = useState(false);
-  const [reportFeedback, setReportFeedback] = useState(null);
 
   const hotspotKey = hotspot ? `${hotspot.id ?? ''}::${hotspot.place_name ?? ''}` : '';
   const hasScreenPoint = Boolean(screenPoint);
-  const activeHotspotKeyRef = useRef(hotspotKey);
-  activeHotspotKeyRef.current = hotspotKey;
-  const hasPlaceHours = Boolean(
-    hotspot && typeof hotspot.opening_hours === 'string' && hotspot.opening_hours.trim()
-  );
-  const isClosedNow = Boolean(
-    hasPlaceHours &&
-      openingHoursLib &&
-      evaluateOpeningHoursAtInstant(hotspot.opening_hours, new Date(), openingHoursLib) ===
-        'closed'
-  );
-  const isHoursPendingForSpot = hasPlaceHours && openingHoursPending;
-  const canReport =
-    canReportAtSpot(district, hotspot, Boolean(supabase), hasRichPlaces) &&
-    !isClosedNow &&
-    !isHoursPendingForSpot;
 
-  // Reset mobile accordion collapsed state and report feedback whenever a new place card opens
+  // Reset mobile accordion collapsed state whenever a new place card opens
   useEffect(() => {
     setIsMobileExpanded(false);
-    setIsSubmittingReport(false);
-    setReportFeedback(null);
   }, [hotspotKey]);
-
-  const handleSubmitReport = async (reportedLevel) => {
-    if (!canReport || isSubmittingReport || !hotspot || !district) return;
-    const submitSpotKey = activeHotspotKeyRef.current;
-    setIsSubmittingReport(true);
-    setReportFeedback(null);
-
-    try {
-      const location = await requestUserLocation();
-      if (activeHotspotKeyRef.current !== submitSpotKey) return;
-      if (!location.ok) {
-        setReportFeedback({ status: 'location_denied', message: REPORT_MESSAGES.location_denied });
-        return;
-      }
-
-      const now = new Date();
-      const ist = getCurrentKolkataDateTime(now);
-      const istHolidays = onResolveCurrentIstHolidays
-        ? await onResolveCurrentIstHolidays(ist.year)
-        : [];
-      if (activeHotspotKeyRef.current !== submitSpotKey) return;
-
-      const prediction = computeCurrentKolkataPrediction({
-        spot: hotspot,
-        holidays: istHolidays,
-        liveAlerts,
-        districtName: district.district_name || '',
-        now,
-      });
-
-      const deviceId = getOrCreateDeviceId();
-      const payload = buildReportPayload({
-        districtId: district.id,
-        spot: hotspot,
-        reportedLevel,
-        prediction,
-        deviceId,
-        userLat: location.lat,
-        userLng: location.lng,
-      });
-
-      const result = await submitCrowdReport(payload);
-      if (activeHotspotKeyRef.current !== submitSpotKey) return;
-      setReportFeedback(result);
-    } catch {
-      if (activeHotspotKeyRef.current !== submitSpotKey) return;
-      setReportFeedback({ status: 'error', message: REPORT_MESSAGES.error });
-    } finally {
-      if (activeHotspotKeyRef.current === submitSpotKey) {
-        setIsSubmittingReport(false);
-      }
-    }
-  };
 
   useLayoutEffect(() => {
     const updateMetrics = () => {
@@ -691,7 +602,7 @@ export default function HotspotCard({
     updateMetrics();
     window.addEventListener('resize', updateMetrics);
     return () => window.removeEventListener('resize', updateMetrics);
-  }, [hotspot, hasScreenPoint, theme, timeScoredHotspots, isMobileExpanded, canReport, reportFeedback, isSubmittingReport, openingHoursLib]);
+  }, [hotspot, hasScreenPoint, theme, timeScoredHotspots, isMobileExpanded, openingHoursLib]);
 
   const cardCopy = useMemo(() => {
     if (!hotspot) return null;
@@ -776,61 +687,29 @@ export default function HotspotCard({
   const reducedMotion = prefersReducedMotion();
   const activeTagStyle = s.tagStyles?.[cardCopy.level] || s.tagStyles?.Calm || {};
 
-  const reportSection = canReport ? (
+  const reportSection = (
     <div
-      data-report-section="true"
+      data-suggest-section="true"
       onClick={(e) => e.stopPropagation()}
       onPointerDown={(e) => e.stopPropagation()}
       style={{ ...s.reportDividerStyle, height: 'auto' }}
     >
-      <p style={s.reportHeadingStyle}>How crowded is it right now?</p>
-      <div
-        role="group"
-        aria-label="Report current crowd level"
-        className="flex items-stretch gap-[0.375rem]"
+      <button
+        type="button"
+        data-card-suggest-btn="true"
+        onClick={(e) => onOpenSuggest?.(hotspot, e.currentTarget)}
+        style={{
+          ...s.reportBtnBaseStyle,
+          width: '100%',
+          minHeight: isDesktop ? '2.25rem' : '2.75rem',
+          fontSize: '0.8125rem',
+          cursor: 'pointer',
+        }}
       >
-        {REPORT_LEVEL_OPTIONS.map(({ level, label }) => (
-          <button
-            key={level}
-            type="button"
-            disabled={isSubmittingReport}
-            onClick={() => handleSubmitReport(level)}
-            style={{
-              ...s.reportBtnBaseStyle,
-              ...(s.reportBtnLevelStyles?.[label] || {}),
-              flex: '1 0 auto',
-              minHeight: isDesktop ? '2.25rem' : '2.75rem',
-              opacity: isSubmittingReport ? 0.55 : 1,
-              cursor: isSubmittingReport ? 'not-allowed' : 'pointer',
-            }}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
-      <p style={s.reportNoteStyle}>
-        Anonymous. Location is only used to check you are nearby.
-      </p>
-      {reportFeedback?.message && (
-        <p
-          role="status"
-          aria-live="polite"
-          data-report-status={reportFeedback.status}
-          style={{
-            ...s.reportNoteStyle,
-            marginTop: '0.375rem',
-            fontWeight: 600,
-            color:
-              reportFeedback.status === 'saved'
-                ? s.reportSavedColor
-                : s.reportErrorColor,
-          }}
-        >
-          {reportFeedback.message}
-        </p>
-      )}
+        Suggest
+      </button>
     </div>
-  ) : null;
+  );
 
   if (isDesktop) {
     const effectiveCardWidth =

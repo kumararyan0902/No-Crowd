@@ -8,6 +8,7 @@ import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
+import SuggestModal from './components/SuggestModal';
 import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
 import ThemeSlider from './components/ThemeSlider';
@@ -109,6 +110,10 @@ export default function App() {
   const pendingMobileFlyNonceRef = useRef(null);
   const [panRequest, setPanRequest] = useState(null);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [suggestOpen, setSuggestOpen] = useState(false);
+  const [isPickingSuggestionPoint, setIsPickingSuggestionPoint] = useState(false);
+  const [suggestionDraft, setSuggestionDraft] = useState(null);
+  const suggestTriggerRef = useRef(null);
 
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
@@ -961,6 +966,9 @@ export default function App() {
     setSearchFeedbackMessage('');
     setNeighboursData([]);
     setSwitchError(null);
+    setSuggestOpen(false);
+    setIsPickingSuggestionPoint(false);
+    setSuggestionDraft(null);
     setActiveHotspot(null);
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
@@ -1080,6 +1088,59 @@ export default function App() {
     [district, currentIstHolidays]
   );
 
+  const handleOpenSuggest = useCallback(
+    (spot = null, triggerEl = null) => {
+      suggestTriggerRef.current =
+        triggerEl || (typeof document !== 'undefined' ? document.activeElement : null);
+      const placeRef = spot ? getPlaceKey(spot) : '';
+      setSuggestionDraft({
+        type: spot ? 'crowd_report' : 'missing_place',
+        title: '',
+        category: spot ? '' : 'Sights',
+        placeRef: placeRef || '',
+        placeName: spot?.place_name || '',
+        spot: spot || null,
+        lat: spot && Number.isFinite(Number(spot.lat)) ? Number(spot.lat) : null,
+        lng: spot && Number.isFinite(Number(spot.lng)) ? Number(spot.lng) : null,
+        details: '',
+        duration: 'today',
+      });
+      setIsPickingSuggestionPoint(false);
+      setSuggestOpen(true);
+    },
+    []
+  );
+
+  const handleCloseSuggest = useCallback(() => {
+    setSuggestOpen(false);
+    setIsPickingSuggestionPoint(false);
+    const trigger = suggestTriggerRef.current;
+    suggestTriggerRef.current = null;
+    if (trigger && typeof trigger.focus === 'function') {
+      requestAnimationFrame(() => trigger.focus());
+    }
+  }, []);
+
+  const handlePickSuggestionPoint = useCallback(({ lat, lng }) => {
+    setSuggestionDraft((prev) =>
+      prev
+        ? {
+            ...prev,
+            lat: Number(lat),
+            lng: Number(lng),
+            ...(prev.type === 'sudden_event'
+              ? { spot: null, placeRef: '', placeName: '' }
+              : {}),
+          }
+        : prev
+    );
+    setIsPickingSuggestionPoint(false);
+  }, []);
+
+  const handleCancelPickSuggestionPoint = useCallback(() => {
+    setIsPickingSuggestionPoint(false);
+  }, []);
+
   const handleOpenAbout = () => {
     setAboutOpen(true);
   };
@@ -1092,7 +1153,11 @@ export default function App() {
   useEffect(() => {
     const onKeyDown = (e) => {
       if (e.key !== 'Escape') return;
-      if (aboutOpen) {
+      if (isPickingSuggestionPoint) {
+        setIsPickingSuggestionPoint(false);
+      } else if (suggestOpen) {
+        handleCloseSuggest();
+      } else if (aboutOpen) {
         setAboutOpen(false);
       } else if (activeHotspot || pendingMobileSpot) {
         pendingMobileFlyNonceRef.current = null;
@@ -1103,7 +1168,7 @@ export default function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [aboutOpen, activeHotspot, pendingMobileSpot]);
+  }, [aboutOpen, activeHotspot, pendingMobileSpot, suggestOpen, isPickingSuggestionPoint, handleCloseSuggest]);
 
   const isMobileSheetHidden = Boolean(activeScoredHotspot) || Boolean(pendingMobileSpot);
 
@@ -1124,6 +1189,17 @@ export default function App() {
           flyToTarget={flyToTarget}
           panRequest={panRequest}
           tempPin={tempPin}
+          pickedPoint={
+            suggestOpen &&
+            suggestionDraft &&
+            suggestionDraft.lat != null &&
+            suggestionDraft.lng != null &&
+            !suggestionDraft.spot
+              ? { lat: Number(suggestionDraft.lat), lng: Number(suggestionDraft.lng) }
+              : null
+          }
+          isPickingPoint={isPickingSuggestionPoint}
+          onPickPoint={handlePickSuggestionPoint}
           neighboursData={neighboursData}
           focusedNeighbourKey={focusedNeighbourKey}
           onSelectNeighbour={handleSelectNeighbour}
@@ -1210,6 +1286,113 @@ export default function App() {
             }
           />
 
+          {!isPickingSuggestionPoint && (
+            <button
+              type="button"
+              data-district-suggest-btn="true"
+              onClick={(e) => handleOpenSuggest(null, e.currentTarget)}
+              aria-label="Suggest a fix for the map"
+              className="fixed z-20 cursor-pointer pointer-events-auto min-h-[2.5rem] lg:min-h-[2.25rem] px-3 py-1.5 text-[0.75rem] font-semibold top-[calc(var(--topbar-bottom,7.375rem)+0.5rem)] right-[var(--edge,0.75rem)] lg:top-auto lg:right-auto lg:bottom-[var(--legend-bottom,1rem)] lg:left-[calc(var(--legend-left,1rem)+var(--legend-w,15.5rem)+0.625rem)]"
+              style={
+                theme === 'minimal'
+                  ? {
+                      background: 'var(--min-control-bg)',
+                      border: '1px solid var(--min-control-border)',
+                      borderRadius: '9999px',
+                      color: 'var(--min-text)',
+                      fontFamily: 'var(--min-font-ui)',
+                      boxShadow: 'var(--min-control-shadow)',
+                    }
+                  : {
+                      background: 'var(--surface)',
+                      border: '0.125rem solid var(--cream)',
+                      borderRadius: 0,
+                      color: 'var(--cream)',
+                      fontFamily: 'var(--font-button)',
+                      textTransform: 'uppercase',
+                      letterSpacing: '0.06em',
+                      boxShadow: '0.1875rem 0.1875rem 0 0 var(--cream)',
+                    }
+              }
+            >
+              Suggest
+            </button>
+          )}
+
+          {isPickingSuggestionPoint && (
+            <div
+              role="status"
+              aria-live="polite"
+              data-map-pick-banner="true"
+              className="fixed bottom-16 left-1/2 -translate-x-1/2 z-[75] flex items-center gap-3 px-4 py-2.5 pointer-events-auto"
+              style={
+                theme === 'minimal'
+                  ? {
+                      background: 'var(--min-surface)',
+                      border: '1px solid var(--min-border-strong)',
+                      borderRadius: '0.75rem',
+                      color: 'var(--min-text)',
+                      fontFamily: 'var(--min-font-ui)',
+                      fontSize: '0.84375rem',
+                      boxShadow: 'var(--min-shadow-soft)',
+                    }
+                  : {
+                      background: 'var(--surface)',
+                      border: '0.125rem solid var(--cream)',
+                      borderRadius: 0,
+                      color: 'var(--cream)',
+                      fontFamily: 'var(--font-body)',
+                      fontSize: '0.84375rem',
+                      boxShadow: '0.25rem 0.25rem 0 0 var(--cream)',
+                    }
+              }
+            >
+              <span>Tap the map to mark the location</span>
+              <button
+                type="button"
+                onClick={handleCancelPickSuggestionPoint}
+                className="min-h-[2.25rem] px-3 cursor-pointer font-semibold"
+                style={
+                  theme === 'minimal'
+                    ? {
+                        background: 'var(--min-surface-2)',
+                        color: 'var(--min-text)',
+                        border: '1px solid var(--min-border)',
+                        borderRadius: '0.5rem',
+                      }
+                    : {
+                        background: 'var(--cream)',
+                        color: 'var(--dark-text)',
+                        border: 'none',
+                        borderRadius: 0,
+                      }
+                }
+              >
+                Cancel
+              </button>
+            </div>
+          )}
+
+          <SuggestModal
+            isOpen={suggestOpen}
+            isPickingPoint={isPickingSuggestionPoint}
+            draft={suggestionDraft}
+            onDraftChange={setSuggestionDraft}
+            onStartPickPoint={() => setIsPickingSuggestionPoint(true)}
+            onClose={handleCloseSuggest}
+            district={district}
+            hasRichPlaces={hasRichPlaces}
+            liveAlerts={liveAlerts}
+            openingHoursLib={openingHoursLib}
+            openingHoursPending={
+              districtHasOpeningHours &&
+              openingHoursState !== 'ready' &&
+              openingHoursState !== 'error'
+            }
+            onResolveCurrentIstHolidays={resolveCurrentIstHolidays}
+            timeScoredHotspots={timeScoredHotspots}
+          />
+
           {showSlowLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
               <div className={s.loadingPillClass} style={s.loadingPillStyle}>
@@ -1267,16 +1450,7 @@ export default function App() {
 
           <HotspotCard
             hotspot={activeScoredHotspot}
-            district={district}
-            hasRichPlaces={hasRichPlaces}
-            liveAlerts={liveAlerts}
             openingHoursLib={openingHoursLib}
-            openingHoursPending={
-              districtHasOpeningHours &&
-              openingHoursState !== 'ready' &&
-              openingHoursState !== 'error'
-            }
-            onResolveCurrentIstHolidays={resolveCurrentIstHolidays}
             screenPoint={hotspotScreenPoint}
             timeScoredHotspots={timeScoredHotspots}
             hasPopularityData={hasPopularityData}
@@ -1284,6 +1458,7 @@ export default function App() {
             selectedTime={selectedTime}
             todayStr={todayStr}
             onRequestPan={setPanRequest}
+            onOpenSuggest={handleOpenSuggest}
           />
         </>
       )}
