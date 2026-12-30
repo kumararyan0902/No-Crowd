@@ -17,16 +17,26 @@ test('About placeholder modal is removed and landing uses MapCredit about button
   assert.match(appSrc, /viewMode === 'landing' && <MapCredit variant="about" \/>/);
 });
 
-test('About copy matches code accurately: device ID hash vs IP hash, Overpass listed, no OSRM or empty links', () => {
+test('About copy matches code accurately: Detect -> Nominatim, report coords -> submit-report (not stored by our server), device ID hash vs IP hash, Overpass listed, no OSRM or empty links', () => {
   const creditSrc = fs.readFileSync(path.join(rootDir, 'src/components/MapCredit.jsx'), 'utf8');
   assert.match(creditSrc, /aria-label="About No Crowd"/);
+  assert.doesNotMatch(creditSrc, /Device location is used only in this browser/i);
+  assert.match(creditSrc, /Detect sends your coordinates to Nominatim to find your district/i);
+  assert.match(
+    creditSrc,
+    /Crowd reports send your coordinates to our submit-report function to check you are within 500 m; our server does not log or store those coordinates/i
+  );
   assert.match(creditSrc, /random device ID kept in this browser and stored only as a salted hash/i);
   assert.match(
     creditSrc,
-    /Suggestions \(without any name or account\) and live road traffic rate limits use a salted hash of your network address/i
+    /Suggestions \(no name or account\) store the suggestion details and map point you submit for review; suggestions and live road traffic rate limits use a salted hash of your network address on our server, never the raw address/i
   );
   assert.match(creditSrc, /recent searches and theme preference stay only in this browser with no cookies/i);
-  assert.match(creditSrc, /within 500 m/);
+  assert.doesNotMatch(creditSrc, /Nominatim (?:does not|never) store/i);
+
+  // Confirm submit-report SQL really has no user coordinate columns
+  const reportSql = fs.readFileSync(path.join(rootDir, 'supabase/sql/004_crowd_reports.sql'), 'utf8');
+  assert.doesNotMatch(reportSql, /\b(?:user_lat|user_lng|lat|lng)\b/i);
 
   // Every active source present
   for (const name of [
