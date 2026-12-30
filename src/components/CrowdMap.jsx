@@ -8,6 +8,10 @@ import {
   haversineKm,
 } from "../utils/geoHelpers";
 import {
+  computeVisibleNeighbourLabelPoint,
+  isValidPolygonClick,
+} from "../utils/neighbourLabelPlacement";
+import {
   getCrowdLevel,
   MAX_GLOW_PLACES_PER_CATEGORY,
   selectHeatmapGlowPlaces,
@@ -232,6 +236,12 @@ const MAP_STYLES = {
     labelTextColor: "#ECEDEF",
     labelTextHaloColor: "#121317",
     labelTextFont: ["Noto Sans Regular"],
+    neighbourLineColor: "rgba(255, 255, 255, 0.16)",
+    neighbourHoverLineColor: "rgba(255, 255, 255, 0.55)",
+    neighbourHoverFillColor: "#FFFFFF",
+    neighbourHoverFillOpacity: 0.09,
+    neighbourLabelColor: "rgba(236, 237, 239, 0.58)",
+    neighbourLabelHaloColor: "#121317",
   },
   brutalist: {
     mapBackgroundColor: "#141417",
@@ -250,6 +260,12 @@ const MAP_STYLES = {
     labelTextColor: "#F0E6D2",
     labelTextHaloColor: "#141417",
     labelTextFont: ["Noto Sans Bold"],
+    neighbourLineColor: "rgba(240, 230, 210, 0.22)",
+    neighbourHoverLineColor: "rgba(240, 230, 210, 0.72)",
+    neighbourHoverFillColor: "#F0E6D2",
+    neighbourHoverFillOpacity: 0.11,
+    neighbourLabelColor: "rgba(240, 230, 210, 0.55)",
+    neighbourLabelHaloColor: "#141417",
   },
 };
 
@@ -377,6 +393,8 @@ export default function CrowdMap({
   flyToTarget,
   panRequest,
   tempPin = null,
+  neighboursData = [],
+  onSelectNeighbour,
   onSelectHotspot,
   onHoverHotspot,
   onMapBackgroundClick,
@@ -419,6 +437,7 @@ export default function CrowdMap({
     onCardSpotOffscreen,
     onFlyToArrived,
     onScreenPointChange,
+    onSelectNeighbour,
   });
   callbacksRef.current = {
     onSelectHotspot,
@@ -427,7 +446,15 @@ export default function CrowdMap({
     onCardSpotOffscreen,
     onFlyToArrived,
     onScreenPointChange,
+    onSelectNeighbour,
   };
+
+  const neighboursDataRef = useRef(neighboursData);
+  neighboursDataRef.current = neighboursData;
+  const hoveredNeighbourKeyRef = useRef(null);
+  const pointerDownRef = useRef({ x: NaN, y: NaN, hadMultiTouch: false });
+  const crossFadeFrameRef = useRef(null);
+  const prevDistrictKeyForFadeRef = useRef(null);
 
   const activeHotspotRef = useRef(activeHotspot);
   activeHotspotRef.current = activeHotspot;
@@ -478,6 +505,8 @@ export default function CrowdMap({
       "heatmap-moderate",
       "heatmap-busy",
       "district-mask-fill",
+      "neighbour-fill",
+      "neighbour-outline",
       ...oceanWaterIds,
       ...bridgeLineIds,
       "district-border-line",
@@ -488,6 +517,7 @@ export default function CrowdMap({
       "selected-dot",
       "temp-pin-dot",
       "temp-pin-label",
+      "neighbour-labels",
       ...placeLabelIds,
       "hotspots-hit-area",
     ];
@@ -591,6 +621,47 @@ export default function CrowdMap({
         "district-border-line",
         "line-width",
         SHARED_BORDER_LINE_WIDTH,
+      );
+    }
+
+    const hoveredKey = hoveredNeighbourKeyRef.current || "";
+    if (map.getLayer("neighbour-fill")) {
+      map.setPaintProperty(
+        "neighbour-fill",
+        "fill-color",
+        activeStyle.neighbourHoverFillColor,
+      );
+      map.setPaintProperty("neighbour-fill", "fill-opacity", [
+        "case",
+        ["==", ["get", "districtKey"], hoveredKey],
+        activeStyle.neighbourHoverFillOpacity,
+        0,
+      ]);
+    }
+    if (map.getLayer("neighbour-outline")) {
+      map.setPaintProperty("neighbour-outline", "line-color", [
+        "case",
+        ["==", ["get", "districtKey"], hoveredKey],
+        activeStyle.neighbourHoverLineColor,
+        activeStyle.neighbourLineColor,
+      ]);
+      map.setPaintProperty("neighbour-outline", "line-width", [
+        "case",
+        ["==", ["get", "districtKey"], hoveredKey],
+        2.2,
+        1.25,
+      ]);
+    }
+    if (map.getLayer("neighbour-labels")) {
+      map.setPaintProperty(
+        "neighbour-labels",
+        "text-color",
+        activeStyle.neighbourLabelColor,
+      );
+      map.setPaintProperty(
+        "neighbour-labels",
+        "text-halo-color",
+        activeStyle.neighbourLabelHaloColor,
       );
     }
 
@@ -872,6 +943,53 @@ export default function CrowdMap({
         paint: {
           "fill-color": SHARED_MASK_FILL_COLOR,
           "fill-opacity": SHARED_MASK_FILL_OPACITY,
+        },
+      });
+
+      map.addSource("neighbour-source", {
+        type: "geojson",
+        data: EMPTY_FEATURE_COLLECTION,
+      });
+      map.addLayer({
+        id: "neighbour-fill",
+        type: "fill",
+        source: "neighbour-source",
+        paint: {
+          "fill-color": activeStyle.neighbourHoverFillColor,
+          "fill-opacity": 0,
+        },
+      });
+      map.addLayer({
+        id: "neighbour-outline",
+        type: "line",
+        source: "neighbour-source",
+        paint: {
+          "line-color": activeStyle.neighbourLineColor,
+          "line-width": 1.25,
+        },
+      });
+      map.addSource("neighbour-labels-source", {
+        type: "geojson",
+        data: EMPTY_FEATURE_COLLECTION,
+      });
+      map.addLayer({
+        id: "neighbour-labels",
+        type: "symbol",
+        source: "neighbour-labels-source",
+        layout: {
+          "text-field": ["get", "name"],
+          "text-size": 11,
+          "text-font": ["Noto Sans Regular"],
+          "text-transform": "uppercase",
+          "text-letter-spacing": 0.06,
+          "text-padding": 2,
+          "text-allow-overlap": false,
+        },
+        paint: {
+          "text-color": activeStyle.neighbourLabelColor,
+          "text-halo-color": activeStyle.neighbourLabelHaloColor,
+          "text-halo-width": 1.25,
+          "text-halo-blur": 0.4,
         },
       });
 
@@ -1394,7 +1512,73 @@ export default function CrowdMap({
       }
 
       evaluatePointer(pointer);
+
+      // Neighbour polygon hover (place dot cursor always wins)
+      if (!isDraggingRef.current && !isMapMovingRef.current) {
+        const dotHit = pickHoverTarget(pointer, getProjectedPoints(), HIT_RADIUS);
+        const setNeighbourHover = (nextKey) => {
+          if (hoveredNeighbourKeyRef.current === nextKey) return;
+          hoveredNeighbourKeyRef.current = nextKey;
+          const activeStyle = MAP_STYLES[themeRef.current] || MAP_STYLES.brutalist;
+          const matchKey = nextKey || "";
+          if (map.getLayer("neighbour-fill")) {
+            map.setPaintProperty("neighbour-fill", "fill-opacity", [
+              "case",
+              ["==", ["get", "districtKey"], matchKey],
+              activeStyle.neighbourHoverFillOpacity,
+              0,
+            ]);
+          }
+          if (map.getLayer("neighbour-outline")) {
+            map.setPaintProperty("neighbour-outline", "line-color", [
+              "case",
+              ["==", ["get", "districtKey"], matchKey],
+              activeStyle.neighbourHoverLineColor,
+              activeStyle.neighbourLineColor,
+            ]);
+            map.setPaintProperty("neighbour-outline", "line-width", [
+              "case",
+              ["==", ["get", "districtKey"], matchKey],
+              2.2,
+              1.25,
+            ]);
+          }
+        };
+
+        if (dotHit) {
+          setNeighbourHover(null);
+        } else if (map.getLayer("neighbour-fill")) {
+          const nbHits = map.queryRenderedFeatures(pointer, {
+            layers: ["neighbour-fill"],
+          });
+          const hitKey = nbHits[0]?.properties?.districtKey || null;
+          setNeighbourHover(hitKey);
+          if (hitKey) {
+            canvas.style.cursor = "pointer";
+          }
+        }
+      }
     };
+
+    const handleCanvasPointerDown = (e) => {
+      pointerDownRef.current = {
+        x: e.clientX,
+        y: e.clientY,
+        hadMultiTouch: false,
+      };
+    };
+    const handleCanvasTouchStart = (e) => {
+      if (e.touches && e.touches.length > 1) {
+        pointerDownRef.current.hadMultiTouch = true;
+      }
+    };
+    const canvasEl = map.getCanvas();
+    canvasEl?.addEventListener("pointerdown", handleCanvasPointerDown, {
+      passive: true,
+    });
+    canvasEl?.addEventListener("touchstart", handleCanvasTouchStart, {
+      passive: true,
+    });
 
     const handleWindowBlur = () => {
       resetHoverState();
@@ -1424,9 +1608,43 @@ export default function CrowdMap({
       isMapMovingRef.current = true;
       resetHoverState();
     });
+    const updateNeighbourLabels = () => {
+      const labelSrc = map.getSource("neighbour-labels-source");
+      if (!labelSrc || viewModeRef.current !== "district") return;
+      const b = map.getBounds();
+      const viewBounds = {
+        south: b.getSouth(),
+        west: b.getWest(),
+        north: b.getNorth(),
+        east: b.getEast(),
+      };
+      const features = [];
+      for (const nb of neighboursDataRef.current || []) {
+        const pt = computeVisibleNeighbourLabelPoint(
+          nb,
+          nb.boundary_geojson,
+          viewBounds,
+        );
+        if (!pt) continue;
+        features.push({
+          type: "Feature",
+          properties: {
+            districtKey: nb.districtKey,
+            name: nb.district,
+          },
+          geometry: { type: "Point", coordinates: pt },
+        });
+      }
+      labelSrc.setData({ type: "FeatureCollection", features });
+    };
+
     map.on("moveend", () => {
       isMapMovingRef.current = false;
       projectedDirtyRef.current = true;
+      updateNeighbourLabels();
+      if (containerRef.current) {
+        containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+      }
     });
     map.on("zoomend", () => {
       isMapMovingRef.current = false;
@@ -1466,9 +1684,31 @@ export default function CrowdMap({
         }
       }
 
+      // Priority 1: place dot always wins over neighbour polygon beneath it.
       if (matchedSpot) {
         selectExistingHotspot(matchedSpot);
         return;
+      }
+
+      // Priority 2: click/tap on direct neighbour switches active district (drag/pinch guarded).
+      const origEv = e.originalEvent;
+      const clickAllowed = isValidPolygonClick({
+        downX: pointerDownRef.current.x,
+        downY: pointerDownRef.current.y,
+        upX: origEv?.clientX,
+        upY: origEv?.clientY,
+        hadMultiTouch: pointerDownRef.current.hadMultiTouch,
+      });
+      if (clickAllowed && map.getLayer("neighbour-fill")) {
+        const nbHits = map.queryRenderedFeatures(e.point, {
+          layers: ["neighbour-fill"],
+        });
+        const hitKey = nbHits[0]?.properties?.districtKey;
+        if (hitKey) {
+          hoveredNeighbourKeyRef.current = null;
+          callbacksRef.current.onSelectNeighbour?.(hitKey);
+          return;
+        }
       }
 
       callbacksRef.current.onMapBackgroundClick?.();
@@ -1535,6 +1775,12 @@ export default function CrowdMap({
         resizeDebounceTimer = null;
       }
       resizeObserver?.disconnect();
+      if (crossFadeFrameRef.current !== null) {
+        cancelAnimationFrame(crossFadeFrameRef.current);
+        crossFadeFrameRef.current = null;
+      }
+      canvasEl?.removeEventListener("pointerdown", handleCanvasPointerDown);
+      canvasEl?.removeEventListener("touchstart", handleCanvasTouchStart);
       window.removeEventListener("pointermove", handleWindowPointerMove);
       window.removeEventListener("resize", updateCapabilities);
       window.removeEventListener("blur", handleWindowBlur);
@@ -1573,14 +1819,15 @@ export default function CrowdMap({
           [east, north],
         ];
         bboxBoundsRef.current = bboxBounds;
-        const hasExplicitZoomFly =
-          flyToTargetRef.current &&
-          Number.isFinite(Number(flyToTargetRef.current.zoom));
-        applyDistrictCameraAndBounds(map, bboxBounds, {
-          resetView: !hasExplicitZoomFly,
-        });
-        if (containerRef.current && !hasExplicitZoomFly) {
-          containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+        const flyReq = flyToTargetRef.current;
+        const hasPendingCustomCam =
+          flyReq &&
+          (Number.isFinite(Number(flyReq.zoom)) || flyReq.keepZoom === true);
+        if (!hasPendingCustomCam) {
+          applyDistrictCameraAndBounds(map, bboxBounds, { resetView: true });
+          if (containerRef.current) {
+            containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+          }
         }
       } else {
         bboxBoundsRef.current = null;
@@ -1934,6 +2181,113 @@ export default function CrowdMap({
     onScreenPointChange?.({ x: pt.x, y: pt.y });
   }, [isStyleReady, activeHotspot, onScreenPointChange]);
 
+  // Populate direct neighbour outlines and visible labels (direct neighbours only)
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+    const nbSrc = map.getSource("neighbour-source");
+    const labelSrc = map.getSource("neighbour-labels-source");
+    if (!nbSrc || !labelSrc) return;
+
+    hoveredNeighbourKeyRef.current = null;
+    const activeStyle = MAP_STYLES[themeRef.current] || MAP_STYLES.brutalist;
+    if (map.getLayer("neighbour-fill")) {
+      map.setPaintProperty("neighbour-fill", "fill-opacity", 0);
+    }
+    if (map.getLayer("neighbour-outline")) {
+      map.setPaintProperty(
+        "neighbour-outline",
+        "line-color",
+        activeStyle.neighbourLineColor,
+      );
+      map.setPaintProperty("neighbour-outline", "line-width", 1.25);
+    }
+
+    if (viewMode !== "district" || !Array.isArray(neighboursData) || neighboursData.length === 0) {
+      nbSrc.setData(EMPTY_FEATURE_COLLECTION);
+      labelSrc.setData(EMPTY_FEATURE_COLLECTION);
+      return;
+    }
+
+    const polyFeatures = neighboursData
+      .filter((nb) => nb?.boundary_geojson)
+      .map((nb) => ({
+        type: "Feature",
+        properties: {
+          districtKey: nb.districtKey,
+          district: nb.district,
+          state: nb.state,
+        },
+        geometry: nb.boundary_geojson,
+      }));
+    nbSrc.setData({ type: "FeatureCollection", features: polyFeatures });
+
+    const b = map.getBounds();
+    const viewBounds = {
+      south: b.getSouth(),
+      west: b.getWest(),
+      north: b.getNorth(),
+      east: b.getEast(),
+    };
+    const labelFeatures = [];
+    for (const nb of neighboursData) {
+      const pt = computeVisibleNeighbourLabelPoint(
+        nb,
+        nb.boundary_geojson,
+        viewBounds,
+      );
+      if (!pt) continue;
+      labelFeatures.push({
+        type: "Feature",
+        properties: {
+          districtKey: nb.districtKey,
+          name: nb.district,
+        },
+        geometry: { type: "Point", coordinates: pt },
+      });
+    }
+    labelSrc.setData({ type: "FeatureCollection", features: labelFeatures });
+  }, [isStyleReady, viewMode, neighboursData]);
+
+  // Cross-fade dots (250 ms; instant when prefers-reduced-motion) on district switch
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady || viewMode !== "district" || !district) return;
+    const distKey = `${district.state_name || ""}/${district.district_name || ""}`;
+    const prevKey = prevDistrictKeyForFadeRef.current;
+    prevDistrictKeyForFadeRef.current = distKey;
+    if (!prevKey || prevKey === distKey) return;
+
+    const reduced = Boolean(
+      typeof window !== "undefined" &&
+      window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches,
+    );
+    if (reduced || !map.getLayer("status-dots")) return;
+
+    if (crossFadeFrameRef.current !== null) {
+      cancelAnimationFrame(crossFadeFrameRef.current);
+      crossFadeFrameRef.current = null;
+    }
+
+    const start = performance.now();
+    const duration = 250;
+    const step = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      if (map.getLayer("status-dots")) {
+        map.setPaintProperty("status-dots", "circle-opacity", 0.2 + 0.8 * t);
+      }
+      if (map.getLayer("glow-dots")) {
+        map.setPaintProperty("glow-dots", "circle-opacity", 0.2 + 0.8 * t);
+      }
+      if (t < 1) {
+        crossFadeFrameRef.current = requestAnimationFrame(step);
+      } else {
+        crossFadeFrameRef.current = null;
+      }
+    };
+    crossFadeFrameRef.current = requestAnimationFrame(step);
+  }, [isStyleReady, viewMode, district?.state_name, district?.district_name, scoredHotspots]);
+
   // Sync temporary Nominatim search pin (neutral marker, no invented crowd level)
   useEffect(() => {
     const map = mapRef.current;
@@ -1971,11 +2325,14 @@ export default function CrowdMap({
       typeof window !== "undefined" &&
       window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches,
     );
+    const keepZoom = flyToTarget.keepZoom === true;
     const hasExplicitZoom =
       flyToTarget.zoom !== undefined &&
       flyToTarget.zoom !== null &&
       Number.isFinite(Number(flyToTarget.zoom));
-    const targetZoom = hasExplicitZoom
+    const targetZoom = keepZoom
+      ? map.getZoom()
+      : hasExplicitZoom
       ? Number(flyToTarget.zoom)
       : Math.max(map.getZoom(), Number(flyToTarget.minZoom) || 12);
 
@@ -1985,6 +2342,39 @@ export default function CrowdMap({
       }
     };
     map.once("moveend", recordZoom);
+    map.stop();
+
+    if (flyToTarget.mode === "ease") {
+      // Clear old maxBounds so easeTo slides smoothly to the neighbour at current zoom.
+      map.setMaxBounds(null);
+      map.setMinZoom(0);
+      const onEaseEnd = () => {
+        recordZoom();
+        if (bboxBoundsRef.current) {
+          const [[w, s], [e, n]] = bboxBoundsRef.current;
+          const spanLng = Math.max(e - w, 0.05);
+          const spanLat = Math.max(n - s, 0.05);
+          map.setMaxBounds([
+            [Math.max(-180, w - spanLng * 1.2), Math.max(-85, s - spanLat * 1.2)],
+            [Math.min(180, e + spanLng * 1.2), Math.min(85, n + spanLat * 1.2)],
+          ]);
+        }
+      };
+      map.once("moveend", onEaseEnd);
+      map.easeTo({
+        center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
+        zoom: targetZoom,
+        duration: reduced ? 0 : Math.min(800, Number(flyToTarget.duration) || 800),
+        essential: true,
+      });
+      if (reduced) {
+        onEaseEnd();
+      }
+      return () => {
+        map.off("moveend", onEaseEnd);
+        map.off("moveend", recordZoom);
+      };
+    }
 
     if (flyToTarget.mobileFly) {
       const vh =

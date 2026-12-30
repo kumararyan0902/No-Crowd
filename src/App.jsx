@@ -9,6 +9,7 @@ import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
 import MetroPanel from './components/MetroPanel';
+import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
 import ThemeSlider from './components/ThemeSlider';
 import { useTheme } from './theme/ThemeContext.jsx';
@@ -124,11 +125,36 @@ export default function App() {
   const [isLoadingMetroPlaces, setIsLoadingMetroPlaces] = useState(false);
   const [searchFeedbackItems, setSearchFeedbackItems] = useState([]);
   const [searchFeedbackMessage, setSearchFeedbackMessage] = useState('');
+  const [neighboursData, setNeighboursData] = useState([]);
+  const [switchError, setSwitchError] = useState(null);
+  const [showSlowLoading, setShowSlowLoading] = useState(false);
   const loadTokenRef = useRef(0);
   const holidayYearTokenRef = useRef(0);
   const currentIstHolidaysYearRef = useRef(null);
   const cancelPreloadRef = useRef(null);
   const metroTokenRef = useRef(0);
+  const loadingTimerRef = useRef(null);
+
+  useEffect(() => {
+    if (loadingTimerRef.current) {
+      clearTimeout(loadingTimerRef.current);
+      loadingTimerRef.current = null;
+    }
+    if (!isLoading) {
+      setShowSlowLoading(false);
+      return undefined;
+    }
+    loadingTimerRef.current = setTimeout(() => {
+      setShowSlowLoading(true);
+      loadingTimerRef.current = null;
+    }, 400);
+    return () => {
+      if (loadingTimerRef.current) {
+        clearTimeout(loadingTimerRef.current);
+        loadingTimerRef.current = null;
+      }
+    };
+  }, [isLoading]);
 
   useEffect(() => {
     return () => {
@@ -236,11 +262,63 @@ export default function App() {
     return match ? { ...match, crowd_score: match.timeScore } : activeHotspot;
   }, [activeHotspot, timeScoredHotspots]);
 
+  // Load direct neighbour outlines for faint map boundaries, hover/click, and keyboard list.
+  const activeDistrictKey = district
+    ? getStateDistrictKey(district.state_name, district.district_name)
+    : '';
+  useEffect(() => {
+    if (viewMode !== 'district' || !activeDistrictKey || !dataIndex?.districts) {
+      setNeighboursData([]);
+      return undefined;
+    }
+    const entry = dataIndex.districts[activeDistrictKey];
+    const nbKeys = Array.isArray(entry?.neighbours) ? entry.neighbours : [];
+    if (nbKeys.length === 0) {
+      setNeighboursData([]);
+      return undefined;
+    }
+    let active = true;
+    Promise.all(
+      nbKeys.map(async (nbKey) => {
+        const nbEntry = dataIndex.districts[nbKey];
+        if (!nbEntry) return null;
+        const outlineArr = await loadDistrictBoundary(
+          nbEntry.state,
+          nbEntry.district,
+          nbEntry
+        );
+        const geom = Array.isArray(outlineArr) ? outlineArr[0] : null;
+        if (!geom) return null;
+        return {
+          districtKey: nbKey,
+          district: nbEntry.district,
+          state: nbEntry.state,
+          bbox: nbEntry.bbox,
+          centroid: nbEntry.centroid,
+          labelPoint: nbEntry.labelPoint,
+          boundary_geojson: geom,
+        };
+      })
+    )
+      .then((rows) => {
+        if (active) {
+          setNeighboursData(rows.filter(Boolean));
+        }
+      })
+      .catch(() => {
+        if (active) setNeighboursData([]);
+      });
+    return () => {
+      active = false;
+    };
+  }, [viewMode, activeDistrictKey, dataIndex]);
+
   const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate, options = {}) => {
     const loadToken = ++loadTokenRef.current;
     holidayYearTokenRef.current += 1;
     cancelPreloadRef.current?.();
     cancelPreloadRef.current = null;
+    setSwitchError(null);
     const istYear = getCurrentKolkataDateTime().year;
     const targetYear = Number((targetDate || todayStr).slice(0, 4)) || istYear;
     currentIstHolidaysYearRef.current = null;
@@ -256,6 +334,18 @@ export default function App() {
       : null;
 
     const isProvisional = Boolean(options.isProvisional || resolvedDistrict.isProvisional);
+    const isSeamlessSwitch = Boolean(options.seamlessSwitch);
+
+    // Kick off camera ease immediately when movement starts on a neighbour click.
+    if (isSeamlessSwitch && options.initialFlyTo) {
+      setActiveHotspot(null);
+      setIsHotspotPinned(false);
+      setPendingMobileSpot(null);
+      pendingMobileFlyNonceRef.current = null;
+      setTempPin(null);
+      setFlyToTarget(options.initialFlyTo);
+    }
+
     // Kick off background Supabase district record lookup immediately without blocking render.
     const dbRecordPromise = isProvisional
       ? resolveDistrictRecordCached(resolvedDistrict.district_name, resolvedDistrict.state_name)
@@ -272,33 +362,46 @@ export default function App() {
       staticEntry
     );
 
-    const outlineFile = await outlinePromise;
+    const [outlineFile, staticData] = await Promise.all([outlinePromise, staticDataPromise]);
     if (loadTokenRef.current !== loadToken) return;
+
+    // If switching districts and outline load fails, keep old district and show Retry banner.
+    if (isSeamlessSwitch && !outlineFile?.[0] && !resolvedDistrict.boundary_geojson) {
+      setSwitchError({
+        message: `Could not load ${resolvedDistrict.district_name}.`,
+        districtKey: locKey,
+        switchMode: options.switchMode || 'neighbour',
+      });
+      return;
+    }
 
     const initialDistrict = outlineFile?.[0]
       ? { ...resolvedDistrict, boundary_geojson: outlineFile[0] }
       : resolvedDistrict;
+
+    // Atomic state update: title, side panel, legend, phone sheet, places, and alerts switch together.
+    // Category, date, time, and theme are preserved; open place card is closed.
     setDistrict(initialDistrict);
     setQuery(
       resolvedDistrict.state_name
         ? `${resolvedDistrict.district_name}, ${resolvedDistrict.state_name}`
         : resolvedDistrict.district_name
     );
-    // Clear previous district alerts/holidays/hotspots so stale data never bleeds across districts.
     setHolidays([]);
     setCurrentIstHolidays([]);
     setLiveAlerts(null);
     setSachetAlerts([]);
-    setRawHotspots([]);
-    setRichPlaces(null);
-    setPopularityEntries(null);
+    setRichPlaces(staticData.richPlaces);
+    setPopularityEntries(staticData.popularityEntries);
     setActiveHotspot(null);
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
     pendingMobileFlyNonceRef.current = null;
     setSheetPref('expanded');
     setTempPin(options.initialTempPin || null);
-    setFlyToTarget(options.initialFlyTo || null);
+    if (!isSeamlessSwitch) {
+      setFlyToTarget(options.initialFlyTo || null);
+    }
     setViewMode('district');
 
     // Holidays only need state_name + year, so start immediately.
@@ -391,12 +494,6 @@ export default function App() {
       })
       .catch(() => null);
 
-    const staticData = await staticDataPromise;
-    if (loadTokenRef.current !== loadToken) return;
-
-    setRichPlaces(staticData.richPlaces);
-    setPopularityEntries(staticData.popularityEntries);
-
     if (dataIndex && locKey) {
       cancelPreloadRef.current?.();
       cancelPreloadRef.current = scheduleNeighbourPreload(locKey, dataIndex, {
@@ -478,6 +575,43 @@ export default function App() {
       setPendingPlaceFocus(null);
     }
   }, [pendingPlaceFocus, viewMode, district, timeScoredHotspots]);
+
+  const handleSelectNeighbour = useCallback(
+    async (neighbourKey) => {
+      if (!neighbourKey) return;
+      const idx = dataIndex || (await getDataIndex());
+      const entry = idx?.districts?.[neighbourKey];
+      if (!entry) return;
+      const center = Array.isArray(entry.centroid) ? entry.centroid : null;
+      setSwitchError(null);
+      setIsLoading(true);
+      try {
+        await openDistrictByKey(neighbourKey, {
+          seamlessSwitch: viewMode === 'district',
+          switchMode: 'neighbour',
+          initialFlyTo: center
+            ? {
+                lat: Number(center[0]),
+                lng: Number(center[1]),
+                keepZoom: true,
+                mode: 'ease',
+                duration: 800,
+                nonce: Date.now(),
+              }
+            : null,
+        });
+      } catch {
+        setSwitchError({
+          message: `Could not load ${entry.district}.`,
+          districtKey: neighbourKey,
+          switchMode: 'neighbour',
+        });
+      } finally {
+        setIsLoading(false);
+      }
+    },
+    [dataIndex, openDistrictByKey, viewMode]
+  );
 
   const handleOpenMetro = useCallback(
     async (metro) => {
@@ -805,6 +939,8 @@ export default function App() {
     handleCloseMetro();
     setSearchFeedbackItems([]);
     setSearchFeedbackMessage('');
+    setNeighboursData([]);
+    setSwitchError(null);
     setActiveHotspot(null);
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
@@ -968,6 +1104,8 @@ export default function App() {
           flyToTarget={flyToTarget}
           panRequest={panRequest}
           tempPin={tempPin}
+          neighboursData={neighboursData}
+          onSelectNeighbour={handleSelectNeighbour}
           onSelectHotspot={handleSelectHotspot}
           onHoverHotspot={handleHoverHotspot}
           onMapBackgroundClick={handleMapBackgroundClick}
@@ -1066,11 +1204,63 @@ export default function App() {
 
           <ThemeSlider placement="district" />
 
-          {isLoading && (
+          <NeighbourNavList
+            neighbours={neighboursData}
+            onSelectNeighbour={handleSelectNeighbour}
+          />
+
+          {showSlowLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
               <div className={s.loadingPillClass} style={s.loadingPillStyle}>
                 Loading district map...
               </div>
+            </div>
+          )}
+
+          {switchError && (
+            <div
+              role="alert"
+              data-switch-error="true"
+              className="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 px-4 py-2.5 pointer-events-auto"
+              style={{
+                background: theme === 'minimal' ? 'var(--min-surface)' : 'var(--surface)',
+                border:
+                  theme === 'minimal'
+                    ? '1px solid var(--min-border-strong)'
+                    : '0.125rem solid var(--danger)',
+                borderRadius: theme === 'minimal' ? '0.75rem' : 0,
+                boxShadow:
+                  theme === 'minimal'
+                    ? 'var(--min-shadow-soft)'
+                    : '0.25rem 0.25rem 0 0 var(--danger)',
+                color: theme === 'minimal' ? 'var(--min-text)' : 'var(--cream)',
+                fontFamily: theme === 'minimal' ? 'var(--min-font-ui)' : 'var(--font-body)',
+                fontSize: '0.8125rem',
+              }}
+            >
+              <span>{switchError.message}</span>
+              <button
+                type="button"
+                onClick={() => handleSelectNeighbour(switchError.districtKey)}
+                className="px-2.5 py-1 min-h-[2rem] cursor-pointer font-semibold"
+                style={{
+                  background: theme === 'minimal' ? 'var(--min-surface-2)' : 'var(--cream)',
+                  color: theme === 'minimal' ? 'var(--min-text)' : 'var(--dark-text)',
+                  border: theme === 'minimal' ? '1px solid var(--min-border)' : 'none',
+                  borderRadius: theme === 'minimal' ? '0.375rem' : 0,
+                }}
+              >
+                Retry
+              </button>
+              <button
+                type="button"
+                aria-label="Dismiss error"
+                onClick={() => setSwitchError(null)}
+                className="px-1.5 py-1 bg-transparent border-none cursor-pointer"
+                style={{ color: 'inherit' }}
+              >
+                ×
+              </button>
             </div>
           )}
 
