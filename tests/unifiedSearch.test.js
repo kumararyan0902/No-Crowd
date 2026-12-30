@@ -13,16 +13,18 @@ import { createSearchIndexLoader } from '../src/services/searchIndexLoader.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..');
 
+function loadRealSearchIndexes(letter) {
+  const dir = path.join(repoRoot, 'public/data/search');
+  const districts = JSON.parse(fs.readFileSync(path.join(dir, 'districts.json'), 'utf8'));
+  const cities = JSON.parse(fs.readFileSync(path.join(dir, 'cities.json'), 'utf8'));
+  const placesPath = path.join(dir, `places-${letter}.json`);
+  const places = fs.existsSync(placesPath)
+    ? JSON.parse(fs.readFileSync(placesPath, 'utf8'))
+    : [];
+  return { districts, cities, places };
+}
+
 const sampleIndexes = {
-  metros: [
-    {
-      name: 'Mumbai',
-      altNames: ['Bombay'],
-      districts: ['maharashtra/mumbai-city', 'maharashtra/mumbai-suburban'],
-      state: 'Maharashtra',
-      popularity: 100,
-    },
-  ],
   districts: [
     {
       districtKey: 'odisha/puri',
@@ -53,6 +55,17 @@ const sampleIndexes = {
     },
   ],
   cities: [
+    {
+      name: 'Puri',
+      altNames: [],
+      districtKey: 'odisha/puri',
+      district: 'Puri',
+      state: 'Odisha',
+      lat: 19.80761,
+      lng: 85.82525,
+      kind: 'city',
+      popularity: 74,
+    },
     {
       name: 'Durgapur',
       altNames: [],
@@ -90,7 +103,7 @@ const sampleIndexes = {
     },
     {
       name: 'Dadasaheb Phalke Film City',
-      altNames: ['Film City'],
+      altNames: ['Film City', 'Film City Mumbai'],
       districtKey: 'maharashtra/mumbai-suburban',
       district: 'Mumbai Suburban',
       state: 'Maharashtra',
@@ -102,7 +115,7 @@ const sampleIndexes = {
   ],
 };
 
-test('unified search requires 2 characters, ignores case/accents/spaces, and caps at 8 rows', () => {
+test('unified search requires 2 characters, ignores case/accents/spaces, and caps regular queries at 8 rows', () => {
   assert.deepEqual(rankUnifiedResults('', sampleIndexes), []);
   assert.deepEqual(rankUnifiedResults('p', sampleIndexes), []);
   assert.equal(normalizeUnifiedQuery('  Púrí   '), 'puri');
@@ -122,26 +135,22 @@ test('unified search requires 2 characters, ignores case/accents/spaces, and cap
   }));
   const capped = rankUnifiedResults('puri', { ...sampleIndexes, places: manyPlaces });
   assert.equal(capped.length, 8);
-  assert.equal(capped[0].kind, 'district');
+  assert.equal(capped[0].kind, 'city');
+  assert.equal(capped[1].kind, 'district');
   assert.equal(capped[0].name, 'Puri');
+  assert.equal(capped[1].name, 'Puri');
 });
 
-test('unified search orders exact -> starts-with -> contains -> token-match and handles aliases and metros', () => {
+test('unified search orders exact -> starts-with -> contains -> token-match with City before District', () => {
   assert.equal(rankUnifiedResults('Bangalore', sampleIndexes)[0]?.districtKey, 'karnataka/bengaluru-urban');
   assert.equal(rankUnifiedResults('Bengaluru', sampleIndexes)[0]?.districtKey, 'karnataka/bengaluru-urban');
   assert.equal(rankUnifiedResults('Durgapur', sampleIndexes)[0]?.districtKey, 'west-bengal/paschim-bardhaman');
   assert.equal(rankUnifiedResults('Asansol', sampleIndexes)[0]?.districtKey, 'west-bengal/paschim-bardhaman');
-  assert.equal(rankUnifiedResults('Mumbai', sampleIndexes)[0]?.kind, 'metro');
-  assert.equal(rankUnifiedResults('Mumbai', sampleIndexes)[0]?.subtitle, 'City · 2 districts · Maharashtra');
-  const kolkataMetro = rankUnifiedResults('Kolkata', {
-    metros: [{ name: 'Kolkata', altNames: [], districts: ['west-bengal/kolkata'], state: 'West Bengal', popularity: 99 }],
-  });
-  assert.equal(kolkataMetro[0]?.subtitle, 'City · 1 district · West Bengal');
   assert.equal(rankUnifiedResults('jagannath temple', sampleIndexes)[0]?.districtKey, 'odisha/puri');
   assert.equal(rankUnifiedResults('Film City Mumbai', sampleIndexes)[0]?.districtKey, 'maharashtra/mumbai-suburban');
 });
 
-test('searchIndexLoader lazy-loads only on query, caches files, and deduplicates concurrent fetches', async () => {
+test('searchIndexLoader lazy-loads only districts, cities, and letter bucket (no metros.json)', async () => {
   const calls = [];
   const loader = createSearchIndexLoader({
     baseUrl: '/',
@@ -156,63 +165,74 @@ test('searchIndexLoader lazy-loads only on query, caches files, and deduplicates
     },
   });
 
-  // Empty query triggers zero fetches
   await loader.loadForQuery('');
   assert.equal(calls.length, 0);
 
-  // Concurrent loads for "puri" fetch districts/cities/metros/places-p once each
   await Promise.all([loader.loadForQuery('puri'), loader.loadForQuery('puri')]);
   assert.deepEqual(
     calls.sort(),
     [
       '/data/search/cities.json',
       '/data/search/districts.json',
-      '/data/search/metros.json',
       '/data/search/places-p.json',
     ]
   );
 
-  // Repeat query reuses cache with zero new requests
   await loader.loadForQuery('puri');
-  assert.equal(calls.length, 4);
+  assert.equal(calls.length, 3);
 
-  // Different starting letter loads only its new places bucket
   await loader.loadForQuery('khordha');
-  assert.equal(calls.length, 5);
+  assert.equal(calls.length, 4);
   assert.ok(calls.includes('/data/search/places-k.json'));
 });
 
-test('Kolkata metro includes 4 verified West Bengal districts and Film City Mumbai matches while typing', () => {
-  const indexJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public/data/index.json'), 'utf8'));
-  const metros = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public/data/search/metros.json'), 'utf8'));
-  const kolkata = metros.find((m) => m.name === 'Kolkata');
-  assert.ok(kolkata);
-  const expectedKolkata = [
-    'west-bengal/howrah',
-    'west-bengal/kolkata',
-    'west-bengal/north-24-parganas',
-    'west-bengal/south-24-parganas',
-  ];
-  assert.deepEqual(kolkata.districts, expectedKolkata);
-  for (const key of expectedKolkata) {
-    assert.ok(indexJson.districts[key], `missing ${key} in index.json`);
+test('Rule D & E: metro panel removed; Mumbai shows two District rows; Delhi shows City then all 13 districts; City before District', () => {
+  assert.equal(fs.existsSync(path.join(repoRoot, 'src/components/MetroPanel.jsx')), false);
+  assert.equal(fs.existsSync(path.join(repoRoot, 'public/data/search/metros.json')), false);
+
+  // Mumbai: Mumbai City & Mumbai Suburban as two consecutive District rows, no Mumbai City-type row.
+  const mumbaiRows = rankUnifiedResults('Mumbai', loadRealSearchIndexes('m'));
+  assert.equal(mumbaiRows[0]?.kind, 'district');
+  assert.equal(mumbaiRows[0]?.name, 'Mumbai City');
+  assert.equal(mumbaiRows[1]?.kind, 'district');
+  assert.equal(mumbaiRows[1]?.name, 'Mumbai Suburban');
+  assert.equal(
+    mumbaiRows.some((r) => r.kind === 'city' && r.name.toLowerCase() === 'mumbai'),
+    false
+  );
+  assert.equal(mumbaiRows.some((r) => /districts/i.test(r.subtitle || '')), false);
+
+  // Delhi: Delhi City row first, then all 13 Delhi districts (14 rows total, scrollable).
+  const delhiRows = rankUnifiedResults('Delhi', loadRealSearchIndexes('d'));
+  assert.equal(delhiRows[0]?.kind, 'city');
+  assert.equal(delhiRows[0]?.name, 'Delhi');
+  assert.equal(delhiRows[0]?.districtKey, 'delhi/old-delhi');
+  const delhiDistrictRows = delhiRows.slice(1);
+  assert.equal(delhiDistrictRows.length, 13);
+  assert.ok(delhiDistrictRows.every((r) => r.kind === 'district' && r.state === 'Delhi'));
+
+  // City first, District second where both exist (Kolkata, Bengaluru, Puri).
+  for (const [term, letter, expectedKey] of [
+    ['Kolkata', 'k', 'west-bengal/kolkata'],
+    ['Bengaluru', 'b', 'karnataka/bengaluru-urban'],
+    ['Puri', 'p', 'odisha/puri'],
+  ]) {
+    const rows = rankUnifiedResults(term, loadRealSearchIndexes(letter));
+    assert.equal(rows[0]?.kind, 'city', `${term}: expected City first`);
+    assert.equal(rows[0]?.districtKey, expectedKey);
+    assert.equal(rows[1]?.kind, 'district', `${term}: expected District second`);
+    assert.equal(rows[1]?.districtKey, expectedKey);
   }
 
-  const placesF = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public/data/search/places-f.json'), 'utf8'));
-  const filmResults = rankUnifiedResults('Film City Mumbai', {
-    districts: [],
-    cities: [],
-    metros: [],
-    places: placesF,
-  });
+  // Durgapur and Asansol open Paschim Bardhaman at the city.
+  for (const cityName of ['Durgapur', 'Asansol']) {
+    const rows = rankUnifiedResults(cityName, loadRealSearchIndexes(cityName[0].toLowerCase()));
+    assert.equal(rows[0]?.kind, 'city');
+    assert.equal(rows[0]?.districtKey, 'west-bengal/paschim-bardhaman');
+  }
+
+  // Film City Mumbai alias still matches while typing.
+  const filmResults = rankUnifiedResults('Film City Mumbai', loadRealSearchIndexes('f'));
   assert.equal(filmResults[0]?.name, 'Dadasaheb Phalke Film City');
   assert.equal(filmResults[0]?.districtKey, 'maharashtra/mumbai-suburban');
-
-  const filmShort = rankUnifiedResults('Film City', {
-    districts: [],
-    cities: [],
-    metros: [],
-    places: placesF,
-  });
-  assert.equal(filmShort[0]?.name, 'Dadasaheb Phalke Film City');
 });

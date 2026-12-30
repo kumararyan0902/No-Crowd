@@ -471,7 +471,7 @@ export default function PlaceSearch({
         className="absolute left-0 right-0"
         style={{
           bottom: 'calc(100% + 0.5rem)',
-          maxHeight: 'min(19rem, calc(100dvh - var(--chips-bottom, 8.5rem) - 5.5rem))',
+          maxHeight: 'min(27.5rem, calc(100dvh - var(--chips-bottom, 8.5rem) - 5.5rem))',
         }}
       />
 

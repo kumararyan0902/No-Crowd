@@ -44,7 +44,12 @@ const STYLES = {
  * Keyboard-accessible list of direct neighbour districts.
  * Visually hidden until focused (sr-only -> focus-within reveals it cleanly).
  */
-export default function NeighbourNavList({ neighbours = [], onSelectNeighbour }) {
+export default function NeighbourNavList({
+  neighbours = [],
+  onSelectNeighbour,
+  onFocusNeighbour,
+  onBlurNeighbour,
+}) {
   const { theme } = useTheme();
   const s = STYLES[theme];
 
@@ -65,7 +70,12 @@ export default function NeighbourNavList({ neighbours = [], onSelectNeighbour })
           <li key={nb.districtKey}>
             <button
               type="button"
-              onClick={() => onSelectNeighbour?.(nb.districtKey)}
+              onFocus={() => onFocusNeighbour?.(nb.districtKey)}
+              onBlur={() => onBlurNeighbour?.(nb.districtKey)}
+              onClick={() => {
+                onBlurNeighbour?.(nb.districtKey);
+                onSelectNeighbour?.(nb.districtKey);
+              }}
               aria-label={`Switch to ${nb.district}, ${nb.state}`}
               className="px-2.5 py-1.5 min-h-[2.25rem] cursor-pointer"
               style={s.btnStyle}

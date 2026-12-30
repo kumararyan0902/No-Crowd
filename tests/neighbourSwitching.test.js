@@ -67,17 +67,22 @@ test('isValidPolygonClick rejects drags and multi-touch pinch gestures', () => {
   assert.equal(isValidPolygonClick({ downX: 100, downY: 100, upX: 100, upY: 100, hadMultiTouch: true }), false);
 });
 
-test('Phase 3 invariants: NeighbourNavList keyboard route, 400ms delay, retry banner, easeTo 800ms, dot priority', () => {
+test('Phase 3 invariants: NeighbourNavList keyboard route, 400ms delay, retry banner, easeTo 800ms, promoteId hover, dot priority', () => {
   const appSrc = fs.readFileSync(path.join(repoRoot, 'src/App.jsx'), 'utf8');
   const mapSrc = fs.readFileSync(path.join(repoRoot, 'src/components/CrowdMap.jsx'), 'utf8');
   const navSrc = fs.readFileSync(path.join(repoRoot, 'src/components/NeighbourNavList.jsx'), 'utf8');
+  const camSrc = fs.readFileSync(path.join(repoRoot, 'src/utils/mapCamera.js'), 'utf8');
 
   assert.match(navSrc, /sr-only focus-within:not-sr-only/);
+  assert.match(navSrc, /onFocus=/);
+  assert.match(navSrc, /onBlur=/);
   assert.match(appSrc, /setShowSlowLoading\(true\)/);
   assert.match(appSrc, /400\);/);
   assert.match(appSrc, /Retry/);
   assert.match(mapSrc, /map\.easeTo\(/);
-  assert.match(mapSrc, /duration:\s*reduced \? 0 : Math\.min\(800/);
+  assert.match(camSrc, /NEIGHBOUR_SLIDE_DURATION_MS = 800/);
+  assert.match(mapSrc, /promoteId:\s*"districtKey"/);
+  assert.match(mapSrc, /Math\.max\(currentZoom,\s*fitCam\.zoom\)/);
   assert.match(mapSrc, /Priority 1: place dot always wins/);
   assert.match(mapSrc, /prefers-reduced-motion: reduce/);
   assert.match(appSrc, /keepZoom:\s*true/);

@@ -735,7 +735,7 @@ export default function CommandPill({
     setIsCategoryOpen(false);
     if (entry.name && entry.kind === 'district') {
       onQueryChange(`${entry.name}, ${entry.state}`);
-    } else if (entry.name && entry.kind !== 'metro') {
+    } else if (entry.name) {
       onQueryChange(entry.name);
     }
     locationInputRef.current?.blur();
@@ -879,7 +879,7 @@ export default function CommandPill({
               className="absolute left-0 right-0 z-50"
               style={{
                 top: 'calc(100% + 0.5rem)',
-                maxHeight: 'min(16rem, calc(45dvh - 1.5rem))',
+                maxHeight: 'min(27.5rem, calc(50dvh - 0.5rem))',
               }}
             />
           </div>
@@ -956,7 +956,7 @@ export default function CommandPill({
               className="absolute left-0 right-0 z-50"
               style={{
                 top: 'calc(100% + 0.5rem)',
-                maxHeight: 'min(16rem, calc(45dvh - 1.5rem))',
+                maxHeight: 'min(27.5rem, calc(50dvh - 0.5rem))',
               }}
             />
           </div>
@@ -1070,7 +1070,7 @@ export default function CommandPill({
                 className="absolute left-0 right-0 z-[60]"
                 style={{
                   top: 'calc(100% + 0.375rem)',
-                  maxHeight: 'min(17rem, calc(100dvh - 6.5rem))',
+                  maxHeight: 'min(27.5rem, calc(100dvh - 6.5rem))',
                 }}
               />
             </div>

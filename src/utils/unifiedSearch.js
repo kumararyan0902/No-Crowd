@@ -3,11 +3,11 @@ import { normalizeSearchText } from './districtSearch.js';
 export const MIN_SEARCH_CHARS = 2;
 export const MAX_SEARCH_RESULTS = 8;
 
+// City before District when both exist for the same name/district.
 const KIND_TIE_ORDER = {
-  metro: 0,
+  city: 0,
   district: 1,
-  city: 2,
-  place: 3,
+  place: 2,
 };
 
 export function normalizeUnifiedQuery(value) {
@@ -58,24 +58,53 @@ function matchRankForItem(normQuery, queryTokens, primaryNames, contextText) {
 }
 
 function formatSubtitle(item) {
-  if (item.kind === 'metro') {
-    const count = Array.isArray(item.districts) ? item.districts.length : 0;
-    return `City · ${count} ${count === 1 ? 'district' : 'districts'} · ${item.state}`;
-  }
   if (item.kind === 'district') {
     return `District · ${item.state}`;
   }
   if (item.kind === 'city') {
-    const typeLabel = item.placeType === 'town' ? 'City' : 'City';
-    return `${typeLabel} · ${item.district}, ${item.state}`;
+    return `City · ${item.district}, ${item.state}`;
   }
   return `Place · ${item.district}, ${item.state}`;
 }
 
+function toDistrictRow(d) {
+  return {
+    id: `district:${d.districtKey}`,
+    kind: 'district',
+    name: d.name,
+    districtKey: d.districtKey,
+    district: d.name,
+    state: d.state,
+    stateSlug: d.stateSlug,
+    districtSlug: d.districtSlug,
+    popularity: Number(d.popularity) || 50,
+    subtitle: `District · ${d.state}`,
+  };
+}
+
+function toCityRow(c) {
+  return {
+    id: `city:${c.districtKey}:${normalizeUnifiedQuery(c.name)}`,
+    kind: 'city',
+    placeType: c.kind || 'city',
+    name: c.name,
+    districtKey: c.districtKey,
+    district: c.district,
+    state: c.state,
+    lat: Number(c.lat),
+    lng: Number(c.lng),
+    popularity: Number(c.popularity) || 35,
+    subtitle: `City · ${c.district}, ${c.state}`,
+  };
+}
+
 /**
- * Ranks unified search matches across metros, districts, cities, and popular places.
- * Order: exact -> starts-with -> contains -> all-tokens-match; higher popularity first.
- * Returns at most 8 results and only activates at 2+ characters.
+ * Ranks unified search matches across districts, cities, and popular places.
+ * Rules:
+ * - No metro rows or metro dialogs.
+ * - "delhi" lists the Delhi City row first, then every Delhi district as its own row (scrollable).
+ * - Where a city and a district share a name or district match at the same rank, City comes first, District second.
+ * - Otherwise exact -> starts-with -> contains -> all-tokens-match; higher popularity first; capped at 8 rows.
  */
 export function rankUnifiedResults(
   rawQuery,
@@ -84,6 +113,34 @@ export function rankUnifiedResults(
 ) {
   const normQuery = normalizeUnifiedQuery(rawQuery);
   if (normQuery.length < minChars || limit <= 0) return [];
+
+  // Special Delhi ordering: Delhi City first, then each Delhi district as its own row.
+  if (normQuery === 'delhi') {
+    const delhiCity = Array.isArray(indexes.cities)
+      ? indexes.cities.find(
+          (c) =>
+            c &&
+            c.districtKey &&
+            normalizeUnifiedQuery(c.name) === 'delhi' &&
+            normalizeUnifiedQuery(c.state) === 'delhi'
+        )
+      : null;
+    const delhiDistricts = (Array.isArray(indexes.districts) ? indexes.districts : [])
+      .filter(
+        (d) =>
+          d &&
+          d.districtKey &&
+          normalizeUnifiedQuery(d.state) === 'delhi'
+      )
+      .sort((a, b) => String(a.name).localeCompare(String(b.name)));
+
+    if (delhiCity || delhiDistricts.length > 0) {
+      const ordered = [];
+      if (delhiCity) ordered.push(toCityRow(delhiCity));
+      for (const d of delhiDistricts) ordered.push(toDistrictRow(d));
+      return ordered;
+    }
+  }
 
   const tokens = getSearchTokens(normQuery);
   const candidates = [];
@@ -101,22 +158,6 @@ export function rankUnifiedResults(
       subtitle: formatSubtitle(row),
     });
   };
-
-  if (Array.isArray(indexes.metros)) {
-    for (const m of indexes.metros) {
-      if (!m || !m.name) continue;
-      pushCandidate({
-        id: `metro:${normalizeUnifiedQuery(m.name)}`,
-        kind: 'metro',
-        name: m.name,
-        state: m.state || 'India',
-        districts: Array.isArray(m.districts) ? m.districts : [],
-        popularity: Number(m.popularity) || 95,
-        primaryNames: [m.name, ...(Array.isArray(m.altNames) ? m.altNames : [])],
-        contextText: m.state || '',
-      });
-    }
-  }
 
   if (Array.isArray(indexes.districts)) {
     for (const d of indexes.districts) {
@@ -179,6 +220,23 @@ export function rankUnifiedResults(
 
   candidates.sort((a, b) => {
     if (a.rank !== b.rank) return a.rank - b.rank;
+
+    // Where a city and a district share the same district/name at the same rank,
+    // list City first and District second regardless of popularity tie-breaking.
+    const aIsCityOrDist = a.kind === 'city' || a.kind === 'district';
+    const bIsCityOrDist = b.kind === 'city' || b.kind === 'district';
+    if (aIsCityOrDist && bIsCityOrDist && a.kind !== b.kind) {
+      const sameDistrict = a.districtKey && a.districtKey === b.districtKey;
+      const sameNormName = normalizeUnifiedQuery(a.name) === normalizeUnifiedQuery(b.name);
+      if (sameDistrict || sameNormName) {
+        return a.kind === 'city' ? -1 : 1;
+      }
+      // Keep City rows before District rows when both are exact matches (rank 0).
+      if (a.rank === 0) {
+        return a.kind === 'city' ? -1 : 1;
+      }
+    }
+
     if (b.popularity !== a.popularity) return b.popularity - a.popularity;
     const ka = KIND_TIE_ORDER[a.kind] ?? 9;
     const kb = KIND_TIE_ORDER[b.kind] ?? 9;

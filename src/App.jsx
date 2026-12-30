@@ -8,7 +8,6 @@ import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
-import MetroPanel from './components/MetroPanel';
 import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
 import ThemeSlider from './components/ThemeSlider';
@@ -34,7 +33,6 @@ import {
   loadDistrictStaticData,
   scheduleNeighbourPreload,
 } from './services/districtDataLoader';
-import { loadTopPlacesForMetro } from './services/searchIndexLoader';
 import { searchNominatimOnce } from './services/nominatimSearch';
 import {
   OutsideIndiaError,
@@ -120,19 +118,16 @@ export default function App() {
   const [openingHoursState, setOpeningHoursState] = useState('idle');
   const [tempPin, setTempPin] = useState(null);
   const [pendingPlaceFocus, setPendingPlaceFocus] = useState(null);
-  const [activeMetro, setActiveMetro] = useState(null);
-  const [metroTopPlaces, setMetroTopPlaces] = useState([]);
-  const [isLoadingMetroPlaces, setIsLoadingMetroPlaces] = useState(false);
   const [searchFeedbackItems, setSearchFeedbackItems] = useState([]);
   const [searchFeedbackMessage, setSearchFeedbackMessage] = useState('');
   const [neighboursData, setNeighboursData] = useState([]);
+  const [focusedNeighbourKey, setFocusedNeighbourKey] = useState(null);
   const [switchError, setSwitchError] = useState(null);
   const [showSlowLoading, setShowSlowLoading] = useState(false);
   const loadTokenRef = useRef(0);
   const holidayYearTokenRef = useRef(0);
   const currentIstHolidaysYearRef = useRef(null);
   const cancelPreloadRef = useRef(null);
-  const metroTokenRef = useRef(0);
   const loadingTimerRef = useRef(null);
 
   useEffect(() => {
@@ -336,12 +331,13 @@ export default function App() {
     const isProvisional = Boolean(options.isProvisional || resolvedDistrict.isProvisional);
     const isSeamlessSwitch = Boolean(options.seamlessSwitch);
 
-    // Kick off camera ease immediately when movement starts on a neighbour click.
+    // Kick off camera movement immediately when switching seamlessly between districts.
     if (isSeamlessSwitch && options.initialFlyTo) {
       setActiveHotspot(null);
       setIsHotspotPinned(false);
       setPendingMobileSpot(null);
       pendingMobileFlyNonceRef.current = null;
+      setFocusedNeighbourKey(null);
       setTempPin(null);
       setFlyToTarget(options.initialFlyTo);
     }
@@ -583,22 +579,27 @@ export default function App() {
       const entry = idx?.districts?.[neighbourKey];
       if (!entry) return;
       const center = Array.isArray(entry.centroid) ? entry.centroid : null;
+      const bbox = Array.isArray(entry.bbox) && entry.bbox.length === 4 ? entry.bbox : null;
       setSwitchError(null);
+      setFocusedNeighbourKey(null);
+      setPendingPlaceFocus(null);
       setIsLoading(true);
       try {
         await openDistrictByKey(neighbourKey, {
           seamlessSwitch: viewMode === 'district',
           switchMode: 'neighbour',
-          initialFlyTo: center
-            ? {
-                lat: Number(center[0]),
-                lng: Number(center[1]),
-                keepZoom: true,
-                mode: 'ease',
-                duration: 800,
-                nonce: Date.now(),
-              }
-            : null,
+          initialFlyTo:
+            bbox || center
+              ? {
+                  lat: center ? Number(center[0]) : undefined,
+                  lng: center ? Number(center[1]) : undefined,
+                  bbox,
+                  keepZoom: true,
+                  mode: 'ease',
+                  duration: 800,
+                  nonce: Date.now(),
+                }
+              : null,
         });
       } catch {
         setSwitchError({
@@ -613,32 +614,6 @@ export default function App() {
     [dataIndex, openDistrictByKey, viewMode]
   );
 
-  const handleOpenMetro = useCallback(
-    async (metro) => {
-      if (!metro || !Array.isArray(metro.districts)) return;
-      const token = ++metroTokenRef.current;
-      setActiveMetro(metro);
-      setMetroTopPlaces([]);
-      setIsLoadingMetroPlaces(true);
-      setErrorMessage('');
-      setErrorTone('error');
-      const idx = dataIndex || (await getDataIndex());
-      const top = await loadTopPlacesForMetro(metro.districts, idx, 8).catch(() => []);
-      if (metroTokenRef.current === token) {
-        setMetroTopPlaces(top);
-        setIsLoadingMetroPlaces(false);
-      }
-    },
-    [dataIndex]
-  );
-
-  const handleCloseMetro = useCallback(() => {
-    metroTokenRef.current += 1;
-    setActiveMetro(null);
-    setMetroTopPlaces([]);
-    setIsLoadingMetroPlaces(false);
-  }, []);
-
   const handleSelectSearchResult = useCallback(
     async (item) => {
       if (!item) return;
@@ -646,29 +621,52 @@ export default function App() {
       setErrorTone('error');
       setSearchFeedbackItems([]);
       setSearchFeedbackMessage('');
+      setFocusedNeighbourKey(null);
       setTempPin(null);
 
-      if (item.kind === 'metro') {
-        await handleOpenMetro(item);
-        return;
-      }
-
-      handleCloseMetro();
+      const fromLanding = viewMode !== 'district';
       setIsLoading(true);
       try {
         if (item.kind === 'district') {
           setPendingPlaceFocus(null);
-          await openDistrictByKey(item.districtKey);
+          const idx = dataIndex || (await getDataIndex());
+          const entry = idx?.districts?.[item.districtKey];
+          const bbox = Array.isArray(entry?.bbox) && entry.bbox.length === 4 ? entry.bbox : null;
+          const center = Array.isArray(entry?.centroid) ? entry.centroid : null;
+          await openDistrictByKey(item.districtKey, {
+            seamlessSwitch: !fromLanding,
+            switchMode: 'search',
+            initialFlyTo:
+              !fromLanding && (bbox || center)
+                ? {
+                    mode: 'district-fit',
+                    bbox,
+                    lat: center ? Number(center[0]) : undefined,
+                    lng: center ? Number(center[1]) : undefined,
+                    fromLanding: false,
+                    nonce: Date.now(),
+                  }
+                : null,
+          });
           return;
         }
         if (item.kind === 'city') {
           setPendingPlaceFocus(null);
+          const idx = dataIndex || (await getDataIndex());
+          const entry = idx?.districts?.[item.districtKey];
+          const bbox = Array.isArray(entry?.bbox) && entry.bbox.length === 4 ? entry.bbox : null;
           const nonce = Date.now();
           await openDistrictByKey(item.districtKey, {
+            seamlessSwitch: !fromLanding,
+            switchMode: 'search',
             initialFlyTo: {
+              mode: 'search-fly',
               lat: Number(item.lat),
               lng: Number(item.lng),
+              bbox,
               zoom: 12.5,
+              centerOffset: true,
+              fromLanding,
               nonce,
             },
           });
@@ -683,22 +681,33 @@ export default function App() {
             lng: Number(item.lng),
             name: item.name,
           });
+          const idx = dataIndex || (await getDataIndex());
+          const entry = idx?.districts?.[item.districtKey];
+          const bbox = Array.isArray(entry?.bbox) && entry.bbox.length === 4 ? entry.bbox : null;
           const currentKey = district
             ? getStateDistrictKey(district.state_name, district.district_name)
             : '';
           if (viewMode === 'district' && currentKey === item.districtKey) {
             setFlyToTarget({
+              mode: 'search-fly',
               lat: Number(item.lat),
               lng: Number(item.lng),
+              bbox,
               zoom: 14.5,
+              fromLanding: false,
               nonce: Date.now(),
             });
           } else {
             await openDistrictByKey(item.districtKey, {
+              seamlessSwitch: !fromLanding,
+              switchMode: 'search',
               initialFlyTo: {
+                mode: 'search-fly',
                 lat: Number(item.lat),
                 lng: Number(item.lng),
+                bbox,
                 zoom: 14.5,
+                fromLanding,
                 nonce: Date.now(),
               },
             });
@@ -707,6 +716,9 @@ export default function App() {
         }
         if (item.kind === 'temp_place') {
           setPendingPlaceFocus(null);
+          const idx = dataIndex || (await getDataIndex());
+          const entry = idx?.districts?.[item.districtKey];
+          const bbox = Array.isArray(entry?.bbox) && entry.bbox.length === 4 ? entry.bbox : null;
           const pin = {
             lat: Number(item.lat),
             lng: Number(item.lng),
@@ -720,18 +732,26 @@ export default function App() {
             setActiveHotspot(null);
             setIsHotspotPinned(false);
             setFlyToTarget({
+              mode: 'search-fly',
               lat: pin.lat,
               lng: pin.lng,
+              bbox,
               zoom: 14.5,
+              fromLanding: false,
               nonce: Date.now(),
             });
           } else {
             await openDistrictByKey(item.districtKey, {
+              seamlessSwitch: !fromLanding,
+              switchMode: 'search',
               initialTempPin: pin,
               initialFlyTo: {
+                mode: 'search-fly',
                 lat: pin.lat,
                 lng: pin.lng,
+                bbox,
                 zoom: 14.5,
+                fromLanding,
                 nonce: Date.now(),
               },
             });
@@ -744,7 +764,7 @@ export default function App() {
         setIsLoading(false);
       }
     },
-    [district, handleCloseMetro, handleOpenMetro, openDistrictByKey, viewMode]
+    [dataIndex, district, openDistrictByKey, viewMode]
   );
 
   const handleSubmitFallbackSearch = useCallback(
@@ -936,7 +956,7 @@ export default function App() {
     setFlyToTarget(null);
     setTempPin(null);
     setPendingPlaceFocus(null);
-    handleCloseMetro();
+    setFocusedNeighbourKey(null);
     setSearchFeedbackItems([]);
     setSearchFeedbackMessage('');
     setNeighboursData([]);
@@ -1105,6 +1125,7 @@ export default function App() {
           panRequest={panRequest}
           tempPin={tempPin}
           neighboursData={neighboursData}
+          focusedNeighbourKey={focusedNeighbourKey}
           onSelectNeighbour={handleSelectNeighbour}
           onSelectHotspot={handleSelectHotspot}
           onHoverHotspot={handleHoverHotspot}
@@ -1146,30 +1167,6 @@ export default function App() {
       {/* Screen 1 Footer & About Modal */}
       <LandingFooter visible={viewMode === 'landing'} onOpenAbout={handleOpenAbout} />
       <AboutModal isOpen={aboutOpen} onClose={handleCloseAbout} />
-      <MetroPanel
-        metro={activeMetro}
-        districtEntries={
-          activeMetro && dataIndex?.districts
-            ? activeMetro.districts
-                .map((k) =>
-                  dataIndex.districts[k] ? { districtKey: k, ...dataIndex.districts[k] } : null
-                )
-                .filter(Boolean)
-            : []
-        }
-        topPlaces={metroTopPlaces}
-        isLoadingPlaces={isLoadingMetroPlaces}
-        onSelectDistrict={(entry) =>
-          handleSelectSearchResult({
-            kind: 'district',
-            districtKey: entry.districtKey,
-            name: entry.district,
-            state: entry.state,
-          })
-        }
-        onSelectPlace={(place) => handleSelectSearchResult(place)}
-        onClose={handleCloseMetro}
-      />
       {viewMode === 'landing' && <ThemeSlider placement="home" />}
 
       {/* Screen 2 District Overlays */}
@@ -1207,6 +1204,10 @@ export default function App() {
           <NeighbourNavList
             neighbours={neighboursData}
             onSelectNeighbour={handleSelectNeighbour}
+            onFocusNeighbour={setFocusedNeighbourKey}
+            onBlurNeighbour={(key) =>
+              setFocusedNeighbourKey((prev) => (prev === key ? null : prev))
+            }
           />
 
           {showSlowLoading && (
