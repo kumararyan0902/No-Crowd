@@ -4,7 +4,7 @@
 /* ===== SHARED ===== */
 
 .theme-slider {
-  --ts-cream: #f0e6d2;
+  --ts-cream: #0A0A0A;
   box-sizing: border-box;
   position: relative;
   display: inline-flex;
@@ -151,7 +151,7 @@
 }
 
 .theme-slider[data-state="brutalist"] {
-  background-color: #0B0B0E;
+  background-color: #FFFFFF;
   border: 2px solid var(--ts-cream);
   border-radius: 4px;
   box-shadow:
@@ -179,7 +179,8 @@
 
 .theme-slider[data-state="brutalist"] .theme-slider-icon {
   border-radius: 1px;
-  background-color: #0B0C0F;
+  border-color: #FFFFFF;
+  background-color: #FFFFFF;
 }
 
 @media (hover: hover) {
@@ -831,26 +832,48 @@ html[data-theme="minimal"],
   }
 }
 
+[data-theme="brutalist"] .map-credit--about {
+  --mc-outer-color: #0A0A0A;
+  --mc-text-color: #0A0A0A;
+  --mc-bg: #FFFFFF;
+  --mc-border: 0.125rem solid #0A0A0A;
+  --mc-radius: 0;
+  --mc-shadow: 0.25rem 0.25rem 0 0 #0A0A0A;
+  --mc-focus-outline: 0.125rem solid #0A0A0A;
+  --mc-glyph-opacity: 0.9;
+  --mc-font-family: var(--font-body);
+}
+
+[data-theme="brutalist"] .map-credit--about .map-credit-box--about,
+[data-theme="brutalist"] .map-credit--about .map-credit-heading,
+[data-theme="brutalist"] .map-credit--about .map-credit-subheading {
+  color: #0A0A0A;
+}
+
+[data-theme="brutalist"] .map-credit--about .map-credit-para {
+  color: #555555;
+}
+
 /* ===== BRUTALIST ===== */
 
 :root[data-theme="brutalist"] {
-  color-scheme: dark;
-  --bg-void: #111113;
-  --bg-map: #141417;
-  --page: #121214;
-  --surface: #1a1a1e;
-  --surface-hover: #26262b;
-  --cream: #f0e6d2;
-  --cream-hover: #fff8e8;
-  --muted: #a8a296;
-  --line: #5c584f;
-  --danger: #f87171;
-  --dark-text: #121214;
-  --status-chip-text: #0a0a0a;
-  --calm: #86efac;
-  --moderate: #f5c400;
-  --busy: #9b4dff;
-  --super-packed: #ef3340;
+  color-scheme: light;
+  --bg-void: #ECEDEF;
+  --bg-map: #ECEDEF;
+  --page: #ECEDEF;
+  --surface: #FFFFFF;
+  --surface-hover: #F2F2F2;
+  --cream: #0A0A0A;
+  --cream-hover: #262626;
+  --muted: #555555;
+  --line: #B5B5B5;
+  --danger: #B91C1C;
+  --dark-text: #FFFFFF;
+  --status-chip-text: #0A0A0A;
+  --calm: #86EFAC;
+  --moderate: #F5C400;
+  --busy: #9B4DFF;
+  --super-packed: #EF3340;
   --font-display: 'Bowlby One', sans-serif;
   --font-body: 'Inter', sans-serif;
   --font-button: 'Oswald', sans-serif;
@@ -858,7 +881,7 @@ html[data-theme="minimal"],
   --font-serif: 'Instrument Serif', serif;
   --shadow: 0.375rem;
   --lift-shadow: 0.25rem;
-  --brutalist-slider-bg: #0B0B0E;
+  --brutalist-slider-bg: #FFFFFF;
 }
 
 @media (max-width: 1023.98px) {
@@ -983,7 +1006,7 @@ html[data-theme="minimal"],
   border-radius: 0;
   color: var(--dark-text);
   font-size: var(--home-btn-text);
-  box-shadow: 0.25rem 0.25rem 0 0 var(--line), 0 0 0 0 rgba(0, 0, 0, 0);
+  box-shadow: 0.25rem 0.25rem 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0);
   --press-offset: 0.25rem;
 }
 
@@ -1017,7 +1040,7 @@ html[data-theme="minimal"],
   background: var(--cream);
   color: var(--dark-text);
   border-color: var(--cream);
-  box-shadow: 0.1875rem 0.1875rem 0 0 var(--line), 0 0 0 0 rgba(0, 0, 0, 0);
+  box-shadow: 0.1875rem 0.1875rem 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0);
 }
 
 [data-theme="brutalist"] .nc-cat-menu-item {
@@ -1056,7 +1079,7 @@ html[data-theme="minimal"],
   font-size: var(--button-text);
   font-weight: 600;
   line-height: 1;
-  box-shadow: 0.1875rem 0.1875rem 0 0 var(--line), 0 0 0 0 rgba(0, 0, 0, 0);
+  box-shadow: 0.1875rem 0.1875rem 0 0 var(--cream), 0 0 0 0 rgba(0, 0, 0, 0);
   --press-offset: 0.1875rem;
 }
 
@@ -1069,12 +1092,12 @@ html[data-theme="brutalist"],
   padding: 0;
   overflow: hidden;
   background-color: var(--page);
-  color: #F4F4F5;
+  color: var(--cream);
   font-family: var(--font-body);
 }
 
 [data-theme="brutalist"] .maplibregl-map {
-  background-color: #141417;
+  background-color: #ECEDEF;
   font-family: var(--font-body);
 }
 
@@ -1141,7 +1164,7 @@ html[data-theme="brutalist"],
   border: 0.125rem solid var(--cream);
   border-radius: 0;
   color: var(--dark-text);
-  box-shadow: 0.1875rem 0.1875rem 0 var(--line);
+  box-shadow: 0.1875rem 0.1875rem 0 var(--cream);
   --press-offset: 0.1875rem;
 }
 

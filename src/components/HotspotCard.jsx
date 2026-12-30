@@ -419,8 +419,8 @@ const STYLES = {
       color: 'var(--muted)',
       margin: '0.5rem 0 0 0',
     },
-    reportSavedColor: 'var(--calm)',
-    reportErrorColor: 'var(--cream)',
+    reportSavedColor: '#15803D',
+    reportErrorColor: 'var(--danger)',
   },
 };
 

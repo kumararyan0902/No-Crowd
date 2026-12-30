@@ -57,18 +57,26 @@ const STYLES = {
   brutalist: {
     containerClass: 'fixed z-30 pointer-events-auto px-[0.875rem] py-[0.625rem]',
     containerStyle: {
-      background: '#1E1A12',
+      background: '#FFFFFF',
       border: '0.125rem solid #F5C542',
       borderRadius: 0,
-      boxShadow: '0.25rem 0.25rem 0 0 #F5C542',
+      boxShadow: '0.25rem 0.25rem 0 0 #0A0A0A',
       fontFamily: 'var(--font-body)',
       color: 'var(--cream)',
     },
-    iconColor: '#F5C542',
+    iconColor: '#0A0A0A',
+    iconBadgeStyle: {
+      background: '#F5C542',
+      padding: '0.1875rem',
+      display: 'inline-flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+    },
     metaColor: 'var(--muted)',
-    linkColor: '#F5C542',
+    linkColor: '#0A0A0A',
+    linkStyle: { textDecorationColor: '#F5C542', textDecorationThickness: '2px' },
     dismissClass:
-      'flex items-center justify-center w-[1.75rem] h-[1.75rem] rounded-none bg-transparent border border-[#F5C542] text-[#F5C542] hover:bg-[#F5C542] hover:text-[#121214] cursor-pointer shrink-0',
+      'flex items-center justify-center w-[1.75rem] h-[1.75rem] rounded-none bg-transparent border border-[#0A0A0A] text-[#0A0A0A] hover:bg-[#F2F2F2] cursor-pointer shrink-0',
   },
 };
 
@@ -102,13 +110,14 @@ export default function SachetAlertBanner({ alerts = [], districtKey = '' }) {
       style={s.containerStyle}
     >
       <div className="flex items-start gap-[0.5rem]">
-        <AlertTriangle
-          size={16}
-          strokeWidth={2}
-          color={s.iconColor}
-          className="shrink-0 mt-[0.125rem]"
-          aria-hidden="true"
-        />
+        <span style={s.iconBadgeStyle} className="shrink-0 mt-[0.125rem]">
+          <AlertTriangle
+            size={16}
+            strokeWidth={2}
+            color={s.iconColor}
+            aria-hidden="true"
+          />
+        </span>
         <div className="min-w-0 flex-1">
           <p
             className="m-0 font-medium leading-snug break-words"
@@ -126,7 +135,7 @@ export default function SachetAlertBanner({ alerts = [], districtKey = '' }) {
               target="_blank"
               rel="noopener noreferrer"
               className="underline underline-offset-2 font-semibold"
-              style={{ color: s.linkColor }}
+              style={{ color: s.linkColor, ...(s.linkStyle || {}) }}
             >
               Source: NDMA SACHET
             </a>

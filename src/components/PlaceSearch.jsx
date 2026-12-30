@@ -118,7 +118,7 @@ const STYLES = {
       background: 'var(--surface)',
       color: 'var(--cream)',
     },
-    metaActiveColor: '#3A3832',
+    metaActiveColor: '#D4D4D4',
     metaIdleColor: 'var(--muted)',
     emptyStyle: {
       color: 'var(--muted)',

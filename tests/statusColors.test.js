@@ -40,6 +40,7 @@ test('Phase 9 status palette matches exact plan fills, edges, and order', () => 
 
   assert.equal(STATUS_COLORS.minimal.Calm.fill, '#5EDDA8');
   assert.equal(STATUS_COLORS.brutalist.Calm.fill, '#86EFAC');
+  assert.equal(STATUS_COLORS.brutalist.Calm.mapFill, '#22C55E');
 
   for (const theme of ['minimal', 'brutalist']) {
     assert.equal(STATUS_COLORS[theme].Moderate.fill, '#F5C400');
@@ -64,10 +65,13 @@ test('Every status chip and report button colour passes WCAG AA (>= 4.5:1) in bo
   }
 });
 
-test('trafficLayer shares the exact status colour definitions', () => {
+test('trafficLayer shares Minimal status colours and uses full-strength Brutalist traffic overrides', () => {
   assert.equal(TRAFFIC_COLORS.calmMinimal, STATUS_COLORS.minimal.Calm.fill);
-  assert.equal(TRAFFIC_COLORS.calmBrutalist, STATUS_COLORS.brutalist.Calm.fill);
-  assert.equal(TRAFFIC_COLORS.slow, STATUS_COLORS.brutalist.Moderate.fill);
+  assert.equal(TRAFFIC_COLORS.minimalSlow, STATUS_COLORS.minimal.Moderate.fill);
+  assert.equal(TRAFFIC_COLORS.minimalHeavy, STATUS_COLORS.minimal.Busy.fill);
+  assert.equal(TRAFFIC_COLORS.minimalJammed, STATUS_COLORS.minimal['Super Packed'].fill);
+  assert.equal(TRAFFIC_COLORS.calmBrutalist, '#16A34A');
+  assert.equal(TRAFFIC_COLORS.slow, '#D99A00');
   assert.equal(TRAFFIC_COLORS.heavy, STATUS_COLORS.brutalist.Busy.fill);
   assert.equal(TRAFFIC_COLORS.jammed, STATUS_COLORS.brutalist['Super Packed'].fill);
 });
@@ -78,7 +82,7 @@ test('legend gradient keeps exact Calm -> Moderate -> Busy -> Super Packed order
   assert.ok(minGrad.indexOf('#5EDDA8') < minGrad.indexOf('#F5C400'));
   assert.ok(minGrad.indexOf('#F5C400') < minGrad.indexOf('#9B4DFF'));
   assert.ok(minGrad.indexOf('#9B4DFF') < minGrad.indexOf('#EF3340'));
-  assert.ok(brutGrad.indexOf('#86EFAC') < brutGrad.indexOf('#F5C400'));
+  assert.ok(brutGrad.indexOf('#22C55E') < brutGrad.indexOf('#F5C400'));
   assert.ok(brutGrad.indexOf('#F5C400') < brutGrad.indexOf('#9B4DFF'));
   assert.ok(brutGrad.indexOf('#9B4DFF') < brutGrad.indexOf('#EF3340'));
 });
