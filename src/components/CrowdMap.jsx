@@ -1550,7 +1550,15 @@ export default function CrowdMap({
         pitch: 0,
       });
     }
-  }, [isStyleReady, viewMode, district]);
+  }, [
+    isStyleReady,
+    viewMode,
+    district?.district_name,
+    district?.state_name,
+    district?.boundary_geojson,
+    district?.center_lat,
+    district?.center_lng,
+  ]);
 
   // Active-district English place labels + unified dot/glow layer visibility
   useEffect(() => {

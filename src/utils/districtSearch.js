@@ -1,4 +1,5 @@
 import { DISTRICT_ALIASES, HIDDEN_DISTRICT_KEYS } from '../data/districtAliases.js';
+import { getStateDistrictKey } from './dateTimeHelpers.js';
 
 export const DEFAULT_DISTRICT_SUGGESTION_LIMIT = 12;
 
@@ -176,4 +177,83 @@ export function resolveSingleTargetAlias(query, dataIndex) {
   const entry = dataIndex?.districts?.[key];
   if (!entry || !entry.district || !entry.state) return null;
   return { key, district: entry.district, state: entry.state };
+}
+
+function cleanDistrictLookup(raw) {
+  return String(raw || '')
+    .replace(/\s+district$/i, '')
+    .replace(/^district\s+/i, '')
+    .trim();
+}
+
+/**
+ * Resolves an unambiguous district entry from public/data/index.json so the map
+ * can render from static files immediately without blocking on Supabase.
+ */
+export function findDistrictInIndex(query, stateOverride = '', dataIndex = null) {
+  const districts = dataIndex?.districts;
+  if (!districts || typeof districts !== 'object') return null;
+
+  const raw = String(query || '').trim();
+  if (!raw) return null;
+
+  const commaIdx = raw.indexOf(',');
+  const districtPart = cleanDistrictLookup(commaIdx !== -1 ? raw.slice(0, commaIdx) : raw);
+  const statePart = String(stateOverride || (commaIdx !== -1 ? raw.slice(commaIdx + 1) : '')).trim();
+  if (!districtPart) return null;
+
+  if (statePart) {
+    const key = getStateDistrictKey(statePart, districtPart);
+    if (key && !HIDDEN_DISTRICT_KEYS.has(key) && districts[key]) {
+      return { key, ...districts[key] };
+    }
+    const normDistrict = normalizeSearchText(districtPart);
+    const normState = normalizeSearchText(statePart);
+    for (const [k, entry] of Object.entries(districts)) {
+      if (isHiddenEntry(k, entry)) continue;
+      if (
+        normalizeSearchText(entry.district) === normDistrict &&
+        normalizeSearchText(entry.state).includes(normState)
+      ) {
+        return { key: k, ...entry };
+      }
+    }
+    return null;
+  }
+
+  const aliasTarget = resolveSingleTargetAlias(districtPart, dataIndex);
+  if (aliasTarget && districts[aliasTarget.key]) {
+    return { key: aliasTarget.key, ...districts[aliasTarget.key] };
+  }
+
+  const normDistrict = normalizeSearchText(districtPart);
+  const exact = [];
+  for (const [k, entry] of Object.entries(districts)) {
+    if (isHiddenEntry(k, entry)) continue;
+    if (normalizeSearchText(entry.district) === normDistrict) {
+      exact.push({ key: k, ...entry });
+    }
+  }
+  return exact.length === 1 ? exact[0] : null;
+}
+
+/**
+ * Builds a provisional district object from an index.json entry so static map,
+ * outline, and dots display instantly while the Supabase UUID loads in the background.
+ */
+export function buildProvisionalDistrict(indexEntry, boundaryGeoJson = null) {
+  if (!indexEntry || !indexEntry.stateSlug || !indexEntry.districtSlug) return null;
+  const centroid = Array.isArray(indexEntry.centroid) ? indexEntry.centroid : null;
+  const bbox = Array.isArray(indexEntry.bbox) ? indexEntry.bbox : null;
+  const centerLat = centroid ? Number(centroid[0]) : bbox ? (bbox[0] + bbox[2]) / 2 : 20.5;
+  const centerLng = centroid ? Number(centroid[1]) : bbox ? (bbox[1] + bbox[3]) / 2 : 78.9;
+  return {
+    id: `local-${indexEntry.stateSlug}--${indexEntry.districtSlug}`,
+    district_name: indexEntry.district,
+    state_name: indexEntry.state,
+    center_lat: centerLat,
+    center_lng: centerLng,
+    boundary_geojson: boundaryGeoJson,
+    isProvisional: true,
+  };
 }

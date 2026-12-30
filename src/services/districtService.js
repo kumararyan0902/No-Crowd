@@ -1,6 +1,105 @@
 import { supabase } from './supabaseClient';
 import { createFallbackPolygon } from '../utils/geoHelpers';
-import { slugifySegment } from '../utils/dateTimeHelpers';
+import { getStateDistrictKey, slugifySegment } from '../utils/dateTimeHelpers';
+
+const districtRecordCache = new Map();
+const districtRecordInflight = Object.create(null);
+
+function isPersistedDistrictRow(row) {
+  return Boolean(row && row.id && !String(row.id).startsWith('local-'));
+}
+
+export function clearDistrictRecordCache() {
+  districtRecordCache.clear();
+  for (const k of Object.keys(districtRecordInflight)) {
+    Reflect.deleteProperty(districtRecordInflight, k);
+  }
+}
+
+export function getCachedDistrictRecord(stateName, districtName) {
+  const key = getStateDistrictKey(stateName, districtName);
+  return key && districtRecordCache.has(key) ? districtRecordCache.get(key) : null;
+}
+
+function cacheDistrictRecord(row) {
+  if (!isPersistedDistrictRow(row)) return;
+  const key = getStateDistrictKey(row.state_name, row.district_name);
+  if (key) {
+    districtRecordCache.set(key, row);
+  }
+}
+
+function matchCachedDistrictRow(rows, primary, effectiveStateHint) {
+  if (!Array.isArray(rows) || rows.length === 0) return null;
+  if (effectiveStateHint) {
+    const targetStateSlug = slugifySegment(effectiveStateHint);
+    const targetDistrictSlug = slugifySegment(primary);
+    const exactStateAndDistrict = rows.find(
+      (r) =>
+        slugifySegment(r.state_name) === targetStateSlug &&
+        (slugifySegment(r.district_name) === targetDistrictSlug ||
+          (r.district_name || '').toLowerCase() === primary.toLowerCase())
+    );
+    if (exactStateAndDistrict) return exactStateAndDistrict;
+    const stateMatch = rows.find((r) =>
+      (r.state_name || '').toLowerCase().includes(effectiveStateHint.toLowerCase())
+    );
+    if (stateMatch) return stateMatch;
+  }
+  const exactMatch = rows.find(
+    (r) => (r.district_name || '').toLowerCase() === primary.toLowerCase()
+  );
+  return exactMatch || rows[0];
+}
+
+/**
+ * Fetches and caches the authoritative Supabase `districts` row in memory with
+ * in-flight Promise deduplication. Failures and missing rows are never cached
+ * so future attempts can retry without breaking the static map.
+ */
+export async function resolveDistrictRecordCached(districtName, stateName, options = {}) {
+  const cleanDistrict = cleanDistrictName(districtName);
+  const cleanState = String(stateName || '').trim();
+  const key = getStateDistrictKey(cleanState, cleanDistrict);
+  if (!key) return null;
+
+  if (districtRecordCache.has(key)) {
+    return districtRecordCache.get(key);
+  }
+  if (Object.prototype.hasOwnProperty.call(districtRecordInflight, key)) {
+    return districtRecordInflight[key];
+  }
+
+  const client = options.client !== undefined ? options.client : supabase;
+  if (!client) return null;
+
+  const cleanedHint = cleanState.replace(/^(?:nct of|union territory of|state of)\s+/i, '');
+  const promise = Promise.resolve()
+    .then(async () => {
+      const { data, error } = await client
+        .from('districts')
+        .select('*')
+        .ilike('district_name', `%${cleanDistrict}%`)
+        .ilike('state_name', `%${cleanedHint}%`)
+        .limit(10);
+
+      if (error) return null;
+      const matched = matchCachedDistrictRow(data, cleanDistrict, cleanState);
+      if (isPersistedDistrictRow(matched)) {
+        districtRecordCache.set(key, matched);
+        cacheDistrictRecord(matched);
+        return matched;
+      }
+      return null;
+    })
+    .catch(() => null)
+    .finally(() => {
+      Reflect.deleteProperty(districtRecordInflight, key);
+    });
+
+  districtRecordInflight[key] = promise;
+  return promise;
+}
 
 function cleanDistrictName(raw) {
   if (!raw) return '';
@@ -174,6 +273,12 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
 
   const effectiveStateHint = stateOverride || stateHint;
 
+  // 0. Check in-memory session cache when both district and state are explicit
+  if (effectiveStateHint) {
+    const cached = getCachedDistrictRecord(effectiveStateHint, primary);
+    if (cached) return cached;
+  }
+
   // 1. Check Supabase cache first
   if (supabase) {
     let cacheQuery = supabase
@@ -191,25 +296,11 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
     );
 
     if (!cacheErr && Array.isArray(cachedRows) && cachedRows.length > 0) {
-      if (effectiveStateHint) {
-        const targetStateSlug = slugifySegment(effectiveStateHint);
-        const targetDistrictSlug = slugifySegment(primary);
-        const exactStateAndDistrict = cachedRows.find(
-          (r) =>
-            slugifySegment(r.state_name) === targetStateSlug &&
-            (slugifySegment(r.district_name) === targetDistrictSlug ||
-              (r.district_name || '').toLowerCase() === primary.toLowerCase())
-        );
-        if (exactStateAndDistrict) return exactStateAndDistrict;
-        const stateMatch = cachedRows.find((r) =>
-          (r.state_name || '').toLowerCase().includes(effectiveStateHint.toLowerCase())
-        );
-        if (stateMatch) return stateMatch;
+      const matched = matchCachedDistrictRow(cachedRows, primary, effectiveStateHint);
+      if (matched) {
+        cacheDistrictRecord(matched);
+        return matched;
       }
-      const exactMatch = cachedRows.find(
-        (r) => (r.district_name || '').toLowerCase() === primary.toLowerCase()
-      );
-      return exactMatch || cachedRows[0];
     }
   }
 
@@ -237,6 +328,7 @@ export async function resolveDistrict(rawQuery, stateOverride = '') {
       .limit(1);
 
     if (existing && existing.length > 0) {
+      cacheDistrictRecord(existing[0]);
       return existing[0];
     }
   }
