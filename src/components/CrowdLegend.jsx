@@ -1,5 +1,6 @@
 import { useTheme } from '../theme/ThemeContext.jsx';
 import { TRAFFIC_ATTRIBUTION_TEXT } from '../utils/trafficLayer.js';
+import { buildStatusLegendGradient } from '../utils/statusColors.js';
 import ThemeSlider from './ThemeSlider';
 
 const STYLES = {
@@ -86,8 +87,7 @@ export default function CrowdLegend({ showTrafficLegend = false }) {
                 display: 'inline-block',
                 width: '3.5rem',
                 height: '0.625rem',
-                background:
-                  'linear-gradient(90deg, var(--calm) 0 25%, var(--moderate) 25% 50%, var(--busy) 50% 75%, var(--super-packed) 75% 100%)',
+                background: buildStatusLegendGradient('brutalist'),
                 flexShrink: 0,
               }}
             />
@@ -109,8 +109,7 @@ export default function CrowdLegend({ showTrafficLegend = false }) {
                 width: '3.25rem',
                 height: '0.5rem',
                 borderRadius: '0.25rem',
-                background:
-                  'linear-gradient(90deg, #5EDDA8 0%, #EAB93A 38%, #FF6B86 70%, #C084FC 100%)',
+                background: buildStatusLegendGradient('minimal'),
                 flexShrink: 0,
               }}
             />
