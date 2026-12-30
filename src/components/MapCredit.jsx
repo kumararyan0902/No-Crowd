@@ -87,6 +87,7 @@ export default function MapCredit({ variant = 'about' }) {
   const [isPinned, setIsPinned] = useState(false);
   const rootRef = useRef(null);
   const triggerRef = useRef(null);
+  const suppressFocusOpenRef = useRef(false);
   const boxId = useId();
   const titleId = useId();
 
@@ -106,10 +107,18 @@ export default function MapCredit({ variant = 'about' }) {
       if (e.key !== 'Escape') return;
       e.preventDefault();
       e.stopPropagation();
+      const wasTriggerFocused =
+        typeof document !== 'undefined' && document.activeElement === triggerRef.current;
       setIsPinned(false);
       setIsHovered(false);
       setIsFocused(false);
-      triggerRef.current?.focus();
+      if (!wasTriggerFocused) {
+        suppressFocusOpenRef.current = true;
+        triggerRef.current?.focus();
+        requestAnimationFrame(() => {
+          suppressFocusOpenRef.current = false;
+        });
+      }
     };
 
     document.addEventListener('pointerdown', handlePointerDownOutside);
@@ -131,18 +140,44 @@ export default function MapCredit({ variant = 'about' }) {
       data-about-control="true"
       data-open={isOpen ? 'true' : 'false'}
       onPointerEnter={(e) => {
+        suppressFocusOpenRef.current = false;
         if (e.pointerType !== 'touch') setIsHovered(true);
       }}
       onPointerLeave={(e) => {
         if (e.pointerType !== 'touch') setIsHovered(false);
       }}
-      onFocus={() => setIsFocused(true)}
+      onFocus={() => {
+        if (suppressFocusOpenRef.current) {
+          suppressFocusOpenRef.current = false;
+          return;
+        }
+        setIsFocused(true);
+      }}
       onBlur={(e) => {
         if (!rootRef.current?.contains(e.relatedTarget)) {
+          suppressFocusOpenRef.current = false;
           setIsFocused(false);
         }
       }}
     >
+      <button
+        ref={triggerRef}
+        type="button"
+        className="map-credit-trigger"
+        data-about-trigger="true"
+        aria-label="About No Crowd"
+        aria-expanded={isOpen}
+        aria-controls={boxId}
+        onClick={() => {
+          suppressFocusOpenRef.current = false;
+          setIsPinned((prev) => !prev);
+        }}
+      >
+        <span className="map-credit-glyph" aria-hidden="true">
+          i
+        </span>
+      </button>
+
       <div className="map-credit-popover map-credit-popover--about">
         <div
           id={boxId}
@@ -201,21 +236,6 @@ export default function MapCredit({ variant = 'about' }) {
           </p>
         </div>
       </div>
-
-      <button
-        ref={triggerRef}
-        type="button"
-        className="map-credit-trigger"
-        data-about-trigger="true"
-        aria-label="About No Crowd"
-        aria-expanded={isOpen}
-        aria-controls={boxId}
-        onClick={() => setIsPinned((prev) => !prev)}
-      >
-        <span className="map-credit-glyph" aria-hidden="true">
-          i
-        </span>
-      </button>
     </div>
   );
 }

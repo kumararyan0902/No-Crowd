@@ -201,6 +201,7 @@ export function PlaceSearchDropdown({
       role="listbox"
       aria-label="Place search results"
       data-place-search-results="true"
+      aria-hidden={!isOpen}
       inert={!isOpen}
       className={`nc-dropdown overflow-y-auto overscroll-contain ${className}`}
       style={{
@@ -307,6 +308,7 @@ export default function PlaceSearch({
   const [searchText, setSearchText] = useState('');
   const [isOpen, setIsOpen] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
+  const [recentDismissed, setRecentDismissed] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const [fallbackItems, setFallbackItems] = useState([]);
   const [helperMessage, setHelperMessage] = useState('');
@@ -326,6 +328,7 @@ export default function PlaceSearch({
     setSearchText('');
     setIsOpen(false);
     setIsFocused(false);
+    setRecentDismissed(false);
     setActiveIndex(-1);
     setFallbackItems([]);
     setHelperMessage('');
@@ -336,6 +339,7 @@ export default function PlaceSearch({
     isOpen && (displayedItems.length > 0 || Boolean(helperMessage));
   const showRecent =
     isFocused &&
+    !recentDismissed &&
     !showDropdown &&
     searchText.trim().length === 0 &&
     Array.isArray(recentSearches) &&
@@ -434,15 +438,20 @@ export default function PlaceSearch({
       return;
     }
     if (e.key === 'Escape') {
-      if (showDropdown || isFocused) {
+      if (showDropdown) {
         e.preventDefault();
         e.stopPropagation();
         setIsOpen(false);
         setActiveIndex(-1);
         setHelperMessage('');
         setFallbackItems([]);
-        setIsFocused(false);
-        inputRef.current?.blur();
+        if (searchText.trim().length === 0) {
+          setRecentDismissed(true);
+        }
+      } else if (showRecent) {
+        e.preventDefault();
+        e.stopPropagation();
+        setRecentDismissed(true);
       }
       return;
     }
@@ -528,16 +537,19 @@ export default function PlaceSearch({
             setActiveIndex(-1);
             setFallbackItems([]);
             setHelperMessage('');
+            setRecentDismissed(false);
             setIsOpen(nextVal.trim().length >= 2);
           }}
           onFocus={() => {
             setIsFocused(true);
+            setRecentDismissed(false);
             if (searchText.trim().length >= 2 || fallbackItems.length > 0 || helperMessage) {
               setIsOpen(true);
             }
           }}
           onBlur={() => {
             setIsFocused(false);
+            setRecentDismissed(false);
             setIsOpen(false);
             setActiveIndex(-1);
           }}
@@ -566,6 +578,7 @@ export default function PlaceSearch({
               setActiveIndex(-1);
               setFallbackItems([]);
               setHelperMessage('');
+              setRecentDismissed(false);
               setIsOpen(false);
               inputRef.current?.focus();
             }}
