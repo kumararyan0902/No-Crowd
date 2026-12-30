@@ -413,6 +413,9 @@ export default function CrowdMap({
   flyToTarget,
   panRequest,
   tempPin = null,
+  pickedPoint = null,
+  isPickingPoint = false,
+  onPickPoint,
   neighboursData = [],
   focusedNeighbourKey = null,
   onSelectNeighbour,
@@ -459,6 +462,7 @@ export default function CrowdMap({
     onFlyToArrived,
     onScreenPointChange,
     onSelectNeighbour,
+    onPickPoint,
   });
   callbacksRef.current = {
     onSelectHotspot,
@@ -468,7 +472,11 @@ export default function CrowdMap({
     onFlyToArrived,
     onScreenPointChange,
     onSelectNeighbour,
+    onPickPoint,
   };
+
+  const isPickingPointRef = useRef(isPickingPoint);
+  isPickingPointRef.current = isPickingPoint;
 
   const districtRef = useRef(district);
   districtRef.current = district;
@@ -566,6 +574,7 @@ export default function CrowdMap({
       "selected-dot",
       "temp-pin-dot",
       "temp-pin-label",
+      "picked-point-dot",
       "neighbour-labels",
       ...placeLabelIds,
       "hotspots-hit-area",
@@ -1333,6 +1342,22 @@ export default function CrowdMap({
           "text-halo-width": 1.5,
         },
       });
+      map.addSource("picked-point-source", {
+        type: "geojson",
+        data: EMPTY_FEATURE_COLLECTION,
+      });
+      map.addLayer({
+        id: "picked-point-dot",
+        type: "circle",
+        source: "picked-point-source",
+        paint: {
+          "circle-radius": 8,
+          "circle-color": "#F5C400",
+          "circle-opacity": 1,
+          "circle-stroke-width": 2.5,
+          "circle-stroke-color": "#0A0A0A",
+        },
+      });
       map.addLayer({
         id: "hotspots-hit-area",
         type: "circle",
@@ -1584,6 +1609,13 @@ export default function CrowdMap({
         return;
       }
 
+      if (isPickingPointRef.current) {
+        if (!focusedNeighbourKeyRef.current) clearNeighbourHover(map);
+        resetHoverState();
+        map.getCanvas().style.cursor = "crosshair";
+        return;
+      }
+
       evaluatePointer(pointer);
 
       // Neighbour polygon hover (place dot cursor always wins; feature-state by stable state/district ID)
@@ -1736,6 +1768,26 @@ export default function CrowdMap({
       clearCloseTimer();
       hoverCandidateIdRef.current = null;
       lastRestPointerRef.current = null;
+
+      // While picking a point for a suggestion, map clicks only mark coordinates.
+      // Never switch districts, open place cards, or move to a neighbour.
+      if (isPickingPointRef.current) {
+        const origEv = e.originalEvent;
+        const clickAllowed = isValidPolygonClick({
+          downX: pointerDownRef.current.x,
+          downY: pointerDownRef.current.y,
+          upX: origEv?.clientX,
+          upY: origEv?.clientY,
+          hadMultiTouch: pointerDownRef.current.hadMultiTouch,
+        });
+        if (clickAllowed) {
+          callbacksRef.current.onPickPoint?.({
+            lat: Number(e.lngLat.lat),
+            lng: Number(e.lngLat.lng),
+          });
+        }
+        return;
+      }
 
       const points = getProjectedPoints();
       const tapRadius = desktopHoverEnabledRef.current
@@ -2381,6 +2433,45 @@ export default function CrowdMap({
     };
     crossFadeFrameRef.current = requestAnimationFrame(step);
   }, [isStyleReady, viewMode, district?.state_name, district?.district_name, scoredHotspots]);
+
+  // Sync crosshair cursor while picking a point for a suggestion.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+    map.getCanvas().style.cursor = isPickingPoint ? "crosshair" : "";
+    if (isPickingPoint) {
+      clearNeighbourHover(map);
+    }
+  }, [isStyleReady, isPickingPoint]);
+
+  // Sync temporary suggestion picked point marker.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+    const src = map.getSource("picked-point-source");
+    if (!src) return;
+    if (
+      pickedPoint &&
+      Number.isFinite(Number(pickedPoint.lat)) &&
+      Number.isFinite(Number(pickedPoint.lng))
+    ) {
+      src.setData({
+        type: "FeatureCollection",
+        features: [
+          {
+            type: "Feature",
+            properties: {},
+            geometry: {
+              type: "Point",
+              coordinates: [Number(pickedPoint.lng), Number(pickedPoint.lat)],
+            },
+          },
+        ],
+      });
+    } else {
+      src.setData(EMPTY_FEATURE_COLLECTION);
+    }
+  }, [isStyleReady, pickedPoint]);
 
   // Sync temporary Nominatim search pin (neutral marker, no invented crowd level)
   useEffect(() => {

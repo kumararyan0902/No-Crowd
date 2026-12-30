@@ -256,9 +256,10 @@ test('opening_hours library is lazy-loaded and never statically imported in src/
   assert.match(helperSrc, /import\(['"]opening_hours['"]\)/);
 
   const cardSrc = fs.readFileSync(path.join(repoRoot, 'src/components/HotspotCard.jsx'), 'utf8');
+  const modalSrc = fs.readFileSync(path.join(repoRoot, 'src/components/SuggestModal.jsx'), 'utf8');
   assert.match(cardSrc, /Closed at this time/);
-  assert.match(cardSrc, /evaluateOpeningHoursAtInstant/);
-  assert.match(cardSrc, /!isClosedNow/);
+  assert.match(modalSrc, /evaluateOpeningHoursAtInstant/);
+  assert.match(modalSrc, /!isSpotClosedNow/);
   assert.match(cardSrc, /!\(hotspot\.opening_hours && openingHoursLib\)/);
   assert.match(helperSrc, /typeof ctor !== 'function'/);
 });
@@ -319,8 +320,8 @@ test('when opening_hours library fails to load, places behave as Normal with rep
   assert.match(appSrc, /\.catch\(\(\) => \{\s*if \(active\) setOpeningHoursState\('error'\);/);
   assert.match(appSrc, /openingHoursState !== 'error'/);
 
-  // HotspotCard keeps canReport true when openingHoursLib=null and openingHoursPending=false
-  const cardSrc = fs.readFileSync(path.join(repoRoot, 'src/components/HotspotCard.jsx'), 'utf8');
-  assert.match(cardSrc, /const isHoursPendingForSpot = hasPlaceHours && openingHoursPending;/);
-  assert.match(cardSrc, /openingHoursLib &&\s*evaluateOpeningHoursAtInstant/);
+  // SuggestModal keeps canSubmitCrowdReport true when openingHoursLib=null and openingHoursPending=false
+  const modalSrc = fs.readFileSync(path.join(repoRoot, 'src/components/SuggestModal.jsx'), 'utf8');
+  assert.match(modalSrc, /const isHoursPendingForSpot = hasPlaceHours && openingHoursPending;/);
+  assert.match(modalSrc, /openingHoursLib &&\s*evaluateOpeningHoursAtInstant/);
 });

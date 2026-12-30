@@ -9,3 +9,6 @@ verify_jwt = false
 
 [functions.sachet-alerts]
 verify_jwt = false
+
+[functions.submit-suggestion]
+verify_jwt = false
