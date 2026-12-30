@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { MapPin, X } from 'lucide-react';
 import { useTheme } from '../theme/ThemeContext.jsx';
+import { getStatusChipStyle, STATUS_COLORS } from '../utils/statusColors';
 import {
   buildReportPayload,
   canReportAtSpot,
@@ -99,21 +100,18 @@ const STYLES = {
     successColor: '#6EE7B7',
     reportBtnLevelStyles: {
       Calm: {
-        background: 'var(--min-tag-calm-bg)',
-        color: 'var(--min-tag-calm-text)',
-        border: '1px solid rgba(94, 221, 168, 0.35)',
+        ...getStatusChipStyle('Calm', 'minimal'),
+        border: `1px solid ${STATUS_COLORS.minimal.Calm.edge}`,
         borderRadius: '0.5rem',
       },
       Moderate: {
-        background: 'var(--min-tag-moderate-bg)',
-        color: 'var(--min-tag-moderate-text)',
-        border: '1px solid rgba(234, 185, 58, 0.35)',
+        ...getStatusChipStyle('Moderate', 'minimal'),
+        border: `1px solid ${STATUS_COLORS.minimal.Moderate.edge}`,
         borderRadius: '0.5rem',
       },
       Busy: {
-        background: 'var(--min-tag-busy-bg)',
-        color: 'var(--min-tag-busy-text)',
-        border: '1px solid rgba(255, 107, 134, 0.35)',
+        ...getStatusChipStyle('Busy', 'minimal'),
+        border: `1px solid ${STATUS_COLORS.minimal.Busy.edge}`,
         borderRadius: '0.5rem',
       },
     },
@@ -199,27 +197,24 @@ const STYLES = {
     successColor: 'var(--calm)',
     reportBtnLevelStyles: {
       Calm: {
-        background: 'transparent',
-        color: 'var(--calm)',
-        border: '0.125rem solid var(--calm)',
+        ...getStatusChipStyle('Calm', 'brutalist'),
+        border: `0.125rem solid ${STATUS_COLORS.brutalist.Calm.edge}`,
         borderRadius: 0,
         fontFamily: 'var(--font-mono)',
         fontWeight: 700,
         textTransform: 'uppercase',
       },
       Moderate: {
-        background: 'transparent',
-        color: 'var(--moderate)',
-        border: '0.125rem solid var(--moderate)',
+        ...getStatusChipStyle('Moderate', 'brutalist'),
+        border: `0.125rem solid ${STATUS_COLORS.brutalist.Moderate.edge}`,
         borderRadius: 0,
         fontFamily: 'var(--font-mono)',
         fontWeight: 700,
         textTransform: 'uppercase',
       },
       Busy: {
-        background: 'transparent',
-        color: 'var(--busy)',
-        border: '0.125rem solid var(--busy)',
+        ...getStatusChipStyle('Busy', 'brutalist'),
+        border: `0.125rem solid ${STATUS_COLORS.brutalist.Busy.edge}`,
         borderRadius: 0,
         fontFamily: 'var(--font-mono)',
         fontWeight: 700,

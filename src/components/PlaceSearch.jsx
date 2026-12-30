@@ -3,6 +3,7 @@ import { Search, X } from 'lucide-react';
 import { UNIFIED_SEARCH_PLACEHOLDER, useUnifiedSearch } from '../hooks/useUnifiedSearch';
 import UnifiedSearchDropdown from './UnifiedSearchDropdown';
 import RecentSearchesList from './RecentSearchesList';
+import { getStatusChipStyle } from '../utils/statusColors';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 function prefersReducedMotion() {
@@ -63,14 +64,11 @@ const STYLES = {
     },
     divider: null,
     levelPillStyles: {
-      'Super Packed': {
-        background: 'var(--min-tag-super-packed-bg)',
-        color: 'var(--min-tag-super-packed-text)',
-      },
-      Busy: { background: 'var(--min-tag-busy-bg)', color: 'var(--min-tag-busy-text)' },
-      Moderate: { background: 'var(--min-tag-moderate-bg)', color: 'var(--min-tag-moderate-text)' },
-      Calm: { background: 'var(--min-tag-calm-bg)', color: 'var(--min-tag-calm-text)' },
-      Closed: { background: 'rgba(255, 255, 255, 0.08)', color: 'var(--min-text-2)' },
+      'Super Packed': getStatusChipStyle('Super Packed', 'minimal'),
+      Busy: getStatusChipStyle('Busy', 'minimal'),
+      Moderate: getStatusChipStyle('Moderate', 'minimal'),
+      Calm: getStatusChipStyle('Calm', 'minimal'),
+      Closed: getStatusChipStyle('Closed', 'minimal'),
     },
     pillStyle: {
       borderRadius: '0.375rem',
@@ -129,11 +127,11 @@ const STYLES = {
     },
     divider: '1px solid var(--line)',
     levelPillStyles: {
-      'Super Packed': { background: 'var(--super-packed)', color: 'var(--dark-text)' },
-      Busy: { background: 'var(--busy)', color: 'var(--dark-text)' },
-      Moderate: { background: 'var(--moderate)', color: 'var(--dark-text)' },
-      Calm: { background: 'var(--calm)', color: 'var(--dark-text)' },
-      Closed: { background: 'var(--line)', color: 'var(--cream)' },
+      'Super Packed': getStatusChipStyle('Super Packed', 'brutalist'),
+      Busy: getStatusChipStyle('Busy', 'brutalist'),
+      Moderate: getStatusChipStyle('Moderate', 'brutalist'),
+      Calm: getStatusChipStyle('Calm', 'brutalist'),
+      Closed: getStatusChipStyle('Closed', 'brutalist'),
     },
     pillStyle: {
       borderRadius: 0,

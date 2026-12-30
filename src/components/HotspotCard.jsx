@@ -14,6 +14,7 @@ import {
   DEFAULT_PLACE_CARD_HEIGHT,
   PLACE_CARD_WIDTH,
 } from '../utils/placeCardLayout';
+import { getStatusChipStyle, STATUS_COLORS } from '../utils/statusColors';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 const STYLES = {
@@ -21,26 +22,11 @@ const STYLES = {
     leaderStroke: 'rgba(255, 255, 255, 0.38)',
     leaderDotFill: '#A3A7B0',
     tagStyles: {
-      'Super Packed': {
-        background: 'var(--min-tag-super-packed-bg)',
-        color: 'var(--min-tag-super-packed-text)',
-      },
-      Busy: {
-        background: 'var(--min-tag-busy-bg)',
-        color: 'var(--min-tag-busy-text)',
-      },
-      Moderate: {
-        background: 'var(--min-tag-moderate-bg)',
-        color: 'var(--min-tag-moderate-text)',
-      },
-      Calm: {
-        background: 'var(--min-tag-calm-bg)',
-        color: 'var(--min-tag-calm-text)',
-      },
-      Closed: {
-        background: 'rgba(255, 255, 255, 0.08)',
-        color: 'var(--min-text-2)',
-      },
+      'Super Packed': getStatusChipStyle('Super Packed', 'minimal'),
+      Busy: getStatusChipStyle('Busy', 'minimal'),
+      Moderate: getStatusChipStyle('Moderate', 'minimal'),
+      Calm: getStatusChipStyle('Calm', 'minimal'),
+      Closed: getStatusChipStyle('Closed', 'minimal'),
     },
     desktopCardClass: 'nc-layout-place-card fixed z-30 pointer-events-auto',
     desktopCardStyle: {
@@ -221,19 +207,16 @@ const STYLES = {
     },
     reportBtnLevelStyles: {
       Calm: {
-        background: 'var(--min-tag-calm-bg)',
-        color: 'var(--min-tag-calm-text)',
-        borderColor: 'rgba(94, 221, 168, 0.3)',
+        ...getStatusChipStyle('Calm', 'minimal'),
+        borderColor: STATUS_COLORS.minimal.Calm.edge,
       },
       Moderate: {
-        background: 'var(--min-tag-moderate-bg)',
-        color: 'var(--min-tag-moderate-text)',
-        borderColor: 'rgba(234, 185, 58, 0.3)',
+        ...getStatusChipStyle('Moderate', 'minimal'),
+        borderColor: STATUS_COLORS.minimal.Moderate.edge,
       },
       Busy: {
-        background: 'var(--min-tag-busy-bg)',
-        color: 'var(--min-tag-busy-text)',
-        borderColor: 'rgba(255, 107, 134, 0.3)',
+        ...getStatusChipStyle('Busy', 'minimal'),
+        borderColor: STATUS_COLORS.minimal.Busy.edge,
       },
     },
     reportNoteStyle: {
@@ -244,37 +227,32 @@ const STYLES = {
       color: 'var(--min-text-2)',
       margin: '0.5rem 0 0 0',
     },
-    reportSavedColor: 'var(--min-tag-calm-text)',
-    reportErrorColor: 'var(--min-tag-busy-text)',
+    reportSavedColor: STATUS_COLORS.minimal.Calm.fill,
+    reportErrorColor: STATUS_COLORS.minimal['Super Packed'].fill,
   },
   brutalist: {
     leaderStroke: 'var(--cream)',
     leaderDotFill: 'var(--cream)',
     tagStyles: {
       'Super Packed': {
-        background: 'rgba(255, 92, 92, 0.14)',
-        border: '0.125rem solid var(--super-packed)',
-        color: 'var(--super-packed)',
+        ...getStatusChipStyle('Super Packed', 'brutalist'),
+        border: `0.125rem solid ${STATUS_COLORS.brutalist['Super Packed'].edge}`,
       },
       Busy: {
-        background: 'rgba(232, 121, 249, 0.12)',
-        border: '0.125rem solid var(--busy)',
-        color: 'var(--busy)',
+        ...getStatusChipStyle('Busy', 'brutalist'),
+        border: `0.125rem solid ${STATUS_COLORS.brutalist.Busy.edge}`,
       },
       Moderate: {
-        background: 'rgba(165, 180, 252, 0.12)',
-        border: '0.125rem solid var(--moderate)',
-        color: 'var(--moderate)',
+        ...getStatusChipStyle('Moderate', 'brutalist'),
+        border: `0.125rem solid ${STATUS_COLORS.brutalist.Moderate.edge}`,
       },
       Calm: {
-        background: 'rgba(134, 239, 172, 0.12)',
-        border: '0.125rem solid var(--calm)',
-        color: 'var(--calm)',
+        ...getStatusChipStyle('Calm', 'brutalist'),
+        border: `0.125rem solid ${STATUS_COLORS.brutalist.Calm.edge}`,
       },
       Closed: {
-        background: 'rgba(92, 88, 79, 0.2)',
+        ...getStatusChipStyle('Closed', 'brutalist'),
         border: '0.125rem solid var(--line)',
-        color: 'var(--muted)',
       },
     },
     desktopCardClass: 'nc-layout-place-card nc-box fixed z-30 pointer-events-auto',
@@ -421,16 +399,16 @@ const STYLES = {
     },
     reportBtnLevelStyles: {
       Calm: {
-        borderColor: 'var(--calm)',
-        color: 'var(--calm)',
+        ...getStatusChipStyle('Calm', 'brutalist'),
+        borderColor: STATUS_COLORS.brutalist.Calm.edge,
       },
       Moderate: {
-        borderColor: 'var(--moderate)',
-        color: 'var(--moderate)',
+        ...getStatusChipStyle('Moderate', 'brutalist'),
+        borderColor: STATUS_COLORS.brutalist.Moderate.edge,
       },
       Busy: {
-        borderColor: 'var(--busy)',
-        color: 'var(--busy)',
+        ...getStatusChipStyle('Busy', 'brutalist'),
+        borderColor: STATUS_COLORS.brutalist.Busy.edge,
       },
     },
     reportNoteStyle: {

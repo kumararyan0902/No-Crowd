@@ -1,4 +1,5 @@
 import { getCurrentKolkataDateTime } from './crowdReport.js';
+import { STATUS_COLORS } from './statusColors.js';
 
 export const TRAFFIC_MIN_ZOOM = 9;
 export const TRAFFIC_MAX_ZOOM = 14;
@@ -12,11 +13,11 @@ export const TRAFFIC_LAYER_IDS = [TRAFFIC_LINE_LAYER_ID, TRAFFIC_CLOSURE_LAYER_I
 export const TRAFFIC_ATTRIBUTION_TEXT = 'Live road traffic © TomTom';
 
 export const TRAFFIC_COLORS = {
-  calmMinimal: '#5EDDA8',
-  calmBrutalist: '#86EFAC',
-  slow: '#F5C400',
-  heavy: '#9B4DFF',
-  jammed: '#EF3340',
+  calmMinimal: STATUS_COLORS.minimal.Calm.fill,
+  calmBrutalist: STATUS_COLORS.brutalist.Calm.fill,
+  slow: STATUS_COLORS.brutalist.Moderate.fill,
+  heavy: STATUS_COLORS.brutalist.Busy.fill,
+  jammed: STATUS_COLORS.brutalist['Super Packed'].fill,
   closureMinimal: '#FFFFFF',
   closureBrutalist: '#0A0A0A',
 };

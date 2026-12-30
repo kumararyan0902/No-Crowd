@@ -2,27 +2,16 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ChevronUp } from 'lucide-react';
 import { getTodayDateString } from '../utils/crowdScoring';
 import { buildPanelSections } from '../utils/timeProfiles';
+import { getStatusChipStyle } from '../utils/statusColors';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 const STYLES = {
   minimal: {
     levelPillStyles: {
-      'Super Packed': {
-        background: 'var(--min-tag-super-packed-bg)',
-        color: 'var(--min-tag-super-packed-text)',
-      },
-      Busy: {
-        background: 'var(--min-tag-busy-bg)',
-        color: 'var(--min-tag-busy-text)',
-      },
-      Moderate: {
-        background: 'var(--min-tag-moderate-bg)',
-        color: 'var(--min-tag-moderate-text)',
-      },
-      Calm: {
-        background: 'var(--min-tag-calm-bg)',
-        color: 'var(--min-tag-calm-text)',
-      },
+      'Super Packed': getStatusChipStyle('Super Packed', 'minimal'),
+      Busy: getStatusChipStyle('Busy', 'minimal'),
+      Moderate: getStatusChipStyle('Moderate', 'minimal'),
+      Calm: getStatusChipStyle('Calm', 'minimal'),
       Time: {
         background: 'rgba(255, 255, 255, 0.06)',
         color: 'var(--min-text-2)',
@@ -133,22 +122,10 @@ const STYLES = {
   },
   brutalist: {
     levelPillStyles: {
-      'Super Packed': {
-        background: 'var(--super-packed)',
-        color: 'var(--dark-text)',
-      },
-      Busy: {
-        background: 'var(--busy)',
-        color: 'var(--dark-text)',
-      },
-      Moderate: {
-        background: 'var(--moderate)',
-        color: 'var(--dark-text)',
-      },
-      Calm: {
-        background: 'var(--calm)',
-        color: 'var(--dark-text)',
-      },
+      'Super Packed': getStatusChipStyle('Super Packed', 'brutalist'),
+      Busy: getStatusChipStyle('Busy', 'brutalist'),
+      Moderate: getStatusChipStyle('Moderate', 'brutalist'),
+      Calm: getStatusChipStyle('Calm', 'brutalist'),
       Time: {
         background: 'transparent',
         color: 'var(--cream)',

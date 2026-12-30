@@ -36,6 +36,7 @@ import {
   pickHoverTarget,
 } from "../utils/hoverTarget";
 import { useTheme } from "../theme/ThemeContext.jsx";
+import { STATUS_COLORS } from "../utils/statusColors.js";
 import {
   supabasePublishableKey,
   supabaseUrl,
@@ -176,23 +177,6 @@ const SHARED_HIT_AREA_RADIUS = [
   28,
 ];
 
-const STATUS_COLORS = {
-  minimal: {
-    Calm: { rgb: "94, 221, 168", hex: "#5EDDA8" },
-    Moderate: { rgb: "234, 185, 58", hex: "#EAB93A" },
-    Busy: { rgb: "255, 107, 134", hex: "#FF6B86" },
-    "Super Packed": { rgb: "192, 132, 252", hex: "#C084FC" },
-    Closed: { rgb: "82, 86, 96", hex: "#525660" },
-  },
-  brutalist: {
-    Calm: { rgb: "134, 239, 172", hex: "#86EFAC" },
-    Moderate: { rgb: "165, 180, 252", hex: "#A5B4FC" },
-    Busy: { rgb: "232, 121, 249", hex: "#E879F9" },
-    "Super Packed": { rgb: "255, 92, 92", hex: "#FF5C5C" },
-    Closed: { rgb: "92, 88, 79", hex: "#5C584F" },
-  },
-};
-
 function buildSoftGlowColor(rgb) {
   return [
     "interpolate",
@@ -223,6 +207,13 @@ function getStatusHexForSpot(spot, activeTheme) {
   if (spot?.isClosed) return palette.Closed.hex;
   const level = getStatusLevelForSpot(spot);
   return (palette[level] || palette.Calm).hex;
+}
+
+function getStatusEdgeForSpot(spot, activeTheme) {
+  const palette = STATUS_COLORS[activeTheme] || STATUS_COLORS.brutalist;
+  if (spot?.isClosed) return palette.Closed.edge;
+  const level = getStatusLevelForSpot(spot);
+  return (palette[level] || palette.Calm).edge;
 }
 
 const ENGLISH_PLACE_TEXT_FIELD = [
@@ -1146,7 +1137,7 @@ export default function CrowdMap({
           visibility: "none",
         },
         paint: {
-          "fill-color": "#86EFAC",
+          "fill-color": STATUS_COLORS.brutalist.Calm.fill,
           "fill-opacity": activeStyle.pointBaseTintOpacity,
         },
       });
@@ -1290,7 +1281,8 @@ export default function CrowdMap({
             13,
             0.9,
           ],
-          "circle-stroke-width": 0,
+          "circle-stroke-width": 0.75,
+          "circle-stroke-color": ["get", "statusEdge"],
         },
       });
       map.addLayer({
@@ -1316,7 +1308,7 @@ export default function CrowdMap({
           "circle-color": ["get", "statusColor"],
           "circle-opacity": 0.96,
           "circle-stroke-width": 1.25,
-          "circle-stroke-color": "rgba(18, 19, 23, 0.85)",
+          "circle-stroke-color": ["get", "statusEdge"],
         },
       });
       const emptyRingFilter = ["==", ["to-string", ["get", "id"]], "__none__"];
@@ -1409,7 +1401,7 @@ export default function CrowdMap({
         source: "picked-point-source",
         paint: {
           "circle-radius": 8,
-          "circle-color": "#F5C400",
+          "circle-color": STATUS_COLORS.brutalist.Moderate.fill,
           "circle-opacity": 1,
           "circle-stroke-width": 2.5,
           "circle-stroke-color": "#0A0A0A",
@@ -2203,6 +2195,7 @@ export default function CrowdMap({
         const score = Number(spot.crowd_score);
         const isGlow = glowIdSet.has(getSpotKey(spot));
         const statusColor = getStatusHexForSpot(spot, theme);
+        const statusEdge = getStatusEdgeForSpot(spot, theme);
         return {
           type: "Feature",
           properties: {
@@ -2213,6 +2206,7 @@ export default function CrowdMap({
             reason: spot.reason || "",
             category: spot.category || "",
             statusColor,
+            statusEdge,
             isGlow,
           },
           geometry: {
