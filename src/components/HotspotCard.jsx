@@ -466,11 +466,34 @@ function measureSidePanelRect() {
   };
 }
 
-function measureChipsBottom(viewportHeight) {
-  if (typeof document === 'undefined') return viewportHeight < 500 ? 145 : 155;
+function measureChipsBottom(viewportHeight, viewportWidth = 1280) {
+  if (typeof document === 'undefined') return viewportHeight < 500 ? 112 : 120;
+  if (viewportWidth < 1024) {
+    const mobileBar = document.querySelector('[data-mobile-top-bar="true"]');
+    if (mobileBar) {
+      const r = mobileBar.getBoundingClientRect();
+      if (r.height > 0) return Math.round(r.bottom);
+    }
+    return viewportHeight < 500 ? 112 : 118;
+  }
   const el = document.querySelector('[role="tablist"][aria-label="Place categories"]');
-  if (!el) return viewportHeight < 500 ? 145 : 155;
-  return Math.round(el.getBoundingClientRect().bottom);
+  if (el) {
+    const r = el.getBoundingClientRect();
+    if (r.height > 0) return Math.round(r.bottom);
+  }
+  const bar = document.querySelector('[data-district-top-bar="true"]');
+  if (bar) {
+    const r = bar.getBoundingClientRect();
+    if (r.height > 0) return Math.round(r.bottom);
+  }
+  return 120;
+}
+
+function readRectIfVisible(el) {
+  if (!el) return null;
+  const r = el.getBoundingClientRect();
+  if (r.width <= 0 || r.height <= 0) return null;
+  return { left: r.left, top: r.top, right: r.right, bottom: r.bottom };
 }
 
 function readSafeAreaInsets() {
@@ -492,27 +515,61 @@ function readSafeAreaInsets() {
   return insets;
 }
 
-function measureMobileBottomObstacles(viewport, safeInsets) {
-  if (typeof document === 'undefined') return [];
-  const vh = viewport.height;
-  const safeLeft = safeInsets?.left || 0;
-  const safeBottom = safeInsets?.bottom || 0;
-  const obstacles = [];
+function measureMobileObstacles(viewport) {
+  if (typeof document === 'undefined') {
+    return { top: [], bottom: [] };
+  }
+  const top = [];
+  const bottom = [];
 
-  const legend = document.querySelector('[aria-label="Crowd level legend"]');
-  if (legend && vh >= 500) {
-    const r = legend.getBoundingClientRect();
-    if (r.width > 0 && r.height > 0) {
-      obstacles.push({
-        left: 12 + safeLeft,
-        right: 12 + safeLeft + Math.round(r.width),
-        top: vh - 12 - safeBottom - Math.round(r.height),
-        bottom: vh - 12 - safeBottom,
-      });
-    }
+  const suggestRect = readRectIfVisible(document.querySelector('[data-district-suggest-btn="true"]'));
+  if (suggestRect && suggestRect.bottom < viewport.height * 0.55) {
+    top.push(suggestRect);
   }
 
-  return obstacles;
+  // Covers legend pill, Live road traffic © TomTom badge, and inline ThemeSlider together.
+  const bottomControls = readRectIfVisible(document.querySelector('.mobile-bottom-controls'));
+  if (bottomControls) {
+    bottom.push(bottomControls);
+  }
+
+  const legendRect = readRectIfVisible(document.querySelector('[aria-label^="Crowd level legend"]'));
+  if (legendRect) {
+    bottom.push(legendRect);
+  }
+
+  const trafficRect = readRectIfVisible(document.querySelector('[data-traffic-legend="true"]'));
+  if (trafficRect) {
+    bottom.push(trafficRect);
+  }
+
+  const switchRect = readRectIfVisible(document.querySelector('[role="switch"]'));
+  if (switchRect && switchRect.top > viewport.height * 0.5) {
+    bottom.push(switchRect);
+  }
+
+  const sheetRect = readRectIfVisible(document.querySelector('[aria-label="District places summary"]'));
+  if (sheetRect && sheetRect.top > viewport.height * 0.35) {
+    bottom.push(sheetRect);
+  }
+
+  return { top, bottom };
+}
+
+function measureDesktopBottomBound(viewport) {
+  if (typeof document === 'undefined') return viewport.height - 16;
+  let bound = viewport.height - 16;
+  for (const sel of [
+    '[data-place-search-desktop="true"]',
+    '.mobile-bottom-controls',
+    '[data-district-suggest-btn="true"]',
+  ]) {
+    const r = readRectIfVisible(document.querySelector(sel));
+    if (r && r.top > viewport.height * 0.6) {
+      bound = Math.min(bound, Math.floor(r.top) - 12);
+    }
+  }
+  return bound;
 }
 
 function prefersReducedMotion() {
@@ -546,11 +603,14 @@ export default function HotspotCard({
   const [isMobileExpanded, setIsMobileExpanded] = useState(false);
   const [viewport, setViewport] = useState(getViewportSize);
   const [panelRect, setPanelRect] = useState(null);
-  const [chipsBottom, setChipsBottom] = useState(() =>
-    measureChipsBottom(getViewportSize().height)
-  );
+  const [chipsBottom, setChipsBottom] = useState(() => {
+    const vp = getViewportSize();
+    return measureChipsBottom(vp.height, vp.width);
+  });
   const [safeInsets, setSafeInsets] = useState({ top: 0, right: 0, bottom: 0, left: 0 });
   const [mobileObstacles, setMobileObstacles] = useState([]);
+  const [mobileTopObstacles, setMobileTopObstacles] = useState([]);
+  const [desktopBottomBound, setDesktopBottomBound] = useState(() => getViewportSize().height - 16);
 
   const hotspotKey = hotspot ? `${hotspot.id ?? ''}::${hotspot.place_name ?? ''}` : '';
   const hasScreenPoint = Boolean(screenPoint);
@@ -567,8 +627,12 @@ export default function HotspotCard({
 
       if (vp.width >= 1024) {
         setPanelRect(measureSidePanelRect());
+        setDesktopBottomBound(measureDesktopBottomBound(vp));
+        setChipsBottom(measureChipsBottom(vp.height, vp.width));
+        setMobileObstacles([]);
+        setMobileTopObstacles([]);
         if (cardRef.current) {
-          const measured = Math.round(cardRef.current.getBoundingClientRect().height);
+          const measured = Math.round(cardRef.current.scrollHeight || cardRef.current.getBoundingClientRect().height);
           if (measured > 0) {
             setCardHeight((prev) => (prev === measured ? prev : measured));
           }
@@ -576,8 +640,10 @@ export default function HotspotCard({
       } else {
         const nextSafe = readSafeAreaInsets();
         setSafeInsets(nextSafe);
-        setChipsBottom(measureChipsBottom(vp.height));
-        setMobileObstacles(measureMobileBottomObstacles(vp, nextSafe));
+        setChipsBottom(measureChipsBottom(vp.height, vp.width));
+        const obs = measureMobileObstacles(vp);
+        setMobileObstacles(obs.bottom);
+        setMobileTopObstacles(obs.top);
         if (cardRef.current && mobileHeaderRef.current) {
           const cardStyle = window.getComputedStyle(cardRef.current);
           const padTop = parseFloat(cardStyle.paddingTop) || 0;
@@ -586,7 +652,10 @@ export default function HotspotCard({
           const borderBottom = parseFloat(cardStyle.borderBottomWidth) || 0;
           const headerH = mobileHeaderRef.current.getBoundingClientRect().height;
           const bodyH = mobileBodyInnerRef.current
-            ? mobileBodyInnerRef.current.getBoundingClientRect().height
+            ? Math.max(
+                mobileBodyInnerRef.current.scrollHeight,
+                mobileBodyInnerRef.current.getBoundingClientRect().height
+              )
             : 0;
           const collapsedH = Math.ceil(headerH + padTop + padBottom + borderTop + borderBottom);
           const expandedH = Math.ceil(collapsedH + bodyH);
@@ -601,8 +670,28 @@ export default function HotspotCard({
 
     updateMetrics();
     window.addEventListener('resize', updateMetrics);
-    return () => window.removeEventListener('resize', updateMetrics);
-  }, [hotspot, hasScreenPoint, theme, timeScoredHotspots, isMobileExpanded, openingHoursLib]);
+    window.addEventListener('orientationchange', updateMetrics);
+
+    let observer = null;
+    if (typeof ResizeObserver !== 'undefined' && typeof document !== 'undefined') {
+      observer = new ResizeObserver(updateMetrics);
+      for (const sel of [
+        '.mobile-bottom-controls',
+        '[data-mobile-top-bar="true"]',
+        '[data-district-top-bar="true"]',
+        '[data-district-suggest-btn="true"]',
+      ]) {
+        const el = document.querySelector(sel);
+        if (el) observer.observe(el);
+      }
+    }
+
+    return () => {
+      window.removeEventListener('resize', updateMetrics);
+      window.removeEventListener('orientationchange', updateMetrics);
+      observer?.disconnect();
+    };
+  }, [hotspot, hasScreenPoint, theme, timeScoredHotspots, isMobileExpanded, openingHoursLib, viewport.width]);
 
   const cardCopy = useMemo(() => {
     if (!hotspot) return null;
@@ -720,11 +809,14 @@ export default function HotspotCard({
       cardHeight,
       cardWidth: effectiveCardWidth,
       panelRect,
+      topBound: Math.max(16, chipsBottom + 12),
+      bottomBound: desktopBottomBound,
     });
 
     return (
       <>
         <svg
+          key="desktop-leader"
           aria-hidden="true"
           className="fixed inset-0 w-screen h-screen pointer-events-none z-30"
           width={viewport.width}
@@ -741,6 +833,7 @@ export default function HotspotCard({
         </svg>
 
         <div
+          key="desktop-place-card"
           ref={cardRef}
           role="region"
           data-place-card="true"
@@ -751,6 +844,9 @@ export default function HotspotCard({
             left: `${layout.cardLeft}px`,
             top: `${layout.cardTop}px`,
             width: 'var(--place-card-w)',
+            maxHeight: `${layout.cardMaxHeight}px`,
+            overflowY: 'auto',
+            overscrollBehavior: 'contain',
           }}
           className={s.desktopCardClass}
         >
@@ -826,6 +922,7 @@ export default function HotspotCard({
     chipsBottom,
     safeInsets,
     obstacleRects: mobileObstacles,
+    topObstacleRects: mobileTopObstacles,
   });
 
   const handleToggleMobileExpand = () => {
@@ -838,6 +935,7 @@ export default function HotspotCard({
         chipsBottom,
         safeInsets,
         obstacleRects: mobileObstacles,
+        topObstacleRects: mobileTopObstacles,
       });
       if (!nextLayout.fitsWithoutPan && nextLayout.panScreenOffsetY !== 0) {
         onRequestPan?.({ dx: 0, dy: nextLayout.panScreenOffsetY, nonce: Date.now() });
@@ -849,6 +947,7 @@ export default function HotspotCard({
   return (
     <>
       <svg
+        key="mobile-leader"
         aria-hidden="true"
         data-mobile-leader="true"
         className="fixed inset-0 w-screen h-screen pointer-events-none z-30"
@@ -868,6 +967,7 @@ export default function HotspotCard({
       </svg>
 
       <div
+        key="mobile-place-card"
         ref={cardRef}
         role="region"
         data-place-card="true"
@@ -883,6 +983,9 @@ export default function HotspotCard({
           left: `${mobileLayout.cardLeft}px`,
           top: `${mobileLayout.cardTop}px`,
           width: `${mobileLayout.cardWidth}px`,
+          maxHeight: `${mobileLayout.cardMaxHeight}px`,
+          overflowY: 'auto',
+          overscrollBehavior: 'contain',
         }}
         className={s.mobileCardClass}
       >
