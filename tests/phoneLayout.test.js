@@ -66,3 +66,36 @@ test('Phase 9 legend colours remain intact via shared statusColors definitions',
   assert.match(legend, /buildStatusLegendGradient\('brutalist'\)/);
   assert.match(legend, /buildStatusLegendGradient\('minimal'\)/);
 });
+
+test('Phone date/time font family and weight match category label in both themes (portrait and landscape dropdown)', () => {
+  const cmd = read('src/components/CommandPill.jsx');
+  // Brutalist: both mobileDatetimeTextStyle and mobileCategoryTextStyle use var(--font-button) and weight 500
+  const brutBlock = cmd.slice(cmd.indexOf('brutalist: {'));
+  assert.match(
+    brutBlock,
+    /mobileDatetimeTextStyle:\s*\{[\s\S]*?fontFamily:\s*'var\(--font-button\)'[\s\S]*?fontWeight:\s*500/
+  );
+  assert.match(
+    brutBlock,
+    /mobileCategoryTextStyle:\s*\{[\s\S]*?fontFamily:\s*'var\(--font-button\)'[\s\S]*?fontWeight:\s*500/
+  );
+  // Minimal: both use var(--min-font-ui) and weight 600
+  const minBlock = cmd.slice(cmd.indexOf('minimal: {'), cmd.indexOf('brutalist: {'));
+  assert.match(
+    minBlock,
+    /mobileDatetimeTextStyle:\s*\{[\s\S]*?fontFamily:\s*'var\(--min-font-ui\)'[\s\S]*?fontWeight:\s*600/
+  );
+  assert.match(
+    minBlock,
+    /mobileCategoryTextStyle:\s*\{[\s\S]*?fontFamily:\s*'var\(--min-font-ui\)'[\s\S]*?fontWeight:\s*600/
+  );
+  // Landscape dropdown binds both date/time and category to those shared tokens
+  assert.match(cmd, /fontFamily:\s*s\.mobileDatetimeTextStyle\.fontFamily/);
+  assert.match(cmd, /fontWeight:\s*s\.mobileDatetimeTextStyle\.fontWeight/);
+  assert.match(cmd, /fontWeight:\s*s\.mobileCategoryTextStyle\.fontWeight/);
+  // Desktop topbar datetime stays on mono untouched
+  assert.match(
+    brutBlock,
+    /topbarDatetimeTextStyle:\s*\{[\s\S]*?fontFamily:\s*'var\(--font-mono\)'/
+  );
+});
