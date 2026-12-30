@@ -104,7 +104,6 @@ export default function App() {
   const [liveAlerts, setLiveAlerts] = useState(null);
   const [sachetAlerts, setSachetAlerts] = useState([]);
   const [activeChip, setActiveChip] = useState(ALL_FILTER);
-  const [trafficVisible, setTrafficVisible] = useState(false);
   const [flyToTarget, setFlyToTarget] = useState(null);
 
   const [activeHotspot, setActiveHotspot] = useState(null);
@@ -112,7 +111,13 @@ export default function App() {
   const isHotspotPinnedRef = useRef(false);
   isHotspotPinnedRef.current = isHotspotPinned;
   const [hotspotScreenPoint, setHotspotScreenPoint] = useState(null);
-  const [sheetPref, setSheetPref] = useState('expanded');
+  const [sheetPref, setSheetPref] = useState('collapsed');
+  const lastIsLandscapeRef = useRef(
+    typeof window !== 'undefined' &&
+      window.innerWidth >= 500 &&
+      window.innerWidth < 1024 &&
+      window.innerHeight < 500
+  );
   const [pendingMobileSpot, setPendingMobileSpot] = useState(null);
   const pendingMobileFlyNonceRef = useRef(null);
   const [panRequest, setPanRequest] = useState(null);
@@ -167,6 +172,34 @@ export default function App() {
     return () => {
       cancelPreloadRef.current?.();
       cancelPreloadRef.current = null;
+    };
+  }, []);
+
+  // Keep Popular places closed whenever the phone rotates (ignoring portrait soft-keyboard height shrinks).
+  useEffect(() => {
+    const checkRotation = () => {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      if (w >= 1024) {
+        lastIsLandscapeRef.current = false;
+        return;
+      }
+      const nextLandscape = w >= 500 && h < 500;
+      if (nextLandscape !== lastIsLandscapeRef.current) {
+        lastIsLandscapeRef.current = nextLandscape;
+        setSheetPref('collapsed');
+      }
+    };
+    const onOrientationChange = () => {
+      lastIsLandscapeRef.current =
+        window.innerWidth >= 500 && window.innerWidth < 1024 && window.innerHeight < 500;
+      setSheetPref('collapsed');
+    };
+    window.addEventListener('resize', checkRotation);
+    window.addEventListener('orientationchange', onOrientationChange);
+    return () => {
+      window.removeEventListener('resize', checkRotation);
+      window.removeEventListener('orientationchange', onOrientationChange);
     };
   }, []);
 
@@ -405,7 +438,7 @@ export default function App() {
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
     pendingMobileFlyNonceRef.current = null;
-    setSheetPref('expanded');
+    setSheetPref('collapsed');
     setTempPin(options.initialTempPin || null);
     if (!isSeamlessSwitch) {
       setFlyToTarget(options.initialFlyTo || null);
@@ -1061,7 +1094,7 @@ export default function App() {
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
     pendingMobileFlyNonceRef.current = null;
-    setSheetPref('expanded');
+    setSheetPref('collapsed');
     setErrorMessage('');
     setErrorTone('error');
     setQuery('');
@@ -1290,7 +1323,6 @@ export default function App() {
           activeChip={activeChip}
           selectedDate={selectedDate}
           selectedTime={selectedTime}
-          onTrafficVisibilityChange={setTrafficVisible}
         />
       )}
 
@@ -1301,6 +1333,7 @@ export default function App() {
         onQueryChange={setQuery}
         onSubmitSearch={handleSubmitSearch}
         onDetectGps={handleDetectGps}
+        onOpenSuggest={handleOpenSuggest}
         selectedDate={selectedDate}
         selectedTime={selectedTime}
         holidays={holidays}
@@ -1352,7 +1385,7 @@ export default function App() {
             }
           />
 
-          <CrowdLegend showTrafficLegend={viewMode === 'district' && trafficVisible} />
+          <CrowdLegend />
 
           <PlaceSearch
             onSelectResult={handleSelectSearchResult}
@@ -1380,7 +1413,7 @@ export default function App() {
               data-district-suggest-btn="true"
               onClick={(e) => handleOpenSuggest(null, e.currentTarget)}
               aria-label="Suggest a fix for the map"
-              className="fixed z-20 cursor-pointer pointer-events-auto min-h-[2.5rem] lg:min-h-[2.25rem] px-3 py-1.5 text-[0.75rem] font-semibold top-[calc(var(--topbar-bottom,7.375rem)+0.5rem)] right-[var(--edge,0.75rem)] lg:top-auto lg:right-auto lg:bottom-[var(--legend-bottom,1rem)] lg:left-[calc(var(--legend-left,1rem)+var(--legend-w,15.5rem)+0.625rem)]"
+              className="hidden lg:inline-flex items-center justify-center fixed z-20 cursor-pointer pointer-events-auto min-h-[2.25rem] px-3 py-1.5 text-[0.75rem] font-semibold bottom-[var(--legend-bottom,1rem)] left-[calc(var(--legend-left,1rem)+var(--legend-w,15.5rem)+0.625rem)]"
               style={
                 theme === 'minimal'
                   ? {

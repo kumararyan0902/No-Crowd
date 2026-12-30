@@ -43,7 +43,9 @@ export default function ThemeSlider({ placement = 'home' }) {
   };
 
   const placementClass =
-    placement === 'district-inline'
+    placement === 'menu'
+      ? 'theme-slider--menu'
+      : placement === 'district-inline'
       ? 'theme-slider--inline'
       : placement === 'district'
       ? 'theme-slider--fixed theme-slider--district-top'

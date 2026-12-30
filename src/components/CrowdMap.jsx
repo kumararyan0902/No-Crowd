@@ -54,7 +54,6 @@ import {
   TRAFFIC_SOURCE_ID,
   TRAFFIC_SOURCE_LAYER,
 } from "../utils/trafficLayer.js";
-import MapCredit from "./MapCredit";
 
 if (typeof window !== "undefined" && maplibreWorkerUrl) {
   maplibregl.setWorkerUrl(maplibreWorkerUrl);
@@ -2964,13 +2963,10 @@ export default function CrowdMap({
   }, [isStyleReady, panRequest]);
 
   return (
-    <>
-      <div
-        ref={containerRef}
-        style={{ backgroundColor: ms.mapBackgroundColor }}
-        className="crowd-map-container fixed inset-0 w-screen h-screen z-0"
-      />
-      <MapCredit variant="transient" />
-    </>
+    <div
+      ref={containerRef}
+      style={{ backgroundColor: ms.mapBackgroundColor }}
+      className="crowd-map-container fixed inset-0 w-screen h-screen z-0"
+    />
   );
 }

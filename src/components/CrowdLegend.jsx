@@ -1,5 +1,4 @@
 import { useTheme } from '../theme/ThemeContext.jsx';
-import { TRAFFIC_ATTRIBUTION_TEXT } from '../utils/trafficLayer.js';
 import { buildStatusLegendGradient } from '../utils/statusColors.js';
 import ThemeSlider from './ThemeSlider';
 
@@ -15,17 +14,6 @@ const STYLES = {
       fontWeight: 500,
       color: 'var(--min-text-2)',
     },
-    trafficBadgeStyle: {
-      background: 'var(--min-surface)',
-      border: '1px solid var(--min-border)',
-      borderRadius: '0.5rem',
-      color: 'var(--min-text-2)',
-      fontFamily: 'var(--min-font-ui)',
-      fontSize: '0.6875rem',
-      fontWeight: 500,
-      padding: '0.1875rem 0.5rem',
-      lineHeight: 1.2,
-    },
   },
   brutalist: {
     containerClass:
@@ -40,37 +28,15 @@ const STYLES = {
       letterSpacing: '0.0625rem',
       color: 'var(--cream)',
     },
-    trafficBadgeStyle: {
-      background: 'var(--surface)',
-      border: '0.125rem solid var(--cream)',
-      borderRadius: 0,
-      color: 'var(--cream)',
-      fontFamily: 'var(--font-mono)',
-      fontSize: '0.625rem',
-      fontWeight: 500,
-      textTransform: 'uppercase',
-      letterSpacing: '0.05em',
-      padding: '0.1875rem 0.5rem',
-      lineHeight: 1.2,
-    },
   },
 };
 
-export default function CrowdLegend({ showTrafficLegend = false }) {
+export default function CrowdLegend() {
   const { theme } = useTheme();
   const s = STYLES[theme];
 
   return (
     <div className="mobile-bottom-controls fixed z-20 flex flex-col items-start gap-1.5 pointer-events-none">
-      {showTrafficLegend && (
-        <div
-          data-traffic-legend="true"
-          className="pointer-events-none select-none whitespace-nowrap"
-          style={s.trafficBadgeStyle}
-        >
-          {TRAFFIC_ATTRIBUTION_TEXT}
-        </div>
-      )}
       <div className="w-full flex items-center justify-between gap-3 pointer-events-none">
         {theme === 'brutalist' ? (
           <div

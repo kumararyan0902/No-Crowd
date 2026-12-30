@@ -1,12 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react';
 
-export const OSM_COPYRIGHT_URL = 'https://www.openstreetmap.org/copyright';
-export const SACHET_HOME_URL = 'https://sachet.ndma.gov.in';
-export const TRANSIENT_MAP_CREDIT_TEXT =
-  '© OpenStreetMap contributors · © OpenMapTiles · OpenFreeMap';
-export const TRANSIENT_CREDIT_VISIBLE_MS = 5000;
-export const TRANSIENT_CREDIT_FADE_MS = 400;
-
 export const ABOUT_NO_CROWD_COPY = {
   title: 'About No Crowd',
   intro1:
@@ -16,72 +9,9 @@ export const ABOUT_NO_CROWD_COPY = {
   yourDataHeading: 'Your data',
   yourDataBody:
     'Detect sends your coordinates to Nominatim to find your district. Crowd reports send your coordinates to our submit-report function to check you are within 500 m; our server does not log or store those coordinates. Crowd reports use a random device ID kept in this browser and stored only as a salted hash on our server to limit repeat reports. Suggestions (no name or account) store the suggestion details and map point you submit for review; suggestions and live road traffic rate limits use a salted hash of your network address on our server, never the raw address. Recent searches and theme preference stay only in this browser with no cookies.',
-  sourcesHeading: 'Data and maps',
 };
 
-function prefersReducedMotion() {
-  return (
-    typeof window !== 'undefined' &&
-    Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches)
-  );
-}
-
-function TransientMapCredit() {
-  const [phase, setPhase] = useState('visible'); // 'visible' | 'fading' | 'gone'
-
-  useEffect(() => {
-    const reduced = prefersReducedMotion();
-    const fadeTimer = setTimeout(() => {
-      if (reduced) {
-        setPhase('gone');
-      } else {
-        setPhase('fading');
-      }
-    }, TRANSIENT_CREDIT_VISIBLE_MS);
-
-    let removeTimer = null;
-    if (!reduced) {
-      removeTimer = setTimeout(() => {
-        setPhase('gone');
-      }, TRANSIENT_CREDIT_VISIBLE_MS + TRANSIENT_CREDIT_FADE_MS + 50);
-    }
-
-    return () => {
-      clearTimeout(fadeTimer);
-      if (removeTimer) clearTimeout(removeTimer);
-    };
-  }, []);
-
-  if (phase === 'gone') return null;
-
-  return (
-    <div
-      data-map-transient-credit="true"
-      data-phase={phase}
-      className="map-credit-transient"
-      style={{
-        opacity: phase === 'fading' ? 0 : 1,
-        transition: prefersReducedMotion()
-          ? 'none'
-          : `opacity ${TRANSIENT_CREDIT_FADE_MS}ms ease`,
-        pointerEvents: phase === 'visible' ? 'auto' : 'none',
-      }}
-    >
-      <span>© </span>
-      <a
-        href={OSM_COPYRIGHT_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="map-credit-link"
-      >
-        OpenStreetMap
-      </a>
-      <span> contributors · © OpenMapTiles · OpenFreeMap</span>
-    </div>
-  );
-}
-
-export default function MapCredit({ variant = 'about' }) {
+export default function MapCredit() {
   const [isHovered, setIsHovered] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
   const [isPinned, setIsPinned] = useState(false);
@@ -94,7 +24,7 @@ export default function MapCredit({ variant = 'about' }) {
   const isOpen = isPinned || isHovered || isFocused;
 
   useEffect(() => {
-    if (variant !== 'about' || !isOpen) return undefined;
+    if (!isOpen) return undefined;
 
     const handlePointerDownOutside = (e) => {
       if (rootRef.current?.contains(e.target)) return;
@@ -127,11 +57,7 @@ export default function MapCredit({ variant = 'about' }) {
       document.removeEventListener('pointerdown', handlePointerDownOutside);
       window.removeEventListener('keydown', handleKeyDown, { capture: true });
     };
-  }, [variant, isOpen]);
-
-  if (variant === 'transient') {
-    return <TransientMapCredit />;
-  }
+  }, [isOpen]);
 
   return (
     <div
@@ -196,44 +122,6 @@ export default function MapCredit({ variant = 'about' }) {
 
           <h3 className="map-credit-subheading">{ABOUT_NO_CROWD_COPY.yourDataHeading}</h3>
           <p className="map-credit-para">{ABOUT_NO_CROWD_COPY.yourDataBody}</p>
-
-          <h3 className="map-credit-subheading">{ABOUT_NO_CROWD_COPY.sourcesHeading}</h3>
-          <p className="map-credit-para">
-            Map data{' '}
-            <a
-              href={OSM_COPYRIGHT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="map-credit-link"
-            >
-              © OpenStreetMap contributors
-            </a>{' '}
-            under the{' '}
-            <a
-              href={OSM_COPYRIGHT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="map-credit-link"
-            >
-              Open Database License (ODbL)
-            </a>
-            .
-          </p>
-          <p className="map-credit-para">
-            Base map tiles: OpenFreeMap · © OpenMapTiles. Place and boundary data: OpenStreetMap,
-            Overpass API, and Wikidata. Search fallback and reverse geocoding: Nominatim. Weather:
-            Open-Meteo. Holidays and festival tagging: Calendarific and Google Gemini. Local news
-            alerts: NewsData.io. Official alerts:{' '}
-            <a
-              href={SACHET_HOME_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="map-credit-link"
-            >
-              NDMA SACHET
-            </a>
-            . Live road traffic: TomTom.
-          </p>
         </div>
       </div>
     </div>

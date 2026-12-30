@@ -50,7 +50,7 @@ test('DateTimePicker marks all 3 dialogs inert/aria-hidden when closing and guar
 test('CommandPill restores picker focus to the opening trigger and sets aria-hidden + inert on category menus', () => {
   const src = read('src/components/CommandPill.jsx');
   const closePickerMatches = src.match(/onClose=\{closePicker\}/g) || [];
-  assert.equal(closePickerMatches.length, 4, 'All 4 DateTimePicker mounts must use closePicker');
+  assert.equal(closePickerMatches.length, 3, 'All DateTimePicker mounts (shared mobile + 2 desktop) must use closePicker');
   assert.match(src, /lastPickerTriggerRef/);
   assert.match(src, /const togglePicker = \(triggerRef\)/);
   const catMenuHidden = src.match(/aria-label="Place categories"[\s\S]*?aria-hidden=\{!isCategoryOpen\}[\s\S]*?inert=\{!isCategoryOpen\}/g) || [];
