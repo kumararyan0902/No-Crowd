@@ -507,9 +507,7 @@ function readSafeAreaInsets() {
 function measureMobileBottomObstacles(viewport, safeInsets) {
   if (typeof document === 'undefined') return [];
   const vh = viewport.height;
-  const vw = viewport.width;
   const safeLeft = safeInsets?.left || 0;
-  const safeRight = safeInsets?.right || 0;
   const safeBottom = safeInsets?.bottom || 0;
   const obstacles = [];
 
@@ -524,19 +522,6 @@ function measureMobileBottomObstacles(viewport, safeInsets) {
         bottom: vh - 12 - safeBottom,
       });
     }
-  }
-
-  const attrib = document.querySelector('.maplibregl-ctrl-attrib');
-  if (attrib) {
-    const r = attrib.getBoundingClientRect();
-    const w = Math.max(vw <= 767 ? 56 : 44, Math.round(r.width || 44));
-    const h = Math.max(44, Math.round(r.height || 44));
-    obstacles.push({
-      left: vw - 12 - safeRight - w,
-      right: vw - 12 - safeRight,
-      top: vh - 12 - safeBottom - h,
-      bottom: vh - 12 - safeBottom,
-    });
   }
 
   return obstacles;
