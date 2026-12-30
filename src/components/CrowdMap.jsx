@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -46,6 +46,7 @@ import {
   buildTrafficTileUrlTemplate,
   isTrafficTileRequestUrl,
   shouldShowTrafficLayer,
+  TRAFFIC_CASING_LAYER_ID,
   TRAFFIC_CLOSURE_LAYER_ID,
   TRAFFIC_CONGESTION_BANDS,
   TRAFFIC_CONGESTION_LAYER_IDS,
@@ -55,6 +56,12 @@ import {
   TRAFFIC_SOURCE_ID,
   TRAFFIC_SOURCE_LAYER,
 } from "../utils/trafficLayer.js";
+import { normalizeBoundaryPolygons } from "../utils/trafficClip.js";
+import {
+  buildClippedTrafficTileUrlTemplate,
+  ensureTrafficProtocolRegistered,
+  setActiveTrafficClipContext,
+} from "../utils/trafficProtocol.js";
 
 if (typeof window !== "undefined" && maplibreWorkerUrl) {
   maplibregl.setWorkerUrl(maplibreWorkerUrl);
@@ -653,6 +660,16 @@ export default function CrowdMap({
   );
   const [trafficClockTick, setTrafficClockTick] = useState(0);
   const trafficTileUrlTemplate = buildTrafficTileUrlTemplate(supabaseUrl);
+  const districtTrafficKey = district
+    ? `${district.state_name || ""}::${district.district_name || ""}`
+    : "";
+  const normalizedTrafficBoundary = useMemo(
+    () => normalizeBoundaryPolygons(district?.boundary_geojson),
+    [district?.boundary_geojson],
+  );
+  const activeTrafficSourceKeyRef = useRef(null);
+  const activeTrafficBoundaryRef = useRef(null);
+  const trafficClipRevRef = useRef(0);
   const hasTrafficTileConfig = Boolean(
     trafficTileUrlTemplate && supabasePublishableKey,
   );
@@ -775,17 +792,18 @@ export default function CrowdMap({
       ...inlandWaterIds,
       ...waterwayIds,
       ...roadIds,
-      ...TRAFFIC_CONGESTION_LAYER_IDS,
-      TRAFFIC_CLOSURE_LAYER_ID,
       "point-base-tint",
       ...HEATMAP_LAYER_IDS,
-      ...BRUTALIST_RING_LAYER_IDS,
       "district-mask-fill",
       "neighbour-fill",
       "neighbour-outline",
       ...(activeStyle.oceanAboveMask ? oceanWaterIds : []),
       ...bridgeLineIds,
+      TRAFFIC_CASING_LAYER_ID,
+      ...TRAFFIC_CONGESTION_LAYER_IDS,
+      TRAFFIC_CLOSURE_LAYER_ID,
       "district-border-line",
+      ...BRUTALIST_RING_LAYER_IDS,
       "status-dots",
       "glow-dots",
       "hotspots-selection-glow",
@@ -1085,6 +1103,7 @@ export default function CrowdMap({
     if (!containerRef.current || mapRef.current) return;
 
     let isMounted = true;
+    ensureTrafficProtocolRegistered(maplibregl);
     const initialCenter = district
       ? [
           Number(district.center_lng) || INITIAL_CENTER[0],
@@ -1492,10 +1511,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 9, 13, 15, 15, 20],
           "circle-color": STATUS_COLORS.brutalist.Calm.mapFill,
-          "circle-opacity": 0.06,
+          "circle-opacity": 0.14,
           "circle-stroke-color": STATUS_COLORS.brutalist.Calm.mapFill,
-          "circle-stroke-width": 1.0,
-          "circle-stroke-opacity": 0.38,
+          "circle-stroke-width": 1.5,
+          "circle-stroke-opacity": 0.62,
         },
       });
       map.addLayer({
@@ -1507,10 +1526,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 11, 13, 18, 15, 24],
           "circle-color": STATUS_COLORS.brutalist.Moderate.fill,
-          "circle-opacity": 0.1,
+          "circle-opacity": 0.18,
           "circle-stroke-color": STATUS_COLORS.brutalist.Moderate.fill,
-          "circle-stroke-width": 1.75,
-          "circle-stroke-opacity": 0.8,
+          "circle-stroke-width": 2.0,
+          "circle-stroke-opacity": 0.9,
         },
       });
       map.addLayer({
@@ -1522,10 +1541,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 13, 13, 22, 15, 28],
           "circle-color": STATUS_COLORS.brutalist.Busy.fill,
-          "circle-opacity": 0.12,
+          "circle-opacity": 0.22,
           "circle-stroke-color": STATUS_COLORS.brutalist.Busy.fill,
-          "circle-stroke-width": 2.25,
-          "circle-stroke-opacity": 0.88,
+          "circle-stroke-width": 2.5,
+          "circle-stroke-opacity": 0.95,
         },
       });
       map.addLayer({
@@ -1537,10 +1556,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 16, 13, 26, 15, 34],
           "circle-color": STATUS_COLORS.brutalist["Super Packed"].fill,
-          "circle-opacity": 0.18,
+          "circle-opacity": 0.28,
           "circle-stroke-color": STATUS_COLORS.brutalist["Super Packed"].fill,
-          "circle-stroke-width": 3.0,
-          "circle-stroke-opacity": 0.95,
+          "circle-stroke-width": 3.25,
+          "circle-stroke-opacity": 1.0,
         },
       });
 
@@ -2803,12 +2822,15 @@ export default function CrowdMap({
     return () => clearInterval(id);
   }, [viewMode]);
 
-  // TomTom live road traffic vector overlay (never requests tiles while hidden)
+  // TomTom live road traffic vector overlay, clipped strictly to the active district outline
   useEffect(() => {
     const map = mapRef.current;
-    callbacksRef.current.onTrafficVisibilityChange?.(shouldShowTraffic);
+    const canDisplayClippedTraffic = Boolean(
+      shouldShowTraffic && trafficTileUrlTemplate && normalizedTrafficBoundary,
+    );
+    callbacksRef.current.onTrafficVisibilityChange?.(canDisplayClippedTraffic);
     if (containerRef.current) {
-      containerRef.current.dataset.trafficVisible = shouldShowTraffic
+      containerRef.current.dataset.trafficVisible = canDisplayClippedTraffic
         ? "true"
         : "false";
     }
@@ -2823,16 +2845,48 @@ export default function CrowdMap({
           map.removeLayer(layerId);
         }
       }
+      if (map.getLayer(TRAFFIC_CASING_LAYER_ID)) {
+        map.removeLayer(TRAFFIC_CASING_LAYER_ID);
+      }
       if (map.getSource(TRAFFIC_SOURCE_ID)) {
         map.removeSource(TRAFFIC_SOURCE_ID);
       }
     };
 
-    if (!shouldShowTraffic || !trafficTileUrlTemplate) {
+    if (!canDisplayClippedTraffic) {
+      setActiveTrafficClipContext(null);
+      activeTrafficSourceKeyRef.current = null;
+      activeTrafficBoundaryRef.current = null;
       removeTraffic();
       return;
     }
 
+    ensureTrafficProtocolRegistered(maplibregl);
+
+    // Drop old district traffic immediately on district or boundary change.
+    const districtChanged =
+      activeTrafficSourceKeyRef.current !== districtTrafficKey ||
+      activeTrafficBoundaryRef.current !== normalizedTrafficBoundary;
+    if (districtChanged) {
+      removeTraffic();
+      trafficClipRevRef.current += 1;
+      activeTrafficSourceKeyRef.current = districtTrafficKey;
+      activeTrafficBoundaryRef.current = normalizedTrafficBoundary;
+    }
+
+    setActiveTrafficClipContext({
+      districtKey: districtTrafficKey,
+      rev: trafficClipRevRef.current,
+      boundary: normalizedTrafficBoundary,
+      tileUrlTemplate: trafficTileUrlTemplate,
+      publishableKey: supabasePublishableKey,
+      sourceLayer: TRAFFIC_SOURCE_LAYER,
+    });
+
+    const clippedTileUrlTemplate = buildClippedTrafficTileUrlTemplate(
+      districtTrafficKey,
+      trafficClipRevRef.current,
+    );
     const activeMapBg = (MAP_STYLES[theme] || MAP_STYLES.brutalist)
       .mapBackgroundColor;
     const paint = buildTrafficPaintProps(theme, activeMapBg);
@@ -2842,14 +2896,59 @@ export default function CrowdMap({
       ["==", ["get", "road_closure"], "true"],
       ["==", ["get", "road_closure"], 1],
     ];
+    const nonClosureTrafficFilter = [
+      "all",
+      ["!", roadClosureExpr],
+      ["has", "relative_speed"],
+    ];
 
     if (!map.getSource(TRAFFIC_SOURCE_ID)) {
       map.addSource(TRAFFIC_SOURCE_ID, {
         type: "vector",
-        tiles: [trafficTileUrlTemplate],
+        tiles: [clippedTileUrlTemplate],
         minzoom: TRAFFIC_MIN_ZOOM,
         maxzoom: TRAFFIC_MAX_ZOOM,
+        bounds: normalizedTrafficBoundary.bbox,
       });
+    }
+
+    // Brutalist casing sits below ALL coloured lines so joins never get dark overlap marks.
+    if (!map.getLayer(TRAFFIC_CASING_LAYER_ID)) {
+      map.addLayer({
+        id: TRAFFIC_CASING_LAYER_ID,
+        type: "line",
+        source: TRAFFIC_SOURCE_ID,
+        "source-layer": TRAFFIC_SOURCE_LAYER,
+        minzoom: TRAFFIC_MIN_ZOOM,
+        filter: nonClosureTrafficFilter,
+        layout: {
+          "line-cap": "butt",
+          "line-join": "round",
+          visibility: paint.showCasing ? "visible" : "none",
+        },
+        paint: {
+          "line-color": paint.casingColor,
+          "line-width": paint.casingWidth,
+          "line-opacity": 1,
+        },
+      });
+    } else {
+      map.setLayoutProperty(
+        TRAFFIC_CASING_LAYER_ID,
+        "visibility",
+        paint.showCasing ? "visible" : "none",
+      );
+      map.setPaintProperty(
+        TRAFFIC_CASING_LAYER_ID,
+        "line-color",
+        paint.casingColor,
+      );
+      map.setPaintProperty(
+        TRAFFIC_CASING_LAYER_ID,
+        "line-width",
+        paint.casingWidth,
+      );
+      map.setPaintProperty(TRAFFIC_CASING_LAYER_ID, "line-opacity", 1);
     }
 
     // Separate filtered layers share one source (zero extra TomTom requests)
@@ -2863,9 +2962,9 @@ export default function CrowdMap({
           source: TRAFFIC_SOURCE_ID,
           "source-layer": TRAFFIC_SOURCE_LAYER,
           minzoom: TRAFFIC_MIN_ZOOM,
-          filter: ["all", ["!", roadClosureExpr], ["has", "relative_speed"], band.filter],
+          filter: ["all", ...nonClosureTrafficFilter.slice(1), band.filter],
           layout: {
-            "line-cap": "round",
+            "line-cap": "butt",
             "line-join": "round",
           },
           paint: {
@@ -2929,7 +3028,21 @@ export default function CrowdMap({
       if (document.visibilityState !== "visible") return;
       const src = map.getSource(TRAFFIC_SOURCE_ID);
       if (src && typeof src.setTiles === "function") {
-        src.setTiles([trafficTileUrlTemplate]);
+        trafficClipRevRef.current += 1;
+        setActiveTrafficClipContext({
+          districtKey: districtTrafficKey,
+          rev: trafficClipRevRef.current,
+          boundary: normalizedTrafficBoundary,
+          tileUrlTemplate: trafficTileUrlTemplate,
+          publishableKey: supabasePublishableKey,
+          sourceLayer: TRAFFIC_SOURCE_LAYER,
+        });
+        src.setTiles([
+          buildClippedTrafficTileUrlTemplate(
+            districtTrafficKey,
+            trafficClipRevRef.current,
+          ),
+        ]);
       }
     }, TRAFFIC_REFRESH_MS);
 
@@ -2942,11 +3055,14 @@ export default function CrowdMap({
     theme,
     trafficTileUrlTemplate,
     trafficClockTick,
+    districtTrafficKey,
+    normalizedTrafficBoundary,
   ]);
 
   // Ensure traffic source & layers are removed cleanly on component unmount
   useEffect(() => {
     return () => {
+      setActiveTrafficClipContext(null);
       callbacksRef.current.onTrafficVisibilityChange?.(false);
     };
   }, []);

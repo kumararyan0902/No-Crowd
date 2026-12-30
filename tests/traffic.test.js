@@ -165,6 +165,7 @@ test('TRAFFIC_CONGESTION_BANDS orders calm to jammed with exact speed thresholds
     ['calm', 'slow', 'heavy', 'jammed']
   );
   assert.deepEqual(trafficLayer.TRAFFIC_LAYER_IDS, [
+    'traffic-flow-casing',
     'traffic-flow-line-calm',
     'traffic-flow-line-slow',
     'traffic-flow-line-heavy',
@@ -186,16 +187,25 @@ test('TRAFFIC_CONGESTION_BANDS orders calm to jammed with exact speed thresholds
   assert.deepEqual(jammed.filter, ['<', ['to-number', ['get', 'relative_speed']], 0.25]);
 });
 
-test('buildTrafficPaintProps returns solid pre-blended colours, widths, and dasharray', () => {
-  const brutal = trafficLayer.buildTrafficPaintProps('brutalist');
-  const min = trafficLayer.buildTrafficPaintProps('minimal');
-  const brutalLight = trafficLayer.buildTrafficPaintProps('brutalist', '#ECEDEF');
+test('buildTrafficPaintProps returns Brutalist full-strength solid colours with casing and Minimal pre-blended colours', () => {
+  const brutal = trafficLayer.buildTrafficPaintProps('brutalist', '#ECEDEF');
+  const min = trafficLayer.buildTrafficPaintProps('minimal', '#121317');
 
   assert.equal(brutal.lineOpacity, 1);
   assert.equal(min.lineOpacity, 1);
-  assert.equal(brutalLight.lineOpacity, 1);
   assert.deepEqual(brutal.lineWidth, ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4]);
+  assert.deepEqual(brutal.casingWidth, ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 6]);
+  assert.equal(brutal.showCasing, true);
+  assert.equal(brutal.casingColor, '#0A0A0A');
+  assert.equal(min.showCasing, false);
   assert.deepEqual(brutal.closureDasharray, [2, 2]);
+  assert.deepEqual(brutal.bandColors, {
+    calm: '#16A34A',
+    slow: '#D99A00',
+    heavy: '#9B4DFF',
+    jammed: '#EF3340',
+  });
+  assert.equal(brutal.closureColor, '#0A0A0A');
   assert.deepEqual(min.bandColors, {
     calm: '#346E58',
     slow: '#78630D',
@@ -203,24 +213,9 @@ test('buildTrafficPaintProps returns solid pre-blended colours, widths, and dash
     jammed: '#752129',
   });
   assert.equal(min.closureColor, '#7D7D7F');
-  assert.deepEqual(brutal.bandColors, {
-    calm: '#47775A',
-    slow: '#79630D',
-    heavy: '#512E7F',
-    jammed: '#772229',
-  });
-  assert.equal(brutal.closureColor, '#101011');
-  assert.equal(
-    brutalLight.bandColors.slow,
-    trafficLayer.blendHex('#F5C400', '#ECEDEF', trafficLayer.TRAFFIC_VISUAL_OPACITY)
-  );
-  assert.equal(
-    brutalLight.closureColor,
-    trafficLayer.blendHex('#0A0A0A', '#ECEDEF', trafficLayer.TRAFFIC_VISUAL_OPACITY)
-  );
 });
 
-test('CrowdMap shares one traffic source, orders congestion below dots/labels, and adds no attribution', () => {
+test('CrowdMap shares one clipped traffic source, draws casing below lines, bridges below traffic, and adds no attribution', () => {
   const crowdMapSrc = fs.readFileSync(
     path.join(rootDir, 'src/components/CrowdMap.jsx'),
     'utf8'
@@ -230,17 +225,31 @@ test('CrowdMap shares one traffic source, orders congestion below dots/labels, a
     'utf8'
   );
 
-  assert.match(crowdMapSrc, /\.\.\.TRAFFIC_CONGESTION_LAYER_IDS,\s*TRAFFIC_CLOSURE_LAYER_ID,/);
+  // Order: bridges -> casing -> congestion bands -> closure -> district border -> Brutalist rings -> dots -> labels
+  assert.match(
+    crowdMapSrc,
+    /\.\.\.bridgeLineIds,\s*TRAFFIC_CASING_LAYER_ID,\s*\.\.\.TRAFFIC_CONGESTION_LAYER_IDS,\s*TRAFFIC_CLOSURE_LAYER_ID,\s*"district-border-line",\s*\.\.\.BRUTALIST_RING_LAYER_IDS,\s*"status-dots"/
+  );
   assert.match(crowdMapSrc, /buildTrafficPaintProps\(theme,\s*activeMapBg\)/);
+  assert.match(crowdMapSrc, /bounds:\s*normalizedTrafficBoundary\.bbox/);
   assert.equal((crowdMapSrc.match(/map\.addSource\(TRAFFIC_SOURCE_ID/g) || []).length, 1);
   assert.match(
     crowdMapSrc,
-    /for\s*\(\s*const band of TRAFFIC_CONGESTION_BANDS\s*\)[\s\S]*?source:\s*TRAFFIC_SOURCE_ID/
+    /TRAFFIC_CASING_LAYER_ID[\s\S]*?filter:\s*nonClosureTrafficFilter[\s\S]*?"line-cap":\s*"butt"/
+  );
+  assert.match(
+    crowdMapSrc,
+    /for\s*\(\s*const band of TRAFFIC_CONGESTION_BANDS\s*\)[\s\S]*?source:\s*TRAFFIC_SOURCE_ID[\s\S]*?"line-cap":\s*"butt"/
   );
   assert.match(
     crowdMapSrc,
     /TRAFFIC_CLOSURE_LAYER_ID[\s\S]*?"line-cap":\s*"butt"[\s\S]*?"line-dasharray":\s*paint\.closureDasharray/
   );
+  // Stronger Brutalist rings monotonic from Calm to Super Packed
+  assert.match(crowdMapSrc, /"brutalist-ring-calm"[\s\S]*?"circle-opacity":\s*0\.14[\s\S]*?"circle-stroke-width":\s*1\.5[\s\S]*?"circle-stroke-opacity":\s*0\.62/);
+  assert.match(crowdMapSrc, /"brutalist-ring-moderate"[\s\S]*?"circle-opacity":\s*0\.18[\s\S]*?"circle-stroke-width":\s*2\.0[\s\S]*?"circle-stroke-opacity":\s*0\.9/);
+  assert.match(crowdMapSrc, /"brutalist-ring-busy"[\s\S]*?"circle-opacity":\s*0\.22[\s\S]*?"circle-stroke-width":\s*2\.5[\s\S]*?"circle-stroke-opacity":\s*0\.95/);
+  assert.match(crowdMapSrc, /"brutalist-ring-super-packed"[\s\S]*?"circle-opacity":\s*0\.28[\s\S]*?"circle-stroke-width":\s*3\.25[\s\S]*?"circle-stroke-opacity":\s*1\.0/);
   assert.doesNotMatch(trafficLayerSrc, /©|TomTom|OpenStreetMap|OpenFreeMap/i);
   assert.doesNotMatch(crowdMapSrc, /©\s*TomTom|Live road traffic\s*©|©\s*OpenStreetMap/i);
 });

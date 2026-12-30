@@ -65,10 +65,13 @@ test('Every status chip and report button colour passes WCAG AA (>= 4.5:1) in bo
   }
 });
 
-test('trafficLayer shares the exact status colour definitions', () => {
+test('trafficLayer shares Minimal status colours and uses full-strength Brutalist traffic overrides', () => {
   assert.equal(TRAFFIC_COLORS.calmMinimal, STATUS_COLORS.minimal.Calm.fill);
-  assert.equal(TRAFFIC_COLORS.calmBrutalist, STATUS_COLORS.brutalist.Calm.fill);
-  assert.equal(TRAFFIC_COLORS.slow, STATUS_COLORS.brutalist.Moderate.fill);
+  assert.equal(TRAFFIC_COLORS.minimalSlow, STATUS_COLORS.minimal.Moderate.fill);
+  assert.equal(TRAFFIC_COLORS.minimalHeavy, STATUS_COLORS.minimal.Busy.fill);
+  assert.equal(TRAFFIC_COLORS.minimalJammed, STATUS_COLORS.minimal['Super Packed'].fill);
+  assert.equal(TRAFFIC_COLORS.calmBrutalist, '#16A34A');
+  assert.equal(TRAFFIC_COLORS.slow, '#D99A00');
   assert.equal(TRAFFIC_COLORS.heavy, STATUS_COLORS.brutalist.Busy.fill);
   assert.equal(TRAFFIC_COLORS.jammed, STATUS_COLORS.brutalist['Super Packed'].fill);
 });

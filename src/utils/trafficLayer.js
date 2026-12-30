@@ -7,11 +7,12 @@ export const TRAFFIC_REFRESH_MS = 5 * 60 * 1000;
 export const TRAFFIC_SOURCE_ID = 'traffic-flow-source';
 export const TRAFFIC_SOURCE_LAYER = 'Traffic flow';
 export const TRAFFIC_LINE_LAYER_ID = 'traffic-flow-line';
+export const TRAFFIC_CASING_LAYER_ID = 'traffic-flow-casing';
 export const TRAFFIC_CLOSURE_LAYER_ID = 'traffic-flow-closure';
 export const TRAFFIC_VISUAL_OPACITY = 0.45;
 export const DEFAULT_TRAFFIC_BACKGROUNDS = {
   minimal: '#121317',
-  brutalist: '#141417',
+  brutalist: '#ECEDEF',
 };
 
 const RELATIVE_SPEED_EXPR = ['to-number', ['get', 'relative_speed']];
@@ -41,16 +42,32 @@ export const TRAFFIC_CONGESTION_BANDS = [
 ];
 
 export const TRAFFIC_CONGESTION_LAYER_IDS = TRAFFIC_CONGESTION_BANDS.map((band) => band.layerId);
-export const TRAFFIC_LAYER_IDS = [...TRAFFIC_CONGESTION_LAYER_IDS, TRAFFIC_CLOSURE_LAYER_ID];
+export const TRAFFIC_LAYER_IDS = [
+  TRAFFIC_CASING_LAYER_ID,
+  ...TRAFFIC_CONGESTION_LAYER_IDS,
+  TRAFFIC_CLOSURE_LAYER_ID,
+];
+
+export const BRUTALIST_TRAFFIC_COLORS = {
+  calm: '#16A34A',
+  slow: '#D99A00',
+  heavy: '#9B4DFF',
+  jammed: '#EF3340',
+  closure: '#0A0A0A',
+  casing: '#0A0A0A',
+};
 
 export const TRAFFIC_COLORS = {
   calmMinimal: STATUS_COLORS.minimal.Calm.fill,
-  calmBrutalist: STATUS_COLORS.brutalist.Calm.fill,
-  slow: STATUS_COLORS.brutalist.Moderate.fill,
-  heavy: STATUS_COLORS.brutalist.Busy.fill,
-  jammed: STATUS_COLORS.brutalist['Super Packed'].fill,
+  calmBrutalist: BRUTALIST_TRAFFIC_COLORS.calm,
+  slow: BRUTALIST_TRAFFIC_COLORS.slow,
+  heavy: BRUTALIST_TRAFFIC_COLORS.heavy,
+  jammed: BRUTALIST_TRAFFIC_COLORS.jammed,
+  minimalSlow: STATUS_COLORS.minimal.Moderate.fill,
+  minimalHeavy: STATUS_COLORS.minimal.Busy.fill,
+  minimalJammed: STATUS_COLORS.minimal['Super Packed'].fill,
   closureMinimal: '#FFFFFF',
-  closureBrutalist: '#0A0A0A',
+  closureBrutalist: BRUTALIST_TRAFFIC_COLORS.closure,
 };
 
 export function isTrafficEligibleCategory(activeChip) {
@@ -135,23 +152,43 @@ export function blendHex(foregroundHex, backgroundHex, alpha = TRAFFIC_VISUAL_OP
 
 export function buildTrafficPaintProps(theme, mapBackgroundColor) {
   const isMinimal = theme === 'minimal';
-  const bgHex =
-    mapBackgroundColor ||
-    (isMinimal ? DEFAULT_TRAFFIC_BACKGROUNDS.minimal : DEFAULT_TRAFFIC_BACKGROUNDS.brutalist);
-  const calmColor = isMinimal ? TRAFFIC_COLORS.calmMinimal : TRAFFIC_COLORS.calmBrutalist;
-  const closureColor = isMinimal ? TRAFFIC_COLORS.closureMinimal : TRAFFIC_COLORS.closureBrutalist;
+  const lineWidth = ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4];
+
+  if (!isMinimal) {
+    // Brutalist uses full-strength solid colours over a thin #0A0A0A casing drawn below all lines.
+    return {
+      lineWidth,
+      lineOpacity: 1,
+      showCasing: true,
+      casingColor: BRUTALIST_TRAFFIC_COLORS.casing,
+      casingWidth: ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 6],
+      bandColors: {
+        calm: BRUTALIST_TRAFFIC_COLORS.calm,
+        slow: BRUTALIST_TRAFFIC_COLORS.slow,
+        heavy: BRUTALIST_TRAFFIC_COLORS.heavy,
+        jammed: BRUTALIST_TRAFFIC_COLORS.jammed,
+      },
+      closureColor: BRUTALIST_TRAFFIC_COLORS.closure,
+      closureDasharray: [2, 2],
+    };
+  }
+
+  const bgHex = mapBackgroundColor || DEFAULT_TRAFFIC_BACKGROUNDS.minimal;
 
   return {
-    lineWidth: ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4],
+    lineWidth,
     // Solid pre-blended colours avoid alpha stacking beads where line segments overlap.
     lineOpacity: 1,
+    showCasing: false,
+    casingColor: BRUTALIST_TRAFFIC_COLORS.casing,
+    casingWidth: ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 6],
     bandColors: {
-      calm: blendHex(calmColor, bgHex, TRAFFIC_VISUAL_OPACITY),
-      slow: blendHex(TRAFFIC_COLORS.slow, bgHex, TRAFFIC_VISUAL_OPACITY),
-      heavy: blendHex(TRAFFIC_COLORS.heavy, bgHex, TRAFFIC_VISUAL_OPACITY),
-      jammed: blendHex(TRAFFIC_COLORS.jammed, bgHex, TRAFFIC_VISUAL_OPACITY),
+      calm: blendHex(TRAFFIC_COLORS.calmMinimal, bgHex, TRAFFIC_VISUAL_OPACITY),
+      slow: blendHex(TRAFFIC_COLORS.minimalSlow, bgHex, TRAFFIC_VISUAL_OPACITY),
+      heavy: blendHex(TRAFFIC_COLORS.minimalHeavy, bgHex, TRAFFIC_VISUAL_OPACITY),
+      jammed: blendHex(TRAFFIC_COLORS.minimalJammed, bgHex, TRAFFIC_VISUAL_OPACITY),
     },
-    closureColor: blendHex(closureColor, bgHex, TRAFFIC_VISUAL_OPACITY),
+    closureColor: blendHex(TRAFFIC_COLORS.closureMinimal, bgHex, TRAFFIC_VISUAL_OPACITY),
     closureDasharray: [2, 2],
   };
 }
