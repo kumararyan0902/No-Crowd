@@ -33,6 +33,8 @@ export function computePlaceCardLayout({
   cardHeight = DEFAULT_PLACE_CARD_HEIGHT,
   cardWidth = PLACE_CARD_WIDTH,
   panelRect = null,
+  topBound = VIEWPORT_EDGE_PAD,
+  bottomBound = null,
 }) {
   const vw = Number(viewport?.width) || 1280;
   const vh = Number(viewport?.height) || 720;
@@ -41,15 +43,22 @@ export function computePlaceCardLayout({
   const w = Math.max(120, Number(cardWidth) || PLACE_CARD_WIDTH);
   const h = Math.max(100, Number(cardHeight) || DEFAULT_PLACE_CARD_HEIGHT);
   const pad = VIEWPORT_EDGE_PAD;
+  const minTop = Math.max(pad, Number(topBound) || pad);
+  const maxBottom =
+    bottomBound !== null && Number.isFinite(Number(bottomBound))
+      ? Math.min(vh - pad, Number(bottomBound))
+      : vh - pad;
+  const cardMaxHeight = Math.max(120, Math.floor(maxBottom - minTop));
+  const effectiveH = Math.min(h, cardMaxHeight);
 
   // Vertical direction: default below spot (y + 8), mirror upward near bottom
   const rawBottomTop = y + CARD_OFFSET_Y;
-  const rawBottomEdge = Math.max(rawBottomTop + h, y + LEADER_ELBOW_DY);
-  const mirrorY = rawBottomEdge > vh - pad;
+  const rawBottomEdge = Math.max(rawBottomTop + effectiveH, y + LEADER_ELBOW_DY);
+  const mirrorY = rawBottomEdge > maxBottom;
 
-  const rawTop = mirrorY ? y - CARD_OFFSET_Y - h : rawBottomTop;
-  const cardTop = clamp(rawTop, pad, vh - h - pad);
-  const cardBottom = cardTop + h;
+  const rawTop = mirrorY ? y - CARD_OFFSET_Y - effectiveH : rawBottomTop;
+  const cardTop = clamp(rawTop, minTop, maxBottom - effectiveH);
+  const cardBottom = cardTop + effectiveH;
 
   // Horizontal direction: default right of spot (x + 46), mirror left if off-screen or covering panel
   const rightCandidateLeft = x + LEADER_STEM_DX;
@@ -120,7 +129,9 @@ export function computePlaceCardLayout({
     cardLeft,
     cardTop,
     cardWidth: w,
-    cardHeight: h,
+    cardHeight: effectiveH,
+    cardMaxHeight,
+    needsScroll: h > cardMaxHeight,
     mirrorX: attachOnRightEdge,
     mirrorY,
     dotX: x,
@@ -148,6 +159,7 @@ export function computeMobileCardPlacement({
   chipsBottom = 155,
   safeInsets = { top: 0, right: 0, bottom: 0, left: 0 },
   obstacleRects = [],
+  topObstacleRects = [],
 }) {
   const vw = Number(viewport?.width) || 360;
   const vh = Number(viewport?.height) || 640;
@@ -165,21 +177,31 @@ export function computeMobileCardPlacement({
   const cardLeft = clamp(x - cardWidth / 2, minLeft, maxLeft);
   const cardRight = cardLeft + cardWidth;
 
-  const minTop = Math.max(12, Number(chipsBottom) + MOBILE_CHIPS_CLEARANCE);
-  let maxBottom = vh - MOBILE_CARD_EDGE_GAP - safeBottom;
+  let minTop = Math.max(12, Number(chipsBottom) + MOBILE_CHIPS_CLEARANCE);
+  for (const obs of topObstacleRects || []) {
+    if (!obs) continue;
+    const overlapsHoriz = obs.left < cardRight && obs.right > cardLeft;
+    if (overlapsHoriz && obs.bottom < vh * 0.55) {
+      minTop = Math.max(minTop, Math.ceil(obs.bottom) + 8);
+    }
+  }
 
+  let maxBottom = vh - MOBILE_CARD_EDGE_GAP - safeBottom;
   for (const obs of obstacleRects || []) {
     if (!obs) continue;
     const overlapsHoriz = obs.left < cardRight && obs.right > cardLeft;
     if (overlapsHoriz && obs.top > minTop + 40) {
-      maxBottom = Math.min(maxBottom, obs.top - 8);
+      maxBottom = Math.min(maxBottom, Math.floor(obs.top) - 8);
     }
   }
 
+  const cardMaxHeight = Math.max(72, Math.floor(maxBottom - minTop));
+  const effectiveH = Math.min(h, cardMaxHeight);
+
   const belowTop = y + MOBILE_CARD_SPOT_OFFSET;
-  const belowBottom = belowTop + h;
+  const belowBottom = belowTop + effectiveH;
   const aboveBottom = y - MOBILE_CARD_SPOT_OFFSET;
-  const aboveTop = aboveBottom - h;
+  const aboveTop = aboveBottom - effectiveH;
 
   const fitsBelow = belowTop >= minTop && belowBottom <= maxBottom;
   const fitsAbove = aboveTop >= minTop && aboveBottom <= maxBottom;
@@ -196,10 +218,10 @@ export function computeMobileCardPlacement({
     cardTop = aboveTop;
   } else {
     const belowYMin = minTop - MOBILE_CARD_SPOT_OFFSET;
-    const belowYMax = maxBottom - h - MOBILE_CARD_SPOT_OFFSET;
+    const belowYMax = maxBottom - effectiveH - MOBILE_CARD_SPOT_OFFSET;
     const canPanBelow = belowYMin <= belowYMax;
 
-    const aboveYMin = minTop + h + MOBILE_CARD_SPOT_OFFSET;
+    const aboveYMin = minTop + effectiveH + MOBILE_CARD_SPOT_OFFSET;
     const aboveYMax = vh - MOBILE_CARD_EDGE_GAP - safeBottom - 4;
     const canPanAbove = aboveYMin <= aboveYMax;
 
@@ -219,37 +241,40 @@ export function computeMobileCardPlacement({
       if (Math.abs(dotDeltaBelow) <= Math.abs(dotDeltaAbove)) {
         placement = 'below';
         panScreenOffsetY = Math.round(-dotDeltaBelow);
-        cardTop = Math.max(minTop, belowTop);
+        cardTop = belowTop;
       } else {
         placement = 'above';
         panScreenOffsetY = Math.round(-dotDeltaAbove);
-        cardTop = Math.min(maxBottom - h, aboveTop);
+        cardTop = aboveTop;
       }
     } else if (dotDeltaBelow !== null) {
       placement = 'below';
       panScreenOffsetY = Math.round(-dotDeltaBelow);
-      cardTop = Math.max(minTop, belowTop);
+      cardTop = belowTop;
     } else if (dotDeltaAbove !== null) {
       placement = 'above';
       panScreenOffsetY = Math.round(-dotDeltaAbove);
-      cardTop = Math.min(maxBottom - h, aboveTop);
+      cardTop = aboveTop;
     } else {
       placement = y <= vh / 2 ? 'below' : 'above';
-      cardTop =
-        placement === 'below'
-          ? Math.max(minTop, belowTop)
-          : Math.min(maxBottom - h, aboveTop);
+      cardTop = placement === 'below' ? belowTop : aboveTop;
     }
   }
 
-  const nearEdgeY = placement === 'below' ? cardTop : cardTop + h;
+  // Strictly clamp inside [minTop, maxBottom] so expanded cards never cover top bar,
+  // legend/TomTom/theme toggle/sheet, or clip off-screen on portrait or landscape phones.
+  cardTop = clamp(cardTop, minTop, Math.max(minTop, maxBottom - effectiveH));
+
+  const nearEdgeY = placement === 'below' ? cardTop : cardTop + effectiveH;
   const nearEdgeX = clamp(x, cardLeft + 12, cardLeft + cardWidth - 12);
 
   return {
     cardLeft,
     cardTop,
     cardWidth,
-    cardHeight: h,
+    cardHeight: effectiveH,
+    cardMaxHeight,
+    needsScroll: h > cardMaxHeight,
     placement,
     dotX: x,
     dotY: y,

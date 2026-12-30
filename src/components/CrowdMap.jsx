@@ -1960,6 +1960,7 @@ export default function CrowdMap({
                 applyDistrictCameraAndBounds(map, bboxBoundsRef.current, {
                   resetView: false,
                 });
+                syncActivePoint();
                 if (containerRef.current) {
                   containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
                 }
