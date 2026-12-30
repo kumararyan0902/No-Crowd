@@ -2,7 +2,7 @@ import { useTheme } from '../theme/ThemeContext.jsx';
 
 const STYLES = {
   minimal: {
-    footerClass: 'z-20 pointer-events-none',
+    footerClass: 'z-10 pointer-events-none',
     footerStyle: {
       position: 'fixed',
       bottom: '3.5rem',
@@ -30,7 +30,7 @@ const STYLES = {
       'text-[#6E6E77] hover:text-[#D4D4D8] cursor-pointer bg-transparent border-none p-0 font-normal',
   },
   brutalist: {
-    footerClass: 'z-20 pointer-events-none',
+    footerClass: 'z-10 pointer-events-none',
     footerStyle: {
       position: 'fixed',
       bottom: '2.5rem',

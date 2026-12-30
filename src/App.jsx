@@ -8,11 +8,12 @@ import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import AboutModal from './components/AboutModal';
+import MetroPanel from './components/MetroPanel';
 import HotspotCard from './components/HotspotCard';
 import ThemeSlider from './components/ThemeSlider';
 import { useTheme } from './theme/ThemeContext.jsx';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
-import { getCurrentKolkataDateTime } from './utils/crowdReport';
+import { getCurrentKolkataDateTime, getPlaceKey } from './utils/crowdReport';
 import { hasAnyOpeningHours, loadOpeningHoursLib } from './utils/openingHours';
 import {
   getCurrentHourTimeString,
@@ -32,6 +33,8 @@ import {
   loadDistrictStaticData,
   scheduleNeighbourPreload,
 } from './services/districtDataLoader';
+import { loadTopPlacesForMetro } from './services/searchIndexLoader';
+import { searchNominatimOnce } from './services/nominatimSearch';
 import {
   OutsideIndiaError,
   resolveDistrict,
@@ -114,10 +117,18 @@ export default function App() {
   const [dataIndex, setDataIndex] = useState(null);
   const [openingHoursLib, setOpeningHoursLib] = useState(null);
   const [openingHoursState, setOpeningHoursState] = useState('idle');
+  const [tempPin, setTempPin] = useState(null);
+  const [pendingPlaceFocus, setPendingPlaceFocus] = useState(null);
+  const [activeMetro, setActiveMetro] = useState(null);
+  const [metroTopPlaces, setMetroTopPlaces] = useState([]);
+  const [isLoadingMetroPlaces, setIsLoadingMetroPlaces] = useState(false);
+  const [searchFeedbackItems, setSearchFeedbackItems] = useState([]);
+  const [searchFeedbackMessage, setSearchFeedbackMessage] = useState('');
   const loadTokenRef = useRef(0);
   const holidayYearTokenRef = useRef(0);
   const currentIstHolidaysYearRef = useRef(null);
   const cancelPreloadRef = useRef(null);
+  const metroTokenRef = useRef(0);
 
   useEffect(() => {
     return () => {
@@ -286,7 +297,8 @@ export default function App() {
     setPendingMobileSpot(null);
     pendingMobileFlyNonceRef.current = null;
     setSheetPref('expanded');
-    setFlyToTarget(null);
+    setTempPin(options.initialTempPin || null);
+    setFlyToTarget(options.initialFlyTo || null);
     setViewMode('district');
 
     // Holidays only need state_name + year, so start immediately.
@@ -405,9 +417,253 @@ export default function App() {
     setRawHotspots(Array.isArray(fallbackSpots) ? fallbackSpots : []);
   }, [todayStr]);
 
+  const handleClearSearchFeedback = useCallback(() => {
+    setSearchFeedbackItems([]);
+    setSearchFeedbackMessage('');
+  }, []);
+
+  const openDistrictByKey = useCallback(
+    async (districtKey, pipelineOptions = {}) => {
+      const idx = dataIndex || (await getDataIndex());
+      const entry = idx?.districts?.[districtKey];
+      if (!entry) return false;
+      const provisional = buildProvisionalDistrict({ key: districtKey, ...entry });
+      if (!provisional) return false;
+      await loadDistrictPipeline(provisional, selectedDate, {
+        isProvisional: true,
+        dataIndex: idx,
+        ...pipelineOptions,
+      });
+      return true;
+    },
+    [dataIndex, loadDistrictPipeline, selectedDate]
+  );
+
+  // Open queued place card once the target district's hotspots finish loading.
+  useEffect(() => {
+    if (!pendingPlaceFocus || viewMode !== 'district' || !district) return;
+    const currentKey = getStateDistrictKey(district.state_name, district.district_name);
+    if (currentKey !== pendingPlaceFocus.districtKey) return;
+    if (!Array.isArray(timeScoredHotspots) || timeScoredHotspots.length === 0) return;
+
+    const match = timeScoredHotspots.find((spot) => {
+      if (pendingPlaceFocus.placeKey && getPlaceKey(spot) === pendingPlaceFocus.placeKey) {
+        return true;
+      }
+      if (
+        Number.isFinite(pendingPlaceFocus.lat) &&
+        Number.isFinite(pendingPlaceFocus.lng) &&
+        Math.abs(Number(spot.lat) - pendingPlaceFocus.lat) < 0.0002 &&
+        Math.abs(Number(spot.lng) - pendingPlaceFocus.lng) < 0.0002
+      ) {
+        return true;
+      }
+      return (
+        pendingPlaceFocus.name &&
+        String(spot.place_name || '').toLowerCase() === pendingPlaceFocus.name.toLowerCase()
+      );
+    });
+
+    if (match) {
+      const withScore = { ...match, crowd_score: match.timeScore };
+      setActiveChip(ALL_FILTER);
+      setActiveHotspot(withScore);
+      setIsHotspotPinned(true);
+      setFlyToTarget({
+        lat: Number(match.lat),
+        lng: Number(match.lng),
+        zoom: 14.5,
+        nonce: Date.now(),
+      });
+      setPendingPlaceFocus(null);
+    }
+  }, [pendingPlaceFocus, viewMode, district, timeScoredHotspots]);
+
+  const handleOpenMetro = useCallback(
+    async (metro) => {
+      if (!metro || !Array.isArray(metro.districts)) return;
+      const token = ++metroTokenRef.current;
+      setActiveMetro(metro);
+      setMetroTopPlaces([]);
+      setIsLoadingMetroPlaces(true);
+      setErrorMessage('');
+      setErrorTone('error');
+      const idx = dataIndex || (await getDataIndex());
+      const top = await loadTopPlacesForMetro(metro.districts, idx, 8).catch(() => []);
+      if (metroTokenRef.current === token) {
+        setMetroTopPlaces(top);
+        setIsLoadingMetroPlaces(false);
+      }
+    },
+    [dataIndex]
+  );
+
+  const handleCloseMetro = useCallback(() => {
+    metroTokenRef.current += 1;
+    setActiveMetro(null);
+    setMetroTopPlaces([]);
+    setIsLoadingMetroPlaces(false);
+  }, []);
+
+  const handleSelectSearchResult = useCallback(
+    async (item) => {
+      if (!item) return;
+      setErrorMessage('');
+      setErrorTone('error');
+      setSearchFeedbackItems([]);
+      setSearchFeedbackMessage('');
+      setTempPin(null);
+
+      if (item.kind === 'metro') {
+        await handleOpenMetro(item);
+        return;
+      }
+
+      handleCloseMetro();
+      setIsLoading(true);
+      try {
+        if (item.kind === 'district') {
+          setPendingPlaceFocus(null);
+          await openDistrictByKey(item.districtKey);
+          return;
+        }
+        if (item.kind === 'city') {
+          setPendingPlaceFocus(null);
+          const nonce = Date.now();
+          await openDistrictByKey(item.districtKey, {
+            initialFlyTo: {
+              lat: Number(item.lat),
+              lng: Number(item.lng),
+              zoom: 12.5,
+              nonce,
+            },
+          });
+          return;
+        }
+        if (item.kind === 'place') {
+          setActiveChip(ALL_FILTER);
+          setPendingPlaceFocus({
+            districtKey: item.districtKey,
+            placeKey: item.placeKey || null,
+            lat: Number(item.lat),
+            lng: Number(item.lng),
+            name: item.name,
+          });
+          const currentKey = district
+            ? getStateDistrictKey(district.state_name, district.district_name)
+            : '';
+          if (viewMode === 'district' && currentKey === item.districtKey) {
+            setFlyToTarget({
+              lat: Number(item.lat),
+              lng: Number(item.lng),
+              zoom: 14.5,
+              nonce: Date.now(),
+            });
+          } else {
+            await openDistrictByKey(item.districtKey, {
+              initialFlyTo: {
+                lat: Number(item.lat),
+                lng: Number(item.lng),
+                zoom: 14.5,
+                nonce: Date.now(),
+              },
+            });
+          }
+          return;
+        }
+        if (item.kind === 'temp_place') {
+          setPendingPlaceFocus(null);
+          const pin = {
+            lat: Number(item.lat),
+            lng: Number(item.lng),
+            name: item.name,
+          };
+          const currentKey = district
+            ? getStateDistrictKey(district.state_name, district.district_name)
+            : '';
+          if (viewMode === 'district' && currentKey === item.districtKey) {
+            setTempPin(pin);
+            setActiveHotspot(null);
+            setIsHotspotPinned(false);
+            setFlyToTarget({
+              lat: pin.lat,
+              lng: pin.lng,
+              zoom: 14.5,
+              nonce: Date.now(),
+            });
+          } else {
+            await openDistrictByKey(item.districtKey, {
+              initialTempPin: pin,
+              initialFlyTo: {
+                lat: pin.lat,
+                lng: pin.lng,
+                zoom: 14.5,
+                nonce: Date.now(),
+              },
+            });
+          }
+        }
+      } catch (err) {
+        setErrorTone(err instanceof OutsideIndiaError ? 'warning' : 'error');
+        setErrorMessage(err?.message || 'Unable to load district data. Please try again.');
+      } finally {
+        setIsLoading(false);
+      }
+    },
+    [district, handleCloseMetro, handleOpenMetro, openDistrictByKey, viewMode]
+  );
+
+  const handleSubmitFallbackSearch = useCallback(
+    async (searchText) => {
+      const trimmed = String(searchText || '').trim();
+      if (!trimmed) return null;
+      setErrorMessage('');
+      setErrorTone('error');
+      setSearchFeedbackItems([]);
+      setSearchFeedbackMessage('');
+      setTempPin(null);
+
+      const idx = dataIndex || (await getDataIndex());
+      const indexMatch = findDistrictInIndex(trimmed, '', idx);
+      if (indexMatch) {
+        await handleSelectSearchResult({
+          kind: 'district',
+          districtKey: indexMatch.key,
+          name: indexMatch.district,
+          state: indexMatch.state,
+        });
+        return { status: 'resolved' };
+      }
+
+      const outcome = await searchNominatimOnce(trimmed, idx);
+      if (outcome.status === 'resolved' && outcome.result) {
+        await handleSelectSearchResult(outcome.result);
+        return outcome;
+      }
+      if (outcome.status === 'outside_india') {
+        setErrorTone('warning');
+        setErrorMessage(outcome.message);
+        return outcome;
+      }
+      if (outcome.status === 'multiple') {
+        setSearchFeedbackItems(outcome.candidates);
+        setSearchFeedbackMessage('Multiple places found. Choose one:');
+        return outcome;
+      }
+      setErrorTone('error');
+      setErrorMessage(outcome.message);
+      return outcome;
+    },
+    [dataIndex, handleSelectSearchResult]
+  );
+
   const handleSubmitSearch = async (searchText, stateOverride = '') => {
     setErrorMessage('');
     setErrorTone('error');
+    setSearchFeedbackItems([]);
+    setSearchFeedbackMessage('');
+    setTempPin(null);
+    setPendingPlaceFocus(null);
     setIsLoading(true);
 
     try {
@@ -424,15 +680,28 @@ export default function App() {
         }
       }
 
-      let resolved;
-      if (stateOverride) {
-        resolved = await resolveDistrict(searchText, stateOverride);
-      } else {
-        const aliasTarget = resolveSingleTargetAlias(searchText, idx);
-        resolved = aliasTarget
-          ? await resolveDistrict(aliasTarget.district, aliasTarget.state)
-          : await resolveDistrict(searchText);
+      if (!stateOverride) {
+        const outcome = await searchNominatimOnce(searchText, idx);
+        if (outcome.status === 'resolved' && outcome.result) {
+          await handleSelectSearchResult(outcome.result);
+          return;
+        }
+        if (outcome.status === 'multiple') {
+          setSearchFeedbackItems(outcome.candidates);
+          setSearchFeedbackMessage('Multiple places found. Choose one:');
+          return;
+        }
+        if (outcome.status === 'outside_india') {
+          setErrorTone('warning');
+          setErrorMessage(outcome.message);
+          return;
+        }
+        setErrorTone('error');
+        setErrorMessage(outcome.message);
+        return;
       }
+
+      const resolved = await resolveDistrict(searchText, stateOverride);
       await loadDistrictPipeline(resolved, selectedDate, { dataIndex: idx });
     } catch (err) {
       setErrorTone(err instanceof OutsideIndiaError ? 'warning' : 'error');
@@ -531,6 +800,11 @@ export default function App() {
     setSachetAlerts([]);
     setActiveChip(ALL_FILTER);
     setFlyToTarget(null);
+    setTempPin(null);
+    setPendingPlaceFocus(null);
+    handleCloseMetro();
+    setSearchFeedbackItems([]);
+    setSearchFeedbackMessage('');
     setActiveHotspot(null);
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
@@ -693,6 +967,7 @@ export default function App() {
           isHotspotPinned={isHotspotPinned}
           flyToTarget={flyToTarget}
           panRequest={panRequest}
+          tempPin={tempPin}
           onSelectHotspot={handleSelectHotspot}
           onHoverHotspot={handleHoverHotspot}
           onMapBackgroundClick={handleMapBackgroundClick}
@@ -724,11 +999,39 @@ export default function App() {
         activeDistrictLabel={activeDistrictLabel}
         timeScoredHotspots={timeScoredHotspots}
         onSelectPlace={handleSearchSelectPlace}
+        onSelectSearchResult={handleSelectSearchResult}
+        searchFeedbackItems={searchFeedbackItems}
+        searchFeedbackMessage={searchFeedbackMessage}
+        onClearSearchFeedback={handleClearSearchFeedback}
       />
 
       {/* Screen 1 Footer & About Modal */}
       <LandingFooter visible={viewMode === 'landing'} onOpenAbout={handleOpenAbout} />
       <AboutModal isOpen={aboutOpen} onClose={handleCloseAbout} />
+      <MetroPanel
+        metro={activeMetro}
+        districtEntries={
+          activeMetro && dataIndex?.districts
+            ? activeMetro.districts
+                .map((k) =>
+                  dataIndex.districts[k] ? { districtKey: k, ...dataIndex.districts[k] } : null
+                )
+                .filter(Boolean)
+            : []
+        }
+        topPlaces={metroTopPlaces}
+        isLoadingPlaces={isLoadingMetroPlaces}
+        onSelectDistrict={(entry) =>
+          handleSelectSearchResult({
+            kind: 'district',
+            districtKey: entry.districtKey,
+            name: entry.district,
+            state: entry.state,
+          })
+        }
+        onSelectPlace={(place) => handleSelectSearchResult(place)}
+        onClose={handleCloseMetro}
+      />
       {viewMode === 'landing' && <ThemeSlider placement="home" />}
 
       {/* Screen 2 District Overlays */}
@@ -756,8 +1059,8 @@ export default function App() {
           <CrowdLegend />
 
           <PlaceSearch
-            timeScoredHotspots={timeScoredHotspots}
-            onSelectPlace={handleSearchSelectPlace}
+            onSelectResult={handleSelectSearchResult}
+            onSubmitFallback={handleSubmitFallbackSearch}
             districtKey={activeDistrictLabel}
           />
 

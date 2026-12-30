@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Search, X } from 'lucide-react';
-import { searchPlaces } from '../utils/placeSearch';
+import { UNIFIED_SEARCH_PLACEHOLDER, useUnifiedSearch } from '../hooks/useUnifiedSearch';
+import UnifiedSearchDropdown from './UnifiedSearchDropdown';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 function prefersReducedMotion() {
@@ -291,8 +292,8 @@ export function PlaceSearchDropdown({
  * Desktop bottom-center place search bar (opens upward without overlapping legend, panel, or attribution).
  */
 export default function PlaceSearch({
-  timeScoredHotspots = [],
-  onSelectPlace,
+  onSelectResult,
+  onSubmitFallback,
   districtKey = '',
 }) {
   const { theme } = useTheme();
@@ -305,8 +306,13 @@ export default function PlaceSearch({
   const [isOpen, setIsOpen] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
+  const [fallbackItems, setFallbackItems] = useState([]);
+  const [helperMessage, setHelperMessage] = useState('');
+  const [isSearchingFallback, setIsSearchingFallback] = useState(false);
   const containerRef = useRef(null);
   const inputRef = useRef(null);
+
+  const { results, meetsMinChars } = useUnifiedSearch(searchText);
 
   useEffect(() => {
     const onResize = () => setIsDesktop(window.innerWidth >= 1024);
@@ -319,14 +325,13 @@ export default function PlaceSearch({
     setIsOpen(false);
     setIsFocused(false);
     setActiveIndex(-1);
+    setFallbackItems([]);
+    setHelperMessage('');
   }, [districtKey]);
 
-  const results = useMemo(
-    () => searchPlaces(searchText, timeScoredHotspots),
-    [searchText, timeScoredHotspots]
-  );
-
-  const showDropdown = isOpen && Boolean(searchText.trim());
+  const displayedItems = fallbackItems.length > 0 ? fallbackItems : meetsMinChars ? results : [];
+  const showDropdown =
+    isOpen && (displayedItems.length > 0 || Boolean(helperMessage));
   const isActivated = isFocused || showDropdown;
   const listboxId = 'desktop-place-search-listbox';
 
@@ -343,46 +348,80 @@ export default function PlaceSearch({
 
   if (!isDesktop) return null;
 
-  const handleSelect = (spot) => {
-    if (!spot) return;
+  const handleSelect = (item) => {
+    if (!item) return;
     setIsOpen(false);
     setActiveIndex(-1);
     setSearchText('');
+    setFallbackItems([]);
+    setHelperMessage('');
     setIsFocused(false);
     inputRef.current?.blur();
-    onSelectPlace?.(spot);
+    onSelectResult?.(item);
+  };
+
+  const runFallbackSubmit = async () => {
+    const trimmed = searchText.trim();
+    if (!trimmed || !onSubmitFallback || isSearchingFallback) return;
+    setIsSearchingFallback(true);
+    setFallbackItems([]);
+    setHelperMessage('Searching...');
+    setIsOpen(true);
+    try {
+      const outcome = await onSubmitFallback(trimmed);
+      if (!outcome || outcome.status === 'resolved' || outcome.status === 'outside_india') {
+        setIsOpen(false);
+        setHelperMessage('');
+        setSearchText('');
+        setIsFocused(false);
+        inputRef.current?.blur();
+      } else if (outcome.status === 'multiple' && Array.isArray(outcome.candidates)) {
+        setFallbackItems(outcome.candidates);
+        setHelperMessage('Multiple places found. Choose one:');
+        setActiveIndex(-1);
+        setIsOpen(true);
+      } else if (outcome.message) {
+        setFallbackItems([]);
+        setHelperMessage(outcome.message);
+        setIsOpen(true);
+      } else {
+        setIsOpen(false);
+        setHelperMessage('');
+      }
+    } finally {
+      setIsSearchingFallback(false);
+    }
   };
 
   const handleKeyDown = (e) => {
     if (e.key === 'ArrowDown') {
-      if (!searchText.trim() || results.length === 0) return;
+      if (displayedItems.length === 0) return;
       e.preventDefault();
       if (!isOpen) {
         setIsOpen(true);
         setActiveIndex(0);
       } else {
-        setActiveIndex((prev) => (prev + 1) % results.length);
+        setActiveIndex((prev) => (prev + 1) % displayedItems.length);
       }
       return;
     }
     if (e.key === 'ArrowUp') {
-      if (!searchText.trim() || results.length === 0) return;
+      if (displayedItems.length === 0) return;
       e.preventDefault();
       if (!isOpen) {
         setIsOpen(true);
-        setActiveIndex(results.length - 1);
+        setActiveIndex(displayedItems.length - 1);
       } else {
-        setActiveIndex((prev) => (prev <= 0 ? results.length - 1 : prev - 1));
+        setActiveIndex((prev) => (prev <= 0 ? displayedItems.length - 1 : prev - 1));
       }
       return;
     }
     if (e.key === 'Enter') {
-      if (showDropdown && activeIndex >= 0 && results[activeIndex]) {
-        e.preventDefault();
-        handleSelect(results[activeIndex].spot);
-      } else if (showDropdown && results.length === 1) {
-        e.preventDefault();
-        handleSelect(results[0].spot);
+      e.preventDefault();
+      if (showDropdown && activeIndex >= 0 && displayedItems[activeIndex]) {
+        handleSelect(displayedItems[activeIndex]);
+      } else {
+        runFallbackSubmit();
       }
       return;
     }
@@ -392,6 +431,8 @@ export default function PlaceSearch({
         e.stopPropagation();
         setIsOpen(false);
         setActiveIndex(-1);
+        setHelperMessage('');
+        setFallbackItems([]);
         setIsFocused(false);
         inputRef.current?.blur();
       }
@@ -418,13 +459,14 @@ export default function PlaceSearch({
         zIndex: isActivated ? 45 : 22,
       }}
     >
-      <PlaceSearchDropdown
+      <UnifiedSearchDropdown
         id={listboxId}
-        items={results}
+        items={displayedItems}
         isOpen={showDropdown}
         activeIndex={activeIndex}
         onActiveIndexChange={setActiveIndex}
         onSelect={handleSelect}
+        helperMessage={helperMessage}
         direction="up"
         className="absolute left-0 right-0"
         style={{
@@ -454,13 +496,18 @@ export default function PlaceSearch({
           type="text"
           value={searchText}
           onChange={(e) => {
-            setSearchText(e.target.value);
+            const nextVal = e.target.value;
+            setSearchText(nextVal);
             setActiveIndex(-1);
-            setIsOpen(Boolean(e.target.value.trim()));
+            setFallbackItems([]);
+            setHelperMessage('');
+            setIsOpen(nextVal.trim().length >= 2);
           }}
           onFocus={() => {
             setIsFocused(true);
-            if (searchText.trim()) setIsOpen(true);
+            if (searchText.trim().length >= 2 || fallbackItems.length > 0 || helperMessage) {
+              setIsOpen(true);
+            }
           }}
           onBlur={() => {
             setIsFocused(false);
@@ -468,8 +515,8 @@ export default function PlaceSearch({
             setActiveIndex(-1);
           }}
           onKeyDown={handleKeyDown}
-          placeholder="Search places in district..."
-          aria-label="Search places in current district"
+          placeholder={UNIFIED_SEARCH_PLACEHOLDER}
+          aria-label="Search district, city or place"
           autoComplete="off"
           role="combobox"
           aria-autocomplete="list"
@@ -484,12 +531,14 @@ export default function PlaceSearch({
         {searchText && (
           <button
             type="button"
-            aria-label="Clear place search"
+            aria-label="Clear search"
             onMouseDown={(e) => e.preventDefault()}
             onClick={(e) => {
               e.stopPropagation();
               setSearchText('');
               setActiveIndex(-1);
+              setFallbackItems([]);
+              setHelperMessage('');
               setIsOpen(false);
               inputRef.current?.focus();
             }}
