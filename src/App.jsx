@@ -16,13 +16,17 @@ import { getCurrentKolkataDateTime } from './utils/crowdReport';
 import { hasAnyOpeningHours, loadOpeningHoursLib } from './utils/openingHours';
 import {
   getCurrentHourTimeString,
-  slugifySegment,
   getStateDistrictKey,
 } from './utils/dateTimeHelpers';
 import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile, parseHour24 } from './utils/timeProfiles';
 import { MEGA_EVENTS } from './utils/megaEvents';
 import { buildDistrictCatalog, resolveSingleTargetAlias } from './utils/districtSearch';
 import { getDataIndex } from './services/dataIndex';
+import {
+  loadDistrictBoundary,
+  loadDistrictStaticData,
+  scheduleNeighbourPreload,
+} from './services/districtDataLoader';
 import {
   OutsideIndiaError,
   resolveDistrict,
@@ -32,46 +36,6 @@ import { getDistrictHotspots } from './services/hotspotService';
 import { getStateHolidays } from './services/holidayService';
 import { getLiveAlerts } from './services/liveAlertsService';
 import { getSachetAlerts } from './services/sachetAlertsService';
-
-const districtStaticCache = new Map();
-
-async function fetchOptionalJsonArray(url) {
-  try {
-    const res = await fetch(url);
-    if (!res.ok) return null;
-    const contentType = res.headers.get('content-type') || '';
-    if (!contentType.includes('application/json')) return null;
-    const parsed = await res.json();
-    return Array.isArray(parsed) ? parsed : null;
-  } catch {
-    return null;
-  }
-}
-
-async function loadDistrictStaticData(stateName, districtName, indexEntry) {
-  const key = getStateDistrictKey(stateName, districtName);
-  if (!key) return { richPlaces: null, popularityEntries: null };
-  if (districtStaticCache.has(key)) {
-    return districtStaticCache.get(key);
-  }
-  const stateSlug = slugifySegment(stateName);
-  const districtSlug = slugifySegment(districtName);
-  const base = import.meta.env.BASE_URL || '/';
-  const shouldFetchPlaces = !indexEntry || indexEntry.hasPlaces !== false;
-  const shouldFetchPopularity = !indexEntry || indexEntry.hasPopularity !== false;
-  const [richPlaces, popularityEntries] = await Promise.all([
-    shouldFetchPlaces
-      ? fetchOptionalJsonArray(`${base}data/${stateSlug}/${districtSlug}-places.json`)
-      : Promise.resolve(null),
-    shouldFetchPopularity
-      ? fetchOptionalJsonArray(`${base}data/popularity/${stateSlug}/${districtSlug}.json`)
-      : Promise.resolve(null),
-  ]);
-  const validRich = Array.isArray(richPlaces) && richPlaces.length > 0 ? richPlaces : null;
-  const result = { richPlaces: validRich, popularityEntries };
-  districtStaticCache.set(key, result);
-  return result;
-}
 
 const STYLES = {
   minimal: {
@@ -147,6 +111,14 @@ export default function App() {
   const loadTokenRef = useRef(0);
   const holidayYearTokenRef = useRef(0);
   const currentIstHolidaysYearRef = useRef(null);
+  const cancelPreloadRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      cancelPreloadRef.current?.();
+      cancelPreloadRef.current = null;
+    };
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -250,22 +222,21 @@ export default function App() {
   const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate) => {
     const loadToken = ++loadTokenRef.current;
     holidayYearTokenRef.current += 1;
+    cancelPreloadRef.current?.();
+    cancelPreloadRef.current = null;
     const istYear = getCurrentKolkataDateTime().year;
     const targetYear = Number((targetDate || todayStr).slice(0, 4)) || istYear;
     currentIstHolidaysYearRef.current = null;
 
-    const stateSlug = slugifySegment(resolvedDistrict.state_name);
-    const districtSlug = slugifySegment(resolvedDistrict.district_name);
     const locKey = getStateDistrictKey(resolvedDistrict.state_name, resolvedDistrict.district_name);
     const dataIndex = await getDataIndex();
     if (loadTokenRef.current !== loadToken) return;
     const indexEntry = dataIndex && locKey ? dataIndex.districts?.[locKey] ?? null : null;
-    const shouldFetchBoundary = Boolean(stateSlug && districtSlug) && (!dataIndex || indexEntry?.hasBoundary);
-    const outlineFile = shouldFetchBoundary
-      ? await fetchOptionalJsonArray(
-          `${import.meta.env.BASE_URL || '/'}data/boundaries/${stateSlug}/${districtSlug}.json`
-        )
-      : null;
+    const outlineFile = await loadDistrictBoundary(
+      resolvedDistrict.state_name,
+      resolvedDistrict.district_name,
+      dataIndex ? indexEntry ?? { hasBoundary: false } : null
+    );
     if (loadTokenRef.current !== loadToken) return;
     setDistrict(outlineFile?.[0] ? { ...resolvedDistrict, boundary_geojson: outlineFile[0] } : resolvedDistrict);
     setQuery(
@@ -363,6 +334,13 @@ export default function App() {
 
     setRichPlaces(staticData.richPlaces);
     setPopularityEntries(staticData.popularityEntries);
+
+    if (dataIndex && locKey) {
+      cancelPreloadRef.current?.();
+      cancelPreloadRef.current = scheduleNeighbourPreload(locKey, dataIndex, {
+        isCancelled: () => loadTokenRef.current !== loadToken,
+      });
+    }
 
     // Skip Supabase hotspots + Overpass when bundled rich place data exists.
     if (staticData.richPlaces && staticData.richPlaces.length > 0) {
@@ -474,6 +452,8 @@ export default function App() {
   const handleResetToLanding = () => {
     loadTokenRef.current += 1;
     holidayYearTokenRef.current += 1;
+    cancelPreloadRef.current?.();
+    cancelPreloadRef.current = null;
     setViewMode('landing');
     setIsLoading(false);
     setDistrict(null);
