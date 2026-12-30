@@ -47,7 +47,8 @@ import {
   isTrafficTileRequestUrl,
   shouldShowTrafficLayer,
   TRAFFIC_CLOSURE_LAYER_ID,
-  TRAFFIC_LINE_LAYER_ID,
+  TRAFFIC_CONGESTION_BANDS,
+  TRAFFIC_CONGESTION_LAYER_IDS,
   TRAFFIC_MAX_ZOOM,
   TRAFFIC_MIN_ZOOM,
   TRAFFIC_REFRESH_MS,
@@ -588,7 +589,7 @@ export default function CrowdMap({
       ...inlandWaterIds,
       ...waterwayIds,
       ...roadIds,
-      TRAFFIC_LINE_LAYER_ID,
+      ...TRAFFIC_CONGESTION_LAYER_IDS,
       TRAFFIC_CLOSURE_LAYER_ID,
       "point-base-tint",
       "heatmap-calm",
@@ -2527,8 +2528,10 @@ export default function CrowdMap({
       if (map.getLayer(TRAFFIC_CLOSURE_LAYER_ID)) {
         map.removeLayer(TRAFFIC_CLOSURE_LAYER_ID);
       }
-      if (map.getLayer(TRAFFIC_LINE_LAYER_ID)) {
-        map.removeLayer(TRAFFIC_LINE_LAYER_ID);
+      for (const layerId of TRAFFIC_CONGESTION_LAYER_IDS) {
+        if (map.getLayer(layerId)) {
+          map.removeLayer(layerId);
+        }
       }
       if (map.getSource(TRAFFIC_SOURCE_ID)) {
         map.removeSource(TRAFFIC_SOURCE_ID);
@@ -2540,7 +2543,9 @@ export default function CrowdMap({
       return;
     }
 
-    const paint = buildTrafficPaintProps(theme);
+    const activeMapBg = (MAP_STYLES[theme] || MAP_STYLES.brutalist)
+      .mapBackgroundColor;
+    const paint = buildTrafficPaintProps(theme, activeMapBg);
     const roadClosureExpr = [
       "any",
       ["==", ["get", "road_closure"], true],
@@ -2557,32 +2562,33 @@ export default function CrowdMap({
       });
     }
 
-    if (!map.getLayer(TRAFFIC_LINE_LAYER_ID)) {
-      map.addLayer({
-        id: TRAFFIC_LINE_LAYER_ID,
-        type: "line",
-        source: TRAFFIC_SOURCE_ID,
-        "source-layer": TRAFFIC_SOURCE_LAYER,
-        minzoom: TRAFFIC_MIN_ZOOM,
-        filter: ["all", ["!", roadClosureExpr], ["has", "relative_speed"]],
-        layout: {
-          "line-cap": "round",
-          "line-join": "round",
-        },
-        paint: {
-          "line-color": paint.lineColor,
-          "line-width": paint.lineWidth,
-          "line-opacity": paint.lineOpacity,
-        },
-      });
-    } else {
-      map.setPaintProperty(TRAFFIC_LINE_LAYER_ID, "line-color", paint.lineColor);
-      map.setPaintProperty(TRAFFIC_LINE_LAYER_ID, "line-width", paint.lineWidth);
-      map.setPaintProperty(
-        TRAFFIC_LINE_LAYER_ID,
-        "line-opacity",
-        paint.lineOpacity,
-      );
+    // Separate filtered layers share one source (zero extra TomTom requests)
+    // and draw bottom-to-top from calm to jammed.
+    for (const band of TRAFFIC_CONGESTION_BANDS) {
+      const bandColor = paint.bandColors[band.key];
+      if (!map.getLayer(band.layerId)) {
+        map.addLayer({
+          id: band.layerId,
+          type: "line",
+          source: TRAFFIC_SOURCE_ID,
+          "source-layer": TRAFFIC_SOURCE_LAYER,
+          minzoom: TRAFFIC_MIN_ZOOM,
+          filter: ["all", ["!", roadClosureExpr], ["has", "relative_speed"], band.filter],
+          layout: {
+            "line-cap": "round",
+            "line-join": "round",
+          },
+          paint: {
+            "line-color": bandColor,
+            "line-width": paint.lineWidth,
+            "line-opacity": paint.lineOpacity,
+          },
+        });
+      } else {
+        map.setPaintProperty(band.layerId, "line-color", bandColor);
+        map.setPaintProperty(band.layerId, "line-width", paint.lineWidth);
+        map.setPaintProperty(band.layerId, "line-opacity", paint.lineOpacity);
+      }
     }
 
     if (!map.getLayer(TRAFFIC_CLOSURE_LAYER_ID)) {
