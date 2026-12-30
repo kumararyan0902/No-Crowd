@@ -138,6 +138,7 @@ export default function UnifiedSearchDropdown({
       aria-label="Search suggestions"
       data-unified-search-dropdown="true"
       data-district-suggestions="true"
+      aria-hidden={!isOpen}
       inert={!isOpen}
       className={`nc-dropdown overflow-y-auto overscroll-contain ${className}`}
       style={{

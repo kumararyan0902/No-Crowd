@@ -364,8 +364,6 @@ export default function DateTimePicker({
     }
     if (isOpen && !wasOpenRef.current) {
       popoverRef.current?.focus?.({ preventScroll: true });
-    } else if (!isOpen && wasOpenRef.current) {
-      triggerRefsRef.current?.[0]?.current?.focus?.({ preventScroll: true });
     }
     wasOpenRef.current = isOpen;
   }, [isOpen, isMobileSheet, theme]);
@@ -472,25 +470,27 @@ export default function DateTimePicker({
     const finalHour12 = indexToHour12(Math.round(targetRef.current));
     const nextTime24 = formatTime12To24(finalHour12, draftPeriod);
     onApply(draftDate, nextTime24);
-    onClose();
+    onClose({ restoreFocus: true });
   }, [draftDate, draftPeriod, onApply, onClose]);
 
   // Outside click and capture-phase Escape dismissal
   useEffect(() => {
+    if (!isOpen) return undefined;
+
     const handlePointerDownOutside = (e) => {
       if (popoverRef.current?.contains(e.target)) return;
       const refs = triggerRefsRef.current;
       if (Array.isArray(refs) && refs.some((ref) => ref?.current?.contains(e.target))) {
         return;
       }
-      onClose();
+      onClose({ restoreFocus: false });
     };
 
     const handleEscapeCapture = (e) => {
       if (e.key !== 'Escape') return;
       e.preventDefault();
       e.stopPropagation();
-      onClose();
+      onClose({ restoreFocus: true });
     };
 
     document.addEventListener('pointerdown', handlePointerDownOutside);
@@ -499,7 +499,7 @@ export default function DateTimePicker({
       document.removeEventListener('pointerdown', handlePointerDownOutside);
       window.removeEventListener('keydown', handleEscapeCapture, { capture: true });
     };
-  }, [onClose]);
+  }, [isOpen, onClose]);
 
   // Non-passive wheel listener on hour drum so map never zooms underneath
   useEffect(() => {
@@ -1133,7 +1133,7 @@ export default function DateTimePicker({
           onPointerDown={(e) => {
             if (!isOpen) return;
             e.stopPropagation();
-            onClose();
+            onClose({ restoreFocus: false });
           }}
           onClick={(e) => e.stopPropagation()}
           className="fixed inset-0 z-40 bg-black/45"
@@ -1147,6 +1147,8 @@ export default function DateTimePicker({
           ref={popoverRef}
           role="dialog"
           aria-label="Date and time picker"
+          aria-hidden={!isOpen}
+          inert={!isOpen}
           data-picker-state={isRevealed ? 'open' : 'closed'}
           onClick={(e) => e.stopPropagation()}
           onPointerDown={(e) => e.stopPropagation()}
@@ -1235,7 +1237,7 @@ export default function DateTimePicker({
           onPointerDown={(e) => {
             if (!isOpen) return;
             e.stopPropagation();
-            onClose();
+            onClose({ restoreFocus: false });
           }}
           onClick={(e) => e.stopPropagation()}
           className="fixed inset-0 z-40 bg-black/45"
@@ -1250,6 +1252,8 @@ export default function DateTimePicker({
           tabIndex={-1}
           role="dialog"
           aria-label="Date and time picker"
+          aria-hidden={!isOpen}
+          inert={!isOpen}
           data-picker-state={isRevealed ? 'open' : 'closed'}
           onClick={(e) => e.stopPropagation()}
           onPointerDown={(e) => e.stopPropagation()}
@@ -1363,6 +1367,8 @@ export default function DateTimePicker({
       role="dialog"
       data-surface=""
       aria-label="Date and time picker"
+      aria-hidden={!isOpen}
+      inert={!isOpen}
       onClick={(e) => e.stopPropagation()}
       onPointerDown={(e) => e.stopPropagation()}
       onWheel={(e) => e.stopPropagation()}

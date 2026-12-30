@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   LocateFixed,
   CornerDownLeft,
@@ -421,6 +421,7 @@ export default function CommandPill({
   const [isCategoryRevealed, setIsCategoryRevealed] = useState(false);
   const [isDistrictMenuOpen, setIsDistrictMenuOpen] = useState(false);
   const [isDistrictInputFocused, setIsDistrictInputFocused] = useState(false);
+  const [isDistrictRecentDismissed, setIsDistrictRecentDismissed] = useState(false);
   const [districtActiveIndex, setDistrictActiveIndex] = useState(-1);
   const [districtHint, setDistrictHint] = useState('');
   const [isPlaceSearchOpen, setIsPlaceSearchOpen] = useState(false);
@@ -434,6 +435,7 @@ export default function CommandPill({
   const dateTriggerRef = useRef(null);
   const timeTriggerRef = useRef(null);
   const dateTimeTriggerRef = useRef(null);
+  const lastPickerTriggerRef = useRef(null);
   const categoryTriggerRef = useRef(null);
   const categoryMenuRef = useRef(null);
   const topBarRef = useRef(null);
@@ -467,6 +469,7 @@ export default function CommandPill({
   const showDistrictRecent =
     isDistrictView &&
     isDistrictInputFocused &&
+    !isDistrictRecentDismissed &&
     !showDistrictMenu &&
     !String(query || '').trim() &&
     hasRecents;
@@ -550,8 +553,8 @@ export default function CommandPill({
       if (e.key !== 'Escape') return;
       e.preventDefault();
       e.stopPropagation();
-      setIsCategoryOpen(false);
       categoryTriggerRef.current?.focus();
+      setIsCategoryOpen(false);
     };
 
     document.addEventListener('pointerdown', handlePointerDownOutside);
@@ -662,6 +665,29 @@ export default function CommandPill({
     setDistrictHint('');
   };
 
+  const togglePicker = (triggerRef) => {
+    closeDistrictMenu();
+    setIsCategoryOpen(false);
+    setIsPickerOpen((prev) => {
+      const next = !prev;
+      if (next && triggerRef?.current) {
+        lastPickerTriggerRef.current = triggerRef.current;
+      }
+      return next;
+    });
+  };
+
+  const closePicker = useCallback(({ restoreFocus = false } = {}) => {
+    if (restoreFocus) {
+      const trigger =
+        lastPickerTriggerRef.current || dateTriggerRef.current || dateTimeTriggerRef.current;
+      if (trigger && typeof trigger.focus === 'function') {
+        trigger.focus();
+      }
+    }
+    setIsPickerOpen(false);
+  }, []);
+
   const closeMobilePlaceSearch = ({ restoreFocus = false, clearQuery = false } = {}) => {
     setIsPlaceSearchOpen(false);
     setPlaceActiveIndex(-1);
@@ -723,11 +749,13 @@ export default function CommandPill({
     onClearSearchFeedback?.();
     setDistrictHint('');
     setDistrictActiveIndex(-1);
+    setIsDistrictRecentDismissed(false);
     setIsDistrictMenuOpen(nextValue.trim().length >= 2);
   };
 
   const handleDistrictInputFocus = () => {
     setIsDistrictInputFocused(true);
+    setIsDistrictRecentDismissed(false);
     if (isPlaceSearchOpen) {
       closeMobilePlaceSearch();
     }
@@ -746,6 +774,7 @@ export default function CommandPill({
       e.currentTarget.scrollLeft = 0;
     }
     setIsDistrictInputFocused(false);
+    setIsDistrictRecentDismissed(false);
   };
 
   const handleRecentSelect = (entry) => {
@@ -807,8 +836,7 @@ export default function CommandPill({
       if (showDistrictRecent) {
         e.preventDefault();
         e.stopPropagation();
-        setIsDistrictInputFocused(false);
-        locationInputRef.current?.blur();
+        setIsDistrictRecentDismissed(true);
         return;
       }
       if (!showDistrictMenu) return;
@@ -1229,11 +1257,7 @@ export default function CommandPill({
                     aria-expanded={isPickerOpen}
                     aria-haspopup="dialog"
                     aria-label="Select prediction date and time"
-                    onClick={() => {
-                      closeDistrictMenu();
-                      setIsCategoryOpen(false);
-                      setIsPickerOpen((prev) => !prev);
-                    }}
+                    onClick={() => togglePicker(dateTimeTriggerRef)}
                     className={s.mobileDtBtnClass}
                     style={{ ...s.mobileDtBtnStyle, padding: '0 0.5rem', '--i': 0 }}
                   >
@@ -1336,6 +1360,7 @@ export default function CommandPill({
                           id="mobile-category-listbox"
                           role="listbox"
                           aria-label="Place categories"
+                          aria-hidden={!isCategoryOpen}
                           inert={!isCategoryOpen}
                           className="nc-lift nc-cat-menu"
                           style={{
@@ -1438,7 +1463,7 @@ export default function CommandPill({
               districtName={districtName}
               triggerRefs={[dateTimeTriggerRef]}
               onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
-              onClose={() => setIsPickerOpen(false)}
+              onClose={closePicker}
               onExited={() => setIsPickerMounted(false)}
             />
           )}
@@ -1644,11 +1669,7 @@ export default function CommandPill({
                   aria-expanded={isPickerOpen}
                   aria-haspopup="dialog"
                   aria-label="Select prediction date and time"
-                  onClick={() => {
-                    closeDistrictMenu();
-                    setIsCategoryOpen(false);
-                    setIsPickerOpen((prev) => !prev);
-                  }}
+                  onClick={() => togglePicker(dateTimeTriggerRef)}
                   className={s.mobileDtBtnClass}
                   style={{ ...s.mobileDtBtnStyle, padding: '0 0.625rem' }}
                 >
@@ -1761,6 +1782,7 @@ export default function CommandPill({
                       id="mobile-category-listbox"
                       role="listbox"
                       aria-label="Place categories"
+                      aria-hidden={!isCategoryOpen}
                       inert={!isCategoryOpen}
                       style={{
                         position: 'absolute',
@@ -1888,7 +1910,7 @@ export default function CommandPill({
             districtName={districtName}
             triggerRefs={[dateTimeTriggerRef]}
             onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
-            onClose={() => setIsPickerOpen(false)}
+            onClose={closePicker}
             onExited={() => setIsPickerMounted(false)}
           />
         )}
@@ -2049,10 +2071,7 @@ export default function CommandPill({
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction date"
-            onClick={() => {
-              closeDistrictMenu();
-              setIsPickerOpen((prev) => !prev);
-            }}
+            onClick={() => togglePicker(dateTriggerRef)}
             className="nc-lift cmd-dt-trigger shrink-0"
             style={{ ...s.desktopDateBtnStyle, '--i': 0 }}
           >
@@ -2077,10 +2096,7 @@ export default function CommandPill({
             aria-expanded={isPickerOpen}
             aria-haspopup="dialog"
             aria-label="Select prediction hour"
-            onClick={() => {
-              closeDistrictMenu();
-              setIsPickerOpen((prev) => !prev);
-            }}
+            onClick={() => togglePicker(timeTriggerRef)}
             className="nc-lift cmd-dt-trigger shrink-0"
             style={{ ...s.desktopTimeBtnStyle, '--i': 0 }}
           >
@@ -2117,7 +2133,7 @@ export default function CommandPill({
               districtName={districtName}
               triggerRefs={[dateTriggerRef, timeTriggerRef]}
               onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
-              onClose={() => setIsPickerOpen(false)}
+              onClose={closePicker}
               onExited={() => {
                 if (!isPickerOpenRef.current) setIsPickerMounted(false);
               }}
@@ -2303,10 +2319,7 @@ export default function CommandPill({
           aria-expanded={isPickerOpen}
           aria-haspopup="dialog"
           aria-label="Select prediction date"
-          onClick={() => {
-            closeDistrictMenu();
-            setIsPickerOpen((prev) => !prev);
-          }}
+          onClick={() => togglePicker(dateTriggerRef)}
           className="cmd-dt-trigger shrink-0"
           style={s.desktopDateBtnStyle}
         >
@@ -2355,10 +2368,7 @@ export default function CommandPill({
           aria-expanded={isPickerOpen}
           aria-haspopup="dialog"
           aria-label="Select prediction hour"
-          onClick={() => {
-            closeDistrictMenu();
-            setIsPickerOpen((prev) => !prev);
-          }}
+          onClick={() => togglePicker(timeTriggerRef)}
           className="cmd-dt-trigger shrink-0"
           style={s.desktopTimeBtnStyle}
         >
@@ -2410,7 +2420,7 @@ export default function CommandPill({
             districtName={districtName}
             triggerRefs={[dateTriggerRef, timeTriggerRef]}
             onApply={(nextDate, nextTime) => onDateTimeApply?.(nextDate, nextTime)}
-            onClose={() => setIsPickerOpen(false)}
+            onClose={closePicker}
             onExited={() => {
               if (!isPickerOpenRef.current) setIsPickerMounted(false);
             }}

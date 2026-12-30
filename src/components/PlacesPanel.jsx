@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ChevronUp } from 'lucide-react';
 import { getTodayDateString } from '../utils/crowdScoring';
 import { buildPanelSections } from '../utils/timeProfiles';
@@ -281,6 +281,9 @@ export default function PlacesPanel({
     () => typeof window !== 'undefined' && window.innerWidth < 768
   );
   const sheetRef = useRef(null);
+  const sheetToggleRef = useRef(null);
+  const sheetScrollRef = useRef(null);
+  const mobileScrollId = useId();
 
   useEffect(() => {
     const onResize = () => {
@@ -292,6 +295,16 @@ export default function PlacesPanel({
   }, []);
 
   const sheetState = isMobileSheet ? (isSheetHidden ? 'hidden' : sheetPref) : 'expanded';
+
+  useLayoutEffect(() => {
+    if (!isMobileSheet || sheetState !== 'collapsed') return;
+    if (
+      typeof document !== 'undefined' &&
+      sheetScrollRef.current?.contains(document.activeElement)
+    ) {
+      sheetToggleRef.current?.focus();
+    }
+  }, [isMobileSheet, sheetState]);
 
   // Keep --mobile-sheet-height and --mobile-dock-clearance synced with rendered sheet box
   // directly from PlacesPanel so desktop->phone resizes never fall back to a stale/missing dock query.
@@ -512,10 +525,12 @@ export default function PlacesPanel({
         style={s.mobileSheetStyle}
       >
         <button
+          ref={sheetToggleRef}
           type="button"
           tabIndex={sheetState === 'hidden' ? -1 : 0}
           onClick={() => onToggleSheetPref?.()}
           aria-expanded={sheetState === 'expanded'}
+          aria-controls={mobileScrollId}
           aria-label={sheetPref === 'expanded' ? 'Collapse places sheet' : 'Expand places sheet'}
           style={s.mobileHeaderBtnStyle}
           className={s.mobileHeaderBtnClass}
@@ -562,7 +577,10 @@ export default function PlacesPanel({
         </button>
 
         <div
+          ref={sheetScrollRef}
+          id={mobileScrollId}
           aria-hidden={sheetState === 'collapsed'}
+          inert={sheetState === 'collapsed'}
           className="mobile-sheet-scroll overflow-y-auto px-[1rem] pb-[1rem]"
           style={{
             overscrollBehavior: 'contain',
