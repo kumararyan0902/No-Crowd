@@ -11,14 +11,14 @@ import {
   X,
 } from 'lucide-react';
 import DateTimePicker from './DateTimePicker';
-import DistrictSuggestions from './DistrictSuggestions';
+import UnifiedSearchDropdown from './UnifiedSearchDropdown';
 import { PlaceSearchDropdown } from './PlaceSearch';
+import { UNIFIED_SEARCH_PLACEHOLDER, useUnifiedSearch } from '../hooks/useUnifiedSearch';
 import {
   formatTopBarDate,
   formatTopBarDateShort,
   formatTopBarTime,
 } from '../utils/dateTimeHelpers';
-import { getMultiStateExactMatches, searchDistricts } from '../utils/districtSearch';
 import { searchPlaces } from '../utils/placeSearch';
 import { ALL_FILTER, FILTER_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
@@ -400,6 +400,10 @@ export default function CommandPill({
   activeDistrictLabel = '',
   timeScoredHotspots = [],
   onSelectPlace,
+  onSelectSearchResult,
+  searchFeedbackItems = [],
+  searchFeedbackMessage = '',
+  onClearSearchFeedback,
 }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
@@ -437,20 +441,30 @@ export default function CommandPill({
 
   const districtListboxId = 'district-suggestions-listbox';
   const mobilePlaceListboxId = 'mobile-place-search-listbox';
-  const districtSuggestions = useMemo(
-    () => searchDistricts(query, districtCatalog),
-    [query, districtCatalog]
-  );
-  const multiStateConflicts = useMemo(
-    () => getMultiStateExactMatches(query, districtCatalog),
-    [query, districtCatalog]
-  );
+  const { results: unifiedResults, meetsMinChars } = useUnifiedSearch(query);
   const mobilePlaceResults = useMemo(
     () => searchPlaces(placeSearchQuery, timeScoredHotspots),
     [placeSearchQuery, timeScoredHotspots]
   );
-  const showDistrictMenu = isDistrictMenuOpen && districtSuggestions.length > 0;
+  const hasFeedbackItems = Array.isArray(searchFeedbackItems) && searchFeedbackItems.length > 0;
+  const districtSuggestions = hasFeedbackItems
+    ? searchFeedbackItems
+    : meetsMinChars
+    ? unifiedResults
+    : [];
+  const effectiveHint = hasFeedbackItems
+    ? searchFeedbackMessage || 'Multiple places found. Choose one:'
+    : searchFeedbackMessage || districtHint;
+  const showDistrictMenu =
+    isDistrictMenuOpen && (districtSuggestions.length > 0 || Boolean(effectiveHint));
   const showMobilePlaceMenu = isPlaceSearchOpen && Boolean(placeSearchQuery.trim());
+
+  useEffect(() => {
+    if (hasFeedbackItems) {
+      setIsDistrictMenuOpen(true);
+      setDistrictActiveIndex(-1);
+    }
+  }, [hasFeedbackItems]);
 
   useEffect(() => {
     const onResize = () => {
@@ -693,9 +707,10 @@ export default function CommandPill({
 
   const handleDistrictInputChange = (nextValue) => {
     onQueryChange(nextValue);
+    onClearSearchFeedback?.();
     setDistrictHint('');
     setDistrictActiveIndex(-1);
-    setIsDistrictMenuOpen(Boolean(nextValue.trim()));
+    setIsDistrictMenuOpen(nextValue.trim().length >= 2);
   };
 
   const handleDistrictInputFocus = () => {
@@ -707,17 +722,28 @@ export default function CommandPill({
     if (isDistrictView && activeDistrictLabel && trimmed === activeDistrictLabel.trim()) {
       return;
     }
-    setIsDistrictMenuOpen(true);
+    if (trimmed.length >= 2 || hasFeedbackItems || Boolean(searchFeedbackMessage)) {
+      setIsDistrictMenuOpen(true);
+    }
   };
 
   const handleDistrictSuggestionSelect = (entry) => {
     if (!entry) return;
     closeDistrictMenu();
+    onClearSearchFeedback?.();
     setIsPickerOpen(false);
     setIsCategoryOpen(false);
-    onQueryChange(entry.displayLabel);
+    if (entry.name && entry.kind === 'district') {
+      onQueryChange(`${entry.name}, ${entry.state}`);
+    } else if (entry.name && entry.kind !== 'metro') {
+      onQueryChange(entry.name);
+    }
     locationInputRef.current?.blur();
-    onSubmitSearch(entry.district, entry.state);
+    if (onSelectSearchResult) {
+      onSelectSearchResult(entry);
+    } else {
+      onSubmitSearch(entry.district || entry.name, entry.state);
+    }
   };
 
   const handleDistrictKeyDown = (e) => {
@@ -750,19 +776,13 @@ export default function CommandPill({
       e.preventDefault();
       e.stopPropagation();
       closeDistrictMenu();
+      onClearSearchFeedback?.();
       return;
     }
     if (e.key === 'Enter') {
       if (showDistrictMenu && districtActiveIndex >= 0 && districtSuggestions[districtActiveIndex]) {
         e.preventDefault();
         handleDistrictSuggestionSelect(districtSuggestions[districtActiveIndex]);
-        return;
-      }
-      if (multiStateConflicts.length > 1) {
-        e.preventDefault();
-        setIsDistrictMenuOpen(true);
-        setDistrictActiveIndex(-1);
-        setDistrictHint(`Choose a state for ${multiStateConflicts[0].district}`);
       }
     }
   };
@@ -773,12 +793,6 @@ export default function CommandPill({
     if (!trimmed || isLoading) return;
     if (showDistrictMenu && districtActiveIndex >= 0 && districtSuggestions[districtActiveIndex]) {
       handleDistrictSuggestionSelect(districtSuggestions[districtActiveIndex]);
-      return;
-    }
-    if (multiStateConflicts.length > 1) {
-      setIsDistrictMenuOpen(true);
-      setDistrictActiveIndex(-1);
-      setDistrictHint(`Choose a state for ${multiStateConflicts[0].district}`);
       return;
     }
     closeDistrictMenu();
@@ -834,8 +848,8 @@ export default function CommandPill({
                 onChange={(e) => handleDistrictInputChange(e.target.value)}
                 onFocus={handleDistrictInputFocus}
                 onKeyDown={handleDistrictKeyDown}
-                placeholder="Search district, city or region..."
-                aria-label="Search district, city or region"
+                placeholder={UNIFIED_SEARCH_PLACEHOLDER}
+                aria-label="Search district, city or place"
                 autoComplete="off"
                 {...districtInputAriaProps}
                 disabled={isLoading}
@@ -854,14 +868,14 @@ export default function CommandPill({
               </button>
             </form>
 
-            <DistrictSuggestions
+            <UnifiedSearchDropdown
               id={districtListboxId}
               items={districtSuggestions}
               isOpen={showDistrictMenu}
               activeIndex={districtActiveIndex}
               onActiveIndexChange={setDistrictActiveIndex}
               onSelect={handleDistrictSuggestionSelect}
-              helperMessage={districtHint}
+              helperMessage={effectiveHint}
               className="absolute left-0 right-0 z-50"
               style={{
                 top: 'calc(100% + 0.5rem)',
@@ -913,8 +927,8 @@ export default function CommandPill({
                 onChange={(e) => handleDistrictInputChange(e.target.value)}
                 onFocus={handleDistrictInputFocus}
                 onKeyDown={handleDistrictKeyDown}
-                placeholder="Search district, city or region..."
-                aria-label="Search district, city or region"
+                placeholder={UNIFIED_SEARCH_PLACEHOLDER}
+                aria-label="Search district, city or place"
                 autoComplete="off"
                 {...districtInputAriaProps}
                 disabled={isLoading}
@@ -931,14 +945,14 @@ export default function CommandPill({
               </button>
             </form>
 
-            <DistrictSuggestions
+            <UnifiedSearchDropdown
               id={districtListboxId}
               items={districtSuggestions}
               isOpen={showDistrictMenu}
               activeIndex={districtActiveIndex}
               onActiveIndexChange={setDistrictActiveIndex}
               onSelect={handleDistrictSuggestionSelect}
-              helperMessage={districtHint}
+              helperMessage={effectiveHint}
               className="absolute left-0 right-0 z-50"
               style={{
                 top: 'calc(100% + 0.5rem)',
@@ -1011,7 +1025,7 @@ export default function CommandPill({
                   onBlur={(e) => {
                     e.currentTarget.scrollLeft = 0;
                   }}
-                  placeholder="Search district..."
+                  placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                   aria-label="Active district search"
                   autoComplete="off"
                   {...districtInputAriaProps}
@@ -1045,14 +1059,14 @@ export default function CommandPill({
                 <LocateFixed size={17} style={{ width: '1.0625rem', height: '1.0625rem' }} aria-hidden="true" />
               </button>
 
-              <DistrictSuggestions
+              <UnifiedSearchDropdown
                 id={districtListboxId}
                 items={districtSuggestions}
                 isOpen={showDistrictMenu}
                 activeIndex={districtActiveIndex}
                 onActiveIndexChange={setDistrictActiveIndex}
                 onSelect={handleDistrictSuggestionSelect}
-                helperMessage={districtHint}
+                helperMessage={effectiveHint}
                 className="absolute left-0 right-0 z-[60]"
                 style={{
                   top: 'calc(100% + 0.375rem)',
@@ -1410,7 +1424,7 @@ export default function CommandPill({
                 onBlur={(e) => {
                   e.currentTarget.scrollLeft = 0;
                 }}
-                placeholder="Search district..."
+                placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                 aria-label="Active district search"
                 autoComplete="off"
                 {...districtInputAriaProps}
@@ -1435,14 +1449,14 @@ export default function CommandPill({
               </button>
             </form>
 
-            <DistrictSuggestions
+            <UnifiedSearchDropdown
               id={districtListboxId}
               items={districtSuggestions}
               isOpen={showDistrictMenu}
               activeIndex={districtActiveIndex}
               onActiveIndexChange={setDistrictActiveIndex}
               onSelect={handleDistrictSuggestionSelect}
-              helperMessage={districtHint}
+              helperMessage={effectiveHint}
               className="absolute left-0 right-0 z-[60]"
               style={{
                 top: 'calc(100% + 0.375rem)',
@@ -1872,7 +1886,7 @@ export default function CommandPill({
                     paddingRight: '1.25rem',
                   }}
                 >
-                  {query || 'Search district...'}
+                  {query || UNIFIED_SEARCH_PLACEHOLDER}
                 </span>
                 <input
                   ref={locationInputRef}
@@ -1885,7 +1899,7 @@ export default function CommandPill({
                   onBlur={(e) => {
                     e.currentTarget.scrollLeft = 0;
                   }}
-                  placeholder="Search district..."
+                  placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                   aria-label="Active district search"
                   autoComplete="off"
                   {...districtInputAriaProps}
@@ -1903,14 +1917,14 @@ export default function CommandPill({
               </div>
             </form>
 
-            <DistrictSuggestions
+            <UnifiedSearchDropdown
               id={districtListboxId}
               items={districtSuggestions}
               isOpen={showDistrictMenu}
               activeIndex={districtActiveIndex}
               onActiveIndexChange={setDistrictActiveIndex}
               onSelect={handleDistrictSuggestionSelect}
-              helperMessage={districtHint}
+              helperMessage={effectiveHint}
               className="absolute left-0 z-[60]"
               style={{
                 top: 'calc(100% + 0.5rem)',
@@ -2102,7 +2116,7 @@ export default function CommandPill({
                   paddingRight: '0.75rem',
                 }}
               >
-                {query || 'Search district...'}
+                {query || UNIFIED_SEARCH_PLACEHOLDER}
               </span>
               <input
                 ref={locationInputRef}
@@ -2115,7 +2129,7 @@ export default function CommandPill({
                 onBlur={(e) => {
                   e.currentTarget.scrollLeft = 0;
                 }}
-                placeholder="Search district..."
+                placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                 aria-label="Active district search"
                 autoComplete="off"
                 {...districtInputAriaProps}
@@ -2134,14 +2148,14 @@ export default function CommandPill({
             </div>
           </form>
 
-          <DistrictSuggestions
+          <UnifiedSearchDropdown
             id={districtListboxId}
             items={districtSuggestions}
             isOpen={showDistrictMenu}
             activeIndex={districtActiveIndex}
             onActiveIndexChange={setDistrictActiveIndex}
             onSelect={handleDistrictSuggestionSelect}
-            helperMessage={districtHint}
+            helperMessage={effectiveHint}
             className="absolute left-0 z-[60]"
             style={{
               top: 'calc(100% + 0.5rem)',

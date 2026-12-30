@@ -376,6 +376,7 @@ export default function CrowdMap({
   isHotspotPinned = false,
   flyToTarget,
   panRequest,
+  tempPin = null,
   onSelectHotspot,
   onHoverHotspot,
   onMapBackgroundClick,
@@ -434,6 +435,9 @@ export default function CrowdMap({
   const isHotspotPinnedRef = useRef(isHotspotPinned);
   isHotspotPinnedRef.current = isHotspotPinned;
 
+  const flyToTargetRef = useRef(flyToTarget);
+  flyToTargetRef.current = flyToTarget;
+
   const scoredHotspotsRef = useRef(scoredHotspots);
   scoredHotspotsRef.current = scoredHotspots;
 
@@ -482,6 +486,8 @@ export default function CrowdMap({
       "hotspots-selection-glow",
       "hotspots-selection-ring",
       "selected-dot",
+      "temp-pin-dot",
+      "temp-pin-label",
       ...placeLabelIds,
       "hotspots-hit-area",
     ];
@@ -1111,6 +1117,40 @@ export default function CrowdMap({
           "circle-stroke-color": "rgba(18, 19, 23, 0.9)",
         },
       });
+      map.addSource("temp-pin-source", {
+        type: "geojson",
+        data: EMPTY_FEATURE_COLLECTION,
+      });
+      map.addLayer({
+        id: "temp-pin-dot",
+        type: "circle",
+        source: "temp-pin-source",
+        paint: {
+          "circle-radius": 7,
+          "circle-color": "#FFFFFF",
+          "circle-opacity": 1,
+          "circle-stroke-width": 2.5,
+          "circle-stroke-color": "#0A0A0A",
+        },
+      });
+      map.addLayer({
+        id: "temp-pin-label",
+        type: "symbol",
+        source: "temp-pin-source",
+        layout: {
+          "text-field": ["get", "name"],
+          "text-size": 12,
+          "text-font": ["Noto Sans Bold"],
+          "text-offset": [0, -1.4],
+          "text-anchor": "bottom",
+          "text-allow-overlap": true,
+        },
+        paint: {
+          "text-color": "#FFFFFF",
+          "text-halo-color": "#0A0A0A",
+          "text-halo-width": 1.5,
+        },
+      });
       map.addLayer({
         id: "hotspots-hit-area",
         type: "circle",
@@ -1533,7 +1573,15 @@ export default function CrowdMap({
           [east, north],
         ];
         bboxBoundsRef.current = bboxBounds;
-        applyDistrictCameraAndBounds(map, bboxBounds, { resetView: true });
+        const hasExplicitZoomFly =
+          flyToTargetRef.current &&
+          Number.isFinite(Number(flyToTargetRef.current.zoom));
+        applyDistrictCameraAndBounds(map, bboxBounds, {
+          resetView: !hasExplicitZoomFly,
+        });
+        if (containerRef.current && !hasExplicitZoomFly) {
+          containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+        }
       } else {
         bboxBoundsRef.current = null;
       }
@@ -1886,7 +1934,36 @@ export default function CrowdMap({
     onScreenPointChange?.({ x: pt.x, y: pt.y });
   }, [isStyleReady, activeHotspot, onScreenPointChange]);
 
-  // Fly to a place selected from the side panel / sheet (zoom >= 12; mobile places dot at 40% height and waits for moveend)
+  // Sync temporary Nominatim search pin (neutral marker, no invented crowd level)
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+    const src = map.getSource("temp-pin-source");
+    if (!src) return;
+    if (
+      tempPin &&
+      Number.isFinite(Number(tempPin.lat)) &&
+      Number.isFinite(Number(tempPin.lng))
+    ) {
+      src.setData({
+        type: "FeatureCollection",
+        features: [
+          {
+            type: "Feature",
+            properties: { name: String(tempPin.name || "") },
+            geometry: {
+              type: "Point",
+              coordinates: [Number(tempPin.lng), Number(tempPin.lat)],
+            },
+          },
+        ],
+      });
+    } else {
+      src.setData(EMPTY_FEATURE_COLLECTION);
+    }
+  }, [isStyleReady, tempPin]);
+
+  // Fly to a place or city selected from the side panel / sheet / search (duration <= 1200 ms)
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !isStyleReady || !flyToTarget) return;
@@ -1894,10 +1971,20 @@ export default function CrowdMap({
       typeof window !== "undefined" &&
       window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches,
     );
-    const targetZoom = Math.max(
-      map.getZoom(),
-      Number(flyToTarget.minZoom) || 12,
-    );
+    const hasExplicitZoom =
+      flyToTarget.zoom !== undefined &&
+      flyToTarget.zoom !== null &&
+      Number.isFinite(Number(flyToTarget.zoom));
+    const targetZoom = hasExplicitZoom
+      ? Number(flyToTarget.zoom)
+      : Math.max(map.getZoom(), Number(flyToTarget.minZoom) || 12);
+
+    const recordZoom = () => {
+      if (containerRef.current) {
+        containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+      }
+    };
+    map.once("moveend", recordZoom);
 
     if (flyToTarget.mobileFly) {
       const vh =
@@ -1907,6 +1994,7 @@ export default function CrowdMap({
       const onMoveEnd = () => {
         if (settled) return;
         settled = true;
+        recordZoom();
         callbacksRef.current.onFlyToArrived?.(flyToTarget);
       };
       map.once("moveend", onMoveEnd);
@@ -1914,26 +2002,34 @@ export default function CrowdMap({
         center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
         zoom: targetZoom,
         offset: [0, offsetY],
-        duration: reduced ? 0 : 650,
+        duration: reduced ? 0 : 800,
         essential: true,
       });
       if (!map.isMoving() && !settled) {
         settled = true;
         map.off("moveend", onMoveEnd);
+        recordZoom();
         callbacksRef.current.onFlyToArrived?.(flyToTarget);
       }
       return () => {
         settled = true;
         map.off("moveend", onMoveEnd);
+        map.off("moveend", recordZoom);
       };
     }
 
     map.flyTo({
       center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
       zoom: targetZoom,
-      duration: reduced ? 0 : 750,
+      duration: reduced ? 0 : 900,
       essential: true,
     });
+    if (!map.isMoving()) {
+      recordZoom();
+    }
+    return () => {
+      map.off("moveend", recordZoom);
+    };
   }, [isStyleReady, flyToTarget]);
 
   // Smooth minimal map pan when an expanded mobile card wouldn't otherwise fit above/below
