@@ -422,9 +422,10 @@ test('App skips hotspot fetch when rich places exist and MapCredit replaces MapL
   const creditSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/MapCredit.jsx'), 'utf8');
   const panelSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/PlacesPanel.jsx'), 'utf8');
 
-  const staticIdx = appSrc.indexOf('await loadDistrictStaticData(');
-  const hotspotIdx = appSrc.indexOf('getDistrictHotspots(resolvedDistrict)');
-  assert.ok(staticIdx > 0 && hotspotIdx > staticIdx);
+  const staticIdx = appSrc.indexOf('loadDistrictStaticData(');
+  const guardIdx = appSrc.indexOf('if (staticData.richPlaces && staticData.richPlaces.length > 0)');
+  const hotspotIdx = appSrc.indexOf('getDistrictHotspots(fallbackTarget)');
+  assert.ok(staticIdx > 0 && guardIdx > staticIdx && hotspotIdx > guardIdx);
   assert.match(appSrc, /if \(staticData\.richPlaces && staticData\.richPlaces\.length > 0\)/);
 
   assert.match(mapSrc, /attributionControl:\s*false/);

@@ -20,7 +20,12 @@ import {
 } from './utils/dateTimeHelpers';
 import { ALL_FILTER, prepareDistrictPlaces, applyTimeProfile, parseHour24 } from './utils/timeProfiles';
 import { MEGA_EVENTS } from './utils/megaEvents';
-import { buildDistrictCatalog, resolveSingleTargetAlias } from './utils/districtSearch';
+import {
+  buildDistrictCatalog,
+  buildProvisionalDistrict,
+  findDistrictInIndex,
+  resolveSingleTargetAlias,
+} from './utils/districtSearch';
 import { getDataIndex } from './services/dataIndex';
 import {
   loadDistrictBoundary,
@@ -31,6 +36,7 @@ import {
   OutsideIndiaError,
   resolveDistrict,
   resolveDistrictByCoords,
+  resolveDistrictRecordCached,
 } from './services/districtService';
 import { getDistrictHotspots } from './services/hotspotService';
 import { getStateHolidays } from './services/holidayService';
@@ -219,7 +225,7 @@ export default function App() {
     return match ? { ...match, crowd_score: match.timeScore } : activeHotspot;
   }, [activeHotspot, timeScoredHotspots]);
 
-  const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate) => {
+  const loadDistrictPipeline = useCallback(async (resolvedDistrict, targetDate, options = {}) => {
     const loadToken = ++loadTokenRef.current;
     holidayYearTokenRef.current += 1;
     cancelPreloadRef.current?.();
@@ -229,16 +235,39 @@ export default function App() {
     currentIstHolidaysYearRef.current = null;
 
     const locKey = getStateDistrictKey(resolvedDistrict.state_name, resolvedDistrict.district_name);
-    const dataIndex = await getDataIndex();
+    const dataIndex = options.dataIndex || (await getDataIndex());
     if (loadTokenRef.current !== loadToken) return;
     const indexEntry = dataIndex && locKey ? dataIndex.districts?.[locKey] ?? null : null;
-    const outlineFile = await loadDistrictBoundary(
+
+    // Fetch static outline, places, and popularity in parallel (never wait for Supabase UUID).
+    const staticEntry = dataIndex
+      ? indexEntry ?? { hasBoundary: false, hasPlaces: false, hasPopularity: false }
+      : null;
+
+    const isProvisional = Boolean(options.isProvisional || resolvedDistrict.isProvisional);
+    // Kick off background Supabase district record lookup immediately without blocking render.
+    const dbRecordPromise = isProvisional
+      ? resolveDistrictRecordCached(resolvedDistrict.district_name, resolvedDistrict.state_name)
+      : Promise.resolve(resolvedDistrict);
+
+    const outlinePromise = loadDistrictBoundary(
       resolvedDistrict.state_name,
       resolvedDistrict.district_name,
-      dataIndex ? indexEntry ?? { hasBoundary: false } : null
+      staticEntry
     );
+    const staticDataPromise = loadDistrictStaticData(
+      resolvedDistrict.state_name,
+      resolvedDistrict.district_name,
+      staticEntry
+    );
+
+    const outlineFile = await outlinePromise;
     if (loadTokenRef.current !== loadToken) return;
-    setDistrict(outlineFile?.[0] ? { ...resolvedDistrict, boundary_geojson: outlineFile[0] } : resolvedDistrict);
+
+    const initialDistrict = outlineFile?.[0]
+      ? { ...resolvedDistrict, boundary_geojson: outlineFile[0] }
+      : resolvedDistrict;
+    setDistrict(initialDistrict);
     setQuery(
       resolvedDistrict.state_name
         ? `${resolvedDistrict.district_name}, ${resolvedDistrict.state_name}`
@@ -250,6 +279,8 @@ export default function App() {
     setLiveAlerts(null);
     setSachetAlerts([]);
     setRawHotspots([]);
+    setRichPlaces(null);
+    setPopularityEntries(null);
     setActiveHotspot(null);
     setIsHotspotPinned(false);
     setPendingMobileSpot(null);
@@ -258,7 +289,7 @@ export default function App() {
     setFlyToTarget(null);
     setViewMode('district');
 
-    // Hydrate optional Edge Functions independently so slow or failing functions never block the map.
+    // Holidays only need state_name + year, so start immediately.
     Promise.resolve()
       .then(() => getStateHolidays(resolvedDistrict.state_name, targetYear))
       .then((stateHolidays) => {
@@ -298,38 +329,57 @@ export default function App() {
         });
     }
 
-    Promise.resolve()
-      .then(() => getLiveAlerts(resolvedDistrict))
-      .then((alerts) => {
-        if (loadTokenRef.current === loadToken) {
-          setLiveAlerts(alerts || null);
+    // Anything that needs district.id waits safely for the background DB record.
+    const hydrateIdDependentData = dbRecordPromise
+      .then((dbDistrict) => {
+        if (loadTokenRef.current !== loadToken || !dbDistrict) return null;
+        if (isProvisional) {
+          setDistrict((prev) => {
+            if (!prev || loadTokenRef.current !== loadToken) return prev;
+            if (prev.id === dbDistrict.id && !prev.isProvisional) return prev;
+            return {
+              ...prev,
+              ...dbDistrict,
+              center_lat: prev.center_lat,
+              center_lng: prev.center_lng,
+              boundary_geojson: prev.boundary_geojson || dbDistrict.boundary_geojson,
+              isProvisional: false,
+            };
+          });
         }
-      })
-      .catch(() => {
-        if (loadTokenRef.current === loadToken) {
-          setLiveAlerts(null);
-        }
-      });
 
-    // SACHET warnings are display-only and never fed into scoreHotspots or predictions.
-    Promise.resolve()
-      .then(() => getSachetAlerts(resolvedDistrict))
-      .then((alerts) => {
-        if (loadTokenRef.current === loadToken) {
-          setSachetAlerts(Array.isArray(alerts) ? alerts : []);
-        }
-      })
-      .catch(() => {
-        if (loadTokenRef.current === loadToken) {
-          setSachetAlerts([]);
-        }
-      });
+        Promise.resolve()
+          .then(() => getLiveAlerts(dbDistrict))
+          .then((alerts) => {
+            if (loadTokenRef.current === loadToken) {
+              setLiveAlerts(alerts || null);
+            }
+          })
+          .catch(() => {
+            if (loadTokenRef.current === loadToken) {
+              setLiveAlerts(null);
+            }
+          });
 
-    const staticData = await loadDistrictStaticData(
-      resolvedDistrict.state_name,
-      resolvedDistrict.district_name,
-      dataIndex ? indexEntry ?? { hasPlaces: false, hasPopularity: false } : null
-    );
+        // SACHET warnings are display-only and never fed into scoreHotspots or predictions.
+        Promise.resolve()
+          .then(() => getSachetAlerts(dbDistrict))
+          .then((alerts) => {
+            if (loadTokenRef.current === loadToken) {
+              setSachetAlerts(Array.isArray(alerts) ? alerts : []);
+            }
+          })
+          .catch(() => {
+            if (loadTokenRef.current === loadToken) {
+              setSachetAlerts([]);
+            }
+          });
+
+        return dbDistrict;
+      })
+      .catch(() => null);
+
+    const staticData = await staticDataPromise;
     if (loadTokenRef.current !== loadToken) return;
 
     setRichPlaces(staticData.richPlaces);
@@ -348,7 +398,9 @@ export default function App() {
       return;
     }
 
-    const fallbackSpots = await getDistrictHotspots(resolvedDistrict).catch(() => []);
+    const fallbackTarget = (await hydrateIdDependentData) || resolvedDistrict;
+    if (loadTokenRef.current !== loadToken) return;
+    const fallbackSpots = await getDistrictHotspots(fallbackTarget).catch(() => []);
     if (loadTokenRef.current !== loadToken) return;
     setRawHotspots(Array.isArray(fallbackSpots) ? fallbackSpots : []);
   }, [todayStr]);
@@ -359,17 +411,29 @@ export default function App() {
     setIsLoading(true);
 
     try {
+      const idx = dataIndex || (await getDataIndex());
+      const indexMatch = findDistrictInIndex(searchText, stateOverride, idx);
+      if (indexMatch) {
+        const provisional = buildProvisionalDistrict(indexMatch);
+        if (provisional) {
+          await loadDistrictPipeline(provisional, selectedDate, {
+            isProvisional: true,
+            dataIndex: idx,
+          });
+          return;
+        }
+      }
+
       let resolved;
       if (stateOverride) {
         resolved = await resolveDistrict(searchText, stateOverride);
       } else {
-        const idx = dataIndex || (await getDataIndex());
         const aliasTarget = resolveSingleTargetAlias(searchText, idx);
         resolved = aliasTarget
           ? await resolveDistrict(aliasTarget.district, aliasTarget.state)
           : await resolveDistrict(searchText);
       }
-      await loadDistrictPipeline(resolved, selectedDate);
+      await loadDistrictPipeline(resolved, selectedDate, { dataIndex: idx });
     } catch (err) {
       setErrorTone(err instanceof OutsideIndiaError ? 'warning' : 'error');
       setErrorMessage(err?.message || 'Unable to load district data. Please try again.');
