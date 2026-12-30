@@ -2922,7 +2922,7 @@ export default function CrowdMap({
         minzoom: TRAFFIC_MIN_ZOOM,
         filter: nonClosureTrafficFilter,
         layout: {
-          "line-cap": "butt",
+          "line-cap": "round",
           "line-join": "round",
           visibility: paint.showCasing ? "visible" : "none",
         },
@@ -2964,7 +2964,7 @@ export default function CrowdMap({
           minzoom: TRAFFIC_MIN_ZOOM,
           filter: ["all", ...nonClosureTrafficFilter.slice(1), band.filter],
           layout: {
-            "line-cap": "butt",
+            "line-cap": "round",
             "line-join": "round",
           },
           paint: {

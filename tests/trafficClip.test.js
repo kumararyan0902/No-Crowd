@@ -312,3 +312,34 @@ test('custom protocol caches raw tiles across district switches, rejects stale r
   assert.equal(parseCacheControlMaxAgeMs('public, max-age=60, no-store'), 0);
   assert.equal(parseCacheControlMaxAgeMs(null), 0);
 });
+
+test('two separate lines meeting at a right-angle corner keep exact matching endpoints after clipping', () => {
+  const z = 14;
+  const x = 12097;
+  const y = 7245;
+  const [west, south, east, north] = tileToLngLatBounds(z, x, y);
+  // District covers most of the tile so the corner sits inside while the far east end is clipped
+  const district = normalizeBoundaryPolygons(
+    makeSquarePolygon(west, south, east - (east - west) * 0.1, north)
+  );
+  const raw = encodeTrafficTile([
+    {
+      type: 2,
+      id: 1,
+      tags: { relative_speed: 1, road_category: 'primary' },
+      geometry: [
+        [[3900, 2000], [1000, 2000]],
+        [[1000, 500], [1000, 2000]],
+      ],
+    },
+  ]);
+
+  const clipped = clipTrafficTileBytes(raw, z, x, y, district);
+  const feats = decodeTrafficFeatures(clipped);
+  assert.equal(feats.length, 1);
+  assert.equal(feats[0].geometry.length, 2);
+  const endA = feats[0].geometry[0][feats[0].geometry[0].length - 1];
+  const endB = feats[0].geometry[1][feats[0].geometry[1].length - 1];
+  assert.deepEqual(endA, [1000, 2000]);
+  assert.deepEqual(endB, [1000, 2000]);
+});

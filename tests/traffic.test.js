@@ -235,11 +235,11 @@ test('CrowdMap shares one clipped traffic source, draws casing below lines, brid
   assert.equal((crowdMapSrc.match(/map\.addSource\(TRAFFIC_SOURCE_ID/g) || []).length, 1);
   assert.match(
     crowdMapSrc,
-    /TRAFFIC_CASING_LAYER_ID[\s\S]*?filter:\s*nonClosureTrafficFilter[\s\S]*?"line-cap":\s*"butt"/
+    /TRAFFIC_CASING_LAYER_ID[\s\S]*?filter:\s*nonClosureTrafficFilter[\s\S]*?"line-cap":\s*"round"[\s\S]*?"line-join":\s*"round"/
   );
   assert.match(
     crowdMapSrc,
-    /for\s*\(\s*const band of TRAFFIC_CONGESTION_BANDS\s*\)[\s\S]*?source:\s*TRAFFIC_SOURCE_ID[\s\S]*?"line-cap":\s*"butt"/
+    /for\s*\(\s*const band of TRAFFIC_CONGESTION_BANDS\s*\)[\s\S]*?source:\s*TRAFFIC_SOURCE_ID[\s\S]*?"line-cap":\s*"round"[\s\S]*?"line-join":\s*"round"/
   );
   assert.match(
     crowdMapSrc,
