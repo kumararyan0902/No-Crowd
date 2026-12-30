@@ -55,6 +55,24 @@ HIDDEN_DISTRICT_KEYS: frozenset[str] = frozenset(
     }
 )
 
+# Verified additional place alternative names keyed by (districtKey, placeKey).
+# Places are bucketed by the first letter of their primary name AND each altName.
+PLACE_ALT_NAMES: dict[tuple[str, str], list[str]] = {
+    ("maharashtra/mumbai-suburban", "19.15820,72.89036"): [
+        "Film City",
+        "Film City Mumbai",
+    ],
+}
+
+# Verified Kolkata metropolitan area districts (survives index rebuilds even though
+# OSM's Kolkata place=city polygon covers only the central district).
+KOLKATA_METRO_DISTRICTS: list[str] = [
+    "west-bengal/kolkata",
+    "west-bengal/howrah",
+    "west-bengal/north-24-parganas",
+    "west-bengal/south-24-parganas",
+]
+
 # Verified alternative spellings keyed by "{stateSlug}/{districtSlug}".
 # Includes all entries from src/data/districtAliases.js plus common former/English spellings.
 DISTRICT_ALT_NAMES: dict[str, list[str]] = {
@@ -358,6 +376,7 @@ def build_places_index(districts: dict[str, dict]) -> tuple[dict[str, list[dict]
             seen_in_district.add(dedup_id)
 
             pop_val = int(item.get("popularity") or 1)
+            alt_candidates.extend(PLACE_ALT_NAMES.get((key, place_key), []))
             alt_names = dedup_alt_names(display_name, alt_candidates)
 
             rec = {
@@ -371,7 +390,11 @@ def build_places_index(districts: dict[str, dict]) -> tuple[dict[str, list[dict]
                 "popularity": pop_val,
                 "placeKey": place_key,
             }
-            buckets[place_bucket(display_name)].append(rec)
+            target_buckets = {place_bucket(display_name)}
+            for alt in alt_names:
+                target_buckets.add(place_bucket(alt))
+            for bucket in target_buckets:
+                buckets[bucket].append(rec)
             total += 1
 
     # Sort each bucket deterministically: higher popularity first, then name.
@@ -551,7 +574,7 @@ def main() -> None:
             "altNames": ["Calcutta"],
             "districts": sorted(
                 set(
-                    ["west-bengal/kolkata"]
+                    KOLKATA_METRO_DISTRICTS
                     + detected_metros.get("kolkata", {}).get("districts", [])
                 )
             ),

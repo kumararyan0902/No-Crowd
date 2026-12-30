@@ -1,11 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import {
   getSearchBucketLetter,
   normalizeUnifiedQuery,
   rankUnifiedResults,
 } from '../src/utils/unifiedSearch.js';
 import { createSearchIndexLoader } from '../src/services/searchIndexLoader.js';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, '..');
 
 const sampleIndexes = {
   metros: [
@@ -174,4 +180,39 @@ test('searchIndexLoader lazy-loads only on query, caches files, and deduplicates
   await loader.loadForQuery('khordha');
   assert.equal(calls.length, 5);
   assert.ok(calls.includes('/data/search/places-k.json'));
+});
+
+test('Kolkata metro includes 4 verified West Bengal districts and Film City Mumbai matches while typing', () => {
+  const indexJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public/data/index.json'), 'utf8'));
+  const metros = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public/data/search/metros.json'), 'utf8'));
+  const kolkata = metros.find((m) => m.name === 'Kolkata');
+  assert.ok(kolkata);
+  const expectedKolkata = [
+    'west-bengal/howrah',
+    'west-bengal/kolkata',
+    'west-bengal/north-24-parganas',
+    'west-bengal/south-24-parganas',
+  ];
+  assert.deepEqual(kolkata.districts, expectedKolkata);
+  for (const key of expectedKolkata) {
+    assert.ok(indexJson.districts[key], `missing ${key} in index.json`);
+  }
+
+  const placesF = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public/data/search/places-f.json'), 'utf8'));
+  const filmResults = rankUnifiedResults('Film City Mumbai', {
+    districts: [],
+    cities: [],
+    metros: [],
+    places: placesF,
+  });
+  assert.equal(filmResults[0]?.name, 'Dadasaheb Phalke Film City');
+  assert.equal(filmResults[0]?.districtKey, 'maharashtra/mumbai-suburban');
+
+  const filmShort = rankUnifiedResults('Film City', {
+    districts: [],
+    cities: [],
+    metros: [],
+    places: placesF,
+  });
+  assert.equal(filmShort[0]?.name, 'Dadasaheb Phalke Film City');
 });
