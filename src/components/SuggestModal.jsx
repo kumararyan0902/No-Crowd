@@ -193,8 +193,8 @@ const STYLES = {
       textTransform: 'uppercase',
       letterSpacing: '0.06em',
     },
-    errorColor: '#FCA5A5',
-    successColor: 'var(--calm)',
+    errorColor: '#B91C1C',
+    successColor: '#15803D',
     reportBtnLevelStyles: {
       Calm: {
         ...getStatusChipStyle('Calm', 'brutalist'),

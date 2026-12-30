@@ -64,11 +64,11 @@ const STYLES = {
       background: 'var(--surface)',
       color: 'var(--cream)',
     },
-    stateActiveColor: '#3A3832',
+    stateActiveColor: '#D4D4D4',
     stateIdleColor: 'var(--muted)',
     hintStyle: {
       color: 'var(--cream)',
-      background: '#202025',
+      background: '#F2F2F2',
       borderBottom: '1px solid var(--line)',
       fontSize: '0.75rem',
       padding: '0.4375rem 0.75rem',

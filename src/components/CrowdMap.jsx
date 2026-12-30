@@ -94,6 +94,17 @@ const SHARED_BORDER_LINE_WIDTH = [
   15,
   1.8,
 ];
+const BRUTALIST_BORDER_LINE_WIDTH = [
+  "interpolate",
+  ["linear"],
+  ["zoom"],
+  8,
+  2.6,
+  12,
+  3.0,
+  15,
+  3.5,
+];
 const SHARED_MASK_FILL_COLOR = "#050506";
 const SHARED_MASK_FILL_OPACITY = 0.4;
 const SHARED_OCEAN_FILL_COLOR = "#060708";
@@ -239,7 +250,23 @@ const SHARED_PLACE_LABEL_PAINT = {
 const MAP_STYLES = {
   minimal: {
     mapBackgroundColor: "#121317",
+    maskFillColor: SHARED_MASK_FILL_COLOR,
+    maskFillOpacity: SHARED_MASK_FILL_OPACITY,
+    oceanWaterColor: SHARED_OCEAN_FILL_COLOR,
+    inlandWaterColor: SHARED_INLAND_WATER_COLOR,
+    waterwayColor: SHARED_WATERWAY_COLOR,
+    waterwayOpacity: SHARED_WATERWAY_OPACITY,
+    roadMajorColor: SHARED_ROAD_MAJOR_COLOR,
+    roadMajorOpacity: SHARED_ROAD_MAJOR_OPACITY,
+    roadMidColor: SHARED_ROAD_MID_COLOR,
+    roadMidOpacity: SHARED_ROAD_MID_OPACITY,
+    roadMinorColor: SHARED_ROAD_MINOR_COLOR,
+    roadMinorOpacity: SHARED_ROAD_MINOR_OPACITY,
     borderLineColor: "rgba(255, 255, 255, 0.28)",
+    borderLineWidth: SHARED_BORDER_LINE_WIDTH,
+    oceanAboveMask: true,
+    tempPinLabelColor: "#FFFFFF",
+    tempPinLabelHaloColor: "#0A0A0A",
     pointBaseTintOpacity: 0.05,
     calmGlowOpacity: 0.34,
     moderateGlowOpacity: 0.42,
@@ -262,28 +289,44 @@ const MAP_STYLES = {
     neighbourLabelHaloColor: "#121317",
   },
   brutalist: {
-    mapBackgroundColor: "#141417",
-    borderLineColor: "#F0E6D2",
-    pointBaseTintOpacity: 0.09,
-    calmGlowOpacity: 0.38,
-    moderateGlowOpacity: 0.44,
-    busyGlowOpacity: 0.52,
-    superPackedGlowOpacity: 0.62,
+    mapBackgroundColor: "#FFFFFF",
+    maskFillColor: "#FFFFFF",
+    maskFillOpacity: 0.64,
+    oceanWaterColor: "#A6A6A6",
+    inlandWaterColor: "#A6A6A6",
+    waterwayColor: "#A6A6A6",
+    waterwayOpacity: 0.9,
+    roadMajorColor: "#2F2F2F",
+    roadMajorOpacity: 1,
+    roadMidColor: "#5E5E5E",
+    roadMidOpacity: 0.9,
+    roadMinorColor: "#8A8A8A",
+    roadMinorOpacity: 0.85,
+    borderLineColor: "#0A0A0A",
+    borderLineWidth: BRUTALIST_BORDER_LINE_WIDTH,
+    oceanAboveMask: false,
+    tempPinLabelColor: "#0A0A0A",
+    tempPinLabelHaloColor: "#FFFFFF",
+    pointBaseTintOpacity: 0,
+    calmGlowOpacity: 0.24,
+    moderateGlowOpacity: 0.34,
+    busyGlowOpacity: 0.34,
+    superPackedGlowOpacity: 0.42,
     calmGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Calm.rgb),
     moderateGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Moderate.rgb),
     busyGlowColor: buildSoftGlowColor(STATUS_COLORS.brutalist.Busy.rgb),
     superPackedGlowColor: buildSoftGlowColor(
       STATUS_COLORS.brutalist["Super Packed"].rgb,
     ),
-    labelTextColor: "#F0E6D2",
-    labelTextHaloColor: "#141417",
+    labelTextColor: "#0A0A0A",
+    labelTextHaloColor: "#FFFFFF",
     labelTextFont: ["Noto Sans Bold"],
-    neighbourLineColor: "rgba(240, 230, 210, 0.22)",
-    neighbourHoverLineColor: "rgba(240, 230, 210, 0.72)",
-    neighbourHoverFillColor: "#F0E6D2",
-    neighbourHoverFillOpacity: 0.11,
-    neighbourLabelColor: "rgba(240, 230, 210, 0.55)",
-    neighbourLabelHaloColor: "#141417",
+    neighbourLineColor: "#B5B5B5",
+    neighbourHoverLineColor: "#0A0A0A",
+    neighbourHoverFillColor: "#0A0A0A",
+    neighbourHoverFillOpacity: 0.07,
+    neighbourLabelColor: "#555555",
+    neighbourLabelHaloColor: "#FFFFFF",
   },
 };
 
@@ -583,8 +626,11 @@ export default function CrowdMap({
 
     // Unified deterministic bottom-to-top WebGL layer stack for both themes:
     // border sits AFTER ocean water fills and bridge lines, before dots/rings/labels.
+    const activeStyle = MAP_STYLES[themeRef.current] || MAP_STYLES.brutalist;
+    // In Brutalist pure-white mode, ocean sits below district-mask-fill so outside water fades cleanly to ~#D9D9D9.
     const orderedLayerIds = [
       ...backgroundIds,
+      ...(activeStyle.oceanAboveMask ? [] : oceanWaterIds),
       ...inlandWaterIds,
       ...waterwayIds,
       ...roadIds,
@@ -597,7 +643,7 @@ export default function CrowdMap({
       "district-mask-fill",
       "neighbour-fill",
       "neighbour-outline",
-      ...oceanWaterIds,
+      ...(activeStyle.oceanAboveMask ? oceanWaterIds : []),
       ...bridgeLineIds,
       "district-border-line",
       "status-dots",
@@ -644,47 +690,49 @@ export default function CrowdMap({
       }
     }
 
+    enforceLayerOrder(map);
+
     for (const id of oceanWaterIds) {
       if (map.getLayer(id)) {
-        map.setPaintProperty(id, "fill-color", SHARED_OCEAN_FILL_COLOR);
+        map.setPaintProperty(id, "fill-color", activeStyle.oceanWaterColor);
         map.setPaintProperty(id, "fill-opacity", 1);
       }
     }
 
     for (const id of inlandWaterIds) {
       if (map.getLayer(id)) {
-        map.setPaintProperty(id, "fill-color", SHARED_INLAND_WATER_COLOR);
+        map.setPaintProperty(id, "fill-color", activeStyle.inlandWaterColor);
         map.setPaintProperty(id, "fill-opacity", 1);
       }
     }
 
     for (const id of waterwayIds) {
       if (map.getLayer(id)) {
-        map.setPaintProperty(id, "line-color", SHARED_WATERWAY_COLOR);
-        map.setPaintProperty(id, "line-opacity", SHARED_WATERWAY_OPACITY);
+        map.setPaintProperty(id, "line-color", activeStyle.waterwayColor);
+        map.setPaintProperty(id, "line-opacity", activeStyle.waterwayOpacity);
       }
     }
 
     for (const id of roadMajorIds) {
       if (map.getLayer(id)) {
-        map.setPaintProperty(id, "line-color", SHARED_ROAD_MAJOR_COLOR);
-        map.setPaintProperty(id, "line-opacity", SHARED_ROAD_MAJOR_OPACITY);
+        map.setPaintProperty(id, "line-color", activeStyle.roadMajorColor);
+        map.setPaintProperty(id, "line-opacity", activeStyle.roadMajorOpacity);
         map.setPaintProperty(id, "line-width", SHARED_ROAD_MAJOR_WIDTH);
       }
     }
 
     for (const id of roadMidIds) {
       if (map.getLayer(id)) {
-        map.setPaintProperty(id, "line-color", SHARED_ROAD_MID_COLOR);
-        map.setPaintProperty(id, "line-opacity", SHARED_ROAD_MID_OPACITY);
+        map.setPaintProperty(id, "line-color", activeStyle.roadMidColor);
+        map.setPaintProperty(id, "line-opacity", activeStyle.roadMidOpacity);
         map.setPaintProperty(id, "line-width", SHARED_ROAD_MID_WIDTH);
       }
     }
 
     for (const id of roadMinorIds) {
       if (map.getLayer(id)) {
-        map.setPaintProperty(id, "line-color", SHARED_ROAD_MINOR_COLOR);
-        map.setPaintProperty(id, "line-opacity", SHARED_ROAD_MINOR_OPACITY);
+        map.setPaintProperty(id, "line-color", activeStyle.roadMinorColor);
+        map.setPaintProperty(id, "line-opacity", activeStyle.roadMinorOpacity);
         map.setPaintProperty(id, "line-width", SHARED_ROAD_MINOR_WIDTH);
       }
     }
@@ -693,12 +741,12 @@ export default function CrowdMap({
       map.setPaintProperty(
         "district-mask-fill",
         "fill-color",
-        SHARED_MASK_FILL_COLOR,
+        activeStyle.maskFillColor,
       );
       map.setPaintProperty(
         "district-mask-fill",
         "fill-opacity",
-        SHARED_MASK_FILL_OPACITY,
+        activeStyle.maskFillOpacity,
       );
     }
 
@@ -711,7 +759,20 @@ export default function CrowdMap({
       map.setPaintProperty(
         "district-border-line",
         "line-width",
-        SHARED_BORDER_LINE_WIDTH,
+        activeStyle.borderLineWidth,
+      );
+    }
+
+    if (map.getLayer("temp-pin-label")) {
+      map.setPaintProperty(
+        "temp-pin-label",
+        "text-color",
+        activeStyle.tempPinLabelColor,
+      );
+      map.setPaintProperty(
+        "temp-pin-label",
+        "text-halo-color",
+        activeStyle.tempPinLabelHaloColor,
       );
     }
 
