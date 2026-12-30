@@ -36,6 +36,23 @@ import {
   pickHoverTarget,
 } from "../utils/hoverTarget";
 import { useTheme } from "../theme/ThemeContext.jsx";
+import {
+  supabasePublishableKey,
+  supabaseUrl,
+} from "../services/supabaseClient.js";
+import {
+  buildTrafficPaintProps,
+  buildTrafficTileUrlTemplate,
+  isTrafficTileRequestUrl,
+  shouldShowTrafficLayer,
+  TRAFFIC_CLOSURE_LAYER_ID,
+  TRAFFIC_LINE_LAYER_ID,
+  TRAFFIC_MAX_ZOOM,
+  TRAFFIC_MIN_ZOOM,
+  TRAFFIC_REFRESH_MS,
+  TRAFFIC_SOURCE_ID,
+  TRAFFIC_SOURCE_LAYER,
+} from "../utils/trafficLayer.js";
 import MapCredit from "./MapCredit";
 
 if (typeof window !== "undefined" && maplibreWorkerUrl) {
@@ -425,6 +442,10 @@ export default function CrowdMap({
   onCardSpotOffscreen,
   onFlyToArrived,
   onScreenPointChange,
+  activeChip = "All",
+  selectedDate = "",
+  selectedTime = "",
+  onTrafficVisibilityChange,
 }) {
   const { theme } = useTheme();
   const ms = MAP_STYLES[theme];
@@ -453,6 +474,24 @@ export default function CrowdMap({
   const [isStyleReady, setIsStyleReady] = useState(false);
   const isStyleReadyRef = useRef(false);
   isStyleReadyRef.current = isStyleReady;
+  const [isTrafficZoomOk, setIsTrafficZoomOk] = useState(
+    INITIAL_ZOOM >= TRAFFIC_MIN_ZOOM,
+  );
+  const [trafficClockTick, setTrafficClockTick] = useState(0);
+  const trafficTileUrlTemplate = buildTrafficTileUrlTemplate(supabaseUrl);
+  const hasTrafficTileConfig = Boolean(
+    trafficTileUrlTemplate && supabasePublishableKey,
+  );
+  const shouldShowTraffic = shouldShowTrafficLayer({
+    viewMode,
+    isStyleReady,
+    activeChip,
+    zoom: isTrafficZoomOk ? TRAFFIC_MIN_ZOOM : 0,
+    selectedDate,
+    selectedTime,
+    now: new Date(),
+    hasTileConfig: hasTrafficTileConfig,
+  });
 
   const callbacksRef = useRef({
     onSelectHotspot,
@@ -463,6 +502,7 @@ export default function CrowdMap({
     onScreenPointChange,
     onSelectNeighbour,
     onPickPoint,
+    onTrafficVisibilityChange,
   });
   callbacksRef.current = {
     onSelectHotspot,
@@ -473,6 +513,7 @@ export default function CrowdMap({
     onScreenPointChange,
     onSelectNeighbour,
     onPickPoint,
+    onTrafficVisibilityChange,
   };
 
   const isPickingPointRef = useRef(isPickingPoint);
@@ -557,6 +598,8 @@ export default function CrowdMap({
       ...inlandWaterIds,
       ...waterwayIds,
       ...roadIds,
+      TRAFFIC_LINE_LAYER_ID,
+      TRAFFIC_CLOSURE_LAYER_ID,
       "point-base-tint",
       "heatmap-calm",
       "heatmap-moderate",
@@ -827,6 +870,20 @@ export default function CrowdMap({
       pitchWithRotate: false,
       dragRotate: false,
       touchPitch: false,
+      transformRequest: (url) => {
+        if (
+          supabasePublishableKey &&
+          isTrafficTileRequestUrl(url, supabaseUrl)
+        ) {
+          return {
+            url,
+            headers: {
+              apikey: supabasePublishableKey,
+            },
+          };
+        }
+        return { url };
+      },
     });
 
     map.touchZoomRotate.disableRotation();
@@ -1754,13 +1811,26 @@ export default function CrowdMap({
       isMapMovingRef.current = false;
       projectedDirtyRef.current = true;
       updateNeighbourLabels();
+      const z = map.getZoom();
+      setIsTrafficZoomOk((prev) => {
+        const next = z >= TRAFFIC_MIN_ZOOM;
+        return prev === next ? prev : next;
+      });
       if (containerRef.current) {
-        containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+        containerRef.current.dataset.mapZoom = z.toFixed(2);
       }
     });
     map.on("zoomend", () => {
       isMapMovingRef.current = false;
       projectedDirtyRef.current = true;
+      const z = map.getZoom();
+      setIsTrafficZoomOk((prev) => {
+        const next = z >= TRAFFIC_MIN_ZOOM;
+        return prev === next ? prev : next;
+      });
+      if (containerRef.current) {
+        containerRef.current.dataset.mapZoom = z.toFixed(2);
+      }
     });
 
     map.on("click", (e) => {
@@ -1970,8 +2040,13 @@ export default function CrowdMap({
               flyReq.mode === "search-fly"));
         if (!hasPendingCustomCam) {
           applyDistrictCameraAndBounds(map, bboxBounds, { resetView: true });
+          const z = map.getZoom();
+          setIsTrafficZoomOk((prev) => {
+            const next = z >= TRAFFIC_MIN_ZOOM;
+            return prev === next ? prev : next;
+          });
           if (containerRef.current) {
-            containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+            containerRef.current.dataset.mapZoom = z.toFixed(2);
           }
         }
       } else {
@@ -2433,6 +2508,158 @@ export default function CrowdMap({
     };
     crossFadeFrameRef.current = requestAnimationFrame(step);
   }, [isStyleReady, viewMode, district?.state_name, district?.district_name, scoredHotspots]);
+
+  // Re-evaluate current IST hour once a minute while on district view
+  useEffect(() => {
+    if (viewMode !== "district") return;
+    const id = setInterval(() => {
+      setTrafficClockTick((t) => t + 1);
+    }, 60 * 1000);
+    return () => clearInterval(id);
+  }, [viewMode]);
+
+  // TomTom live road traffic vector overlay (never requests tiles while hidden)
+  useEffect(() => {
+    const map = mapRef.current;
+    callbacksRef.current.onTrafficVisibilityChange?.(shouldShowTraffic);
+    if (containerRef.current) {
+      containerRef.current.dataset.trafficVisible = shouldShowTraffic
+        ? "true"
+        : "false";
+    }
+    if (!map || !isStyleReady) return;
+
+    const removeTraffic = () => {
+      if (map.getLayer(TRAFFIC_CLOSURE_LAYER_ID)) {
+        map.removeLayer(TRAFFIC_CLOSURE_LAYER_ID);
+      }
+      if (map.getLayer(TRAFFIC_LINE_LAYER_ID)) {
+        map.removeLayer(TRAFFIC_LINE_LAYER_ID);
+      }
+      if (map.getSource(TRAFFIC_SOURCE_ID)) {
+        map.removeSource(TRAFFIC_SOURCE_ID);
+      }
+    };
+
+    if (!shouldShowTraffic || !trafficTileUrlTemplate) {
+      removeTraffic();
+      return;
+    }
+
+    const paint = buildTrafficPaintProps(theme);
+    const roadClosureExpr = [
+      "any",
+      ["==", ["get", "road_closure"], true],
+      ["==", ["get", "road_closure"], "true"],
+      ["==", ["get", "road_closure"], 1],
+    ];
+
+    if (!map.getSource(TRAFFIC_SOURCE_ID)) {
+      map.addSource(TRAFFIC_SOURCE_ID, {
+        type: "vector",
+        tiles: [trafficTileUrlTemplate],
+        minzoom: TRAFFIC_MIN_ZOOM,
+        maxzoom: TRAFFIC_MAX_ZOOM,
+      });
+    }
+
+    if (!map.getLayer(TRAFFIC_LINE_LAYER_ID)) {
+      map.addLayer({
+        id: TRAFFIC_LINE_LAYER_ID,
+        type: "line",
+        source: TRAFFIC_SOURCE_ID,
+        "source-layer": TRAFFIC_SOURCE_LAYER,
+        minzoom: TRAFFIC_MIN_ZOOM,
+        filter: ["all", ["!", roadClosureExpr], ["has", "relative_speed"]],
+        layout: {
+          "line-cap": "round",
+          "line-join": "round",
+        },
+        paint: {
+          "line-color": paint.lineColor,
+          "line-width": paint.lineWidth,
+          "line-opacity": paint.lineOpacity,
+        },
+      });
+    } else {
+      map.setPaintProperty(TRAFFIC_LINE_LAYER_ID, "line-color", paint.lineColor);
+      map.setPaintProperty(TRAFFIC_LINE_LAYER_ID, "line-width", paint.lineWidth);
+      map.setPaintProperty(
+        TRAFFIC_LINE_LAYER_ID,
+        "line-opacity",
+        paint.lineOpacity,
+      );
+    }
+
+    if (!map.getLayer(TRAFFIC_CLOSURE_LAYER_ID)) {
+      map.addLayer({
+        id: TRAFFIC_CLOSURE_LAYER_ID,
+        type: "line",
+        source: TRAFFIC_SOURCE_ID,
+        "source-layer": TRAFFIC_SOURCE_LAYER,
+        minzoom: TRAFFIC_MIN_ZOOM,
+        filter: roadClosureExpr,
+        layout: {
+          "line-cap": "butt",
+          "line-join": "round",
+        },
+        paint: {
+          "line-color": paint.closureColor,
+          "line-width": paint.lineWidth,
+          "line-opacity": paint.lineOpacity,
+          "line-dasharray": paint.closureDasharray,
+        },
+      });
+    } else {
+      map.setPaintProperty(
+        TRAFFIC_CLOSURE_LAYER_ID,
+        "line-color",
+        paint.closureColor,
+      );
+      map.setPaintProperty(
+        TRAFFIC_CLOSURE_LAYER_ID,
+        "line-width",
+        paint.lineWidth,
+      );
+      map.setPaintProperty(
+        TRAFFIC_CLOSURE_LAYER_ID,
+        "line-opacity",
+        paint.lineOpacity,
+      );
+      map.setPaintProperty(
+        TRAFFIC_CLOSURE_LAYER_ID,
+        "line-dasharray",
+        paint.closureDasharray,
+      );
+    }
+
+    enforceLayerOrderRef.current?.(map);
+
+    const refreshTimer = setInterval(() => {
+      if (document.visibilityState !== "visible") return;
+      const src = map.getSource(TRAFFIC_SOURCE_ID);
+      if (src && typeof src.setTiles === "function") {
+        src.setTiles([trafficTileUrlTemplate]);
+      }
+    }, TRAFFIC_REFRESH_MS);
+
+    return () => {
+      clearInterval(refreshTimer);
+    };
+  }, [
+    isStyleReady,
+    shouldShowTraffic,
+    theme,
+    trafficTileUrlTemplate,
+    trafficClockTick,
+  ]);
+
+  // Ensure traffic source & layers are removed cleanly on component unmount
+  useEffect(() => {
+    return () => {
+      callbacksRef.current.onTrafficVisibilityChange?.(false);
+    };
+  }, []);
 
   // Sync crosshair cursor while picking a point for a suggestion.
   useEffect(() => {
