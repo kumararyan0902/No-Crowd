@@ -56,15 +56,11 @@ const STYLES = {
   },
 };
 
-export default function LandingFooter({ visible, onOpenAbout }) {
+export default function LandingFooter({ visible }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
 
   if (!visible) return null;
-
-  const preventNav = (e) => {
-    e.preventDefault();
-  };
 
   return (
     <footer style={s.footerStyle} className={s.footerClass}>
