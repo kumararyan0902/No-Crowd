@@ -416,7 +416,7 @@ test('002 seed and 003 RLS lockdown/undo SQL files uphold post-RLS invariants an
   );
 });
 
-test('App skips hotspot fetch when rich places exist and MapCredit replaces MapLibre attribution', () => {
+test('App skips hotspot fetch when rich places exist and Phase 7 replaces map i button with transient credit', () => {
   const appSrc = fs.readFileSync(path.resolve(__dirname, '../src/App.jsx'), 'utf8');
   const mapSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/CrowdMap.jsx'), 'utf8');
   const creditSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/MapCredit.jsx'), 'utf8');
@@ -429,12 +429,11 @@ test('App skips hotspot fetch when rich places exist and MapCredit replaces MapL
   assert.match(appSrc, /if \(staticData\.richPlaces && staticData\.richPlaces\.length > 0\)/);
 
   assert.match(mapSrc, /attributionControl:\s*false/);
-  assert.match(mapSrc, /<MapCredit\s*\/>/);
-  assert.match(panelSrc, /<MapCredit\s+variant="sheet"\s*\/>/);
+  assert.match(mapSrc, /<MapCredit\s+variant="transient"\s*\/>/);
+  assert.doesNotMatch(panelSrc, /<MapCredit/);
+  assert.match(appSrc, /viewMode === 'landing' && <MapCredit variant="about" \/>/);
   assert.ok(
-    creditSrc.includes(
-      'Map data © OpenStreetMap contributors (ODbL) · Tiles: OpenFreeMap © OpenMapTiles · Weather: Open-Meteo. The crowds are not their fault.'
-    )
+    creditSrc.includes('© OpenStreetMap contributors · © OpenMapTiles · OpenFreeMap')
   );
-  assert.doesNotMatch(creditSrc, /<a\b/i);
+  assert.ok(creditSrc.includes('https://www.openstreetmap.org/copyright'));
 });

@@ -7,7 +7,7 @@ import PlaceSearch from './components/PlaceSearch';
 import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
-import AboutModal from './components/AboutModal';
+import MapCredit from './components/MapCredit';
 import SuggestModal from './components/SuggestModal';
 import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
@@ -116,7 +116,6 @@ export default function App() {
   const [pendingMobileSpot, setPendingMobileSpot] = useState(null);
   const pendingMobileFlyNonceRef = useRef(null);
   const [panRequest, setPanRequest] = useState(null);
-  const [aboutOpen, setAboutOpen] = useState(false);
   const [suggestOpen, setSuggestOpen] = useState(false);
   const [isPickingSuggestionPoint, setIsPickingSuggestionPoint] = useState(false);
   const [suggestionDraft, setSuggestionDraft] = useState(null);
@@ -1230,14 +1229,6 @@ export default function App() {
     setIsPickingSuggestionPoint(false);
   }, []);
 
-  const handleOpenAbout = () => {
-    setAboutOpen(true);
-  };
-
-  const handleCloseAbout = () => {
-    setAboutOpen(false);
-  };
-
   // Global Escape key dismissal
   useEffect(() => {
     const onKeyDown = (e) => {
@@ -1246,8 +1237,6 @@ export default function App() {
         setIsPickingSuggestionPoint(false);
       } else if (suggestOpen) {
         handleCloseSuggest();
-      } else if (aboutOpen) {
-        setAboutOpen(false);
       } else if (activeHotspot || pendingMobileSpot) {
         pendingMobileFlyNonceRef.current = null;
         setPendingMobileSpot(null);
@@ -1257,7 +1246,7 @@ export default function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [aboutOpen, activeHotspot, pendingMobileSpot, suggestOpen, isPickingSuggestionPoint, handleCloseSuggest]);
+  }, [activeHotspot, pendingMobileSpot, suggestOpen, isPickingSuggestionPoint, handleCloseSuggest]);
 
   const isMobileSheetHidden = Boolean(activeScoredHotspot) || Boolean(pendingMobileSpot);
 
@@ -1336,9 +1325,9 @@ export default function App() {
         onRemoveRecent={handleRemoveRecentSearch}
       />
 
-      {/* Screen 1 Footer & About Modal */}
-      <LandingFooter visible={viewMode === 'landing'} onOpenAbout={handleOpenAbout} />
-      <AboutModal isOpen={aboutOpen} onClose={handleCloseAbout} />
+      {/* Screen 1 Footer & Landing About Button */}
+      <LandingFooter visible={viewMode === 'landing'} />
+      {viewMode === 'landing' && <MapCredit variant="about" />}
       {viewMode === 'landing' && <ThemeSlider placement="home" />}
 
       {/* Screen 2 District Overlays */}

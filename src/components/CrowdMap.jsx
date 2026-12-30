@@ -2975,7 +2975,7 @@ export default function CrowdMap({
         style={{ backgroundColor: ms.mapBackgroundColor }}
         className="crowd-map-container fixed inset-0 w-screen h-screen z-0"
       />
-      <MapCredit />
+      <MapCredit variant="transient" />
     </>
   );
 }

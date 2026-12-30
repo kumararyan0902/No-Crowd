@@ -3,7 +3,6 @@ import { ChevronUp } from 'lucide-react';
 import { getTodayDateString } from '../utils/crowdScoring';
 import { buildPanelSections } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
-import MapCredit from './MapCredit';
 
 const STYLES = {
   minimal: {
@@ -595,7 +594,6 @@ export default function PlacesPanel({
           }}
         >
           {panelBody}
-          {isPhone && sheetPref === 'expanded' && <MapCredit variant="sheet" />}
         </div>
       </aside>
     );
