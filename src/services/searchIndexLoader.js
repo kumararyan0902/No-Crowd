@@ -1,5 +1,4 @@
 import { getSearchBucketLetter, getSearchTokens, normalizeUnifiedQuery } from '../utils/unifiedSearch.js';
-import { loadDistrictStaticData } from './districtDataLoader.js';
 
 function readBaseUrl() {
   try {
@@ -54,12 +53,11 @@ export function createSearchIndexLoader({
   }
 
   async function loadCoreIndexes() {
-    const [districts, cities, metros] = await Promise.all([
+    const [districts, cities] = await Promise.all([
       loadFile('districts.json'),
       loadFile('cities.json'),
-      loadFile('metros.json'),
     ]);
-    return { districts, cities, metros };
+    return { districts, cities };
   }
 
   function loadPlacesBucket(letter) {
@@ -70,7 +68,7 @@ export function createSearchIndexLoader({
   async function loadForQuery(rawQuery) {
     const norm = normalizeUnifiedQuery(rawQuery);
     if (!norm) {
-      return { districts: [], cities: [], metros: [], places: [] };
+      return { districts: [], cities: [], places: [] };
     }
     const firstLetter = getSearchBucketLetter(norm);
     const tokens = getSearchTokens(norm);
@@ -102,7 +100,6 @@ export function createSearchIndexLoader({
     return {
       districts: core.districts,
       cities: core.cities,
-      metros: core.metros,
       places,
     };
   }
@@ -126,82 +123,3 @@ export const loadCoreSearchIndexes = defaultLoader.loadCoreIndexes;
 export const loadPlacesBucket = defaultLoader.loadPlacesBucket;
 export const loadSearchIndexesForQuery = defaultLoader.loadForQuery;
 export const clearSearchIndexCache = defaultLoader.clear;
-
-/**
- * Computes the 8 most popular places across all districts of a metro using
- * existing static district files (never calls paid APIs).
- */
-export async function loadTopPlacesForMetro(districtKeys = [], dataIndex = null, limit = 8) {
-  const districts = dataIndex?.districts || {};
-  const entries = [];
-  const validKeys = districtKeys.filter((k) => districts[k]);
-
-  await Promise.all(
-    validKeys.map(async (key) => {
-      const dEntry = districts[key];
-      const { richPlaces, popularityEntries } = await loadDistrictStaticData(
-        dEntry.state,
-        dEntry.district,
-        dEntry
-      );
-      if (!Array.isArray(popularityEntries) || popularityEntries.length === 0) return;
-      const placeLookup = new Map();
-      if (Array.isArray(richPlaces)) {
-        for (const p of richPlaces) {
-          if (!p) continue;
-          const pType = String(p.type || p.category || '').trim();
-          for (const field of [p.name, p.name_en, p.place_name]) {
-            if (typeof field === 'string' && field.trim()) {
-              const mapKey = `${pType}::${field.trim()}`;
-              if (!placeLookup.has(mapKey)) placeLookup.set(mapKey, p);
-            }
-          }
-        }
-      }
-
-      for (const pop of popularityEntries) {
-        if (!pop || !pop.name) continue;
-        let lat = Number(pop.lat);
-        let lng = Number(pop.lng);
-        if (!Number.isFinite(lat) || !Number.isFinite(lng) || pop.lat == null || pop.lng == null) {
-          const match = placeLookup.get(`${String(pop.type || '').trim()}::${String(pop.name).trim()}`);
-          if (!match) continue;
-          lat = Number(match.lat);
-          lng = Number(match.lng);
-        }
-        if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
-
-        const name = String(pop.label || pop.name).trim();
-        entries.push({
-          id: `metro-place:${key}:${lat.toFixed(5)},${lng.toFixed(5)}`,
-          kind: 'place',
-          name,
-          districtKey: key,
-          district: dEntry.district,
-          state: dEntry.state,
-          lat,
-          lng,
-          placeKey: `${lat.toFixed(5)},${lng.toFixed(5)}`,
-          popularity: Number(pop.popularity) || 1,
-          subtitle: `Place · ${dEntry.district}, ${dEntry.state}`,
-        });
-      }
-    })
-  );
-
-  entries.sort((a, b) => {
-    if (b.popularity !== a.popularity) return b.popularity - a.popularity;
-    return a.name.localeCompare(b.name);
-  });
-
-  const seen = new Set();
-  const top = [];
-  for (const item of entries) {
-    const key = `${item.districtKey}|${item.placeKey}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    top.push(item);
-    if (top.length >= limit) break;
-  }
-  return top;
-}

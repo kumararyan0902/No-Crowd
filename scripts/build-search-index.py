@@ -11,7 +11,6 @@ Writes (all district identifiers use composite "{stateSlug}/{districtSlug}" keys
   - public/data/search/districts.json
   - public/data/search/cities.json
   - public/data/search/places-{letter}.json   (a-z and other)
-  - public/data/search/metros.json
 
 Usage:
   D:\\Projects\\osm-data\\venv\\Scripts\\python.exe scripts\\build-search-index.py
@@ -64,14 +63,14 @@ PLACE_ALT_NAMES: dict[tuple[str, str], list[str]] = {
     ],
 }
 
-# Verified Kolkata metropolitan area districts (survives index rebuilds even though
-# OSM's Kolkata place=city polygon covers only the central district).
-KOLKATA_METRO_DISTRICTS: list[str] = [
-    "west-bengal/kolkata",
-    "west-bengal/howrah",
-    "west-bengal/north-24-parganas",
-    "west-bengal/south-24-parganas",
-]
+# Cities omitted from cities.json so typing "Mumbai" shows only the two
+# Mumbai District rows ("Mumbai City" and "Mumbai Suburban").
+EXCLUDED_CITY_KEYS: frozenset[tuple[str, str]] = frozenset(
+    {
+        ("mumbai", "maharashtra/mumbai-suburban"),
+        ("mumbai", "maharashtra/mumbai-city"),
+    }
+)
 
 # Verified alternative spellings keyed by "{stateSlug}/{districtSlug}".
 # Includes all entries from src/data/districtAliases.js plus common former/English spellings.
@@ -514,101 +513,13 @@ def main() -> None:
     city_rows = sorted(
         (
             {k: v for k, v in row.items() if k != "population"}
-            for row in best_cities.values()
+            for key, row in best_cities.items()
+            if key not in EXCLUDED_CITY_KEYS
         ),
         key=lambda r: (-r["popularity"], normalize_text(r["name"]), r["districtKey"]),
     )
 
-    # 3. Inspect OSM city boundary areas crossing multiple districts for metros.json
-    detected_metros: dict[str, dict] = {}
-    print("\n=== MULTI-DISTRICT CITY AREAS IN OSM ===")
-    for area_item in handler.city_areas:
-        geom = extract_polygonal(wkb.loads(area_item["wkb"]))
-        if geom is None or geom.area <= 0:
-            continue
-        cands = tree.query(geom)
-        overlapping: list[tuple[str, float, float]] = []
-        for idx_raw in cands:
-            idx = int(idx_raw)
-            d_geom = active_geoms[idx]
-            if d_geom is None or not geom.intersects(d_geom):
-                continue
-            inter_area = geom.intersection(d_geom).area
-            share_of_city = inter_area / geom.area
-            share_of_dist = inter_area / d_geom.area if d_geom.area > 0 else 0.0
-            if share_of_city >= 0.03 or share_of_dist >= 0.05:
-                overlapping.append((active_keys[idx], share_of_city, share_of_dist))
-        if len(overlapping) >= 2:
-            overlapping.sort(key=lambda x: -x[1])
-            print(
-                f"  {area_item['name']} (admin={area_item['admin_level']}): "
-                + ", ".join(f"{k} (city:{sc*100:.1f}%, dist:{sd*100:.1f}%)" for k, sc, sd in overlapping)
-            )
-            norm = normalize_text(area_item["name"])
-            if norm not in detected_metros:
-                detected_metros[norm] = {
-                    "name": area_item["name"],
-                    "altNames": area_item["altNames"],
-                    "districts": sorted(k for k, _, _ in overlapping),
-                }
-
-    # Ensure mandatory metros from the plan exist and every key is verified against index.json.
-    delhi_keys = sorted(k for k in active_keys if k.startswith("delhi/"))
-    metros_by_name: dict[str, dict] = {
-        "mumbai": {
-            "name": "Mumbai",
-            "altNames": ["Bombay"],
-            "districts": ["maharashtra/mumbai-city", "maharashtra/mumbai-suburban"],
-            "state": "Maharashtra",
-            "popularity": 100,
-        },
-        "delhi": {
-            "name": "Delhi",
-            "altNames": ["Dilli", "NCT of Delhi"],
-            "districts": delhi_keys,
-            "state": "Delhi",
-            "popularity": 100,
-        },
-        "kolkata": {
-            "name": "Kolkata",
-            "altNames": ["Calcutta"],
-            "districts": sorted(
-                set(
-                    KOLKATA_METRO_DISTRICTS
-                    + detected_metros.get("kolkata", {}).get("districts", [])
-                )
-            ),
-            "state": "West Bengal",
-            "popularity": 99,
-        },
-    }
-
-    for norm, meta in detected_metros.items():
-        if norm in metros_by_name or norm in ("new delhi", "greater mumbai", "brihanmumbai"):
-            continue
-        # Only add genuine cities crossing multiple district outlines.
-        states = sorted({districts[k]["state"] for k in meta["districts"] if k in districts})
-        metros_by_name[norm] = {
-            "name": meta["name"],
-            "altNames": meta["altNames"],
-            "districts": meta["districts"],
-            "state": ", ".join(states),
-            "popularity": 90,
-        }
-
-    # Verify every district key against index.json.
-    metro_rows = []
-    for meta in metros_by_name.values():
-        verified = [k for k in meta["districts"] if k in districts and k not in HIDDEN_DISTRICT_KEYS]
-        if len(verified) != len(meta["districts"]):
-            missing = set(meta["districts"]) - set(verified)
-            raise SystemExit(f"Metro {meta['name']} references invalid district keys: {missing}")
-        meta["districts"] = sorted(verified)
-        meta["altNames"] = dedup_alt_names(meta["name"], meta.get("altNames", []))
-        metro_rows.append(meta)
-    metro_rows.sort(key=lambda r: (-r["popularity"], normalize_text(r["name"])))
-
-    # 4. Popular places split by first letter
+    # 3. Popular places split by first letter
     place_buckets, total_places = build_places_index(districts)
 
     # Clear old search output files before writing fresh buckets.
@@ -624,10 +535,6 @@ def main() -> None:
     atomic_write_text(
         SEARCH_DIR / "cities.json",
         json.dumps(city_rows, separators=(",", ":"), ensure_ascii=False),
-    )
-    atomic_write_text(
-        SEARCH_DIR / "metros.json",
-        json.dumps(metro_rows, separators=(",", ":"), ensure_ascii=False),
     )
     for letter, rows in sorted(place_buckets.items()):
         atomic_write_text(
@@ -645,9 +552,6 @@ def main() -> None:
         f"Places: {total_places} across {len(place_buckets)} buckets "
         f"({sum((SEARCH_DIR / f'places-{l}.json').stat().st_size for l in place_buckets):,} B total)"
     )
-    print(f"Metros ({len(metro_rows)}):")
-    for m in metro_rows:
-        print(f"  - {m['name']}: {len(m['districts'])} districts -> {m['districts']}")
 
     print("\n=== KEY TERM CHECKS ===")
     for name_q in ("durgapur", "asansol", "bengaluru", "kolkata"):

@@ -12,6 +12,17 @@ import {
   isValidPolygonClick,
 } from "../utils/neighbourLabelPlacement";
 import {
+  clearNeighbourHoverState,
+  computeSafeMaxBounds,
+  findNeighbourAtLngLat,
+  getBoundsMidpoint,
+  getFitPadding,
+  getNeighbourSlideDurationMs,
+  getSearchFlightDurationMs,
+  getVisibleCenterOffset,
+  setNeighbourHoverState,
+} from "../utils/mapCamera";
+import {
   getCrowdLevel,
   MAX_GLOW_PLACES_PER_CATEGORY,
   selectHeatmapGlowPlaces,
@@ -269,16 +280,31 @@ const MAP_STYLES = {
   },
 };
 
-function getFitPadding(width) {
-  return width >= 1024
-    ? { top: 90, right: 300, bottom: 70, left: 40 }
-    : { top: 170, right: 16, bottom: 120, left: 16 };
+function bboxArrayToBounds(bbox) {
+  if (!Array.isArray(bbox) || bbox.length !== 4) return null;
+  const [south, west, north, east] = bbox.map(Number);
+  if (
+    !Number.isFinite(south) ||
+    !Number.isFinite(west) ||
+    !Number.isFinite(north) ||
+    !Number.isFinite(east)
+  ) {
+    return null;
+  }
+  return [
+    [west, south],
+    [east, north],
+  ];
 }
 
-function applyDistrictCameraAndBounds(map, bboxBounds, { resetView }) {
+function applyDistrictCameraAndBounds(
+  map,
+  bboxBounds,
+  { resetView, lockOnly = false } = {},
+) {
   const container = map.getContainer();
   if (!container || container.clientWidth === 0 || container.clientHeight === 0)
-    return;
+    return null;
 
   // Release previous district constraints first so small->large switches never clamp
   map.setMaxBounds(null);
@@ -289,12 +315,12 @@ function applyDistrictCameraAndBounds(map, bboxBounds, { resetView }) {
     padding,
     maxZoom: 13,
   });
-  if (!fitCam) return;
+  if (!fitCam) return null;
 
   const prevCenter = map.getCenter();
   const prevZoom = map.getZoom();
 
-  // Compute exact visible geo-bounds at fitCam
+  // Compute exact visible geo-bounds at fitCam (active district only, never neighbours)
   map.jumpTo({
     center: fitCam.center,
     zoom: fitCam.zoom,
@@ -302,28 +328,21 @@ function applyDistrictCameraAndBounds(map, bboxBounds, { resetView }) {
     pitch: 0,
   });
   const fitVisible = map.getBounds();
-  const spanLng = Math.max(fitVisible.getEast() - fitVisible.getWest(), 0.01);
-  const spanLat = Math.max(fitVisible.getNorth() - fitVisible.getSouth(), 0.01);
-  // 25% buffer lets users pan comfortably to edge spots without dragging district away into void
-  const padLng = spanLng * 0.25;
-  const padLat = spanLat * 0.25;
-  const safeMaxBounds = [
-    [
-      Math.max(-180, fitVisible.getWest() - padLng),
-      Math.max(-85, fitVisible.getSouth() - padLat),
-    ],
-    [
-      Math.min(180, fitVisible.getEast() + padLng),
-      Math.min(85, fitVisible.getNorth() + padLat),
-    ],
-  ];
+  const safeMaxBounds = computeSafeMaxBounds(fitVisible);
 
-  // Lock zoom-out and panning bounds
+  // Lock zoom-out and panning bounds to the active district
   map.setMinZoom(fitCam.zoom);
   map.setMaxBounds(safeMaxBounds);
 
-  // Preserve user's zoomed-in viewport on resize when still valid; always frame on new district load
-  if (!resetView && prevZoom > fitCam.zoom) {
+  // Preserve current viewport when locking after a slide/flight or resizing while zoomed in
+  if (lockOnly) {
+    map.jumpTo({
+      center: prevCenter,
+      zoom: Math.max(prevZoom, fitCam.zoom),
+      bearing: 0,
+      pitch: 0,
+    });
+  } else if (!resetView && prevZoom > fitCam.zoom) {
     map.jumpTo({
       center: prevCenter,
       zoom: prevZoom,
@@ -331,6 +350,7 @@ function applyDistrictCameraAndBounds(map, bboxBounds, { resetView }) {
       pitch: 0,
     });
   }
+  return { fitCam, safeMaxBounds };
 }
 
 function getWithinBoundaryGeoJson(geojson) {
@@ -394,6 +414,7 @@ export default function CrowdMap({
   panRequest,
   tempPin = null,
   neighboursData = [],
+  focusedNeighbourKey = null,
   onSelectNeighbour,
   onSelectHotspot,
   onHoverHotspot,
@@ -449,12 +470,40 @@ export default function CrowdMap({
     onSelectNeighbour,
   };
 
+  const districtRef = useRef(district);
+  districtRef.current = district;
   const neighboursDataRef = useRef(neighboursData);
   neighboursDataRef.current = neighboursData;
   const hoveredNeighbourKeyRef = useRef(null);
+  const focusedNeighbourKeyRef = useRef(focusedNeighbourKey);
+  focusedNeighbourKeyRef.current = focusedNeighbourKey;
+  const isCameraTransitionRef = useRef(false);
+  const activeFlyNonceRef = useRef(null);
   const pointerDownRef = useRef({ x: NaN, y: NaN, hadMultiTouch: false });
   const crossFadeFrameRef = useRef(null);
   const prevDistrictKeyForFadeRef = useRef(null);
+
+  const syncHoveredNeighbourDom = (key) => {
+    if (containerRef.current) {
+      containerRef.current.dataset.hoveredNeighbour = key || "";
+    }
+  };
+
+  const applyNeighbourHover = (map, nextKey) => {
+    const changed = setNeighbourHoverState(
+      map,
+      hoveredNeighbourKeyRef,
+      nextKey,
+      "neighbour-source",
+    );
+    syncHoveredNeighbourDom(hoveredNeighbourKeyRef.current);
+    return changed;
+  };
+
+  const clearNeighbourHover = (map) => {
+    clearNeighbourHoverState(map, hoveredNeighbourKeyRef, "neighbour-source");
+    syncHoveredNeighbourDom("");
+  };
 
   const activeHotspotRef = useRef(activeHotspot);
   activeHotspotRef.current = activeHotspot;
@@ -624,7 +673,6 @@ export default function CrowdMap({
       );
     }
 
-    const hoveredKey = hoveredNeighbourKeyRef.current || "";
     if (map.getLayer("neighbour-fill")) {
       map.setPaintProperty(
         "neighbour-fill",
@@ -633,7 +681,7 @@ export default function CrowdMap({
       );
       map.setPaintProperty("neighbour-fill", "fill-opacity", [
         "case",
-        ["==", ["get", "districtKey"], hoveredKey],
+        ["boolean", ["feature-state", "hover"], false],
         activeStyle.neighbourHoverFillOpacity,
         0,
       ]);
@@ -641,13 +689,13 @@ export default function CrowdMap({
     if (map.getLayer("neighbour-outline")) {
       map.setPaintProperty("neighbour-outline", "line-color", [
         "case",
-        ["==", ["get", "districtKey"], hoveredKey],
+        ["boolean", ["feature-state", "hover"], false],
         activeStyle.neighbourHoverLineColor,
         activeStyle.neighbourLineColor,
       ]);
       map.setPaintProperty("neighbour-outline", "line-width", [
         "case",
-        ["==", ["get", "districtKey"], hoveredKey],
+        ["boolean", ["feature-state", "hover"], false],
         2.2,
         1.25,
       ]);
@@ -949,6 +997,7 @@ export default function CrowdMap({
       map.addSource("neighbour-source", {
         type: "geojson",
         data: EMPTY_FEATURE_COLLECTION,
+        promoteId: "districtKey",
       });
       map.addLayer({
         id: "neighbour-fill",
@@ -956,7 +1005,12 @@ export default function CrowdMap({
         source: "neighbour-source",
         paint: {
           "fill-color": activeStyle.neighbourHoverFillColor,
-          "fill-opacity": 0,
+          "fill-opacity": [
+            "case",
+            ["boolean", ["feature-state", "hover"], false],
+            activeStyle.neighbourHoverFillOpacity,
+            0,
+          ],
         },
       });
       map.addLayer({
@@ -964,8 +1018,18 @@ export default function CrowdMap({
         type: "line",
         source: "neighbour-source",
         paint: {
-          "line-color": activeStyle.neighbourLineColor,
-          "line-width": 1.25,
+          "line-color": [
+            "case",
+            ["boolean", ["feature-state", "hover"], false],
+            activeStyle.neighbourHoverLineColor,
+            activeStyle.neighbourLineColor,
+          ],
+          "line-width": [
+            "case",
+            ["boolean", ["feature-state", "hover"], false],
+            2.2,
+            1.25,
+          ],
         },
       });
       map.addSource("neighbour-labels-source", {
@@ -1473,11 +1537,18 @@ export default function CrowdMap({
       if (!desktopHoverEnabledRef.current) {
         resetHoverState();
         clearCloseTimer();
+        if (!focusedNeighbourKeyRef.current) {
+          clearNeighbourHover(map);
+        }
       }
     };
     updateCapabilities();
 
     const handleWindowPointerMove = (e) => {
+      if (e.pointerType === "touch") {
+        clearNeighbourHover(map);
+        return;
+      }
       if (!desktopHoverEnabledRef.current || viewModeRef.current !== "district")
         return;
 
@@ -1502,61 +1573,43 @@ export default function CrowdMap({
         hoverCandidateIdRef.current = null;
         lastRestPointerRef.current = null;
         canvas.style.cursor = "";
+        if (!focusedNeighbourKeyRef.current) clearNeighbourHover(map);
         return;
       }
 
       if (!isOnMapCanvas) {
         resetHoverState();
         scheduleHoverClose();
+        if (!focusedNeighbourKeyRef.current) clearNeighbourHover(map);
         return;
       }
 
       evaluatePointer(pointer);
 
-      // Neighbour polygon hover (place dot cursor always wins)
-      if (!isDraggingRef.current && !isMapMovingRef.current) {
-        const dotHit = pickHoverTarget(pointer, getProjectedPoints(), HIT_RADIUS);
-        const setNeighbourHover = (nextKey) => {
-          if (hoveredNeighbourKeyRef.current === nextKey) return;
-          hoveredNeighbourKeyRef.current = nextKey;
-          const activeStyle = MAP_STYLES[themeRef.current] || MAP_STYLES.brutalist;
-          const matchKey = nextKey || "";
-          if (map.getLayer("neighbour-fill")) {
-            map.setPaintProperty("neighbour-fill", "fill-opacity", [
-              "case",
-              ["==", ["get", "districtKey"], matchKey],
-              activeStyle.neighbourHoverFillOpacity,
-              0,
-            ]);
-          }
-          if (map.getLayer("neighbour-outline")) {
-            map.setPaintProperty("neighbour-outline", "line-color", [
-              "case",
-              ["==", ["get", "districtKey"], matchKey],
-              activeStyle.neighbourHoverLineColor,
-              activeStyle.neighbourLineColor,
-            ]);
-            map.setPaintProperty("neighbour-outline", "line-width", [
-              "case",
-              ["==", ["get", "districtKey"], matchKey],
-              2.2,
-              1.25,
-            ]);
-          }
-        };
+      // Neighbour polygon hover (place dot cursor always wins; feature-state by stable state/district ID)
+      if (isDraggingRef.current || isMapMovingRef.current) {
+        if (!focusedNeighbourKeyRef.current) clearNeighbourHover(map);
+        return;
+      }
 
-        if (dotHit) {
-          setNeighbourHover(null);
-        } else if (map.getLayer("neighbour-fill")) {
-          const nbHits = map.queryRenderedFeatures(pointer, {
-            layers: ["neighbour-fill"],
-          });
-          const hitKey = nbHits[0]?.properties?.districtKey || null;
-          setNeighbourHover(hitKey);
-          if (hitKey) {
-            canvas.style.cursor = "pointer";
-          }
-        }
+      const dotHit = pickHoverTarget(pointer, getProjectedPoints(), HIT_RADIUS);
+      if (dotHit) {
+        if (!focusedNeighbourKeyRef.current) clearNeighbourHover(map);
+        return;
+      }
+
+      const lngLat = map.unproject([pointer.x, pointer.y]);
+      const hitKey = findNeighbourAtLngLat(
+        lngLat.lat,
+        lngLat.lng,
+        districtRef.current?.boundary_geojson,
+        neighboursDataRef.current,
+      );
+      if (hitKey) {
+        applyNeighbourHover(map, hitKey);
+        canvas.style.cursor = "pointer";
+      } else if (!focusedNeighbourKeyRef.current) {
+        clearNeighbourHover(map);
       }
     };
 
@@ -1566,10 +1619,26 @@ export default function CrowdMap({
         y: e.clientY,
         hadMultiTouch: false,
       };
+      if (e.pointerType === "touch") {
+        clearNeighbourHover(map);
+      }
     };
     const handleCanvasTouchStart = (e) => {
       if (e.touches && e.touches.length > 1) {
         pointerDownRef.current.hadMultiTouch = true;
+      }
+      clearNeighbourHover(map);
+    };
+    const handleCanvasPointerLeave = () => {
+      if (!focusedNeighbourKeyRef.current) {
+        clearNeighbourHover(map);
+      }
+      map.getCanvas().style.cursor = "";
+    };
+    const handleDocumentMouseLeave = () => {
+      resetHoverState();
+      if (!focusedNeighbourKeyRef.current) {
+        clearNeighbourHover(map);
       }
     };
     const canvasEl = map.getCanvas();
@@ -1579,15 +1648,23 @@ export default function CrowdMap({
     canvasEl?.addEventListener("touchstart", handleCanvasTouchStart, {
       passive: true,
     });
+    canvasEl?.addEventListener("pointerleave", handleCanvasPointerLeave, {
+      passive: true,
+    });
+    canvasEl?.addEventListener("pointercancel", handleCanvasPointerLeave, {
+      passive: true,
+    });
 
     const handleWindowBlur = () => {
       resetHoverState();
       clearCloseTimer();
+      clearNeighbourHover(map);
     };
 
     window.addEventListener("pointermove", handleWindowPointerMove, {
       passive: true,
     });
+    document.addEventListener("mouseleave", handleDocumentMouseLeave);
     window.addEventListener("resize", updateCapabilities);
     window.addEventListener("blur", handleWindowBlur);
     hoverMedia?.addEventListener?.("change", updateCapabilities);
@@ -1595,6 +1672,7 @@ export default function CrowdMap({
     map.on("dragstart", () => {
       isDraggingRef.current = true;
       resetHoverState();
+      clearNeighbourHover(map);
     });
     map.on("dragend", () => {
       isDraggingRef.current = false;
@@ -1603,10 +1681,12 @@ export default function CrowdMap({
     map.on("movestart", () => {
       isMapMovingRef.current = true;
       resetHoverState();
+      clearNeighbourHover(map);
     });
     map.on("zoomstart", () => {
       isMapMovingRef.current = true;
       resetHoverState();
+      clearNeighbourHover(map);
     });
     const updateNeighbourLabels = () => {
       const labelSrc = map.getSource("neighbour-labels-source");
@@ -1699,13 +1779,15 @@ export default function CrowdMap({
         upY: origEv?.clientY,
         hadMultiTouch: pointerDownRef.current.hadMultiTouch,
       });
-      if (clickAllowed && map.getLayer("neighbour-fill")) {
-        const nbHits = map.queryRenderedFeatures(e.point, {
-          layers: ["neighbour-fill"],
-        });
-        const hitKey = nbHits[0]?.properties?.districtKey;
+      if (clickAllowed) {
+        const hitKey = findNeighbourAtLngLat(
+          e.lngLat.lat,
+          e.lngLat.lng,
+          districtRef.current?.boundary_geojson,
+          neighboursDataRef.current,
+        );
         if (hitKey) {
-          hoveredNeighbourKeyRef.current = null;
+          clearNeighbourHover(map);
           callbacksRef.current.onSelectNeighbour?.(hitKey);
           return;
         }
@@ -1751,11 +1833,14 @@ export default function CrowdMap({
               ) {
                 return;
               }
-              if (bboxBoundsRef.current) {
+              if (bboxBoundsRef.current && !isCameraTransitionRef.current) {
                 map.resize();
                 applyDistrictCameraAndBounds(map, bboxBoundsRef.current, {
                   resetView: false,
                 });
+                if (containerRef.current) {
+                  containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+                }
               }
             }, 120);
           })
@@ -1781,7 +1866,10 @@ export default function CrowdMap({
       }
       canvasEl?.removeEventListener("pointerdown", handleCanvasPointerDown);
       canvasEl?.removeEventListener("touchstart", handleCanvasTouchStart);
+      canvasEl?.removeEventListener("pointerleave", handleCanvasPointerLeave);
+      canvasEl?.removeEventListener("pointercancel", handleCanvasPointerLeave);
       window.removeEventListener("pointermove", handleWindowPointerMove);
+      document.removeEventListener("mouseleave", handleDocumentMouseLeave);
       window.removeEventListener("resize", updateCapabilities);
       window.removeEventListener("blur", handleWindowBlur);
       hoverMedia?.removeEventListener?.("change", updateCapabilities);
@@ -1821,8 +1909,13 @@ export default function CrowdMap({
         bboxBoundsRef.current = bboxBounds;
         const flyReq = flyToTargetRef.current;
         const hasPendingCustomCam =
-          flyReq &&
-          (Number.isFinite(Number(flyReq.zoom)) || flyReq.keepZoom === true);
+          isCameraTransitionRef.current ||
+          (flyReq &&
+            (Number.isFinite(Number(flyReq.zoom)) ||
+              flyReq.keepZoom === true ||
+              flyReq.mode === "ease" ||
+              flyReq.mode === "district-fit" ||
+              flyReq.mode === "search-fly"));
         if (!hasPendingCustomCam) {
           applyDistrictCameraAndBounds(map, bboxBounds, { resetView: true });
           if (containerRef.current) {
@@ -2181,7 +2274,8 @@ export default function CrowdMap({
     onScreenPointChange?.({ x: pt.x, y: pt.y });
   }, [isStyleReady, activeHotspot, onScreenPointChange]);
 
-  // Populate direct neighbour outlines and visible labels (direct neighbours only)
+  // Populate direct neighbour outlines and visible labels (direct neighbours only).
+  // Always clears all feature-state hover flags before replacing GeoJSON data (A, G).
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !isStyleReady) return;
@@ -2189,19 +2283,7 @@ export default function CrowdMap({
     const labelSrc = map.getSource("neighbour-labels-source");
     if (!nbSrc || !labelSrc) return;
 
-    hoveredNeighbourKeyRef.current = null;
-    const activeStyle = MAP_STYLES[themeRef.current] || MAP_STYLES.brutalist;
-    if (map.getLayer("neighbour-fill")) {
-      map.setPaintProperty("neighbour-fill", "fill-opacity", 0);
-    }
-    if (map.getLayer("neighbour-outline")) {
-      map.setPaintProperty(
-        "neighbour-outline",
-        "line-color",
-        activeStyle.neighbourLineColor,
-      );
-      map.setPaintProperty("neighbour-outline", "line-width", 1.25);
-    }
+    clearNeighbourHover(map);
 
     if (viewMode !== "district" || !Array.isArray(neighboursData) || neighboursData.length === 0) {
       nbSrc.setData(EMPTY_FEATURE_COLLECTION);
@@ -2210,9 +2292,10 @@ export default function CrowdMap({
     }
 
     const polyFeatures = neighboursData
-      .filter((nb) => nb?.boundary_geojson)
+      .filter((nb) => nb?.boundary_geojson && nb?.districtKey)
       .map((nb) => ({
         type: "Feature",
+        id: nb.districtKey,
         properties: {
           districtKey: nb.districtKey,
           district: nb.district,
@@ -2247,7 +2330,18 @@ export default function CrowdMap({
       });
     }
     labelSrc.setData({ type: "FeatureCollection", features: labelFeatures });
-  }, [isStyleReady, viewMode, neighboursData]);
+  }, [isStyleReady, viewMode, neighboursData, district?.state_name, district?.district_name]);
+
+  // Sync keyboard focus from NeighbourNavList so only the focused neighbour highlights (A.2).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady || viewMode !== "district") return;
+    if (focusedNeighbourKey) {
+      applyNeighbourHover(map, focusedNeighbourKey);
+    } else {
+      clearNeighbourHover(map);
+    }
+  }, [isStyleReady, viewMode, focusedNeighbourKey]);
 
   // Cross-fade dots (250 ms; instant when prefers-reduced-motion) on district switch
   useEffect(() => {
@@ -2317,7 +2411,7 @@ export default function CrowdMap({
     }
   }, [isStyleReady, tempPin]);
 
-  // Fly to a place or city selected from the side panel / sheet / search (duration <= 1200 ms)
+  // Camera transitions for neighbour clicks (B, H.4, I) and search (C, E, H, I).
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !isStyleReady || !flyToTarget) return;
@@ -2325,6 +2419,121 @@ export default function CrowdMap({
       typeof window !== "undefined" &&
       window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches,
     );
+    const flyNonce = flyToTarget.nonce ?? Date.now();
+    activeFlyNonceRef.current = flyNonce;
+    const padding = getFitPadding(window.innerWidth);
+    const visibleOffset = getVisibleCenterOffset(window.innerWidth);
+
+    const recordZoom = () => {
+      if (containerRef.current) {
+        containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
+      }
+    };
+    const lockBoundsAfterMove = (fallbackBounds) => {
+      if (activeFlyNonceRef.current !== flyNonce) return;
+      isCameraTransitionRef.current = false;
+      const boundsToLock = fallbackBounds || bboxBoundsRef.current;
+      if (boundsToLock) {
+        applyDistrictCameraAndBounds(map, boundsToLock, {
+          resetView: false,
+          lockOnly: true,
+        });
+      }
+      recordZoom();
+    };
+
+    map.stop();
+    clearNeighbourHover(map);
+
+    if (flyToTarget.mode === "ease") {
+      const targetBounds = bboxArrayToBounds(flyToTarget.bbox) || bboxBoundsRef.current;
+      const currentZoom = map.getZoom();
+      map.setMaxBounds(null);
+      map.setMinZoom(0);
+      const fitCam = targetBounds
+        ? map.cameraForBounds(targetBounds, { padding, maxZoom: 13 })
+        : null;
+      const slideZoom = fitCam ? Math.max(currentZoom, fitCam.zoom) : currentZoom;
+      const targetCenter =
+        getBoundsMidpoint(targetBounds) || [
+          Number(flyToTarget.lng),
+          Number(flyToTarget.lat),
+        ];
+
+      const duration = getNeighbourSlideDurationMs(reduced);
+      isCameraTransitionRef.current = true;
+      let finished = false;
+      const onEaseEnd = () => {
+        if (finished) return;
+        finished = true;
+        lockBoundsAfterMove(targetBounds);
+      };
+      map.once("moveend", onEaseEnd);
+      map.easeTo({
+        center: targetCenter,
+        zoom: slideZoom,
+        offset: visibleOffset,
+        duration,
+        essential: true,
+      });
+      if (duration === 0 && !map.isMoving() && !finished) {
+        onEaseEnd();
+      }
+      return () => {
+        finished = true;
+        map.off("moveend", onEaseEnd);
+        if (activeFlyNonceRef.current === flyNonce) {
+          isCameraTransitionRef.current = false;
+        }
+      };
+    }
+
+    if (flyToTarget.mode === "district-fit") {
+      const targetBounds = bboxArrayToBounds(flyToTarget.bbox) || bboxBoundsRef.current;
+      const prevCenter = map.getCenter();
+      map.setMaxBounds(null);
+      map.setMinZoom(0);
+      const fitCam = targetBounds
+        ? map.cameraForBounds(targetBounds, { padding, maxZoom: 13 })
+        : null;
+      const targetCenter = fitCam
+        ? [fitCam.center.lng, fitCam.center.lat]
+        : [Number(flyToTarget.lng), Number(flyToTarget.lat)];
+      const targetZoom = fitCam ? fitCam.zoom : INITIAL_ZOOM;
+      const distKm = haversineKm(
+        prevCenter.lat,
+        prevCenter.lng,
+        targetCenter[1],
+        targetCenter[0],
+      );
+      const duration = getSearchFlightDurationMs(distKm, reduced);
+
+      isCameraTransitionRef.current = true;
+      let finished = false;
+      const onFitEnd = () => {
+        if (finished) return;
+        finished = true;
+        lockBoundsAfterMove(targetBounds);
+      };
+      map.once("moveend", onFitEnd);
+      map.flyTo({
+        center: targetCenter,
+        zoom: targetZoom,
+        duration,
+        essential: true,
+      });
+      if (duration === 0 && !map.isMoving() && !finished) {
+        onFitEnd();
+      }
+      return () => {
+        finished = true;
+        map.off("moveend", onFitEnd);
+        if (activeFlyNonceRef.current === flyNonce) {
+          isCameraTransitionRef.current = false;
+        }
+      };
+    }
+
     const keepZoom = flyToTarget.keepZoom === true;
     const hasExplicitZoom =
       flyToTarget.zoom !== undefined &&
@@ -2335,46 +2544,6 @@ export default function CrowdMap({
       : hasExplicitZoom
       ? Number(flyToTarget.zoom)
       : Math.max(map.getZoom(), Number(flyToTarget.minZoom) || 12);
-
-    const recordZoom = () => {
-      if (containerRef.current) {
-        containerRef.current.dataset.mapZoom = map.getZoom().toFixed(2);
-      }
-    };
-    map.once("moveend", recordZoom);
-    map.stop();
-
-    if (flyToTarget.mode === "ease") {
-      // Clear old maxBounds so easeTo slides smoothly to the neighbour at current zoom.
-      map.setMaxBounds(null);
-      map.setMinZoom(0);
-      const onEaseEnd = () => {
-        recordZoom();
-        if (bboxBoundsRef.current) {
-          const [[w, s], [e, n]] = bboxBoundsRef.current;
-          const spanLng = Math.max(e - w, 0.05);
-          const spanLat = Math.max(n - s, 0.05);
-          map.setMaxBounds([
-            [Math.max(-180, w - spanLng * 1.2), Math.max(-85, s - spanLat * 1.2)],
-            [Math.min(180, e + spanLng * 1.2), Math.min(85, n + spanLat * 1.2)],
-          ]);
-        }
-      };
-      map.once("moveend", onEaseEnd);
-      map.easeTo({
-        center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
-        zoom: targetZoom,
-        duration: reduced ? 0 : Math.min(800, Number(flyToTarget.duration) || 800),
-        essential: true,
-      });
-      if (reduced) {
-        onEaseEnd();
-      }
-      return () => {
-        map.off("moveend", onEaseEnd);
-        map.off("moveend", recordZoom);
-      };
-    }
 
     if (flyToTarget.mobileFly) {
       const vh =
@@ -2404,21 +2573,58 @@ export default function CrowdMap({
       return () => {
         settled = true;
         map.off("moveend", onMoveEnd);
-        map.off("moveend", recordZoom);
       };
     }
 
+    const prevCenter = map.getCenter();
+    const targetLat = Number(flyToTarget.lat);
+    const targetLng = Number(flyToTarget.lng);
+    const distKm = haversineKm(
+      prevCenter.lat,
+      prevCenter.lng,
+      targetLat,
+      targetLng,
+    );
+    const isSearchFly = flyToTarget.mode === "search-fly";
+    const duration =
+      isSearchFly && !flyToTarget.fromLanding
+        ? getSearchFlightDurationMs(distKm, reduced)
+        : reduced
+        ? 0
+        : 900;
+
+    if (isSearchFly) {
+      map.setMaxBounds(null);
+      map.setMinZoom(0);
+    }
+    isCameraTransitionRef.current = isSearchFly;
+    let finished = false;
+    const onFlyEnd = () => {
+      if (finished) return;
+      finished = true;
+      if (isSearchFly) {
+        lockBoundsAfterMove(bboxArrayToBounds(flyToTarget.bbox));
+      } else {
+        recordZoom();
+      }
+    };
+    map.once("moveend", onFlyEnd);
     map.flyTo({
-      center: [Number(flyToTarget.lng), Number(flyToTarget.lat)],
+      center: [targetLng, targetLat],
       zoom: targetZoom,
-      duration: reduced ? 0 : 900,
+      ...(flyToTarget.centerOffset ? { offset: visibleOffset } : {}),
+      duration,
       essential: true,
     });
-    if (!map.isMoving()) {
-      recordZoom();
+    if (duration === 0 && !map.isMoving() && !finished) {
+      onFlyEnd();
     }
     return () => {
-      map.off("moveend", recordZoom);
+      finished = true;
+      map.off("moveend", onFlyEnd);
+      if (activeFlyNonceRef.current === flyNonce) {
+        isCameraTransitionRef.current = false;
+      }
     };
   }, [isStyleReady, flyToTarget]);
 
