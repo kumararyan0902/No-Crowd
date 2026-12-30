@@ -232,11 +232,11 @@ const STYLES = {
       color: 'var(--cream)',
     },
     mobileDatetimeTextStyle: {
-      fontFamily: 'var(--font-mono)',
+      fontFamily: 'var(--font-button)',
       fontSize: '0.875rem',
-      fontWeight: 600,
+      fontWeight: 500,
       textTransform: 'uppercase',
-      letterSpacing: 0,
+      letterSpacing: '0.03em',
       lineHeight: 1.2,
       color: 'var(--cream)',
       whiteSpace: 'nowrap',
@@ -1378,7 +1378,15 @@ export default function CommandPill({
                 >
                   <span className="inline-flex items-center gap-2 min-w-0">
                     <Calendar size={15} aria-hidden="true" className="shrink-0" />
-                    <span className="tabular-nums truncate">
+                    <span
+                      className="tabular-nums truncate"
+                      style={{
+                        fontFamily: s.mobileDatetimeTextStyle.fontFamily,
+                        fontWeight: s.mobileDatetimeTextStyle.fontWeight,
+                        fontSize: s.mobileDatetimeTextStyle.fontSize,
+                        letterSpacing: s.mobileDatetimeTextStyle.letterSpacing,
+                      }}
+                    >
                       {`${formatTopBarDateShort(selectedDate)} · ${formatTopBarTime(selectedTime)}`}
                     </span>
                   </span>
@@ -1408,6 +1416,8 @@ export default function CommandPill({
                         style={{
                           ...menuBtnStyle,
                           minHeight: '44px',
+                          fontFamily: s.mobileCategoryTextStyle.fontFamily,
+                          fontWeight: s.mobileCategoryTextStyle.fontWeight,
                           fontSize: '0.75rem',
                           ...(isSelected
                             ? isBrutalist
