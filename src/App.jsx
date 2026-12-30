@@ -98,6 +98,7 @@ export default function App() {
   const [liveAlerts, setLiveAlerts] = useState(null);
   const [sachetAlerts, setSachetAlerts] = useState([]);
   const [activeChip, setActiveChip] = useState(ALL_FILTER);
+  const [trafficVisible, setTrafficVisible] = useState(false);
   const [flyToTarget, setFlyToTarget] = useState(null);
 
   const [activeHotspot, setActiveHotspot] = useState(null);
@@ -1209,6 +1210,10 @@ export default function App() {
           onCardSpotOffscreen={handleMapBackgroundClick}
           onFlyToArrived={handleFlyToArrived}
           onScreenPointChange={setHotspotScreenPoint}
+          activeChip={activeChip}
+          selectedDate={selectedDate}
+          selectedTime={selectedTime}
+          onTrafficVisibilityChange={setTrafficVisible}
         />
       )}
 
@@ -1267,7 +1272,7 @@ export default function App() {
             }
           />
 
-          <CrowdLegend />
+          <CrowdLegend showTrafficLegend={viewMode === 'district' && trafficVisible} />
 
           <PlaceSearch
             onSelectResult={handleSelectSearchResult}

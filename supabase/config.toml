@@ -12,3 +12,6 @@ verify_jwt = false
 
 [functions.submit-suggestion]
 verify_jwt = false
+
+[functions.traffic-tiles]
+verify_jwt = false

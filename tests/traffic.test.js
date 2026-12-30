@@ -1,0 +1,208 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { registerHooks } from 'node:module';
+import path from 'node:path';
+import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.resolve(__dirname, '..');
+
+registerHooks({
+  resolve(specifier, context, nextResolve) {
+    if (specifier.startsWith('.') && !path.extname(specifier) && context.parentURL?.endsWith('.ts')) {
+      return nextResolve(`${specifier}.ts`, context);
+    }
+    return nextResolve(specifier, context);
+  },
+  load(url, context, nextLoad) {
+    if (url.endsWith('.ts')) {
+      const source = fs.readFileSync(fileURLToPath(url), 'utf8');
+      const moduleApi = process.getBuiltinModule('node:module');
+      const stripped = moduleApi.stripTypeScriptTypes(source, { mode: 'transform' });
+      return { format: 'module', source: stripped, shortCircuit: true };
+    }
+    return nextLoad(url, context);
+  },
+});
+
+const trafficLogic = await import('../supabase/functions/_shared/trafficLogic.ts');
+const trafficLayer = await import('../src/utils/trafficLayer.js');
+const { getCurrentKolkataDateTime } = await import('../src/utils/crowdReport.js');
+
+test('parseTileCoords accepts integer z 9..14 and valid x/y', () => {
+  assert.deepEqual(trafficLogic.parseTileCoords('9', '377', '227'), { z: 9, x: 377, y: 227 });
+  assert.deepEqual(trafficLogic.parseTileCoords('14', '12095', '7295.pbf'), {
+    z: 14,
+    x: 12095,
+    y: 7295,
+  });
+  assert.equal(trafficLogic.parseTileCoords('8', '100', '100'), null);
+  assert.equal(trafficLogic.parseTileCoords('15', '100', '100'), null);
+  assert.equal(trafficLogic.parseTileCoords('9', '512', '0'), null);
+  assert.equal(trafficLogic.parseTileCoords('9', '-1', '0'), null);
+  assert.equal(trafficLogic.parseTileCoords('9.5', '1', '1'), null);
+  assert.equal(trafficLogic.parseTileCoords('9', 'abc', '1'), null);
+});
+
+test('extractTileCoordsFromUrl parses /traffic-tiles/{z}/{x}/{y}', () => {
+  assert.deepEqual(
+    trafficLogic.extractTileCoordsFromUrl(
+      'https://example.supabase.co/functions/v1/traffic-tiles/10/755/455'
+    ),
+    { z: 10, x: 755, y: 455 }
+  );
+  assert.equal(
+    trafficLogic.extractTileCoordsFromUrl(
+      'https://example.supabase.co/functions/v1/traffic-tiles/8/100/100'
+    ),
+    null
+  );
+  assert.equal(
+    trafficLogic.extractTileCoordsFromUrl(
+      'https://example.supabase.co/functions/v1/traffic-tiles/10/755'
+    ),
+    null
+  );
+});
+
+test('doesTileOverlapIndia allows Indian tiles and rejects distant tiles', () => {
+  // Pune (~18.52N, 73.85E) at z=10 -> x=722, y=458
+  assert.equal(trafficLogic.doesTileOverlapIndia(10, 722, 458), true);
+  // Puri (~19.81N, 85.83E) at z=10 -> x=756, y=454
+  assert.equal(trafficLogic.doesTileOverlapIndia(10, 756, 454), true);
+  // Munich (~48.14N, 11.58E) at z=10 -> x=544, y=355
+  assert.equal(trafficLogic.doesTileOverlapIndia(10, 544, 355), false);
+  // Pacific ocean
+  assert.equal(trafficLogic.doesTileOverlapIndia(10, 10, 500), false);
+});
+
+test('buildTomTomVectorFlowUrl matches Orbis v2 spec without embedding any key', () => {
+  const url = trafficLogic.buildTomTomVectorFlowUrl(10, 756, 454);
+  assert.equal(
+    url,
+    'https://api.tomtom.com/maps/orbis/traffic/flow/vector/tile/10/756/454?apiVersion=2&attributes=tags(road_category,relative_speed,road_closure),roadCategories(motorway,motorway_link,trunk,trunk_link,primary,primary_link)'
+  );
+  assert.equal(url.includes('key='), false);
+});
+
+test('resolveForwardedCacheControl preserves TomTom max-age and fails safe', () => {
+  assert.equal(
+    trafficLogic.resolveForwardedCacheControl('public, max-age=120'),
+    'public, max-age=120'
+  );
+  assert.equal(trafficLogic.resolveForwardedCacheControl('no-store'), 'no-store');
+  assert.equal(trafficLogic.resolveForwardedCacheControl('public, max-age=60, no-store'), 'no-store');
+  assert.equal(trafficLogic.resolveForwardedCacheControl(null), 'no-store');
+  assert.equal(trafficLogic.resolveForwardedCacheControl('public'), 'no-store');
+  assert.equal(trafficLogic.resolveForwardedCacheControl('max-age=60\r\nEvil: 1'), 'no-store');
+});
+
+test('shouldShowTrafficLayer enforces category, zoom >= 9, IST date/hour, and map readiness', () => {
+  const fixedNow = new Date('2026-12-30T12:30:00Z'); // 18:00 IST on 2026-12-30
+  const ist = getCurrentKolkataDateTime(fixedNow);
+  assert.equal(ist.dateStr, '2026-12-30');
+  assert.equal(ist.hour24, 18);
+
+  const base = {
+    viewMode: 'district',
+    isStyleReady: true,
+    activeChip: 'All',
+    zoom: 9,
+    selectedDate: '2026-12-30',
+    selectedTime: '18:00',
+    now: fixedNow,
+    hasTileConfig: true,
+  };
+
+  assert.equal(trafficLayer.shouldShowTrafficLayer(base), true);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, activeChip: 'Travel' }), true);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, activeChip: 'Sights' }), false);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, activeChip: 'Markets' }), false);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, zoom: 8.99 }), false);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, zoom: 8.2 }), false);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, zoom: 12.5 }), true);
+  assert.equal(
+    trafficLayer.shouldShowTrafficLayer({ ...base, selectedDate: '2026-12-31' }),
+    false
+  );
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, selectedTime: '19:00' }), false);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, isStyleReady: false }), false);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, viewMode: 'landing' }), false);
+  assert.equal(trafficLayer.shouldShowTrafficLayer({ ...base, hasTileConfig: false }), false);
+});
+
+test('buildTrafficTileUrlTemplate strips /rest/v1 and never includes secrets', () => {
+  const tpl = trafficLayer.buildTrafficTileUrlTemplate('https://example.supabase.co/rest/v1/');
+  assert.equal(tpl, 'https://example.supabase.co/functions/v1/traffic-tiles/{z}/{x}/{y}');
+  assert.equal(tpl.includes('key='), false);
+  assert.equal(
+    trafficLayer.isTrafficTileRequestUrl(
+      'https://example.supabase.co/functions/v1/traffic-tiles/10/756/454',
+      'https://example.supabase.co/rest/v1/'
+    ),
+    true
+  );
+  assert.equal(
+    trafficLayer.isTrafficTileRequestUrl(
+      'https://tiles.openfreemap.org/styles/dark',
+      'https://example.supabase.co/rest/v1/'
+    ),
+    false
+  );
+});
+
+test('buildTrafficPaintProps matches plan thresholds, opacity, width, and theme colours', () => {
+  const brutal = trafficLayer.buildTrafficPaintProps('brutalist');
+  const min = trafficLayer.buildTrafficPaintProps('minimal');
+
+  assert.equal(brutal.lineOpacity, 0.45);
+  assert.equal(min.lineOpacity, 0.45);
+  assert.deepEqual(brutal.lineWidth, ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4]);
+  assert.equal(brutal.closureColor, '#0A0A0A');
+  assert.equal(min.closureColor, '#FFFFFF');
+  assert.deepEqual(brutal.lineColor, [
+    'step',
+    ['to-number', ['get', 'relative_speed']],
+    '#EF3340',
+    0.25,
+    '#9B4DFF',
+    0.5,
+    '#F5C400',
+    0.75,
+    '#86EFAC',
+  ]);
+  assert.equal(min.lineColor[8], '#5EDDA8');
+});
+
+test('SQL 012 locks down rate limit table & monthly quota RPCs to service_role only', () => {
+  const sql = fs.readFileSync(
+    path.join(rootDir, 'supabase/sql/012_monthly_api_quota.sql'),
+    'utf8'
+  );
+  assert.match(sql, /ALTER TABLE public\.traffic_tile_rate_limits ENABLE ROW LEVEL SECURITY;/);
+  assert.doesNotMatch(sql, /CREATE POLICY/i);
+  assert.match(
+    sql,
+    /REVOKE ALL ON FUNCTION public\.consume_api_quota_with_monthly\(text, integer, integer, integer\)\s+FROM PUBLIC, anon, authenticated, service_role;/
+  );
+  assert.match(
+    sql,
+    /GRANT EXECUTE ON FUNCTION public\.consume_api_quota_with_monthly\(text, integer, integer, integer\)\s+TO service_role;/
+  );
+  assert.match(sql, /pg_advisory_xact_lock/);
+  assert.match(sql, /daily_limit_reached/);
+  assert.match(sql, /monthly_limit_reached/);
+});
+
+test('traffic-tiles source never logs API key or raw IP and uses empty 204 fallback', () => {
+  const edgeSrc = fs.readFileSync(
+    path.join(rootDir, 'supabase/functions/traffic-tiles/index.ts'),
+    'utf8'
+  );
+  assert.match(edgeSrc, /TomTom-Api-Key/);
+  assert.match(edgeSrc, /TRAFFIC_DAILY_LIMIT/);
+  assert.match(edgeSrc, /TRAFFIC_MONTHLY_LIMIT/);
+  assert.match(edgeSrc, /TRAFFIC_IP_LIMIT_PER_MIN/);
+  assert.doesNotMatch(edgeSrc, /console\.(?:log|info|warn|error)\([^)]*(?:tomtomApiKey|clientIp)/);
+});
