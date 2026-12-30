@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import { UNIFIED_SEARCH_PLACEHOLDER, useUnifiedSearch } from '../hooks/useUnifiedSearch';
 import UnifiedSearchDropdown from './UnifiedSearchDropdown';
+import RecentSearchesList from './RecentSearchesList';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 function prefersReducedMotion() {
@@ -295,6 +296,9 @@ export default function PlaceSearch({
   onSelectResult,
   onSubmitFallback,
   districtKey = '',
+  recentSearches = [],
+  onSelectRecent,
+  onRemoveRecent,
 }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
@@ -332,7 +336,13 @@ export default function PlaceSearch({
   const displayedItems = fallbackItems.length > 0 ? fallbackItems : meetsMinChars ? results : [];
   const showDropdown =
     isOpen && (displayedItems.length > 0 || Boolean(helperMessage));
-  const isActivated = isFocused || showDropdown;
+  const showRecent =
+    isFocused &&
+    !showDropdown &&
+    searchText.trim().length === 0 &&
+    Array.isArray(recentSearches) &&
+    recentSearches.length > 0;
+  const isActivated = isFocused || showDropdown || showRecent;
   const listboxId = 'desktop-place-search-listbox';
 
   useEffect(() => {
@@ -474,6 +484,25 @@ export default function PlaceSearch({
           maxHeight: 'min(27.5rem, calc(100dvh - var(--chips-bottom, 8.5rem) - 5.5rem))',
         }}
       />
+
+      {showRecent && (
+        <RecentSearchesList
+          items={recentSearches}
+          direction="up"
+          onSelect={(entry) => {
+            setIsFocused(false);
+            setIsOpen(false);
+            inputRef.current?.blur();
+            onSelectRecent?.(entry);
+          }}
+          onRemove={onRemoveRecent}
+          className="absolute left-0 right-0 z-50"
+          style={{
+            bottom: 'calc(100% + 0.5rem)',
+            maxHeight: 'min(22rem, calc(100dvh - var(--chips-bottom, 8.5rem) - 5.5rem))',
+          }}
+        />
+      )}
 
       <div
         data-surface=""

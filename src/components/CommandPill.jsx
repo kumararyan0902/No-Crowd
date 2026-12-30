@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import DateTimePicker from './DateTimePicker';
 import UnifiedSearchDropdown from './UnifiedSearchDropdown';
+import RecentSearchesList from './RecentSearchesList';
 import { PlaceSearchDropdown } from './PlaceSearch';
 import { UNIFIED_SEARCH_PLACEHOLDER, useUnifiedSearch } from '../hooks/useUnifiedSearch';
 import {
@@ -404,6 +405,9 @@ export default function CommandPill({
   searchFeedbackItems = [],
   searchFeedbackMessage = '',
   onClearSearchFeedback,
+  recentSearches = [],
+  onSelectRecent,
+  onRemoveRecent,
 }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
@@ -416,6 +420,7 @@ export default function CommandPill({
   const [isCategoryMounted, setIsCategoryMounted] = useState(false);
   const [isCategoryRevealed, setIsCategoryRevealed] = useState(false);
   const [isDistrictMenuOpen, setIsDistrictMenuOpen] = useState(false);
+  const [isDistrictInputFocused, setIsDistrictInputFocused] = useState(false);
   const [districtActiveIndex, setDistrictActiveIndex] = useState(-1);
   const [districtHint, setDistrictHint] = useState('');
   const [isPlaceSearchOpen, setIsPlaceSearchOpen] = useState(false);
@@ -457,6 +462,14 @@ export default function CommandPill({
     : searchFeedbackMessage || districtHint;
   const showDistrictMenu =
     isDistrictMenuOpen && (districtSuggestions.length > 0 || Boolean(effectiveHint));
+  const hasRecents = Array.isArray(recentSearches) && recentSearches.length > 0;
+  const showLandingRecent = !isDistrictView && !showDistrictMenu && hasRecents;
+  const showDistrictRecent =
+    isDistrictView &&
+    isDistrictInputFocused &&
+    !showDistrictMenu &&
+    !String(query || '').trim() &&
+    hasRecents;
   const showMobilePlaceMenu = isPlaceSearchOpen && Boolean(placeSearchQuery.trim());
 
   useEffect(() => {
@@ -714,6 +727,7 @@ export default function CommandPill({
   };
 
   const handleDistrictInputFocus = () => {
+    setIsDistrictInputFocused(true);
     if (isPlaceSearchOpen) {
       closeMobilePlaceSearch();
     }
@@ -725,6 +739,24 @@ export default function CommandPill({
     if (trimmed.length >= 2 || hasFeedbackItems || Boolean(searchFeedbackMessage)) {
       setIsDistrictMenuOpen(true);
     }
+  };
+
+  const handleDistrictInputBlur = (e) => {
+    if (e?.currentTarget) {
+      e.currentTarget.scrollLeft = 0;
+    }
+    setIsDistrictInputFocused(false);
+  };
+
+  const handleRecentSelect = (entry) => {
+    if (!entry) return;
+    closeDistrictMenu();
+    onClearSearchFeedback?.();
+    setIsPickerOpen(false);
+    setIsCategoryOpen(false);
+    setIsDistrictInputFocused(false);
+    locationInputRef.current?.blur();
+    onSelectRecent?.(entry);
   };
 
   const handleDistrictSuggestionSelect = (entry) => {
@@ -772,6 +804,13 @@ export default function CommandPill({
       return;
     }
     if (e.key === 'Escape') {
+      if (showDistrictRecent) {
+        e.preventDefault();
+        e.stopPropagation();
+        setIsDistrictInputFocused(false);
+        locationInputRef.current?.blur();
+        return;
+      }
       if (!showDistrictMenu) return;
       e.preventDefault();
       e.stopPropagation();
@@ -882,6 +921,20 @@ export default function CommandPill({
                 maxHeight: 'min(27.5rem, calc(50dvh - 0.5rem))',
               }}
             />
+
+            {showLandingRecent && (
+              <RecentSearchesList
+                items={recentSearches}
+                direction="down"
+                onSelect={handleRecentSelect}
+                onRemove={onRemoveRecent}
+                className="absolute left-0 right-0 z-40"
+                style={{
+                  top: 'calc(100% + 0.75rem)',
+                  maxHeight: 'min(19rem, max(6.5rem, calc(50dvh - 10.5rem)))',
+                }}
+              />
+            )}
           </div>
 
           <ErrorBanner message={errorMessage} tone={errorTone} className={s.homeErrorClass} />
@@ -959,6 +1012,20 @@ export default function CommandPill({
                 maxHeight: 'min(27.5rem, calc(50dvh - 0.5rem))',
               }}
             />
+
+            {showLandingRecent && (
+              <RecentSearchesList
+                items={recentSearches}
+                direction="down"
+                onSelect={handleRecentSelect}
+                onRemove={onRemoveRecent}
+                className="absolute left-0 right-0 z-40"
+                style={{
+                  top: 'calc(100% + 0.75rem)',
+                  maxHeight: 'min(19rem, max(6.5rem, calc(50dvh - 10.5rem)))',
+                }}
+              />
+            )}
           </div>
 
           {errorMessage && (
@@ -1022,9 +1089,7 @@ export default function CommandPill({
                   onChange={(e) => handleDistrictInputChange(e.target.value)}
                   onFocus={handleDistrictInputFocus}
                   onKeyDown={handleDistrictKeyDown}
-                  onBlur={(e) => {
-                    e.currentTarget.scrollLeft = 0;
-                  }}
+                  onBlur={handleDistrictInputBlur}
                   placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                   aria-label="Active district search"
                   autoComplete="off"
@@ -1073,6 +1138,20 @@ export default function CommandPill({
                   maxHeight: 'min(27.5rem, calc(100dvh - 6.5rem))',
                 }}
               />
+
+              {showDistrictRecent && (
+                <RecentSearchesList
+                  items={recentSearches}
+                  direction="down"
+                  onSelect={handleRecentSelect}
+                  onRemove={onRemoveRecent}
+                  className="absolute left-0 right-0 z-[60]"
+                  style={{
+                    top: 'calc(100% + 0.375rem)',
+                    maxHeight: 'min(22rem, calc(100dvh - 6.5rem))',
+                  }}
+                />
+              )}
             </div>
 
             {/* Row 2: Date & Time | Category Dropdown | Place Search */}
@@ -1421,9 +1500,7 @@ export default function CommandPill({
                 onChange={(e) => handleDistrictInputChange(e.target.value)}
                 onFocus={handleDistrictInputFocus}
                 onKeyDown={handleDistrictKeyDown}
-                onBlur={(e) => {
-                  e.currentTarget.scrollLeft = 0;
-                }}
+                onBlur={handleDistrictInputBlur}
                 placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                 aria-label="Active district search"
                 autoComplete="off"
@@ -1463,6 +1540,20 @@ export default function CommandPill({
                 maxHeight: 'min(17rem, calc(100dvh - 6.5rem))',
               }}
             />
+
+            {showDistrictRecent && (
+              <RecentSearchesList
+                items={recentSearches}
+                direction="down"
+                onSelect={handleRecentSelect}
+                onRemove={onRemoveRecent}
+                className="absolute left-0 right-0 z-[60]"
+                style={{
+                  top: 'calc(100% + 0.375rem)',
+                  maxHeight: 'min(17rem, calc(100dvh - 6.5rem))',
+                }}
+              />
+            )}
           </div>
 
           <div
@@ -1896,9 +1987,7 @@ export default function CommandPill({
                   onChange={(e) => handleDistrictInputChange(e.target.value)}
                   onFocus={handleDistrictInputFocus}
                   onKeyDown={handleDistrictKeyDown}
-                  onBlur={(e) => {
-                    e.currentTarget.scrollLeft = 0;
-                  }}
+                  onBlur={handleDistrictInputBlur}
                   placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                   aria-label="Active district search"
                   autoComplete="off"
@@ -1933,6 +2022,22 @@ export default function CommandPill({
                 maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
               }}
             />
+
+            {showDistrictRecent && (
+              <RecentSearchesList
+                items={recentSearches}
+                direction="down"
+                onSelect={handleRecentSelect}
+                onRemove={onRemoveRecent}
+                className="absolute left-0 z-[60]"
+                style={{
+                  top: 'calc(100% + 0.5rem)',
+                  width: 'max(100%, 19rem)',
+                  maxWidth: 'min(24rem, calc(100vw - 2 * var(--edge)))',
+                  maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
+                }}
+              />
+            )}
           </div>
 
           <button
@@ -2126,9 +2231,7 @@ export default function CommandPill({
                 onChange={(e) => handleDistrictInputChange(e.target.value)}
                 onFocus={handleDistrictInputFocus}
                 onKeyDown={handleDistrictKeyDown}
-                onBlur={(e) => {
-                  e.currentTarget.scrollLeft = 0;
-                }}
+                onBlur={handleDistrictInputBlur}
                 placeholder={UNIFIED_SEARCH_PLACEHOLDER}
                 aria-label="Active district search"
                 autoComplete="off"
@@ -2164,6 +2267,22 @@ export default function CommandPill({
               maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
             }}
           />
+
+          {showDistrictRecent && (
+            <RecentSearchesList
+              items={recentSearches}
+              direction="down"
+              onSelect={handleRecentSelect}
+              onRemove={onRemoveRecent}
+              className="absolute left-0 z-[60]"
+              style={{
+                top: 'calc(100% + 0.5rem)',
+                width: 'max(100%, 19rem)',
+                maxWidth: 'min(24rem, calc(100vw - 2 * var(--edge)))',
+                maxHeight: 'min(20rem, calc(100dvh - 6.5rem))',
+              }}
+            />
+          )}
         </div>
 
         <div
