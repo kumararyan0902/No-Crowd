@@ -416,7 +416,7 @@ test('002 seed and 003 RLS lockdown/undo SQL files uphold post-RLS invariants an
   );
 });
 
-test('App skips hotspot fetch when rich places exist and Phase 7 replaces map i button with transient credit', () => {
+test('App skips hotspot fetch when rich places exist and keeps visible map/traffic attribution removed', () => {
   const appSrc = fs.readFileSync(path.resolve(__dirname, '../src/App.jsx'), 'utf8');
   const mapSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/CrowdMap.jsx'), 'utf8');
   const creditSrc = fs.readFileSync(path.resolve(__dirname, '../src/components/MapCredit.jsx'), 'utf8');
@@ -429,11 +429,8 @@ test('App skips hotspot fetch when rich places exist and Phase 7 replaces map i 
   assert.match(appSrc, /if \(staticData\.richPlaces && staticData\.richPlaces\.length > 0\)/);
 
   assert.match(mapSrc, /attributionControl:\s*false/);
-  assert.match(mapSrc, /<MapCredit\s+variant="transient"\s*\/>/);
+  assert.doesNotMatch(mapSrc, /MapCredit/);
   assert.doesNotMatch(panelSrc, /<MapCredit/);
   assert.match(appSrc, /viewMode === 'landing' && <MapCredit variant="about" \/>/);
-  assert.ok(
-    creditSrc.includes('© OpenStreetMap contributors · © OpenMapTiles · OpenFreeMap')
-  );
-  assert.ok(creditSrc.includes('https://www.openstreetmap.org/copyright'));
+  assert.doesNotMatch(creditSrc, /OpenStreetMap|OpenMapTiles|OpenFreeMap|TomTom/i);
 });

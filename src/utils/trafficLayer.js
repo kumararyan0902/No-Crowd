@@ -10,8 +10,6 @@ export const TRAFFIC_LINE_LAYER_ID = 'traffic-flow-line';
 export const TRAFFIC_CLOSURE_LAYER_ID = 'traffic-flow-closure';
 export const TRAFFIC_LAYER_IDS = [TRAFFIC_LINE_LAYER_ID, TRAFFIC_CLOSURE_LAYER_ID];
 
-export const TRAFFIC_ATTRIBUTION_TEXT = 'Live road traffic © TomTom';
-
 export const TRAFFIC_COLORS = {
   calmMinimal: STATUS_COLORS.minimal.Calm.fill,
   calmBrutalist: STATUS_COLORS.brutalist.Calm.fill,

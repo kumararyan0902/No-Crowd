@@ -1,5 +1,6 @@
 export const RECENT_SEARCHES_STORAGE_KEY = 'nocrowd.recentSearches.v1';
 export const MAX_RECENT_SEARCHES = 5;
+export const MAX_LANDING_RECENT_CHIPS = 3;
 
 const ALLOWED_TYPES = new Set(['district', 'city', 'place', 'temp_place']);
 const COMPOSITE_KEY_REGEX = /^[a-z0-9-]+\/[a-z0-9-]+$/;
@@ -186,6 +187,40 @@ export function removeRecentSearch(targetEntryOrKey, fallbackCurrent = [], stora
   const next = baseList.filter((item) => getRecentDedupKey(item) !== targetKey);
   persistRecentSearches(next, storageOverride);
   return next;
+}
+
+export function buildLandingRecentChips(items) {
+  const list = dedupeAndCapRecents(items).slice(0, MAX_LANDING_RECENT_CHIPS);
+  const labelCounts = new Map();
+  const labelTypeCounts = new Map();
+  for (const entry of list) {
+    const norm = normalizeText(entry.label);
+    labelCounts.set(norm, (labelCounts.get(norm) || 0) + 1);
+    const normType = `${norm}|${entry.type}`;
+    labelTypeCounts.set(normType, (labelTypeCounts.get(normType) || 0) + 1);
+  }
+  return list.map((entry) => {
+    const norm = normalizeText(entry.label);
+    const normType = `${norm}|${entry.type}`;
+    const hasDuplicateName = (labelCounts.get(norm) || 0) > 1;
+    const hasDuplicateNameAndType = (labelTypeCounts.get(normType) || 0) > 1;
+    const typeTag = entry.type === 'district' ? 'District' : entry.type === 'city' ? 'City' : 'Place';
+    const qualifier = hasDuplicateName
+      ? hasDuplicateNameAndType && entry.state
+        ? `${typeTag} · ${entry.state}`
+        : typeTag
+      : '';
+    return {
+      entry,
+      key: getRecentDedupKey(entry),
+      label: entry.label,
+      qualifier,
+      subtitle: buildRecentSubtitle(entry),
+      removeLabel: qualifier
+        ? `Remove ${entry.label} (${qualifier})`
+        : `Remove ${entry.label}`,
+    };
+  });
 }
 
 export function recentEntryToSearchItem(rawEntry) {

@@ -4,8 +4,10 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import {
+  buildLandingRecentChips,
   buildRecentSubtitle,
   loadRecentSearches,
+  MAX_LANDING_RECENT_CHIPS,
   MAX_RECENT_SEARCHES,
   RECENT_SEARCHES_STORAGE_KEY,
   recentEntryToSearchItem,
@@ -179,20 +181,43 @@ test('blocked localStorage never throws and keeps in-memory fallback working', (
   assert.equal(afterRemove.length, 0);
 });
 
-test('RecentSearchesList meets accessible remove label, 44px target, and non-moving landing layout', () => {
-  const listSrc = fs.readFileSync(
-    path.join(rootDir, 'src/components/RecentSearchesList.jsx'),
+test('Landing RecentSearchChips shows newest 3 chips, disambiguates duplicate names, keeps 44px remove targets, and omits section heading', () => {
+  const mixed = [
+    { type: 'city', label: 'Puri', districtKey: 'odisha/puri', district: 'Puri', state: 'Odisha', lat: 19.8135, lng: 85.8312 },
+    { type: 'district', label: 'Puri', districtKey: 'odisha/puri', district: 'Puri', state: 'Odisha' },
+    { type: 'district', label: 'Khordha', districtKey: 'odisha/khordha', district: 'Khordha', state: 'Odisha' },
+    { type: 'district', label: 'Pune', districtKey: 'maharashtra/pune', district: 'Pune', state: 'Maharashtra' },
+  ];
+  const chips = buildLandingRecentChips(mixed);
+  assert.equal(chips.length, MAX_LANDING_RECENT_CHIPS);
+  assert.equal(chips[0].qualifier, 'City');
+  assert.equal(chips[1].qualifier, 'District');
+  assert.equal(chips[2].qualifier, '');
+  assert.equal(chips[0].removeLabel, 'Remove Puri (City)');
+  assert.equal(chips[1].removeLabel, 'Remove Puri (District)');
+  assert.equal(chips[2].removeLabel, 'Remove Khordha');
+
+  const sameTypeDiffState = buildLandingRecentChips([
+    { type: 'district', label: 'Bilaspur', districtKey: 'chhattisgarh/bilaspur', district: 'Bilaspur', state: 'Chhattisgarh' },
+    { type: 'district', label: 'Bilaspur', districtKey: 'himachal-pradesh/bilaspur', district: 'Bilaspur', state: 'Himachal Pradesh' },
+  ]);
+  assert.equal(sameTypeDiffState[0].qualifier, 'District · Chhattisgarh');
+  assert.equal(sameTypeDiffState[1].qualifier, 'District · Himachal Pradesh');
+
+  const chipsSrc = fs.readFileSync(
+    path.join(rootDir, 'src/components/RecentSearchChips.jsx'),
     'utf8'
   );
-  assert.match(listSrc, /aria-label=\{`Remove \$\{item\.label\}`\}/);
-  assert.match(listSrc, /min-w-\[44px\] min-h-\[44px\]/);
-  assert.match(listSrc, /role="listitem"/);
-  assert.match(listSrc, />Recent</);
+  assert.match(chipsSrc, /min-w-\[44px\] min-h-\[44px\]/);
+  assert.match(chipsSrc, /if \(chips\.length === 0\) return null;/);
+  assert.match(chipsSrc, /flex-wrap/);
+  assert.doesNotMatch(chipsSrc, />Recent</);
 
   const cmdSrc = fs.readFileSync(
     path.join(rootDir, 'src/components/CommandPill.jsx'),
     'utf8'
   );
-  assert.match(cmdSrc, /RecentSearchesList/);
+  assert.match(cmdSrc, /<RecentSearchChips/);
+  assert.doesNotMatch(cmdSrc, /showLandingRecent && \(\s*<RecentSearchesList/);
   assert.match(cmdSrc, /top:\s*'calc\(100%\s*\+\s*0\.75rem\)'/);
 });

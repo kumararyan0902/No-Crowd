@@ -277,21 +277,36 @@ export default function PlacesPanel({
   const [isMobileSheet, setIsMobileSheet] = useState(
     () => typeof window !== 'undefined' && window.innerWidth < 1024
   );
+  const [isLandscapePhone, setIsLandscapePhone] = useState(
+    () =>
+      typeof window !== 'undefined' &&
+      window.innerWidth >= 500 &&
+      window.innerWidth < 1024 &&
+      window.innerHeight < 500
+  );
   const [isPhone, setIsPhone] = useState(
     () => typeof window !== 'undefined' && window.innerWidth < 768
   );
   const sheetRef = useRef(null);
   const sheetToggleRef = useRef(null);
+  const landscapeToggleRef = useRef(null);
   const sheetScrollRef = useRef(null);
   const mobileScrollId = useId();
 
   useEffect(() => {
     const onResize = () => {
-      setIsMobileSheet(window.innerWidth < 1024);
-      setIsPhone(window.innerWidth < 768);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      setIsMobileSheet(w < 1024);
+      setIsLandscapePhone(w >= 500 && w < 1024 && h < 500);
+      setIsPhone(w < 768);
     };
     window.addEventListener('resize', onResize);
-    return () => window.removeEventListener('resize', onResize);
+    window.addEventListener('orientationchange', onResize);
+    return () => {
+      window.removeEventListener('resize', onResize);
+      window.removeEventListener('orientationchange', onResize);
+    };
   }, []);
 
   const sheetState = isMobileSheet ? (isSheetHidden ? 'hidden' : sheetPref) : 'expanded';
@@ -302,9 +317,13 @@ export default function PlacesPanel({
       typeof document !== 'undefined' &&
       sheetScrollRef.current?.contains(document.activeElement)
     ) {
-      sheetToggleRef.current?.focus();
+      if (isLandscapePhone) {
+        landscapeToggleRef.current?.focus();
+      } else {
+        sheetToggleRef.current?.focus();
+      }
     }
-  }, [isMobileSheet, sheetState]);
+  }, [isMobileSheet, isLandscapePhone, sheetState]);
 
   // Keep --mobile-sheet-height and --mobile-dock-clearance synced with rendered sheet box
   // directly from PlacesPanel so desktop->phone resizes never fall back to a stale/missing dock query.
@@ -321,7 +340,7 @@ export default function PlacesPanel({
         document.documentElement.style.setProperty('--mobile-sheet-height', `${h}px`);
       }
 
-      if (sheetState === 'hidden') {
+      if (sheetState === 'hidden' || (isLandscapePhone && sheetState === 'collapsed')) {
         document.documentElement.style.setProperty(
           '--mobile-dock-clearance',
           isCompactMobile ? '12px' : 'calc(12px + env(safe-area-inset-bottom, 0px))'
@@ -354,7 +373,7 @@ export default function PlacesPanel({
       observer?.disconnect();
       window.removeEventListener('resize', syncSheetMetrics);
     };
-  }, [isMobileSheet, isPhone, theme, timeScoredHotspots, activeChip, hasPopularityData, sheetState]);
+  }, [isMobileSheet, isLandscapePhone, isPhone, theme, timeScoredHotspots, activeChip, hasPopularityData, sheetState]);
 
   const sections = useMemo(
     () =>
@@ -512,29 +531,78 @@ export default function PlacesPanel({
   );
 
   if (isMobileSheet) {
+    const isLandscapeClosed = isLandscapePhone && sheetState === 'collapsed';
+    const isAsideHidden = sheetState === 'hidden' || isLandscapeClosed;
     return (
-      <aside
-        ref={sheetRef}
-        data-surface="side-card"
-        aria-label="District places summary"
-        inert={sheetState === 'hidden'}
-        data-mobile-bottom-dock="sheet"
-        data-sheet-state={sheetState}
-        data-sheet-pref={sheetPref}
-        className="nc-layout-panel mobile-sheet-panel fixed z-20 pointer-events-auto flex flex-col overflow-hidden"
-        style={s.mobileSheetStyle}
-      >
-        <button
-          ref={sheetToggleRef}
-          type="button"
-          tabIndex={sheetState === 'hidden' ? -1 : 0}
-          onClick={() => onToggleSheetPref?.()}
-          aria-expanded={sheetState === 'expanded'}
-          aria-controls={mobileScrollId}
-          aria-label={sheetPref === 'expanded' ? 'Collapse places sheet' : 'Expand places sheet'}
-          style={s.mobileHeaderBtnStyle}
-          className={s.mobileHeaderBtnClass}
+      <>
+        {isLandscapeClosed && (
+          <button
+            ref={landscapeToggleRef}
+            type="button"
+            data-landscape-places-toggle="true"
+            data-surface=""
+            onClick={() => onToggleSheetPref?.()}
+            aria-expanded={false}
+            aria-label="Open popular places"
+            title="Popular places"
+            className="fixed z-20 pointer-events-auto flex items-center justify-center cursor-pointer"
+            style={{
+              right: 'max(var(--edge), env(safe-area-inset-right, 0px))',
+              bottom: 'max(0.75rem, env(safe-area-inset-bottom, 0px))',
+              width: '44px',
+              height: '44px',
+              minWidth: '44px',
+              minHeight: '44px',
+              padding: 0,
+              ...(theme === 'brutalist'
+                ? {
+                    background: 'var(--surface)',
+                    border: '0.125rem solid var(--cream)',
+                    borderRadius: 0,
+                    color: 'var(--cream)',
+                    boxShadow: '0.1875rem 0.1875rem 0 0 var(--cream)',
+                  }
+                : {
+                    background: 'var(--min-control-bg)',
+                    border: '1px solid var(--min-control-border)',
+                    borderRadius: '9999px',
+                    color: 'var(--min-text)',
+                    boxShadow: 'var(--min-control-shadow)',
+                  }),
+            }}
+          >
+            <ChevronUp size={20} strokeWidth={2} aria-hidden="true" />
+          </button>
+        )}
+
+        <aside
+          ref={sheetRef}
+          data-surface="side-card"
+          aria-label="District places summary"
+          aria-hidden={isAsideHidden}
+          inert={isAsideHidden}
+          data-mobile-bottom-dock="sheet"
+          data-sheet-state={sheetState}
+          data-sheet-pref={sheetPref}
+          className="nc-layout-panel mobile-sheet-panel fixed z-20 pointer-events-auto flex flex-col overflow-hidden"
+          style={s.mobileSheetStyle}
         >
+          <button
+            ref={sheetToggleRef}
+            type="button"
+            tabIndex={isAsideHidden ? -1 : 0}
+            onClick={() => {
+              onToggleSheetPref?.();
+              if (isLandscapePhone && sheetState === 'expanded') {
+                requestAnimationFrame(() => landscapeToggleRef.current?.focus());
+              }
+            }}
+            aria-expanded={sheetState === 'expanded'}
+            aria-controls={mobileScrollId}
+            aria-label={sheetPref === 'expanded' ? 'Collapse places sheet' : 'Expand places sheet'}
+            style={s.mobileHeaderBtnStyle}
+            className={s.mobileHeaderBtnClass}
+          >
           {theme === 'brutalist' ? (
             sheetPref !== 'expanded' && topBusiest ? (
               <span
@@ -591,6 +659,7 @@ export default function PlacesPanel({
           {panelBody}
         </div>
       </aside>
+      </>
     );
   }
 

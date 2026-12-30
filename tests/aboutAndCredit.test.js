@@ -17,7 +17,7 @@ test('About placeholder modal is removed and landing uses MapCredit about button
   assert.match(appSrc, /viewMode === 'landing' && <MapCredit variant="about" \/>/);
 });
 
-test('About copy matches code accurately: Detect -> Nominatim, report coords -> submit-report (not stored by our server), device ID hash vs IP hash, Overpass listed, no OSRM or empty links', () => {
+test('About box keeps description and privacy text accurately, with no data/licence credits section', () => {
   const creditSrc = fs.readFileSync(path.join(rootDir, 'src/components/MapCredit.jsx'), 'utf8');
   assert.match(creditSrc, /aria-label="About No Crowd"/);
   assert.doesNotMatch(creditSrc, /Device location is used only in this browser/i);
@@ -38,51 +38,31 @@ test('About copy matches code accurately: Detect -> Nominatim, report coords -> 
   const reportSql = fs.readFileSync(path.join(rootDir, 'supabase/sql/004_crowd_reports.sql'), 'utf8');
   assert.doesNotMatch(reportSql, /\b(?:user_lat|user_lng|lat|lng)\b/i);
 
-  // Every active source present
-  for (const name of [
-    'OpenStreetMap',
-    'Open Database License (ODbL)',
-    'OpenFreeMap',
-    'OpenMapTiles',
-    'Overpass API',
-    'Wikidata',
-    'Nominatim',
-    'Open-Meteo',
-    'Calendarific',
-    'Google Gemini',
-    'NewsData.io',
-    'NDMA SACHET',
-    'TomTom',
-  ]) {
-    assert.ok(creditSrc.includes(name), `Missing source credit: ${name}`);
-  }
-
-  // OSRM is unused; no placeholder or empty links allowed
-  assert.doesNotMatch(creditSrc, /OSRM/i);
+  // Item F: no data/licence credits, links, or transient credit line anywhere in MapCredit
+  assert.doesNotMatch(creditSrc, /Data and maps/i);
+  assert.doesNotMatch(creditSrc, /OpenStreetMap|OpenMapTiles|OpenFreeMap|ODbL|Overpass|Wikidata|Open-Meteo|Calendarific|Gemini|NewsData|SACHET|TomTom|OSRM/i);
+  assert.doesNotMatch(creditSrc, /TransientMapCredit|TRANSIENT_MAP_CREDIT_TEXT/);
+  assert.doesNotMatch(creditSrc, /href=/);
   assert.doesNotMatch(creditSrc, /blahhh/i);
-  assert.doesNotMatch(creditSrc, /href=(?:""|''|"#")/);
-  assert.ok(creditSrc.includes('https://www.openstreetmap.org/copyright'));
-  assert.ok(creditSrc.includes('https://sachet.ndma.gov.in'));
 });
 
-test('Map screen removes i button and shows transient 5-second credit line that unmounts', () => {
+test('Landing and district screens contain no visible map or traffic attribution', () => {
   const mapSrc = fs.readFileSync(path.join(rootDir, 'src/components/CrowdMap.jsx'), 'utf8');
   const panelSrc = fs.readFileSync(path.join(rootDir, 'src/components/PlacesPanel.jsx'), 'utf8');
-  const creditSrc = fs.readFileSync(path.join(rootDir, 'src/components/MapCredit.jsx'), 'utf8');
   const legendSrc = fs.readFileSync(path.join(rootDir, 'src/components/CrowdLegend.jsx'), 'utf8');
+  const trafficSrc = fs.readFileSync(path.join(rootDir, 'src/utils/trafficLayer.js'), 'utf8');
 
-  assert.match(mapSrc, /<MapCredit variant="transient" \/>/);
+  assert.match(mapSrc, /attributionControl:\s*false/);
+  assert.doesNotMatch(mapSrc, /MapCredit/);
   assert.doesNotMatch(panelSrc, /MapCredit/);
-  assert.match(creditSrc, /TRANSIENT_CREDIT_VISIBLE_MS = 5000/);
-  assert.match(creditSrc, /if \(phase === 'gone'\) return null;/);
-  assert.match(creditSrc, /© OpenStreetMap contributors · © OpenMapTiles · OpenFreeMap/);
-  assert.match(legendSrc, /TRAFFIC_ATTRIBUTION_TEXT/);
+  assert.doesNotMatch(legendSrc, /TRAFFIC_ATTRIBUTION_TEXT|data-traffic-legend|TomTom/i);
+  assert.doesNotMatch(trafficSrc, /TRAFFIC_ATTRIBUTION_TEXT|© TomTom/);
 });
 
-test('CSS bounds About popover width <= 360px (viewport - 32px) and scrollable <= 70dvh', () => {
+test('CSS bounds About popover width <= 360px (viewport - 32px) and scrollable <= 70dvh with no transient credit styles', () => {
   const css = fs.readFileSync(path.join(rootDir, 'src/index.css'), 'utf8');
   assert.match(css, /min\(360px,\s*calc\(100vw - 32px\)\)/);
   assert.match(css, /max-height:\s*70dvh;/);
   assert.match(css, /overflow-y:\s*auto;/);
-  assert.match(css, /\.map-credit-transient/);
+  assert.doesNotMatch(css, /\.map-credit-transient/);
 });
