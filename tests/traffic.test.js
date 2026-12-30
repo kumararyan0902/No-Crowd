@@ -152,27 +152,97 @@ test('buildTrafficTileUrlTemplate strips /rest/v1 and never includes secrets', (
   );
 });
 
-test('buildTrafficPaintProps matches plan thresholds, opacity, width, and theme colours', () => {
+test('blendHex mixes foreground and background hex colours cleanly', () => {
+  assert.equal(trafficLayer.blendHex('#5EDDA8', '#121317', 0.45), '#346E58');
+  assert.equal(trafficLayer.blendHex('#fff', '#000', 0.5), '#808080');
+  assert.equal(trafficLayer.blendHex('#EF3340', '#ECEDEF', 1), '#EF3340');
+  assert.equal(trafficLayer.blendHex('#EF3340', '#ECEDEF', 0), '#ECEDEF');
+});
+
+test('TRAFFIC_CONGESTION_BANDS orders calm to jammed with exact speed thresholds', () => {
+  assert.deepEqual(
+    trafficLayer.TRAFFIC_CONGESTION_BANDS.map((band) => band.key),
+    ['calm', 'slow', 'heavy', 'jammed']
+  );
+  assert.deepEqual(trafficLayer.TRAFFIC_LAYER_IDS, [
+    'traffic-flow-line-calm',
+    'traffic-flow-line-slow',
+    'traffic-flow-line-heavy',
+    'traffic-flow-line-jammed',
+    'traffic-flow-closure',
+  ]);
+  const [calm, slow, heavy, jammed] = trafficLayer.TRAFFIC_CONGESTION_BANDS;
+  assert.deepEqual(calm.filter, ['>=', ['to-number', ['get', 'relative_speed']], 0.75]);
+  assert.deepEqual(slow.filter, [
+    'all',
+    ['>=', ['to-number', ['get', 'relative_speed']], 0.5],
+    ['<', ['to-number', ['get', 'relative_speed']], 0.75],
+  ]);
+  assert.deepEqual(heavy.filter, [
+    'all',
+    ['>=', ['to-number', ['get', 'relative_speed']], 0.25],
+    ['<', ['to-number', ['get', 'relative_speed']], 0.5],
+  ]);
+  assert.deepEqual(jammed.filter, ['<', ['to-number', ['get', 'relative_speed']], 0.25]);
+});
+
+test('buildTrafficPaintProps returns solid pre-blended colours, widths, and dasharray', () => {
   const brutal = trafficLayer.buildTrafficPaintProps('brutalist');
   const min = trafficLayer.buildTrafficPaintProps('minimal');
+  const brutalLight = trafficLayer.buildTrafficPaintProps('brutalist', '#ECEDEF');
 
-  assert.equal(brutal.lineOpacity, 0.45);
-  assert.equal(min.lineOpacity, 0.45);
+  assert.equal(brutal.lineOpacity, 1);
+  assert.equal(min.lineOpacity, 1);
+  assert.equal(brutalLight.lineOpacity, 1);
   assert.deepEqual(brutal.lineWidth, ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4]);
-  assert.equal(brutal.closureColor, '#0A0A0A');
-  assert.equal(min.closureColor, '#FFFFFF');
-  assert.deepEqual(brutal.lineColor, [
-    'step',
-    ['to-number', ['get', 'relative_speed']],
-    '#EF3340',
-    0.25,
-    '#9B4DFF',
-    0.5,
-    '#F5C400',
-    0.75,
-    '#86EFAC',
-  ]);
-  assert.equal(min.lineColor[8], '#5EDDA8');
+  assert.deepEqual(brutal.closureDasharray, [2, 2]);
+  assert.deepEqual(min.bandColors, {
+    calm: '#346E58',
+    slow: '#78630D',
+    heavy: '#502D7F',
+    jammed: '#752129',
+  });
+  assert.equal(min.closureColor, '#7D7D7F');
+  assert.deepEqual(brutal.bandColors, {
+    calm: '#47775A',
+    slow: '#79630D',
+    heavy: '#512E7F',
+    jammed: '#772229',
+  });
+  assert.equal(brutal.closureColor, '#101011');
+  assert.equal(
+    brutalLight.bandColors.slow,
+    trafficLayer.blendHex('#F5C400', '#ECEDEF', trafficLayer.TRAFFIC_VISUAL_OPACITY)
+  );
+  assert.equal(
+    brutalLight.closureColor,
+    trafficLayer.blendHex('#0A0A0A', '#ECEDEF', trafficLayer.TRAFFIC_VISUAL_OPACITY)
+  );
+});
+
+test('CrowdMap shares one traffic source, orders congestion below dots/labels, and adds no attribution', () => {
+  const crowdMapSrc = fs.readFileSync(
+    path.join(rootDir, 'src/components/CrowdMap.jsx'),
+    'utf8'
+  );
+  const trafficLayerSrc = fs.readFileSync(
+    path.join(rootDir, 'src/utils/trafficLayer.js'),
+    'utf8'
+  );
+
+  assert.match(crowdMapSrc, /\.\.\.TRAFFIC_CONGESTION_LAYER_IDS,\s*TRAFFIC_CLOSURE_LAYER_ID,/);
+  assert.match(crowdMapSrc, /buildTrafficPaintProps\(theme,\s*activeMapBg\)/);
+  assert.equal((crowdMapSrc.match(/map\.addSource\(TRAFFIC_SOURCE_ID/g) || []).length, 1);
+  assert.match(
+    crowdMapSrc,
+    /for\s*\(\s*const band of TRAFFIC_CONGESTION_BANDS\s*\)[\s\S]*?source:\s*TRAFFIC_SOURCE_ID/
+  );
+  assert.match(
+    crowdMapSrc,
+    /TRAFFIC_CLOSURE_LAYER_ID[\s\S]*?"line-cap":\s*"butt"[\s\S]*?"line-dasharray":\s*paint\.closureDasharray/
+  );
+  assert.doesNotMatch(trafficLayerSrc, /©|TomTom|OpenStreetMap|OpenFreeMap/i);
+  assert.doesNotMatch(crowdMapSrc, /©\s*TomTom|Live road traffic\s*©|©\s*OpenStreetMap/i);
 });
 
 test('SQL 012 locks down rate limit table & monthly quota RPCs to service_role only', () => {
