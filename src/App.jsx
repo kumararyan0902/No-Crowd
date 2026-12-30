@@ -71,7 +71,7 @@ const STYLES = {
   },
   brutalist: {
     landingBg: 'bg-[var(--page)]',
-    districtBg: 'bg-[#141417]',
+    districtBg: 'bg-[var(--bg-map)]',
     loadingPillClass: 'nc-box',
     loadingPillStyle: {
       boxShadow: 'none',
@@ -79,7 +79,7 @@ const STYLES = {
       padding: '0.625rem 1.125rem',
       fontSize: '0.8125rem',
       fontWeight: 500,
-      color: '#F4F4F5',
+      color: 'var(--cream)',
     },
   },
 };

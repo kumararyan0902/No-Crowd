@@ -40,6 +40,7 @@ test('Phase 9 status palette matches exact plan fills, edges, and order', () => 
 
   assert.equal(STATUS_COLORS.minimal.Calm.fill, '#5EDDA8');
   assert.equal(STATUS_COLORS.brutalist.Calm.fill, '#86EFAC');
+  assert.equal(STATUS_COLORS.brutalist.Calm.mapFill, '#22C55E');
 
   for (const theme of ['minimal', 'brutalist']) {
     assert.equal(STATUS_COLORS[theme].Moderate.fill, '#F5C400');
@@ -78,7 +79,7 @@ test('legend gradient keeps exact Calm -> Moderate -> Busy -> Super Packed order
   assert.ok(minGrad.indexOf('#5EDDA8') < minGrad.indexOf('#F5C400'));
   assert.ok(minGrad.indexOf('#F5C400') < minGrad.indexOf('#9B4DFF'));
   assert.ok(minGrad.indexOf('#9B4DFF') < minGrad.indexOf('#EF3340'));
-  assert.ok(brutGrad.indexOf('#86EFAC') < brutGrad.indexOf('#F5C400'));
+  assert.ok(brutGrad.indexOf('#22C55E') < brutGrad.indexOf('#F5C400'));
   assert.ok(brutGrad.indexOf('#F5C400') < brutGrad.indexOf('#9B4DFF'));
   assert.ok(brutGrad.indexOf('#9B4DFF') < brutGrad.indexOf('#EF3340'));
 });

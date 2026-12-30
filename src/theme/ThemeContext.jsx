@@ -4,7 +4,7 @@ import { THEMES, readDocumentTheme, writeStoredTheme } from './themeStorage.js';
 const ThemeContext = createContext(null);
 
 const THEME_COLORS = {
-  brutalist: '#FFFFFF',
+  brutalist: '#ECEDEF',
   minimal: '#0B0C0F',
 };
 

@@ -858,9 +858,9 @@ html[data-theme="minimal"],
 
 :root[data-theme="brutalist"] {
   color-scheme: light;
-  --bg-void: #FFFFFF;
-  --bg-map: #FFFFFF;
-  --page: #FFFFFF;
+  --bg-void: #ECEDEF;
+  --bg-map: #ECEDEF;
+  --page: #ECEDEF;
   --surface: #FFFFFF;
   --surface-hover: #F2F2F2;
   --cream: #0A0A0A;
@@ -1097,7 +1097,7 @@ html[data-theme="brutalist"],
 }
 
 [data-theme="brutalist"] .maplibregl-map {
-  background-color: #FFFFFF;
+  background-color: #ECEDEF;
   font-family: var(--font-body);
 }
 

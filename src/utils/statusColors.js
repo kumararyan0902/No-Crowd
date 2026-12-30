@@ -44,6 +44,7 @@ export const STATUS_COLORS = {
     Calm: {
       hex: '#86EFAC',
       fill: '#86EFAC',
+      mapFill: '#22C55E',
       rgb: '134, 239, 172',
       edge: 'rgba(18, 19, 23, 0.85)',
       text: STATUS_CHIP_TEXT,
@@ -99,5 +100,6 @@ export function getStatusChipStyle(level, theme) {
 
 export function buildStatusLegendGradient(theme) {
   const palette = getThemeStatusColors(theme);
-  return `linear-gradient(90deg, ${palette.Calm.fill} 0 25%, ${palette.Moderate.fill} 25% 50%, ${palette.Busy.fill} 50% 75%, ${palette['Super Packed'].fill} 75% 100%)`;
+  const calm = palette.Calm.mapFill || palette.Calm.fill;
+  return `linear-gradient(90deg, ${calm} 0 25%, ${palette.Moderate.fill} 25% 50%, ${palette.Busy.fill} 50% 75%, ${palette['Super Packed'].fill} 75% 100%)`;
 }
