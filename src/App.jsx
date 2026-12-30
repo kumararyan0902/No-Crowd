@@ -28,6 +28,12 @@ import {
   findDistrictInIndex,
   resolveSingleTargetAlias,
 } from './utils/districtSearch';
+import {
+  loadRecentSearches,
+  recentEntryToSearchItem,
+  removeRecentSearch,
+  saveRecentSearch,
+} from './utils/recentSearches';
 import { getDataIndex } from './services/dataIndex';
 import {
   loadDistrictBoundary,
@@ -126,6 +132,7 @@ export default function App() {
   const [pendingPlaceFocus, setPendingPlaceFocus] = useState(null);
   const [searchFeedbackItems, setSearchFeedbackItems] = useState([]);
   const [searchFeedbackMessage, setSearchFeedbackMessage] = useState('');
+  const [recentSearches, setRecentSearches] = useState(() => loadRecentSearches());
   const [neighboursData, setNeighboursData] = useState([]);
   const [focusedNeighbourKey, setFocusedNeighbourKey] = useState(null);
   const [switchError, setSwitchError] = useState(null);
@@ -521,6 +528,14 @@ export default function App() {
     setSearchFeedbackMessage('');
   }, []);
 
+  const recordRecentSearch = useCallback((entry) => {
+    setRecentSearches((prev) => saveRecentSearch(entry, prev));
+  }, []);
+
+  const handleRemoveRecentSearch = useCallback((entry) => {
+    setRecentSearches((prev) => removeRecentSearch(entry, prev));
+  }, []);
+
   const openDistrictByKey = useCallback(
     async (districtKey, pipelineOptions = {}) => {
       const idx = dataIndex || (await getDataIndex());
@@ -639,7 +654,7 @@ export default function App() {
           const entry = idx?.districts?.[item.districtKey];
           const bbox = Array.isArray(entry?.bbox) && entry.bbox.length === 4 ? entry.bbox : null;
           const center = Array.isArray(entry?.centroid) ? entry.centroid : null;
-          await openDistrictByKey(item.districtKey, {
+          const opened = await openDistrictByKey(item.districtKey, {
             seamlessSwitch: !fromLanding,
             switchMode: 'search',
             initialFlyTo:
@@ -654,6 +669,15 @@ export default function App() {
                   }
                 : null,
           });
+          if (opened) {
+            recordRecentSearch({
+              type: 'district',
+              label: item.name || entry?.district || '',
+              districtKey: item.districtKey,
+              district: item.district || entry?.district || item.name || '',
+              state: item.state || entry?.state || '',
+            });
+          }
           return;
         }
         if (item.kind === 'city') {
@@ -662,7 +686,7 @@ export default function App() {
           const entry = idx?.districts?.[item.districtKey];
           const bbox = Array.isArray(entry?.bbox) && entry.bbox.length === 4 ? entry.bbox : null;
           const nonce = Date.now();
-          await openDistrictByKey(item.districtKey, {
+          const opened = await openDistrictByKey(item.districtKey, {
             seamlessSwitch: !fromLanding,
             switchMode: 'search',
             initialFlyTo: {
@@ -676,6 +700,17 @@ export default function App() {
               nonce,
             },
           });
+          if (opened) {
+            recordRecentSearch({
+              type: 'city',
+              label: item.name,
+              districtKey: item.districtKey,
+              district: item.district || entry?.district || '',
+              state: item.state || entry?.state || '',
+              lat: Number(item.lat),
+              lng: Number(item.lng),
+            });
+          }
           return;
         }
         if (item.kind === 'place') {
@@ -693,6 +728,7 @@ export default function App() {
           const currentKey = district
             ? getStateDistrictKey(district.state_name, district.district_name)
             : '';
+          let opened = false;
           if (viewMode === 'district' && currentKey === item.districtKey) {
             setFlyToTarget({
               mode: 'search-fly',
@@ -703,8 +739,9 @@ export default function App() {
               fromLanding: false,
               nonce: Date.now(),
             });
+            opened = true;
           } else {
-            await openDistrictByKey(item.districtKey, {
+            opened = await openDistrictByKey(item.districtKey, {
               seamlessSwitch: !fromLanding,
               switchMode: 'search',
               initialFlyTo: {
@@ -716,6 +753,18 @@ export default function App() {
                 fromLanding,
                 nonce: Date.now(),
               },
+            });
+          }
+          if (opened) {
+            recordRecentSearch({
+              type: 'place',
+              label: item.name,
+              districtKey: item.districtKey,
+              district: item.district || entry?.district || '',
+              state: item.state || entry?.state || '',
+              lat: Number(item.lat),
+              lng: Number(item.lng),
+              placeKey: item.placeKey || null,
             });
           }
           return;
@@ -733,6 +782,7 @@ export default function App() {
           const currentKey = district
             ? getStateDistrictKey(district.state_name, district.district_name)
             : '';
+          let opened = false;
           if (viewMode === 'district' && currentKey === item.districtKey) {
             setTempPin(pin);
             setActiveHotspot(null);
@@ -746,8 +796,9 @@ export default function App() {
               fromLanding: false,
               nonce: Date.now(),
             });
+            opened = true;
           } else {
-            await openDistrictByKey(item.districtKey, {
+            opened = await openDistrictByKey(item.districtKey, {
               seamlessSwitch: !fromLanding,
               switchMode: 'search',
               initialTempPin: pin,
@@ -762,6 +813,17 @@ export default function App() {
               },
             });
           }
+          if (opened) {
+            recordRecentSearch({
+              type: 'temp_place',
+              label: item.name,
+              districtKey: item.districtKey,
+              district: item.district || entry?.district || '',
+              state: item.state || entry?.state || '',
+              lat: pin.lat,
+              lng: pin.lng,
+            });
+          }
         }
       } catch (err) {
         setErrorTone(err instanceof OutsideIndiaError ? 'warning' : 'error');
@@ -770,7 +832,16 @@ export default function App() {
         setIsLoading(false);
       }
     },
-    [dataIndex, district, openDistrictByKey, viewMode]
+    [dataIndex, district, openDistrictByKey, recordRecentSearch, viewMode]
+  );
+
+  const handleSelectRecentSearch = useCallback(
+    (entry) => {
+      const item = recentEntryToSearchItem(entry);
+      if (!item) return;
+      return handleSelectSearchResult(item);
+    },
+    [handleSelectSearchResult]
   );
 
   const handleSubmitFallbackSearch = useCallback(
@@ -836,6 +907,13 @@ export default function App() {
             isProvisional: true,
             dataIndex: idx,
           });
+          recordRecentSearch({
+            type: 'district',
+            label: indexMatch.district,
+            districtKey: indexMatch.key,
+            district: indexMatch.district,
+            state: indexMatch.state,
+          });
           return;
         }
       }
@@ -863,6 +941,16 @@ export default function App() {
 
       const resolved = await resolveDistrict(searchText, stateOverride);
       await loadDistrictPipeline(resolved, selectedDate, { dataIndex: idx });
+      const resolvedKey = getStateDistrictKey(resolved.state_name, resolved.district_name);
+      if (resolvedKey) {
+        recordRecentSearch({
+          type: 'district',
+          label: resolved.district_name,
+          districtKey: resolvedKey,
+          district: resolved.district_name,
+          state: resolved.state_name,
+        });
+      }
     } catch (err) {
       setErrorTone(err instanceof OutsideIndiaError ? 'warning' : 'error');
       setErrorMessage(err?.message || 'Unable to load district data. Please try again.');
@@ -1243,6 +1331,9 @@ export default function App() {
         searchFeedbackItems={searchFeedbackItems}
         searchFeedbackMessage={searchFeedbackMessage}
         onClearSearchFeedback={handleClearSearchFeedback}
+        recentSearches={recentSearches}
+        onSelectRecent={handleSelectRecentSearch}
+        onRemoveRecent={handleRemoveRecentSearch}
       />
 
       {/* Screen 1 Footer & About Modal */}
@@ -1278,6 +1369,9 @@ export default function App() {
             onSelectResult={handleSelectSearchResult}
             onSubmitFallback={handleSubmitFallbackSearch}
             districtKey={activeDistrictLabel}
+            recentSearches={recentSearches}
+            onSelectRecent={handleSelectRecentSearch}
+            onRemoveRecent={handleRemoveRecentSearch}
           />
 
           <ThemeSlider placement="district" />

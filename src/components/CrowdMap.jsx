@@ -2493,7 +2493,7 @@ export default function CrowdMap({
     const start = performance.now();
     const duration = 250;
     const step = (now) => {
-      const t = Math.min(1, (now - start) / duration);
+      const t = Math.max(0, Math.min(1, (now - start) / duration));
       if (map.getLayer("status-dots")) {
         map.setPaintProperty("status-dots", "circle-opacity", 0.2 + 0.8 * t);
       }
