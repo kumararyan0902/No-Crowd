@@ -81,3 +81,9 @@ Not verified (live tile fetch not performed in this session).
 - **Step 5 (Live Verification):**
   - Local dev server started (`http://localhost:5173`).
   - Real-tile feature counts per road category and visual spot checks (Puri, Khordha/KIIT Square, Hyderabad) at z11 / z14+ in both themes and phone width: **Not verified** in this headless turn (no visual browser check performed yet; do not mark "fixed" until seen on screen).
+
+## 7. User Localhost Check (2026-12-31)
+
+- **KIIT Square (Khordha):** Visually confirmed on localhost by the user — looks right.
+- **Durgapur (Paschim Bardhaman):** Still has road breaks (to be diagnosed on `diag/durgapur-gaps`).
+- **Other spots (Puri, Hyderabad):** Remain **Not verified**.
