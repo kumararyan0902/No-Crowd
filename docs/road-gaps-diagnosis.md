@@ -62,3 +62,22 @@ Not verified (live tile fetch not performed in this session).
 - Live TomTom raw tile decoding at z14 and z16 (Causes A, E, G).
 - Exact coordinates / road names for the two open streets in Hyderabad, Jagannath Temple streets in Puri, and KIIT Square in Khordha.
 - Live deployed `traffic-tiles` Edge Function code vs repo version (Cause F).
+
+## 6. Fix Implementation & Deploy Results (2026-12-31)
+
+- **Step 1 (`trafficLogic.ts` & `tests/traffic.test.js`):** `roadCategories` set to exactly `motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link`. Caching, cooldown, rate limits, quotas, zoom range, and district clipping unchanged.
+- **Step 2 (Traffic layer styling):** Secondary and tertiary share the exact existing traffic layers (same colours, width, opacity, casing, and no per-category filters).
+- **Step 3 (`base-roads-underlay` in `src/components/CrowdMap.jsx`):**
+  - Reuses existing OpenFreeMap `transportation` source-layer (no new tile source).
+  - Filter: `match` on `class` for `motorway`, `trunk`, `primary`, `secondary`, `tertiary` (excludes `minor`, `service`, `track`, `path`).
+  - Solid grey: `#4A4F55` in Minimal, `#B5B5B5` in Brutalist (`line-opacity: 1`).
+  - Width `['interpolate', ['linear'], ['zoom'], 9, 1.2, 14, 2.6]` — strictly narrower than traffic lines (`9 -> 2`, `14 -> 4`).
+  - Ordered above `HEATMAP_LAYER_IDS`, below `district-mask-fill` and all `TRAFFIC_*` layers.
+  - Visibility toggled with `canDisplayClippedTraffic` (shown only when traffic lines are shown), and updated in `applyMapTheme`.
+- **Step 4 (Tests, Build & Deploy):**
+  - `npm test`: **203/203 passed**.
+  - `npm run build`: **Succeeded**.
+  - Deployed `traffic-tiles` via `npx supabase functions deploy traffic-tiles --no-verify-jwt --yes` to production (`no-crowd`).
+- **Step 5 (Live Verification):**
+  - Local dev server started (`http://localhost:5173`).
+  - Real-tile feature counts per road category and visual spot checks (Puri, Khordha/KIIT Square, Hyderabad) at z11 / z14+ in both themes and phone width: **Not verified** in this headless turn (no visual browser check performed yet; do not mark "fixed" until seen on screen).

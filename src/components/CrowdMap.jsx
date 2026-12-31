@@ -794,7 +794,7 @@ export default function CrowdMap({
       ...roadIds,
       "point-base-tint",
       ...HEATMAP_LAYER_IDS,
-      "district-base-roads-underlay",
+      "base-roads-underlay",
       "district-mask-fill",
       "neighbour-fill",
       "neighbour-outline",
@@ -849,18 +849,14 @@ export default function CrowdMap({
       }
     }
 
-    if (map.getLayer("district-base-roads-underlay")) {
+    if (map.getLayer("base-roads-underlay")) {
       const isMinimalTheme = activeTheme === "minimal";
       map.setPaintProperty(
-        "district-base-roads-underlay",
+        "base-roads-underlay",
         "line-color",
-        isMinimalTheme ? "#4B5563" : "#9CA3AF",
+        isMinimalTheme ? "#4A4F55" : "#B5B5B5",
       );
-      map.setPaintProperty(
-        "district-base-roads-underlay",
-        "line-opacity",
-        isMinimalTheme ? 0.55 : 0.7,
-      );
+      map.setPaintProperty("base-roads-underlay", "line-opacity", 1);
     }
 
     enforceLayerOrder(map);
@@ -1320,10 +1316,10 @@ export default function CrowdMap({
             "transportation" &&
           layer.source,
       );
-      if (transportLayer && !map.getLayer("district-base-roads-underlay")) {
+      if (transportLayer && !map.getLayer("base-roads-underlay")) {
         const isMinimalInitial = themeRef.current === "minimal";
         map.addLayer({
-          id: "district-base-roads-underlay",
+          id: "base-roads-underlay",
           type: "line",
           source: transportLayer.source,
           "source-layer": "transportation",
@@ -1338,11 +1334,12 @@ export default function CrowdMap({
           layout: {
             "line-cap": "round",
             "line-join": "round",
+            visibility: "none",
           },
           paint: {
-            "line-color": isMinimalInitial ? "#4B5563" : "#9CA3AF",
+            "line-color": isMinimalInitial ? "#4A4F55" : "#B5B5B5",
             "line-width": ["interpolate", ["linear"], ["zoom"], 9, 1.2, 14, 2.6],
-            "line-opacity": isMinimalInitial ? 0.55 : 0.7,
+            "line-opacity": 1,
           },
         });
       }
@@ -2886,6 +2883,14 @@ export default function CrowdMap({
         : "false";
     }
     if (!map || !isStyleReady) return;
+
+    if (map.getLayer("base-roads-underlay")) {
+      map.setLayoutProperty(
+        "base-roads-underlay",
+        "visibility",
+        canDisplayClippedTraffic ? "visible" : "none",
+      );
+    }
 
     const removeTraffic = () => {
       if (map.getLayer(TRAFFIC_CLOSURE_LAYER_ID)) {
