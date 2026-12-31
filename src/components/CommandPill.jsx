@@ -965,21 +965,33 @@ export default function CommandPill({
               }}
             />
 
-            {showLandingRecent && (
-              <RecentSearchChips
-                items={recentSearches}
-                onSelect={handleRecentSelect}
-                onRemove={onRemoveRecent}
-                className="absolute left-0 right-0 z-40"
+            {(errorMessage || showLandingRecent) && (
+              <div
+                data-landing-below-search="true"
+                className="absolute left-0 right-0 z-40 flex flex-col items-center gap-[0.75rem] pointer-events-none"
                 style={{
                   top: 'calc(100% + 0.75rem)',
                   maxHeight: 'calc(50dvh - 5.25rem)',
                 }}
-              />
+              >
+                {errorMessage && (
+                  <ErrorBanner
+                    message={errorMessage}
+                    tone={errorTone}
+                    className={`${s.homeErrorClass.replace(/\bmt-4\b/g, '').trim()} pointer-events-auto`.trim()}
+                  />
+                )}
+                {showLandingRecent && (
+                  <RecentSearchChips
+                    items={recentSearches}
+                    onSelect={handleRecentSelect}
+                    onRemove={onRemoveRecent}
+                    className="w-full pointer-events-auto"
+                  />
+                )}
+              </div>
             )}
           </div>
-
-          <ErrorBanner message={errorMessage} tone={errorTone} className={s.homeErrorClass} />
         </div>
       </div>
     ) : (
@@ -1055,32 +1067,39 @@ export default function CommandPill({
               }}
             />
 
-            {showLandingRecent && (
-              <RecentSearchChips
-                items={recentSearches}
-                onSelect={handleRecentSelect}
-                onRemove={onRemoveRecent}
-                className="absolute left-0 right-0 z-40"
+            {(errorMessage || showLandingRecent) && (
+              <div
+                data-landing-below-search="true"
+                className="absolute left-0 right-0 z-40 flex flex-col items-center gap-[0.75rem] pointer-events-none"
                 style={{
                   top: 'calc(100% + 0.75rem)',
                   maxHeight: 'calc(50dvh - 5.25rem)',
                 }}
-              />
+              >
+                {errorMessage && (
+                  <p
+                    role={errorTone === 'warning' ? 'status' : 'alert'}
+                    className={`${(errorTone === 'warning'
+                      ? s.homeErrorClass.replace('text-red-400', 'text-yellow-300')
+                      : s.homeErrorClass
+                    )
+                      .replace(/\bmt-4\b/g, '')
+                      .trim()} max-w-[calc(100%-1rem)] text-center pointer-events-auto`.trim()}
+                  >
+                    {errorMessage}
+                  </p>
+                )}
+                {showLandingRecent && (
+                  <RecentSearchChips
+                    items={recentSearches}
+                    onSelect={handleRecentSelect}
+                    onRemove={onRemoveRecent}
+                    className="w-full pointer-events-auto"
+                  />
+                )}
+              </div>
             )}
           </div>
-
-          {errorMessage && (
-            <p
-              role={errorTone === 'warning' ? 'status' : 'alert'}
-              className={
-                errorTone === 'warning'
-                  ? s.homeErrorClass.replace('text-red-400', 'text-yellow-300')
-                  : s.homeErrorClass
-              }
-            >
-              {errorMessage}
-            </p>
-          )}
         </div>
       </div>
     );

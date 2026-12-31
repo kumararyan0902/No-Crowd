@@ -220,4 +220,13 @@ test('Landing RecentSearchChips shows newest 3 chips, disambiguates duplicate na
   assert.match(cmdSrc, /<RecentSearchChips/);
   assert.doesNotMatch(cmdSrc, /showLandingRecent && \(\s*<RecentSearchesList/);
   assert.match(cmdSrc, /top:\s*'calc\(100%\s*\+\s*0\.75rem\)'/);
+  // Landing alert/warning and recent chips share one stacked flex container so they never overlap.
+  assert.equal(
+    (cmdSrc.match(/data-landing-below-search="true"/g) || []).length,
+    2
+  );
+  assert.equal(
+    (cmdSrc.match(/data-landing-below-search="true"[\s\S]*?flex-col[\s\S]*?<RecentSearchChips/g) || []).length,
+    2
+  );
 });
