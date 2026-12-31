@@ -794,6 +794,7 @@ export default function CrowdMap({
       ...roadIds,
       "point-base-tint",
       ...HEATMAP_LAYER_IDS,
+      "district-base-roads-underlay",
       "district-mask-fill",
       "neighbour-fill",
       "neighbour-outline",
@@ -846,6 +847,20 @@ export default function CrowdMap({
           activeStyle.mapBackgroundColor,
         );
       }
+    }
+
+    if (map.getLayer("district-base-roads-underlay")) {
+      const isMinimalTheme = activeTheme === "minimal";
+      map.setPaintProperty(
+        "district-base-roads-underlay",
+        "line-color",
+        isMinimalTheme ? "#4B5563" : "#9CA3AF",
+      );
+      map.setPaintProperty(
+        "district-base-roads-underlay",
+        "line-opacity",
+        isMinimalTheme ? 0.55 : 0.7,
+      );
     }
 
     enforceLayerOrder(map);
@@ -1295,6 +1310,42 @@ export default function CrowdMap({
       };
 
       const activeStyle = MAP_STYLES[themeRef.current] || MAP_STYLES.brutalist;
+
+      // Major & connecting OpenFreeMap roads in neutral grey, drawn under traffic lines
+      // and masked outside the active district by district-mask-fill.
+      const transportLayer = layers.find(
+        (layer) =>
+          layer.type === "line" &&
+          String(layer["source-layer"] || "").toLowerCase() ===
+            "transportation" &&
+          layer.source,
+      );
+      if (transportLayer && !map.getLayer("district-base-roads-underlay")) {
+        const isMinimalInitial = themeRef.current === "minimal";
+        map.addLayer({
+          id: "district-base-roads-underlay",
+          type: "line",
+          source: transportLayer.source,
+          "source-layer": "transportation",
+          minzoom: TRAFFIC_MIN_ZOOM,
+          filter: [
+            "match",
+            ["get", "class"],
+            ["motorway", "trunk", "primary", "secondary", "tertiary"],
+            true,
+            false,
+          ],
+          layout: {
+            "line-cap": "round",
+            "line-join": "round",
+          },
+          paint: {
+            "line-color": isMinimalInitial ? "#4B5563" : "#9CA3AF",
+            "line-width": ["interpolate", ["linear"], ["zoom"], 9, 1.2, 14, 2.6],
+            "line-opacity": isMinimalInitial ? 0.55 : 0.7,
+          },
+        });
+      }
 
       // 1. District boundary spotlight mask + border source
       map.addSource("district-mask-source", {

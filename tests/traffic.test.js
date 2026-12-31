@@ -81,7 +81,7 @@ test('buildTomTomVectorFlowUrl matches Orbis v2 spec without embedding any key',
   const url = trafficLogic.buildTomTomVectorFlowUrl(10, 756, 454);
   assert.equal(
     url,
-    'https://api.tomtom.com/maps/orbis/traffic/flow/vector/tile/10/756/454?apiVersion=2&attributes=tags(road_category,relative_speed,road_closure),roadCategories(motorway,motorway_link,trunk,trunk_link,primary,primary_link)'
+    'https://api.tomtom.com/maps/orbis/traffic/flow/vector/tile/10/756/454?apiVersion=2&attributes=tags(road_category,relative_speed,road_closure),roadCategories(motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link)'
   );
   assert.equal(url.includes('key='), false);
 });

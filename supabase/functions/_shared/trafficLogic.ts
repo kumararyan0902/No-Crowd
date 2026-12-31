@@ -15,7 +15,7 @@ export const INDIA_BBOX = {
 };
 
 export const TOMTOM_VECTOR_FLOW_ATTRIBUTES =
-  'tags(road_category,relative_speed,road_closure),roadCategories(motorway,motorway_link,trunk,trunk_link,primary,primary_link)';
+  'tags(road_category,relative_speed,road_closure),roadCategories(motorway,motorway_link,trunk,trunk_link,primary,primary_link,secondary,secondary_link,tertiary,tertiary_link)';
 
 const STRICT_INT_REGEX = /^\d+$/;
 
