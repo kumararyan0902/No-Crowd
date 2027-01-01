@@ -849,7 +849,7 @@ export default function HotspotCard({
                 />
                 <span>{cardCopy.bestTimeBoxText}</span>
               </div>
-              {cardCopy.altBoxText && (
+              {cardCopy.altBoxText && false && (
                 <div data-surface="" data-detail-box="true" style={s.desktopDetailBoxStyle || s.detailBoxStyle}>
                   <Sparkles
                     size={16}
@@ -1052,7 +1052,7 @@ export default function HotspotCard({
                     />
                     <span>{cardCopy.bestTimeBoxText}</span>
                   </div>
-                  {cardCopy.altBoxText && (
+                  {cardCopy.altBoxText && false && (
                     <div data-surface="" data-detail-box="true" style={s.detailBoxStyle}>
                       <Sparkles
                         size={16}

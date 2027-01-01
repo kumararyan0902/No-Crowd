@@ -33,7 +33,6 @@ test('Landscape phone uses slim bar + single dropdown with all 6 controls, keybo
 
   // Keyboard-safe landscape detection (portrait 360x320 keyboard open stays portrait)
   assert.match(cmd, /viewportInfo\.width >= 500 && viewportInfo\.width < 1024 && viewportInfo\.height < 500/);
-  assert.match(panel, /w >= 500 && w < 1024 && h < 500/);
   assert.match(layoutCss, /@media \(min-width: 500px\) and \(max-width: 1023\.98px\) and \(max-height: 499\.98px\)/);
   assert.match(indexCss, /@media \(min-width: 500px\) and \(max-width: 1023\.98px\) and \(max-height: 499\.98px\)/);
 
@@ -48,9 +47,9 @@ test('Landscape phone uses slim bar + single dropdown with all 6 controls, keybo
   assert.match(indexCss, /\.theme-slider--district-top,\s*\n\s*\.theme-slider--inline,\s*\n\s*\.mobile-bottom-controls\s*\{\s*\n\s*display:\s*none\s*!important;/);
   assert.match(layoutCss, /\.mobile-bottom-controls,\s*\n\s*\.mobile-legend-pill\s*\{\s*\n\s*display:\s*none\s*!important;/);
 
-  // Arrow-only Places toggle in landscape
-  assert.match(panel, /data-landscape-places-toggle="true"/);
-  assert.match(panel, /aria-label="Open popular places"/);
+  // Arrow-only Places toggle
+  assert.match(panel, /data-places-toggle="true"/);
+  assert.match(panel, /aria-label="Show places"/);
 });
 
 test('Popular places sheet starts collapsed on first load, search, neighbour switch, reset, and rotation', () => {

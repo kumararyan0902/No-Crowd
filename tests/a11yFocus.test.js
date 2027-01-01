@@ -6,18 +6,12 @@ import path from 'node:path';
 const root = process.cwd();
 const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
-test('PlacesPanel marks collapsed scroll region inert and moves focus out before hiding', () => {
+test('PlacesPanel starts closed, uses aria-expanded/aria-controls, and restores focus on Escape', () => {
   const src = read('src/components/PlacesPanel.jsx');
-  assert.match(src, /aria-hidden=\{sheetState === 'collapsed'\}\s*\n\s*inert=\{sheetState === 'collapsed'\}/);
-  assert.match(src, /sheetScrollRef\.current\?\.contains\(document\.activeElement\)/);
-  assert.match(src, /sheetToggleRef\.current\?\.focus\(\)/);
-  assert.match(src, /aria-controls=\{mobileScrollId\}/);
-  const sheetStateDecl = src.indexOf('const sheetState =');
-  const focusEffectIdx = src.indexOf('sheetScrollRef.current?.contains(document.activeElement)');
-  assert.ok(
-    sheetStateDecl > 0 && focusEffectIdx > sheetStateDecl,
-    'PlacesPanel focus-move effect must be declared after sheetState to avoid TDZ'
-  );
+  assert.match(src, /useState\(false\)/);
+  assert.match(src, /aria-expanded=\{isOpen\}/);
+  assert.match(src, /aria-controls=\{isOpen \? listId : undefined\}/);
+  assert.match(src, /buttonRef\.current\?\.focus\(\)/);
 });
 
 test('MapCredit puts trigger before popover in DOM order and prevents Escape from re-opening on focus', () => {

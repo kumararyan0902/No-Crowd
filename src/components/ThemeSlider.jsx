@@ -1,3 +1,4 @@
+import { Sun, Moon } from 'lucide-react';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 let themeSwitchTimer = null;
@@ -54,18 +55,22 @@ export default function ThemeSlider({ placement = 'home' }) {
   return (
     <button
       type="button"
-      role="switch"
       data-state={theme}
       data-surface=""
       style={{ '--i': 0 }}
-      aria-checked={isBrutalist}
-      aria-label="Switch theme"
-      title={isBrutalist ? 'Switch to Minimal' : 'Switch to Brutalist'}
+      aria-label="Theme"
+      aria-pressed={isBrutalist}
       onClick={handleToggle}
       className={`theme-slider ${placementClass}`}
     >
-      <span className="theme-slider-thumb" aria-hidden="true">
-        <span className="theme-slider-icon" />
+      <span className="theme-slider-thumb" aria-hidden="true" />
+      <span className="theme-slider-icons" aria-hidden="true">
+        <span className="theme-slider-icon-slot theme-slider-icon-sun">
+          <Sun size={14} strokeWidth={2} />
+        </span>
+        <span className="theme-slider-icon-slot theme-slider-icon-moon">
+          <Moon size={14} strokeWidth={2} />
+        </span>
       </span>
     </button>
   );
