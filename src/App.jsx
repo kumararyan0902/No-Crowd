@@ -108,6 +108,7 @@ export default function App() {
   const [liveAlerts, setLiveAlerts] = useState(null);
   const [sachetAlerts, setSachetAlerts] = useState([]);
   const [activeChip, setActiveChip] = useState(ALL_FILTER);
+  const [roadLevel, setRoadLevel] = useState('off');
   const [flyToTarget, setFlyToTarget] = useState(null);
 
   const [activeHotspot, setActiveHotspot] = useState(null);
@@ -1332,6 +1333,7 @@ export default function App() {
       {/* Screen 2: District Heat Map (never mounted on landing page) */}
       {viewMode === 'district' && (
         <CrowdMap
+          roadLevel={roadLevel}
           viewMode={viewMode}
           district={district}
           scoredHotspots={scoredHotspots}
@@ -1414,6 +1416,9 @@ export default function App() {
           <CategoryChips
             activeChip={activeChip}
             onSelectChip={handleSelectChip}
+            roadLevel={roadLevel}
+            onSelectRoadLevel={setRoadLevel}
+            dotsLoaded={preparedPlaces.length > 0}
             onOpenSuggest={handleOpenSuggest}
             showSuggest={!isPickingSuggestionPoint}
           />

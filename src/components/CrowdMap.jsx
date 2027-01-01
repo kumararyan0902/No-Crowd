@@ -58,6 +58,7 @@ import {
   TRAFFIC_SOURCE_LAYER,
 } from "../utils/trafficLayer.js";
 import { loadDistrictRoads } from "../services/districtRoadsLoader.js";
+import { buildRoadLevelFilter } from "../utils/roadLevelFilter.js";
 import {
   applyEstimatedRoadTheme,
   ESTIMATED_TRAFFIC_LAYER_IDS,
@@ -635,6 +636,7 @@ export default function CrowdMap({
   onFlyToArrived,
   onScreenPointChange,
   activeChip = "All",
+  roadLevel = "off",
   selectedDate = "",
   selectedTime = "",
   onTrafficVisibilityChange,
@@ -684,10 +686,19 @@ export default function CrowdMap({
   const hasTrafficTileConfig = Boolean(
     trafficTileUrlTemplate && supabasePublishableKey,
   );
+  const roadLevelRef = useRef(roadLevel);
+  roadLevelRef.current = roadLevel;
+  const isDesktopRoads =
+    typeof window !== "undefined" ? window.innerWidth >= 1024 : true;
+  const roadsChipOverride = isDesktopRoads
+    ? roadLevel === "off"
+      ? "Sights"
+      : "All"
+    : activeChip;
   const shouldShowTraffic = shouldShowTrafficLayer({
     viewMode,
     isStyleReady,
-    activeChip,
+    activeChip: roadsChipOverride,
     zoom: isTrafficZoomOk ? TRAFFIC_MIN_ZOOM : 0,
     selectedDate,
     selectedTime,
@@ -699,7 +710,7 @@ export default function CrowdMap({
     shouldShowEstimatedTrafficLayer({
       viewMode,
       isStyleReady,
-      activeChip,
+      activeChip: roadsChipOverride,
       zoom: isTrafficZoomOk ? TRAFFIC_MIN_ZOOM : 0,
       selectedDate,
       selectedTime,
@@ -744,16 +755,21 @@ export default function CrowdMap({
     ];
 
     let hadExisting = false;
+    const roadLevelFilter = buildRoadLevelFilter(roadLevelRef.current);
+
     for (const band of bands) {
       const levelFilter =
         band.level === "Calm"
           ? ["any", ["==", ["get", "level"], "Calm"], ["!", ["has", "level"]]]
           : ["==", ["get", "level"], band.level];
-      const filter = [
-        "all",
+      const filterParts = [
         levelFilter,
         [">=", ["zoom"], ["get", "minZoom"]],
       ];
+      if (roadLevelFilter) {
+        filterParts.push(roadLevelFilter);
+      }
+      const filter = ["all", ...filterParts];
       if (!map.getLayer(band.id)) {
         map.addLayer(
           {
@@ -3610,6 +3626,7 @@ export default function CrowdMap({
     districtTrafficKey,
     district?.state_name,
     district?.district_name,
+    roadLevel,
     scoredHotspots,
     selectedDate,
     selectedTime,
