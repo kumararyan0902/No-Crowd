@@ -195,21 +195,24 @@ export function buildTrafficPaintProps(theme, mapBackgroundColor) {
 
 /**
  * Paint properties for past/future estimated road traffic lines.
- * Uses the existing theme traffic colours with slightly lower opacity and a subtle dash
- * so estimated roads never look like live traffic data.
+ * Uses solid pre-blended colours at opacity 1 so lines look continuous
+ * without alpha stacking or dashes.
  */
 export function buildEstimatedTrafficPaintProps(theme, mapBackgroundColor) {
   const live = buildTrafficPaintProps(theme, mapBackgroundColor);
   const isMinimal = theme === 'minimal';
+  const opacity = isMinimal ? 0.72 : 0.68;
+  const bgHex =
+    mapBackgroundColor ||
+    (isMinimal ? DEFAULT_TRAFFIC_BACKGROUNDS.minimal : DEFAULT_TRAFFIC_BACKGROUNDS.brutalist);
   return {
     lineWidth: ['interpolate', ['linear'], ['zoom'], 9, 1.75, 14, 3.5],
-    lineOpacity: isMinimal ? 0.72 : 0.68,
-    lineDasharray: [2, 1.5],
+    lineOpacity: 1,
     bandColors: {
-      Calm: live.bandColors.calm,
-      Moderate: live.bandColors.slow,
-      Busy: live.bandColors.heavy,
-      'Super Packed': live.bandColors.jammed,
+      Calm: blendHex(live.bandColors.calm, bgHex, opacity),
+      Moderate: blendHex(live.bandColors.slow, bgHex, opacity),
+      Busy: blendHex(live.bandColors.heavy, bgHex, opacity),
+      'Super Packed': blendHex(live.bandColors.jammed, bgHex, opacity),
     },
   };
 }
