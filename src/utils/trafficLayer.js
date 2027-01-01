@@ -192,3 +192,24 @@ export function buildTrafficPaintProps(theme, mapBackgroundColor) {
     closureDasharray: [2, 2],
   };
 }
+
+/**
+ * Paint properties for past/future estimated road traffic lines.
+ * Uses the existing theme traffic colours with slightly lower opacity and a subtle dash
+ * so estimated roads never look like live traffic data.
+ */
+export function buildEstimatedTrafficPaintProps(theme, mapBackgroundColor) {
+  const live = buildTrafficPaintProps(theme, mapBackgroundColor);
+  const isMinimal = theme === 'minimal';
+  return {
+    lineWidth: ['interpolate', ['linear'], ['zoom'], 9, 1.75, 14, 3.5],
+    lineOpacity: isMinimal ? 0.72 : 0.68,
+    lineDasharray: [2, 1.5],
+    bandColors: {
+      Calm: live.bandColors.calm,
+      Moderate: live.bandColors.slow,
+      Busy: live.bandColors.heavy,
+      'Super Packed': live.bandColors.jammed,
+    },
+  };
+}

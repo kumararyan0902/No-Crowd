@@ -42,6 +42,7 @@ import {
   supabaseUrl,
 } from "../services/supabaseClient.js";
 import {
+  buildEstimatedTrafficPaintProps,
   buildTrafficPaintProps,
   buildTrafficTileUrlTemplate,
   isTrafficTileRequestUrl,
@@ -56,6 +57,14 @@ import {
   TRAFFIC_SOURCE_ID,
   TRAFFIC_SOURCE_LAYER,
 } from "../utils/trafficLayer.js";
+import { loadDistrictRoads } from "../services/districtRoadsLoader.js";
+import {
+  ESTIMATED_TRAFFIC_LAYER_IDS,
+  ESTIMATED_TRAFFIC_SOURCE_ID,
+  precomputeRoadPieces,
+  scoreRoadPieces,
+  shouldShowEstimatedTrafficLayer,
+} from "../utils/roadEstimate.js";
 import { normalizeBoundaryPolygons } from "../utils/trafficClip.js";
 import {
   buildClippedTrafficTileUrlTemplate,
@@ -683,6 +692,19 @@ export default function CrowdMap({
     now: new Date(),
     hasTileConfig: hasTrafficTileConfig,
   });
+  const shouldShowEstimatedTraffic =
+    !shouldShowTraffic &&
+    shouldShowEstimatedTrafficLayer({
+      viewMode,
+      isStyleReady,
+      activeChip,
+      zoom: isTrafficZoomOk ? TRAFFIC_MIN_ZOOM : 0,
+      selectedDate,
+      selectedTime,
+      now: new Date(),
+    });
+  const estimatedRoadsPrecompRef = useRef({ key: null, data: null });
+  const estimatedLoadTokenRef = useRef(0);
 
   const callbacksRef = useRef({
     onSelectHotspot,
@@ -2888,7 +2910,9 @@ export default function CrowdMap({
       map.setLayoutProperty(
         "base-roads-underlay",
         "visibility",
-        canDisplayClippedTraffic ? "visible" : "none",
+        canDisplayClippedTraffic || shouldShowEstimatedTraffic
+          ? "visible"
+          : "none",
       );
     }
 
@@ -3408,6 +3432,145 @@ export default function CrowdMap({
     };
   }, [isStyleReady, flyToTarget]);
 
+  // Past/future estimated road traffic overlay using stored OSM road files (never TomTom).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+
+    const removeEstimated = () => {
+      for (const layerId of ESTIMATED_TRAFFIC_LAYER_IDS) {
+        if (map.getLayer(layerId)) {
+          map.removeLayer(layerId);
+        }
+      }
+      if (map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID)) {
+        map.removeSource(ESTIMATED_TRAFFIC_SOURCE_ID);
+      }
+    };
+
+    if (!shouldShowEstimatedTraffic || !districtTrafficKey) {
+      estimatedLoadTokenRef.current += 1;
+      removeEstimated();
+      return;
+    }
+
+    const token = ++estimatedLoadTokenRef.current;
+    const stateName = district?.state_name || "";
+    const districtName = district?.district_name || "";
+    const distKey = `${stateName}/${districtName}`;
+
+    const applyEstimatedGeoJson = (geojson) => {
+      if (estimatedLoadTokenRef.current !== token) return;
+      if (!map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID)) {
+        map.addSource(ESTIMATED_TRAFFIC_SOURCE_ID, {
+          type: "geojson",
+          data: geojson,
+        });
+      } else {
+        map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID).setData(geojson);
+      }
+
+      const paint = buildEstimatedTrafficPaintProps(
+        theme,
+        ms.mapBackgroundColor,
+      );
+      const beforeId = map.getLayer("hotspot-glow-calm")
+        ? "hotspot-glow-calm"
+        : map.getLayer("hotspot-dots")
+          ? "hotspot-dots"
+          : undefined;
+
+      const bands = [
+        { id: ESTIMATED_TRAFFIC_LAYER_IDS[0], level: "Calm" },
+        { id: ESTIMATED_TRAFFIC_LAYER_IDS[1], level: "Moderate" },
+        { id: ESTIMATED_TRAFFIC_LAYER_IDS[2], level: "Busy" },
+        { id: ESTIMATED_TRAFFIC_LAYER_IDS[3], level: "Super Packed" },
+      ];
+
+      for (const band of bands) {
+        const filter = [
+          "all",
+          ["==", ["get", "level"], band.level],
+          [">=", ["zoom"], ["get", "minZoom"]],
+        ];
+        if (!map.getLayer(band.id)) {
+          map.addLayer(
+            {
+              id: band.id,
+              type: "line",
+              source: ESTIMATED_TRAFFIC_SOURCE_ID,
+              minzoom: TRAFFIC_MIN_ZOOM,
+              maxzoom: TRAFFIC_MAX_ZOOM,
+              filter,
+              layout: {
+                "line-cap": "round",
+                "line-join": "round",
+              },
+              paint: {
+                "line-color": paint.bandColors[band.level],
+                "line-width": paint.lineWidth,
+                "line-opacity": paint.lineOpacity,
+                "line-dasharray": paint.lineDasharray,
+              },
+            },
+            beforeId,
+          );
+        } else {
+          map.setFilter(band.id, filter);
+          map.setPaintProperty(band.id, "line-color", paint.bandColors[band.level]);
+          map.setPaintProperty(band.id, "line-opacity", paint.lineOpacity);
+          map.setPaintProperty(band.id, "line-width", paint.lineWidth);
+          map.setPaintProperty(band.id, "line-dasharray", paint.lineDasharray);
+        }
+      }
+    };
+
+    const runWithRoads = (roadsGeoJson) => {
+      if (estimatedLoadTokenRef.current !== token) return;
+      if (estimatedRoadsPrecompRef.current.key !== distKey) {
+        estimatedRoadsPrecompRef.current = {
+          key: distKey,
+          data: precomputeRoadPieces(roadsGeoJson, hotspots),
+        };
+      }
+      const scored = scoreRoadPieces(estimatedRoadsPrecompRef.current.data, {
+        selectedDate,
+        selectedTime,
+        placeScoresIncludeBoosts: true,
+      });
+      applyEstimatedGeoJson(scored);
+    };
+
+    loadDistrictRoads(stateName, districtName, { isBackground: false })
+      .then((res) => {
+        if (estimatedLoadTokenRef.current !== token || res?.stale) return;
+        runWithRoads(res?.geojson || { type: "FeatureCollection", features: [] });
+      })
+      .catch(() => {
+        if (estimatedLoadTokenRef.current === token) {
+          removeEstimated();
+        }
+      });
+
+    return () => {
+      if (estimatedLoadTokenRef.current === token) {
+        estimatedLoadTokenRef.current += 1;
+      }
+    };
+  }, [
+    isStyleReady,
+    shouldShowEstimatedTraffic,
+    districtTrafficKey,
+    district?.state_name,
+    district?.district_name,
+    hotspots,
+    selectedDate,
+    selectedTime,
+    theme,
+    ms.mapBackgroundColor,
+    trafficClockTick,
+  ]);
+
   // Smooth minimal map pan when an expanded mobile card wouldn't otherwise fit above/below
   useEffect(() => {
     const map = mapRef.current;
@@ -3435,6 +3598,20 @@ export default function CrowdMap({
       ref={containerRef}
       style={{ backgroundColor: ms.mapBackgroundColor }}
       className="crowd-map-container fixed inset-0 w-screen h-screen z-0"
-    />
+    >
+      {shouldShowEstimatedTraffic && (
+        <div
+          role="status"
+          aria-live="polite"
+          className={`pointer-events-none fixed bottom-16 right-3 z-20 rounded-md border px-2 py-0.5 text-[11px] font-medium tracking-wide ${
+            theme === "minimal"
+              ? "border-white/15 bg-[#121317]/85 text-white/80"
+              : "border-black/80 bg-white/95 text-[#0A0A0A]"
+          }`}
+        >
+          Estimated traffic
+        </div>
+      )}
+    </div>
   );
 }
