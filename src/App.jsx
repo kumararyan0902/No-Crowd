@@ -1416,6 +1416,7 @@ export default function App() {
           <SachetAlertBanner alerts={sachetAlerts} districtKey={activeDistrictLabel} />
 
           <PlacesPanel
+            districtKey={activeDistrictLabel}
             timeScoredHotspots={timeScoredHotspots}
             activeChip={activeChip}
             hasPopularityData={hasPopularityData}
