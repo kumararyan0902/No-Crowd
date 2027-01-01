@@ -387,8 +387,8 @@ const SHARED_PLACE_LABEL_PAINT = {
 const MAP_STYLES = {
   minimal: {
     mapBackgroundColor: "#121317",
-    maskFillColor: SHARED_MASK_FILL_COLOR,
-    maskFillOpacity: SHARED_MASK_FILL_OPACITY,
+    maskFillColor: "#0D0D10",
+    maskFillOpacity: 1,
     oceanWaterColor: SHARED_OCEAN_FILL_COLOR,
     inlandWaterColor: SHARED_INLAND_WATER_COLOR,
     waterwayColor: SHARED_WATERWAY_COLOR,
@@ -439,7 +439,7 @@ const MAP_STYLES = {
   brutalist: {
     mapBackgroundColor: "#ECEDEF",
     maskFillColor: "#ECEDEF",
-    maskFillOpacity: 0.66,
+    maskFillOpacity: 1,
     oceanWaterColor: "#C5CBD3",
     inlandWaterColor: "#C5CBD3",
     waterwayColor: "#C5CBD3",
@@ -895,15 +895,15 @@ export default function CrowdMap({
       "point-base-tint",
       ...HEATMAP_LAYER_IDS,
       "base-roads-underlay",
-      "district-mask-fill",
-      "neighbour-fill",
-      "neighbour-outline",
       ...(activeStyle.oceanAboveMask ? oceanWaterIds : []),
       ...bridgeLineIds,
       TRAFFIC_CASING_LAYER_ID,
       ...TRAFFIC_CONGESTION_LAYER_IDS,
       TRAFFIC_CLOSURE_LAYER_ID,
       ...ESTIMATED_TRAFFIC_LAYER_IDS,
+      "district-mask-fill",
+      "neighbour-fill",
+      "neighbour-outline",
       "district-border-line",
       ...BRUTALIST_RING_LAYER_IDS,
       "status-dots",
@@ -2474,6 +2474,9 @@ export default function CrowdMap({
 
     if (maskFeature) {
       maskSource?.setData(maskFeature);
+      if (map.getLayer("district-mask-fill")) {
+        map.setLayoutProperty("district-mask-fill", "visibility", "visible");
+      }
       borderSource?.setData(toGeoJsonFeature(district.boundary_geojson));
 
       const bbox = getBoundingBox(district.boundary_geojson);
@@ -2510,6 +2513,9 @@ export default function CrowdMap({
     } else {
       bboxBoundsRef.current = null;
       maskSource?.setData(EMPTY_FEATURE_COLLECTION);
+      if (map.getLayer("district-mask-fill")) {
+        map.setLayoutProperty("district-mask-fill", "visibility", "none");
+      }
       borderSource?.setData(EMPTY_FEATURE_COLLECTION);
       map.setMaxBounds(null);
       map.setMinZoom(0);
