@@ -18,8 +18,10 @@ test('Portrait phone top bar wraps full district name, replaces extra search ico
   assert.match(cmd, /aria-label="Suggest"/);
   assert.match(cmd, /MessageSquarePlus/);
   assert.match(cmd, /minWidth:\s*'44px',\s*\n\s*minHeight:\s*'44px'/);
-  // Desktop-only floating Suggest button
-  assert.match(app, /data-district-suggest-btn="true"[\s\S]*?hidden lg:inline-flex/);
+  // Desktop-only Suggest icon button in CategoryChips
+  const chips = read('src/components/CategoryChips.jsx');
+  assert.match(chips, /if \(!isDesktop\) return null;/);
+  assert.match(chips, /data-district-suggest-btn="true"/);
   // Larger portrait date & time text
   assert.match(cmd, /mobileDatetimeTextStyle:[\s\S]*?fontSize:\s*'0\.9375rem'/);
   assert.match(cmd, /mobileDatetimeTextStyle:[\s\S]*?fontSize:\s*'0\.875rem'/);
