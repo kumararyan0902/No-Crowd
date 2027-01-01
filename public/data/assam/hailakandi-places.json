@@ -117,5 +117,19 @@
     "type": "station",
     "name": "Monacherra",
     "name_en": null
+  },
+  {
+    "lat": 24.6809278,
+    "lng": 92.5648187,
+    "type": "highway",
+    "name": "Bata Point",
+    "name_en": null
+  },
+  {
+    "lat": 24.6784456,
+    "lng": 92.5656174,
+    "type": "highway",
+    "name": "Matijuri Point",
+    "name_en": null
   }
 ]

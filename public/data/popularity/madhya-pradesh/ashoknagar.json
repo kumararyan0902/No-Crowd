@@ -89,5 +89,19 @@
     "lat": 24.64943,
     "lng": 77.99222,
     "popularity": 2
+  },
+  {
+    "name": "Manak Chowk",
+    "type": "highway",
+    "lat": 24.8576247,
+    "lng": 77.7148604,
+    "popularity": 1
+  },
+  {
+    "name": "Chanderi Fort",
+    "type": "attraction",
+    "lat": 24.7070639,
+    "lng": 78.1435936,
+    "popularity": 3
   }
 ]

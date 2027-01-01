@@ -159,5 +159,33 @@
     "lat": 21.7874722,
     "lng": 69.5801667,
     "popularity": 2
+  },
+  {
+    "name": "KAMLABAUGH CIRCLE",
+    "type": "highway",
+    "lat": 21.6385976,
+    "lng": 69.6227517,
+    "popularity": 3
+  },
+  {
+    "name": "Sudama Chowk",
+    "type": "highway",
+    "lat": 21.6405955,
+    "lng": 69.6060033,
+    "popularity": 2
+  },
+  {
+    "name": "Shitla Chowk",
+    "type": "highway",
+    "lat": 21.6432333,
+    "lng": 69.6011493,
+    "popularity": 1
+  },
+  {
+    "name": "Manek Chowk",
+    "type": "highway",
+    "lat": 21.6408621,
+    "lng": 69.601195,
+    "popularity": 1
   }
 ]

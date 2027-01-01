@@ -152,5 +152,19 @@
     "lat": 19.17,
     "lng": 83.42,
     "popularity": 2
+  },
+  {
+    "name": "Bangi Road Junction",
+    "type": "highway",
+    "lat": 19.2044589,
+    "lng": 83.704987,
+    "popularity": 3
+  },
+  {
+    "name": "JJ Square",
+    "type": "highway",
+    "lat": 19.070379,
+    "lng": 83.8127425,
+    "popularity": 1
   }
 ]

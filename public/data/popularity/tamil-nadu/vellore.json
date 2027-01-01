@@ -187,5 +187,131 @@
     "lat": 13.09,
     "lng": 79.2625,
     "popularity": 2
+  },
+  {
+    "name": "Gudiyattam Old Bus Stand",
+    "type": "bus_station",
+    "lat": 12.9438193,
+    "lng": 78.8700445,
+    "popularity": 3
+  },
+  {
+    "name": "Kannikapuram Bus Stop",
+    "type": "bus_station",
+    "lat": 13.0863355,
+    "lng": 78.9845866,
+    "popularity": 3
+  },
+  {
+    "name": "Fleming Road",
+    "type": "highway",
+    "lat": 12.9696545,
+    "lng": 79.1559548,
+    "popularity": 2
+  },
+  {
+    "name": "HP",
+    "type": "market",
+    "lat": 12.9270792,
+    "lng": 79.1289221,
+    "popularity": 2
+  },
+  {
+    "name": "Indian Oil",
+    "type": "market",
+    "lat": 12.9609834,
+    "lng": 79.1375542,
+    "popularity": 2
+  },
+  {
+    "name": "Nayara",
+    "type": "market",
+    "lat": 12.9910481,
+    "lng": 79.1333561,
+    "popularity": 2
+  },
+  {
+    "name": "Propel",
+    "type": "market",
+    "lat": 12.9418832,
+    "lng": 79.1353545,
+    "popularity": 2
+  },
+  {
+    "name": "Bazaar Street",
+    "type": "market",
+    "lat": 12.9330716,
+    "lng": 78.7186523,
+    "popularity": 2
+  },
+  {
+    "name": "Green Circle",
+    "type": "highway",
+    "lat": 12.9320348,
+    "lng": 79.137884,
+    "popularity": 1
+  },
+  {
+    "name": "Katpadi Junction- Chittor Bus Stand",
+    "type": "highway",
+    "lat": 12.9662552,
+    "lng": 79.1374884,
+    "popularity": 1
+  },
+  {
+    "name": "Long Bazar",
+    "type": "market",
+    "lat": 12.9180103,
+    "lng": 79.1334304,
+    "popularity": 1
+  },
+  {
+    "name": "M Square",
+    "type": "highway",
+    "lat": 12.9272984,
+    "lng": 79.1332435,
+    "popularity": 1
+  },
+  {
+    "name": "Serkadu Vallimalai Crossroads",
+    "type": "highway",
+    "lat": 13.0330259,
+    "lng": 79.207146,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Nagar Main Road",
+    "type": "highway",
+    "lat": 12.9584301,
+    "lng": 79.1417429,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 12.9559868,
+    "lng": 79.1416785,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazar",
+    "type": "market",
+    "lat": 12.9216204,
+    "lng": 79.1378526,
+    "popularity": 1
+  },
+  {
+    "name": "Government Museum - Vellore",
+    "type": "museum",
+    "lat": 12.9194636,
+    "lng": 79.1299461,
+    "popularity": 1
+  },
+  {
+    "name": "Nethaji sports stadium",
+    "type": "attraction",
+    "lat": 12.9152085,
+    "lng": 79.1301228,
+    "popularity": 1
   }
 ]

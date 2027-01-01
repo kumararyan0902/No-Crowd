@@ -201,5 +201,173 @@
     "lat": 24.5892988,
     "lng": 73.7306125,
     "popularity": 2
+  },
+  {
+    "name": "Chetak Circle",
+    "type": "highway",
+    "lat": 24.5909843,
+    "lng": 73.6901813,
+    "popularity": 3
+  },
+  {
+    "name": "Reti Stand Circle",
+    "type": "highway",
+    "lat": 24.5602779,
+    "lng": 73.7027777,
+    "popularity": 2
+  },
+  {
+    "name": "Sukadia Circle",
+    "type": "highway",
+    "lat": 24.601112,
+    "lng": 73.6914885,
+    "popularity": 2
+  },
+  {
+    "name": "Hathi Pol",
+    "type": "highway",
+    "lat": 24.5867222,
+    "lng": 73.6875804,
+    "popularity": 2
+  },
+  {
+    "name": "Shastri Circle",
+    "type": "highway",
+    "lat": 24.5869088,
+    "lng": 73.6991943,
+    "popularity": 1
+  },
+  {
+    "name": "Swami Vivekanand Circle",
+    "type": "highway",
+    "lat": 24.587352,
+    "lng": 73.7117827,
+    "popularity": 1
+  },
+  {
+    "name": "Bapu Bazar",
+    "type": "market",
+    "lat": 24.5825983,
+    "lng": 73.6960463,
+    "popularity": 2
+  },
+  {
+    "name": "Bhora Ganesh Chauraha",
+    "type": "highway",
+    "lat": 24.5894663,
+    "lng": 73.7251308,
+    "popularity": 2
+  },
+  {
+    "name": "Court Circle",
+    "type": "highway",
+    "lat": 24.5882161,
+    "lng": 73.6959523,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Bazar",
+    "type": "market",
+    "lat": 24.583285,
+    "lng": 73.6958329,
+    "popularity": 1
+  },
+  {
+    "name": "Pratap Nagar Junction",
+    "type": "highway",
+    "lat": 24.5898812,
+    "lng": 73.7472737,
+    "popularity": 1
+  },
+  {
+    "name": "RK circle",
+    "type": "highway",
+    "lat": 24.6070549,
+    "lng": 73.6997474,
+    "popularity": 1
+  },
+  {
+    "name": "Urban Square Mall",
+    "type": "highway",
+    "lat": 24.6320766,
+    "lng": 73.7126218,
+    "popularity": 1
+  },
+  {
+    "name": "masala chowk",
+    "type": "highway",
+    "lat": 24.5741445,
+    "lng": 73.6878861,
+    "popularity": 1
+  },
+  {
+    "name": "Bada Bazar Road",
+    "type": "market",
+    "lat": 24.5811359,
+    "lng": 73.689907,
+    "popularity": 1
+  },
+  {
+    "name": "Dhan Mandi Road",
+    "type": "market",
+    "lat": 24.581013,
+    "lng": 73.6932637,
+    "popularity": 1
+  },
+  {
+    "name": "Dhulkot Chauraha",
+    "type": "highway",
+    "lat": 24.5877357,
+    "lng": 73.7223428,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi-ki-Nal",
+    "type": "market",
+    "lat": 24.5827445,
+    "lng": 73.692426,
+    "popularity": 1
+  },
+  {
+    "name": "MB College Cricket Ground A",
+    "type": "attraction",
+    "lat": 24.5781322,
+    "lng": 73.7134033,
+    "popularity": 3
+  },
+  {
+    "name": "Maharana Pratap Ground",
+    "type": "attraction",
+    "lat": 24.5797727,
+    "lng": 73.7199151,
+    "popularity": 3
+  },
+  {
+    "name": "MB College Ground",
+    "type": "attraction",
+    "lat": 24.5790749,
+    "lng": 73.7149049,
+    "popularity": 2
+  },
+  {
+    "name": "Maharana Bhupal Stadium",
+    "type": "attraction",
+    "lat": 24.5926448,
+    "lng": 73.6892645,
+    "popularity": 1
+  },
+  {
+    "name": "Waterfall",
+    "type": "attraction",
+    "lat": 24.6196206,
+    "lng": 73.6267737,
+    "popularity": 1
+  },
+  {
+    "name": "Waterfall",
+    "type": "attraction",
+    "lat": 24.6008214,
+    "lng": 73.6795388,
+    "popularity": 1
   }
 ]

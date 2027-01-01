@@ -110,5 +110,33 @@
     "lat": 23.0194468,
     "lng": 76.7219878,
     "popularity": 1
+  },
+  {
+    "name": "Subash chowk",
+    "type": "highway",
+    "lat": 23.01441,
+    "lng": 76.7216493,
+    "popularity": 2
+  },
+  {
+    "name": "Tractor Nagar Colony",
+    "type": "highway",
+    "lat": 22.7932906,
+    "lng": 77.7071578,
+    "popularity": 1
+  },
+  {
+    "name": "Vishswkarma_Niwas",
+    "type": "highway",
+    "lat": 23.0215944,
+    "lng": 76.8010627,
+    "popularity": 1
+  },
+  {
+    "name": "Ginnorgarh Fort",
+    "type": "attraction",
+    "lat": 22.8451414,
+    "lng": 77.5389152,
+    "popularity": 3
   }
 ]

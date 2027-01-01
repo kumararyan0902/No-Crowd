@@ -152,5 +152,103 @@
     "lat": 29.1073373,
     "lng": 75.178396,
     "popularity": 1
+  },
+  {
+    "name": "2 MOD A",
+    "type": "highway",
+    "lat": 29.5837954,
+    "lng": 74.210093,
+    "popularity": 2
+  },
+  {
+    "name": "31 MOD",
+    "type": "highway",
+    "lat": 29.624187,
+    "lng": 73.9112305,
+    "popularity": 2
+  },
+  {
+    "name": "36 MOD",
+    "type": "highway",
+    "lat": 29.6193091,
+    "lng": 73.8762224,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 29.1049028,
+    "lng": 75.1699161,
+    "popularity": 2
+  },
+  {
+    "name": "Hissar Byepass",
+    "type": "highway",
+    "lat": 29.1155934,
+    "lng": 75.1835578,
+    "popularity": 1
+  },
+  {
+    "name": "Maharsi Valmiki Chawk",
+    "type": "highway",
+    "lat": 29.4850832,
+    "lng": 74.0733051,
+    "popularity": 1
+  },
+  {
+    "name": "Moti Plece",
+    "type": "highway",
+    "lat": 29.1030045,
+    "lng": 75.1442259,
+    "popularity": 1
+  },
+  {
+    "name": "Murti Chowk",
+    "type": "highway",
+    "lat": 29.104106,
+    "lng": 75.1664104,
+    "popularity": 1
+  },
+  {
+    "name": "Visvakarma Chowk",
+    "type": "highway",
+    "lat": 29.1132618,
+    "lng": 75.1805671,
+    "popularity": 1
+  },
+  {
+    "name": "Sirsa Byepass",
+    "type": "highway",
+    "lat": 29.1173274,
+    "lng": 75.1625078,
+    "popularity": 1
+  },
+  {
+    "name": "21 MOD",
+    "type": "highway",
+    "lat": 29.5886937,
+    "lng": 73.9943147,
+    "popularity": 1
+  },
+  {
+    "name": "23 MOD-2",
+    "type": "highway",
+    "lat": 29.5883858,
+    "lng": 73.9724707,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Stadium",
+    "type": "attraction",
+    "lat": 29.4848292,
+    "lng": 74.0714141,
+    "popularity": 3
+  },
+  {
+    "name": "Rajive Gandhi Stadium",
+    "type": "attraction",
+    "lat": 29.6294647,
+    "lng": 74.2950992,
+    "popularity": 3
   }
 ]

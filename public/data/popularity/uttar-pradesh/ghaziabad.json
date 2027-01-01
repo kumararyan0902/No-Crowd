@@ -152,5 +152,222 @@
     "lat": 28.7211218,
     "lng": 77.46512,
     "popularity": 1
+  },
+  {
+    "name": "Galleria Market 2",
+    "type": "marketplace",
+    "lat": 28.626118,
+    "lng": 77.4345209,
+    "popularity": 3
+  },
+  {
+    "name": "Hapur Chungi",
+    "type": "highway",
+    "lat": 28.6741448,
+    "lng": 77.4553609,
+    "popularity": 3
+  },
+  {
+    "name": "maharshi dayanand chowk",
+    "type": "highway",
+    "lat": 28.6741668,
+    "lng": 77.4553953,
+    "popularity": 2
+  },
+  {
+    "name": "Shalimar Chowk",
+    "type": "highway",
+    "lat": 28.6777706,
+    "lng": 77.3597346,
+    "popularity": 2
+  },
+  {
+    "name": "AEZ Carnival Mall",
+    "type": "market",
+    "lat": 28.6338137,
+    "lng": 77.3324072,
+    "popularity": 2
+  },
+  {
+    "name": "Agrasen Chowk",
+    "type": "highway",
+    "lat": 28.6527956,
+    "lng": 77.3538786,
+    "popularity": 2
+  },
+  {
+    "name": "Ansal Plaza",
+    "type": "market",
+    "lat": 28.6451892,
+    "lng": 77.3328162,
+    "popularity": 2
+  },
+  {
+    "name": "Atal Chowk",
+    "type": "highway",
+    "lat": 28.6562429,
+    "lng": 77.3609491,
+    "popularity": 2
+  },
+  {
+    "name": "Euro Park Mall",
+    "type": "market",
+    "lat": 28.6581881,
+    "lng": 77.3497425,
+    "popularity": 2
+  },
+  {
+    "name": "Galaxie Mall",
+    "type": "market",
+    "lat": 28.6550481,
+    "lng": 77.3451248,
+    "popularity": 2
+  },
+  {
+    "name": "ambedkar chowk",
+    "type": "highway",
+    "lat": 28.6923883,
+    "lng": 77.4174824,
+    "popularity": 2
+  },
+  {
+    "name": "Main Market Mangal Bajar Road",
+    "type": "market",
+    "lat": 28.6384436,
+    "lng": 77.4036755,
+    "popularity": 1
+  },
+  {
+    "name": "Mohan Nagar Junction",
+    "type": "highway",
+    "lat": 28.6785265,
+    "lng": 77.3820002,
+    "popularity": 1
+  },
+  {
+    "name": "Raj Chopla",
+    "type": "highway",
+    "lat": 28.8390444,
+    "lng": 77.5795198,
+    "popularity": 1
+  },
+  {
+    "name": "Mahagun Metro Mall",
+    "type": "market",
+    "lat": 28.6448139,
+    "lng": 77.3353689,
+    "popularity": 1
+  },
+  {
+    "name": "Navyug Market Post Office",
+    "type": "market",
+    "lat": 28.6680194,
+    "lng": 77.4297837,
+    "popularity": 1
+  },
+  {
+    "name": "Pratap Vihar Road",
+    "type": "highway",
+    "lat": 28.6522386,
+    "lng": 77.411004,
+    "popularity": 1
+  },
+  {
+    "name": "Shopprix Mall Vaishali",
+    "type": "market",
+    "lat": 28.6428472,
+    "lng": 77.3408371,
+    "popularity": 1
+  },
+  {
+    "name": "Agrasen Chowk",
+    "type": "highway",
+    "lat": 28.6468925,
+    "lng": 77.3597306,
+    "popularity": 1
+  },
+  {
+    "name": "more",
+    "type": "highway",
+    "lat": 28.6636971,
+    "lng": 77.3755959,
+    "popularity": 1
+  },
+  {
+    "name": "Ramprastha Crossing",
+    "type": "highway",
+    "lat": 28.6607171,
+    "lng": 77.3202284,
+    "popularity": 1
+  },
+  {
+    "name": "Teela Mod Police Station",
+    "type": "highway",
+    "lat": 28.7258687,
+    "lng": 77.3346234,
+    "popularity": 1
+  },
+  {
+    "name": "Chandra Laxmi Hospital, Maliwara Chowk",
+    "type": "highway",
+    "lat": 28.666936,
+    "lng": 77.4325258,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 28.6459453,
+    "lng": 77.3807788,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 28.6656124,
+    "lng": 77.380755,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Chowk Park",
+    "type": "highway",
+    "lat": 28.6830921,
+    "lng": 77.3711889,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Hari Chowk",
+    "type": "highway",
+    "lat": 28.6435967,
+    "lng": 77.3598532,
+    "popularity": 1
+  },
+  {
+    "name": "Waffle Chowk",
+    "type": "highway",
+    "lat": 28.6387959,
+    "lng": 77.3654336,
+    "popularity": 1
+  },
+  {
+    "name": "Way to the market",
+    "type": "market",
+    "lat": 28.636111,
+    "lng": 77.3746902,
+    "popularity": 1
+  },
+  {
+    "name": "Cricket Ground",
+    "type": "attraction",
+    "lat": 28.6771076,
+    "lng": 77.3843827,
+    "popularity": 3
+  },
+  {
+    "name": "Jawaharlal Nehru Stadium",
+    "type": "attraction",
+    "lat": 28.6593274,
+    "lng": 77.4395558,
+    "popularity": 3
   }
 ]

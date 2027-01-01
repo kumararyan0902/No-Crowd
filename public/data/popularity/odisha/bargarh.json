@@ -68,5 +68,26 @@
     "lat": 21.3736772,
     "lng": 83.5511659,
     "popularity": 1
+  },
+  {
+    "name": "Barabukra Falls",
+    "type": "attraction",
+    "lat": 21.5819645,
+    "lng": 83.5722041,
+    "popularity": 3
+  },
+  {
+    "name": "Bhanwargarh Falls",
+    "type": "attraction",
+    "lat": 21.5588143,
+    "lng": 83.7032515,
+    "popularity": 2
+  },
+  {
+    "name": "Deodarha Falls",
+    "type": "attraction",
+    "lat": 21.5374243,
+    "lng": 83.5489708,
+    "popularity": 1
   }
 ]

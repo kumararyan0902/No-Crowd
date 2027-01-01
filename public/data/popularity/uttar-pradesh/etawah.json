@@ -89,5 +89,47 @@
     "lat": 26.7642312,
     "lng": 79.0109802,
     "popularity": 1
+  },
+  {
+    "name": "Etawah Pradarshani",
+    "type": "market",
+    "lat": 26.7805211,
+    "lng": 79.0074584,
+    "popularity": 1
+  },
+  {
+    "name": "Saifai International Cricket Stadium",
+    "type": "attraction",
+    "lat": 26.9665452,
+    "lng": 78.9574661,
+    "popularity": 3
+  },
+  {
+    "name": "Master Chandgi Ram Hockey Stadium",
+    "type": "attraction",
+    "lat": 26.955537,
+    "lng": 78.9582986,
+    "popularity": 2
+  },
+  {
+    "name": "Athletics Stadium",
+    "type": "attraction",
+    "lat": 26.9671048,
+    "lng": 78.9602076,
+    "popularity": 2
+  },
+  {
+    "name": "Interpretation Centre",
+    "type": "museum",
+    "lat": 26.7661188,
+    "lng": 78.9981815,
+    "popularity": 1
+  },
+  {
+    "name": "Mahatma Jyotiba Phule stadium",
+    "type": "attraction",
+    "lat": 26.780537,
+    "lng": 79.0048031,
+    "popularity": 1
   }
 ]

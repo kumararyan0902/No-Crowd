@@ -159,5 +159,89 @@
     "lat": 29.1396191,
     "lng": 75.6823994,
     "popularity": 1
+  },
+  {
+    "name": "Surewala Chowk",
+    "type": "highway",
+    "lat": 29.5044522,
+    "lng": 75.926658,
+    "popularity": 2
+  },
+  {
+    "name": "camp chowk",
+    "type": "highway",
+    "lat": 29.1463532,
+    "lng": 75.7265658,
+    "popularity": 2
+  },
+  {
+    "name": "Dabra Chowk",
+    "type": "highway",
+    "lat": 29.1387217,
+    "lng": 75.7366439,
+    "popularity": 2
+  },
+  {
+    "name": "Eye-Q Super Speciality Eye Hospitals, Hisar, Jindal Chowk",
+    "type": "highway",
+    "lat": 29.1340678,
+    "lng": 75.7466649,
+    "popularity": 1
+  },
+  {
+    "name": "Jindal Chowk",
+    "type": "highway",
+    "lat": 29.1347192,
+    "lng": 75.7465385,
+    "popularity": 1
+  },
+  {
+    "name": "Matka Chowk",
+    "type": "highway",
+    "lat": 29.1481173,
+    "lng": 75.7236411,
+    "popularity": 1
+  },
+  {
+    "name": "Nagori Gate",
+    "type": "highway",
+    "lat": 29.162086,
+    "lng": 75.7212499,
+    "popularity": 1
+  },
+  {
+    "name": "Parijat Chowk",
+    "type": "highway",
+    "lat": 29.1602449,
+    "lng": 75.721024,
+    "popularity": 1
+  },
+  {
+    "name": "Rani Lakshmibai Chowk",
+    "type": "highway",
+    "lat": 29.1514107,
+    "lng": 75.7198724,
+    "popularity": 1
+  },
+  {
+    "name": "Sir Chhotu Ram Chowk",
+    "type": "highway",
+    "lat": 29.1491885,
+    "lng": 75.7217148,
+    "popularity": 1
+  },
+  {
+    "name": "Mahabir Stadium",
+    "type": "attraction",
+    "lat": 29.1501817,
+    "lng": 75.7175882,
+    "popularity": 3
+  },
+  {
+    "name": "Agroha Fort",
+    "type": "attraction",
+    "lat": 29.3323105,
+    "lng": 75.6176312,
+    "popularity": 3
   }
 ]

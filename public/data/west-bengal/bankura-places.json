@@ -1076,5 +1076,61 @@
     "type": "attraction",
     "name": "Ruined Deul Temple",
     "name_en": null
+  },
+  {
+    "lat": 23.247158,
+    "lng": 87.0649218,
+    "type": "highway",
+    "name": "Bankura Bypass",
+    "name_en": null
+  },
+  {
+    "lat": 23.1422392,
+    "lng": 87.1988079,
+    "type": "market",
+    "name": "Onda Sabzi Market",
+    "name_en": null
+  },
+  {
+    "lat": 23.2495043,
+    "lng": 87.0857798,
+    "type": "highway",
+    "name": "Heavy More Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 23.2466554,
+    "lng": 87.0393957,
+    "type": "highway",
+    "name": "Katjuridanga Mor",
+    "name_en": null
+  },
+  {
+    "lat": 23.2448949,
+    "lng": 87.0467683,
+    "type": "highway",
+    "name": "Panchbaga More",
+    "name_en": null
+  },
+  {
+    "lat": 23.1525301,
+    "lng": 86.8625443,
+    "type": "highway",
+    "name": "Panjab More",
+    "name_en": null
+  },
+  {
+    "lat": 23.2396191,
+    "lng": 87.0575098,
+    "type": "highway",
+    "name": "College More",
+    "name_en": null
+  },
+  {
+    "lat": 23.1442953,
+    "lng": 87.1976757,
+    "type": "attraction",
+    "name": "Onda Football Maidan",
+    "name_en": null
   }
 ]

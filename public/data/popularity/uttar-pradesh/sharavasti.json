@@ -54,5 +54,26 @@
     "lat": 27.667681,
     "lng": 81.8920364,
     "popularity": 1
+  },
+  {
+    "name": "disrict grainary market",
+    "type": "market",
+    "lat": 27.6961216,
+    "lng": 81.8817148,
+    "popularity": 3
+  },
+  {
+    "name": "khargaura market",
+    "type": "market",
+    "lat": 27.697645,
+    "lng": 81.8802126,
+    "popularity": 2
+  },
+  {
+    "name": "District stadium",
+    "type": "attraction",
+    "lat": 27.7021619,
+    "lng": 81.903404,
+    "popularity": 1
   }
 ]

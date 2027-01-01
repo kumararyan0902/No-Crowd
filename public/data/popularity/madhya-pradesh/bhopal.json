@@ -215,5 +215,166 @@
     "lat": 23.2682916,
     "lng": 77.4716199,
     "popularity": 1
+  },
+  {
+    "name": "Chanchal choraha",
+    "type": "highway",
+    "lat": 23.2711112,
+    "lng": 77.3372058,
+    "popularity": 3
+  },
+  {
+    "name": "Link Road 1",
+    "type": "highway",
+    "lat": 23.231273,
+    "lng": 77.4185935,
+    "popularity": 2
+  },
+  {
+    "name": "Shivaji Maharaja Chowaraha",
+    "type": "highway",
+    "lat": 23.2313076,
+    "lng": 77.4186095,
+    "popularity": 2
+  },
+  {
+    "name": "VIP road",
+    "type": "highway",
+    "lat": 23.2611712,
+    "lng": 77.3793018,
+    "popularity": 2
+  },
+  {
+    "name": "Mata Mandir Chowaraha",
+    "type": "highway",
+    "lat": 23.2245955,
+    "lng": 77.4022385,
+    "popularity": 1
+  },
+  {
+    "name": "7 no. Square",
+    "type": "highway",
+    "lat": 23.2229736,
+    "lng": 77.4339179,
+    "popularity": 2
+  },
+  {
+    "name": "Bharat Talkies Chauraha",
+    "type": "highway",
+    "lat": 23.2592202,
+    "lng": 77.4105848,
+    "popularity": 2
+  },
+  {
+    "name": "Bhopal Bypass",
+    "type": "highway",
+    "lat": 23.2996849,
+    "lng": 77.4290938,
+    "popularity": 1
+  },
+  {
+    "name": "Bhopal Talkies Square",
+    "type": "highway",
+    "lat": 23.2663497,
+    "lng": 77.4004774,
+    "popularity": 1
+  },
+  {
+    "name": "Doctor Ambedkar Chowk",
+    "type": "highway",
+    "lat": 23.2312676,
+    "lng": 77.4325968,
+    "popularity": 1
+  },
+  {
+    "name": "Little Junction",
+    "type": "highway",
+    "lat": 23.23546,
+    "lng": 77.4011084,
+    "popularity": 1
+  },
+  {
+    "name": "New Market Road",
+    "type": "market",
+    "lat": 23.2286353,
+    "lng": 77.4018202,
+    "popularity": 1
+  },
+  {
+    "name": "Roshanpura Chauraha",
+    "type": "highway",
+    "lat": 23.2375097,
+    "lng": 77.4011026,
+    "popularity": 1
+  },
+  {
+    "name": "Times Square",
+    "type": "highway",
+    "lat": 23.236072,
+    "lng": 77.399542,
+    "popularity": 1
+  },
+  {
+    "name": "Bhopal Mandi",
+    "type": "market",
+    "lat": 23.2895962,
+    "lng": 77.4088971,
+    "popularity": 1
+  },
+  {
+    "name": "SPA Entrance Rotarty",
+    "type": "highway",
+    "lat": 23.2983508,
+    "lng": 77.2667545,
+    "popularity": 1
+  },
+  {
+    "name": "Bittan Market Junction",
+    "type": "highway",
+    "lat": 23.2157285,
+    "lng": 77.4269383,
+    "popularity": 1
+  },
+  {
+    "name": "Saney Maharaj Chowk",
+    "type": "highway",
+    "lat": 23.226061,
+    "lng": 77.3925365,
+    "popularity": 1
+  },
+  {
+    "name": "You are here",
+    "type": "highway",
+    "lat": 23.1871912,
+    "lng": 77.364835,
+    "popularity": 1
+  },
+  {
+    "name": "Aishbagh Stadium",
+    "type": "attraction",
+    "lat": 23.2558712,
+    "lng": 77.4205419,
+    "popularity": 3
+  },
+  {
+    "name": "Chaman Mahal",
+    "type": "attraction",
+    "lat": 23.3576076,
+    "lng": 77.417515,
+    "popularity": 3
+  },
+  {
+    "name": "Old Campion Ground",
+    "type": "attraction",
+    "lat": 23.2177393,
+    "lng": 77.4354292,
+    "popularity": 2
+  },
+  {
+    "name": "TT Nagar Stadium",
+    "type": "attraction",
+    "lat": 23.2313823,
+    "lng": 77.3998213,
+    "popularity": 2
   }
 ]

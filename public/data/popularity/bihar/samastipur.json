@@ -96,5 +96,19 @@
     "lat": 26.01175,
     "lng": 85.7401438,
     "popularity": 1
+  },
+  {
+    "name": "Bindgama Chowk",
+    "type": "highway",
+    "lat": 25.5639338,
+    "lng": 85.614073,
+    "popularity": 3
+  },
+  {
+    "name": "Railway Indira Stadium",
+    "type": "attraction",
+    "lat": 25.8524659,
+    "lng": 85.7863659,
+    "popularity": 1
   }
 ]

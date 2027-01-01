@@ -698,5 +698,131 @@
     "type": "market",
     "name": "Steel Gate Market",
     "name_en": null
+  },
+  {
+    "lat": 23.7370428,
+    "lng": 86.8002552,
+    "type": "highway",
+    "name": "Grand Trunk Road",
+    "name_en": null
+  },
+  {
+    "lat": 23.8009288,
+    "lng": 86.4269169,
+    "type": "highway",
+    "name": "Bekar Bandh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.7885549,
+    "lng": 86.4200373,
+    "type": "highway",
+    "name": "Birsa Munda Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.7987428,
+    "lng": 86.4382051,
+    "type": "highway",
+    "name": "Court More Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 23.7797531,
+    "lng": 86.4139246,
+    "type": "highway",
+    "name": "Dhansar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.7481673,
+    "lng": 86.4102082,
+    "type": "highway",
+    "name": "Katras More",
+    "name_en": null
+  },
+  {
+    "lat": 23.8682368,
+    "lng": 86.3561579,
+    "type": "highway",
+    "name": "Om Sai Hospital, Domanpur More",
+    "name_en": null
+  },
+  {
+    "lat": 23.7983909,
+    "lng": 86.4376398,
+    "type": "highway",
+    "name": "Randhir Verma Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.7979207,
+    "lng": 86.4282241,
+    "type": "highway",
+    "name": "Shayid Raju Yadav Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.7943609,
+    "lng": 86.4257663,
+    "type": "highway",
+    "name": "Shramik Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.7948577,
+    "lng": 86.2156008,
+    "type": "highway",
+    "name": "Dumaria More",
+    "name_en": null
+  },
+  {
+    "lat": 23.6865378,
+    "lng": 86.524922,
+    "type": "highway",
+    "name": "Gulitarn More",
+    "name_en": null
+  },
+  {
+    "lat": 23.992371,
+    "lng": 86.3937792,
+    "type": "highway",
+    "name": "Nawatand More",
+    "name_en": null
+  },
+  {
+    "lat": 23.7929947,
+    "lng": 86.4287473,
+    "type": "highway",
+    "name": "Vinod Bihari Mahto Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.7046471,
+    "lng": 86.4172022,
+    "type": "attraction",
+    "name": "Jawaharlal Nehru Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 23.8308281,
+    "lng": 86.4252334,
+    "type": "attraction",
+    "name": "Mega sports complex",
+    "name_en": null
+  },
+  {
+    "lat": 23.7657901,
+    "lng": 86.7688367,
+    "type": "attraction",
+    "name": "Prabhat Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 23.7533709,
+    "lng": 86.3925926,
+    "type": "attraction",
+    "name": "BNR Stadium",
+    "name_en": null
   }
 ]

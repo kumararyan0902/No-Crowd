@@ -82,5 +82,26 @@
     "lat": 28.1155922,
     "lng": 77.8920906,
     "popularity": 1
+  },
+  {
+    "name": "Bhoor Choraha",
+    "type": "highway",
+    "lat": 28.4168907,
+    "lng": 77.8252322,
+    "popularity": 3
+  },
+  {
+    "name": "Kala Aam",
+    "type": "highway",
+    "lat": 28.4069288,
+    "lng": 77.8496483,
+    "popularity": 2
+  },
+  {
+    "name": "grocery shop",
+    "type": "market",
+    "lat": 28.6214445,
+    "lng": 77.8072804,
+    "popularity": 1
   }
 ]

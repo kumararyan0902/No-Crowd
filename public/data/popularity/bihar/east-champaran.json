@@ -138,5 +138,166 @@
     "lat": 26.3543104,
     "lng": 85.1169926,
     "popularity": 1
+  },
+  {
+    "name": "Bathna Chowk",
+    "type": "highway",
+    "lat": 26.3317593,
+    "lng": 85.1185831,
+    "popularity": 3
+  },
+  {
+    "name": "BRC Chowk",
+    "type": "highway",
+    "lat": 26.3515809,
+    "lng": 85.1176544,
+    "popularity": 3
+  },
+  {
+    "name": "Chaknagri Chowk",
+    "type": "highway",
+    "lat": 26.3467074,
+    "lng": 85.1637482,
+    "popularity": 2
+  },
+  {
+    "name": "Chhoti Masjid Chowk",
+    "type": "highway",
+    "lat": 26.3576317,
+    "lng": 85.1141787,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 26.3577156,
+    "lng": 85.1131497,
+    "popularity": 2
+  },
+  {
+    "name": "Ganj Chowk",
+    "type": "highway",
+    "lat": 26.3552885,
+    "lng": 85.1229164,
+    "popularity": 2
+  },
+  {
+    "name": "Garahi Chowk",
+    "type": "highway",
+    "lat": 26.3550557,
+    "lng": 85.1142939,
+    "popularity": 2
+  },
+  {
+    "name": "Katahan Chowk",
+    "type": "highway",
+    "lat": 26.3620542,
+    "lng": 85.1452282,
+    "popularity": 2
+  },
+  {
+    "name": "Kazi Sahab Chowk",
+    "type": "highway",
+    "lat": 26.3551673,
+    "lng": 85.117887,
+    "popularity": 1
+  },
+  {
+    "name": "Kazi Chowk",
+    "type": "highway",
+    "lat": 26.3551298,
+    "lng": 85.1193913,
+    "popularity": 1
+  },
+  {
+    "name": "Khokhrahi Math Chowk",
+    "type": "highway",
+    "lat": 26.3545067,
+    "lng": 85.1167755,
+    "popularity": 1
+  },
+  {
+    "name": "Madari Chowk",
+    "type": "highway",
+    "lat": 26.3496292,
+    "lng": 85.1181622,
+    "popularity": 1
+  },
+  {
+    "name": "Mahesh Raw Chowk",
+    "type": "highway",
+    "lat": 26.3571945,
+    "lng": 85.1030747,
+    "popularity": 1
+  },
+  {
+    "name": "Mojahid Chowk",
+    "type": "highway",
+    "lat": 26.345793,
+    "lng": 85.1039389,
+    "popularity": 1
+  },
+  {
+    "name": "Neyamtganj More",
+    "type": "highway",
+    "lat": 26.3574537,
+    "lng": 85.1078716,
+    "popularity": 1
+  },
+  {
+    "name": "Pathan More",
+    "type": "highway",
+    "lat": 26.3572179,
+    "lng": 85.1102804,
+    "popularity": 1
+  },
+  {
+    "name": "Salemppur Chowk",
+    "type": "highway",
+    "lat": 26.3251412,
+    "lng": 85.2055119,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Bazar",
+    "type": "highway",
+    "lat": 26.3567549,
+    "lng": 85.1171892,
+    "popularity": 1
+  },
+  {
+    "name": "State Bank Chowk",
+    "type": "highway",
+    "lat": 26.3562642,
+    "lng": 85.0985093,
+    "popularity": 1
+  },
+  {
+    "name": "Brindhavan Bazar",
+    "type": "market",
+    "lat": 26.4060074,
+    "lng": 84.9958883,
+    "popularity": 1
+  },
+  {
+    "name": "Rajepur Chowk",
+    "type": "highway",
+    "lat": 26.3655747,
+    "lng": 85.2143333,
+    "popularity": 1
+  },
+  {
+    "name": "Lauriya Araraj",
+    "type": "attraction",
+    "lat": 26.5502193,
+    "lng": 84.6475779,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Maidan",
+    "type": "attraction",
+    "lat": 26.3530039,
+    "lng": 85.1010525,
+    "popularity": 2
   }
 ]

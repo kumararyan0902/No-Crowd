@@ -131,5 +131,26 @@
     "lat": 29.9002668,
     "lng": 73.8931277,
     "popularity": 1
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 29.9299155,
+    "lng": 73.8715128,
+    "popularity": 3
+  },
+  {
+    "name": "MAGHEWALI DHANI MOD",
+    "type": "highway",
+    "lat": 29.4080889,
+    "lng": 73.6354095,
+    "popularity": 2
+  },
+  {
+    "name": "32 MOD",
+    "type": "highway",
+    "lat": 29.5988905,
+    "lng": 73.9162731,
+    "popularity": 1
   }
 ]

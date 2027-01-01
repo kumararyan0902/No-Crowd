@@ -327,5 +327,33 @@
     "type": "place_of_worship",
     "name": "mandir",
     "name_en": null
+  },
+  {
+    "lat": 30.9099606,
+    "lng": 77.1022518,
+    "type": "market",
+    "name": "StoreLize, Solan",
+    "name_en": null
+  },
+  {
+    "lat": 30.8405736,
+    "lng": 76.9584499,
+    "type": "highway",
+    "name": "Kasauli Mor",
+    "name_en": null
+  },
+  {
+    "lat": 30.9913192,
+    "lng": 77.0914967,
+    "type": "highway",
+    "name": "Kiara Mod",
+    "name_en": null
+  },
+  {
+    "lat": 31.0810236,
+    "lng": 76.9727127,
+    "type": "attraction",
+    "name": "Maharaja Padam Singh Stadium",
+    "name_en": null
   }
 ]

@@ -145,5 +145,40 @@
     "lat": 25.1495041,
     "lng": 93.1482906,
     "popularity": 1
+  },
+  {
+    "name": "Synod Rotary Point",
+    "type": "highway",
+    "lat": 25.1739638,
+    "lng": 93.0144937,
+    "popularity": 3
+  },
+  {
+    "name": "Haflong Tiniali",
+    "type": "highway",
+    "lat": 25.7575432,
+    "lng": 92.9149467,
+    "popularity": 2
+  },
+  {
+    "name": "New Kunjung",
+    "type": "highway",
+    "lat": 25.1751505,
+    "lng": 93.0108011,
+    "popularity": 1
+  },
+  {
+    "name": "Bhanu Chowk",
+    "type": "highway",
+    "lat": 25.1782753,
+    "lng": 93.0048199,
+    "popularity": 1
+  },
+  {
+    "name": "NL Daolagupu Complex",
+    "type": "attraction",
+    "lat": 25.1656756,
+    "lng": 93.0135824,
+    "popularity": 1
   }
 ]

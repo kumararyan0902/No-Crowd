@@ -82,5 +82,40 @@
     "type": "attraction",
     "name": "Table Point",
     "name_en": null
+  },
+  {
+    "lat": 20.5797939,
+    "lng": 73.7465869,
+    "type": "highway",
+    "name": "Saputara Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.7117907,
+    "lng": 73.8164401,
+    "type": "attraction",
+    "name": "Anjani Caves & Waterfall.",
+    "name_en": null
+  },
+  {
+    "lat": 20.7145679,
+    "lng": 73.8329723,
+    "type": "attraction",
+    "name": "Don Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 20.7372644,
+    "lng": 73.4917187,
+    "type": "attraction",
+    "name": "Gira Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 20.9700357,
+    "lng": 73.7206856,
+    "type": "attraction",
+    "name": "Girmal Watelfall",
+    "name_en": null
   }
 ]

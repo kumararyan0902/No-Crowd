@@ -236,5 +236,40 @@
     "type": "place_of_worship",
     "name": "Videshwar",
     "name_en": null
+  },
+  {
+    "lat": 26.2299643,
+    "lng": 86.1988882,
+    "type": "highway",
+    "name": "Paitghat Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.6126612,
+    "lng": 85.9699933,
+    "type": "highway",
+    "name": "Umgaon main chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.3522671,
+    "lng": 86.0699165,
+    "type": "market",
+    "name": "Churi Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.4047471,
+    "lng": 86.1717193,
+    "type": "attraction",
+    "name": "Rajnagar Palace",
+    "name_en": null
+  },
+  {
+    "lat": 26.3399577,
+    "lng": 86.0637472,
+    "type": "attraction",
+    "name": "Madhubani Stadium",
+    "name_en": null
   }
 ]

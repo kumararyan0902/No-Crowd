@@ -817,5 +817,89 @@
     "type": "attraction",
     "name": "Watch Tower of Gaganachukki",
     "name_en": null
+  },
+  {
+    "lat": 12.5896432,
+    "lng": 77.0447374,
+    "type": "bus_station",
+    "name": "Madduru Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.4173291,
+    "lng": 76.6713038,
+    "type": "highway",
+    "name": "Bangalore-Mysore Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.5284272,
+    "lng": 76.9019085,
+    "type": "market",
+    "name": "Big Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 12.5948683,
+    "lng": 77.0523548,
+    "type": "highway",
+    "name": "Kolli Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.4172708,
+    "lng": 76.671266,
+    "type": "highway",
+    "name": "Paschimavahini",
+    "name_en": null
+  },
+  {
+    "lat": 12.5165099,
+    "lng": 76.8821752,
+    "type": "highway",
+    "name": "Roll’s Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5225923,
+    "lng": 76.8949445,
+    "type": "attraction",
+    "name": "DL Fins and Feathers",
+    "name_en": null
+  },
+  {
+    "lat": 12.5253183,
+    "lng": 76.8925365,
+    "type": "attraction",
+    "name": "Vishveshwarayya Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.4225387,
+    "lng": 76.5748434,
+    "type": "attraction",
+    "name": "Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 12.413395,
+    "lng": 76.6059608,
+    "type": "attraction",
+    "name": "Balamuri Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 12.3480324,
+    "lng": 77.1972939,
+    "type": "attraction",
+    "name": "Shimshapura Falls",
+    "name_en": null
+  },
+  {
+    "lat": 12.4155882,
+    "lng": 76.5941864,
+    "type": "attraction",
+    "name": "Yedmuri Falls",
+    "name_en": null
   }
 ]

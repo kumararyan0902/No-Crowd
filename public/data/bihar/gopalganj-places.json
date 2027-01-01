@@ -145,5 +145,19 @@
     "type": "station",
     "name": "Trivikramdeo Nagar",
     "name_en": null
+  },
+  {
+    "lat": 26.4719519,
+    "lng": 84.4346647,
+    "type": "highway",
+    "name": "Banjari More Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 26.4677263,
+    "lng": 84.4413494,
+    "type": "attraction",
+    "name": "MINZ",
+    "name_en": null
   }
 ]

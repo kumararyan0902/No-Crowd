@@ -523,5 +523,40 @@
     "type": "place_of_worship",
     "name": "shiv temple radi",
     "name_en": null
+  },
+  {
+    "lat": 18.6402838,
+    "lng": 76.3788208,
+    "type": "highway",
+    "name": "maharana pratap chowk radi",
+    "name_en": null
+  },
+  {
+    "lat": 18.6399066,
+    "lng": 76.3773269,
+    "type": "highway",
+    "name": "shivaji maharaj chowk radi",
+    "name_en": null
+  },
+  {
+    "lat": 18.6396179,
+    "lng": 76.3787112,
+    "type": "highway",
+    "name": "veer bhagatsingh chowk radi",
+    "name_en": null
+  },
+  {
+    "lat": 18.6423536,
+    "lng": 76.3672486,
+    "type": "highway",
+    "name": "radi chowk",
+    "name_en": null
+  },
+  {
+    "lat": 18.9905055,
+    "lng": 75.740857,
+    "type": "attraction",
+    "name": "Police Ground",
+    "name_en": null
   }
 ]

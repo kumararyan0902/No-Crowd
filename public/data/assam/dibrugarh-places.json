@@ -348,5 +348,47 @@
     "type": "market",
     "name": "SUNDAY MARKET",
     "name_en": null
+  },
+  {
+    "lat": 27.4705426,
+    "lng": 94.9125313,
+    "type": "highway",
+    "name": "Dibrugarh Bypass",
+    "name_en": null
+  },
+  {
+    "lat": 27.3344972,
+    "lng": 95.3032301,
+    "type": "highway",
+    "name": "Madhapur Tiniali",
+    "name_en": null
+  },
+  {
+    "lat": 27.485854,
+    "lng": 94.9140901,
+    "type": "market",
+    "name": "Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.3605929,
+    "lng": 95.3128142,
+    "type": "market",
+    "name": "Daily Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.3560117,
+    "lng": 95.3277747,
+    "type": "market",
+    "name": "Oil India Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.3324635,
+    "lng": 95.3236833,
+    "type": "highway",
+    "name": "Tipling Tiniali",
+    "name_en": null
   }
 ]

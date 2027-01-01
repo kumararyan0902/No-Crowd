@@ -173,5 +173,47 @@
     "lat": 25.4560711,
     "lng": 78.5808117,
     "popularity": 1
+  },
+  {
+    "name": "Elite Square",
+    "type": "highway",
+    "lat": 25.4487906,
+    "lng": 78.5695926,
+    "popularity": 2
+  },
+  {
+    "name": "Sipri Bazar",
+    "type": "market",
+    "lat": 25.4594505,
+    "lng": 78.5448121,
+    "popularity": 1
+  },
+  {
+    "name": "WP 7656",
+    "type": "attraction",
+    "lat": 25.4380868,
+    "lng": 78.5546083,
+    "popularity": 3
+  },
+  {
+    "name": "Rajiv Gandhi Indoor Stadium",
+    "type": "attraction",
+    "lat": 25.4551611,
+    "lng": 78.612811,
+    "popularity": 2
+  },
+  {
+    "name": "Major Dhyan Chand Hockey Stadium",
+    "type": "attraction",
+    "lat": 25.4529934,
+    "lng": 78.5586889,
+    "popularity": 1
+  },
+  {
+    "name": "MLB Cricket Stadium",
+    "type": "attraction",
+    "lat": 25.4824802,
+    "lng": 78.5710713,
+    "popularity": 1
   }
 ]

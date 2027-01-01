@@ -467,5 +467,33 @@
     "type": "attraction",
     "name": "Sunset viewpoint over the water reservoir",
     "name_en": null
+  },
+  {
+    "lat": 24.9063284,
+    "lng": 79.5841143,
+    "type": "highway",
+    "name": "Panna Khajuraho Road",
+    "name_en": null
+  },
+  {
+    "lat": 24.9171983,
+    "lng": 79.5915882,
+    "type": "market",
+    "name": "Chowk Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 24.8528992,
+    "lng": 79.9223138,
+    "type": "attraction",
+    "name": "Pratapeshwara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 24.8754333,
+    "lng": 80.0526416,
+    "type": "attraction",
+    "name": "Raneh Falls",
+    "name_en": null
   }
 ]

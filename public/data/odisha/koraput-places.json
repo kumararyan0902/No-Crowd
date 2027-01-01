@@ -530,5 +530,54 @@
     "type": "attraction",
     "name": "Rani Duduma Falls",
     "name_en": null
+  },
+  {
+    "lat": 18.7066343,
+    "lng": 82.8542204,
+    "type": "bus_station",
+    "name": "Similiguda Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.466099,
+    "lng": 82.6871182,
+    "type": "highway",
+    "name": "Baheja Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.7559899,
+    "lng": 82.9193258,
+    "type": "highway",
+    "name": "Damanjodi Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.5189203,
+    "lng": 82.431516,
+    "type": "highway",
+    "name": "Onukudelli Junction / Centre",
+    "name_en": null
+  },
+  {
+    "lat": 18.7384615,
+    "lng": 82.8227539,
+    "type": "market",
+    "name": "Central Market Rd",
+    "name_en": null
+  },
+  {
+    "lat": 18.7244754,
+    "lng": 82.8265355,
+    "type": "attraction",
+    "name": "HAL Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 18.7578115,
+    "lng": 82.8970612,
+    "type": "attraction",
+    "name": "car learning field",
+    "name_en": null
   }
 ]

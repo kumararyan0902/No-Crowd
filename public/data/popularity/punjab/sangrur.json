@@ -152,5 +152,103 @@
     "lat": 29.9611101,
     "lng": 75.7085879,
     "popularity": 1
+  },
+  {
+    "name": "Anaj Mandi",
+    "type": "market",
+    "lat": 30.0678521,
+    "lng": 75.9896399,
+    "popularity": 3
+  },
+  {
+    "name": "Anaj Mandi Bhawanigarh",
+    "type": "market",
+    "lat": 30.2622081,
+    "lng": 76.0399947,
+    "popularity": 3
+  },
+  {
+    "name": "Sangrur Road",
+    "type": "highway",
+    "lat": 30.2372221,
+    "lng": 75.8394325,
+    "popularity": 2
+  },
+  {
+    "name": "Mata Sohdha Kaur Ji Market Road",
+    "type": "market",
+    "lat": 30.0649497,
+    "lng": 75.9928394,
+    "popularity": 2
+  },
+  {
+    "name": "Sher-E-Punjab Market Road",
+    "type": "market",
+    "lat": 30.0641081,
+    "lng": 75.9928319,
+    "popularity": 2
+  },
+  {
+    "name": "Halti",
+    "type": "highway",
+    "lat": 30.237671,
+    "lng": 75.9327785,
+    "popularity": 1
+  },
+  {
+    "name": "New Anaj Mandi Rampura",
+    "type": "market",
+    "lat": 30.2493617,
+    "lng": 76.0223782,
+    "popularity": 1
+  },
+  {
+    "name": "Vishawkarma Chowk",
+    "type": "highway",
+    "lat": 30.2405417,
+    "lng": 75.8521378,
+    "popularity": 1
+  },
+  {
+    "name": "Fountain Chowk",
+    "type": "highway",
+    "lat": 30.1335184,
+    "lng": 75.8034693,
+    "popularity": 2
+  },
+  {
+    "name": "Haryau Junction Bus Stop",
+    "type": "highway",
+    "lat": 29.9624734,
+    "lng": 75.7036816,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Crossing",
+    "type": "highway",
+    "lat": 30.1348726,
+    "lng": 75.8080367,
+    "popularity": 1
+  },
+  {
+    "name": "Sabzi Mandi Road",
+    "type": "market",
+    "lat": 30.2427717,
+    "lng": 75.8402087,
+    "popularity": 1
+  },
+  {
+    "name": "Guru Teg Bahadur Stadium",
+    "type": "attraction",
+    "lat": 30.2674109,
+    "lng": 76.0413525,
+    "popularity": 1
+  },
+  {
+    "name": "College Stadium",
+    "type": "attraction",
+    "lat": 30.2162952,
+    "lng": 75.6921721,
+    "popularity": 1
   }
 ]

@@ -194,5 +194,124 @@
     "lat": 31.6769661,
     "lng": 74.7547304,
     "popularity": 2
+  },
+  {
+    "name": "GT Road; Sher Shah Suri Marg",
+    "type": "highway",
+    "lat": 31.6334636,
+    "lng": 74.8740729,
+    "popularity": 3
+  },
+  {
+    "name": "Hathi Gate Chowk",
+    "type": "highway",
+    "lat": 31.6280946,
+    "lng": 74.8700989,
+    "popularity": 3
+  },
+  {
+    "name": "Round Bridge Flyover",
+    "type": "highway",
+    "lat": 31.595076,
+    "lng": 74.8839377,
+    "popularity": 2
+  },
+  {
+    "name": "State Highway 21",
+    "type": "highway",
+    "lat": 31.6174758,
+    "lng": 74.8622648,
+    "popularity": 2
+  },
+  {
+    "name": "Sultanwind Chowk",
+    "type": "highway",
+    "lat": 31.6186208,
+    "lng": 74.8846505,
+    "popularity": 2
+  },
+  {
+    "name": "Fatehgarh Churia",
+    "type": "highway",
+    "lat": 31.6699989,
+    "lng": 74.8765854,
+    "popularity": 2
+  },
+  {
+    "name": "Hall Bazaar Rd.",
+    "type": "market",
+    "lat": 31.6311354,
+    "lng": 74.874375,
+    "popularity": 1
+  },
+  {
+    "name": "Income Tax Chowk",
+    "type": "highway",
+    "lat": 31.6422645,
+    "lng": 74.8672818,
+    "popularity": 1
+  },
+  {
+    "name": "Majitha",
+    "type": "highway",
+    "lat": 31.6717425,
+    "lng": 74.8945486,
+    "popularity": 1
+  },
+  {
+    "name": "mandi road",
+    "type": "market",
+    "lat": 31.5406342,
+    "lng": 75.2376676,
+    "popularity": 1
+  },
+  {
+    "name": "Mehta Chowk",
+    "type": "highway",
+    "lat": 31.6771629,
+    "lng": 75.2548847,
+    "popularity": 1
+  },
+  {
+    "name": "Vasan Eye Care Hospital, Sherpur Chowk",
+    "type": "highway",
+    "lat": 31.6429514,
+    "lng": 74.8640967,
+    "popularity": 1
+  },
+  {
+    "name": "Crystal Chowk",
+    "type": "highway",
+    "lat": 31.6358843,
+    "lng": 74.8759392,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazar Rd",
+    "type": "market",
+    "lat": 31.7584104,
+    "lng": 74.9561471,
+    "popularity": 1
+  },
+  {
+    "name": "Maharaja Ranjit Singh Panorama",
+    "type": "museum",
+    "lat": 31.6405676,
+    "lng": 74.8764236,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Stadium",
+    "type": "attraction",
+    "lat": 31.6387363,
+    "lng": 74.8729198,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Ground(Guru Nanak Stadium)",
+    "type": "attraction",
+    "lat": 31.6379691,
+    "lng": 74.8735522,
+    "popularity": 1
   }
 ]

@@ -383,5 +383,103 @@
     "type": "market",
     "name": "super mall",
     "name_en": null
+  },
+  {
+    "lat": 26.2090985,
+    "lng": 78.1661788,
+    "type": "market",
+    "name": "Big Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.2057185,
+    "lng": 78.1462529,
+    "type": "highway",
+    "name": "Hanuman Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.2120399,
+    "lng": 78.1700528,
+    "type": "highway",
+    "name": "Maharani LaxhmiBai Marg",
+    "name_en": null
+  },
+  {
+    "lat": 26.2124048,
+    "lng": 78.1771016,
+    "type": "highway",
+    "name": "Padaav Pul",
+    "name_en": null
+  },
+  {
+    "lat": 26.1997782,
+    "lng": 78.1474566,
+    "type": "market",
+    "name": "Subhash Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.1985421,
+    "lng": 78.148462,
+    "type": "market",
+    "name": "Victoria Market",
+    "name_en": null
+  },
+  {
+    "lat": 26.2297042,
+    "lng": 78.2056656,
+    "type": "highway",
+    "name": "Jublee Junction",
+    "name_en": null
+  },
+  {
+    "lat": 25.8851419,
+    "lng": 78.3311018,
+    "type": "market",
+    "name": "Sarafa Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.2307659,
+    "lng": 78.2070335,
+    "type": "highway",
+    "name": "Yellow Board",
+    "name_en": null
+  },
+  {
+    "lat": 26.20025,
+    "lng": 78.1460938,
+    "type": "market",
+    "name": "Chawdi Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 26.2009007,
+    "lng": 78.1464558,
+    "type": "market",
+    "name": "Mote Ganesh Ji Ka Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 26.2106152,
+    "lng": 78.1835975,
+    "type": "attraction",
+    "name": "Captain Roop Singh Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.2347504,
+    "lng": 78.1254109,
+    "type": "attraction",
+    "name": "Gwalior International Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.229918,
+    "lng": 78.1686474,
+    "type": "museum",
+    "name": "Archaeological Museum",
+    "name_en": null
   }
 ]

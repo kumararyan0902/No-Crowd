@@ -222,5 +222,229 @@
     "lat": 17.9643092,
     "lng": 73.6653893,
     "popularity": 2
+  },
+  {
+    "name": "Datta Chowk",
+    "type": "highway",
+    "lat": 17.2820661,
+    "lng": 74.1808465,
+    "popularity": 2
+  },
+  {
+    "name": "Post Office Market Yard",
+    "type": "market",
+    "lat": 17.2760377,
+    "lng": 74.185615,
+    "popularity": 2
+  },
+  {
+    "name": "Rajwada Chowk",
+    "type": "highway",
+    "lat": 17.6837285,
+    "lng": 73.9893555,
+    "popularity": 2
+  },
+  {
+    "name": "Coffee & More",
+    "type": "highway",
+    "lat": 17.9259944,
+    "lng": 73.6573718,
+    "popularity": 1
+  },
+  {
+    "name": "Devi Chowk",
+    "type": "highway",
+    "lat": 17.6837596,
+    "lng": 73.9934153,
+    "popularity": 1
+  },
+  {
+    "name": "Mahaveer Chowk",
+    "type": "highway",
+    "lat": 17.9898052,
+    "lng": 74.4342635,
+    "popularity": 1
+  },
+  {
+    "name": "Market Yard Road",
+    "type": "market",
+    "lat": 17.2767246,
+    "lng": 74.1821917,
+    "popularity": 1
+  },
+  {
+    "name": "Moti Chowk",
+    "type": "highway",
+    "lat": 17.6837584,
+    "lng": 73.9903389,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Chowk",
+    "type": "highway",
+    "lat": 17.9248262,
+    "lng": 73.6576079,
+    "popularity": 1
+  },
+  {
+    "name": "Umaji Naik Chowk",
+    "type": "highway",
+    "lat": 17.9899748,
+    "lng": 74.4327511,
+    "popularity": 1
+  },
+  {
+    "name": "Bazar Peth Road",
+    "type": "market",
+    "lat": 17.5008365,
+    "lng": 73.9809184,
+    "popularity": 1
+  },
+  {
+    "name": "More Nursing Home",
+    "type": "highway",
+    "lat": 17.6926258,
+    "lng": 74.0113081,
+    "popularity": 1
+  },
+  {
+    "name": "Mahimangad Fort",
+    "type": "attraction",
+    "lat": 17.7018234,
+    "lng": 74.4635108,
+    "popularity": 3
+  },
+  {
+    "name": "Pratapgad",
+    "type": "attraction",
+    "lat": 17.9362406,
+    "lng": 73.5782961,
+    "popularity": 3
+  },
+  {
+    "name": "Santoshgad Fort",
+    "type": "attraction",
+    "lat": 17.8584262,
+    "lng": 74.3228341,
+    "popularity": 3
+  },
+  {
+    "name": "Agashiv Caves",
+    "type": "attraction",
+    "lat": 17.2354386,
+    "lng": 74.151878,
+    "popularity": 3
+  },
+  {
+    "name": "Kalyangad Fort",
+    "type": "attraction",
+    "lat": 17.778878,
+    "lng": 74.1269598,
+    "popularity": 2
+  },
+  {
+    "name": "Kamalgad Fort",
+    "type": "attraction",
+    "lat": 17.9673117,
+    "lng": 73.7451206,
+    "popularity": 2
+  },
+  {
+    "name": "Vandan Fort",
+    "type": "attraction",
+    "lat": 17.8386979,
+    "lng": 74.0351058,
+    "popularity": 2
+  },
+  {
+    "name": "Vardhangad Killa",
+    "type": "attraction",
+    "lat": 17.7260093,
+    "lng": 74.2637843,
+    "popularity": 2
+  },
+  {
+    "name": "Varugad Fort",
+    "type": "attraction",
+    "lat": 17.8529519,
+    "lng": 74.4414805,
+    "popularity": 2
+  },
+  {
+    "name": "Gunvantagad Fort",
+    "type": "attraction",
+    "lat": 17.3325425,
+    "lng": 73.8546449,
+    "popularity": 2
+  },
+  {
+    "name": "Shahu Stadium",
+    "type": "attraction",
+    "lat": 17.6961217,
+    "lng": 74.0046788,
+    "popularity": 1
+  },
+  {
+    "name": "Talim Sangh",
+    "type": "attraction",
+    "lat": 17.6842812,
+    "lng": 73.9980413,
+    "popularity": 1
+  },
+  {
+    "name": "Koteshawar Ground",
+    "type": "attraction",
+    "lat": 17.689039,
+    "lng": 73.9881024,
+    "popularity": 1
+  },
+  {
+    "name": "Police Ground",
+    "type": "attraction",
+    "lat": 17.6877002,
+    "lng": 73.9987346,
+    "popularity": 1
+  },
+  {
+    "name": "Police Kawayat Play Ground",
+    "type": "attraction",
+    "lat": 17.6954626,
+    "lng": 74.006349,
+    "popularity": 1
+  },
+  {
+    "name": "Lingmala Waterfalls",
+    "type": "attraction",
+    "lat": 17.9227036,
+    "lng": 73.6929569,
+    "popularity": 1
+  },
+  {
+    "name": "Chhatrapati Shivaji Stadium",
+    "type": "attraction",
+    "lat": 17.2836558,
+    "lng": 74.1872492,
+    "popularity": 1
+  },
+  {
+    "name": "Chinaman Waterfall",
+    "type": "attraction",
+    "lat": 17.9158088,
+    "lng": 73.6547801,
+    "popularity": 1
+  },
+  {
+    "name": "Dhobi",
+    "type": "attraction",
+    "lat": 17.9324136,
+    "lng": 73.6471022,
+    "popularity": 1
+  },
+  {
+    "name": "Dhobi Waterfall",
+    "type": "attraction",
+    "lat": 17.935696,
+    "lng": 73.6468673,
+    "popularity": 1
   }
 ]

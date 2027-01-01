@@ -180,5 +180,208 @@
     "lat": 13.0027249,
     "lng": 76.0944157,
     "popularity": 2
+  },
+  {
+    "name": "Channarayapattana Bus Stand",
+    "type": "bus_station",
+    "lat": 12.8981086,
+    "lng": 76.3911815,
+    "popularity": 3
+  },
+  {
+    "name": "BGS Circle",
+    "type": "highway",
+    "lat": 13.0249285,
+    "lng": 76.1438536,
+    "popularity": 2
+  },
+  {
+    "name": "Mahaveera Circle",
+    "type": "highway",
+    "lat": 13.0069229,
+    "lng": 76.0984682,
+    "popularity": 2
+  },
+  {
+    "name": "Aralikatte Circle",
+    "type": "highway",
+    "lat": 13.0121445,
+    "lng": 76.099582,
+    "popularity": 2
+  },
+  {
+    "name": "Dairy circle",
+    "type": "highway",
+    "lat": 13.009642,
+    "lng": 76.1233783,
+    "popularity": 2
+  },
+  {
+    "name": "Gandasi Cross",
+    "type": "highway",
+    "lat": 13.1337783,
+    "lng": 76.3083608,
+    "popularity": 2
+  },
+  {
+    "name": "Juice Junction",
+    "type": "highway",
+    "lat": 13.0033243,
+    "lng": 76.112068,
+    "popularity": 1
+  },
+  {
+    "name": "Mahaveer Circle",
+    "type": "highway",
+    "lat": 13.0069297,
+    "lng": 76.0985148,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 12.9390469,
+    "lng": 75.7814598,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 13.0012674,
+    "lng": 76.0756955,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 13.0109379,
+    "lng": 76.099439,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 13.0192044,
+    "lng": 76.1055604,
+    "popularity": 1
+  },
+  {
+    "name": "N.R.Circle",
+    "type": "highway",
+    "lat": 13.0032539,
+    "lng": 76.1002663,
+    "popularity": 1
+  },
+  {
+    "name": "Patanjali Circle",
+    "type": "highway",
+    "lat": 13.0235909,
+    "lng": 76.1062395,
+    "popularity": 1
+  },
+  {
+    "name": "Patre Puttayya Circle",
+    "type": "highway",
+    "lat": 13.315875,
+    "lng": 76.254785,
+    "popularity": 1
+  },
+  {
+    "name": "Police Circle Inspector Office",
+    "type": "highway",
+    "lat": 13.1665965,
+    "lng": 75.8668104,
+    "popularity": 1
+  },
+  {
+    "name": "Sahyadri Circle",
+    "type": "highway",
+    "lat": 13.0098266,
+    "lng": 76.0988971,
+    "popularity": 1
+  },
+  {
+    "name": "Santepete Circle",
+    "type": "highway",
+    "lat": 13.0002688,
+    "lng": 76.0940217,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Square",
+    "type": "highway",
+    "lat": 13.0040056,
+    "lng": 76.0989982,
+    "popularity": 1
+  },
+  {
+    "name": "Vanaguru Kudurasthe",
+    "type": "highway",
+    "lat": 12.7368736,
+    "lng": 75.7587767,
+    "popularity": 1
+  },
+  {
+    "name": "Devigere Circle",
+    "type": "highway",
+    "lat": 13.0042775,
+    "lng": 76.0981725,
+    "popularity": 1
+  },
+  {
+    "name": "Pragati Nagar Circle",
+    "type": "highway",
+    "lat": 13.0010799,
+    "lng": 76.1144065,
+    "popularity": 1
+  },
+  {
+    "name": "Shettihalli Rosary Church",
+    "type": "attraction",
+    "lat": 12.8697354,
+    "lng": 76.0182494,
+    "popularity": 3
+  },
+  {
+    "name": "Arasikere Stadium",
+    "type": "attraction",
+    "lat": 13.3017111,
+    "lng": 76.2506099,
+    "popularity": 3
+  },
+  {
+    "name": "District Stadium",
+    "type": "attraction",
+    "lat": 13.0190966,
+    "lng": 76.1042426,
+    "popularity": 2
+  },
+  {
+    "name": "School grounds",
+    "type": "attraction",
+    "lat": 12.9955032,
+    "lng": 76.1636521,
+    "popularity": 2
+  },
+  {
+    "name": "Aquarium",
+    "type": "attraction",
+    "lat": 13.0093518,
+    "lng": 76.1006094,
+    "popularity": 2
+  },
+  {
+    "name": "Chennakeshava Temple",
+    "type": "attraction",
+    "lat": 13.3748908,
+    "lng": 76.1294164,
+    "popularity": 2
+  },
+  {
+    "name": "Chennakeshava Temple",
+    "type": "attraction",
+    "lat": 13.2468776,
+    "lng": 76.2237532,
+    "popularity": 1
   }
 ]

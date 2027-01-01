@@ -215,5 +215,40 @@
     "type": "station",
     "name": "Wadegaon",
     "name_en": null
+  },
+  {
+    "lat": 21.4550236,
+    "lng": 80.1961219,
+    "type": "highway",
+    "name": "Jaistambh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.4053488,
+    "lng": 79.9289102,
+    "type": "highway",
+    "name": "Mohanlal Square",
+    "name_en": null
+  },
+  {
+    "lat": 21.4588077,
+    "lng": 80.1912635,
+    "type": "highway",
+    "name": "Durga Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.4583359,
+    "lng": 80.1943454,
+    "type": "highway",
+    "name": "Khoja Masjid Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.4590919,
+    "lng": 80.1954762,
+    "type": "attraction",
+    "name": "Indira Gandhi",
+    "name_en": null
   }
 ]

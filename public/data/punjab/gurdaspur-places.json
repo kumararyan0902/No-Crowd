@@ -397,5 +397,61 @@
     "type": "market",
     "name": "Grain Market",
     "name_en": null
+  },
+  {
+    "lat": 31.8198972,
+    "lng": 75.3742057,
+    "type": "highway",
+    "name": "Ramgarh Chawnk",
+    "name_en": null
+  },
+  {
+    "lat": 32.0414509,
+    "lng": 75.4086376,
+    "type": "highway",
+    "name": "Jhaz Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 32.0525717,
+    "lng": 75.4119268,
+    "type": "highway",
+    "name": "Guru Ravidas Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 31.8193353,
+    "lng": 75.3755573,
+    "type": "market",
+    "name": "Hindu Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 31.820379,
+    "lng": 75.3765984,
+    "type": "market",
+    "name": "Main Bazaar Gali",
+    "name_en": null
+  },
+  {
+    "lat": 31.8216066,
+    "lng": 75.3765482,
+    "type": "highway",
+    "name": "Prabhakar Chawk",
+    "name_en": null
+  },
+  {
+    "lat": 31.8191716,
+    "lng": 75.3764116,
+    "type": "highway",
+    "name": "Shawala Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 31.8187544,
+    "lng": 75.3776894,
+    "type": "highway",
+    "name": "Ahmadiyya Chowk",
+    "name_en": null
   }
 ]

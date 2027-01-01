@@ -187,5 +187,159 @@
     "lat": 17.4841692,
     "lng": 82.7433996,
     "popularity": 1
+  },
+  {
+    "name": "Nkapalli Bus Stop",
+    "type": "bus_station",
+    "lat": 17.408834,
+    "lng": 82.7155057,
+    "popularity": 3
+  },
+  {
+    "name": "Dimili Road Junction",
+    "type": "highway",
+    "lat": 17.547185,
+    "lng": 82.8572936,
+    "popularity": 3
+  },
+  {
+    "name": "Nakkapalli Addu Road Junction",
+    "type": "highway",
+    "lat": 17.430987,
+    "lng": 82.7449811,
+    "popularity": 3
+  },
+  {
+    "name": "NH16 Anakapalli Interchange",
+    "type": "highway",
+    "lat": 17.6883808,
+    "lng": 83.0304057,
+    "popularity": 2
+  },
+  {
+    "name": "Bangala Junction",
+    "type": "highway",
+    "lat": 17.6870722,
+    "lng": 83.018201,
+    "popularity": 2
+  },
+  {
+    "name": "Banjari Junction",
+    "type": "highway",
+    "lat": 17.7537334,
+    "lng": 83.078158,
+    "popularity": 2
+  },
+  {
+    "name": "Jogumpeta Junction",
+    "type": "highway",
+    "lat": 17.6781511,
+    "lng": 82.4804715,
+    "popularity": 2
+  },
+  {
+    "name": "Madugula Junction Roads",
+    "type": "highway",
+    "lat": 17.8825392,
+    "lng": 82.819224,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.6626248,
+    "lng": 82.6186982,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.8283866,
+    "lng": 82.9331329,
+    "popularity": 1
+  },
+  {
+    "name": "Nalugu Road Junction",
+    "type": "highway",
+    "lat": 17.6891618,
+    "lng": 83.0043208,
+    "popularity": 1
+  },
+  {
+    "name": "Nehru Chowk",
+    "type": "highway",
+    "lat": 17.6897194,
+    "lng": 83.0026534,
+    "popularity": 1
+  },
+  {
+    "name": "Perugu Bazaar",
+    "type": "market",
+    "lat": 17.6874566,
+    "lng": 83.0093521,
+    "popularity": 1
+  },
+  {
+    "name": "Sytharupeta Junction",
+    "type": "highway",
+    "lat": 17.5435073,
+    "lng": 82.8618606,
+    "popularity": 1
+  },
+  {
+    "name": "Tallapalem Junction",
+    "type": "highway",
+    "lat": 17.6340501,
+    "lng": 82.8939253,
+    "popularity": 1
+  },
+  {
+    "name": "Venkannapalem Junction",
+    "type": "highway",
+    "lat": 17.7949137,
+    "lng": 82.9743266,
+    "popularity": 1
+  },
+  {
+    "name": "Venkatapuram Junction",
+    "type": "highway",
+    "lat": 17.5444662,
+    "lng": 82.9445301,
+    "popularity": 1
+  },
+  {
+    "name": "Yelamanchili - Gajuwaka Road",
+    "type": "highway",
+    "lat": 17.6432617,
+    "lng": 83.128711,
+    "popularity": 1
+  },
+  {
+    "name": "rajam main road",
+    "type": "highway",
+    "lat": 17.7399525,
+    "lng": 82.8935757,
+    "popularity": 1
+  },
+  {
+    "name": "NTR Stadium",
+    "type": "attraction",
+    "lat": 17.6885181,
+    "lng": 83.003764,
+    "popularity": 2
+  },
+  {
+    "name": "Ukku Stadium",
+    "type": "attraction",
+    "lat": 17.659538,
+    "lng": 83.1434743,
+    "popularity": 2
+  },
+  {
+    "name": "NTR-stadium",
+    "type": "attraction",
+    "lat": 17.6653654,
+    "lng": 82.610517,
+    "popularity": 1
   }
 ]

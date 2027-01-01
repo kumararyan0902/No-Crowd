@@ -124,5 +124,68 @@
     "lat": 28.7153477,
     "lng": 77.2844655,
     "popularity": 1
+  },
+  {
+    "name": "Keshav Chowk",
+    "type": "highway",
+    "lat": 28.67298,
+    "lng": 77.2798508,
+    "popularity": 3
+  },
+  {
+    "name": "Budh Bazaar Road",
+    "type": "market",
+    "lat": 28.6875336,
+    "lng": 77.2777616,
+    "popularity": 2
+  },
+  {
+    "name": "Budh Bazaar Road",
+    "type": "market",
+    "lat": 28.6938548,
+    "lng": 77.2810955,
+    "popularity": 2
+  },
+  {
+    "name": "Hari Ram Yadav Chowk",
+    "type": "highway",
+    "lat": 28.6734203,
+    "lng": 77.2752421,
+    "popularity": 2
+  },
+  {
+    "name": "Bazar Street",
+    "type": "market",
+    "lat": 28.6695482,
+    "lng": 77.2963664,
+    "popularity": 1
+  },
+  {
+    "name": "Friday Market Road",
+    "type": "market",
+    "lat": 28.7207324,
+    "lng": 77.2660826,
+    "popularity": 1
+  },
+  {
+    "name": "Main Market Road",
+    "type": "market",
+    "lat": 28.7000502,
+    "lng": 77.2593783,
+    "popularity": 1
+  },
+  {
+    "name": "Main Market Road",
+    "type": "market",
+    "lat": 28.7079957,
+    "lng": 77.2584014,
+    "popularity": 1
+  },
+  {
+    "name": "Shukar Bazaar Chowk",
+    "type": "market",
+    "lat": 28.6927529,
+    "lng": 77.2987501,
+    "popularity": 1
   }
 ]

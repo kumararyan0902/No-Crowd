@@ -96,5 +96,124 @@
     "lat": 26.2388001,
     "lng": 84.3598054,
     "popularity": 1
+  },
+  {
+    "name": "Babuniya More",
+    "type": "highway",
+    "lat": 26.2235222,
+    "lng": 84.3621433,
+    "popularity": 3
+  },
+  {
+    "name": "Gopalganj More",
+    "type": "highway",
+    "lat": 26.2262843,
+    "lng": 84.3523204,
+    "popularity": 2
+  },
+  {
+    "name": "Jay Prakash Chowk",
+    "type": "highway",
+    "lat": 26.2255308,
+    "lng": 84.356568,
+    "popularity": 2
+  },
+  {
+    "name": "Makhudum Sarae More",
+    "type": "highway",
+    "lat": 26.2201193,
+    "lng": 84.3621616,
+    "popularity": 2
+  },
+  {
+    "name": "Tarwara More",
+    "type": "highway",
+    "lat": 26.2177857,
+    "lng": 84.3720082,
+    "popularity": 2
+  },
+  {
+    "name": "Telhatta Bazar Road",
+    "type": "market",
+    "lat": 26.2206635,
+    "lng": 84.3600981,
+    "popularity": 1
+  },
+  {
+    "name": "Bazar Road",
+    "type": "market",
+    "lat": 26.3438121,
+    "lng": 84.4505443,
+    "popularity": 1
+  },
+  {
+    "name": "Hafiz Ji Chowk",
+    "type": "highway",
+    "lat": 26.2192961,
+    "lng": 84.3583284,
+    "popularity": 1
+  },
+  {
+    "name": "Malesari Chowk",
+    "type": "highway",
+    "lat": 26.2202465,
+    "lng": 84.3557231,
+    "popularity": 1
+  },
+  {
+    "name": "Malviya Chowk",
+    "type": "highway",
+    "lat": 26.2320666,
+    "lng": 84.3582261,
+    "popularity": 1
+  },
+  {
+    "name": "Ramraj More",
+    "type": "highway",
+    "lat": 26.2140071,
+    "lng": 84.3552574,
+    "popularity": 1
+  },
+  {
+    "name": "Sabzi Mandi Road",
+    "type": "market",
+    "lat": 26.2227141,
+    "lng": 84.3579109,
+    "popularity": 1
+  },
+  {
+    "name": "Shradhanand Bazar Road",
+    "type": "market",
+    "lat": 26.2197626,
+    "lng": 84.3571326,
+    "popularity": 1
+  },
+  {
+    "name": "Thana Chowk",
+    "type": "highway",
+    "lat": 26.3162742,
+    "lng": 84.456121,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. Rajendra Prasad house",
+    "type": "attraction",
+    "lat": 26.193249,
+    "lng": 84.2546677,
+    "popularity": 3
+  },
+  {
+    "name": "Rajendra Stadium",
+    "type": "attraction",
+    "lat": 26.2142231,
+    "lng": 84.3539337,
+    "popularity": 2
+  },
+  {
+    "name": "AQUARIM AND PET SHOP",
+    "type": "attraction",
+    "lat": 26.1079968,
+    "lng": 84.5042629,
+    "popularity": 1
   }
 ]

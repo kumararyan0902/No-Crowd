@@ -131,5 +131,54 @@
     "lat": 22.5972222,
     "lng": 71.2147222,
     "popularity": 2
+  },
+  {
+    "name": "Green Chowk",
+    "type": "highway",
+    "lat": 22.9940958,
+    "lng": 71.4655738,
+    "popularity": 1
+  },
+  {
+    "name": "Upasna Circle",
+    "type": "highway",
+    "lat": 22.7190018,
+    "lng": 71.6554598,
+    "popularity": 1
+  },
+  {
+    "name": "Bhakti nandan circle",
+    "type": "highway",
+    "lat": 22.7233255,
+    "lng": 71.6570788,
+    "popularity": 1
+  },
+  {
+    "name": "Sant Savaiyanath Circle",
+    "type": "highway",
+    "lat": 22.7264718,
+    "lng": 71.6521886,
+    "popularity": 1
+  },
+  {
+    "name": "Matri Vav",
+    "type": "attraction",
+    "lat": 23.0721383,
+    "lng": 71.3540944,
+    "popularity": 3
+  },
+  {
+    "name": "Hampar Vav",
+    "type": "attraction",
+    "lat": 22.9073419,
+    "lng": 71.5700029,
+    "popularity": 2
+  },
+  {
+    "name": "Rajbai Vav, Kherali",
+    "type": "attraction",
+    "lat": 22.6896189,
+    "lng": 71.6006046,
+    "popularity": 2
   }
 ]

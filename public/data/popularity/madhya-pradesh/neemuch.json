@@ -82,5 +82,124 @@
     "lat": 24.479459,
     "lng": 75.1429758,
     "popularity": 1
+  },
+  {
+    "name": "Chopra Circle",
+    "type": "highway",
+    "lat": 24.463906,
+    "lng": 74.8640019,
+    "popularity": 3
+  },
+  {
+    "name": "Rampura Naka",
+    "type": "highway",
+    "lat": 24.4788591,
+    "lng": 75.147524,
+    "popularity": 2
+  },
+  {
+    "name": "Mandsaur Naka",
+    "type": "highway",
+    "lat": 24.4703294,
+    "lng": 75.1466054,
+    "popularity": 2
+  },
+  {
+    "name": "Dr. Ambedkar Circle",
+    "type": "highway",
+    "lat": 24.4733248,
+    "lng": 75.1370253,
+    "popularity": 2
+  },
+  {
+    "name": "dua market road",
+    "type": "market",
+    "lat": 24.4734936,
+    "lng": 75.1452619,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi Bypass",
+    "type": "market",
+    "lat": 24.4728398,
+    "lng": 75.1369756,
+    "popularity": 2
+  },
+  {
+    "name": "Mandsaur Naka Bus Stop",
+    "type": "highway",
+    "lat": 24.4735325,
+    "lng": 75.1450999,
+    "popularity": 1
+  },
+  {
+    "name": "Rampura Naka Bus Stop",
+    "type": "highway",
+    "lat": 24.4788639,
+    "lng": 75.1470126,
+    "popularity": 1
+  },
+  {
+    "name": "Bhatkhedi Naka",
+    "type": "highway",
+    "lat": 24.4848119,
+    "lng": 75.1441785,
+    "popularity": 1
+  },
+  {
+    "name": "Krashi Upaj Mandi",
+    "type": "market",
+    "lat": 24.4710656,
+    "lng": 75.1378584,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Road",
+    "type": "market",
+    "lat": 24.471486,
+    "lng": 75.1368365,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar",
+    "type": "market",
+    "lat": 24.4794734,
+    "lng": 75.1408853,
+    "popularity": 1
+  },
+  {
+    "name": "Ghandhi Chock",
+    "type": "highway",
+    "lat": 24.4794993,
+    "lng": 75.1427932,
+    "popularity": 1
+  },
+  {
+    "name": "Junasath Circle",
+    "type": "highway",
+    "lat": 24.4783777,
+    "lng": 75.1391925,
+    "popularity": 1
+  },
+  {
+    "name": "Kapda Bazar Gali",
+    "type": "market",
+    "lat": 24.4792106,
+    "lng": 75.141885,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Road",
+    "type": "market",
+    "lat": 24.479219,
+    "lng": 75.139359,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. Rajendra Prasad Football Stadium",
+    "type": "attraction",
+    "lat": 24.459376,
+    "lng": 74.862388,
+    "popularity": 3
   }
 ]

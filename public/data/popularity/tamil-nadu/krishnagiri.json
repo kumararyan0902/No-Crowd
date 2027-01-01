@@ -180,5 +180,75 @@
     "lat": 12.7269396,
     "lng": 77.8374168,
     "popularity": 2
+  },
+  {
+    "name": "Hosur - Adiyamankottai Road",
+    "type": "highway",
+    "lat": 12.719625,
+    "lng": 77.8355885,
+    "popularity": 3
+  },
+  {
+    "name": "Hosur - Denkanikottai Road",
+    "type": "highway",
+    "lat": 12.7013811,
+    "lng": 77.8125358,
+    "popularity": 2
+  },
+  {
+    "name": "Hosur - Denkanikottai Road",
+    "type": "highway",
+    "lat": 12.7238085,
+    "lng": 77.8234855,
+    "popularity": 2
+  },
+  {
+    "name": "Hosur - Denkanikottai Road",
+    "type": "highway",
+    "lat": 12.7305386,
+    "lng": 77.8252566,
+    "popularity": 2
+  },
+  {
+    "name": "Hosur - Thally - Denkanikottai Road",
+    "type": "highway",
+    "lat": 12.7103034,
+    "lng": 77.7979764,
+    "popularity": 1
+  },
+  {
+    "name": "Malur - Hosur - Adhiyamankottai Road",
+    "type": "highway",
+    "lat": 12.8344248,
+    "lng": 77.8680515,
+    "popularity": 1
+  },
+  {
+    "name": "Rayakottai - Athipalli Road",
+    "type": "highway",
+    "lat": 12.6063435,
+    "lng": 77.8601573,
+    "popularity": 1
+  },
+  {
+    "name": "Aavin Junction",
+    "type": "highway",
+    "lat": 12.5051386,
+    "lng": 78.2235328,
+    "popularity": 1
+  },
+  {
+    "name": "Hosur Inner Ring Road",
+    "type": "highway",
+    "lat": 12.72326,
+    "lng": 77.8252886,
+    "popularity": 1
+  },
+  {
+    "name": "Perendapalli Waterfalls",
+    "type": "attraction",
+    "lat": 12.6775375,
+    "lng": 77.9121589,
+    "popularity": 1
   }
 ]

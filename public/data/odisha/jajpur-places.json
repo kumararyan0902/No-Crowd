@@ -327,5 +327,33 @@
     "type": "place_of_worship",
     "name": "Maa Borei Temple",
     "name_en": null
+  },
+  {
+    "lat": 20.972368,
+    "lng": 86.1243097,
+    "type": "highway",
+    "name": "Fire Station Chhak",
+    "name_en": null
+  },
+  {
+    "lat": 20.6142222,
+    "lng": 86.0661684,
+    "type": "highway",
+    "name": "Bhattasagar Square",
+    "name_en": null
+  },
+  {
+    "lat": 20.9550849,
+    "lng": 86.1270996,
+    "type": "highway",
+    "name": "Chorda Chhak",
+    "name_en": null
+  },
+  {
+    "lat": 20.6440315,
+    "lng": 86.2696478,
+    "type": "attraction",
+    "name": "Udayagiri Buddhist site",
+    "name_en": null
   }
 ]

@@ -838,5 +838,19 @@
     "type": "place_of_worship",
     "name": "Temple",
     "name_en": null
+  },
+  {
+    "lat": 12.2381104,
+    "lng": 79.0724063,
+    "type": "highway",
+    "name": "Cuddalore - Chittoor Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.2375082,
+    "lng": 79.0730172,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
   }
 ]

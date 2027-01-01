@@ -299,5 +299,40 @@
     "type": "market",
     "name": "Sabzi Mandi Bhiwani",
     "name_en": null
+  },
+  {
+    "lat": 28.8037176,
+    "lng": 76.1329437,
+    "type": "market",
+    "name": "Mubarak Garden",
+    "name_en": null
+  },
+  {
+    "lat": 28.7962385,
+    "lng": 76.1461856,
+    "type": "highway",
+    "name": "Agrasen Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.803356,
+    "lng": 76.1285055,
+    "type": "highway",
+    "name": "BTM Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7926646,
+    "lng": 76.1573123,
+    "type": "highway",
+    "name": "Ram Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.8104925,
+    "lng": 76.1349357,
+    "type": "attraction",
+    "name": "Bheem Stadium, Bhiwani",
+    "name_en": null
   }
 ]

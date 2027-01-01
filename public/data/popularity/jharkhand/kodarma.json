@@ -61,5 +61,19 @@
     "lat": 24.4306819,
     "lng": 85.5206406,
     "popularity": 1
+  },
+  {
+    "name": "Dilwa",
+    "type": "station",
+    "lat": 24.5379761,
+    "lng": 85.4195635,
+    "popularity": 3
+  },
+  {
+    "name": "Bypass More",
+    "type": "highway",
+    "lat": 24.4310307,
+    "lng": 85.517066,
+    "popularity": 1
   }
 ]

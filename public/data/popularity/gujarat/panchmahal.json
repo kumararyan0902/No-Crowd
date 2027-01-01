@@ -117,5 +117,33 @@
     "lat": 22.4669444,
     "lng": 73.5152778,
     "popularity": 2
+  },
+  {
+    "name": "Bazaar Road",
+    "type": "market",
+    "lat": 22.7738023,
+    "lng": 73.6193416,
+    "popularity": 1
+  },
+  {
+    "name": "Champaner-Pavagadh Archaeological Park",
+    "type": "attraction",
+    "lat": 22.4832847,
+    "lng": 73.5330746,
+    "popularity": 3
+  },
+  {
+    "name": "Helical Stepped Well",
+    "type": "attraction",
+    "lat": 22.4843693,
+    "lng": 73.5177709,
+    "popularity": 2
+  },
+  {
+    "name": "Khuneshwar Waterfall",
+    "type": "attraction",
+    "lat": 22.470406,
+    "lng": 73.5220166,
+    "popularity": 1
   }
 ]

@@ -89,5 +89,26 @@
     "lat": 19.1168839,
     "lng": 76.7065105,
     "popularity": 1
+  },
+  {
+    "name": "Sant Savta Nagar",
+    "type": "highway",
+    "lat": 19.2545626,
+    "lng": 76.7831156,
+    "popularity": 3
+  },
+  {
+    "name": "Jilha Krida Sankul",
+    "type": "attraction",
+    "lat": 19.2628353,
+    "lng": 76.7739888,
+    "popularity": 2
+  },
+  {
+    "name": "Police Ground",
+    "type": "attraction",
+    "lat": 19.2751993,
+    "lng": 76.7680668,
+    "popularity": 1
   }
 ]

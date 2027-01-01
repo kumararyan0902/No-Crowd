@@ -180,5 +180,131 @@
     "lat": 23.7356396,
     "lng": 86.8130722,
     "popularity": 2
+  },
+  {
+    "name": "Asansol Bus Stand",
+    "type": "bus_station",
+    "lat": 23.6880224,
+    "lng": 86.9692756,
+    "popularity": 3
+  },
+  {
+    "name": "Big Bazaar",
+    "type": "market",
+    "lat": 23.5377968,
+    "lng": 87.2980271,
+    "popularity": 3
+  },
+  {
+    "name": "Grand Trunk Road",
+    "type": "highway",
+    "lat": 23.6939084,
+    "lng": 86.9513644,
+    "popularity": 2
+  },
+  {
+    "name": "Asansol Bazar",
+    "type": "market",
+    "lat": 23.6856379,
+    "lng": 86.9735391,
+    "popularity": 2
+  },
+  {
+    "name": "Bastin Bazar Road",
+    "type": "market",
+    "lat": 23.6856319,
+    "lng": 86.9710077,
+    "popularity": 2
+  },
+  {
+    "name": "Begunia More",
+    "type": "highway",
+    "lat": 23.7342835,
+    "lng": 86.8143055,
+    "popularity": 2
+  },
+  {
+    "name": "Bhiringi More",
+    "type": "highway",
+    "lat": 23.5497154,
+    "lng": 87.2699703,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi More",
+    "type": "highway",
+    "lat": 23.5396087,
+    "lng": 87.2882496,
+    "popularity": 1
+  },
+  {
+    "name": "Alloy Steel Chowk",
+    "type": "highway",
+    "lat": 23.555199,
+    "lng": 87.2986625,
+    "popularity": 1
+  },
+  {
+    "name": "Asish Market Playground",
+    "type": "market",
+    "lat": 23.580299,
+    "lng": 87.2870205,
+    "popularity": 1
+  },
+  {
+    "name": "Court More Railway Crossing",
+    "type": "highway",
+    "lat": 23.6890647,
+    "lng": 86.9506972,
+    "popularity": 1
+  },
+  {
+    "name": "Hostel More, Riverside",
+    "type": "highway",
+    "lat": 23.6540097,
+    "lng": 86.938392,
+    "popularity": 1
+  },
+  {
+    "name": "Robinson Stadium",
+    "type": "attraction",
+    "lat": 23.6241372,
+    "lng": 87.1157436,
+    "popularity": 2
+  },
+  {
+    "name": "Sidho Kanho Indoor Stadium",
+    "type": "attraction",
+    "lat": 23.5404483,
+    "lng": 87.2914164,
+    "popularity": 1
+  },
+  {
+    "name": "Boxing Arena",
+    "type": "attraction",
+    "lat": 23.6659053,
+    "lng": 86.9439457,
+    "popularity": 1
+  },
+  {
+    "name": "Burnpur Cricket Stadium",
+    "type": "attraction",
+    "lat": 23.6644309,
+    "lng": 86.9458777,
+    "popularity": 1
+  },
+  {
+    "name": "Indoor Stadium",
+    "type": "attraction",
+    "lat": 23.864038,
+    "lng": 86.8927898,
+    "popularity": 1
+  },
+  {
+    "name": "Oval Ground",
+    "type": "attraction",
+    "lat": 23.8635573,
+    "lng": 86.8899085,
+    "popularity": 1
   }
 ]

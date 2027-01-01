@@ -341,5 +341,26 @@
     "type": "place_of_worship",
     "name": "हनुमान मंदीर",
     "name_en": null
+  },
+  {
+    "lat": 19.2545626,
+    "lng": 76.7831156,
+    "type": "highway",
+    "name": "Sant Savta Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 19.2628353,
+    "lng": 76.7739888,
+    "type": "attraction",
+    "name": "Jilha Krida Sankul",
+    "name_en": null
+  },
+  {
+    "lat": 19.2751993,
+    "lng": 76.7680668,
+    "type": "attraction",
+    "name": "Police Ground",
+    "name_en": null
   }
 ]

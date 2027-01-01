@@ -47,5 +47,54 @@
     "lat": 20.7374224,
     "lng": 82.4434805,
     "popularity": 1
+  },
+  {
+    "name": "Azad Chowk",
+    "type": "highway",
+    "lat": 20.2892068,
+    "lng": 82.7607178,
+    "popularity": 3
+  },
+  {
+    "name": "Beniadhas Falls",
+    "type": "attraction",
+    "lat": 20.6144387,
+    "lng": 82.4710794,
+    "popularity": 2
+  },
+  {
+    "name": "Bhatadara Falls",
+    "type": "attraction",
+    "lat": 20.382221,
+    "lng": 82.4592402,
+    "popularity": 2
+  },
+  {
+    "name": "Gaidhas Falls",
+    "type": "attraction",
+    "lat": 20.6670618,
+    "lng": 82.4394804,
+    "popularity": 1
+  },
+  {
+    "name": "Kawaldara Falls",
+    "type": "attraction",
+    "lat": 20.4199194,
+    "lng": 82.4641675,
+    "popularity": 1
+  },
+  {
+    "name": "Kharaldhas Falls",
+    "type": "attraction",
+    "lat": 20.6452875,
+    "lng": 82.4618305,
+    "popularity": 1
+  },
+  {
+    "name": "Parewadara Falls",
+    "type": "attraction",
+    "lat": 20.3568803,
+    "lng": 82.4526883,
+    "popularity": 1
   }
 ]

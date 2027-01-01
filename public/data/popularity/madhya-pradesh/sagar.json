@@ -194,5 +194,103 @@
     "lat": 23.8379799,
     "lng": 78.729893,
     "popularity": 1
+  },
+  {
+    "name": "Saugor Railway Station",
+    "type": "station",
+    "lat": 23.8479244,
+    "lng": 78.7432224,
+    "popularity": 3
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 23.8486909,
+    "lng": 78.7383204,
+    "popularity": 2
+  },
+  {
+    "name": "Fauji Veg and non veg fast food Junction",
+    "type": "highway",
+    "lat": 23.8538528,
+    "lng": 78.7847213,
+    "popularity": 2
+  },
+  {
+    "name": "GFC Food junction",
+    "type": "highway",
+    "lat": 24.0816731,
+    "lng": 78.613718,
+    "popularity": 2
+  },
+  {
+    "name": "Harsh fuel Junction Hp Petrol Pump",
+    "type": "highway",
+    "lat": 24.0805069,
+    "lng": 78.3325658,
+    "popularity": 1
+  },
+  {
+    "name": "Petrol pump Sagar Naka Khurai",
+    "type": "highway",
+    "lat": 24.0399289,
+    "lng": 78.3333575,
+    "popularity": 1
+  },
+  {
+    "name": "Vidisha Tiraha",
+    "type": "highway",
+    "lat": 23.7904252,
+    "lng": 78.4052375,
+    "popularity": 1
+  },
+  {
+    "name": "Gadpahra FOrt",
+    "type": "attraction",
+    "lat": 23.9145648,
+    "lng": 78.7176151,
+    "popularity": 3
+  },
+  {
+    "name": "Gurukul Ground",
+    "type": "attraction",
+    "lat": 24.0561321,
+    "lng": 78.3276305,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Stadium Khurai",
+    "type": "attraction",
+    "lat": 24.0511726,
+    "lng": 78.3297666,
+    "popularity": 1
+  },
+  {
+    "name": "Sport Stadium Khimlasa",
+    "type": "attraction",
+    "lat": 24.2046786,
+    "lng": 78.3538737,
+    "popularity": 1
+  },
+  {
+    "name": "Sagar City  Stadium",
+    "type": "attraction",
+    "lat": 23.8382654,
+    "lng": 78.7520975,
+    "popularity": 1
+  },
+  {
+    "name": "Talkatora Stadium  Barodiya Kalan",
+    "type": "attraction",
+    "lat": 24.2088241,
+    "lng": 78.5786659,
+    "popularity": 1
+  },
+  {
+    "name": "Rahatgarh Waterfalls",
+    "type": "attraction",
+    "lat": 23.7631052,
+    "lng": 78.3979082,
+    "popularity": 1
   }
 ]

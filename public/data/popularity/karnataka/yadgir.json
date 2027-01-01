@@ -138,5 +138,82 @@
     "lat": 16.5759712,
     "lng": 76.8368683,
     "popularity": 1
+  },
+  {
+    "name": "Raichur - Wadi Road",
+    "type": "highway",
+    "lat": 16.7487047,
+    "lng": 77.1308245,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 16.7718722,
+    "lng": 77.1382176,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 16.7616844,
+    "lng": 77.1361876,
+    "popularity": 3
+  },
+  {
+    "name": "Circle",
+    "type": "highway",
+    "lat": 16.602793,
+    "lng": 76.882298,
+    "popularity": 2
+  },
+  {
+    "name": "Fuel Station",
+    "type": "highway",
+    "lat": 16.7488016,
+    "lng": 77.1331047,
+    "popularity": 2
+  },
+  {
+    "name": "Ganapur cross",
+    "type": "highway",
+    "lat": 16.7674201,
+    "lng": 77.3090433,
+    "popularity": 2
+  },
+  {
+    "name": "Omkar Retail shop",
+    "type": "market",
+    "lat": 16.701119,
+    "lng": 76.844784,
+    "popularity": 1
+  },
+  {
+    "name": "Ramasamudra",
+    "type": "highway",
+    "lat": 16.7656064,
+    "lng": 77.2379686,
+    "popularity": 1
+  },
+  {
+    "name": "Shastri Chowk",
+    "type": "highway",
+    "lat": 16.7488304,
+    "lng": 77.133389,
+    "popularity": 1
+  },
+  {
+    "name": "Subash Chowk",
+    "type": "highway",
+    "lat": 16.7487168,
+    "lng": 77.1308121,
+    "popularity": 1
+  },
+  {
+    "name": "Circle Police Inspector Office",
+    "type": "highway",
+    "lat": 16.7464612,
+    "lng": 77.1316305,
+    "popularity": 1
   }
 ]

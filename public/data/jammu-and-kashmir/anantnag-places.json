@@ -348,5 +348,54 @@
     "type": "attraction",
     "name": "Pissatop",
     "name_en": null
+  },
+  {
+    "lat": 33.7292246,
+    "lng": 75.1533776,
+    "type": "highway",
+    "name": "Cheeni Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 33.7269649,
+    "lng": 75.1531329,
+    "type": "market",
+    "name": "Kha bazar",
+    "name_en": null
+  },
+  {
+    "lat": 33.7314746,
+    "lng": 75.1491789,
+    "type": "highway",
+    "name": "Lal Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 33.7061765,
+    "lng": 75.1529049,
+    "type": "market",
+    "name": "Mandi (fruit market)",
+    "name_en": null
+  },
+  {
+    "lat": 33.7349532,
+    "lng": 75.1532023,
+    "type": "market",
+    "name": "Iqbal Market",
+    "name_en": null
+  },
+  {
+    "lat": 33.7329136,
+    "lng": 75.1526043,
+    "type": "highway",
+    "name": "Mattan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 33.9770774,
+    "lng": 75.3528213,
+    "type": "attraction",
+    "name": "Sorus falls",
+    "name_en": null
   }
 ]

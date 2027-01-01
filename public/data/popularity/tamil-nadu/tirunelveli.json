@@ -215,5 +215,75 @@
     "lat": 8.2861111,
     "lng": 77.8991667,
     "popularity": 2
+  },
+  {
+    "name": "Ayya Super Market",
+    "type": "market",
+    "lat": 8.165263,
+    "lng": 77.6357781,
+    "popularity": 3
+  },
+  {
+    "name": "Tiruchendur - Palayamkottai - Ambasamudram - Tenkasi - Courtalam - Shencottai Road",
+    "type": "highway",
+    "lat": 8.6749359,
+    "lng": 77.565153,
+    "popularity": 2
+  },
+  {
+    "name": "Velavan Hyper Market",
+    "type": "market",
+    "lat": 8.7047652,
+    "lng": 77.7202332,
+    "popularity": 2
+  },
+  {
+    "name": "Nellai Town Arch",
+    "type": "highway",
+    "lat": 8.7284585,
+    "lng": 77.6934313,
+    "popularity": 2
+  },
+  {
+    "name": "Palay Market road",
+    "type": "market",
+    "lat": 8.7244071,
+    "lng": 77.741245,
+    "popularity": 1
+  },
+  {
+    "name": "Suthamalli Junction",
+    "type": "highway",
+    "lat": 8.7106494,
+    "lng": 77.637533,
+    "popularity": 1
+  },
+  {
+    "name": "South Bazaar Road",
+    "type": "market",
+    "lat": 8.7226068,
+    "lng": 77.7376563,
+    "popularity": 1
+  },
+  {
+    "name": "Banatheertham",
+    "type": "attraction",
+    "lat": 8.6268913,
+    "lng": 77.3087089,
+    "popularity": 1
+  },
+  {
+    "name": "Manimuthar Waterfalls",
+    "type": "attraction",
+    "lat": 8.6191337,
+    "lng": 77.4122315,
+    "popularity": 1
+  },
+  {
+    "name": "Nisha Falls",
+    "type": "attraction",
+    "lat": 8.6619774,
+    "lng": 77.4032863,
+    "popularity": 1
   }
 ]

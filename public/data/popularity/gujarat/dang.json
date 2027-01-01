@@ -75,5 +75,40 @@
     "lat": 20.9301438,
     "lng": 73.5333788,
     "popularity": 1
+  },
+  {
+    "name": "Saputara Circle",
+    "type": "highway",
+    "lat": 20.5797939,
+    "lng": 73.7465869,
+    "popularity": 3
+  },
+  {
+    "name": "Anjani Caves & Waterfall.",
+    "type": "attraction",
+    "lat": 20.7117907,
+    "lng": 73.8164401,
+    "popularity": 2
+  },
+  {
+    "name": "Don Waterfall",
+    "type": "attraction",
+    "lat": 20.7145679,
+    "lng": 73.8329723,
+    "popularity": 1
+  },
+  {
+    "name": "Gira Waterfall",
+    "type": "attraction",
+    "lat": 20.7372644,
+    "lng": 73.4917187,
+    "popularity": 1
+  },
+  {
+    "name": "Girmal Watelfall",
+    "type": "attraction",
+    "lat": 20.9700357,
+    "lng": 73.7206856,
+    "popularity": 1
   }
 ]

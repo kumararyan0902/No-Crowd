@@ -341,5 +341,40 @@
     "type": "place_of_worship",
     "name": "DEBERAPARA MASJID",
     "name_en": null
+  },
+  {
+    "lat": 26.7539536,
+    "lng": 94.2191231,
+    "type": "marketplace",
+    "name": "Gar-ali",
+    "name_en": null
+  },
+  {
+    "lat": 26.7371262,
+    "lng": 94.4525421,
+    "type": "highway",
+    "name": "Samtal Tiniali",
+    "name_en": null
+  },
+  {
+    "lat": 26.7610936,
+    "lng": 94.2130919,
+    "type": "market",
+    "name": "Chowk Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.7547513,
+    "lng": 94.2087475,
+    "type": "attraction",
+    "name": "Kushal Konwar Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.7552387,
+    "lng": 94.2070675,
+    "type": "attraction",
+    "name": "Jorhat Stadium",
+    "name_en": null
   }
 ]

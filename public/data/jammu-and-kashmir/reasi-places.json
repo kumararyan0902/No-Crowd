@@ -75,5 +75,40 @@
     "type": "place_of_worship",
     "name": "Kalidhar Mandir",
     "name_en": null
+  },
+  {
+    "lat": 32.9925227,
+    "lng": 74.9328579,
+    "type": "market",
+    "name": "Main Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 32.994211,
+    "lng": 74.9357555,
+    "type": "market",
+    "name": "Upper Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 33.0773276,
+    "lng": 74.8337639,
+    "type": "attraction",
+    "name": "Bhimgarh Fort",
+    "name_en": null
+  },
+  {
+    "lat": 32.9910295,
+    "lng": 74.9254856,
+    "type": "attraction",
+    "name": "Katra Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 33.1139383,
+    "lng": 74.7876692,
+    "type": "attraction",
+    "name": "Siarh Baba Waterfalls",
+    "name_en": null
   }
 ]

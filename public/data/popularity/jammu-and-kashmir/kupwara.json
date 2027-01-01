@@ -68,5 +68,117 @@
     "lat": 34.5004373,
     "lng": 74.1089353,
     "popularity": 1
+  },
+  {
+    "name": "Old Chowk Roundabout",
+    "type": "highway",
+    "lat": 34.5281577,
+    "lng": 74.2601618,
+    "popularity": 1
+  },
+  {
+    "name": "BATERGAM CHOWK",
+    "type": "highway",
+    "lat": 34.5308982,
+    "lng": 74.2183589,
+    "popularity": 3
+  },
+  {
+    "name": "BUS STOP HAYAN",
+    "type": "highway",
+    "lat": 34.5219456,
+    "lng": 74.1846965,
+    "popularity": 3
+  },
+  {
+    "name": "DRUGMULLA CHOWK",
+    "type": "highway",
+    "lat": 34.4924905,
+    "lng": 74.2797391,
+    "popularity": 2
+  },
+  {
+    "name": "HATMULLA CHOWK",
+    "type": "highway",
+    "lat": 34.4919165,
+    "lng": 74.2635065,
+    "popularity": 2
+  },
+  {
+    "name": "Iqbal Market Road",
+    "type": "market",
+    "lat": 34.5271378,
+    "lng": 74.2581281,
+    "popularity": 2
+  },
+  {
+    "name": "KHAN MOHALA BRAMRI",
+    "type": "highway",
+    "lat": 34.4675042,
+    "lng": 74.2874617,
+    "popularity": 2
+  },
+  {
+    "name": "NUTNUSSA CHOWK",
+    "type": "highway",
+    "lat": 34.4436443,
+    "lng": 74.2998942,
+    "popularity": 2
+  },
+  {
+    "name": "Sultania Hajaj Market",
+    "type": "market",
+    "lat": 34.5266282,
+    "lng": 74.2592535,
+    "popularity": 1
+  },
+  {
+    "name": "Old Chowk Kupwara",
+    "type": "highway",
+    "lat": 34.5281584,
+    "lng": 74.2601601,
+    "popularity": 1
+  },
+  {
+    "name": "KANDI KHASS MAIN CHOWK",
+    "type": "highway",
+    "lat": 34.4562172,
+    "lng": 74.3466309,
+    "popularity": 1
+  },
+  {
+    "name": "Main Chowk Awoora",
+    "type": "highway",
+    "lat": 34.5571352,
+    "lng": 74.1885452,
+    "popularity": 1
+  },
+  {
+    "name": "MAIN CHOWK KAWARI",
+    "type": "highway",
+    "lat": 34.5450557,
+    "lng": 74.1774988,
+    "popularity": 1
+  },
+  {
+    "name": "Main Chowk Tarathpora",
+    "type": "highway",
+    "lat": 34.4664789,
+    "lng": 74.1151584,
+    "popularity": 1
+  },
+  {
+    "name": "Laderwan Stadium Under Construction",
+    "type": "attraction",
+    "lat": 34.5417486,
+    "lng": 74.1625419,
+    "popularity": 1
+  },
+  {
+    "name": "BANGUS VALLEY",
+    "type": "attraction",
+    "lat": 34.3622685,
+    "lng": 74.0540153,
+    "popularity": 1
   }
 ]

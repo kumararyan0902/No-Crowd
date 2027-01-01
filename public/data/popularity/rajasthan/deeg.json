@@ -75,5 +75,26 @@
     "lat": 27.5943899,
     "lng": 77.13276,
     "popularity": 1
+  },
+  {
+    "name": "Kamaliya Circle",
+    "type": "highway",
+    "lat": 27.5946263,
+    "lng": 77.1350074,
+    "popularity": 3
+  },
+  {
+    "name": "Main Market Road",
+    "type": "market",
+    "lat": 27.5949237,
+    "lng": 77.1335519,
+    "popularity": 2
+  },
+  {
+    "name": "Masjid Market Road",
+    "type": "market",
+    "lat": 27.5944184,
+    "lng": 77.1327945,
+    "popularity": 1
   }
 ]

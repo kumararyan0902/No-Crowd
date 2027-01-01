@@ -439,5 +439,33 @@
     "type": "place_of_worship",
     "name": "shiv mandir",
     "name_en": null
+  },
+  {
+    "lat": 25.6061933,
+    "lng": 85.9484715,
+    "type": "highway",
+    "name": "Agapur chwok",
+    "name_en": null
+  },
+  {
+    "lat": 25.6247137,
+    "lng": 85.9125465,
+    "type": "highway",
+    "name": "phatak Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.623771,
+    "lng": 85.9267016,
+    "type": "highway",
+    "name": "Samsa chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.4178772,
+    "lng": 86.1066648,
+    "type": "attraction",
+    "name": "Township Stadium",
+    "name_en": null
   }
 ]

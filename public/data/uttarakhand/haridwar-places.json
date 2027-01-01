@@ -292,5 +292,117 @@
     "type": "place_of_worship",
     "name": "maa daat kali mandir",
     "name_en": null
+  },
+  {
+    "lat": 29.8854668,
+    "lng": 77.8772185,
+    "type": "market",
+    "name": "Naveen Mandi Sthal",
+    "name_en": null
+  },
+  {
+    "lat": 29.8734406,
+    "lng": 77.8939527,
+    "type": "market",
+    "name": "Adidas Store",
+    "name_en": null
+  },
+  {
+    "lat": 29.9338563,
+    "lng": 78.1348454,
+    "type": "highway",
+    "name": "Haridwar Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 29.9427659,
+    "lng": 78.1485542,
+    "type": "highway",
+    "name": "Haridwar Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 29.9496659,
+    "lng": 78.1602163,
+    "type": "highway",
+    "name": "Bhagwan Valimiki Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.8576832,
+    "lng": 77.881483,
+    "type": "highway",
+    "name": "Chhatrapati Shivaji Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.2393928,
+    "lng": 77.9585577,
+    "type": "highway",
+    "name": "Delhi-Dehradun Expressway",
+    "name_en": null
+  },
+  {
+    "lat": 29.9265339,
+    "lng": 78.1315545,
+    "type": "highway",
+    "name": "Singhdwar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.8576235,
+    "lng": 77.8826454,
+    "type": "highway",
+    "name": "Tank Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.8691284,
+    "lng": 77.8862477,
+    "type": "highway",
+    "name": "Maharaja Agrasen Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.923735,
+    "lng": 78.1292967,
+    "type": "attraction",
+    "name": "University Ground",
+    "name_en": null
+  },
+  {
+    "lat": 29.9685231,
+    "lng": 78.0489052,
+    "type": "attraction",
+    "name": "Roshnabad Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 29.9511062,
+    "lng": 78.1040669,
+    "type": "attraction",
+    "name": "BHEL Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 29.8672656,
+    "lng": 77.895526,
+    "type": "attraction",
+    "name": "Lal Bahadur Shastri Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 29.8677142,
+    "lng": 77.898815,
+    "type": "attraction",
+    "name": "Major Dhyan Chand Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 29.8736483,
+    "lng": 77.8845714,
+    "type": "attraction",
+    "name": "Nehru Stadium",
+    "name_en": null
   }
 ]

@@ -68,5 +68,26 @@
     "lat": 26.33825,
     "lng": 78.2586944,
     "popularity": 2
+  },
+  {
+    "name": "More Ka Pura",
+    "type": "highway",
+    "lat": 26.5004762,
+    "lng": 77.8559875,
+    "popularity": 1
+  },
+  {
+    "name": "Kakanmath",
+    "type": "attraction",
+    "lat": 26.5848206,
+    "lng": 78.2487082,
+    "popularity": 3
+  },
+  {
+    "name": "Dr Bhim Rao Amedkar Stadium",
+    "type": "attraction",
+    "lat": 26.4900943,
+    "lng": 77.9821578,
+    "popularity": 2
   }
 ]

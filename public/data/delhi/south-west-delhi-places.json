@@ -684,5 +684,362 @@
     "type": "market",
     "name": "Vardhman Market",
     "name_en": null
+  },
+  {
+    "lat": 28.6158874,
+    "lng": 77.0224342,
+    "type": "station",
+    "name": "Dwarka - Kakrola (Grey Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.5559414,
+    "lng": 77.0959553,
+    "type": "airport",
+    "name": "Indira Gandhi International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 28.5956148,
+    "lng": 77.0809102,
+    "type": "market",
+    "name": "Aap Ka Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6144237,
+    "lng": 76.9882441,
+    "type": "market",
+    "name": "Naya Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6133573,
+    "lng": 76.9923789,
+    "type": "market",
+    "name": "Roshan Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 28.5649754,
+    "lng": 77.0510539,
+    "type": "market",
+    "name": "Aap ka Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5899147,
+    "lng": 77.0632247,
+    "type": "market",
+    "name": "Appartments",
+    "name_en": null
+  },
+  {
+    "lat": 28.6178979,
+    "lng": 76.9771894,
+    "type": "market",
+    "name": "Gupta Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6196446,
+    "lng": 76.9763532,
+    "type": "market",
+    "name": "Indra Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5967337,
+    "lng": 77.0424726,
+    "type": "market",
+    "name": "Indraprastha Gas Limited",
+    "name_en": null
+  },
+  {
+    "lat": 28.5910528,
+    "lng": 77.0592143,
+    "type": "market",
+    "name": "Sector 6 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6126066,
+    "lng": 76.9909217,
+    "type": "market",
+    "name": "Chara Mandi Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 28.6129863,
+    "lng": 77.0885223,
+    "type": "highway",
+    "name": "Dabri Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.5927817,
+    "lng": 77.0795025,
+    "type": "highway",
+    "name": "Dwarka More",
+    "name_en": null
+  },
+  {
+    "lat": 28.6071563,
+    "lng": 77.1011112,
+    "type": "market",
+    "name": "Gandhi Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.5397491,
+    "lng": 77.1316163,
+    "type": "highway",
+    "name": "Mata Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.5374796,
+    "lng": 77.0922095,
+    "type": "highway",
+    "name": "Samalkha Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.5921283,
+    "lng": 77.0452652,
+    "type": "market",
+    "name": "Pocket 6 Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6172602,
+    "lng": 77.033184,
+    "type": "highway",
+    "name": "A1 Chaap Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.5966382,
+    "lng": 77.0502001,
+    "type": "highway",
+    "name": "Ashirwad Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6171056,
+    "lng": 77.0331198,
+    "type": "highway",
+    "name": "Ch. Amar Singh Gahlot Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6177293,
+    "lng": 77.0320716,
+    "type": "highway",
+    "name": "Chaurasia Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.5956292,
+    "lng": 77.0489588,
+    "type": "highway",
+    "name": "Dwarka Sector 12 (Ashirwad Chowk)",
+    "name_en": null
+  },
+  {
+    "lat": 28.6024558,
+    "lng": 77.0409916,
+    "type": "highway",
+    "name": "Dwarka Sector 13/3 Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.5972543,
+    "lng": 77.0487196,
+    "type": "highway",
+    "name": "Dwarka Sector 4&5 Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.5909492,
+    "lng": 77.0696085,
+    "type": "highway",
+    "name": "Dwarka Sector- 6 & 7 Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.6181217,
+    "lng": 77.0318053,
+    "type": "highway",
+    "name": "Kakrola Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.6189473,
+    "lng": 77.0294964,
+    "type": "highway",
+    "name": "Kakrola More",
+    "name_en": null
+  },
+  {
+    "lat": 28.5312381,
+    "lng": 77.0880379,
+    "type": "highway",
+    "name": "Kapashera Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.6049876,
+    "lng": 77.0517999,
+    "type": "highway",
+    "name": "Matiala Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.6051684,
+    "lng": 77.0519842,
+    "type": "highway",
+    "name": "Matiyala Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.620036,
+    "lng": 77.0278234,
+    "type": "market",
+    "name": "Monday Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.600308,
+    "lng": 76.9156997,
+    "type": "highway",
+    "name": "Rawata Mor",
+    "name_en": null
+  },
+  {
+    "lat": 28.6003632,
+    "lng": 77.0611639,
+    "type": "market",
+    "name": "Solanki Market Street",
+    "name_en": null
+  },
+  {
+    "lat": 28.6029106,
+    "lng": 77.0654824,
+    "type": "market",
+    "name": "Som Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6017661,
+    "lng": 77.0673823,
+    "type": "market",
+    "name": "Veer Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6112671,
+    "lng": 77.0529539,
+    "type": "market",
+    "name": "Budh Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6115684,
+    "lng": 77.0501107,
+    "type": "highway",
+    "name": "D Block Point",
+    "name_en": null
+  },
+  {
+    "lat": 28.6002811,
+    "lng": 77.0796562,
+    "type": "market",
+    "name": "Old Som Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6057105,
+    "lng": 77.0245893,
+    "type": "market",
+    "name": "Sani Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6204941,
+    "lng": 77.0293769,
+    "type": "market",
+    "name": "Saturday Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.5851211,
+    "lng": 77.0713439,
+    "type": "highway",
+    "name": "Shaheed Ramphal Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6081506,
+    "lng": 77.066588,
+    "type": "market",
+    "name": "shani bazar road",
+    "name_en": null
+  },
+  {
+    "lat": 28.574814,
+    "lng": 77.0249115,
+    "type": "market",
+    "name": "Shani Bazar Street",
+    "name_en": null
+  },
+  {
+    "lat": 28.6106569,
+    "lng": 77.0301443,
+    "type": "market",
+    "name": "Shukker Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6129021,
+    "lng": 77.0510926,
+    "type": "market",
+    "name": "Som Bazar Rd E Blk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6089424,
+    "lng": 77.0568289,
+    "type": "market",
+    "name": "som bazar road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6121008,
+    "lng": 77.0509688,
+    "type": "market",
+    "name": "Som Bazar Road E blk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6063696,
+    "lng": 77.0672293,
+    "type": "market",
+    "name": "Veer Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6112023,
+    "lng": 76.988676,
+    "type": "attraction",
+    "name": "Najafgarh Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 28.6135535,
+    "lng": 77.0229516,
+    "type": "attraction",
+    "name": "Dr. Sahib Singh Verma Stadium",
+    "name_en": null
   }
 ]

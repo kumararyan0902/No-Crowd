@@ -152,5 +152,138 @@
     "lat": 17.9216667,
     "lng": 79.5377778,
     "popularity": 2
+  },
+  {
+    "name": "Adalat Circle",
+    "type": "highway",
+    "lat": 17.9965982,
+    "lng": 79.5512361,
+    "popularity": 3
+  },
+  {
+    "name": "CIRCLE",
+    "type": "highway",
+    "lat": 18.0892963,
+    "lng": 79.4695809,
+    "popularity": 2
+  },
+  {
+    "name": "Busstand Junction Fountain",
+    "type": "highway",
+    "lat": 18.0027683,
+    "lng": 79.565612,
+    "popularity": 2
+  },
+  {
+    "name": "Fathima Circle",
+    "type": "highway",
+    "lat": 17.9857736,
+    "lng": 79.5241215,
+    "popularity": 2
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.9998035,
+    "lng": 79.5591969,
+    "popularity": 2
+  },
+  {
+    "name": "Surabhi Food Junction",
+    "type": "highway",
+    "lat": 18.0212605,
+    "lng": 79.5498521,
+    "popularity": 1
+  },
+  {
+    "name": "Teachers Colony Phase I Junction",
+    "type": "highway",
+    "lat": 17.9970076,
+    "lng": 79.5357338,
+    "popularity": 1
+  },
+  {
+    "name": "Three Lions Junction",
+    "type": "highway",
+    "lat": 17.978914,
+    "lng": 79.5082055,
+    "popularity": 1
+  },
+  {
+    "name": "Yerragattu Junction",
+    "type": "highway",
+    "lat": 18.0518227,
+    "lng": 79.5311554,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 18.0005371,
+    "lng": 79.5510128,
+    "popularity": 1
+  },
+  {
+    "name": "Public Garden",
+    "type": "park",
+    "lat": 18.0087651,
+    "lng": 79.5601665,
+    "popularity": 3
+  },
+  {
+    "name": "Railway Stadium",
+    "type": "attraction",
+    "lat": 17.9760588,
+    "lng": 79.5106004,
+    "popularity": 2
+  },
+  {
+    "name": "KITSW Indoor Stadium",
+    "type": "attraction",
+    "lat": 18.0542837,
+    "lng": 79.5393478,
+    "popularity": 2
+  },
+  {
+    "name": "Jawaharlal Nehru Outdoor Stadium",
+    "type": "attraction",
+    "lat": 18.0049302,
+    "lng": 79.565085,
+    "popularity": 1
+  },
+  {
+    "name": "NITW Stadium",
+    "type": "attraction",
+    "lat": 17.9805868,
+    "lng": 79.5331362,
+    "popularity": 1
+  },
+  {
+    "name": "Gymnastics Stadium",
+    "type": "attraction",
+    "lat": 18.0046935,
+    "lng": 79.5638237,
+    "popularity": 1
+  },
+  {
+    "name": "indoor stadium",
+    "type": "attraction",
+    "lat": 17.9898707,
+    "lng": 79.589421,
+    "popularity": 1
+  },
+  {
+    "name": "New Planetarium",
+    "type": "attraction",
+    "lat": 17.990248,
+    "lng": 79.5889109,
+    "popularity": 1
+  },
+  {
+    "name": "University Indoor Stadium",
+    "type": "attraction",
+    "lat": 18.0279089,
+    "lng": 79.5564524,
+    "popularity": 1
   }
 ]

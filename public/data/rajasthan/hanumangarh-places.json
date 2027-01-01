@@ -432,5 +432,103 @@
     "type": "place_of_worship",
     "name": "Shiv mandir",
     "name_en": null
+  },
+  {
+    "lat": 29.5837954,
+    "lng": 74.210093,
+    "type": "highway",
+    "name": "2 MOD A",
+    "name_en": null
+  },
+  {
+    "lat": 29.624187,
+    "lng": 73.9112305,
+    "type": "highway",
+    "name": "31 MOD",
+    "name_en": null
+  },
+  {
+    "lat": 29.6193091,
+    "lng": 73.8762224,
+    "type": "highway",
+    "name": "36 MOD",
+    "name_en": null
+  },
+  {
+    "lat": 29.1049028,
+    "lng": 75.1699161,
+    "type": "highway",
+    "name": "Ambedkar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.1155934,
+    "lng": 75.1835578,
+    "type": "highway",
+    "name": "Hissar Byepass",
+    "name_en": null
+  },
+  {
+    "lat": 29.4850832,
+    "lng": 74.0733051,
+    "type": "highway",
+    "name": "Maharsi Valmiki Chawk",
+    "name_en": null
+  },
+  {
+    "lat": 29.1030045,
+    "lng": 75.1442259,
+    "type": "highway",
+    "name": "Moti Plece",
+    "name_en": null
+  },
+  {
+    "lat": 29.104106,
+    "lng": 75.1664104,
+    "type": "highway",
+    "name": "Murti Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.1132618,
+    "lng": 75.1805671,
+    "type": "highway",
+    "name": "Visvakarma Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.1173274,
+    "lng": 75.1625078,
+    "type": "highway",
+    "name": "Sirsa Byepass",
+    "name_en": null
+  },
+  {
+    "lat": 29.5886937,
+    "lng": 73.9943147,
+    "type": "highway",
+    "name": "21 MOD",
+    "name_en": null
+  },
+  {
+    "lat": 29.5883858,
+    "lng": 73.9724707,
+    "type": "highway",
+    "name": "23 MOD-2",
+    "name_en": null
+  },
+  {
+    "lat": 29.4848292,
+    "lng": 74.0714141,
+    "type": "attraction",
+    "name": "Gandhi Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 29.6294647,
+    "lng": 74.2950992,
+    "type": "attraction",
+    "name": "Rajive Gandhi Stadium",
+    "name_en": null
   }
 ]

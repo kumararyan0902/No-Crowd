@@ -502,5 +502,33 @@
     "type": "place_of_worship",
     "name": "Shri Ramji Mandir Talaviya Sanala શ્રી રામજી મંદિર તળાવિયા સનાળા",
     "name_en": null
+  },
+  {
+    "lat": 22.8142441,
+    "lng": 70.829969,
+    "type": "highway",
+    "name": "Ram Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.8024732,
+    "lng": 70.816663,
+    "type": "highway",
+    "name": "Umiya Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.8113661,
+    "lng": 70.8371749,
+    "type": "highway",
+    "name": "Jail Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.8177765,
+    "lng": 70.8412118,
+    "type": "attraction",
+    "name": "Darbargadh No Tamrapatro",
+    "name_en": null
   }
 ]

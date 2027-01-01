@@ -145,5 +145,33 @@
     "lat": 20.9,
     "lng": 85.6333333,
     "popularity": 2
+  },
+  {
+    "name": "Ganesh Bazar",
+    "type": "market",
+    "lat": 20.6518258,
+    "lng": 85.5940525,
+    "popularity": 3
+  },
+  {
+    "name": "Meena Bazar Road",
+    "type": "market",
+    "lat": 20.6608707,
+    "lng": 85.5961828,
+    "popularity": 2
+  },
+  {
+    "name": "Pandua Chowk",
+    "type": "highway",
+    "lat": 20.7857789,
+    "lng": 85.5483882,
+    "popularity": 1
+  },
+  {
+    "name": "ria chhaka",
+    "type": "highway",
+    "lat": 20.7398175,
+    "lng": 86.0108083,
+    "popularity": 1
   }
 ]

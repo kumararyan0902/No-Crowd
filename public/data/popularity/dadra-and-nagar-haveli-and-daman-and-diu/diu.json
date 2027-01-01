@@ -138,5 +138,26 @@
     "lat": 20.7180141,
     "lng": 70.8770913,
     "popularity": 1
+  },
+  {
+    "name": "Bunder Road",
+    "type": "highway",
+    "lat": 20.7079083,
+    "lng": 70.9154614,
+    "popularity": 3
+  },
+  {
+    "name": "Main Bazar",
+    "type": "market",
+    "lat": 20.7180108,
+    "lng": 70.9855762,
+    "popularity": 2
+  },
+  {
+    "name": "Rua do Bazar",
+    "type": "market",
+    "lat": 20.7177201,
+    "lng": 70.9824135,
+    "popularity": 1
   }
 ]

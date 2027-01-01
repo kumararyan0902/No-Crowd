@@ -187,5 +187,103 @@
     "lat": 22.4804055,
     "lng": 70.0605426,
     "popularity": 1
+  },
+  {
+    "name": "Digjam Circle",
+    "type": "highway",
+    "lat": 22.4702489,
+    "lng": 70.0423976,
+    "popularity": 3
+  },
+  {
+    "name": "M.P. Shah Circle",
+    "type": "highway",
+    "lat": 22.4706672,
+    "lng": 70.0577304,
+    "popularity": 2
+  },
+  {
+    "name": "S.P. Market",
+    "type": "market",
+    "lat": 22.4687802,
+    "lng": 70.0763522,
+    "popularity": 2
+  },
+  {
+    "name": "Super market",
+    "type": "market",
+    "lat": 22.4694549,
+    "lng": 70.0728289,
+    "popularity": 1
+  },
+  {
+    "name": "Airforce 2 Circle",
+    "type": "highway",
+    "lat": 22.461074,
+    "lng": 70.0491945,
+    "popularity": 1
+  },
+  {
+    "name": "Jakat Naku Circle",
+    "type": "highway",
+    "lat": 22.4529322,
+    "lng": 70.0427335,
+    "popularity": 1
+  },
+  {
+    "name": "Dhrol Market Road",
+    "type": "market",
+    "lat": 22.568315,
+    "lng": 70.41673,
+    "popularity": 1
+  },
+  {
+    "name": "Hajam Chora",
+    "type": "highway",
+    "lat": 22.7054892,
+    "lng": 70.4285001,
+    "popularity": 1
+  },
+  {
+    "name": "Super market road",
+    "type": "market",
+    "lat": 22.4697518,
+    "lng": 70.0720764,
+    "popularity": 1
+  },
+  {
+    "name": "Bedi Crossing",
+    "type": "highway",
+    "lat": 22.4907083,
+    "lng": 70.0497123,
+    "popularity": 1
+  },
+  {
+    "name": "Bhuchar Mori",
+    "type": "attraction",
+    "lat": 22.5824276,
+    "lng": 70.3980802,
+    "popularity": 3
+  },
+  {
+    "name": "Jamnagar Cricket Ground",
+    "type": "attraction",
+    "lat": 22.4709045,
+    "lng": 70.0644259,
+    "popularity": 2
+  },
+  {
+    "name": "Kirtistambh",
+    "type": "attraction",
+    "lat": 22.085491,
+    "lng": 70.3297269,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Digjam Birla Aquarium",
+    "type": "attraction",
+    "lat": 22.4646553,
+    "lng": 70.0721691,
+    "popularity": 1
   }
 ]

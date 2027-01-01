@@ -180,5 +180,145 @@
     "lat": 10.9569638,
     "lng": 79.3259015,
     "popularity": 2
+  },
+  {
+    "name": "Kumbakonam - Mannargudi - Adhirampattinam Road",
+    "type": "highway",
+    "lat": 10.9579186,
+    "lng": 79.3922011,
+    "popularity": 2
+  },
+  {
+    "name": "Manimekalai Maligai",
+    "type": "market",
+    "lat": 10.9877087,
+    "lng": 79.4285011,
+    "popularity": 2
+  },
+  {
+    "name": "Nagapattinam - Gudalur - Mysore Road (Old NH67)",
+    "type": "highway",
+    "lat": 10.7721762,
+    "lng": 79.1322983,
+    "popularity": 2
+  },
+  {
+    "name": "Perambalur - Manamadurai Road",
+    "type": "highway",
+    "lat": 10.7774637,
+    "lng": 79.1413704,
+    "popularity": 1
+  },
+  {
+    "name": "Ramanathan Circle",
+    "type": "highway",
+    "lat": 10.7724888,
+    "lng": 79.1325874,
+    "popularity": 1
+  },
+  {
+    "name": "Thanjavur - Pattukkottai - Aranthangi - Karaikudi - Paramakudi - Sayalkudi Road",
+    "type": "highway",
+    "lat": 10.4245381,
+    "lng": 79.312186,
+    "popularity": 1
+  },
+  {
+    "name": "Thanjavur Ring Road",
+    "type": "highway",
+    "lat": 10.742977,
+    "lng": 79.0850419,
+    "popularity": 1
+  },
+  {
+    "name": "Thanjavur Ring Road",
+    "type": "highway",
+    "lat": 10.8025447,
+    "lng": 79.0963923,
+    "popularity": 1
+  },
+  {
+    "name": "Thirukattupalli - Sengipatti - Pattukkottai Road",
+    "type": "highway",
+    "lat": 10.790366,
+    "lng": 78.9788707,
+    "popularity": 1
+  },
+  {
+    "name": "Pattukkottai - Muthupettai Road",
+    "type": "highway",
+    "lat": 10.4232259,
+    "lng": 79.3183355,
+    "popularity": 1
+  },
+  {
+    "name": "Mary's Corner",
+    "type": "highway",
+    "lat": 10.7762941,
+    "lng": 79.1410657,
+    "popularity": 1
+  },
+  {
+    "name": "Nall road signal",
+    "type": "highway",
+    "lat": 10.9639157,
+    "lng": 79.392427,
+    "popularity": 1
+  },
+  {
+    "name": "Vetri E-Square",
+    "type": "highway",
+    "lat": 10.7516343,
+    "lng": 79.1099501,
+    "popularity": 1
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 10.3400231,
+    "lng": 79.3804306,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Oppilayappan temple",
+    "type": "place_of_worship",
+    "lat": 10.9614551,
+    "lng": 79.4316559,
+    "popularity": 3
+  },
+  {
+    "name": "Kallanai",
+    "type": "attraction",
+    "lat": 10.8301843,
+    "lng": 78.8184732,
+    "popularity": 3
+  },
+  {
+    "name": "Brihadishwara Temple",
+    "type": "attraction",
+    "lat": 10.7825856,
+    "lng": 79.1313997,
+    "popularity": 2
+  },
+  {
+    "name": "Sivaganga Park",
+    "type": "park",
+    "lat": 10.7840695,
+    "lng": 79.131188,
+    "popularity": 2
+  },
+  {
+    "name": "Annai Sathya Stadium",
+    "type": "attraction",
+    "lat": 10.7737278,
+    "lng": 79.1280616,
+    "popularity": 2
+  },
+  {
+    "name": "Puthupattinam Beach",
+    "type": "beach",
+    "lat": 10.2847747,
+    "lng": 79.331671,
+    "popularity": 1
   }
 ]

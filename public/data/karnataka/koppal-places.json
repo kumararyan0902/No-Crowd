@@ -593,5 +593,40 @@
     "type": "attraction",
     "name": "Little stone beach",
     "name_en": null
+  },
+  {
+    "lat": 15.7552093,
+    "lng": 76.1928068,
+    "type": "highway",
+    "name": "Basaveshwara Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.6903928,
+    "lng": 76.0452528,
+    "type": "highway",
+    "name": "Hagedala Cross",
+    "name_en": null
+  },
+  {
+    "lat": 15.5030575,
+    "lng": 75.9953614,
+    "type": "highway",
+    "name": "Shree ambigara chowdayya circle kuknur",
+    "name_en": null
+  },
+  {
+    "lat": 15.5191603,
+    "lng": 75.9997669,
+    "type": "highway",
+    "name": "Kranthiveera sangolli rayanna circle channappanahalli",
+    "name_en": null
+  },
+  {
+    "lat": 15.3456118,
+    "lng": 76.4353769,
+    "type": "attraction",
+    "name": "Swimming spot",
+    "name_en": null
   }
 ]

@@ -82,5 +82,26 @@
     "lat": 25.4241827,
     "lng": 83.1815834,
     "popularity": 1
+  },
+  {
+    "name": "Deen Dayal Upadhyaya Junction",
+    "type": "highway",
+    "lat": 25.2782548,
+    "lng": 83.1200961,
+    "popularity": 3
+  },
+  {
+    "name": "Devdari waterfall",
+    "type": "attraction",
+    "lat": 24.9503851,
+    "lng": 83.1719127,
+    "popularity": 2
+  },
+  {
+    "name": "Rajdari waterfall",
+    "type": "attraction",
+    "lat": 24.9463572,
+    "lng": 83.1685615,
+    "popularity": 1
   }
 ]

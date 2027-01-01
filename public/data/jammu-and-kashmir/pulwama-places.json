@@ -1167,5 +1167,341 @@
     "type": "market",
     "name": "Umeed Shopping Plaza",
     "name_en": null
+  },
+  {
+    "lat": 33.9102529,
+    "lng": 75.0131417,
+    "type": "highway",
+    "name": "Awantipora Pulwama junction",
+    "name_en": null
+  },
+  {
+    "lat": 33.9112018,
+    "lng": 75.0180343,
+    "type": "highway",
+    "name": "Awantipora Tral junction",
+    "name_en": null
+  },
+  {
+    "lat": 33.9367718,
+    "lng": 75.0196733,
+    "type": "highway",
+    "name": "J-1",
+    "name_en": null
+  },
+  {
+    "lat": 33.941562,
+    "lng": 75.0201915,
+    "type": "highway",
+    "name": "J-10",
+    "name_en": null
+  },
+  {
+    "lat": 33.9417691,
+    "lng": 75.0202384,
+    "type": "highway",
+    "name": "J-11",
+    "name_en": null
+  },
+  {
+    "lat": 33.9423268,
+    "lng": 75.0209484,
+    "type": "highway",
+    "name": "J-11A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9420624,
+    "lng": 75.0213089,
+    "type": "highway",
+    "name": "J-12A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9437334,
+    "lng": 75.0187707,
+    "type": "highway",
+    "name": "J-13",
+    "name_en": null
+  },
+  {
+    "lat": 33.9451549,
+    "lng": 75.0184558,
+    "type": "highway",
+    "name": "J-14",
+    "name_en": null
+  },
+  {
+    "lat": 33.943882,
+    "lng": 75.0177705,
+    "type": "highway",
+    "name": "J-15",
+    "name_en": null
+  },
+  {
+    "lat": 33.9460969,
+    "lng": 75.0173007,
+    "type": "highway",
+    "name": "J-16",
+    "name_en": null
+  },
+  {
+    "lat": 33.9444071,
+    "lng": 75.0156367,
+    "type": "highway",
+    "name": "J-16A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9445489,
+    "lng": 75.0152059,
+    "type": "highway",
+    "name": "J-16B",
+    "name_en": null
+  },
+  {
+    "lat": 33.9450544,
+    "lng": 75.0151519,
+    "type": "highway",
+    "name": "J-17",
+    "name_en": null
+  },
+  {
+    "lat": 33.9442901,
+    "lng": 75.0178306,
+    "type": "highway",
+    "name": "J-17A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9454067,
+    "lng": 75.0151604,
+    "type": "highway",
+    "name": "J-18",
+    "name_en": null
+  },
+  {
+    "lat": 33.9458234,
+    "lng": 75.0151704,
+    "type": "highway",
+    "name": "J-19",
+    "name_en": null
+  },
+  {
+    "lat": 33.9440077,
+    "lng": 75.0180972,
+    "type": "highway",
+    "name": "J-21A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9417634,
+    "lng": 75.0190402,
+    "type": "highway",
+    "name": "J10-A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9419294,
+    "lng": 75.0192614,
+    "type": "highway",
+    "name": "J12",
+    "name_en": null
+  },
+  {
+    "lat": 33.9472083,
+    "lng": 74.987952,
+    "type": "highway",
+    "name": "NH-44 Awantipora junction",
+    "name_en": null
+  },
+  {
+    "lat": 33.916205,
+    "lng": 75.01674,
+    "type": "highway",
+    "name": "Tral Awantipora Junction (Khaar Mode)",
+    "name_en": null
+  },
+  {
+    "lat": 33.9303394,
+    "lng": 75.1142283,
+    "type": "highway",
+    "name": "A2 Square Cafe Restaurant",
+    "name_en": null
+  },
+  {
+    "lat": 33.9305915,
+    "lng": 75.1142743,
+    "type": "market",
+    "name": "Afghan Market",
+    "name_en": null
+  },
+  {
+    "lat": 33.9728528,
+    "lng": 74.8868797,
+    "type": "highway",
+    "name": "Main Chowk, Nehama",
+    "name_en": null
+  },
+  {
+    "lat": 33.928314,
+    "lng": 75.1138262,
+    "type": "market",
+    "name": "Pron bazar",
+    "name_en": null
+  },
+  {
+    "lat": 33.9421789,
+    "lng": 75.023225,
+    "type": "highway",
+    "name": "J-21",
+    "name_en": null
+  },
+  {
+    "lat": 33.9406827,
+    "lng": 75.0254936,
+    "type": "highway",
+    "name": "J-24 A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9400464,
+    "lng": 75.0246421,
+    "type": "highway",
+    "name": "J-25",
+    "name_en": null
+  },
+  {
+    "lat": 33.9400309,
+    "lng": 75.0249271,
+    "type": "highway",
+    "name": "J-25A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9409309,
+    "lng": 75.0231031,
+    "type": "highway",
+    "name": "J-26",
+    "name_en": null
+  },
+  {
+    "lat": 33.939653,
+    "lng": 75.0235634,
+    "type": "highway",
+    "name": "J-26A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9402309,
+    "lng": 75.0236667,
+    "type": "highway",
+    "name": "J-26B",
+    "name_en": null
+  },
+  {
+    "lat": 33.9392388,
+    "lng": 75.0240914,
+    "type": "highway",
+    "name": "J-27",
+    "name_en": null
+  },
+  {
+    "lat": 33.9389441,
+    "lng": 75.0252092,
+    "type": "highway",
+    "name": "J-27A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9387817,
+    "lng": 75.025218,
+    "type": "highway",
+    "name": "J-27B",
+    "name_en": null
+  },
+  {
+    "lat": 33.9390371,
+    "lng": 75.0244213,
+    "type": "highway",
+    "name": "J-28",
+    "name_en": null
+  },
+  {
+    "lat": 33.9391775,
+    "lng": 75.0244407,
+    "type": "highway",
+    "name": "J-28A",
+    "name_en": null
+  },
+  {
+    "lat": 33.9403254,
+    "lng": 75.0222647,
+    "type": "highway",
+    "name": "J-29",
+    "name_en": null
+  },
+  {
+    "lat": 33.9388957,
+    "lng": 75.0258436,
+    "type": "highway",
+    "name": "J-30",
+    "name_en": null
+  },
+  {
+    "lat": 33.9392933,
+    "lng": 75.0260965,
+    "type": "highway",
+    "name": "J-31",
+    "name_en": null
+  },
+  {
+    "lat": 33.9383943,
+    "lng": 75.0243328,
+    "type": "highway",
+    "name": "J-32",
+    "name_en": null
+  },
+  {
+    "lat": 33.9375171,
+    "lng": 75.0221218,
+    "type": "highway",
+    "name": "J-4",
+    "name_en": null
+  },
+  {
+    "lat": 33.9375842,
+    "lng": 75.0221769,
+    "type": "highway",
+    "name": "J-4A",
+    "name_en": null
+  },
+  {
+    "lat": 33.92314,
+    "lng": 75.012852,
+    "type": "attraction",
+    "name": "Pandav Lari",
+    "name_en": null
+  },
+  {
+    "lat": 33.8870453,
+    "lng": 74.8957439,
+    "type": "attraction",
+    "name": "Sports Stadium Pulwama",
+    "name_en": null
+  },
+  {
+    "lat": 33.9737251,
+    "lng": 74.9043022,
+    "type": "attraction",
+    "name": "JHELUM CLUB STADIUM MARVAL",
+    "name_en": null
+  },
+  {
+    "lat": 33.9474584,
+    "lng": 75.1370059,
+    "type": "attraction",
+    "name": "Bajwani Football Stadium",
+    "name_en": null
   }
 ]

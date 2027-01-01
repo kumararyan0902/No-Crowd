@@ -2644,5 +2644,747 @@
     "type": "market",
     "name": "town market",
     "name_en": null
+  },
+  {
+    "lat": 11.7943948,
+    "lng": 75.9051053,
+    "type": "market",
+    "name": "family hyper market valad",
+    "name_en": null
+  },
+  {
+    "lat": 11.6348961,
+    "lng": 76.2552999,
+    "type": "market",
+    "name": "Govt Ration Shop",
+    "name_en": null
+  },
+  {
+    "lat": 11.6591064,
+    "lng": 76.1713874,
+    "type": "highway",
+    "name": "54 junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6622848,
+    "lng": 76.2534637,
+    "type": "highway",
+    "name": "Assumption Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6620171,
+    "lng": 76.2342697,
+    "type": "highway",
+    "name": "Beenachi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7923688,
+    "lng": 76.0029539,
+    "type": "highway",
+    "name": "Bishop House Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7149912,
+    "lng": 76.0792855,
+    "type": "highway",
+    "name": "Chundakunnu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6641735,
+    "lng": 76.2624882,
+    "type": "highway",
+    "name": "Chungam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6432965,
+    "lng": 76.0033932,
+    "type": "highway",
+    "name": "HS Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6331591,
+    "lng": 76.0896378,
+    "type": "highway",
+    "name": "Kainatti Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6514092,
+    "lng": 76.1418471,
+    "type": "highway",
+    "name": "Kakkavayal",
+    "name_en": null
+  },
+  {
+    "lat": 11.609869,
+    "lng": 76.3040307,
+    "type": "highway",
+    "name": "Kallumukku",
+    "name_en": null
+  },
+  {
+    "lat": 11.6071534,
+    "lng": 76.0852705,
+    "type": "market",
+    "name": "Kalpetta Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.7741141,
+    "lng": 75.8740757,
+    "type": "highway",
+    "name": "Karimbil junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7296699,
+    "lng": 76.0733596,
+    "type": "highway",
+    "name": "Karimbummal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6543633,
+    "lng": 76.2166938,
+    "type": "highway",
+    "name": "Kolagapara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6478203,
+    "lng": 76.1212962,
+    "type": "highway",
+    "name": "Kolavayal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6664009,
+    "lng": 76.2630189,
+    "type": "highway",
+    "name": "Kottakunnu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8023975,
+    "lng": 76.0030746,
+    "type": "highway",
+    "name": "Mananthavady Post Office Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.5529321,
+    "lng": 76.1319161,
+    "type": "highway",
+    "name": "Meppadi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6755708,
+    "lng": 75.97805,
+    "type": "highway",
+    "name": "Millmukku",
+    "name_en": null
+  },
+  {
+    "lat": 11.6993535,
+    "lng": 76.0773174,
+    "type": "highway",
+    "name": "Millumukku",
+    "name_en": null
+  },
+  {
+    "lat": 11.6418647,
+    "lng": 76.1106245,
+    "type": "highway",
+    "name": "Muttil Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6726873,
+    "lng": 76.2839995,
+    "type": "highway",
+    "name": "Odappallam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6780804,
+    "lng": 75.9750172,
+    "type": "highway",
+    "name": "Padinjarethara",
+    "name_en": null
+  },
+  {
+    "lat": 11.6434389,
+    "lng": 75.9900544,
+    "type": "highway",
+    "name": "Pazhoor Temple Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6322193,
+    "lng": 76.0495735,
+    "type": "highway",
+    "name": "Ponnada Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.5356592,
+    "lng": 76.0288439,
+    "type": "highway",
+    "name": "Pookode Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6586628,
+    "lng": 76.248414,
+    "type": "highway",
+    "name": "Poomala Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.802314,
+    "lng": 76.0030197,
+    "type": "highway",
+    "name": "Post Office Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7889755,
+    "lng": 75.8880112,
+    "type": "highway",
+    "name": "Tholakkara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7715599,
+    "lng": 76.0004659,
+    "type": "highway",
+    "name": "Thonichal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6086256,
+    "lng": 76.2886758,
+    "type": "highway",
+    "name": "Thumbikkadu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.5503804,
+    "lng": 76.1563592,
+    "type": "highway",
+    "name": "WIMS Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8463026,
+    "lng": 76.2065242,
+    "type": "highway",
+    "name": "Aiswarya Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6867509,
+    "lng": 76.2854596,
+    "type": "highway",
+    "name": "Ambalappady Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.618406,
+    "lng": 76.2111706,
+    "type": "highway",
+    "name": "Ambalavayal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7640502,
+    "lng": 76.0880614,
+    "type": "highway",
+    "name": "Ammanikkavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.6459035,
+    "lng": 76.2629052,
+    "type": "highway",
+    "name": "Ammayippalam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6200678,
+    "lng": 76.1338683,
+    "type": "highway",
+    "name": "Anganwadi 52 KK Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.5900286,
+    "lng": 76.0299207,
+    "type": "highway",
+    "name": "Anoth Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6902482,
+    "lng": 76.1280427,
+    "type": "highway",
+    "name": "Arimula Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7116244,
+    "lng": 76.1489536,
+    "type": "highway",
+    "name": "Ashan Kavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.8285964,
+    "lng": 75.855794,
+    "type": "highway",
+    "name": "Ayanikkal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8011873,
+    "lng": 76.2015058,
+    "type": "highway",
+    "name": "Bank Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6821745,
+    "lng": 76.2056004,
+    "type": "highway",
+    "name": "C. C. Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7216632,
+    "lng": 76.0199063,
+    "type": "highway",
+    "name": "Cheriamkolly",
+    "name_en": null
+  },
+  {
+    "lat": 11.6434534,
+    "lng": 76.2515565,
+    "type": "highway",
+    "name": "Chettimoola Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8418525,
+    "lng": 76.1863529,
+    "type": "highway",
+    "name": "Choonattu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6015441,
+    "lng": 76.2566549,
+    "type": "highway",
+    "name": "Chulliyode",
+    "name_en": null
+  },
+  {
+    "lat": 11.7964737,
+    "lng": 76.0811495,
+    "type": "highway",
+    "name": "Dasanakkara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7999383,
+    "lng": 75.8687749,
+    "type": "highway",
+    "name": "Disco Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6846406,
+    "lng": 75.9534473,
+    "type": "highway",
+    "name": "Edakkadanmukku",
+    "name_en": null
+  },
+  {
+    "lat": 11.770673,
+    "lng": 76.1769279,
+    "type": "highway",
+    "name": "Eriyapally Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6608504,
+    "lng": 76.2566528,
+    "type": "highway",
+    "name": "Gandhi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7146581,
+    "lng": 76.1880766,
+    "type": "highway",
+    "name": "Gandhi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8563533,
+    "lng": 76.1808491,
+    "type": "highway",
+    "name": "Kabanigiri High School Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6853146,
+    "lng": 76.1122512,
+    "type": "highway",
+    "name": "Karani Millumpadi",
+    "name_en": null
+  },
+  {
+    "lat": 11.844529,
+    "lng": 76.0261235,
+    "type": "highway",
+    "name": "Kattadi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6884818,
+    "lng": 75.9986705,
+    "type": "highway",
+    "name": "Kochikkavala;Kochettankavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.6319303,
+    "lng": 76.2511411,
+    "type": "highway",
+    "name": "Malavayal",
+    "name_en": null
+  },
+  {
+    "lat": 11.6351651,
+    "lng": 76.255236,
+    "type": "highway",
+    "name": "Malavayal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7502536,
+    "lng": 76.1808638,
+    "type": "highway",
+    "name": "Manalvayal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6519966,
+    "lng": 76.2485459,
+    "type": "highway",
+    "name": "Manichira",
+    "name_en": null
+  },
+  {
+    "lat": 11.8692421,
+    "lng": 76.1834044,
+    "type": "highway",
+    "name": "Marakkadavu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6770442,
+    "lng": 76.0049762,
+    "type": "highway",
+    "name": "Mathothu",
+    "name_en": null
+  },
+  {
+    "lat": 11.6770327,
+    "lng": 76.0049802,
+    "type": "highway",
+    "name": "Mathothu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.5621128,
+    "lng": 76.2234411,
+    "type": "highway",
+    "name": "Menonmukku",
+    "name_en": null
+  },
+  {
+    "lat": 11.7010828,
+    "lng": 76.1838248,
+    "type": "highway",
+    "name": "Moonankuzhy Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6731047,
+    "lng": 76.0211758,
+    "type": "highway",
+    "name": "Mother Teresa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8170872,
+    "lng": 76.1637637,
+    "type": "highway",
+    "name": "Mullankolly",
+    "name_en": null
+  },
+  {
+    "lat": 11.6353394,
+    "lng": 76.0601702,
+    "type": "highway",
+    "name": "Nedunilam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8496092,
+    "lng": 76.1956211,
+    "type": "highway",
+    "name": "Padinjare Kavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.6745278,
+    "lng": 76.1438711,
+    "type": "highway",
+    "name": "Palakkamoola",
+    "name_en": null
+  },
+  {
+    "lat": 11.7786374,
+    "lng": 76.0796077,
+    "type": "highway",
+    "name": "Palakkara Junction, Kalluvayal",
+    "name_en": null
+  },
+  {
+    "lat": 11.5811711,
+    "lng": 76.1529356,
+    "type": "highway",
+    "name": "Pallikkavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.8504064,
+    "lng": 76.199655,
+    "type": "highway",
+    "name": "Parakkavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.7382632,
+    "lng": 76.1235395,
+    "type": "highway",
+    "name": "Paruvummel Kavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.8085076,
+    "lng": 76.2090661,
+    "type": "highway",
+    "name": "Pharambat Kavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.6459321,
+    "lng": 76.250267,
+    "type": "highway",
+    "name": "Poomala",
+    "name_en": null
+  },
+  {
+    "lat": 11.8410599,
+    "lng": 76.2013281,
+    "type": "highway",
+    "name": "Seetha Mount Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7101052,
+    "lng": 76.1742594,
+    "type": "highway",
+    "name": "Society Kavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.8579487,
+    "lng": 76.1892808,
+    "type": "highway",
+    "name": "Sruthi Kavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.9021927,
+    "lng": 76.0670851,
+    "type": "highway",
+    "name": "Thettu Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8433906,
+    "lng": 76.1965744,
+    "type": "highway",
+    "name": "Thuruthikavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.6766868,
+    "lng": 76.2652967,
+    "type": "highway",
+    "name": "Town Square Park",
+    "name_en": null
+  },
+  {
+    "lat": 11.8034363,
+    "lng": 76.1931565,
+    "type": "highway",
+    "name": "Udayakkavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.8067633,
+    "lng": 76.16192,
+    "type": "highway",
+    "name": "Vadana Kavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.7093021,
+    "lng": 76.0955054,
+    "type": "highway",
+    "name": "Varadoor Veterinary Hospital Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6988492,
+    "lng": 76.1855805,
+    "type": "highway",
+    "name": "Yukkalikavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.7215718,
+    "lng": 76.1404387,
+    "type": "highway",
+    "name": "Kalluvetti Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.7823971,
+    "lng": 76.1970565,
+    "type": "highway",
+    "name": "Oottykavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.6474699,
+    "lng": 76.1007142,
+    "type": "highway",
+    "name": "Pariyaram Canal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.8297238,
+    "lng": 76.1865486,
+    "type": "highway",
+    "name": "Tharappathukavala",
+    "name_en": null
+  },
+  {
+    "lat": 11.607696,
+    "lng": 76.0778441,
+    "type": "market",
+    "name": "Thurkki Bazar road",
+    "name_en": null
+  },
+  {
+    "lat": 11.6601978,
+    "lng": 76.2506793,
+    "type": "attraction",
+    "name": "Jain Temple",
+    "name_en": null
+  },
+  {
+    "lat": 11.6775701,
+    "lng": 75.9380945,
+    "type": "attraction",
+    "name": "Banasuramala Meenmutty Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 11.7281302,
+    "lng": 75.8861412,
+    "type": "attraction",
+    "name": "Makkiyad Meenmutty",
+    "name_en": null
+  },
+  {
+    "lat": 11.5081827,
+    "lng": 76.1576077,
+    "type": "attraction",
+    "name": "Soochipara Water Falls",
+    "name_en": null
+  },
+  {
+    "lat": 11.6235195,
+    "lng": 76.0758655,
+    "type": "attraction",
+    "name": "Ambileri Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 11.5410654,
+    "lng": 76.0193617,
+    "type": "attraction",
+    "name": "KVASU ground",
+    "name_en": null
+  },
+  {
+    "lat": 11.622628,
+    "lng": 76.0618304,
+    "type": "attraction",
+    "name": "Maravayal Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 11.6597765,
+    "lng": 76.2546286,
+    "type": "attraction",
+    "name": "Municipal Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 11.8459356,
+    "lng": 76.1628824,
+    "type": "attraction",
+    "name": "Mullenkolly panchayat stadium cheloor",
+    "name_en": null
+  },
+  {
+    "lat": 11.7922952,
+    "lng": 76.1693628,
+    "type": "attraction",
+    "name": "seetha devi temple stage",
+    "name_en": null
+  },
+  {
+    "lat": 11.661407,
+    "lng": 76.1633546,
+    "type": "attraction",
+    "name": "srewkandappa stadium Meenangadi",
+    "name_en": null
   }
 ]

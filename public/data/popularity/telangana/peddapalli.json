@@ -124,5 +124,68 @@
     "lat": 18.7098423,
     "lng": 79.580714,
     "popularity": 1
+  },
+  {
+    "name": "RK Super Market",
+    "type": "market",
+    "lat": 18.7628962,
+    "lng": 79.4734479,
+    "popularity": 3
+  },
+  {
+    "name": "CHOWRASTHA",
+    "type": "highway",
+    "lat": 18.7519303,
+    "lng": 79.5133582,
+    "popularity": 2
+  },
+  {
+    "name": "governtment market road",
+    "type": "market",
+    "lat": 18.6122126,
+    "lng": 79.3838572,
+    "popularity": 2
+  },
+  {
+    "name": "township main road",
+    "type": "highway",
+    "lat": 18.7564995,
+    "lng": 79.4830876,
+    "popularity": 1
+  },
+  {
+    "name": "township main road",
+    "type": "highway",
+    "lat": 18.7588604,
+    "lng": 79.4752464,
+    "popularity": 1
+  },
+  {
+    "name": "Swathanthra Chowk Area -1",
+    "type": "highway",
+    "lat": 18.7542184,
+    "lng": 79.5087052,
+    "popularity": 1
+  },
+  {
+    "name": "JAWAHARLAL NEHRU STADIUM",
+    "type": "attraction",
+    "lat": 18.7436978,
+    "lng": 79.5191367,
+    "popularity": 2
+  },
+  {
+    "name": "Rani rudramadevi stadium",
+    "type": "attraction",
+    "lat": 18.6327642,
+    "lng": 79.5407595,
+    "popularity": 1
+  },
+  {
+    "name": "Mahatma gandhi stadium",
+    "type": "attraction",
+    "lat": 18.7475635,
+    "lng": 79.4919553,
+    "popularity": 1
   }
 ]

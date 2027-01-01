@@ -152,5 +152,47 @@
     "type": "station",
     "name": "Tolra",
     "name_en": null
+  },
+  {
+    "lat": 24.037585,
+    "lng": 84.0768117,
+    "type": "highway",
+    "name": "Redma Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 24.0273799,
+    "lng": 84.0522325,
+    "type": "highway",
+    "name": "Shahapur Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 24.0572142,
+    "lng": 84.0769954,
+    "type": "highway",
+    "name": "Bariya Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 24.035881,
+    "lng": 84.0658393,
+    "type": "highway",
+    "name": "Sadik Manzil chowk",
+    "name_en": null
+  },
+  {
+    "lat": 24.2284046,
+    "lng": 83.8997633,
+    "type": "highway",
+    "name": "Bishrampur More",
+    "name_en": null
+  },
+  {
+    "lat": 24.5322741,
+    "lng": 84.0012286,
+    "type": "market",
+    "name": "market road 2",
+    "name_en": null
   }
 ]

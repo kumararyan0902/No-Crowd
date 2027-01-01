@@ -173,5 +173,341 @@
     "lat": 16.5164655,
     "lng": 80.6745742,
     "popularity": 1
+  },
+  {
+    "name": "Hanuman Junction",
+    "type": "highway",
+    "lat": 16.6356702,
+    "lng": 80.9715168,
+    "popularity": 3
+  },
+  {
+    "name": "raithu bazar",
+    "type": "marketplace",
+    "lat": 16.4333085,
+    "lng": 80.9960626,
+    "popularity": 3
+  },
+  {
+    "name": "APSRTC Bus Station New Terminal , Hanuman Junction",
+    "type": "bus_station",
+    "lat": 16.6343012,
+    "lng": 80.9699372,
+    "popularity": 3
+  },
+  {
+    "name": "Kanuru X Roads Bus Stop",
+    "type": "bus_station",
+    "lat": 16.4838454,
+    "lng": 80.68575,
+    "popularity": 3
+  },
+  {
+    "name": "Nepalli Masjid Bus Stop",
+    "type": "bus_station",
+    "lat": 16.4022182,
+    "lng": 80.801228,
+    "popularity": 3
+  },
+  {
+    "name": "Cinepolis Power One Mall",
+    "type": "mall",
+    "lat": 16.488244,
+    "lng": 80.6765473,
+    "popularity": 2
+  },
+  {
+    "name": "Aruna Motors - Renault",
+    "type": "market",
+    "lat": 16.5172031,
+    "lng": 80.6734659,
+    "popularity": 2
+  },
+  {
+    "name": "bata",
+    "type": "market",
+    "lat": 16.4782704,
+    "lng": 80.6999892,
+    "popularity": 2
+  },
+  {
+    "name": "Gudivada - Kankipadu Road",
+    "type": "highway",
+    "lat": 16.4337873,
+    "lng": 80.992924,
+    "popularity": 2
+  },
+  {
+    "name": "HOLLYWOOD SHOE MART",
+    "type": "market",
+    "lat": 16.4781652,
+    "lng": 80.7008461,
+    "popularity": 2
+  },
+  {
+    "name": "Kusalava Hyundai",
+    "type": "market",
+    "lat": 16.5203252,
+    "lng": 80.6759461,
+    "popularity": 2
+  },
+  {
+    "name": "LANKAMMA MANYAM",
+    "type": "market",
+    "lat": 16.0173275,
+    "lng": 80.9241802,
+    "popularity": 2
+  },
+  {
+    "name": "Machilipatnam Main Road",
+    "type": "highway",
+    "lat": 16.1857403,
+    "lng": 81.1351875,
+    "popularity": 2
+  },
+  {
+    "name": "Machilipatnam Main Road",
+    "type": "highway",
+    "lat": 16.1909154,
+    "lng": 81.1404904,
+    "popularity": 2
+  },
+  {
+    "name": "Machilipatnam Main Road",
+    "type": "highway",
+    "lat": 16.198578,
+    "lng": 81.1483822,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Chowk",
+    "type": "highway",
+    "lat": 16.4344074,
+    "lng": 80.9932358,
+    "popularity": 2
+  },
+  {
+    "name": "NTR Circle",
+    "type": "highway",
+    "lat": 16.2009484,
+    "lng": 81.1347982,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Kanaka Durga General Stores",
+    "type": "market",
+    "lat": 16.5163238,
+    "lng": 80.6744656,
+    "popularity": 2
+  },
+  {
+    "name": "Tata Motors",
+    "type": "market",
+    "lat": 16.5132134,
+    "lng": 80.6691506,
+    "popularity": 2
+  },
+  {
+    "name": "Bandalayicheruvu Junction",
+    "type": "highway",
+    "lat": 16.0023253,
+    "lng": 80.9240079,
+    "popularity": 2
+  },
+  {
+    "name": "Bullivanidibba Junction",
+    "type": "highway",
+    "lat": 16.1060413,
+    "lng": 81.1162932,
+    "popularity": 1
+  },
+  {
+    "name": "C Square Banquet hall",
+    "type": "highway",
+    "lat": 16.4705054,
+    "lng": 80.721636,
+    "popularity": 1
+  },
+  {
+    "name": "Kamayyathopu Center",
+    "type": "highway",
+    "lat": 16.4838389,
+    "lng": 80.6859672,
+    "popularity": 1
+  },
+  {
+    "name": "Kanuru Junction",
+    "type": "highway",
+    "lat": 16.2893311,
+    "lng": 81.2502024,
+    "popularity": 1
+  },
+  {
+    "name": "Kona Junction",
+    "type": "highway",
+    "lat": 16.0893409,
+    "lng": 81.1108381,
+    "popularity": 1
+  },
+  {
+    "name": "Koneru Circle",
+    "type": "highway",
+    "lat": 16.1809015,
+    "lng": 81.1302401,
+    "popularity": 1
+  },
+  {
+    "name": "Koneru Circle Bus Stop",
+    "type": "highway",
+    "lat": 16.1808602,
+    "lng": 81.1299699,
+    "popularity": 1
+  },
+  {
+    "name": "MARKET ROAD",
+    "type": "market",
+    "lat": 16.0211257,
+    "lng": 80.915213,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 16.4875113,
+    "lng": 80.6779872,
+    "popularity": 1
+  },
+  {
+    "name": "Nagayalanka Centre",
+    "type": "highway",
+    "lat": 15.9479601,
+    "lng": 80.9161252,
+    "popularity": 1
+  },
+  {
+    "name": "Nidumolu X Roads",
+    "type": "highway",
+    "lat": 16.254318,
+    "lng": 80.9358081,
+    "popularity": 1
+  },
+  {
+    "name": "Prodduturu X Roads",
+    "type": "highway",
+    "lat": 16.4173021,
+    "lng": 80.782376,
+    "popularity": 1
+  },
+  {
+    "name": "Puligadda X Roads",
+    "type": "highway",
+    "lat": 16.0426173,
+    "lng": 80.9042491,
+    "popularity": 1
+  },
+  {
+    "name": "Ramavarappadu Junction Roads",
+    "type": "highway",
+    "lat": 16.5238685,
+    "lng": 80.6776131,
+    "popularity": 1
+  },
+  {
+    "name": "Raparla X Roads",
+    "type": "highway",
+    "lat": 16.3080004,
+    "lng": 80.9567576,
+    "popularity": 1
+  },
+  {
+    "name": "Yamaha Blue Square",
+    "type": "highway",
+    "lat": 16.483953,
+    "lng": 80.6862548,
+    "popularity": 1
+  },
+  {
+    "name": "Sorlagondi Junction Roads",
+    "type": "highway",
+    "lat": 15.865713,
+    "lng": 80.960192,
+    "popularity": 1
+  },
+  {
+    "name": "Gaddi bazar road",
+    "type": "market",
+    "lat": 16.1708485,
+    "lng": 81.1185251,
+    "popularity": 1
+  },
+  {
+    "name": "Gaddi bazar street",
+    "type": "market",
+    "lat": 16.1689191,
+    "lng": 81.1158651,
+    "popularity": 1
+  },
+  {
+    "name": "Kishore Bazar",
+    "type": "market",
+    "lat": 16.1215717,
+    "lng": 80.9419933,
+    "popularity": 1
+  },
+  {
+    "name": "Mulpuri Bazar",
+    "type": "market",
+    "lat": 16.1185631,
+    "lng": 80.9438547,
+    "popularity": 1
+  },
+  {
+    "name": "Nair Baddi Center",
+    "type": "highway",
+    "lat": 16.1864913,
+    "lng": 81.1436909,
+    "popularity": 1
+  },
+  {
+    "name": "Prabakar Bazar",
+    "type": "market",
+    "lat": 16.1212652,
+    "lng": 80.9415552,
+    "popularity": 1
+  },
+  {
+    "name": "Santha Bazar Road",
+    "type": "market",
+    "lat": 16.117844,
+    "lng": 80.9324806,
+    "popularity": 1
+  },
+  {
+    "name": "srysp junior college",
+    "type": "highway",
+    "lat": 16.1182916,
+    "lng": 80.9391262,
+    "popularity": 1
+  },
+  {
+    "name": "Vyshya Bazar",
+    "type": "market",
+    "lat": 16.116085,
+    "lng": 80.9349527,
+    "popularity": 1
+  },
+  {
+    "name": "NTR Stadium",
+    "type": "attraction",
+    "lat": 16.4323451,
+    "lng": 80.9949666,
+    "popularity": 1
+  },
+  {
+    "name": "stadium ground",
+    "type": "attraction",
+    "lat": 16.2000728,
+    "lng": 81.1509343,
+    "popularity": 1
   }
 ]

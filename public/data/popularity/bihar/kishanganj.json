@@ -82,5 +82,40 @@
     "lat": 26.1092606,
     "lng": 87.9475772,
     "popularity": 1
+  },
+  {
+    "name": "Janta Hat",
+    "type": "highway",
+    "lat": 26.2043858,
+    "lng": 87.8749903,
+    "popularity": 3
+  },
+  {
+    "name": "Jhansi Rani Circle",
+    "type": "highway",
+    "lat": 26.2602852,
+    "lng": 87.8248264,
+    "popularity": 2
+  },
+  {
+    "name": "LRP Chowk",
+    "type": "highway",
+    "lat": 26.2461533,
+    "lng": 87.8309172,
+    "popularity": 1
+  },
+  {
+    "name": "Jhansi Rani Chowk",
+    "type": "highway",
+    "lat": 26.260286,
+    "lng": 87.8248243,
+    "popularity": 1
+  },
+  {
+    "name": "Day Market - Powakhali - Jiyapokhar Road",
+    "type": "market",
+    "lat": 26.2310852,
+    "lng": 87.9419524,
+    "popularity": 1
   }
 ]

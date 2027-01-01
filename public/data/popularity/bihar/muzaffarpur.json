@@ -117,5 +117,215 @@
     "lat": 26.1791683,
     "lng": 85.3215299,
     "popularity": 1
+  },
+  {
+    "name": "Chhapra High School Chowk",
+    "type": "market",
+    "lat": 26.181218,
+    "lng": 85.3288651,
+    "popularity": 3
+  },
+  {
+    "name": "Gudri Bazar Pokhar",
+    "type": "market",
+    "lat": 26.3086743,
+    "lng": 85.6685587,
+    "popularity": 3
+  },
+  {
+    "name": "Missile man APJ Abdul Kalam Chauk",
+    "type": "highway",
+    "lat": 26.1219439,
+    "lng": 85.3585695,
+    "popularity": 2
+  },
+  {
+    "name": "Narsanda Chowk",
+    "type": "market",
+    "lat": 26.1924945,
+    "lng": 85.3194335,
+    "popularity": 2
+  },
+  {
+    "name": "Pilkhi Pul Chawk",
+    "type": "market",
+    "lat": 26.0385813,
+    "lng": 85.5527788,
+    "popularity": 2
+  },
+  {
+    "name": "Shahid Bhagat Singh Chock",
+    "type": "highway",
+    "lat": 26.1460111,
+    "lng": 85.3600452,
+    "popularity": 2
+  },
+  {
+    "name": "Shahid Bhagat Singh Chock",
+    "type": "highway",
+    "lat": 26.1491035,
+    "lng": 85.3901148,
+    "popularity": 2
+  },
+  {
+    "name": "Tarma Chowk",
+    "type": "market",
+    "lat": 26.1828416,
+    "lng": 85.3267797,
+    "popularity": 2
+  },
+  {
+    "name": "Fardogola Chowk",
+    "type": "highway",
+    "lat": 26.1210502,
+    "lng": 85.348719,
+    "popularity": 2
+  },
+  {
+    "name": "Gudri Bazar Road",
+    "type": "market",
+    "lat": 26.3070195,
+    "lng": 85.6678253,
+    "popularity": 2
+  },
+  {
+    "name": "Imli Chatti Chauraha",
+    "type": "highway",
+    "lat": 26.1271047,
+    "lng": 85.3740024,
+    "popularity": 1
+  },
+  {
+    "name": "Maripur Chowk",
+    "type": "highway",
+    "lat": 26.1232677,
+    "lng": 85.3683222,
+    "popularity": 1
+  },
+  {
+    "name": "Pani Tanki Chowk",
+    "type": "highway",
+    "lat": 26.1138915,
+    "lng": 85.3966065,
+    "popularity": 1
+  },
+  {
+    "name": "Power house Chowk",
+    "type": "highway",
+    "lat": 26.1220502,
+    "lng": 85.3646376,
+    "popularity": 1
+  },
+  {
+    "name": "Speaker Chowk",
+    "type": "highway",
+    "lat": 26.1148655,
+    "lng": 85.3813068,
+    "popularity": 1
+  },
+  {
+    "name": "Chakkar Chowk",
+    "type": "highway",
+    "lat": 26.1209697,
+    "lng": 85.3760906,
+    "popularity": 1
+  },
+  {
+    "name": "Chandralok Chowk",
+    "type": "highway",
+    "lat": 26.1167053,
+    "lng": 85.384702,
+    "popularity": 1
+  },
+  {
+    "name": "Chhata Chowk",
+    "type": "highway",
+    "lat": 26.1175493,
+    "lng": 85.3782544,
+    "popularity": 1
+  },
+  {
+    "name": "Dharamshala Chowk",
+    "type": "highway",
+    "lat": 26.1206973,
+    "lng": 85.3830111,
+    "popularity": 1
+  },
+  {
+    "name": "Hathi Chowk",
+    "type": "highway",
+    "lat": 26.1169478,
+    "lng": 85.3977263,
+    "popularity": 1
+  },
+  {
+    "name": "Kalambagh Chowk",
+    "type": "highway",
+    "lat": 26.1123666,
+    "lng": 85.3840161,
+    "popularity": 1
+  },
+  {
+    "name": "Kila Chowk",
+    "type": "highway",
+    "lat": 26.1315708,
+    "lng": 85.3699613,
+    "popularity": 1
+  },
+  {
+    "name": "Laxmi Chowk",
+    "type": "highway",
+    "lat": 26.1375117,
+    "lng": 85.3661304,
+    "popularity": 1
+  },
+  {
+    "name": "Lenin Chowk",
+    "type": "highway",
+    "lat": 26.1189466,
+    "lng": 85.3773446,
+    "popularity": 1
+  },
+  {
+    "name": "Mahesh Babu Chowk",
+    "type": "highway",
+    "lat": 26.128444,
+    "lng": 85.3725398,
+    "popularity": 1
+  },
+  {
+    "name": "Mehndi Hasan Chowk",
+    "type": "highway",
+    "lat": 26.1299456,
+    "lng": 85.3695037,
+    "popularity": 1
+  },
+  {
+    "name": "Sarswati Chowk",
+    "type": "highway",
+    "lat": 26.1349054,
+    "lng": 85.3685221,
+    "popularity": 1
+  },
+  {
+    "name": "Khudiram Bose Stadium",
+    "type": "attraction",
+    "lat": 26.1264325,
+    "lng": 85.3779678,
+    "popularity": 2
+  },
+  {
+    "name": "Ashoka Pillar",
+    "type": "attraction",
+    "lat": 26.013999,
+    "lng": 85.1090421,
+    "popularity": 3
+  },
+  {
+    "name": "Sikandarpur Stadium",
+    "type": "attraction",
+    "lat": 26.1329627,
+    "lng": 85.3806588,
+    "popularity": 1
   }
 ]

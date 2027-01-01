@@ -187,5 +187,103 @@
     "lat": 27.3238968,
     "lng": 73.3730539,
     "popularity": 1
+  },
+  {
+    "name": "A1 Plaza",
+    "type": "market",
+    "lat": 28.2113208,
+    "lng": 73.3864662,
+    "popularity": 2
+  },
+  {
+    "name": "Bhagthali Circle",
+    "type": "highway",
+    "lat": 28.0346984,
+    "lng": 73.413481,
+    "popularity": 2
+  },
+  {
+    "name": "Choudhary Bhimsen Circle",
+    "type": "highway",
+    "lat": 28.032983,
+    "lng": 73.3232759,
+    "popularity": 2
+  },
+  {
+    "name": "Parshuram Ji chowk  ⚔️",
+    "type": "highway",
+    "lat": 27.6047914,
+    "lng": 73.2491935,
+    "popularity": 1
+  },
+  {
+    "name": "rani bazar under pass road",
+    "type": "market",
+    "lat": 28.010617,
+    "lng": 73.321136,
+    "popularity": 1
+  },
+  {
+    "name": "VINAYAK NAGAR CIRCLE",
+    "type": "highway",
+    "lat": 27.9705335,
+    "lng": 73.3186022,
+    "popularity": 1
+  },
+  {
+    "name": "Murti Circle /statue circle JNVC",
+    "type": "highway",
+    "lat": 28.0102242,
+    "lng": 73.3473424,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Valley Rd",
+    "type": "highway",
+    "lat": 27.996015,
+    "lng": 73.3185999,
+    "popularity": 1
+  },
+  {
+    "name": "Yeh Dil Mange More",
+    "type": "highway",
+    "lat": 28.0117864,
+    "lng": 73.3475441,
+    "popularity": 1
+  },
+  {
+    "name": "Lalgarh",
+    "type": "attraction",
+    "lat": 28.0400551,
+    "lng": 73.3310412,
+    "popularity": 3
+  },
+  {
+    "name": "Lallgarh Palace",
+    "type": "attraction",
+    "lat": 28.0410456,
+    "lng": 73.3316925,
+    "popularity": 3
+  },
+  {
+    "name": "Laxmi Niwas Palace",
+    "type": "attraction",
+    "lat": 28.0404357,
+    "lng": 73.3312002,
+    "popularity": 2
+  },
+  {
+    "name": "Dr. Karni Singh Stadium",
+    "type": "attraction",
+    "lat": 28.0296397,
+    "lng": 73.3255092,
+    "popularity": 1
+  },
+  {
+    "name": "Prachina Cultural Centre & Museum",
+    "type": "museum",
+    "lat": 28.0226938,
+    "lng": 73.3178201,
+    "popularity": 1
   }
 ]

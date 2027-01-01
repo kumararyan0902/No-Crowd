@@ -89,5 +89,47 @@
     "lat": 26.3121111,
     "lng": 92.6367596,
     "popularity": 1
+  },
+  {
+    "name": "Battalion Chariali",
+    "type": "highway",
+    "lat": 26.237531,
+    "lng": 92.5173757,
+    "popularity": 2
+  },
+  {
+    "name": "Hospital-Market Road",
+    "type": "market",
+    "lat": 26.5521113,
+    "lng": 92.9344408,
+    "popularity": 2
+  },
+  {
+    "name": "Raha Bazaar",
+    "type": "market",
+    "lat": 26.228066,
+    "lng": 92.5193359,
+    "popularity": 1
+  },
+  {
+    "name": "Raha Natun Chariali",
+    "type": "highway",
+    "lat": 26.2320283,
+    "lng": 92.5183078,
+    "popularity": 1
+  },
+  {
+    "name": "Raha Purana Chariali",
+    "type": "highway",
+    "lat": 26.2275316,
+    "lng": 92.5195009,
+    "popularity": 1
+  },
+  {
+    "name": "Nurul Amin Stadium",
+    "type": "attraction",
+    "lat": 26.350743,
+    "lng": 92.6845564,
+    "popularity": 3
   }
 ]

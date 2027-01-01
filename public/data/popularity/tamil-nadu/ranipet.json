@@ -131,5 +131,61 @@
     "lat": 13.0256042,
     "lng": 79.7301282,
     "popularity": 2
+  },
+  {
+    "name": "HP",
+    "type": "market",
+    "lat": 12.9123417,
+    "lng": 79.3648967,
+    "popularity": 2
+  },
+  {
+    "name": "Indian Oil",
+    "type": "market",
+    "lat": 12.946414,
+    "lng": 79.3198529,
+    "popularity": 2
+  },
+  {
+    "name": "Nayara",
+    "type": "market",
+    "lat": 12.9215785,
+    "lng": 79.3301195,
+    "popularity": 2
+  },
+  {
+    "name": "Shopping complex",
+    "type": "market",
+    "lat": 12.9741515,
+    "lng": 79.2907939,
+    "popularity": 1
+  },
+  {
+    "name": "Market Feeder Road",
+    "type": "market",
+    "lat": 12.9314766,
+    "lng": 79.3316206,
+    "popularity": 1
+  },
+  {
+    "name": "Ranipet Junction",
+    "type": "highway",
+    "lat": 12.9192034,
+    "lng": 79.3413171,
+    "popularity": 1
+  },
+  {
+    "name": "Bharat Petroleum",
+    "type": "market",
+    "lat": 12.9294669,
+    "lng": 79.3323571,
+    "popularity": 1
+  },
+  {
+    "name": "Delhi Gate",
+    "type": "attraction",
+    "lat": 12.9074895,
+    "lng": 79.3377938,
+    "popularity": 3
   }
 ]

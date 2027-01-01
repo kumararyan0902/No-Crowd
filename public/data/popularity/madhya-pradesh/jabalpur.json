@@ -173,5 +173,145 @@
     "lat": 23.1591667,
     "lng": 79.9061111,
     "popularity": 2
+  },
+  {
+    "name": "Deen Dayal Chowk",
+    "type": "highway",
+    "lat": 23.1929914,
+    "lng": 79.9152268,
+    "popularity": 3
+  },
+  {
+    "name": "Jabalpur Flyover",
+    "type": "highway",
+    "lat": 23.185186,
+    "lng": 79.9295401,
+    "popularity": 2
+  },
+  {
+    "name": "Ranjhi shopping area",
+    "type": "market",
+    "lat": 23.1956317,
+    "lng": 79.9982872,
+    "popularity": 2
+  },
+  {
+    "name": "Adhartal",
+    "type": "highway",
+    "lat": 23.2017405,
+    "lng": 79.951256,
+    "popularity": 2
+  },
+  {
+    "name": "Chota Fuhara",
+    "type": "highway",
+    "lat": 23.1832796,
+    "lng": 79.9337041,
+    "popularity": 2
+  },
+  {
+    "name": "Deen Dayal Chowk Metro Bus Stop",
+    "type": "highway",
+    "lat": 23.1925879,
+    "lng": 79.9149937,
+    "popularity": 2
+  },
+  {
+    "name": "Gautam Madhiya Chowk",
+    "type": "highway",
+    "lat": 23.1641418,
+    "lng": 79.9047783,
+    "popularity": 1
+  },
+  {
+    "name": "Kamaniya Gate",
+    "type": "highway",
+    "lat": 23.17691,
+    "lng": 79.9322079,
+    "popularity": 1
+  },
+  {
+    "name": "Katangi Bypass",
+    "type": "highway",
+    "lat": 23.1971814,
+    "lng": 79.907565,
+    "popularity": 1
+  },
+  {
+    "name": "Madan Mahal Chowk",
+    "type": "highway",
+    "lat": 23.1567532,
+    "lng": 79.9187202,
+    "popularity": 1
+  },
+  {
+    "name": "Penty Naka",
+    "type": "highway",
+    "lat": 23.1545628,
+    "lng": 79.952077,
+    "popularity": 1
+  },
+  {
+    "name": "Power Grid Square",
+    "type": "highway",
+    "lat": 23.2043966,
+    "lng": 79.880235,
+    "popularity": 1
+  },
+  {
+    "name": "Ahinsa Square",
+    "type": "highway",
+    "lat": 23.1849614,
+    "lng": 79.9101258,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 23.1705307,
+    "lng": 79.9472845,
+    "popularity": 1
+  },
+  {
+    "name": "SBI Chowk",
+    "type": "highway",
+    "lat": 23.1888456,
+    "lng": 79.9125353,
+    "popularity": 1
+  },
+  {
+    "name": "Ekta Chowk",
+    "type": "highway",
+    "lat": 23.1830489,
+    "lng": 79.9093658,
+    "popularity": 1
+  },
+  {
+    "name": "Ghadi Chowk",
+    "type": "highway",
+    "lat": 23.1914364,
+    "lng": 79.9076331,
+    "popularity": 1
+  },
+  {
+    "name": "Ghamapur Chowk",
+    "type": "highway",
+    "lat": 23.1767323,
+    "lng": 79.9462266,
+    "popularity": 1
+  },
+  {
+    "name": "Madan Mahal Fort",
+    "type": "attraction",
+    "lat": 23.148382,
+    "lng": 79.9017419,
+    "popularity": 3
+  },
+  {
+    "name": "Wright Town Stadium",
+    "type": "attraction",
+    "lat": 23.1646334,
+    "lng": 79.9272425,
+    "popularity": 2
   }
 ]

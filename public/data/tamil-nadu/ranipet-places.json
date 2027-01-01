@@ -607,5 +607,61 @@
     "type": "bus_station",
     "name": "Kaveripakkam",
     "name_en": null
+  },
+  {
+    "lat": 12.9123417,
+    "lng": 79.3648967,
+    "type": "market",
+    "name": "HP",
+    "name_en": null
+  },
+  {
+    "lat": 12.946414,
+    "lng": 79.3198529,
+    "type": "market",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 12.9215785,
+    "lng": 79.3301195,
+    "type": "market",
+    "name": "Nayara",
+    "name_en": null
+  },
+  {
+    "lat": 12.9741515,
+    "lng": 79.2907939,
+    "type": "market",
+    "name": "Shopping complex",
+    "name_en": null
+  },
+  {
+    "lat": 12.9314766,
+    "lng": 79.3316206,
+    "type": "market",
+    "name": "Market Feeder Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.9192034,
+    "lng": 79.3413171,
+    "type": "highway",
+    "name": "Ranipet Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9294669,
+    "lng": 79.3323571,
+    "type": "market",
+    "name": "Bharat Petroleum",
+    "name_en": null
+  },
+  {
+    "lat": 12.9074895,
+    "lng": 79.3377938,
+    "type": "attraction",
+    "name": "Delhi Gate",
+    "name_en": null
   }
 ]

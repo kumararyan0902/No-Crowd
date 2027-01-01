@@ -159,5 +159,61 @@
     "lat": 18.4297151,
     "lng": 79.111866,
     "popularity": 1
+  },
+  {
+    "name": "Rajeev chowk",
+    "type": "highway",
+    "lat": 18.4348357,
+    "lng": 79.1350753,
+    "popularity": 2
+  },
+  {
+    "name": "Tower Road",
+    "type": "highway",
+    "lat": 18.4337715,
+    "lng": 79.1346993,
+    "popularity": 2
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 18.4330895,
+    "lng": 79.1333033,
+    "popularity": 1
+  },
+  {
+    "name": "Tower circle",
+    "type": "highway",
+    "lat": 18.4337817,
+    "lng": 79.1347068,
+    "popularity": 1
+  },
+  {
+    "name": "brick kiln",
+    "type": "market",
+    "lat": 18.4551372,
+    "lng": 79.0902291,
+    "popularity": 1
+  },
+  {
+    "name": "Old bazar",
+    "type": "market",
+    "lat": 18.4306078,
+    "lng": 79.1412131,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedakar Stadium",
+    "type": "attraction",
+    "lat": 18.4287927,
+    "lng": 79.1276715,
+    "popularity": 3
+  },
+  {
+    "name": "Gp Ground",
+    "type": "attraction",
+    "lat": 18.4103664,
+    "lng": 79.130033,
+    "popularity": 2
   }
 ]

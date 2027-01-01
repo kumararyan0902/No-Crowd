@@ -152,5 +152,40 @@
     "lat": 26.6678257,
     "lng": 94.3072347,
     "popularity": 1
+  },
+  {
+    "name": "Gar-ali",
+    "type": "marketplace",
+    "lat": 26.7539536,
+    "lng": 94.2191231,
+    "popularity": 3
+  },
+  {
+    "name": "Samtal Tiniali",
+    "type": "highway",
+    "lat": 26.7371262,
+    "lng": 94.4525421,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Bazar Road",
+    "type": "market",
+    "lat": 26.7610936,
+    "lng": 94.2130919,
+    "popularity": 1
+  },
+  {
+    "name": "Kushal Konwar Indoor Stadium",
+    "type": "attraction",
+    "lat": 26.7547513,
+    "lng": 94.2087475,
+    "popularity": 2
+  },
+  {
+    "name": "Jorhat Stadium",
+    "type": "attraction",
+    "lat": 26.7552387,
+    "lng": 94.2070675,
+    "popularity": 1
   }
 ]

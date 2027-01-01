@@ -145,5 +145,40 @@
     "lat": 28.9114543,
     "lng": 75.6098541,
     "popularity": 1
+  },
+  {
+    "name": "Mubarak Garden",
+    "type": "market",
+    "lat": 28.8037176,
+    "lng": 76.1329437,
+    "popularity": 3
+  },
+  {
+    "name": "Agrasen Chowk",
+    "type": "highway",
+    "lat": 28.7962385,
+    "lng": 76.1461856,
+    "popularity": 2
+  },
+  {
+    "name": "BTM Chowk",
+    "type": "highway",
+    "lat": 28.803356,
+    "lng": 76.1285055,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Chowk",
+    "type": "highway",
+    "lat": 28.7926646,
+    "lng": 76.1573123,
+    "popularity": 1
+  },
+  {
+    "name": "Bheem Stadium, Bhiwani",
+    "type": "attraction",
+    "lat": 28.8104925,
+    "lng": 76.1349357,
+    "popularity": 1
   }
 ]

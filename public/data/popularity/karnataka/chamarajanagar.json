@@ -131,5 +131,54 @@
     "lat": 11.803342,
     "lng": 76.859362,
     "popularity": 2
+  },
+  {
+    "name": "Small Bazar Street",
+    "type": "market",
+    "lat": 11.9274732,
+    "lng": 76.9374718,
+    "popularity": 2
+  },
+  {
+    "name": "Mahaveera Circle",
+    "type": "highway",
+    "lat": 11.9255071,
+    "lng": 76.9371812,
+    "popularity": 1
+  },
+  {
+    "name": "Big Bazaar Street",
+    "type": "market",
+    "lat": 11.9241108,
+    "lng": 76.9372678,
+    "popularity": 1
+  },
+  {
+    "name": "District stadium",
+    "type": "attraction",
+    "lat": 11.9239081,
+    "lng": 76.9322803,
+    "popularity": 3
+  },
+  {
+    "name": "Hogenakkal Falls",
+    "type": "attraction",
+    "lat": 12.1184195,
+    "lng": 77.7758632,
+    "popularity": 2
+  },
+  {
+    "name": "Barachukki Falls",
+    "type": "attraction",
+    "lat": 12.2876507,
+    "lng": 77.1848074,
+    "popularity": 1
+  },
+  {
+    "name": "Gaganachukki Falls",
+    "type": "attraction",
+    "lat": 12.2933932,
+    "lng": 77.1688277,
+    "popularity": 1
   }
 ]

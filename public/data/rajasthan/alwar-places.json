@@ -495,5 +495,110 @@
     "type": "place_of_worship",
     "name": "tempel",
     "name_en": null
+  },
+  {
+    "lat": 27.580412,
+    "lng": 76.6149265,
+    "type": "highway",
+    "name": "Alwar-Bahor Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.5384609,
+    "lng": 76.6289736,
+    "type": "highway",
+    "name": "Alwar Bypass Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.5677554,
+    "lng": 76.613573,
+    "type": "highway",
+    "name": "Bhagat Singh Circle",
+    "name_en": null
+  },
+  {
+    "lat": 27.5557257,
+    "lng": 76.6122538,
+    "type": "highway",
+    "name": "Mangal Marg",
+    "name_en": null
+  },
+  {
+    "lat": 27.5586111,
+    "lng": 76.6125648,
+    "type": "highway",
+    "name": "Nagli Circle",
+    "name_en": null
+  },
+  {
+    "lat": 27.5565166,
+    "lng": 76.5950985,
+    "type": "highway",
+    "name": "Alwar Jaipur Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.5452344,
+    "lng": 76.6338444,
+    "type": "highway",
+    "name": "hanuman circle petrol pump",
+    "name_en": null
+  },
+  {
+    "lat": 27.5615874,
+    "lng": 76.6216277,
+    "type": "highway",
+    "name": "Alwar Junction 1",
+    "name_en": null
+  },
+  {
+    "lat": 27.5615421,
+    "lng": 76.6217316,
+    "type": "highway",
+    "name": "Alwar Junction 2",
+    "name_en": null
+  },
+  {
+    "lat": 27.5615354,
+    "lng": 76.6218862,
+    "type": "highway",
+    "name": "Alwar Junction 3",
+    "name_en": null
+  },
+  {
+    "lat": 27.5669258,
+    "lng": 76.6005742,
+    "type": "market",
+    "name": "Bajaja Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.5659678,
+    "lng": 76.5900897,
+    "type": "highway",
+    "name": "Killa Circle Auto Stand",
+    "name_en": null
+  },
+  {
+    "lat": 27.5452336,
+    "lng": 76.6098429,
+    "type": "attraction",
+    "name": "Indira Gandhi Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 27.5746326,
+    "lng": 76.5875933,
+    "type": "attraction",
+    "name": "Bala Quila",
+    "name_en": null
+  },
+  {
+    "lat": 27.5490457,
+    "lng": 76.7125344,
+    "type": "attraction",
+    "name": "Fort Kesroli",
+    "name_en": null
   }
 ]

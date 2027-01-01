@@ -222,5 +222,26 @@
     "type": "place_of_worship",
     "name": "areaThird",
     "name_en": null
+  },
+  {
+    "lat": 19.0177504,
+    "lng": 81.9160726,
+    "type": "highway",
+    "name": "Sosanpal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.9146271,
+    "lng": 81.8650062,
+    "type": "attraction",
+    "name": "Teerathgarh Falls",
+    "name_en": null
+  },
+  {
+    "lat": 18.8743878,
+    "lng": 81.9231846,
+    "type": "attraction",
+    "name": "Kanger Dhara",
+    "name_en": null
   }
 ]

@@ -61,5 +61,33 @@
     "lat": 30.4711491,
     "lng": 77.6348664,
     "popularity": 1
+  },
+  {
+    "name": "Dhaula Kuan Market Rd",
+    "type": "market",
+    "lat": 30.5032626,
+    "lng": 77.4740197,
+    "popularity": 3
+  },
+  {
+    "name": "Badolia Waterfall",
+    "type": "attraction",
+    "lat": 30.6053814,
+    "lng": 77.367512,
+    "popularity": 2
+  },
+  {
+    "name": "Dhanoi",
+    "type": "attraction",
+    "lat": 30.624149,
+    "lng": 77.4670569,
+    "popularity": 1
+  },
+  {
+    "name": "Maina Bagh Stadium",
+    "type": "attraction",
+    "lat": 30.6430872,
+    "lng": 77.4448909,
+    "popularity": 1
   }
 ]

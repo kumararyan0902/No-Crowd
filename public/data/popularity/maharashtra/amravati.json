@@ -187,5 +187,187 @@
     "lat": 20.9477473,
     "lng": 77.7430128,
     "popularity": 1
+  },
+  {
+    "name": "Biyani Chowk",
+    "type": "highway",
+    "lat": 20.9385632,
+    "lng": 77.7808985,
+    "popularity": 3
+  },
+  {
+    "name": "Busyland",
+    "type": "market",
+    "lat": 21.0028494,
+    "lng": 77.8111582,
+    "popularity": 3
+  },
+  {
+    "name": "Joshi Market",
+    "type": "market",
+    "lat": 20.9296398,
+    "lng": 77.7530699,
+    "popularity": 2
+  },
+  {
+    "name": "Kathora Naka",
+    "type": "highway",
+    "lat": 20.9586926,
+    "lng": 77.754413,
+    "popularity": 2
+  },
+  {
+    "name": "Krushi Utpanna Bazar Sameeti",
+    "type": "market",
+    "lat": 21.2826374,
+    "lng": 77.5186762,
+    "popularity": 2
+  },
+  {
+    "name": "Cotton Market Road",
+    "type": "market",
+    "lat": 20.9323271,
+    "lng": 77.7537084,
+    "popularity": 2
+  },
+  {
+    "name": "Government Girls High School Chowk",
+    "type": "highway",
+    "lat": 20.9366904,
+    "lng": 77.7708093,
+    "popularity": 2
+  },
+  {
+    "name": "Irvin Hospital Chowk",
+    "type": "highway",
+    "lat": 20.933757,
+    "lng": 77.7610608,
+    "popularity": 1
+  },
+  {
+    "name": "Jaistambh Chowk",
+    "type": "highway",
+    "lat": 20.930507,
+    "lng": 77.7545587,
+    "popularity": 1
+  },
+  {
+    "name": "Mohini's Food Square",
+    "type": "highway",
+    "lat": 20.9519737,
+    "lng": 77.7619415,
+    "popularity": 1
+  },
+  {
+    "name": "Panchawati Square",
+    "type": "highway",
+    "lat": 20.9429383,
+    "lng": 77.7698541,
+    "popularity": 1
+  },
+  {
+    "name": "RajKamal Chowk",
+    "type": "highway",
+    "lat": 20.9283693,
+    "lng": 77.7532353,
+    "popularity": 1
+  },
+  {
+    "name": "Saraswati Medical Baripura Square",
+    "type": "highway",
+    "lat": 20.8669903,
+    "lng": 77.7372968,
+    "popularity": 1
+  },
+  {
+    "name": "Shegaon Naka",
+    "type": "highway",
+    "lat": 20.951858,
+    "lng": 77.7615902,
+    "popularity": 1
+  },
+  {
+    "name": "Shyam Chowk",
+    "type": "highway",
+    "lat": 20.929158,
+    "lng": 77.7529012,
+    "popularity": 1
+  },
+  {
+    "name": "Wadali Naka",
+    "type": "highway",
+    "lat": 20.9201171,
+    "lng": 77.7688166,
+    "popularity": 1
+  },
+  {
+    "name": "Cityland Trading Hub",
+    "type": "market",
+    "lat": 20.9936757,
+    "lng": 77.7960567,
+    "popularity": 1
+  },
+  {
+    "name": "Dreamland",
+    "type": "market",
+    "lat": 20.9862571,
+    "lng": 77.8017067,
+    "popularity": 1
+  },
+  {
+    "name": "Univerisity Campus Road",
+    "type": "highway",
+    "lat": 20.9394427,
+    "lng": 77.8004928,
+    "popularity": 1
+  },
+  {
+    "name": "Coffee Day Square",
+    "type": "highway",
+    "lat": 20.9706388,
+    "lng": 77.756479,
+    "popularity": 1
+  },
+  {
+    "name": "University Cener",
+    "type": "highway",
+    "lat": 20.9394456,
+    "lng": 77.8004887,
+    "popularity": 1
+  },
+  {
+    "name": "Jawaharlal Nehru Stadium",
+    "type": "attraction",
+    "lat": 20.9381946,
+    "lng": 77.7682383,
+    "popularity": 3
+  },
+  {
+    "name": "Jog Stadium",
+    "type": "attraction",
+    "lat": 20.9298207,
+    "lng": 77.7740007,
+    "popularity": 2
+  },
+  {
+    "name": "PanjabRao Deshmukh Sports Complex",
+    "type": "attraction",
+    "lat": 20.9419134,
+    "lng": 77.7706823,
+    "popularity": 2
+  },
+  {
+    "name": "Police Ground - Parade",
+    "type": "attraction",
+    "lat": 20.9320323,
+    "lng": 77.7748584,
+    "popularity": 2
+  },
+  {
+    "name": "SGBAU Ground Stadium",
+    "type": "attraction",
+    "lat": 20.9366785,
+    "lng": 77.8069743,
+    "popularity": 1
   }
 ]

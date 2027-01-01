@@ -229,5 +229,40 @@
     "type": "place_of_worship",
     "name": "shiv mandir",
     "name_en": null
+  },
+  {
+    "lat": 24.2640901,
+    "lng": 87.2496237,
+    "type": "bus_station",
+    "name": "old bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 24.305939,
+    "lng": 87.0635301,
+    "type": "market",
+    "name": "Haripur bazar",
+    "name_en": null
+  },
+  {
+    "lat": 24.4049467,
+    "lng": 87.4861634,
+    "type": "highway",
+    "name": "Karudih more",
+    "name_en": null
+  },
+  {
+    "lat": 24.2699828,
+    "lng": 87.2480908,
+    "type": "market",
+    "name": "sabji mandi road",
+    "name_en": null
+  },
+  {
+    "lat": 24.2687429,
+    "lng": 87.2495606,
+    "type": "market",
+    "name": "Sabzi Mandi Road",
+    "name_en": null
   }
 ]

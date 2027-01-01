@@ -89,5 +89,19 @@
     "lat": 25.9397552,
     "lng": 80.8071897,
     "popularity": 1
+  },
+  {
+    "name": "atal chowk",
+    "type": "highway",
+    "lat": 25.940081,
+    "lng": 80.8056327,
+    "popularity": 3
+  },
+  {
+    "name": "Mandi Rd",
+    "type": "market",
+    "lat": 25.93469,
+    "lng": 80.8067459,
+    "popularity": 1
   }
 ]

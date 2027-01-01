@@ -159,5 +159,26 @@
     "lat": 31.140964,
     "lng": 76.589835,
     "popularity": 1
+  },
+  {
+    "name": "Grain Market",
+    "type": "marketplace",
+    "lat": 31.2362451,
+    "lng": 76.4607954,
+    "popularity": 3
+  },
+  {
+    "name": "NFL Chowk",
+    "type": "highway",
+    "lat": 31.3800402,
+    "lng": 76.3631919,
+    "popularity": 2
+  },
+  {
+    "name": "Ajouli Mod",
+    "type": "highway",
+    "lat": 31.3787423,
+    "lng": 76.3438269,
+    "popularity": 1
   }
 ]

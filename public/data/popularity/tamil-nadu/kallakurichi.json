@@ -124,5 +124,19 @@
     "lat": 11.6167688,
     "lng": 78.8454721,
     "popularity": 1
+  },
+  {
+    "name": "Sankarapuram Bypass Roundabout",
+    "type": "highway",
+    "lat": 11.9602051,
+    "lng": 79.1829597,
+    "popularity": 3
+  },
+  {
+    "name": "Signal",
+    "type": "highway",
+    "lat": 11.6914381,
+    "lng": 79.2881452,
+    "popularity": 1
   }
 ]

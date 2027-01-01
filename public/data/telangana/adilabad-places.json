@@ -355,5 +355,54 @@
     "type": "place_of_worship",
     "name": "HANUMANTEMPLE",
     "name_en": null
+  },
+  {
+    "lat": 19.6760941,
+    "lng": 78.5341711,
+    "type": "highway",
+    "name": "Ambedkar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.67552,
+    "lng": 78.5362785,
+    "type": "highway",
+    "name": "Gandhi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.6712864,
+    "lng": 78.5328251,
+    "type": "highway",
+    "name": "Netaji Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.6661944,
+    "lng": 78.5305058,
+    "type": "highway",
+    "name": "ntr chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.670495,
+    "lng": 78.533696,
+    "type": "highway",
+    "name": "Post Office Netaji Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.662001,
+    "lng": 78.5364991,
+    "type": "attraction",
+    "name": "Indra Priyadarshini Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 19.3282389,
+    "lng": 78.4697333,
+    "type": "attraction",
+    "name": "Gayatri Waterfall",
+    "name_en": null
   }
 ]

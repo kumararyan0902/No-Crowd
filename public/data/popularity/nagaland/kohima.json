@@ -131,5 +131,75 @@
     "lat": 25.5607979,
     "lng": 94.1442741,
     "popularity": 1
+  },
+  {
+    "name": "High School Junction",
+    "type": "highway",
+    "lat": 25.6889375,
+    "lng": 94.0984929,
+    "popularity": 1
+  },
+  {
+    "name": "New Market Road",
+    "type": "market",
+    "lat": 25.6696301,
+    "lng": 94.1040314,
+    "popularity": 1
+  },
+  {
+    "name": "Razhu Point",
+    "type": "highway",
+    "lat": 25.6741144,
+    "lng": 94.1085869,
+    "popularity": 1
+  },
+  {
+    "name": "Tinpati",
+    "type": "highway",
+    "lat": 25.6829188,
+    "lng": 94.1068414,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi Stadium",
+    "type": "attraction",
+    "lat": 25.7069506,
+    "lng": 94.092294,
+    "popularity": 3
+  },
+  {
+    "name": "Kohima War Cemetery",
+    "type": "attraction",
+    "lat": 25.6676979,
+    "lng": 94.1032546,
+    "popularity": 2
+  },
+  {
+    "name": "IG Stadium",
+    "type": "attraction",
+    "lat": 25.7086537,
+    "lng": 94.0917238,
+    "popularity": 2
+  },
+  {
+    "name": "Local Ground - Khuochiezie",
+    "type": "attraction",
+    "lat": 25.6721154,
+    "lng": 94.1082543,
+    "popularity": 2
+  },
+  {
+    "name": "Baptist College Indoor Stadium",
+    "type": "attraction",
+    "lat": 25.7143821,
+    "lng": 94.0312403,
+    "popularity": 1
+  },
+  {
+    "name": "Indoor Stadium",
+    "type": "attraction",
+    "lat": 25.6621567,
+    "lng": 94.1003783,
+    "popularity": 1
   }
 ]

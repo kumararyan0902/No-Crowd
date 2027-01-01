@@ -145,5 +145,40 @@
     "lat": 25.2943889,
     "lng": 88.4837111,
     "popularity": 2
+  },
+  {
+    "name": "Balurghat Bus Stand",
+    "type": "bus_station",
+    "lat": 25.2261435,
+    "lng": 88.7825243,
+    "popularity": 3
+  },
+  {
+    "name": "College More",
+    "type": "highway",
+    "lat": 25.2292915,
+    "lng": 88.777878,
+    "popularity": 1
+  },
+  {
+    "name": "Kathaltoli More",
+    "type": "highway",
+    "lat": 25.2321874,
+    "lng": 88.7787686,
+    "popularity": 1
+  },
+  {
+    "name": "Gangarampur Stadium",
+    "type": "attraction",
+    "lat": 25.4047386,
+    "lng": 88.5378132,
+    "popularity": 2
+  },
+  {
+    "name": "balurghat stadium",
+    "type": "attraction",
+    "lat": 25.2449391,
+    "lng": 88.7804492,
+    "popularity": 1
   }
 ]

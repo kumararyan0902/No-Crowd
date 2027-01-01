@@ -593,5 +593,40 @@
     "type": "place_of_worship",
     "name": "Sian Dihipara",
     "name_en": null
+  },
+  {
+    "lat": 23.7893933,
+    "lng": 87.3784692,
+    "type": "highway",
+    "name": "Kamarshal More",
+    "name_en": null
+  },
+  {
+    "lat": 23.6660349,
+    "lng": 87.6950265,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 23.791085,
+    "lng": 87.3748377,
+    "type": "highway",
+    "name": "Pakurtala More",
+    "name_en": null
+  },
+  {
+    "lat": 23.790619,
+    "lng": 87.389276,
+    "type": "highway",
+    "name": "Powerhouse More",
+    "name_en": null
+  },
+  {
+    "lat": 23.7874195,
+    "lng": 87.3650404,
+    "type": "attraction",
+    "name": "Dubrajpur Municipality Stadium",
+    "name_en": null
   }
 ]

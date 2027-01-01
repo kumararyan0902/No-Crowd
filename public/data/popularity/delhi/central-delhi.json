@@ -145,5 +145,222 @@
     "lat": 28.6466793,
     "lng": 77.1926872,
     "popularity": 1
+  },
+  {
+    "name": "Delhi Sarai Rohilla",
+    "type": "station",
+    "lat": 28.6627515,
+    "lng": 77.1852561,
+    "popularity": 3
+  },
+  {
+    "name": "Kirti Nagar (Green Line)",
+    "type": "station",
+    "lat": 28.6545409,
+    "lng": 77.1513605,
+    "popularity": 3
+  },
+  {
+    "name": "Naraina Loha Mandi",
+    "type": "market",
+    "lat": 28.6393556,
+    "lng": 77.1416176,
+    "popularity": 2
+  },
+  {
+    "name": "Guru Govind Singh Marg More",
+    "type": "highway",
+    "lat": 28.6530098,
+    "lng": 77.2023877,
+    "popularity": 3
+  },
+  {
+    "name": "Indira Market",
+    "type": "market",
+    "lat": 28.6268698,
+    "lng": 77.1353076,
+    "popularity": 2
+  },
+  {
+    "name": "Maharaja Agrasen Chowk",
+    "type": "highway",
+    "lat": 28.6542335,
+    "lng": 77.190161,
+    "popularity": 2
+  },
+  {
+    "name": "Mayapuri Crossing (Ring Road)",
+    "type": "highway",
+    "lat": 28.6385935,
+    "lng": 77.1297775,
+    "popularity": 2
+  },
+  {
+    "name": "Punjabi Bagh Chowk",
+    "type": "highway",
+    "lat": 28.6734218,
+    "lng": 77.1399536,
+    "popularity": 2
+  },
+  {
+    "name": "Rajouri Garden Market",
+    "type": "market",
+    "lat": 28.6456437,
+    "lng": 77.1270066,
+    "popularity": 2
+  },
+  {
+    "name": "Shri Ram Chowk",
+    "type": "highway",
+    "lat": 28.6664515,
+    "lng": 77.1636496,
+    "popularity": 2
+  },
+  {
+    "name": "Acharya Shri Sushil Muni Chauraha",
+    "type": "highway",
+    "lat": 28.6354341,
+    "lng": 77.1857022,
+    "popularity": 2
+  },
+  {
+    "name": "Bada Bazar Road",
+    "type": "market",
+    "lat": 28.6378912,
+    "lng": 77.1828993,
+    "popularity": 2
+  },
+  {
+    "name": "Bazaar Marg",
+    "type": "market",
+    "lat": 28.6406153,
+    "lng": 77.1848071,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagwan Valmiki Chowk",
+    "type": "highway",
+    "lat": 28.6410487,
+    "lng": 77.2051433,
+    "popularity": 1
+  },
+  {
+    "name": "Choudhary Brahm Prakash Chowk",
+    "type": "highway",
+    "lat": 28.6415221,
+    "lng": 77.1745076,
+    "popularity": 1
+  },
+  {
+    "name": "Loha Mandi",
+    "type": "market",
+    "lat": 28.6394355,
+    "lng": 77.1438843,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazar Road",
+    "type": "market",
+    "lat": 28.6404112,
+    "lng": 77.2083582,
+    "popularity": 1
+  },
+  {
+    "name": "Shadipur Main Bazar Road",
+    "type": "market",
+    "lat": 28.648057,
+    "lng": 77.1638986,
+    "popularity": 1
+  },
+  {
+    "name": "Shankar Road Market",
+    "type": "market",
+    "lat": 28.6379506,
+    "lng": 77.1807119,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Mata Maharani Chowk",
+    "type": "highway",
+    "lat": 28.6457862,
+    "lng": 77.2096584,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Ram Chowk",
+    "type": "highway",
+    "lat": 28.6214482,
+    "lng": 77.1374704,
+    "popularity": 1
+  },
+  {
+    "name": "Wood Market (Mansarovar Garden)",
+    "type": "market",
+    "lat": 28.6428951,
+    "lng": 77.137182,
+    "popularity": 1
+  },
+  {
+    "name": "Acharya Ganesha Shastri Chowk",
+    "type": "highway",
+    "lat": 28.6522001,
+    "lng": 77.193848,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagwan Mahavir Chowk",
+    "type": "highway",
+    "lat": 28.6549585,
+    "lng": 77.1887876,
+    "popularity": 1
+  },
+  {
+    "name": "Deshbandhu Gupta Market",
+    "type": "market",
+    "lat": 28.6526762,
+    "lng": 77.1932693,
+    "popularity": 1
+  },
+  {
+    "name": "Guru Ravidas Chowk",
+    "type": "highway",
+    "lat": 28.6556447,
+    "lng": 77.1874863,
+    "popularity": 1
+  },
+  {
+    "name": "Kalka Das Chowk",
+    "type": "highway",
+    "lat": 28.6488962,
+    "lng": 77.1995011,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazar Road",
+    "type": "market",
+    "lat": 28.6410749,
+    "lng": 77.2134358,
+    "popularity": 1
+  },
+  {
+    "name": "Much More",
+    "type": "highway",
+    "lat": 28.6464456,
+    "lng": 77.1893763,
+    "popularity": 1
+  },
+  {
+    "name": "Shree Ram Chowk",
+    "type": "highway",
+    "lat": 28.6214024,
+    "lng": 77.1375426,
+    "popularity": 1
+  },
+  {
+    "name": "Ajmal Khan Park",
+    "type": "park",
+    "lat": 28.6534674,
+    "lng": 77.1970272,
+    "popularity": 3
   }
 ]

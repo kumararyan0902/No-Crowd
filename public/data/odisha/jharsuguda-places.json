@@ -124,5 +124,33 @@
     "type": "station",
     "name": "Kechobahal",
     "name_en": null
+  },
+  {
+    "lat": 21.8761864,
+    "lng": 84.0153344,
+    "type": "highway",
+    "name": "Bombay Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.9341612,
+    "lng": 84.0336708,
+    "type": "highway",
+    "name": "Jharsuguda Bypass",
+    "name_en": null
+  },
+  {
+    "lat": 21.8628467,
+    "lng": 84.0394708,
+    "type": "highway",
+    "name": "Badheimunda Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.8474516,
+    "lng": 83.9134988,
+    "type": "attraction",
+    "name": "VSS Stadium , Mandalia",
+    "name_en": null
   }
 ]

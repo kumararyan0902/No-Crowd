@@ -145,5 +145,187 @@
     "lat": 30.9662369,
     "lng": 74.9896461,
     "popularity": 1
+  },
+  {
+    "name": "Scooter Market",
+    "type": "market",
+    "lat": 30.9288455,
+    "lng": 74.6244218,
+    "popularity": 3
+  },
+  {
+    "name": "Udham singh Chowk",
+    "type": "highway",
+    "lat": 30.9562256,
+    "lng": 74.6115139,
+    "popularity": 3
+  },
+  {
+    "name": "aggarsain Chowk",
+    "type": "highway",
+    "lat": 30.9528505,
+    "lng": 74.6127685,
+    "popularity": 2
+  },
+  {
+    "name": "Bazaar No.3",
+    "type": "market",
+    "lat": 30.927166,
+    "lng": 74.621289,
+    "popularity": 2
+  },
+  {
+    "name": "Bazaar No.5",
+    "type": "market",
+    "lat": 30.9260895,
+    "lng": 74.6123308,
+    "popularity": 2
+  },
+  {
+    "name": "Bazaar No.7",
+    "type": "market",
+    "lat": 30.9284388,
+    "lng": 74.6221497,
+    "popularity": 2
+  },
+  {
+    "name": "Eagle chowk",
+    "type": "highway",
+    "lat": 30.926096,
+    "lng": 74.6134479,
+    "popularity": 2
+  },
+  {
+    "name": "Ferozepur Road",
+    "type": "highway",
+    "lat": 30.9278772,
+    "lng": 74.6295526,
+    "popularity": 2
+  },
+  {
+    "name": "Ferozepur Road",
+    "type": "highway",
+    "lat": 30.9296298,
+    "lng": 74.6214627,
+    "popularity": 2
+  },
+  {
+    "name": "Ferozepur Road",
+    "type": "highway",
+    "lat": 30.92996,
+    "lng": 74.6133189,
+    "popularity": 2
+  },
+  {
+    "name": "Neem wala Chowk",
+    "type": "highway",
+    "lat": 30.9284199,
+    "lng": 74.620982,
+    "popularity": 1
+  },
+  {
+    "name": "Udham Singh chownk",
+    "type": "highway",
+    "lat": 30.9562469,
+    "lng": 74.6115214,
+    "popularity": 1
+  },
+  {
+    "name": "Bazaar No.2",
+    "type": "market",
+    "lat": 30.9239566,
+    "lng": 74.6207922,
+    "popularity": 1
+  },
+  {
+    "name": "Bazaar No.5",
+    "type": "market",
+    "lat": 30.9252172,
+    "lng": 74.6193318,
+    "popularity": 1
+  },
+  {
+    "name": "Janta Market",
+    "type": "market",
+    "lat": 30.9256014,
+    "lng": 74.6198648,
+    "popularity": 1
+  },
+  {
+    "name": "Kabadi Bazaar",
+    "type": "market",
+    "lat": 30.9243208,
+    "lng": 74.6190161,
+    "popularity": 1
+  },
+  {
+    "name": "Kumhar Mandi",
+    "type": "market",
+    "lat": 30.9333903,
+    "lng": 74.6198151,
+    "popularity": 1
+  },
+  {
+    "name": "MAIN BAZAR",
+    "type": "market",
+    "lat": 30.8620105,
+    "lng": 74.9275278,
+    "popularity": 1
+  },
+  {
+    "name": "Old Sabzi mandi chowk",
+    "type": "market",
+    "lat": 30.9266341,
+    "lng": 74.622036,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazaar",
+    "type": "market",
+    "lat": 30.9275367,
+    "lng": 74.6205459,
+    "popularity": 1
+  },
+  {
+    "name": "Mudki Memorial",
+    "type": "attraction",
+    "lat": 30.8041294,
+    "lng": 74.8509419,
+    "popularity": 3
+  },
+  {
+    "name": "Railway Stadium",
+    "type": "attraction",
+    "lat": 30.9416251,
+    "lng": 74.6248612,
+    "popularity": 1
+  },
+  {
+    "name": "Sher Khan Wala Stadium",
+    "type": "attraction",
+    "lat": 30.9522654,
+    "lng": 74.7404393,
+    "popularity": 1
+  },
+  {
+    "name": "Captain Sunder Singh Stadium",
+    "type": "attraction",
+    "lat": 30.9130466,
+    "lng": 74.62638,
+    "popularity": 1
+  },
+  {
+    "name": "Guru Nanak College Playground",
+    "type": "attraction",
+    "lat": 30.9366087,
+    "lng": 74.6196839,
+    "popularity": 1
+  },
+  {
+    "name": "Shaheed Bhagat Singh Stadium",
+    "type": "attraction",
+    "lat": 30.9464914,
+    "lng": 74.614528,
+    "popularity": 1
   }
 ]

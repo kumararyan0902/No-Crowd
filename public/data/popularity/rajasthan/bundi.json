@@ -117,5 +117,54 @@
     "lat": 25.4461417,
     "lng": 75.6363104,
     "popularity": 1
+  },
+  {
+    "name": "BM Ambedkar Circle",
+    "type": "highway",
+    "lat": 25.4342332,
+    "lng": 75.6371908,
+    "popularity": 3
+  },
+  {
+    "name": "Sadar Bazaar",
+    "type": "market",
+    "lat": 25.4452238,
+    "lng": 75.6378879,
+    "popularity": 2
+  },
+  {
+    "name": "Sabzi Handi",
+    "type": "market",
+    "lat": 25.441145,
+    "lng": 75.6395125,
+    "popularity": 1
+  },
+  {
+    "name": "Chuddi Bazaar",
+    "type": "market",
+    "lat": 25.4468121,
+    "lng": 75.6415399,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Market",
+    "type": "market",
+    "lat": 25.4417414,
+    "lng": 75.6413207,
+    "popularity": 1
+  },
+  {
+    "name": "Thathera Bazaar",
+    "type": "market",
+    "lat": 25.4424928,
+    "lng": 75.6423126,
+    "popularity": 1
+  },
+  {
+    "name": "Kumbha Stadium",
+    "type": "attraction",
+    "lat": 25.42915,
+    "lng": 75.6403039,
+    "popularity": 2
   }
 ]

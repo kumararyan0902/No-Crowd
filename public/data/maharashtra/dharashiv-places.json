@@ -425,5 +425,47 @@
     "type": "place_of_worship",
     "name": "ग्रामपंचायत.",
     "name_en": null
+  },
+  {
+    "lat": 18.1851223,
+    "lng": 76.0393346,
+    "type": "highway",
+    "name": "Ambedkar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 18.1853405,
+    "lng": 76.0419702,
+    "type": "highway",
+    "name": "Chattrapati Shivaji Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 18.171585,
+    "lng": 76.0420624,
+    "type": "highway",
+    "name": "Madina Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 18.2666344,
+    "lng": 75.4602014,
+    "type": "highway",
+    "name": "More Multispeciality Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 18.2716549,
+    "lng": 75.4524205,
+    "type": "highway",
+    "name": "Dr. Sachin More Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 17.8177309,
+    "lng": 76.2881011,
+    "type": "attraction",
+    "name": "Naldurg Fort",
+    "name_en": null
   }
 ]

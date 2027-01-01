@@ -628,5 +628,96 @@
     "type": "place_of_worship",
     "name": "Ram",
     "name_en": null
+  },
+  {
+    "lat": 15.1424997,
+    "lng": 76.9204179,
+    "type": "highway",
+    "name": "Mothi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.152213,
+    "lng": 76.9210124,
+    "type": "highway",
+    "name": "SP Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.0871832,
+    "lng": 76.5447733,
+    "type": "highway",
+    "name": "Vijaya Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.1406881,
+    "lng": 76.9090521,
+    "type": "market",
+    "name": "Cowl Bazar Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.140875,
+    "lng": 76.894689,
+    "type": "market",
+    "name": "Cowl Bazar Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.1516475,
+    "lng": 76.9301464,
+    "type": "highway",
+    "name": "Durgamma Temple Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.1420915,
+    "lng": 76.9245235,
+    "type": "market",
+    "name": "Glass Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 15.1509736,
+    "lng": 76.9004187,
+    "type": "highway",
+    "name": "Hosapete Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.1381758,
+    "lng": 76.9025387,
+    "type": "market",
+    "name": "Cowl Bazar Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.1490593,
+    "lng": 76.9102141,
+    "type": "attraction",
+    "name": "Ballari Fort",
+    "name_en": null
+  },
+  {
+    "lat": 15.1591462,
+    "lng": 76.8918556,
+    "type": "attraction",
+    "name": "RYMEC Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 15.0945691,
+    "lng": 76.5350429,
+    "type": "attraction",
+    "name": "SRS Grounds",
+    "name_en": null
+  },
+  {
+    "lat": 15.1365217,
+    "lng": 76.9158352,
+    "type": "attraction",
+    "name": "Ballari Stadium",
+    "name_en": null
   }
 ]

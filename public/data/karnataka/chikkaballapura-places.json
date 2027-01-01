@@ -383,5 +383,96 @@
     "type": "attraction",
     "name": "Tippu Drop",
     "name_en": null
+  },
+  {
+    "lat": 13.6096622,
+    "lng": 77.5186149,
+    "type": "highway",
+    "name": "Town Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.6085209,
+    "lng": 77.5169575,
+    "type": "highway",
+    "name": "Bangalore Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.6433891,
+    "lng": 77.5424099,
+    "type": "highway",
+    "name": "BB Cross",
+    "name_en": null
+  },
+  {
+    "lat": 13.6487636,
+    "lng": 77.5460746,
+    "type": "highway",
+    "name": "Estate Cross",
+    "name_en": null
+  },
+  {
+    "lat": 13.2426374,
+    "lng": 77.9303912,
+    "type": "highway",
+    "name": "H Cross",
+    "name_en": null
+  },
+  {
+    "lat": 13.2620458,
+    "lng": 77.8466345,
+    "type": "highway",
+    "name": "Jangamakote circle Flag point",
+    "name_en": null
+  },
+  {
+    "lat": 13.3269299,
+    "lng": 77.9925317,
+    "type": "highway",
+    "name": "Kaiwara Cross",
+    "name_en": null
+  },
+  {
+    "lat": 13.6101595,
+    "lng": 77.5172308,
+    "type": "highway",
+    "name": "MG Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.5725924,
+    "lng": 77.5090728,
+    "type": "highway",
+    "name": "Mini Vidhana Soudha Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.6386067,
+    "lng": 77.5172711,
+    "type": "highway",
+    "name": "Old RTO Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.6630331,
+    "lng": 77.5879742,
+    "type": "highway",
+    "name": "SH-94 Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.503709,
+    "lng": 77.5150593,
+    "type": "highway",
+    "name": "Thondebhavi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.399332,
+    "lng": 78.0524471,
+    "type": "attraction",
+    "name": "Jhansi Rani Lakshmi Bai Stadium",
+    "name_en": null
   }
 ]

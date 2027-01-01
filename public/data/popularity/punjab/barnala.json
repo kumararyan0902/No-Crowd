@@ -145,5 +145,103 @@
     "lat": 30.3478283,
     "lng": 75.3802141,
     "popularity": 1
+  },
+  {
+    "name": "Sabzi Mandi road",
+    "type": "market",
+    "lat": 30.3737533,
+    "lng": 75.529531,
+    "popularity": 3
+  },
+  {
+    "name": "Sekha Chowk",
+    "type": "highway",
+    "lat": 30.3708854,
+    "lng": 75.5659629,
+    "popularity": 3
+  },
+  {
+    "name": "Bus Stand Road",
+    "type": "highway",
+    "lat": 30.3773591,
+    "lng": 75.5437375,
+    "popularity": 2
+  },
+  {
+    "name": "Thikriwala",
+    "type": "highway",
+    "lat": 30.3878525,
+    "lng": 75.5429441,
+    "popularity": 2
+  },
+  {
+    "name": "ਭਗਤ ਧੰਨਾ ਜੀ ਵੈਲਡਿੰਗ ਵਰਕਸ਼ਾਪ",
+    "type": "market",
+    "lat": 30.3455305,
+    "lng": 75.4933022,
+    "popularity": 2
+  },
+  {
+    "name": "Dana Mandi Road",
+    "type": "market",
+    "lat": 30.3710981,
+    "lng": 75.5351236,
+    "popularity": 2
+  },
+  {
+    "name": "Dana Mandi Road",
+    "type": "market",
+    "lat": 30.5819505,
+    "lng": 75.6271996,
+    "popularity": 1
+  },
+  {
+    "name": "Fountain Chowk",
+    "type": "highway",
+    "lat": 30.37995,
+    "lng": 75.5437402,
+    "popularity": 1
+  },
+  {
+    "name": "Handiya Bazar",
+    "type": "market",
+    "lat": 30.3709425,
+    "lng": 75.5482809,
+    "popularity": 1
+  },
+  {
+    "name": "Nirala",
+    "type": "highway",
+    "lat": 30.3847907,
+    "lng": 75.5428629,
+    "popularity": 1
+  },
+  {
+    "name": "Parwahi Bazar",
+    "type": "market",
+    "lat": 30.3741393,
+    "lng": 75.5490653,
+    "popularity": 1
+  },
+  {
+    "name": "Purana Bazar Road",
+    "type": "market",
+    "lat": 30.3759331,
+    "lng": 75.54735,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar",
+    "type": "market",
+    "lat": 30.3758456,
+    "lng": 75.5466188,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar",
+    "type": "market",
+    "lat": 30.3824665,
+    "lng": 75.5435314,
+    "popularity": 1
   }
 ]

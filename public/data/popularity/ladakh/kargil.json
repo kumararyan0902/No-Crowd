@@ -110,5 +110,40 @@
     "lat": 34.5240063,
     "lng": 76.1426085,
     "popularity": 1
+  },
+  {
+    "name": "Kargil Co-Operative Market",
+    "type": "market",
+    "lat": 34.5587986,
+    "lng": 76.126511,
+    "popularity": 3
+  },
+  {
+    "name": "Fatima Chowk",
+    "type": "highway",
+    "lat": 34.5534706,
+    "lng": 76.1269266,
+    "popularity": 1
+  },
+  {
+    "name": "Khumeini Chowk",
+    "type": "highway",
+    "lat": 34.5584884,
+    "lng": 76.1262642,
+    "popularity": 1
+  },
+  {
+    "name": "Lal Chowk",
+    "type": "highway",
+    "lat": 34.5600353,
+    "lng": 76.1262819,
+    "popularity": 1
+  },
+  {
+    "name": "Khree-Sultan-Cho",
+    "type": "attraction",
+    "lat": 34.5478157,
+    "lng": 76.1403332,
+    "popularity": 2
   }
 ]

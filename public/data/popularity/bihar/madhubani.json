@@ -103,5 +103,40 @@
     "lat": 26.5787224,
     "lng": 86.2018924,
     "popularity": 1
+  },
+  {
+    "name": "Paitghat Chowk",
+    "type": "highway",
+    "lat": 26.2299643,
+    "lng": 86.1988882,
+    "popularity": 2
+  },
+  {
+    "name": "Umgaon main chowk",
+    "type": "highway",
+    "lat": 26.6126612,
+    "lng": 85.9699933,
+    "popularity": 1
+  },
+  {
+    "name": "Churi Bazaar Road",
+    "type": "market",
+    "lat": 26.3522671,
+    "lng": 86.0699165,
+    "popularity": 1
+  },
+  {
+    "name": "Rajnagar Palace",
+    "type": "attraction",
+    "lat": 26.4047471,
+    "lng": 86.1717193,
+    "popularity": 3
+  },
+  {
+    "name": "Madhubani Stadium",
+    "type": "attraction",
+    "lat": 26.3399577,
+    "lng": 86.0637472,
+    "popularity": 1
   }
 ]

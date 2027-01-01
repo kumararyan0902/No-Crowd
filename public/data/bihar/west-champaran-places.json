@@ -257,5 +257,33 @@
     "type": "station",
     "name": "Purushottampur Halt",
     "name_en": null
+  },
+  {
+    "lat": 26.8000371,
+    "lng": 84.5009005,
+    "type": "market",
+    "name": "Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.9985058,
+    "lng": 84.4084784,
+    "type": "attraction",
+    "name": "Rampurwa Ashoka Pillars",
+    "name_en": null
+  },
+  {
+    "lat": 27.2699839,
+    "lng": 84.4994869,
+    "type": "attraction",
+    "name": "Rampurwa Ashoka Pillars",
+    "name_en": null
+  },
+  {
+    "lat": 26.7967575,
+    "lng": 84.5044132,
+    "type": "attraction",
+    "name": "Maharaja Stadium",
+    "name_en": null
   }
 ]

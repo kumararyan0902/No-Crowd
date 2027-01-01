@@ -187,5 +187,89 @@
     "lat": 15.908928,
     "lng": 80.4635378,
     "popularity": 1
+  },
+  {
+    "name": "Devarapalli X Roads",
+    "type": "highway",
+    "lat": 15.9822313,
+    "lng": 80.2740191,
+    "popularity": 3
+  },
+  {
+    "name": "Chai Junction",
+    "type": "highway",
+    "lat": 15.8251291,
+    "lng": 80.1905009,
+    "popularity": 3
+  },
+  {
+    "name": "Epuru Lanka Junction",
+    "type": "highway",
+    "lat": 16.2199177,
+    "lng": 80.8109675,
+    "popularity": 2
+  },
+  {
+    "name": "Parchoor Junction",
+    "type": "highway",
+    "lat": 15.9684045,
+    "lng": 80.2767339,
+    "popularity": 2
+  },
+  {
+    "name": "Stuvartpuram Arch",
+    "type": "highway",
+    "lat": 15.8669993,
+    "lng": 80.4071393,
+    "popularity": 1
+  },
+  {
+    "name": "Stuvartpuram Center",
+    "type": "highway",
+    "lat": 15.8668655,
+    "lng": 80.4072608,
+    "popularity": 1
+  },
+  {
+    "name": "Sugguna Lanka Junction",
+    "type": "highway",
+    "lat": 16.2322892,
+    "lng": 80.8075226,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 15.7771794,
+    "lng": 80.3122992,
+    "popularity": 1
+  },
+  {
+    "name": "Pedda Bazar Road",
+    "type": "market",
+    "lat": 15.9175555,
+    "lng": 80.3476591,
+    "popularity": 1
+  },
+  {
+    "name": "Santa bazar",
+    "type": "market",
+    "lat": 16.1144618,
+    "lng": 80.6596223,
+    "popularity": 1
+  },
+  {
+    "name": "indoor stadium",
+    "type": "attraction",
+    "lat": 15.8992232,
+    "lng": 80.4737579,
+    "popularity": 2
+  },
+  {
+    "name": "Dindi Beach",
+    "type": "beach",
+    "lat": 15.8739382,
+    "lng": 80.7321061,
+    "popularity": 1
   }
 ]

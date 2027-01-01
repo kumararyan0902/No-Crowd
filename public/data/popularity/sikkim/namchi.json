@@ -124,5 +124,19 @@
     "lat": 27.1528227,
     "lng": 88.3409887,
     "popularity": 1
+  },
+  {
+    "name": "Ravangla junction",
+    "type": "highway",
+    "lat": 27.2509475,
+    "lng": 88.4328433,
+    "popularity": 1
+  },
+  {
+    "name": "Jorethang Ground",
+    "type": "attraction",
+    "lat": 27.1311347,
+    "lng": 88.2833858,
+    "popularity": 3
   }
 ]

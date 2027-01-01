@@ -138,5 +138,47 @@
     "lat": 27.4728,
     "lng": 94.912,
     "popularity": 2
+  },
+  {
+    "name": "Dibrugarh Bypass",
+    "type": "highway",
+    "lat": 27.4705426,
+    "lng": 94.9125313,
+    "popularity": 3
+  },
+  {
+    "name": "Madhapur Tiniali",
+    "type": "highway",
+    "lat": 27.3344972,
+    "lng": 95.3032301,
+    "popularity": 2
+  },
+  {
+    "name": "Bazaar Road",
+    "type": "market",
+    "lat": 27.485854,
+    "lng": 94.9140901,
+    "popularity": 2
+  },
+  {
+    "name": "Daily Bazaar Road",
+    "type": "market",
+    "lat": 27.3605929,
+    "lng": 95.3128142,
+    "popularity": 1
+  },
+  {
+    "name": "Oil India Market Road",
+    "type": "market",
+    "lat": 27.3560117,
+    "lng": 95.3277747,
+    "popularity": 1
+  },
+  {
+    "name": "Tipling Tiniali",
+    "type": "highway",
+    "lat": 27.3324635,
+    "lng": 95.3236833,
+    "popularity": 1
   }
 ]

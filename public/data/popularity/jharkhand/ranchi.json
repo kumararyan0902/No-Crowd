@@ -194,5 +194,523 @@
     "lat": 23.3753951,
     "lng": 85.3107032,
     "popularity": 2
+  },
+  {
+    "name": "circular road",
+    "type": "highway",
+    "lat": 23.372151,
+    "lng": 85.3382925,
+    "popularity": 3
+  },
+  {
+    "name": "circular road",
+    "type": "highway",
+    "lat": 23.3788939,
+    "lng": 85.3251979,
+    "popularity": 3
+  },
+  {
+    "name": "Dangra Toli Chowk",
+    "type": "highway",
+    "lat": 23.3677421,
+    "lng": 85.3403409,
+    "popularity": 3
+  },
+  {
+    "name": "HARMU CHOWK",
+    "type": "highway",
+    "lat": 23.3787899,
+    "lng": 85.3161073,
+    "popularity": 2
+  },
+  {
+    "name": "Kutchery Chowk",
+    "type": "highway",
+    "lat": 23.378908,
+    "lng": 85.3251956,
+    "popularity": 2
+  },
+  {
+    "name": "Lalpur Chowk",
+    "type": "highway",
+    "lat": 23.3721514,
+    "lng": 85.3382929,
+    "popularity": 2
+  },
+  {
+    "name": "milan chowk",
+    "type": "highway",
+    "lat": 23.3767557,
+    "lng": 85.331427,
+    "popularity": 2
+  },
+  {
+    "name": "new market",
+    "type": "market",
+    "lat": 23.3790458,
+    "lng": 85.3166233,
+    "popularity": 2
+  },
+  {
+    "name": "New Market Auto Rickshaw Stand",
+    "type": "market",
+    "lat": 23.3788346,
+    "lng": 85.3170503,
+    "popularity": 2
+  },
+  {
+    "name": "argora chowk",
+    "type": "highway",
+    "lat": 23.3501934,
+    "lng": 85.2980705,
+    "popularity": 2
+  },
+  {
+    "name": "Birsa Chowk",
+    "type": "highway",
+    "lat": 23.3235575,
+    "lng": 85.3075921,
+    "popularity": 2
+  },
+  {
+    "name": "Booty more",
+    "type": "highway",
+    "lat": 23.3954141,
+    "lng": 85.3843647,
+    "popularity": 2
+  },
+  {
+    "name": "Chandra Shekhar Azad Chowk",
+    "type": "highway",
+    "lat": 23.3686075,
+    "lng": 85.3249019,
+    "popularity": 2
+  },
+  {
+    "name": "Firayalal Chowk Junction",
+    "type": "highway",
+    "lat": 23.3700177,
+    "lng": 85.3250458,
+    "popularity": 2
+  },
+  {
+    "name": "GOAL CHAKER",
+    "type": "highway",
+    "lat": 23.3217744,
+    "lng": 85.298574,
+    "popularity": 2
+  },
+  {
+    "name": "gol chakkar",
+    "type": "highway",
+    "lat": 23.3061354,
+    "lng": 85.290503,
+    "popularity": 2
+  },
+  {
+    "name": "Harmu chowk",
+    "type": "highway",
+    "lat": 23.358229,
+    "lng": 85.3030045,
+    "popularity": 2
+  },
+  {
+    "name": "JAGARNATH PUR CHOWK",
+    "type": "highway",
+    "lat": 23.3186641,
+    "lng": 85.2927238,
+    "popularity": 2
+  },
+  {
+    "name": "karmtoli chock",
+    "type": "highway",
+    "lat": 23.3882852,
+    "lng": 85.3313368,
+    "popularity": 1
+  },
+  {
+    "name": "karpuri thakur chawk",
+    "type": "highway",
+    "lat": 23.3279493,
+    "lng": 85.3150025,
+    "popularity": 1
+  },
+  {
+    "name": "Khel Gaon",
+    "type": "highway",
+    "lat": 23.3882456,
+    "lng": 85.3752574,
+    "popularity": 1
+  },
+  {
+    "name": "Rajendra Chowk",
+    "type": "highway",
+    "lat": 23.3443495,
+    "lng": 85.326106,
+    "popularity": 1
+  },
+  {
+    "name": "Sadabahar Chowk",
+    "type": "highway",
+    "lat": 23.3246875,
+    "lng": 85.372845,
+    "popularity": 1
+  },
+  {
+    "name": "Sainik Market Paid Parking",
+    "type": "market",
+    "lat": 23.358697,
+    "lng": 85.3248421,
+    "popularity": 1
+  },
+  {
+    "name": "Smart Bazar",
+    "type": "market",
+    "lat": 23.3516235,
+    "lng": 85.3247853,
+    "popularity": 1
+  },
+  {
+    "name": "Sujata Chowk",
+    "type": "highway",
+    "lat": 23.3536617,
+    "lng": 85.3244755,
+    "popularity": 1
+  },
+  {
+    "name": "Vivekanand Chowk",
+    "type": "highway",
+    "lat": 23.3408836,
+    "lng": 85.3215391,
+    "popularity": 1
+  },
+  {
+    "name": "anupurna chowk",
+    "type": "highway",
+    "lat": 23.3791146,
+    "lng": 85.3333056,
+    "popularity": 2
+  },
+  {
+    "name": "Chandni chowk",
+    "type": "highway",
+    "lat": 23.4082421,
+    "lng": 85.3160371,
+    "popularity": 2
+  },
+  {
+    "name": "EAST JAIL ROAD CHOWK",
+    "type": "highway",
+    "lat": 23.3765129,
+    "lng": 85.3321745,
+    "popularity": 2
+  },
+  {
+    "name": "Gopi Urawn Chowk",
+    "type": "highway",
+    "lat": 23.3591043,
+    "lng": 85.4486019,
+    "popularity": 2
+  },
+  {
+    "name": "milan chowk",
+    "type": "highway",
+    "lat": 23.3872258,
+    "lng": 85.4613243,
+    "popularity": 1
+  },
+  {
+    "name": "Nirmal Mahto Chowk",
+    "type": "highway",
+    "lat": 23.3780434,
+    "lng": 85.3284141,
+    "popularity": 1
+  },
+  {
+    "name": "Ratu Chatti CHOWK",
+    "type": "highway",
+    "lat": 23.4180934,
+    "lng": 85.2132359,
+    "popularity": 1
+  },
+  {
+    "name": "Ratu Kathitar Chowk",
+    "type": "highway",
+    "lat": 23.4125113,
+    "lng": 85.2293886,
+    "popularity": 1
+  },
+  {
+    "name": "upper bazar road",
+    "type": "market",
+    "lat": 23.3781252,
+    "lng": 85.3178921,
+    "popularity": 1
+  },
+  {
+    "name": "Inner Canteen",
+    "type": "market",
+    "lat": 23.4119568,
+    "lng": 85.4411045,
+    "popularity": 1
+  },
+  {
+    "name": "Albert Ekka Chowk",
+    "type": "highway",
+    "lat": 23.3699052,
+    "lng": 85.3251295,
+    "popularity": 1
+  },
+  {
+    "name": "Bharat Mata chowk",
+    "type": "highway",
+    "lat": 23.3610485,
+    "lng": 85.3091612,
+    "popularity": 1
+  },
+  {
+    "name": "Chandni Chowk",
+    "type": "highway",
+    "lat": 23.2895564,
+    "lng": 85.310442,
+    "popularity": 1
+  },
+  {
+    "name": "Din Dayal chowk",
+    "type": "highway",
+    "lat": 23.3547472,
+    "lng": 85.2996206,
+    "popularity": 1
+  },
+  {
+    "name": "Garrision Chowk",
+    "type": "highway",
+    "lat": 23.3842132,
+    "lng": 85.3248117,
+    "popularity": 1
+  },
+  {
+    "name": "Hinoo Chowk",
+    "type": "highway",
+    "lat": 23.3279282,
+    "lng": 85.3148965,
+    "popularity": 1
+  },
+  {
+    "name": "KARTIK ORAON CHOCK",
+    "type": "highway",
+    "lat": 23.3628851,
+    "lng": 85.3099901,
+    "popularity": 1
+  },
+  {
+    "name": "Kathal more",
+    "type": "highway",
+    "lat": 23.3633286,
+    "lng": 85.2511677,
+    "popularity": 1
+  },
+  {
+    "name": "KISHORGANJ CHOCK",
+    "type": "highway",
+    "lat": 23.3740812,
+    "lng": 85.3139215,
+    "popularity": 1
+  },
+  {
+    "name": "Kokar chowk",
+    "type": "highway",
+    "lat": 23.377207,
+    "lng": 85.3600255,
+    "popularity": 1
+  },
+  {
+    "name": "Patel Chowk",
+    "type": "highway",
+    "lat": 23.3494029,
+    "lng": 85.3285261,
+    "popularity": 1
+  },
+  {
+    "name": "Sahja Nand Chowk",
+    "type": "highway",
+    "lat": 23.3583907,
+    "lng": 85.3079386,
+    "popularity": 1
+  },
+  {
+    "name": "Sastri Market Main Road",
+    "type": "market",
+    "lat": 23.3704658,
+    "lng": 85.3241058,
+    "popularity": 1
+  },
+  {
+    "name": "SHIVAJI CHOCK",
+    "type": "highway",
+    "lat": 23.3680401,
+    "lng": 85.3107262,
+    "popularity": 1
+  },
+  {
+    "name": "Singh More",
+    "type": "highway",
+    "lat": 23.3022807,
+    "lng": 85.3142407,
+    "popularity": 1
+  },
+  {
+    "name": "Solanki Chowk",
+    "type": "highway",
+    "lat": 23.3047754,
+    "lng": 85.3150015,
+    "popularity": 1
+  },
+  {
+    "name": "Tandoor Junction",
+    "type": "highway",
+    "lat": 23.3496089,
+    "lng": 85.3309291,
+    "popularity": 1
+  },
+  {
+    "name": "UPEER BAZAR ROAD",
+    "type": "market",
+    "lat": 23.3763287,
+    "lng": 85.3176769,
+    "popularity": 1
+  },
+  {
+    "name": "Amar Chowk",
+    "type": "highway",
+    "lat": 23.3522074,
+    "lng": 85.3470567,
+    "popularity": 1
+  },
+  {
+    "name": "Gonda bazar road",
+    "type": "market",
+    "lat": 23.4016239,
+    "lng": 85.3131137,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi Chowk",
+    "type": "highway",
+    "lat": 23.35466,
+    "lng": 85.3382791,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi Chowk;SBI Chutia",
+    "type": "highway",
+    "lat": 23.353899,
+    "lng": 85.3387656,
+    "popularity": 1
+  },
+  {
+    "name": "Pithoria Chowk",
+    "type": "highway",
+    "lat": 23.51656,
+    "lng": 85.295186,
+    "popularity": 1
+  },
+  {
+    "name": "Upper Bazar Road",
+    "type": "market",
+    "lat": 23.3710141,
+    "lng": 85.3206952,
+    "popularity": 1
+  },
+  {
+    "name": "Astro Turf Hockey Stadium",
+    "type": "attraction",
+    "lat": 23.3891158,
+    "lng": 85.3293031,
+    "popularity": 3
+  },
+  {
+    "name": "Bhagawan Birsa Biological Park Zoo",
+    "type": "park",
+    "lat": 23.4581954,
+    "lng": 85.4570313,
+    "popularity": 3
+  },
+  {
+    "name": "Birsa Munda Athletics Stadium",
+    "type": "attraction",
+    "lat": 23.3776949,
+    "lng": 85.3877049,
+    "popularity": 3
+  },
+  {
+    "name": "Hundrughagh Falls",
+    "type": "attraction",
+    "lat": 23.4505832,
+    "lng": 85.6661142,
+    "popularity": 3
+  },
+  {
+    "name": "Silli Stadium",
+    "type": "attraction",
+    "lat": 23.3614273,
+    "lng": 85.8509228,
+    "popularity": 2
+  },
+  {
+    "name": "Dassam Falls",
+    "type": "attraction",
+    "lat": 23.1467626,
+    "lng": 85.4670882,
+    "popularity": 3
+  },
+  {
+    "name": "Ganpat Rai Indoor Stadium",
+    "type": "attraction",
+    "lat": 23.3813524,
+    "lng": 85.3894549,
+    "popularity": 2
+  },
+  {
+    "name": "Hariwansh Tana Bhaghat Indoor Stadium",
+    "type": "attraction",
+    "lat": 23.3814831,
+    "lng": 85.3863374,
+    "popularity": 2
+  },
+  {
+    "name": "Railway Hockey Stadium",
+    "type": "attraction",
+    "lat": 23.3104065,
+    "lng": 85.3118672,
+    "popularity": 1
+  },
+  {
+    "name": "Thakur Vishwanth Sahdeo Indoor Stadium",
+    "type": "attraction",
+    "lat": 23.3820633,
+    "lng": 85.3873896,
+    "popularity": 1
+  },
+  {
+    "name": "Birsa Munda Football Stadium",
+    "type": "attraction",
+    "lat": 23.393068,
+    "lng": 85.3291084,
+    "popularity": 1
+  },
+  {
+    "name": "HEC Stadium",
+    "type": "attraction",
+    "lat": 23.3070507,
+    "lng": 85.2857048,
+    "popularity": 1
+  },
+  {
+    "name": "Sidhu Kanhu Velodrome Stadium",
+    "type": "attraction",
+    "lat": 23.3785407,
+    "lng": 85.3927841,
+    "popularity": 1
   }
 ]

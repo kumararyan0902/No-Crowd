@@ -215,5 +215,54 @@
     "lat": 11.66763,
     "lng": 92.7424,
     "popularity": 1
+  },
+  {
+    "name": "Raja enterprises",
+    "type": "market",
+    "lat": 11.6517143,
+    "lng": 92.7430655,
+    "popularity": 2
+  },
+  {
+    "name": "ANIDCO (GOVT) Wine Shop",
+    "type": "market",
+    "lat": 11.8310027,
+    "lng": 93.0311685,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Bazar",
+    "type": "market",
+    "lat": 10.5773172,
+    "lng": 92.5562918,
+    "popularity": 1
+  },
+  {
+    "name": "Govind Nagar Junction",
+    "type": "highway",
+    "lat": 12.0305234,
+    "lng": 92.994265,
+    "popularity": 1
+  },
+  {
+    "name": "Netaji Stadium",
+    "type": "attraction",
+    "lat": 11.6693286,
+    "lng": 92.7463079,
+    "popularity": 3
+  },
+  {
+    "name": "Cellular Jail",
+    "type": "attraction",
+    "lat": 11.6743597,
+    "lng": 92.7478586,
+    "popularity": 2
+  },
+  {
+    "name": "Museum cum Aquarium",
+    "type": "attraction",
+    "lat": 11.6718569,
+    "lng": 92.7468228,
+    "popularity": 1
   }
 ]

@@ -1755,5 +1755,712 @@
     "type": "beach",
     "name": "Yekuvuru Beach",
     "name_en": null
+  },
+  {
+    "lat": 18.5990313,
+    "lng": 84.3515575,
+    "type": "highway",
+    "name": "Althada Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.7234268,
+    "lng": 84.3881982,
+    "type": "highway",
+    "name": "Bendi Gate Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5052146,
+    "lng": 84.0628526,
+    "type": "highway",
+    "name": "Challavanipeta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3063286,
+    "lng": 83.8943675,
+    "type": "highway",
+    "name": "Day and Night Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4752277,
+    "lng": 84.1146834,
+    "type": "highway",
+    "name": "Harichandrapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5008969,
+    "lng": 84.1343513,
+    "type": "highway",
+    "name": "Jarjangi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2917135,
+    "lng": 83.8972913,
+    "type": "highway",
+    "name": "Kalingapatnam - Srikakulam - Parvathipuram Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.2948968,
+    "lng": 83.8938543,
+    "type": "highway",
+    "name": "Kalingapatnam - Srikakulam - Parvathipuram Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.3063662,
+    "lng": 83.8944075,
+    "type": "highway",
+    "name": "Kalingapatnam - Srikakulam - Parvathipuram Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.546924,
+    "lng": 83.9815015,
+    "type": "highway",
+    "name": "Komanapalli Three Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5180156,
+    "lng": 84.1458809,
+    "type": "highway",
+    "name": "Kothapeta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5567955,
+    "lng": 84.2920867,
+    "type": "highway",
+    "name": "Naupada X Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.7054003,
+    "lng": 84.0307557,
+    "type": "highway",
+    "name": "Navathala Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.420713,
+    "lng": 84.0473881,
+    "type": "highway",
+    "name": "Pallipeta junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3762569,
+    "lng": 84.1019494,
+    "type": "highway",
+    "name": "Polaki Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3338515,
+    "lng": 83.8919458,
+    "type": "highway",
+    "name": "Ragolu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.20189,
+    "lng": 83.6898326,
+    "type": "highway",
+    "name": "Ranasthalam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5363838,
+    "lng": 84.2173855,
+    "type": "highway",
+    "name": "Santhabommali  Three Roads Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2948212,
+    "lng": 83.89386,
+    "type": "highway",
+    "name": "Seven Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.6263933,
+    "lng": 84.1260115,
+    "type": "highway",
+    "name": "Temburu Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.8884244,
+    "lng": 84.5779235,
+    "type": "highway",
+    "name": "Baruva Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3861865,
+    "lng": 83.8116204,
+    "type": "highway",
+    "name": "Lachchayyapeta Junction Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.2947575,
+    "lng": 83.8938094,
+    "type": "highway",
+    "name": "7 road junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3401234,
+    "lng": 84.0187259,
+    "type": "highway",
+    "name": "Ambalavalasa  Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.3180505,
+    "lng": 83.8949523,
+    "type": "highway",
+    "name": "Balaga Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3710605,
+    "lng": 83.6022253,
+    "type": "highway",
+    "name": "Bondapalle Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.6439032,
+    "lng": 84.0383708,
+    "type": "highway",
+    "name": "Bonthu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4777982,
+    "lng": 84.2078131,
+    "type": "highway",
+    "name": "Borubhadra Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5239514,
+    "lng": 83.8227136,
+    "type": "highway",
+    "name": "Burja Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2708633,
+    "lng": 83.803736,
+    "type": "highway",
+    "name": "Chilakapalem Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3888008,
+    "lng": 83.8988572,
+    "type": "highway",
+    "name": "Chintada Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.2753989,
+    "lng": 83.9009808,
+    "type": "highway",
+    "name": "Collector Office Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.396962,
+    "lng": 84.0629971,
+    "type": "highway",
+    "name": "Edulavalasa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5026149,
+    "lng": 84.1181576,
+    "type": "highway",
+    "name": "Gangupeta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3313059,
+    "lng": 84.0552878,
+    "type": "highway",
+    "name": "Gara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3010791,
+    "lng": 84.020219,
+    "type": "highway",
+    "name": "Gorrilavanipeta Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.6877303,
+    "lng": 83.9643027,
+    "type": "highway",
+    "name": "Gotta Barrage Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4160256,
+    "lng": 84.0418024,
+    "type": "highway",
+    "name": "Government College Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4751899,
+    "lng": 84.1150602,
+    "type": "highway",
+    "name": "Harichandrapuram Junction ( Pedda Harichandrapuram Junction )",
+    "name_en": null
+  },
+  {
+    "lat": 18.4401642,
+    "lng": 84.0763564,
+    "type": "highway",
+    "name": "Jaduru Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.6118435,
+    "lng": 84.1388127,
+    "type": "highway",
+    "name": "Jaganadhapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5110819,
+    "lng": 84.0400026,
+    "type": "highway",
+    "name": "Jalumuru Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.4260654,
+    "lng": 84.0536659,
+    "type": "highway",
+    "name": "Jammu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5025515,
+    "lng": 84.1348304,
+    "type": "highway",
+    "name": "Jarjangi Shivalayam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4350296,
+    "lng": 84.0685427,
+    "type": "highway",
+    "name": "Jilledu Makivalasa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5027349,
+    "lng": 84.1230826,
+    "type": "highway",
+    "name": "Kasturipadu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.6265029,
+    "lng": 84.1129999,
+    "type": "highway",
+    "name": "Kommu Sariyapalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3853566,
+    "lng": 84.0886119,
+    "type": "highway",
+    "name": "Kondalakkivalasa - Santalakshmipuram Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.7780128,
+    "lng": 83.8786238,
+    "type": "highway",
+    "name": "Kotturu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4195739,
+    "lng": 83.9047889,
+    "type": "highway",
+    "name": "Krishnapuram Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.6218929,
+    "lng": 83.9392592,
+    "type": "highway",
+    "name": "Lakshminarasupeta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2378667,
+    "lng": 83.6917795,
+    "type": "highway",
+    "name": "Laveru X Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.669853,
+    "lng": 83.9489554,
+    "type": "market",
+    "name": "Market Street",
+    "name_en": null
+  },
+  {
+    "lat": 18.488605,
+    "lng": 83.811734,
+    "type": "highway",
+    "name": "Narayanapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.556781,
+    "lng": 84.2920775,
+    "type": "highway",
+    "name": "Naupada Three Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4580512,
+    "lng": 84.0995407,
+    "type": "highway",
+    "name": "Nimmada Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5519992,
+    "lng": 84.2871842,
+    "type": "highway",
+    "name": "Palanaidupeta Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.4210638,
+    "lng": 84.046978,
+    "type": "highway",
+    "name": "Pallipeta Junction Area",
+    "name_en": null
+  },
+  {
+    "lat": 18.6282721,
+    "lng": 84.1070383,
+    "type": "highway",
+    "name": "Pedda Gujjuvada Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.351368,
+    "lng": 83.767259,
+    "type": "highway",
+    "name": "Ponduru Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2577318,
+    "lng": 83.8991275,
+    "type": "highway",
+    "name": "Ponnada X Roads Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3504815,
+    "lng": 83.7676,
+    "type": "highway",
+    "name": "Rapaka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4983709,
+    "lng": 84.0965809,
+    "type": "highway",
+    "name": "Regulapadu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2959921,
+    "lng": 83.9775737,
+    "type": "highway",
+    "name": "Sallapeta Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.3879629,
+    "lng": 84.082078,
+    "type": "highway",
+    "name": "Santalakshmipuram  Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.3655686,
+    "lng": 83.978296,
+    "type": "highway",
+    "name": "Singupuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.299925,
+    "lng": 83.9899288,
+    "type": "highway",
+    "name": "Srikurmam X Roads Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5356524,
+    "lng": 83.9157225,
+    "type": "highway",
+    "name": "Srubujjili Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5152541,
+    "lng": 83.9750024,
+    "type": "highway",
+    "name": "Thimadam Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.9585166,
+    "lng": 84.6423854,
+    "type": "highway",
+    "name": "Three Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5865609,
+    "lng": 83.7861005,
+    "type": "highway",
+    "name": "Tuddali Village Centre",
+    "name_en": null
+  },
+  {
+    "lat": 18.8745952,
+    "lng": 84.5497666,
+    "type": "highway",
+    "name": "Turaka Sasanam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5873185,
+    "lng": 83.9314083,
+    "type": "highway",
+    "name": "Turakapeta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5425272,
+    "lng": 84.2344083,
+    "type": "highway",
+    "name": "Vadditandra Junctiion",
+    "name_en": null
+  },
+  {
+    "lat": 18.6941864,
+    "lng": 84.4361323,
+    "type": "highway",
+    "name": "Vajrapukotturu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3341699,
+    "lng": 84.0813321,
+    "type": "highway",
+    "name": "Vamaravalli X Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.4464449,
+    "lng": 84.179307,
+    "type": "highway",
+    "name": "Vanavishnupuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.7774079,
+    "lng": 84.1563249,
+    "type": "highway",
+    "name": "Vasandhara Junction  Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.7826258,
+    "lng": 83.9287945,
+    "type": "highway",
+    "name": "Vasapa Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.7699567,
+    "lng": 84.0286702,
+    "type": "highway",
+    "name": "3 Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.8885755,
+    "lng": 84.5778117,
+    "type": "highway",
+    "name": "Baruva Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.3002134,
+    "lng": 83.8971126,
+    "type": "market",
+    "name": "Chinna Bazaar Street",
+    "name_en": null
+  },
+  {
+    "lat": 18.5580007,
+    "lng": 84.1300407,
+    "type": "highway",
+    "name": "Danta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.8073768,
+    "lng": 84.4849893,
+    "type": "highway",
+    "name": "Gurudasupuram  Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.7707355,
+    "lng": 84.4121563,
+    "type": "highway",
+    "name": "jeedipicka junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.7565812,
+    "lng": 83.9220528,
+    "type": "highway",
+    "name": "Jogipadu Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.4182569,
+    "lng": 84.044299,
+    "type": "highway",
+    "name": "Kambakaya Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.759353,
+    "lng": 84.4199858,
+    "type": "highway",
+    "name": "Kasibugga Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2900727,
+    "lng": 84.0794741,
+    "type": "highway",
+    "name": "Komaravanipeta Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.8634868,
+    "lng": 84.5484534,
+    "type": "highway",
+    "name": "Mamidipalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4267309,
+    "lng": 84.1101399,
+    "type": "highway",
+    "name": "Ramalayam Center , Rallagodyyavalasa",
+    "name_en": null
+  },
+  {
+    "lat": 18.80957,
+    "lng": 84.4838022,
+    "type": "highway",
+    "name": "Rangoi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4171064,
+    "lng": 84.0429679,
+    "type": "highway",
+    "name": "YSR Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4176082,
+    "lng": 84.0432293,
+    "type": "highway",
+    "name": "YSR Junction Area",
+    "name_en": null
+  },
+  {
+    "lat": 18.446815,
+    "lng": 84.0999153,
+    "type": "highway",
+    "name": "Bagirathapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3871587,
+    "lng": 83.8805691,
+    "type": "highway",
+    "name": "main junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5254373,
+    "lng": 84.2992225,
+    "type": "highway",
+    "name": "Mulapeta Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.7692917,
+    "lng": 84.5061892,
+    "type": "highway",
+    "name": "Vankuluru Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2956489,
+    "lng": 83.8929438,
+    "type": "attraction",
+    "name": "NTR Municipal Ground",
+    "name_en": null
+  },
+  {
+    "lat": 18.2789539,
+    "lng": 83.8307478,
+    "type": "attraction",
+    "name": "District Police Parade Grounds",
+    "name_en": null
+  },
+  {
+    "lat": 18.3065031,
+    "lng": 83.8915569,
+    "type": "attraction",
+    "name": "Kodi Rammurthy Stadium",
+    "name_en": null
   }
 ]

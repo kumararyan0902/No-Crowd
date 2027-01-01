@@ -348,5 +348,75 @@
     "type": "market",
     "name": "Kohinoor mall",
     "name_en": null
+  },
+  {
+    "lat": 30.656749,
+    "lng": 76.6820213,
+    "type": "market",
+    "name": "Central Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 30.6551181,
+    "lng": 76.8212,
+    "type": "highway",
+    "name": "Patiala Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.6450302,
+    "lng": 76.8151241,
+    "type": "highway",
+    "name": "Sigma City Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.6392258,
+    "lng": 76.815782,
+    "type": "highway",
+    "name": "Doctor Square Multispeciality Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 30.7570305,
+    "lng": 76.6340062,
+    "type": "highway",
+    "name": "T JUNCTION ROPAR CHANDIGARH",
+    "name_en": null
+  },
+  {
+    "lat": 30.7106395,
+    "lng": 76.712898,
+    "type": "highway",
+    "name": "PCL Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.6908428,
+    "lng": 76.737431,
+    "type": "attraction",
+    "name": "Inderjit Singh Bindra Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 30.6892874,
+    "lng": 76.7358727,
+    "type": "attraction",
+    "name": "OBSS International Hockey Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 30.7788035,
+    "lng": 76.7237787,
+    "type": "attraction",
+    "name": "MYS International Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 30.6436948,
+    "lng": 76.7242345,
+    "type": "attraction",
+    "name": "Manauli Fort",
+    "name_en": null
   }
 ]

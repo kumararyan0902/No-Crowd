@@ -152,5 +152,26 @@
     "type": "beach",
     "name": "Sunset Point",
     "name_en": null
+  },
+  {
+    "lat": 20.7079083,
+    "lng": 70.9154614,
+    "type": "highway",
+    "name": "Bunder Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.7180108,
+    "lng": 70.9855762,
+    "type": "market",
+    "name": "Main Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 20.7177201,
+    "lng": 70.9824135,
+    "type": "market",
+    "name": "Rua do Bazar",
+    "name_en": null
   }
 ]

@@ -194,5 +194,152 @@
     "lat": 19.601781,
     "lng": 85.0650845,
     "popularity": 2
+  },
+  {
+    "name": "Chatrapur Main Bus Stand",
+    "type": "bus_station",
+    "lat": 19.3511661,
+    "lng": 84.9815316,
+    "popularity": 3
+  },
+  {
+    "name": "Collectrateat Squar",
+    "type": "highway",
+    "lat": 19.3536162,
+    "lng": 84.9803345,
+    "popularity": 3
+  },
+  {
+    "name": "Kali mandir squair",
+    "type": "highway",
+    "lat": 19.3566747,
+    "lng": 84.9839149,
+    "popularity": 2
+  },
+  {
+    "name": "Science College Squar",
+    "type": "highway",
+    "lat": 19.3521173,
+    "lng": 84.9855012,
+    "popularity": 2
+  },
+  {
+    "name": "Station Squir",
+    "type": "highway",
+    "lat": 19.3556387,
+    "lng": 84.9796465,
+    "popularity": 2
+  },
+  {
+    "name": "Upper Bus stand Squar",
+    "type": "highway",
+    "lat": 19.3561871,
+    "lng": 84.9810166,
+    "popularity": 2
+  },
+  {
+    "name": "Bada Bazar",
+    "type": "market",
+    "lat": 19.5198472,
+    "lng": 84.8816076,
+    "popularity": 2
+  },
+  {
+    "name": "Banka Bazar",
+    "type": "market",
+    "lat": 19.8817566,
+    "lng": 84.6371635,
+    "popularity": 2
+  },
+  {
+    "name": "College chhaka Aska",
+    "type": "highway",
+    "lat": 19.6050047,
+    "lng": 84.7022423,
+    "popularity": 1
+  },
+  {
+    "name": "Engineering School Chaka",
+    "type": "highway",
+    "lat": 19.3088213,
+    "lng": 84.8233172,
+    "popularity": 1
+  },
+  {
+    "name": "Giri Market Road",
+    "type": "market",
+    "lat": 19.3154265,
+    "lng": 84.7850387,
+    "popularity": 1
+  },
+  {
+    "name": "Gopalpur Junction",
+    "type": "highway",
+    "lat": 19.3131554,
+    "lng": 84.8417004,
+    "popularity": 1
+  },
+  {
+    "name": "Kamapalli Square",
+    "type": "highway",
+    "lat": 19.3054809,
+    "lng": 84.8057254,
+    "popularity": 1
+  },
+  {
+    "name": "Pagala Baba Square",
+    "type": "highway",
+    "lat": 19.4252671,
+    "lng": 84.8654262,
+    "popularity": 1
+  },
+  {
+    "name": "Annapurna Market Road",
+    "type": "market",
+    "lat": 19.3129071,
+    "lng": 84.7886788,
+    "popularity": 1
+  },
+  {
+    "name": "Gajapati Square",
+    "type": "highway",
+    "lat": 19.3153468,
+    "lng": 84.786091,
+    "popularity": 1
+  },
+  {
+    "name": "Chatrapur Stadium",
+    "type": "attraction",
+    "lat": 19.3525269,
+    "lng": 84.9806391,
+    "popularity": 3
+  },
+  {
+    "name": "indoor stadium",
+    "type": "attraction",
+    "lat": 19.480834,
+    "lng": 84.744814,
+    "popularity": 1
+  },
+  {
+    "name": "police stadium",
+    "type": "attraction",
+    "lat": 19.3517165,
+    "lng": 84.9836306,
+    "popularity": 1
+  },
+  {
+    "name": "Berhampur Stadium",
+    "type": "attraction",
+    "lat": 19.3107565,
+    "lng": 84.7887932,
+    "popularity": 1
+  },
+  {
+    "name": "In Door Stadium",
+    "type": "attraction",
+    "lat": 19.5248155,
+    "lng": 84.8893834,
+    "popularity": 1
   }
 ]

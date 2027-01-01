@@ -82,5 +82,26 @@
     "lat": 22.9749679,
     "lng": 76.3523705,
     "popularity": 1
+  },
+  {
+    "name": "JAYS Square",
+    "type": "highway",
+    "lat": 22.5193012,
+    "lng": 76.1814914,
+    "popularity": 3
+  },
+  {
+    "name": "Tappa Market Road",
+    "type": "market",
+    "lat": 22.8465898,
+    "lng": 76.4832179,
+    "popularity": 2
+  },
+  {
+    "name": "Main Bazaar Road",
+    "type": "market",
+    "lat": 22.8540338,
+    "lng": 76.4415411,
+    "popularity": 1
   }
 ]

@@ -117,5 +117,54 @@
     "lat": 19.6743016,
     "lng": 78.536772,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 19.6760941,
+    "lng": 78.5341711,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 19.67552,
+    "lng": 78.5362785,
+    "popularity": 2
+  },
+  {
+    "name": "Netaji Chowk",
+    "type": "highway",
+    "lat": 19.6712864,
+    "lng": 78.5328251,
+    "popularity": 1
+  },
+  {
+    "name": "ntr chowk",
+    "type": "highway",
+    "lat": 19.6661944,
+    "lng": 78.5305058,
+    "popularity": 1
+  },
+  {
+    "name": "Post Office Netaji Chowk",
+    "type": "highway",
+    "lat": 19.670495,
+    "lng": 78.533696,
+    "popularity": 1
+  },
+  {
+    "name": "Indra Priyadarshini Stadium",
+    "type": "attraction",
+    "lat": 19.662001,
+    "lng": 78.5364991,
+    "popularity": 2
+  },
+  {
+    "name": "Gayatri Waterfall",
+    "type": "attraction",
+    "lat": 19.3282389,
+    "lng": 78.4697333,
+    "popularity": 1
   }
 ]

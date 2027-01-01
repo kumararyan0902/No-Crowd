@@ -68,5 +68,19 @@
     "lat": 28.7298942,
     "lng": 77.7716732,
     "popularity": 1
+  },
+  {
+    "name": "Gurudwara Chowk",
+    "type": "highway",
+    "lat": 28.7302908,
+    "lng": 77.7743893,
+    "popularity": 3
+  },
+  {
+    "name": "Atarpura Chowk",
+    "type": "highway",
+    "lat": 28.7299268,
+    "lng": 77.7813475,
+    "popularity": 1
   }
 ]

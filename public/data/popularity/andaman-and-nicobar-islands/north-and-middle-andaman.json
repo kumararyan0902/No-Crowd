@@ -117,5 +117,26 @@
     "lat": 13.2437535,
     "lng": 92.971519,
     "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 12.365412,
+    "lng": 92.9194508,
+    "popularity": 1
+  },
+  {
+    "name": "Dhani Nallah beach",
+    "type": "beach",
+    "lat": 12.6144818,
+    "lng": 92.9573127,
+    "popularity": 3
+  },
+  {
+    "name": "Ramnagar Beach",
+    "type": "attraction",
+    "lat": 13.0761563,
+    "lng": 93.0266133,
+    "popularity": 2
   }
 ]

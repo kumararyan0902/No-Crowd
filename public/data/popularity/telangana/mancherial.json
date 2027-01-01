@@ -131,5 +131,26 @@
     "lat": 18.8659186,
     "lng": 79.4827619,
     "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 18.8742687,
+    "lng": 79.4437147,
+    "popularity": 3
+  },
+  {
+    "name": "Chowk Metpalle",
+    "type": "highway",
+    "lat": 19.1826245,
+    "lng": 79.7251117,
+    "popularity": 1
+  },
+  {
+    "name": "Tilak Stadium",
+    "type": "attraction",
+    "lat": 19.0789475,
+    "lng": 79.4861922,
+    "popularity": 2
   }
 ]

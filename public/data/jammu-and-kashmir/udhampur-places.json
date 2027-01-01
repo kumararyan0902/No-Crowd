@@ -236,5 +236,33 @@
     "type": "place_of_worship",
     "name": "Mandir",
     "name_en": null
+  },
+  {
+    "lat": 32.8971501,
+    "lng": 75.0303484,
+    "type": "highway",
+    "name": "Prince Food Junction",
+    "name_en": null
+  },
+  {
+    "lat": 33.0335228,
+    "lng": 75.2848741,
+    "type": "market",
+    "name": "Chenaini Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 33.0397112,
+    "lng": 75.283767,
+    "type": "market",
+    "name": "Chenaini Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 32.9320926,
+    "lng": 75.1459287,
+    "type": "attraction",
+    "name": "Subash Sports Stadiu,",
+    "name_en": null
   }
 ]

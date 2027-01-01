@@ -82,5 +82,82 @@
     "lat": 23.9826669,
     "lng": 85.3630892,
     "popularity": 1
+  },
+  {
+    "name": "NH33 4 LANE CHOWK",
+    "type": "highway",
+    "lat": 24.0392807,
+    "lng": 85.3853109,
+    "popularity": 3
+  },
+  {
+    "name": "PTC CHOWK",
+    "type": "highway",
+    "lat": 23.9981374,
+    "lng": 85.3708183,
+    "popularity": 2
+  },
+  {
+    "name": "ATAL CHOWK",
+    "type": "highway",
+    "lat": 24.0032452,
+    "lng": 85.3727655,
+    "popularity": 2
+  },
+  {
+    "name": "DVC CHOWK",
+    "type": "highway",
+    "lat": 24.0026018,
+    "lng": 85.3672913,
+    "popularity": 1
+  },
+  {
+    "name": "Nilambar Pitambar Chowk",
+    "type": "highway",
+    "lat": 23.9877577,
+    "lng": 85.3740132,
+    "popularity": 1
+  },
+  {
+    "name": "St. Columba's college more",
+    "type": "highway",
+    "lat": 23.9845433,
+    "lng": 85.3736186,
+    "popularity": 1
+  },
+  {
+    "name": "VBU CHOWK",
+    "type": "highway",
+    "lat": 24.0213424,
+    "lng": 85.3772238,
+    "popularity": 1
+  },
+  {
+    "name": "White Circle Hospital",
+    "type": "highway",
+    "lat": 24.0073043,
+    "lng": 85.3473162,
+    "popularity": 1
+  },
+  {
+    "name": "Curzon Ground",
+    "type": "attraction",
+    "lat": 23.9908613,
+    "lng": 85.3643024,
+    "popularity": 3
+  },
+  {
+    "name": "St. Columba's Ground",
+    "type": "attraction",
+    "lat": 23.9865804,
+    "lng": 85.3731911,
+    "popularity": 2
+  },
+  {
+    "name": "Bachra Stadion",
+    "type": "attraction",
+    "lat": 23.6930083,
+    "lng": 85.0748937,
+    "popularity": 1
   }
 ]

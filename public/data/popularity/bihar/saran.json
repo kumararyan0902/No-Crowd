@@ -124,5 +124,201 @@
     "lat": 25.7783357,
     "lng": 84.7452548,
     "popularity": 1
+  },
+  {
+    "name": "Bhikhari Chowk",
+    "type": "highway",
+    "lat": 25.7790161,
+    "lng": 84.7710743,
+    "popularity": 3
+  },
+  {
+    "name": "Daroga Rai Chowk Road",
+    "type": "highway",
+    "lat": 25.782728,
+    "lng": 84.7301084,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 25.781178,
+    "lng": 84.7543631,
+    "popularity": 3
+  },
+  {
+    "name": "Municpal Chowk",
+    "type": "highway",
+    "lat": 25.7819274,
+    "lng": 84.7429582,
+    "popularity": 2
+  },
+  {
+    "name": "Bharat Milap Chowk",
+    "type": "highway",
+    "lat": 25.784189,
+    "lng": 84.7274937,
+    "popularity": 2
+  },
+  {
+    "name": "Bheldi Chauk",
+    "type": "highway",
+    "lat": 25.9084648,
+    "lng": 84.9468369,
+    "popularity": 2
+  },
+  {
+    "name": "Daroga Rai Chowk",
+    "type": "highway",
+    "lat": 25.7827281,
+    "lng": 84.7301127,
+    "popularity": 2
+  },
+  {
+    "name": "Kashi Bazar Rd",
+    "type": "market",
+    "lat": 25.7847889,
+    "lng": 84.719202,
+    "popularity": 2
+  },
+  {
+    "name": "Kashi Bazar Chowk",
+    "type": "highway",
+    "lat": 25.7874348,
+    "lng": 84.7142257,
+    "popularity": 2
+  },
+  {
+    "name": "Lah Bazar Rd",
+    "type": "market",
+    "lat": 25.7815541,
+    "lng": 84.7469967,
+    "popularity": 2
+  },
+  {
+    "name": "Mauna Chowk",
+    "type": "highway",
+    "lat": 25.780845,
+    "lng": 84.7482374,
+    "popularity": 2
+  },
+  {
+    "name": "METHWALIYA FOUR LANE CHOWK",
+    "type": "highway",
+    "lat": 25.8072572,
+    "lng": 84.7492058,
+    "popularity": 2
+  },
+  {
+    "name": "Municipality Chowk",
+    "type": "highway",
+    "lat": 25.781928,
+    "lng": 84.7429593,
+    "popularity": 1
+  },
+  {
+    "name": "Nehru Chowk",
+    "type": "highway",
+    "lat": 25.7843869,
+    "lng": 84.756569,
+    "popularity": 1
+  },
+  {
+    "name": "Newaji Tola Chowk",
+    "type": "highway",
+    "lat": 25.7898907,
+    "lng": 84.7685075,
+    "popularity": 1
+  },
+  {
+    "name": "Rouza Chowk",
+    "type": "highway",
+    "lat": 25.7648039,
+    "lng": 84.7751447,
+    "popularity": 1
+  },
+  {
+    "name": "Salempur Chowk",
+    "type": "highway",
+    "lat": 25.7818854,
+    "lng": 84.7456611,
+    "popularity": 1
+  },
+  {
+    "name": "Shyam Chowk",
+    "type": "highway",
+    "lat": 25.7878562,
+    "lng": 84.7122475,
+    "popularity": 1
+  },
+  {
+    "name": "sonha",
+    "type": "highway",
+    "lat": 25.9279508,
+    "lng": 84.9779926,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagwan Bazar",
+    "type": "market",
+    "lat": 25.7812442,
+    "lng": 84.7242147,
+    "popularity": 1
+  },
+  {
+    "name": "Thana Chowk",
+    "type": "highway",
+    "lat": 25.7790728,
+    "lng": 84.7421184,
+    "popularity": 1
+  },
+  {
+    "name": "Daldali Bazar Road",
+    "type": "market",
+    "lat": 25.7790291,
+    "lng": 84.7512307,
+    "popularity": 1
+  },
+  {
+    "name": "Malkhana Chowk",
+    "type": "highway",
+    "lat": 25.7817033,
+    "lng": 84.7320933,
+    "popularity": 1
+  },
+  {
+    "name": "Nayi Bazar",
+    "type": "market",
+    "lat": 25.7811797,
+    "lng": 84.7315009,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Rajya Chowk",
+    "type": "highway",
+    "lat": 25.7775845,
+    "lng": 84.7380849,
+    "popularity": 1
+  },
+  {
+    "name": "Sahebganj Chowk",
+    "type": "highway",
+    "lat": 25.7782419,
+    "lng": 84.7454422,
+    "popularity": 1
+  },
+  {
+    "name": "Salempur Shilpi Chowk",
+    "type": "highway",
+    "lat": 25.7833216,
+    "lng": 84.7460808,
+    "popularity": 1
+  },
+  {
+    "name": "Rajendra Stadium",
+    "type": "attraction",
+    "lat": 25.7794434,
+    "lng": 84.7358675,
+    "popularity": 1
   }
 ]

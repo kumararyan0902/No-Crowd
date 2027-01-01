@@ -103,5 +103,89 @@
     "lat": 19.9062636,
     "lng": 83.1661437,
     "popularity": 1
+  },
+  {
+    "name": "B.M. High School Chowk",
+    "type": "highway",
+    "lat": 19.9055,
+    "lng": 83.1631301,
+    "popularity": 3
+  },
+  {
+    "name": "College Chowk",
+    "type": "highway",
+    "lat": 19.9192596,
+    "lng": 83.1740253,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 19.9073123,
+    "lng": 83.1668101,
+    "popularity": 2
+  },
+  {
+    "name": "Ghoda Ghat Chowk",
+    "type": "highway",
+    "lat": 19.9061648,
+    "lng": 83.1642017,
+    "popularity": 2
+  },
+  {
+    "name": "Irrigation  Colony Chowk",
+    "type": "highway",
+    "lat": 19.9168303,
+    "lng": 83.1732772,
+    "popularity": 2
+  },
+  {
+    "name": "Manikeshwari Chowk",
+    "type": "highway",
+    "lat": 19.9116841,
+    "lng": 83.1715141,
+    "popularity": 1
+  },
+  {
+    "name": "Moter Chowk",
+    "type": "highway",
+    "lat": 19.7153297,
+    "lng": 82.7944201,
+    "popularity": 1
+  },
+  {
+    "name": "Statue Chowk",
+    "type": "highway",
+    "lat": 19.9081418,
+    "lng": 83.1700234,
+    "popularity": 1
+  },
+  {
+    "name": "Phurli Jharan",
+    "type": "attraction",
+    "lat": 19.7802486,
+    "lng": 83.1130066,
+    "popularity": 1
+  },
+  {
+    "name": "Lal Bahadur Shastri Stadium",
+    "type": "attraction",
+    "lat": 19.9081127,
+    "lng": 83.1756999,
+    "popularity": 1
+  },
+  {
+    "name": "Rabandhar Waterfall",
+    "type": "attraction",
+    "lat": 19.8579273,
+    "lng": 83.2531815,
+    "popularity": 1
+  },
+  {
+    "name": "Rabandhar Waterfall Main",
+    "type": "attraction",
+    "lat": 19.8515778,
+    "lng": 83.2520294,
+    "popularity": 1
   }
 ]

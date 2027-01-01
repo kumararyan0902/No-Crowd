@@ -145,5 +145,33 @@
     "lat": 10.8794604,
     "lng": 79.6133203,
     "popularity": 2
+  },
+  {
+    "name": "East Coast Road",
+    "type": "highway",
+    "lat": 10.4098531,
+    "lng": 79.495206,
+    "popularity": 3
+  },
+  {
+    "name": "AKI Market Road",
+    "type": "market",
+    "lat": 10.7480619,
+    "lng": 79.5032752,
+    "popularity": 2
+  },
+  {
+    "name": "Big Bazaar Street",
+    "type": "market",
+    "lat": 10.3953451,
+    "lng": 79.4946899,
+    "popularity": 1
+  },
+  {
+    "name": "Big Bazaar Street",
+    "type": "market",
+    "lat": 10.7037382,
+    "lng": 79.5211328,
+    "popularity": 1
   }
 ]

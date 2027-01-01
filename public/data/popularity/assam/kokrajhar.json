@@ -103,5 +103,26 @@
     "lat": 26.467067,
     "lng": 90.0892488,
     "popularity": 1
+  },
+  {
+    "name": "Petrol Pump",
+    "type": "market",
+    "lat": 26.3864321,
+    "lng": 90.2031976,
+    "popularity": 2
+  },
+  {
+    "name": "KDSA Indoor Stadium",
+    "type": "attraction",
+    "lat": 26.404175,
+    "lng": 90.276929,
+    "popularity": 3
+  },
+  {
+    "name": "Sai Stadium",
+    "type": "attraction",
+    "lat": 26.4331231,
+    "lng": 90.2930085,
+    "popularity": 1
   }
 ]

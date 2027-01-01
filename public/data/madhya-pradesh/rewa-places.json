@@ -208,5 +208,54 @@
     "type": "attraction",
     "name": "Purva Falls",
     "name_en": null
+  },
+  {
+    "lat": 24.5534975,
+    "lng": 81.2749204,
+    "type": "market",
+    "name": "galla mandi",
+    "name_en": null
+  },
+  {
+    "lat": 24.5333081,
+    "lng": 81.2929569,
+    "type": "market",
+    "name": "Sabji Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 24.5434111,
+    "lng": 81.296515,
+    "type": "highway",
+    "name": "College Chowk Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 24.5398864,
+    "lng": 81.2646385,
+    "type": "highway",
+    "name": "Scoops N More",
+    "name_en": null
+  },
+  {
+    "lat": 24.5343811,
+    "lng": 81.2923298,
+    "type": "highway",
+    "name": "Statue Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 24.5313889,
+    "lng": 81.2923746,
+    "type": "market",
+    "name": "Sabji Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 24.7618353,
+    "lng": 81.8296497,
+    "type": "attraction",
+    "name": "Bahuti Waterfall (Kadha)",
+    "name_en": null
   }
 ]

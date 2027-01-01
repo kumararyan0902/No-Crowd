@@ -117,5 +117,40 @@
     "lat": 32.2579958,
     "lng": 75.585447,
     "popularity": 1
+  },
+  {
+    "name": "Pathankot Junction",
+    "type": "station",
+    "lat": 32.2722043,
+    "lng": 75.6477838,
+    "popularity": 3
+  },
+  {
+    "name": "DetailingPros",
+    "type": "market",
+    "lat": 32.2708546,
+    "lng": 75.5929946,
+    "popularity": 2
+  },
+  {
+    "name": "Gol Market Ground",
+    "type": "market",
+    "lat": 32.3780231,
+    "lng": 75.6752031,
+    "popularity": 1
+  },
+  {
+    "name": "Patel Chowk",
+    "type": "highway",
+    "lat": 32.2700344,
+    "lng": 75.6556531,
+    "popularity": 1
+  },
+  {
+    "name": "Arjun Farmhouse",
+    "type": "highway",
+    "lat": 32.3285697,
+    "lng": 75.585752,
+    "popularity": 1
   }
 ]

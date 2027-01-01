@@ -180,5 +180,103 @@
     "lat": 22.3015755,
     "lng": 70.8116485,
     "popularity": 1
+  },
+  {
+    "name": "Dr. B R Ambedkar Chowk Flyover",
+    "type": "highway",
+    "lat": 22.3038608,
+    "lng": 70.8020298,
+    "popularity": 3
+  },
+  {
+    "name": "Iscon Mall",
+    "type": "market",
+    "lat": 22.2797985,
+    "lng": 70.7753964,
+    "popularity": 2
+  },
+  {
+    "name": "Jubilee Cross Roads",
+    "type": "highway",
+    "lat": 22.2990655,
+    "lng": 70.8013984,
+    "popularity": 1
+  },
+  {
+    "name": "Malaviya Chowk",
+    "type": "highway",
+    "lat": 22.2922653,
+    "lng": 70.7990516,
+    "popularity": 1
+  },
+  {
+    "name": "Aambedkar nagar chowk",
+    "type": "highway",
+    "lat": 22.2549527,
+    "lng": 70.7886364,
+    "popularity": 2
+  },
+  {
+    "name": "Bangavadi Char Rasta",
+    "type": "highway",
+    "lat": 22.6102297,
+    "lng": 70.5828264,
+    "popularity": 1
+  },
+  {
+    "name": "Raiya Telephone Exchage Circle",
+    "type": "highway",
+    "lat": 22.294039,
+    "lng": 70.7697656,
+    "popularity": 1
+  },
+  {
+    "name": "Hotel Hot & More",
+    "type": "highway",
+    "lat": 22.2982402,
+    "lng": 70.8013882,
+    "popularity": 1
+  },
+  {
+    "name": "Swaminarayan Chowk",
+    "type": "highway",
+    "lat": 22.2682789,
+    "lng": 70.793509,
+    "popularity": 1
+  },
+  {
+    "name": "Bapa Sitaram Chowk (Rajkot)",
+    "type": "highway",
+    "lat": 22.2608207,
+    "lng": 70.7816299,
+    "popularity": 1
+  },
+  {
+    "name": "Radha Krishna Chowk",
+    "type": "highway",
+    "lat": 22.2555127,
+    "lng": 70.7831857,
+    "popularity": 1
+  },
+  {
+    "name": "Niranjan Shah Stadium",
+    "type": "attraction",
+    "lat": 22.3629192,
+    "lng": 70.7092043,
+    "popularity": 3
+  },
+  {
+    "name": "Madhavrao Sindhiya Cricket Ground",
+    "type": "attraction",
+    "lat": 22.3019826,
+    "lng": 70.7889809,
+    "popularity": 2
+  },
+  {
+    "name": "Veer Savarkar Indoor Stadium",
+    "type": "attraction",
+    "lat": 22.3023788,
+    "lng": 70.787774,
+    "popularity": 2
   }
 ]

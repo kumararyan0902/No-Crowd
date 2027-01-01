@@ -152,5 +152,117 @@
     "lat": 20.0327426,
     "lng": 78.5490622,
     "popularity": 1
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Square",
+    "type": "highway",
+    "lat": 20.0563886,
+    "lng": 78.9525929,
+    "popularity": 3
+  },
+  {
+    "name": "Sanvidhan chowk",
+    "type": "highway",
+    "lat": 20.0691453,
+    "lng": 78.9674396,
+    "popularity": 3
+  },
+  {
+    "name": "Savidhan Square",
+    "type": "highway",
+    "lat": 20.0691516,
+    "lng": 78.9674465,
+    "popularity": 2
+  },
+  {
+    "name": "Shetkari Dhanya  mandi",
+    "type": "market",
+    "lat": 20.062602,
+    "lng": 78.9640283,
+    "popularity": 2
+  },
+  {
+    "name": "Arni Naka",
+    "type": "highway",
+    "lat": 20.3814891,
+    "lng": 78.1175331,
+    "popularity": 2
+  },
+  {
+    "name": "Chhatrpati Square",
+    "type": "highway",
+    "lat": 20.3821283,
+    "lng": 78.1185578,
+    "popularity": 2
+  },
+  {
+    "name": "Shivaji square",
+    "type": "highway",
+    "lat": 20.0564152,
+    "lng": 78.9525847,
+    "popularity": 2
+  },
+  {
+    "name": "Shivaji square fountain",
+    "type": "highway",
+    "lat": 20.0563827,
+    "lng": 78.952592,
+    "popularity": 1
+  },
+  {
+    "name": "Tilak chowk",
+    "type": "highway",
+    "lat": 20.0564152,
+    "lng": 78.9525957,
+    "popularity": 1
+  },
+  {
+    "name": "More Pod",
+    "type": "highway",
+    "lat": 20.1772009,
+    "lng": 78.6129069,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar chowk",
+    "type": "highway",
+    "lat": 20.0544323,
+    "lng": 78.9524798,
+    "popularity": 1
+  },
+  {
+    "name": "Kaaman gate",
+    "type": "highway",
+    "lat": 20.0531068,
+    "lng": 78.9547373,
+    "popularity": 1
+  },
+  {
+    "name": "Sarvodaya chowk",
+    "type": "highway",
+    "lat": 20.0504123,
+    "lng": 78.9523266,
+    "popularity": 1
+  },
+  {
+    "name": "Tagore chowk",
+    "type": "highway",
+    "lat": 20.0521817,
+    "lng": 78.9523749,
+    "popularity": 1
+  },
+  {
+    "name": "Tuti kaaman gate",
+    "type": "highway",
+    "lat": 20.0519918,
+    "lng": 78.9546357,
+    "popularity": 1
+  },
+  {
+    "name": "Marathi Ground",
+    "type": "attraction",
+    "lat": 20.0243334,
+    "lng": 78.5509292,
+    "popularity": 1
   }
 ]

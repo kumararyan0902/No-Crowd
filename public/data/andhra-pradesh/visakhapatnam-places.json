@@ -1979,5 +1979,817 @@
     "type": "attraction",
     "name": "rushikonda boating",
     "name_en": null
+  },
+  {
+    "lat": 17.7494123,
+    "lng": 83.2182873,
+    "type": "mall",
+    "name": "CMR",
+    "name_en": null
+  },
+  {
+    "lat": 17.7447607,
+    "lng": 83.2334046,
+    "type": "highway",
+    "name": "NAD Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7181318,
+    "lng": 83.3182933,
+    "type": "highway",
+    "name": "All India Radio Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7362995,
+    "lng": 83.2707793,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 17.7547139,
+    "lng": 83.2180583,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 17.7817739,
+    "lng": 83.3784534,
+    "type": "highway",
+    "name": "GITAM University Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7914511,
+    "lng": 83.3528677,
+    "type": "highway",
+    "name": "Law College Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7407726,
+    "lng": 83.3384101,
+    "type": "market",
+    "name": "MVP Super market",
+    "name_en": null
+  },
+  {
+    "lat": 17.8963964,
+    "lng": 83.3794836,
+    "type": "highway",
+    "name": "NH16 Anandapuram Interchange",
+    "name_en": null
+  },
+  {
+    "lat": 17.8228212,
+    "lng": 83.3577827,
+    "type": "market",
+    "name": "raitu bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 17.7195287,
+    "lng": 83.203767,
+    "type": "highway",
+    "name": "Sheela Nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.8234024,
+    "lng": 83.2053038,
+    "type": "market",
+    "name": "Smart Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 17.8266694,
+    "lng": 83.3563293,
+    "type": "market",
+    "name": "STBL CINE WORLD",
+    "name_en": null
+  },
+  {
+    "lat": 17.7412363,
+    "lng": 83.3346975,
+    "type": "highway",
+    "name": "TTD Circle",
+    "name_en": null
+  },
+  {
+    "lat": 17.8012125,
+    "lng": 83.2106688,
+    "type": "market",
+    "name": "Vardhaman Marbles",
+    "name_en": null
+  },
+  {
+    "lat": 17.6626936,
+    "lng": 83.16716,
+    "type": "highway",
+    "name": "Yelamanchili - Gajuwaka Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.6778117,
+    "lng": 83.1944831,
+    "type": "highway",
+    "name": "Yelamanchili - Gajuwaka Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.6792316,
+    "lng": 83.2669735,
+    "type": "bus_station",
+    "name": "Sector L Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 17.6850804,
+    "lng": 83.2171097,
+    "type": "market",
+    "name": "KBR SUPER MARKET",
+    "name_en": null
+  },
+  {
+    "lat": 17.7804793,
+    "lng": 83.252605,
+    "type": "highway",
+    "name": "Adavivaram Juction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7801669,
+    "lng": 83.2526927,
+    "type": "highway",
+    "name": "Adavivaram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7438445,
+    "lng": 83.2288359,
+    "type": "highway",
+    "name": "Baji Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7114416,
+    "lng": 83.3181251,
+    "type": "highway",
+    "name": "Beach Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7949,
+    "lng": 83.3915146,
+    "type": "highway",
+    "name": "Beach Road IT SEZ Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7432802,
+    "lng": 83.259731,
+    "type": "highway",
+    "name": "Birla Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.8040739,
+    "lng": 83.3527158,
+    "type": "highway",
+    "name": "Carshed Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7188606,
+    "lng": 83.2922764,
+    "type": "highway",
+    "name": "Chavulamadhumu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.0557262,
+    "lng": 83.358485,
+    "type": "highway",
+    "name": "Chinnapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.055735,
+    "lng": 83.3587018,
+    "type": "highway",
+    "name": "Chinnapuram Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 17.7172829,
+    "lng": 83.2895995,
+    "type": "highway",
+    "name": "Convent Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7247778,
+    "lng": 83.3095971,
+    "type": "highway",
+    "name": "Cycle Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7253253,
+    "lng": 83.2989215,
+    "type": "market",
+    "name": "Dondaparthi Road , Railway Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.8888045,
+    "lng": 83.3045951,
+    "type": "highway",
+    "name": "Gidijala Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 17.7709226,
+    "lng": 83.2360764,
+    "type": "highway",
+    "name": "Gosala Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7370752,
+    "lng": 83.3074726,
+    "type": "highway",
+    "name": "Gurudwara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7549595,
+    "lng": 83.3323081,
+    "type": "highway",
+    "name": "Hanumanthuwaka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7467352,
+    "lng": 83.3316729,
+    "type": "highway",
+    "name": "Hotel Square Inn",
+    "name_en": null
+  },
+  {
+    "lat": 17.7949743,
+    "lng": 83.3913114,
+    "type": "highway",
+    "name": "IT Hills Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7946503,
+    "lng": 83.3909557,
+    "type": "highway",
+    "name": "IT Hills Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 17.7230665,
+    "lng": 83.318053,
+    "type": "highway",
+    "name": "Karakachettu Road , Waltair Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.6634906,
+    "lng": 83.1670165,
+    "type": "highway",
+    "name": "KBR Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.8249016,
+    "lng": 83.3558155,
+    "type": "highway",
+    "name": "Kommadi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7115186,
+    "lng": 83.2432603,
+    "type": "highway",
+    "name": "Maruthi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 17.6854821,
+    "lng": 83.2092433,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7240164,
+    "lng": 83.3185424,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7383253,
+    "lng": 83.3001574,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7438224,
+    "lng": 83.2600504,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7448479,
+    "lng": 83.2254062,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.8035909,
+    "lng": 83.3535582,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.8178635,
+    "lng": 83.2063908,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7404641,
+    "lng": 83.3381834,
+    "type": "highway",
+    "name": "MVP Double Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.6857628,
+    "lng": 83.2160134,
+    "type": "market",
+    "name": "New Gajuwaka Market Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 17.9919206,
+    "lng": 83.3362014,
+    "type": "highway",
+    "name": "Padnabham Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 17.7301803,
+    "lng": 83.3401694,
+    "type": "highway",
+    "name": "Pedda Waltair Depot Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.730806,
+    "lng": 83.3354194,
+    "type": "highway",
+    "name": "Pedda Waltair Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.8220875,
+    "lng": 83.2049566,
+    "type": "highway",
+    "name": "Pendurthi Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.8110805,
+    "lng": 83.1697226,
+    "type": "highway",
+    "name": "Pinagadi Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 17.7477806,
+    "lng": 83.3311105,
+    "type": "highway",
+    "name": "Pujya Food Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7015414,
+    "lng": 83.2986982,
+    "type": "highway",
+    "name": "Punja Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7236323,
+    "lng": 83.30525,
+    "type": "highway",
+    "name": "RTC Complex Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7846189,
+    "lng": 83.3835125,
+    "type": "highway",
+    "name": "Rushikonda Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7427742,
+    "lng": 83.2347927,
+    "type": "highway",
+    "name": "Sarvani Sweets NAD Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.6567217,
+    "lng": 83.1546691,
+    "type": "market",
+    "name": "Sector 5 Market Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 17.7210676,
+    "lng": 83.3200529,
+    "type": "highway",
+    "name": "Siripuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7209273,
+    "lng": 83.3199575,
+    "type": "highway",
+    "name": "Siripuram Junction Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7229123,
+    "lng": 83.3177985,
+    "type": "highway",
+    "name": "Siripuram Road , Jagapathi Palaza Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.9286124,
+    "lng": 83.4240877,
+    "type": "highway",
+    "name": "Tagarapuvalasa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7348875,
+    "lng": 83.2886732,
+    "type": "market",
+    "name": "Thatichetlapalem Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7463714,
+    "lng": 83.328323,
+    "type": "highway",
+    "name": "Venkojipalem Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7177803,
+    "lng": 83.3094665,
+    "type": "highway",
+    "name": "Waltair Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7821174,
+    "lng": 83.3581256,
+    "type": "highway",
+    "name": "Yendada Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 17.7104233,
+    "lng": 83.3111547,
+    "type": "highway",
+    "name": "Zilla Parishad Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.703529,
+    "lng": 83.3031992,
+    "type": "highway",
+    "name": "AVN College Down Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.8067495,
+    "lng": 83.3391605,
+    "type": "highway",
+    "name": "Pothinamallayya Palem Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7386278,
+    "lng": 83.2123892,
+    "type": "highway",
+    "name": "Bhagat Singh Nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7264986,
+    "lng": 83.3035412,
+    "type": "highway",
+    "name": "Dimond Park Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.6934079,
+    "lng": 83.1663498,
+    "type": "highway",
+    "name": "Fakeertakiya junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7053216,
+    "lng": 83.297854,
+    "type": "highway",
+    "name": "Jagadamba",
+    "name_en": null
+  },
+  {
+    "lat": 17.7123784,
+    "lng": 83.3030038,
+    "type": "highway",
+    "name": "Jagadamba Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7476701,
+    "lng": 83.2149854,
+    "type": "highway",
+    "name": "Kothapalem Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.6991251,
+    "lng": 83.160078,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7152616,
+    "lng": 83.3090981,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7279881,
+    "lng": 83.2939206,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7308293,
+    "lng": 83.3041453,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7369469,
+    "lng": 83.3354688,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7500837,
+    "lng": 83.2497226,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.8177584,
+    "lng": 83.1941552,
+    "type": "highway",
+    "name": "More Distribution Center",
+    "name_en": null
+  },
+  {
+    "lat": 17.590889,
+    "lng": 83.1546271,
+    "type": "highway",
+    "name": "NAMMIDODDI JUNCTION ROADS",
+    "name_en": null
+  },
+  {
+    "lat": 17.7205446,
+    "lng": 83.2967431,
+    "type": "market",
+    "name": "Railway Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7139997,
+    "lng": 83.299996,
+    "type": "highway",
+    "name": "Saraswathi junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.6879511,
+    "lng": 83.2679792,
+    "type": "highway",
+    "name": "Scindia Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7132261,
+    "lng": 83.2989151,
+    "type": "highway",
+    "name": "Suryabhag Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.703349,
+    "lng": 83.2928804,
+    "type": "highway",
+    "name": "Town Kotha Road , Agraharam Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.7090153,
+    "lng": 83.3007364,
+    "type": "highway",
+    "name": "Turner Choultry",
+    "name_en": null
+  },
+  {
+    "lat": 17.7371569,
+    "lng": 83.3348634,
+    "type": "highway",
+    "name": "Ushodaya Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.72866,
+    "lng": 83.3038945,
+    "type": "highway",
+    "name": "Vinayaka music square",
+    "name_en": null
+  },
+  {
+    "lat": 17.7082859,
+    "lng": 83.3079934,
+    "type": "highway",
+    "name": "Collector Office Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7124752,
+    "lng": 83.2976322,
+    "type": "highway",
+    "name": "Dolphin Hotel Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7151093,
+    "lng": 83.3117448,
+    "type": "highway",
+    "name": "Ice Cream & More",
+    "name_en": null
+  },
+  {
+    "lat": 17.6802268,
+    "lng": 83.2152777,
+    "type": "highway",
+    "name": "Kakatiya ITI Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7226117,
+    "lng": 83.333577,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7436406,
+    "lng": 83.3163851,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.7429638,
+    "lng": 83.3388313,
+    "type": "highway",
+    "name": "MVP circle",
+    "name_en": null
+  },
+  {
+    "lat": 17.7218074,
+    "lng": 83.3057284,
+    "type": "park",
+    "name": "Doctor Y. S. Rajasekhara Reddy Central Park",
+    "name_en": null
+  },
+  {
+    "lat": 17.7629904,
+    "lng": 83.2994972,
+    "type": "park",
+    "name": "Mudasarlova Park",
+    "name_en": null
+  },
+  {
+    "lat": 17.7378788,
+    "lng": 83.331557,
+    "type": "park",
+    "name": "Sivaji Park",
+    "name_en": null
+  },
+  {
+    "lat": 17.7240996,
+    "lng": 83.3400552,
+    "type": "park",
+    "name": "VUDA Park",
+    "name_en": null
+  },
+  {
+    "lat": 17.7493461,
+    "lng": 83.341761,
+    "type": "park",
+    "name": "Kailasagiri Park",
+    "name_en": null
+  },
+  {
+    "lat": 17.8284812,
+    "lng": 83.4092291,
+    "type": "attraction",
+    "name": "Thotlakonda Buddhist Complex",
+    "name_en": null
+  },
+  {
+    "lat": 17.7399084,
+    "lng": 83.3289716,
+    "type": "attraction",
+    "name": "indoor statdium",
+    "name_en": null
+  },
+  {
+    "lat": 17.7128539,
+    "lng": 83.319876,
+    "type": "attraction",
+    "name": "Matsyadarshini",
+    "name_en": null
+  },
+  {
+    "lat": 17.7172583,
+    "lng": 83.3300905,
+    "type": "attraction",
+    "name": "VMRDA INS Kursura Submarine",
+    "name_en": null
+  },
+  {
+    "lat": 17.7056494,
+    "lng": 83.2946835,
+    "type": "attraction",
+    "name": "Indira Priyadarshini Municipal Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 17.7391052,
+    "lng": 83.3369249,
+    "type": "attraction",
+    "name": "S3 Indoor Sports Arena",
+    "name_en": null
+  },
+  {
+    "lat": 17.7246821,
+    "lng": 83.304159,
+    "type": "attraction",
+    "name": "Sri Rama Fish Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 17.7312131,
+    "lng": 83.3153988,
+    "type": "attraction",
+    "name": "Swarana Bharthi Indoor Stadium",
+    "name_en": null
   }
 ]

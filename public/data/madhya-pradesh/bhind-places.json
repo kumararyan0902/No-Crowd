@@ -89,5 +89,19 @@
     "type": "station",
     "name": "Soni",
     "name_en": null
+  },
+  {
+    "lat": 26.5553694,
+    "lng": 78.8028084,
+    "type": "highway",
+    "name": "Bhind Bypass",
+    "name_en": null
+  },
+  {
+    "lat": 26.2124734,
+    "lng": 78.9407426,
+    "type": "attraction",
+    "name": "Indira Ghandhi Stadium Lahar",
+    "name_en": null
   }
 ]

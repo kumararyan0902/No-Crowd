@@ -89,5 +89,26 @@
     "lat": 24.6425392,
     "lng": 85.5008729,
     "popularity": 1
+  },
+  {
+    "name": "Sadbhavana Chowk",
+    "type": "highway",
+    "lat": 24.8770063,
+    "lng": 85.5383902,
+    "popularity": 3
+  },
+  {
+    "name": "Mahadev Mod",
+    "type": "highway",
+    "lat": 24.827502,
+    "lng": 85.4166206,
+    "popularity": 2
+  },
+  {
+    "name": "Gopi Mod Hadsa",
+    "type": "highway",
+    "lat": 24.8744312,
+    "lng": 85.3486617,
+    "popularity": 1
   }
 ]

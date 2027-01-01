@@ -89,5 +89,26 @@
     "lat": 20.395714,
     "lng": 86.4329099,
     "popularity": 1
+  },
+  {
+    "name": "Ashok Bazar Chowk",
+    "type": "market",
+    "lat": 20.7330349,
+    "lng": 86.6958026,
+    "popularity": 3
+  },
+  {
+    "name": "Rajnagar Bazaar",
+    "type": "market",
+    "lat": 20.5717065,
+    "lng": 86.7131436,
+    "popularity": 2
+  },
+  {
+    "name": "Akhua - Podana Narasingpur Junction",
+    "type": "highway",
+    "lat": 20.4078714,
+    "lng": 86.4154759,
+    "popularity": 1
   }
 ]

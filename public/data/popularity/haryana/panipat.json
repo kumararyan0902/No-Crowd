@@ -117,5 +117,68 @@
     "lat": 29.3973467,
     "lng": 76.9645406,
     "popularity": 1
+  },
+  {
+    "name": "Insar Bazar",
+    "type": "market",
+    "lat": 29.3918869,
+    "lng": 76.9781978,
+    "popularity": 2
+  },
+  {
+    "name": "New Sabzi Mandi",
+    "type": "market",
+    "lat": 29.3874348,
+    "lng": 76.9833333,
+    "popularity": 2
+  },
+  {
+    "name": "Bhim Goda chowk",
+    "type": "highway",
+    "lat": 29.3873319,
+    "lng": 76.9798975,
+    "popularity": 2
+  },
+  {
+    "name": "Red Light Chowk",
+    "type": "highway",
+    "lat": 29.3943401,
+    "lng": 76.9685776,
+    "popularity": 1
+  },
+  {
+    "name": "baberpur mandi",
+    "type": "market",
+    "lat": 29.4519428,
+    "lng": 76.9739412,
+    "popularity": 1
+  },
+  {
+    "name": "Krishanpura Main Bazaar",
+    "type": "market",
+    "lat": 29.377286,
+    "lng": 76.9672166,
+    "popularity": 1
+  },
+  {
+    "name": "Bhola Chowk",
+    "type": "highway",
+    "lat": 29.4161588,
+    "lng": 76.9724108,
+    "popularity": 1
+  },
+  {
+    "name": "Jattu ram chowk",
+    "type": "highway",
+    "lat": 29.4066969,
+    "lng": 76.9734962,
+    "popularity": 1
+  },
+  {
+    "name": "Tomb of Ibrahim Lodhi",
+    "type": "attraction",
+    "lat": 29.4015783,
+    "lng": 76.9728796,
+    "popularity": 3
   }
 ]

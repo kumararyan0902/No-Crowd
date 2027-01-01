@@ -180,5 +180,33 @@
     "type": "place_of_worship",
     "name": "VAISHNAV MANDIR",
     "name_en": null
+  },
+  {
+    "lat": 22.3473882,
+    "lng": 82.7183282,
+    "type": "highway",
+    "name": "SECL Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.3519861,
+    "lng": 82.5510196,
+    "type": "highway",
+    "name": "A Square restaurant",
+    "name_en": null
+  },
+  {
+    "lat": 22.3488447,
+    "lng": 82.5375722,
+    "type": "attraction",
+    "name": "Dipka stadium classic",
+    "name_en": null
+  },
+  {
+    "lat": 22.3499431,
+    "lng": 82.5527955,
+    "type": "attraction",
+    "name": "GEVRA STADIUM",
+    "name_en": null
   }
 ]

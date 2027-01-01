@@ -103,5 +103,61 @@
     "lat": 25.331654,
     "lng": 74.6407041,
     "popularity": 1
+  },
+  {
+    "name": "Harni, Kota Road, Patel Nagar Circle",
+    "type": "highway",
+    "lat": 25.3195312,
+    "lng": 74.6404706,
+    "popularity": 2
+  },
+  {
+    "name": "Jyoti Baa Fhule Circle / Shri Guest House Circle",
+    "type": "highway",
+    "lat": 25.3508013,
+    "lng": 74.6421872,
+    "popularity": 2
+  },
+  {
+    "name": "kalinjiri gate",
+    "type": "highway",
+    "lat": 25.6253057,
+    "lng": 74.9312811,
+    "popularity": 2
+  },
+  {
+    "name": "phooliya gate",
+    "type": "highway",
+    "lat": 25.630893,
+    "lng": 74.9267473,
+    "popularity": 1
+  },
+  {
+    "name": "Roadways Bus Stand",
+    "type": "highway",
+    "lat": 25.351952,
+    "lng": 74.6390362,
+    "popularity": 1
+  },
+  {
+    "name": "Suchna Kendra Circle",
+    "type": "highway",
+    "lat": 25.3456142,
+    "lng": 74.6382353,
+    "popularity": 1
+  },
+  {
+    "name": "Nagar Parishad",
+    "type": "highway",
+    "lat": 25.3427424,
+    "lng": 74.6365451,
+    "popularity": 1
+  },
+  {
+    "name": "Indoor Badminton, Table Tennis Stadium",
+    "type": "attraction",
+    "lat": 25.3415502,
+    "lng": 74.6369608,
+    "popularity": 3
   }
 ]

@@ -201,5 +201,54 @@
     "lat": 18.3628607,
     "lng": 82.9462789,
     "popularity": 1
+  },
+  {
+    "name": "Similiguda Bus Stop",
+    "type": "bus_station",
+    "lat": 18.7066343,
+    "lng": 82.8542204,
+    "popularity": 3
+  },
+  {
+    "name": "Baheja Junction",
+    "type": "highway",
+    "lat": 18.466099,
+    "lng": 82.6871182,
+    "popularity": 2
+  },
+  {
+    "name": "Damanjodi Junction Bus Stop",
+    "type": "highway",
+    "lat": 18.7559899,
+    "lng": 82.9193258,
+    "popularity": 1
+  },
+  {
+    "name": "Onukudelli Junction / Centre",
+    "type": "highway",
+    "lat": 18.5189203,
+    "lng": 82.431516,
+    "popularity": 1
+  },
+  {
+    "name": "Central Market Rd",
+    "type": "market",
+    "lat": 18.7384615,
+    "lng": 82.8227539,
+    "popularity": 1
+  },
+  {
+    "name": "HAL Stadium",
+    "type": "attraction",
+    "lat": 18.7244754,
+    "lng": 82.8265355,
+    "popularity": 2
+  },
+  {
+    "name": "car learning field",
+    "type": "attraction",
+    "lat": 18.7578115,
+    "lng": 82.8970612,
+    "popularity": 1
   }
 ]

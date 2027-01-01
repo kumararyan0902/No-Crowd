@@ -152,5 +152,40 @@
     "lat": 19.0843371,
     "lng": 77.2366014,
     "popularity": 1
+  },
+  {
+    "name": "Sagroli Bajaarpeth",
+    "type": "market",
+    "lat": 18.6915878,
+    "lng": 77.7378641,
+    "popularity": 3
+  },
+  {
+    "name": "Dr. More Hospital",
+    "type": "highway",
+    "lat": 19.1607557,
+    "lng": 77.3052491,
+    "popularity": 2
+  },
+  {
+    "name": "More Clinic",
+    "type": "highway",
+    "lat": 19.190055,
+    "lng": 77.288056,
+    "popularity": 1
+  },
+  {
+    "name": "More Hospital",
+    "type": "highway",
+    "lat": 18.8117468,
+    "lng": 77.5430427,
+    "popularity": 1
+  },
+  {
+    "name": "Vazirabad Road",
+    "type": "highway",
+    "lat": 19.1547733,
+    "lng": 77.3096362,
+    "popularity": 1
   }
 ]

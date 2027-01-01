@@ -236,5 +236,40 @@
     "type": "place_of_worship",
     "name": "Smashan Kali Temple",
     "name_en": null
+  },
+  {
+    "lat": 25.2261435,
+    "lng": 88.7825243,
+    "type": "bus_station",
+    "name": "Balurghat Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 25.2292915,
+    "lng": 88.777878,
+    "type": "highway",
+    "name": "College More",
+    "name_en": null
+  },
+  {
+    "lat": 25.2321874,
+    "lng": 88.7787686,
+    "type": "highway",
+    "name": "Kathaltoli More",
+    "name_en": null
+  },
+  {
+    "lat": 25.4047386,
+    "lng": 88.5378132,
+    "type": "attraction",
+    "name": "Gangarampur Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 25.2449391,
+    "lng": 88.7804492,
+    "type": "attraction",
+    "name": "balurghat stadium",
+    "name_en": null
   }
 ]

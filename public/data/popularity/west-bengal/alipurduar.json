@@ -145,5 +145,33 @@
     "lat": 26.5266863,
     "lng": 89.6915021,
     "popularity": 1
+  },
+  {
+    "name": "Bazaar",
+    "type": "market",
+    "lat": 26.858816,
+    "lng": 89.3809503,
+    "popularity": 3
+  },
+  {
+    "name": "Madhab More",
+    "type": "highway",
+    "lat": 26.4953615,
+    "lng": 89.5269634,
+    "popularity": 2
+  },
+  {
+    "name": "Sathir More",
+    "type": "highway",
+    "lat": 26.4903246,
+    "lng": 89.5265698,
+    "popularity": 1
+  },
+  {
+    "name": "Winni Cakes & More",
+    "type": "highway",
+    "lat": 26.4954602,
+    "lng": 89.5285328,
+    "popularity": 1
   }
 ]

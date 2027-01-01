@@ -68,5 +68,47 @@
     "lat": 24.1404731,
     "lng": 79.605231,
     "popularity": 1
+  },
+  {
+    "name": "Jabalpur Naka",
+    "type": "highway",
+    "lat": 23.8182642,
+    "lng": 79.4478413,
+    "popularity": 2
+  },
+  {
+    "name": "Ghantaghar",
+    "type": "highway",
+    "lat": 23.8355635,
+    "lng": 79.4403784,
+    "popularity": 2
+  },
+  {
+    "name": "Jwala Mai Chauraha",
+    "type": "highway",
+    "lat": 23.8369205,
+    "lng": 79.4465728,
+    "popularity": 1
+  },
+  {
+    "name": "Purana Thana Tiraha",
+    "type": "highway",
+    "lat": 23.836722,
+    "lng": 79.4450167,
+    "popularity": 1
+  },
+  {
+    "name": "Talkies Tiraha",
+    "type": "highway",
+    "lat": 23.8355901,
+    "lng": 79.4439243,
+    "popularity": 1
+  },
+  {
+    "name": "Singorgarh Fort",
+    "type": "attraction",
+    "lat": 23.5376457,
+    "lng": 79.7471139,
+    "popularity": 3
   }
 ]

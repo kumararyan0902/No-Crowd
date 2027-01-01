@@ -138,5 +138,33 @@
     "lat": 16.7822078,
     "lng": 81.8222267,
     "popularity": 1
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 16.8376938,
+    "lng": 82.0290458,
+    "popularity": 1
+  },
+  {
+    "name": "Konaseema",
+    "type": "attraction",
+    "lat": 16.5952773,
+    "lng": 81.9937252,
+    "popularity": 3
+  },
+  {
+    "name": "GMC Balayogi Stadium",
+    "type": "attraction",
+    "lat": 16.5982807,
+    "lng": 82.0116876,
+    "popularity": 2
+  },
+  {
+    "name": "Odalarevu Beach",
+    "type": "beach",
+    "lat": 16.4099232,
+    "lng": 81.9703672,
+    "popularity": 1
   }
 ]

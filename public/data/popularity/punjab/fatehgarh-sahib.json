@@ -152,5 +152,40 @@
     "lat": 30.6580546,
     "lng": 76.4153829,
     "popularity": 1
+  },
+  {
+    "name": "Mod",
+    "type": "highway",
+    "lat": 30.6434121,
+    "lng": 76.3971637,
+    "popularity": 2
+  },
+  {
+    "name": "Samosa junction",
+    "type": "highway",
+    "lat": 30.648189,
+    "lng": 76.3933847,
+    "popularity": 1
+  },
+  {
+    "name": "Dushera Ground",
+    "type": "attraction",
+    "lat": 30.6687267,
+    "lng": 76.290606,
+    "popularity": 3
+  },
+  {
+    "name": "Gurdwara Fatehgarh Sahib",
+    "type": "museum",
+    "lat": 30.6562904,
+    "lng": 76.3903461,
+    "popularity": 1
+  },
+  {
+    "name": "Gurudwara Shaheed Buga Sahib",
+    "type": "museum",
+    "lat": 30.6459257,
+    "lng": 76.3936018,
+    "popularity": 1
   }
 ]

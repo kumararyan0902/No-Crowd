@@ -82,5 +82,19 @@
     "lat": 27.5328898,
     "lng": 74.6729374,
     "popularity": 1
+  },
+  {
+    "name": "Market Rest Area",
+    "type": "market",
+    "lat": 27.2781977,
+    "lng": 74.4923573,
+    "popularity": 3
+  },
+  {
+    "name": "Naka Ki Dhani",
+    "type": "highway",
+    "lat": 27.0766855,
+    "lng": 75.1359379,
+    "popularity": 1
   }
 ]

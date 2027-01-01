@@ -2336,5 +2336,551 @@
     "type": "market",
     "name": "shopper's stop",
     "name_en": null
+  },
+  {
+    "lat": 22.5800666,
+    "lng": 88.4012962,
+    "type": "station",
+    "name": "Bengal Chemical",
+    "name_en": null
+  },
+  {
+    "lat": 22.6226485,
+    "lng": 88.4441966,
+    "type": "station",
+    "name": "Chinar Park",
+    "name_en": null
+  },
+  {
+    "lat": 22.6199578,
+    "lng": 88.4605209,
+    "type": "station",
+    "name": "Mangaldeep",
+    "name_en": null
+  },
+  {
+    "lat": 22.610765,
+    "lng": 88.4272938,
+    "type": "marketplace",
+    "name": "Baguiati market",
+    "name_en": null
+  },
+  {
+    "lat": 22.5591993,
+    "lng": 88.4951513,
+    "type": "mall",
+    "name": "Downtown Mall Block B",
+    "name_en": null
+  },
+  {
+    "lat": 22.5596469,
+    "lng": 88.4952712,
+    "type": "mall",
+    "name": "Downtown Mall Block C",
+    "name_en": null
+  },
+  {
+    "lat": 22.7605018,
+    "lng": 88.3702885,
+    "type": "highway",
+    "name": "Barrackpore Trunk Road",
+    "name_en": null
+  },
+  {
+    "lat": 23.0462037,
+    "lng": 88.8304307,
+    "type": "market",
+    "name": "Bazar Bongaon",
+    "name_en": null
+  },
+  {
+    "lat": 22.6260176,
+    "lng": 88.4180657,
+    "type": "market",
+    "name": "Bharat Petroleum",
+    "name_en": null
+  },
+  {
+    "lat": 22.6166434,
+    "lng": 88.4323628,
+    "type": "market",
+    "name": "Big Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 23.0384893,
+    "lng": 88.829214,
+    "type": "market",
+    "name": "Big Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 23.0445766,
+    "lng": 88.8333872,
+    "type": "market",
+    "name": "Bongaon Cloth Haat",
+    "name_en": null
+  },
+  {
+    "lat": 23.0448462,
+    "lng": 88.8290435,
+    "type": "market",
+    "name": "Caltex petrol pump",
+    "name_en": null
+  },
+  {
+    "lat": 22.5591449,
+    "lng": 88.4955319,
+    "type": "market",
+    "name": "Downtown Mall",
+    "name_en": null
+  },
+  {
+    "lat": 22.6273359,
+    "lng": 88.418388,
+    "type": "market",
+    "name": "Hindustan Petroleum",
+    "name_en": null
+  },
+  {
+    "lat": 22.6307707,
+    "lng": 88.4215644,
+    "type": "market",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 22.8373878,
+    "lng": 88.6070538,
+    "type": "market",
+    "name": "new market library",
+    "name_en": null
+  },
+  {
+    "lat": 23.0390689,
+    "lng": 88.828424,
+    "type": "market",
+    "name": "New market petrol pump",
+    "name_en": null
+  },
+  {
+    "lat": 22.5815341,
+    "lng": 88.4588287,
+    "type": "highway",
+    "name": "New Town Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 22.5732008,
+    "lng": 88.479706,
+    "type": "market",
+    "name": "NKDA Market Complex",
+    "name_en": null
+  },
+  {
+    "lat": 22.8361403,
+    "lng": 88.6073377,
+    "type": "market",
+    "name": "Shishu Uddyan, New Market",
+    "name_en": null
+  },
+  {
+    "lat": 22.8409047,
+    "lng": 88.653684,
+    "type": "highway",
+    "name": "1 Railgate More",
+    "name_en": null
+  },
+  {
+    "lat": 22.6192534,
+    "lng": 88.4643798,
+    "type": "highway",
+    "name": "Akankha More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7458167,
+    "lng": 88.519996,
+    "type": "highway",
+    "name": "Bamangachi Choumatha",
+    "name_en": null
+  },
+  {
+    "lat": 22.7817606,
+    "lng": 88.5750993,
+    "type": "highway",
+    "name": "Bira Choumatha",
+    "name_en": null
+  },
+  {
+    "lat": 22.6187242,
+    "lng": 88.3793002,
+    "type": "highway",
+    "name": "Chiria more",
+    "name_en": null
+  },
+  {
+    "lat": 22.659131,
+    "lng": 88.8572019,
+    "type": "highway",
+    "name": "Chowmatha Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 22.8592646,
+    "lng": 88.67324,
+    "type": "highway",
+    "name": "Chowngda More",
+    "name_en": null
+  },
+  {
+    "lat": 22.6072744,
+    "lng": 88.4264879,
+    "type": "highway",
+    "name": "College More",
+    "name_en": null
+  },
+  {
+    "lat": 22.723162,
+    "lng": 88.4784668,
+    "type": "highway",
+    "name": "Colony More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7113893,
+    "lng": 88.4754872,
+    "type": "highway",
+    "name": "Dakbunglow More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7675509,
+    "lng": 88.5329417,
+    "type": "highway",
+    "name": "Gangapur Choumatha",
+    "name_en": null
+  },
+  {
+    "lat": 22.7209726,
+    "lng": 88.4820136,
+    "type": "highway",
+    "name": "Haritala More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7247297,
+    "lng": 88.478989,
+    "type": "highway",
+    "name": "Hellabattala",
+    "name_en": null
+  },
+  {
+    "lat": 22.8518963,
+    "lng": 88.632836,
+    "type": "market",
+    "name": "Kalyangarh BAzar Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.9334383,
+    "lng": 88.4570839,
+    "type": "highway",
+    "name": "Kampa More",
+    "name_en": null
+  },
+  {
+    "lat": 22.6220238,
+    "lng": 88.4082695,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 22.8464304,
+    "lng": 88.6615258,
+    "type": "highway",
+    "name": "Nagarukhra Bypass",
+    "name_en": null
+  },
+  {
+    "lat": 22.8445136,
+    "lng": 88.6599402,
+    "type": "highway",
+    "name": "Nagarukhra More",
+    "name_en": null
+  },
+  {
+    "lat": 22.9176828,
+    "lng": 88.7202943,
+    "type": "highway",
+    "name": "Nagarukhra More -NH 112",
+    "name_en": null
+  },
+  {
+    "lat": 22.5785751,
+    "lng": 88.4716695,
+    "type": "highway",
+    "name": "Narkel Bagan",
+    "name_en": null
+  },
+  {
+    "lat": 22.8377085,
+    "lng": 88.6075862,
+    "type": "market",
+    "name": "New market",
+    "name_en": null
+  },
+  {
+    "lat": 22.8379177,
+    "lng": 88.6138346,
+    "type": "market",
+    "name": "New Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.7533558,
+    "lng": 88.519802,
+    "type": "market",
+    "name": "Notun Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.7582423,
+    "lng": 88.5239607,
+    "type": "market",
+    "name": "Notun Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.7652329,
+    "lng": 88.5546494,
+    "type": "highway",
+    "name": "Notun Rashtar More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7633185,
+    "lng": 88.3643043,
+    "type": "market",
+    "name": "Orderly Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.6053967,
+    "lng": 88.469252,
+    "type": "highway",
+    "name": "Owl More",
+    "name_en": null
+  },
+  {
+    "lat": 22.6079137,
+    "lng": 88.3934937,
+    "type": "market",
+    "name": "Patipukur Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 22.7239265,
+    "lng": 88.3867904,
+    "type": "market",
+    "name": "Rahara bazar bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 22.7758417,
+    "lng": 88.4999072,
+    "type": "highway",
+    "name": "Santoshpur More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7648115,
+    "lng": 88.3647445,
+    "type": "market",
+    "name": "Shanti Bazar Lane",
+    "name_en": null
+  },
+  {
+    "lat": 22.7699489,
+    "lng": 88.5220221,
+    "type": "highway",
+    "name": "Shibalaya More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7007773,
+    "lng": 88.374823,
+    "type": "highway",
+    "name": "Sodepur Traffic More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7599779,
+    "lng": 88.3704739,
+    "type": "highway",
+    "name": "south  junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.8049018,
+    "lng": 88.3706725,
+    "type": "market",
+    "name": "Store bazar",
+    "name_en": null
+  },
+  {
+    "lat": 22.6988115,
+    "lng": 88.3749529,
+    "type": "highway",
+    "name": "Swadeshi More",
+    "name_en": null
+  },
+  {
+    "lat": 23.0448646,
+    "lng": 88.8304812,
+    "type": "market",
+    "name": "Taw Bazar Footpath",
+    "name_en": null
+  },
+  {
+    "lat": 22.5747609,
+    "lng": 88.4337519,
+    "type": "highway",
+    "name": "College More",
+    "name_en": null
+  },
+  {
+    "lat": 22.5700203,
+    "lng": 88.4313691,
+    "type": "highway",
+    "name": "Infinity Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 22.6600135,
+    "lng": 88.8698019,
+    "type": "highway",
+    "name": "Rabindra Bhaban Chowmatha Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 22.5688142,
+    "lng": 88.4306226,
+    "type": "highway",
+    "name": "SDF More",
+    "name_en": null
+  },
+  {
+    "lat": 22.5688496,
+    "lng": 88.4334902,
+    "type": "highway",
+    "name": "Tea Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.5882909,
+    "lng": 88.4084549,
+    "type": "highway",
+    "name": "Tea Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.5718888,
+    "lng": 88.4321424,
+    "type": "highway",
+    "name": "Webel More",
+    "name_en": null
+  },
+  {
+    "lat": 22.8022006,
+    "lng": 88.3782265,
+    "type": "highway",
+    "name": "Charak Tala More",
+    "name_en": null
+  },
+  {
+    "lat": 22.6912524,
+    "lng": 88.3789994,
+    "type": "highway",
+    "name": "Gandhinagar More",
+    "name_en": null
+  },
+  {
+    "lat": 22.643894,
+    "lng": 88.4595662,
+    "type": "highway",
+    "name": "KATHI JUNCTION",
+    "name_en": null
+  },
+  {
+    "lat": 22.9307668,
+    "lng": 88.662278,
+    "type": "market",
+    "name": "Moraldanga-Tarangati Bazar Rd",
+    "name_en": null
+  },
+  {
+    "lat": 22.7702049,
+    "lng": 88.3432137,
+    "type": "market",
+    "name": "Sadar Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 22.6651679,
+    "lng": 88.4331833,
+    "type": "highway",
+    "name": "Tuki Taki More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7176324,
+    "lng": 88.4786922,
+    "type": "attraction",
+    "name": "Barasat District Sports Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 22.6034476,
+    "lng": 88.4664318,
+    "type": "park",
+    "name": "Eco Park",
+    "name_en": null
+  },
+  {
+    "lat": 22.5690415,
+    "lng": 88.4090249,
+    "type": "attraction",
+    "name": "Vivekananda Yuba Bharati Krirangan",
+    "name_en": null
+  },
+  {
+    "lat": 22.8383312,
+    "lng": 88.6111024,
+    "type": "attraction",
+    "name": "Ashoknagar 3no. Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 22.8553935,
+    "lng": 88.6313348,
+    "type": "attraction",
+    "name": "5 No. Pond",
+    "name_en": null
+  },
+  {
+    "lat": 22.6180976,
+    "lng": 88.4056768,
+    "type": "attraction",
+    "name": "Amal Dutta Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 22.8933242,
+    "lng": 88.4260732,
+    "type": "attraction",
+    "name": "Bankimanjali Stadium",
+    "name_en": null
   }
 ]

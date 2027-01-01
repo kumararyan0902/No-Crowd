@@ -194,5 +194,313 @@
     "lat": 29.1975958,
     "lng": 79.4922425,
     "popularity": 1
+  },
+  {
+    "name": "Central Hospital Tiraha",
+    "type": "highway",
+    "lat": 29.2223872,
+    "lng": 79.5060665,
+    "popularity": 3
+  },
+  {
+    "name": "Durga City Centre (DC)",
+    "type": "market",
+    "lat": 29.2290104,
+    "lng": 79.5302638,
+    "popularity": 3
+  },
+  {
+    "name": "Haldwani Mandi",
+    "type": "market",
+    "lat": 29.1957939,
+    "lng": 79.5208785,
+    "popularity": 3
+  },
+  {
+    "name": "Kaladhungi Chauraha",
+    "type": "highway",
+    "lat": 29.2235582,
+    "lng": 79.5031523,
+    "popularity": 3
+  },
+  {
+    "name": "Lal Danth Tiraha",
+    "type": "highway",
+    "lat": 29.2205532,
+    "lng": 79.5105292,
+    "popularity": 2
+  },
+  {
+    "name": "Mukhani Chauraha",
+    "type": "highway",
+    "lat": 29.217929,
+    "lng": 79.5185508,
+    "popularity": 2
+  },
+  {
+    "name": "Pili Kothi Tiraha",
+    "type": "highway",
+    "lat": 29.2197961,
+    "lng": 79.5124262,
+    "popularity": 2
+  },
+  {
+    "name": "Suyalbari- Market area",
+    "type": "market",
+    "lat": 29.5381132,
+    "lng": 79.5646931,
+    "popularity": 2
+  },
+  {
+    "name": "Unchapul Chauraha",
+    "type": "highway",
+    "lat": 29.2258479,
+    "lng": 79.497245,
+    "popularity": 2
+  },
+  {
+    "name": "Chandani Chowk Bhagirath",
+    "type": "highway",
+    "lat": 29.1496673,
+    "lng": 79.471858,
+    "popularity": 2
+  },
+  {
+    "name": "Chandani Chowk Garwal",
+    "type": "highway",
+    "lat": 29.1588399,
+    "lng": 79.4663971,
+    "popularity": 2
+  },
+  {
+    "name": "Chandani Chowk Ghurdaura",
+    "type": "highway",
+    "lat": 29.1633641,
+    "lng": 79.4857215,
+    "popularity": 2
+  },
+  {
+    "name": "Chandani Chowk Sanguri",
+    "type": "highway",
+    "lat": 29.1623828,
+    "lng": 79.4560233,
+    "popularity": 2
+  },
+  {
+    "name": "Chandni Chowk",
+    "type": "highway",
+    "lat": 29.3828879,
+    "lng": 79.4637171,
+    "popularity": 2
+  },
+  {
+    "name": "Devalchaur Chauraha",
+    "type": "highway",
+    "lat": 29.1932661,
+    "lng": 79.5090989,
+    "popularity": 2
+  },
+  {
+    "name": "Fatehpur Chawk",
+    "type": "highway",
+    "lat": 29.2462646,
+    "lng": 79.4564364,
+    "popularity": 1
+  },
+  {
+    "name": "Ganna Centre Chauraha",
+    "type": "highway",
+    "lat": 29.1578249,
+    "lng": 79.4806202,
+    "popularity": 1
+  },
+  {
+    "name": "Guru Gobind Singh Ji Chawk",
+    "type": "highway",
+    "lat": 29.2156775,
+    "lng": 79.5287401,
+    "popularity": 1
+  },
+  {
+    "name": "Haripur Jamansingh Chauraha",
+    "type": "highway",
+    "lat": 29.1543211,
+    "lng": 79.4724983,
+    "popularity": 1
+  },
+  {
+    "name": "Kaladhungi Tiraha",
+    "type": "highway",
+    "lat": 29.2931328,
+    "lng": 79.3383248,
+    "popularity": 1
+  },
+  {
+    "name": "Kathgharia Chauraha",
+    "type": "highway",
+    "lat": 29.2348309,
+    "lng": 79.4793069,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Gate",
+    "type": "highway",
+    "lat": 29.194971,
+    "lng": 79.5242994,
+    "popularity": 1
+  },
+  {
+    "name": "Panchayat Ghar Tiraha",
+    "type": "highway",
+    "lat": 29.1713986,
+    "lng": 79.4885538,
+    "popularity": 1
+  },
+  {
+    "name": "Sindhi Chauraha",
+    "type": "highway",
+    "lat": 29.2122247,
+    "lng": 79.5281662,
+    "popularity": 1
+  },
+  {
+    "name": "Tikonia",
+    "type": "highway",
+    "lat": 29.2233771,
+    "lng": 79.5305091,
+    "popularity": 1
+  },
+  {
+    "name": "Transport Nagar Gate 1",
+    "type": "highway",
+    "lat": 29.1942138,
+    "lng": 79.5101288,
+    "popularity": 1
+  },
+  {
+    "name": "Transport Nagar Gate 2",
+    "type": "highway",
+    "lat": 29.1936309,
+    "lng": 79.5096695,
+    "popularity": 1
+  },
+  {
+    "name": "Chharayal Chauraha",
+    "type": "highway",
+    "lat": 29.1972564,
+    "lng": 79.4859234,
+    "popularity": 1
+  },
+  {
+    "name": "Dhan Mill Tiraha",
+    "type": "highway",
+    "lat": 29.2049697,
+    "lng": 79.5059936,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Madir Chauraha",
+    "type": "highway",
+    "lat": 29.2213025,
+    "lng": 79.4988399,
+    "popularity": 1
+  },
+  {
+    "name": "Kamalwaganja Chauraha",
+    "type": "highway",
+    "lat": 29.2134713,
+    "lng": 79.4553999,
+    "popularity": 1
+  },
+  {
+    "name": "L.S. Square",
+    "type": "highway",
+    "lat": 29.2043625,
+    "lng": 79.4827038,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Bypass Road",
+    "type": "market",
+    "lat": 29.193135,
+    "lng": 79.5148619,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Road",
+    "type": "market",
+    "lat": 29.19453,
+    "lng": 79.5152746,
+    "popularity": 1
+  },
+  {
+    "name": "Neem Ke Ped Ka Chauraha",
+    "type": "highway",
+    "lat": 29.20682,
+    "lng": 79.5027575,
+    "popularity": 1
+  },
+  {
+    "name": "Panchakki Chauraha",
+    "type": "highway",
+    "lat": 29.24158,
+    "lng": 79.5291055,
+    "popularity": 1
+  },
+  {
+    "name": "Prempur Loshgyani Chauraha",
+    "type": "highway",
+    "lat": 29.1899018,
+    "lng": 79.4791173,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Bazar Road",
+    "type": "market",
+    "lat": 29.2145424,
+    "lng": 79.5316452,
+    "popularity": 1
+  },
+  {
+    "name": "S Bend Gas Godam Road",
+    "type": "highway",
+    "lat": 29.2083459,
+    "lng": 79.4942575,
+    "popularity": 1
+  },
+  {
+    "name": "Vasundhara Banquet Hall Chauraha",
+    "type": "highway",
+    "lat": 29.2016792,
+    "lng": 79.4784185,
+    "popularity": 1
+  },
+  {
+    "name": "Chaufala Chauraha",
+    "type": "highway",
+    "lat": 29.2372333,
+    "lng": 79.5108526,
+    "popularity": 1
+  },
+  {
+    "name": "District Sports Stadium Haldium",
+    "type": "attraction",
+    "lat": 29.2166622,
+    "lng": 79.5279908,
+    "popularity": 3
+  },
+  {
+    "name": "Nainital Stadium",
+    "type": "attraction",
+    "lat": 29.3907711,
+    "lng": 79.4544082,
+    "popularity": 2
+  },
+  {
+    "name": "Dhokaney Falls",
+    "type": "attraction",
+    "lat": 29.5287447,
+    "lng": 79.5706599,
+    "popularity": 2
   }
 ]

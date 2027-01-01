@@ -54,5 +54,19 @@
     "lat": 26.1174243,
     "lng": 83.6898213,
     "popularity": 1
+  },
+  {
+    "name": "New Sabji Mandi",
+    "type": "market",
+    "lat": 25.9625689,
+    "lng": 83.5731218,
+    "popularity": 3
+  },
+  {
+    "name": "Tiwaripur",
+    "type": "highway",
+    "lat": 26.1799675,
+    "lng": 83.4961679,
+    "popularity": 1
   }
 ]

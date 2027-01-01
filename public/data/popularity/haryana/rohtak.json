@@ -124,5 +124,40 @@
     "lat": 28.8849369,
     "lng": 76.6348624,
     "popularity": 1
+  },
+  {
+    "name": "Market Parking",
+    "type": "market",
+    "lat": 28.8976426,
+    "lng": 76.6290183,
+    "popularity": 2
+  },
+  {
+    "name": "Medical Mor",
+    "type": "highway",
+    "lat": 28.8875035,
+    "lng": 76.6099066,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 28.8975077,
+    "lng": 76.5922917,
+    "popularity": 1
+  },
+  {
+    "name": "mata darwaja chowk",
+    "type": "highway",
+    "lat": 28.9035924,
+    "lng": 76.5730541,
+    "popularity": 1
+  },
+  {
+    "name": "Chhoturam Stadium",
+    "type": "attraction",
+    "lat": 28.8951182,
+    "lng": 76.6145572,
+    "popularity": 3
   }
 ]

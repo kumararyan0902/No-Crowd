@@ -5535,5 +5535,656 @@
     "type": "beach",
     "name": "trikkanad beach",
     "name_en": null
+  },
+  {
+    "lat": 12.3056736,
+    "lng": 75.0970068,
+    "type": "bus_station",
+    "name": "Kanhangad Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.2145096,
+    "lng": 75.1597386,
+    "type": "marketplace",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.256421,
+    "lng": 75.1315103,
+    "type": "bus_station",
+    "name": "Nileshwar Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.1892985,
+    "lng": 75.1689918,
+    "type": "market",
+    "name": "Fish Market Building",
+    "name_en": null
+  },
+  {
+    "lat": 12.2269042,
+    "lng": 75.1574916,
+    "type": "market",
+    "name": "Kovval Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.7451528,
+    "lng": 74.8852531,
+    "type": "market",
+    "name": "Kunjathur Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.4680834,
+    "lng": 75.0079612,
+    "type": "market",
+    "name": "Melparamb Fish market",
+    "name_en": null
+  },
+  {
+    "lat": 12.5153019,
+    "lng": 75.0228656,
+    "type": "highway",
+    "name": "Naimarmoola Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5104344,
+    "lng": 75.0360629,
+    "type": "highway",
+    "name": "Nalamile Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.412208,
+    "lng": 75.0927317,
+    "type": "market",
+    "name": "Petrol Station, Periya Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 12.7517528,
+    "lng": 74.951735,
+    "type": "marketplace",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.4050351,
+    "lng": 75.0658256,
+    "type": "market",
+    "name": "chirutheti shop",
+    "name_en": null
+  },
+  {
+    "lat": 12.3699539,
+    "lng": 75.2452602,
+    "type": "market",
+    "name": "Fish market",
+    "name_en": null
+  },
+  {
+    "lat": 12.2165074,
+    "lng": 75.1613359,
+    "type": "market",
+    "name": "Margin Free Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.5027565,
+    "lng": 74.991493,
+    "type": "market",
+    "name": "Supplyco market",
+    "name_en": null
+  },
+  {
+    "lat": 12.4051666,
+    "lng": 75.0657043,
+    "type": "market",
+    "name": "tailor shop",
+    "name_en": null
+  },
+  {
+    "lat": 12.5882569,
+    "lng": 75.0734972,
+    "type": "highway",
+    "name": "Badiyadka Main Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.7482882,
+    "lng": 74.9381586,
+    "type": "highway",
+    "name": "Bakery Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5016048,
+    "lng": 75.2676581,
+    "type": "highway",
+    "name": "Bandadka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5580671,
+    "lng": 74.974762,
+    "type": "highway",
+    "name": "Bedradukka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5877109,
+    "lng": 75.0231752,
+    "type": "highway",
+    "name": "Bela Church Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5557915,
+    "lng": 75.0699816,
+    "type": "highway",
+    "name": "Charladka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.3224267,
+    "lng": 75.3580056,
+    "type": "highway",
+    "name": "Chittarikkal Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.5383644,
+    "lng": 74.975456,
+    "type": "highway",
+    "name": "Chowki Kunnil Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5157673,
+    "lng": 75.0099915,
+    "type": "highway",
+    "name": "CTM Square",
+    "name_en": null
+  },
+  {
+    "lat": 12.3602323,
+    "lng": 75.1117156,
+    "type": "highway",
+    "name": "edamunda",
+    "name_en": null
+  },
+  {
+    "lat": 12.5535032,
+    "lng": 75.0946949,
+    "type": "highway",
+    "name": "Gelly Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.7059853,
+    "lng": 74.9027285,
+    "type": "highway",
+    "name": "Hosangadi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.4397569,
+    "lng": 75.0249603,
+    "type": "highway",
+    "name": "Jijus Juice Junction Udma 4.1 (14)",
+    "name_en": null
+  },
+  {
+    "lat": 12.25378,
+    "lng": 75.1193096,
+    "type": "highway",
+    "name": "Kanichira, Meethalekkavu Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.3686595,
+    "lng": 75.1329464,
+    "type": "highway",
+    "name": "moonamile",
+    "name_en": null
+  },
+  {
+    "lat": 12.7795136,
+    "lng": 74.9414107,
+    "type": "highway",
+    "name": "Moorugoli",
+    "name_en": null
+  },
+  {
+    "lat": 12.7372015,
+    "lng": 74.930311,
+    "type": "highway",
+    "name": "Morathana Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5036146,
+    "lng": 74.9928909,
+    "type": "highway",
+    "name": "OLD Press Club junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.562061,
+    "lng": 75.1996269,
+    "type": "highway",
+    "name": "Padiyathaduka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.4020225,
+    "lng": 75.3247332,
+    "type": "highway",
+    "name": "Pady Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5472179,
+    "lng": 74.9800549,
+    "type": "highway",
+    "name": "Periyaduka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.6579083,
+    "lng": 75.0140324,
+    "type": "highway",
+    "name": "Permude Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.6819966,
+    "lng": 74.908094,
+    "type": "highway",
+    "name": "Pichilampara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.4383089,
+    "lng": 75.0246313,
+    "type": "highway",
+    "name": "Udma",
+    "name_en": null
+  },
+  {
+    "lat": 12.4071768,
+    "lng": 75.0664902,
+    "type": "market",
+    "name": "chatuthi mash shop",
+    "name_en": null
+  },
+  {
+    "lat": 12.3605811,
+    "lng": 75.1865715,
+    "type": "market",
+    "name": "Mannencherry Building",
+    "name_en": null
+  },
+  {
+    "lat": 12.3968113,
+    "lng": 75.0556091,
+    "type": "highway",
+    "name": "Aalintady",
+    "name_en": null
+  },
+  {
+    "lat": 12.2588664,
+    "lng": 75.1367877,
+    "type": "highway",
+    "name": "Akshaya Centre, Convent Junction Perole",
+    "name_en": null
+  },
+  {
+    "lat": 12.5469909,
+    "lng": 75.2230025,
+    "type": "highway",
+    "name": "Balanadukka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.1992532,
+    "lng": 75.1856466,
+    "type": "highway",
+    "name": "Bus stop Vellachal junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5003633,
+    "lng": 74.9873226,
+    "type": "market",
+    "name": "Chakkara Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 12.2262356,
+    "lng": 75.1974903,
+    "type": "highway",
+    "name": "Chembrakanam",
+    "name_en": null
+  },
+  {
+    "lat": 12.2164858,
+    "lng": 75.1624993,
+    "type": "highway",
+    "name": "Cheruvathur Bus stand Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.7001535,
+    "lng": 74.9463964,
+    "type": "highway",
+    "name": "Chigurupade Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.7546853,
+    "lng": 74.9529316,
+    "type": "highway",
+    "name": "Dharma Nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.4140847,
+    "lng": 75.1815707,
+    "type": "highway",
+    "name": "Erumakkulam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.2489165,
+    "lng": 75.1132692,
+    "type": "highway",
+    "name": "Kanichira Meethalekkavu Road Entry",
+    "name_en": null
+  },
+  {
+    "lat": 12.4086417,
+    "lng": 75.1614262,
+    "type": "highway",
+    "name": "Kappathikkal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.2657968,
+    "lng": 75.1896047,
+    "type": "highway",
+    "name": "Kayyoor Udayagiri",
+    "name_en": null
+  },
+  {
+    "lat": 12.218264,
+    "lng": 75.1624327,
+    "type": "highway",
+    "name": "Kayyur junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.7675891,
+    "lng": 74.9055833,
+    "type": "highway",
+    "name": "Kedumbady",
+    "name_en": null
+  },
+  {
+    "lat": 12.5529101,
+    "lng": 75.0371836,
+    "type": "highway",
+    "name": "Kollangana Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.3063524,
+    "lng": 75.3287816,
+    "type": "highway",
+    "name": "Mandapam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.6593233,
+    "lng": 75.027828,
+    "type": "highway",
+    "name": "Mangaladka Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.1936707,
+    "lng": 75.1272798,
+    "type": "highway",
+    "name": "Mavilakadappuram",
+    "name_en": null
+  },
+  {
+    "lat": 12.4995626,
+    "lng": 74.987056,
+    "type": "highway",
+    "name": "Moulavi Book Depot - Traffic Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.2419242,
+    "lng": 75.193354,
+    "type": "highway",
+    "name": "Mundyathal",
+    "name_en": null
+  },
+  {
+    "lat": 12.4399029,
+    "lng": 75.02967,
+    "type": "highway",
+    "name": "Nalamvadukkal",
+    "name_en": null
+  },
+  {
+    "lat": 12.3843432,
+    "lng": 75.1108399,
+    "type": "highway",
+    "name": "Narkkolam",
+    "name_en": null
+  },
+  {
+    "lat": 12.2559917,
+    "lng": 75.2180771,
+    "type": "highway",
+    "name": "Nhandadimukke",
+    "name_en": null
+  },
+  {
+    "lat": 12.2698805,
+    "lng": 75.26043,
+    "type": "highway",
+    "name": "Pallipara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5037575,
+    "lng": 75.2051482,
+    "type": "highway",
+    "name": "Parappa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5740484,
+    "lng": 74.9641029,
+    "type": "highway",
+    "name": "Peral Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.6153148,
+    "lng": 75.0218783,
+    "type": "highway",
+    "name": "Ponnangala Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.1294969,
+    "lng": 75.186182,
+    "type": "highway",
+    "name": "regulator um bridge road Thalichalam",
+    "name_en": null
+  },
+  {
+    "lat": 12.5037185,
+    "lng": 74.987549,
+    "type": "highway",
+    "name": "Student Book Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.5037658,
+    "lng": 74.9899057,
+    "type": "highway",
+    "name": "Student's Book Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.143785,
+    "lng": 75.1822443,
+    "type": "highway",
+    "name": "Thankayam Mukku",
+    "name_en": null
+  },
+  {
+    "lat": 12.4196833,
+    "lng": 75.165638,
+    "type": "highway",
+    "name": "Thanniyadi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.499552,
+    "lng": 74.9868778,
+    "type": "highway",
+    "name": "Traffic Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.6162856,
+    "lng": 75.0276649,
+    "type": "highway",
+    "name": "Urumi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.1991798,
+    "lng": 75.185548,
+    "type": "highway",
+    "name": "Vellachal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.4389126,
+    "lng": 75.2530956,
+    "type": "highway",
+    "name": "Adakam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.3626144,
+    "lng": 75.1035445,
+    "type": "highway",
+    "name": "junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.248853,
+    "lng": 75.1442857,
+    "type": "highway",
+    "name": "Kunhipulikkal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.3090657,
+    "lng": 75.0946336,
+    "type": "attraction",
+    "name": "Hosdurg Fort",
+    "name_en": null
+  },
+  {
+    "lat": 12.4697058,
+    "lng": 75.0032057,
+    "type": "attraction",
+    "name": "Chandragiri fort",
+    "name_en": null
+  },
+  {
+    "lat": 12.3444652,
+    "lng": 75.1131719,
+    "type": "attraction",
+    "name": "Ajanur Grama Panchayath Mini Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.190022,
+    "lng": 75.1683455,
+    "type": "attraction",
+    "name": "Kalikadavu ministadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.3332129,
+    "lng": 75.0734443,
+    "type": "attraction",
+    "name": "Super star mini stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.5246632,
+    "lng": 75.0144927,
+    "type": "attraction",
+    "name": "Kasaragod Muncipal Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.1429493,
+    "lng": 75.1763006,
+    "type": "attraction",
+    "name": "ministadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.2635719,
+    "lng": 75.1546151,
+    "type": "attraction",
+    "name": "Nileswaram EMS Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.647608,
+    "lng": 75.0989237,
+    "type": "attraction",
+    "name": "Bajakudlu Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.3808364,
+    "lng": 75.1012121,
+    "type": "attraction",
+    "name": "Coral Aquarium & Fishes",
+    "name_en": null
+  },
+  {
+    "lat": 12.4293005,
+    "lng": 75.024082,
+    "type": "attraction",
+    "name": "kickoff turf stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.5376236,
+    "lng": 75.1602295,
+    "type": "attraction",
+    "name": "Panchayath Ground",
+    "name_en": null
   }
 ]

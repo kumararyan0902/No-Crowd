@@ -2021,5 +2021,362 @@
     "type": "bus_station",
     "name": "Тупик",
     "name_en": null
+  },
+  {
+    "lat": 15.2099932,
+    "lng": 73.934103,
+    "type": "market",
+    "name": "Caravela Beach Resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.1756249,
+    "lng": 73.9462562,
+    "type": "market",
+    "name": "Radison Blu",
+    "name_en": null
+  },
+  {
+    "lat": 15.4087365,
+    "lng": 73.9922507,
+    "type": "highway",
+    "name": "Belgaum - Panaji Highway",
+    "name_en": null
+  },
+  {
+    "lat": 15.4552841,
+    "lng": 73.9662109,
+    "type": "highway",
+    "name": "Belgaum - Panaji Highway",
+    "name_en": null
+  },
+  {
+    "lat": 15.37317,
+    "lng": 74.0108176,
+    "type": "highway",
+    "name": "Bythakol Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.3990781,
+    "lng": 73.8328261,
+    "type": "highway",
+    "name": "Chicalim Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.2690525,
+    "lng": 73.9479312,
+    "type": "highway",
+    "name": "Pedda Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.264707,
+    "lng": 73.977901,
+    "type": "highway",
+    "name": "Rawanfond Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.2854284,
+    "lng": 73.958029,
+    "type": "marketplace",
+    "name": "Margao Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.2133892,
+    "lng": 73.9784332,
+    "type": "market",
+    "name": "Exhibition Grounds",
+    "name_en": null
+  },
+  {
+    "lat": 15.28591,
+    "lng": 73.9582662,
+    "type": "market",
+    "name": "Margao Market Parking Lot",
+    "name_en": null
+  },
+  {
+    "lat": 15.2260315,
+    "lng": 73.9306693,
+    "type": "market",
+    "name": "The Zuri Whitesands Ressort",
+    "name_en": null
+  },
+  {
+    "lat": 15.3905721,
+    "lng": 73.810707,
+    "type": "market",
+    "name": "Baina Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.4133855,
+    "lng": 73.988471,
+    "type": "highway",
+    "name": "Belgaum - Panaji Highway",
+    "name_en": null
+  },
+  {
+    "lat": 15.398448,
+    "lng": 73.814549,
+    "type": "highway",
+    "name": "Bread & More",
+    "name_en": null
+  },
+  {
+    "lat": 15.4559139,
+    "lng": 73.9667901,
+    "type": "highway",
+    "name": "Cuncoliem CIrcle",
+    "name_en": null
+  },
+  {
+    "lat": 15.2092661,
+    "lng": 73.9910264,
+    "type": "highway",
+    "name": "Food junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.2399387,
+    "lng": 74.0218018,
+    "type": "highway",
+    "name": "Guddi",
+    "name_en": null
+  },
+  {
+    "lat": 15.3967802,
+    "lng": 73.806345,
+    "type": "highway",
+    "name": "IOC Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.4089702,
+    "lng": 73.7947486,
+    "type": "highway",
+    "name": "Sada Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.3711662,
+    "lng": 73.9267231,
+    "type": "highway",
+    "name": "Titan Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.319846,
+    "lng": 73.9838882,
+    "type": "highway",
+    "name": "Uzro Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.3856016,
+    "lng": 73.8195856,
+    "type": "highway",
+    "name": "Varunapuri Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.397899,
+    "lng": 73.812483,
+    "type": "highway",
+    "name": "Vasco Square",
+    "name_en": null
+  },
+  {
+    "lat": 15.399947,
+    "lng": 73.814266,
+    "type": "highway",
+    "name": "Z Square Complex",
+    "name_en": null
+  },
+  {
+    "lat": 15.2056734,
+    "lng": 73.9378811,
+    "type": "market",
+    "name": "Colonia José Menino",
+    "name_en": null
+  },
+  {
+    "lat": 15.1749044,
+    "lng": 73.9436357,
+    "type": "market",
+    "name": "Dona Sylvia Resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.2136003,
+    "lng": 73.9357568,
+    "type": "market",
+    "name": "OS By The Sea",
+    "name_en": null
+  },
+  {
+    "lat": 15.2171725,
+    "lng": 73.9323101,
+    "type": "market",
+    "name": "The Windflower Resort",
+    "name_en": null
+  },
+  {
+    "lat": 15.218942,
+    "lng": 73.9334386,
+    "type": "market",
+    "name": "Villa by the Sea",
+    "name_en": null
+  },
+  {
+    "lat": 15.3486128,
+    "lng": 73.893538,
+    "type": "highway",
+    "name": "Caji Square Family rest",
+    "name_en": null
+  },
+  {
+    "lat": 15.3486175,
+    "lng": 73.8935647,
+    "type": "highway",
+    "name": "Caji Square Family restoran",
+    "name_en": null
+  },
+  {
+    "lat": 15.2765302,
+    "lng": 73.9145495,
+    "type": "highway",
+    "name": "Colva Beach Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.2779146,
+    "lng": 73.9209878,
+    "type": "highway",
+    "name": "Colva Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.2783979,
+    "lng": 73.9267733,
+    "type": "highway",
+    "name": "Colva Police Station Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.2711098,
+    "lng": 73.9597318,
+    "type": "market",
+    "name": "Margao Market",
+    "name_en": null
+  },
+  {
+    "lat": 15.260994,
+    "lng": 73.9302363,
+    "type": "highway",
+    "name": "Maria Hall Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.4003322,
+    "lng": 74.0082955,
+    "type": "market",
+    "name": "Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.259683,
+    "lng": 73.9259451,
+    "type": "highway",
+    "name": "Much More",
+    "name_en": null
+  },
+  {
+    "lat": 15.3947078,
+    "lng": 74.0021574,
+    "type": "highway",
+    "name": "Tisk",
+    "name_en": null
+  },
+  {
+    "lat": 15.308322,
+    "lng": 73.92992,
+    "type": "highway",
+    "name": "Oscar's Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.2581432,
+    "lng": 74.0549606,
+    "type": "attraction",
+    "name": "Chandor Excavated Site",
+    "name_en": null
+  },
+  {
+    "lat": 15.412715,
+    "lng": 73.9893728,
+    "type": "attraction",
+    "name": "Farmagudi Shivaji Fort",
+    "name_en": null
+  },
+  {
+    "lat": 15.289522,
+    "lng": 73.96236,
+    "type": "attraction",
+    "name": "Pandit Jawaharlal Nehru Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 15.4006173,
+    "lng": 73.8151825,
+    "type": "attraction",
+    "name": "Tilak Maidan",
+    "name_en": null
+  },
+  {
+    "lat": 15.4121196,
+    "lng": 73.794437,
+    "type": "attraction",
+    "name": "Mormugão Fort",
+    "name_en": null
+  },
+  {
+    "lat": 15.4604858,
+    "lng": 74.0128956,
+    "type": "attraction",
+    "name": "Nilesh Nayak Memorial",
+    "name_en": null
+  },
+  {
+    "lat": 15.3090755,
+    "lng": 74.0049512,
+    "type": "attraction",
+    "name": "Rachol Fort",
+    "name_en": null
+  },
+  {
+    "lat": 15.314908,
+    "lng": 73.9857382,
+    "type": "attraction",
+    "name": "Raia Sports Ground",
+    "name_en": null
+  },
+  {
+    "lat": 15.2667148,
+    "lng": 73.9639468,
+    "type": "attraction",
+    "name": "Rajendra Prasad Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 15.3834701,
+    "lng": 73.9290395,
+    "type": "attraction",
+    "name": "Kesarvale Spring",
+    "name_en": null
   }
 ]

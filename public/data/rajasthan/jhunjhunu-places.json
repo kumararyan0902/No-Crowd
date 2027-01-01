@@ -719,5 +719,47 @@
     "type": "attraction",
     "name": "Vishwanath Goenka Haveli",
     "name_en": null
+  },
+  {
+    "lat": 28.3610878,
+    "lng": 75.6052905,
+    "type": "highway",
+    "name": "Bhagat Singh Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.0000871,
+    "lng": 75.7862846,
+    "type": "market",
+    "name": "Main Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.0928335,
+    "lng": 75.8331389,
+    "type": "highway",
+    "name": "Narnaul Mod",
+    "name_en": null
+  },
+  {
+    "lat": 27.7309171,
+    "lng": 75.4721983,
+    "type": "market",
+    "name": "Sabji Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.1264746,
+    "lng": 75.3949504,
+    "type": "attraction",
+    "name": "Khetri Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.1136371,
+    "lng": 75.3769374,
+    "type": "attraction",
+    "name": "Savaran Jayanti Stadium",
+    "name_en": null
   }
 ]

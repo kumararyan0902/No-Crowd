@@ -411,5 +411,54 @@
     "type": "market",
     "name": "vegetable Market",
     "name_en": null
+  },
+  {
+    "lat": 26.7362935,
+    "lng": 83.4549858,
+    "type": "airport",
+    "name": "Gorakhpur Airport",
+    "name_en": null
+  },
+  {
+    "lat": 26.7470807,
+    "lng": 83.3731574,
+    "type": "highway",
+    "name": "Ambedkar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.7454765,
+    "lng": 83.3797854,
+    "type": "highway",
+    "name": "Chatrasangh Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.7461166,
+    "lng": 83.3518574,
+    "type": "market",
+    "name": "Hindi Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.7250959,
+    "lng": 83.3967117,
+    "type": "park",
+    "name": "Nauka Vihar",
+    "name_en": null
+  },
+  {
+    "lat": 26.7317395,
+    "lng": 83.4377596,
+    "type": "attraction",
+    "name": "MMMUT Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.7571059,
+    "lng": 83.3789799,
+    "type": "attraction",
+    "name": "regional stadium",
+    "name_en": null
   }
 ]

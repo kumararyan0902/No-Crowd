@@ -124,5 +124,61 @@
     "lat": 31.5382114,
     "lng": 75.9103509,
     "popularity": 1
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 31.7410142,
+    "lng": 75.7540954,
+    "popularity": 3
+  },
+  {
+    "name": "Bheem Sweets",
+    "type": "highway",
+    "lat": 31.5270297,
+    "lng": 75.8966609,
+    "popularity": 2
+  },
+  {
+    "name": "Main Bazaar",
+    "type": "market",
+    "lat": 31.7415392,
+    "lng": 75.7543363,
+    "popularity": 2
+  },
+  {
+    "name": "Shimla Pahari rotary",
+    "type": "highway",
+    "lat": 31.5328064,
+    "lng": 75.9196123,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Shakti Market",
+    "type": "market",
+    "lat": 31.7420899,
+    "lng": 75.7549604,
+    "popularity": 1
+  },
+  {
+    "name": "Phagwara Chiwk",
+    "type": "highway",
+    "lat": 31.5324123,
+    "lng": 75.905408,
+    "popularity": 1
+  },
+  {
+    "name": "Garh",
+    "type": "attraction",
+    "lat": 31.7433226,
+    "lng": 75.7541558,
+    "popularity": 2
+  },
+  {
+    "name": "Lajwanti Stadium",
+    "type": "attraction",
+    "lat": 31.5430077,
+    "lng": 75.9014583,
+    "popularity": 1
   }
 ]

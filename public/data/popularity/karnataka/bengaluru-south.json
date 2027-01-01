@@ -152,5 +152,54 @@
     "lat": 13.0423067,
     "lng": 77.2981171,
     "popularity": 1
+  },
+  {
+    "name": "D T Ramu Circle",
+    "type": "highway",
+    "lat": 12.6569236,
+    "lng": 77.2042101,
+    "popularity": 2
+  },
+  {
+    "name": "Tore Bekuppe Circle",
+    "type": "highway",
+    "lat": 12.5084384,
+    "lng": 77.4263293,
+    "popularity": 1
+  },
+  {
+    "name": "Sugganahalli Circle",
+    "type": "highway",
+    "lat": 12.8009975,
+    "lng": 77.314647,
+    "popularity": 1
+  },
+  {
+    "name": "Kabbaldurga Fort",
+    "type": "attraction",
+    "lat": 12.4983395,
+    "lng": 77.2951528,
+    "popularity": 3
+  },
+  {
+    "name": "Jnana Vikas College Grounds",
+    "type": "attraction",
+    "lat": 12.8000904,
+    "lng": 77.3954033,
+    "popularity": 2
+  },
+  {
+    "name": "Chunchi Falls",
+    "type": "attraction",
+    "lat": 12.3515083,
+    "lng": 77.4459464,
+    "popularity": 1
+  },
+  {
+    "name": "Mekedatu",
+    "type": "attraction",
+    "lat": 12.2584997,
+    "lng": 77.4475194,
+    "popularity": 1
   }
 ]

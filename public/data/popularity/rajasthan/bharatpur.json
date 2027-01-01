@@ -145,5 +145,40 @@
     "lat": 27.2159962,
     "lng": 77.4954218,
     "popularity": 1
+  },
+  {
+    "name": "Krishi Mandi",
+    "type": "market",
+    "lat": 26.9867927,
+    "lng": 77.5858986,
+    "popularity": 1
+  },
+  {
+    "name": "New Mandi",
+    "type": "market",
+    "lat": 27.2306201,
+    "lng": 77.4973897,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Ganj Mandi Park",
+    "type": "market",
+    "lat": 26.9099026,
+    "lng": 77.2941291,
+    "popularity": 1
+  },
+  {
+    "name": "Lohagarh Fort",
+    "type": "attraction",
+    "lat": 27.2204194,
+    "lng": 77.4952606,
+    "popularity": 3
+  },
+  {
+    "name": "Lohagarh Stadium",
+    "type": "attraction",
+    "lat": 27.2085634,
+    "lng": 77.47289,
+    "popularity": 2
   }
 ]

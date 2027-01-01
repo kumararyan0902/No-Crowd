@@ -173,5 +173,82 @@
     "lat": 16.8191637,
     "lng": 75.7214671,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Circle",
+    "type": "highway",
+    "lat": 16.8286474,
+    "lng": 75.7189182,
+    "popularity": 3
+  },
+  {
+    "name": "Athani Road",
+    "type": "highway",
+    "lat": 16.8410254,
+    "lng": 75.5203499,
+    "popularity": 2
+  },
+  {
+    "name": "Basaveshwara Circle",
+    "type": "highway",
+    "lat": 16.828614,
+    "lng": 75.7178408,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 16.829189,
+    "lng": 75.7143665,
+    "popularity": 1
+  },
+  {
+    "name": "Babaleshwara Naka",
+    "type": "highway",
+    "lat": 16.8282462,
+    "lng": 75.7067229,
+    "popularity": 1
+  },
+  {
+    "name": "Bagalkot cross",
+    "type": "highway",
+    "lat": 16.8229838,
+    "lng": 75.7184118,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. More's Multispeciality Dental Clinic",
+    "type": "highway",
+    "lat": 16.8519604,
+    "lng": 75.7123251,
+    "popularity": 1
+  },
+  {
+    "name": "Hotel Lucky Pune Junction",
+    "type": "highway",
+    "lat": 16.5683358,
+    "lng": 75.9665787,
+    "popularity": 1
+  },
+  {
+    "name": "Meenakshi Chowk",
+    "type": "highway",
+    "lat": 16.8277541,
+    "lng": 75.7122496,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Stadium",
+    "type": "attraction",
+    "lat": 16.8297445,
+    "lng": 75.7224407,
+    "popularity": 3
+  },
+  {
+    "name": "Archaelogical Museum",
+    "type": "museum",
+    "lat": 16.8287957,
+    "lng": 75.7358435,
+    "popularity": 2
   }
 ]

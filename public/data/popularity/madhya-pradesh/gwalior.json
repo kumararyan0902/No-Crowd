@@ -187,5 +187,103 @@
     "lat": 26.2015547,
     "lng": 78.1436657,
     "popularity": 1
+  },
+  {
+    "name": "Big Bazaar",
+    "type": "market",
+    "lat": 26.2090985,
+    "lng": 78.1661788,
+    "popularity": 3
+  },
+  {
+    "name": "Hanuman Chauraha",
+    "type": "highway",
+    "lat": 26.2057185,
+    "lng": 78.1462529,
+    "popularity": 2
+  },
+  {
+    "name": "Maharani LaxhmiBai Marg",
+    "type": "highway",
+    "lat": 26.2120399,
+    "lng": 78.1700528,
+    "popularity": 2
+  },
+  {
+    "name": "Padaav Pul",
+    "type": "highway",
+    "lat": 26.2124048,
+    "lng": 78.1771016,
+    "popularity": 2
+  },
+  {
+    "name": "Subhash Market",
+    "type": "market",
+    "lat": 26.1997782,
+    "lng": 78.1474566,
+    "popularity": 1
+  },
+  {
+    "name": "Victoria Market",
+    "type": "market",
+    "lat": 26.1985421,
+    "lng": 78.148462,
+    "popularity": 1
+  },
+  {
+    "name": "Jublee Junction",
+    "type": "highway",
+    "lat": 26.2297042,
+    "lng": 78.2056656,
+    "popularity": 1
+  },
+  {
+    "name": "Sarafa Bazaar Road",
+    "type": "market",
+    "lat": 25.8851419,
+    "lng": 78.3311018,
+    "popularity": 1
+  },
+  {
+    "name": "Yellow Board",
+    "type": "highway",
+    "lat": 26.2307659,
+    "lng": 78.2070335,
+    "popularity": 1
+  },
+  {
+    "name": "Chawdi Bazar",
+    "type": "market",
+    "lat": 26.20025,
+    "lng": 78.1460938,
+    "popularity": 1
+  },
+  {
+    "name": "Mote Ganesh Ji Ka Mandi",
+    "type": "market",
+    "lat": 26.2009007,
+    "lng": 78.1464558,
+    "popularity": 1
+  },
+  {
+    "name": "Captain Roop Singh Stadium",
+    "type": "attraction",
+    "lat": 26.2106152,
+    "lng": 78.1835975,
+    "popularity": 3
+  },
+  {
+    "name": "Gwalior International Cricket Stadium",
+    "type": "attraction",
+    "lat": 26.2347504,
+    "lng": 78.1254109,
+    "popularity": 2
+  },
+  {
+    "name": "Archaeological Museum",
+    "type": "museum",
+    "lat": 26.229918,
+    "lng": 78.1686474,
+    "popularity": 1
   }
 ]

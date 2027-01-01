@@ -110,5 +110,47 @@
     "lat": 24.6879456,
     "lng": 83.0807809,
     "popularity": 1
+  },
+  {
+    "name": "Beejpur Mod",
+    "type": "highway",
+    "lat": 24.2356099,
+    "lng": 83.0545222,
+    "popularity": 2
+  },
+  {
+    "name": "Hi-Tech Mod",
+    "type": "highway",
+    "lat": 24.2272827,
+    "lng": 83.0439844,
+    "popularity": 2
+  },
+  {
+    "name": "Khar Pathar Mod",
+    "type": "highway",
+    "lat": 24.237266,
+    "lng": 83.0584446,
+    "popularity": 1
+  },
+  {
+    "name": "Pipari Crossing",
+    "type": "highway",
+    "lat": 24.2041103,
+    "lng": 83.0241924,
+    "popularity": 1
+  },
+  {
+    "name": "Plant 2 Warehouse Corner",
+    "type": "highway",
+    "lat": 24.2270704,
+    "lng": 83.0339602,
+    "popularity": 1
+  },
+  {
+    "name": "Agori Fort",
+    "type": "attraction",
+    "lat": 24.5468311,
+    "lng": 82.962425,
+    "popularity": 3
   }
 ]

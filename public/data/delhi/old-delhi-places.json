@@ -866,5 +866,439 @@
     "type": "attraction",
     "name": "Snooker tashi",
     "name_en": null
+  },
+  {
+    "lat": 28.6735891,
+    "lng": 77.1703467,
+    "type": "station",
+    "name": "Inderlok (Red Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.6436968,
+    "lng": 77.2277591,
+    "type": "highway",
+    "name": "Hamdard Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6631328,
+    "lng": 77.2076461,
+    "type": "market",
+    "name": "Azad Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6632848,
+    "lng": 77.2116457,
+    "type": "market",
+    "name": "Azad Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6585292,
+    "lng": 77.2126973,
+    "type": "highway",
+    "name": "Bara Tooti Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6629096,
+    "lng": 77.2367039,
+    "type": "market",
+    "name": "Jamana Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6642266,
+    "lng": 77.2080296,
+    "type": "highway",
+    "name": "Rashtriyavir Durgadas Rathore Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6660228,
+    "lng": 77.2219026,
+    "type": "highway",
+    "name": "Shankaracharya Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6620047,
+    "lng": 77.2393813,
+    "type": "market",
+    "name": "Yamuna Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6573689,
+    "lng": 77.2336253,
+    "type": "market",
+    "name": "Bhagirath Palace",
+    "name_en": null
+  },
+  {
+    "lat": 28.6492557,
+    "lng": 77.2265158,
+    "type": "highway",
+    "name": "Hauz Kazi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6502245,
+    "lng": 77.2189739,
+    "type": "market",
+    "name": "Sadar Bazar Yard",
+    "name_en": null
+  },
+  {
+    "lat": 28.6588544,
+    "lng": 77.2303238,
+    "type": "highway",
+    "name": "چاندنی چوک",
+    "name_en": null
+  },
+  {
+    "lat": 28.6436577,
+    "lng": 77.2275608,
+    "type": "highway",
+    "name": "Asaf Ali Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6599591,
+    "lng": 77.2303187,
+    "type": "highway",
+    "name": "Chandni Chowk Metro Gate No. 2",
+    "name_en": null
+  },
+  {
+    "lat": 28.6605039,
+    "lng": 77.2297797,
+    "type": "highway",
+    "name": "Chandni Chowk Metro Gate No. 3",
+    "name_en": null
+  },
+  {
+    "lat": 28.6594878,
+    "lng": 77.2228661,
+    "type": "market",
+    "name": "Ganesh Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6433998,
+    "lng": 77.2257582,
+    "type": "market",
+    "name": "Kamala Market (Bara Akhara)",
+    "name_en": null
+  },
+  {
+    "lat": 28.6597002,
+    "lng": 77.2185031,
+    "type": "market",
+    "name": "Naya Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6430167,
+    "lng": 77.2259822,
+    "type": "market",
+    "name": "Police Station Kamala Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6424456,
+    "lng": 77.2269862,
+    "type": "highway",
+    "name": "Ramrakha Bahl Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6457057,
+    "lng": 77.2388503,
+    "type": "market",
+    "name": "Sabzi Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6421589,
+    "lng": 77.2324865,
+    "type": "market",
+    "name": "Sitaram Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6494227,
+    "lng": 77.2363683,
+    "type": "market",
+    "name": "Urdu Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6505104,
+    "lng": 77.230327,
+    "type": "highway",
+    "name": "Barshahbullah Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6529278,
+    "lng": 77.2327102,
+    "type": "market",
+    "name": "Bazar Gulian",
+    "name_en": null
+  },
+  {
+    "lat": 28.6570533,
+    "lng": 77.2301955,
+    "type": "highway",
+    "name": "Chandni Chowk Gate 5",
+    "name_en": null
+  },
+  {
+    "lat": 28.6512539,
+    "lng": 77.2281173,
+    "type": "highway",
+    "name": "Charkhewalan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6500895,
+    "lng": 77.229477,
+    "type": "market",
+    "name": "Chawri Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6459353,
+    "lng": 77.2346682,
+    "type": "market",
+    "name": "Chitli Qabar Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6551948,
+    "lng": 77.2318689,
+    "type": "market",
+    "name": "Kinari Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6510001,
+    "lng": 77.2250452,
+    "type": "market",
+    "name": "Kishan Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6475627,
+    "lng": 77.2251173,
+    "type": "market",
+    "name": "Lal Kuan Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6559693,
+    "lng": 77.2298859,
+    "type": "market",
+    "name": "Moti Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.656993,
+    "lng": 77.2145352,
+    "type": "market",
+    "name": "Pan Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 28.6551026,
+    "lng": 77.2212916,
+    "type": "highway",
+    "name": "Sardar Saroop Singh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6472456,
+    "lng": 77.2291733,
+    "type": "market",
+    "name": "Sitaram Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6491433,
+    "lng": 77.2260418,
+    "type": "market",
+    "name": "Somani Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6465138,
+    "lng": 77.2300621,
+    "type": "highway",
+    "name": "Chowk Chaurasi Ghanta",
+    "name_en": null
+  },
+  {
+    "lat": 28.6462868,
+    "lng": 77.2261931,
+    "type": "highway",
+    "name": "Chowk Kundewalan",
+    "name_en": null
+  },
+  {
+    "lat": 28.6489958,
+    "lng": 77.2259401,
+    "type": "market",
+    "name": "Summi Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6581676,
+    "lng": 77.2207883,
+    "type": "market",
+    "name": "Tilak Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6558227,
+    "lng": 77.2303809,
+    "type": "highway",
+    "name": "Tiraha",
+    "name_en": null
+  },
+  {
+    "lat": 28.6613745,
+    "lng": 77.2363141,
+    "type": "attraction",
+    "name": "Lothian Cemetery",
+    "name_en": null
+  },
+  {
+    "lat": 28.6691874,
+    "lng": 77.2252156,
+    "type": "attraction",
+    "name": "Nicholson Cemetery",
+    "name_en": null
+  },
+  {
+    "lat": 28.6584958,
+    "lng": 77.2437232,
+    "type": "attraction",
+    "name": "Shahi Burj",
+    "name_en": null
+  },
+  {
+    "lat": 28.6564715,
+    "lng": 77.2435765,
+    "type": "attraction",
+    "name": "Diwan-e-Khaas",
+    "name_en": null
+  },
+  {
+    "lat": 28.6568157,
+    "lng": 77.2435292,
+    "type": "attraction",
+    "name": "Hammam",
+    "name_en": null
+  },
+  {
+    "lat": 28.656131,
+    "lng": 77.2435814,
+    "type": "attraction",
+    "name": "Khas Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6359941,
+    "lng": 77.2410156,
+    "type": "attraction",
+    "name": "Khooni Darwaza",
+    "name_en": null
+  },
+  {
+    "lat": 28.655896,
+    "lng": 77.2387251,
+    "type": "attraction",
+    "name": "Lahori Gate",
+    "name_en": null
+  },
+  {
+    "lat": 28.6568482,
+    "lng": 77.2431423,
+    "type": "place_of_worship",
+    "name": "Moti Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 28.6545239,
+    "lng": 77.2434226,
+    "type": "attraction",
+    "name": "Mumtaz Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6708334,
+    "lng": 77.2289481,
+    "type": "attraction",
+    "name": "Qudsia Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 28.6556798,
+    "lng": 77.2435276,
+    "type": "attraction",
+    "name": "Rang Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6557198,
+    "lng": 77.2422972,
+    "type": "attraction",
+    "name": "Diwan-i-Aam",
+    "name_en": null
+  },
+  {
+    "lat": 28.6879676,
+    "lng": 77.2181586,
+    "type": "attraction",
+    "name": "Flagstaff Tower",
+    "name_en": null
+  },
+  {
+    "lat": 28.6568411,
+    "lng": 77.2185339,
+    "type": "attraction",
+    "name": "Lahori Gate",
+    "name_en": null
+  },
+  {
+    "lat": 28.657782,
+    "lng": 77.2426381,
+    "type": "attraction",
+    "name": "Zafar Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6738428,
+    "lng": 77.2118819,
+    "type": "attraction",
+    "name": "Ashoka Pillar",
+    "name_en": null
+  },
+  {
+    "lat": 28.654416,
+    "lng": 77.2256905,
+    "type": "attraction",
+    "name": "Mirza Ghalib Ki Haveli",
+    "name_en": null
+  },
+  {
+    "lat": 28.6537715,
+    "lng": 77.2057226,
+    "type": "attraction",
+    "name": "Idgah",
+    "name_en": null
   }
 ]

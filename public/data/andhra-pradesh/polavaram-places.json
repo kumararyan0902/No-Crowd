@@ -537,5 +537,96 @@
     "type": "place_of_worship",
     "name": "Ramalayam",
     "name_en": null
+  },
+  {
+    "lat": 17.755255,
+    "lng": 81.370652,
+    "type": "highway",
+    "name": "Chatti Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.4232509,
+    "lng": 81.9126015,
+    "type": "highway",
+    "name": "Gangavaram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.480713,
+    "lng": 82.1557817,
+    "type": "highway",
+    "name": "Jaddangi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.4808287,
+    "lng": 81.9658938,
+    "type": "highway",
+    "name": "Jaderu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.7539519,
+    "lng": 81.4949997,
+    "type": "highway",
+    "name": "Lakkavaram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.4018907,
+    "lng": 81.8014809,
+    "type": "highway",
+    "name": "Seethapalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.4643087,
+    "lng": 82.1463004,
+    "type": "highway",
+    "name": "Cherukumpalem Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.6978475,
+    "lng": 81.2911729,
+    "type": "highway",
+    "name": "Kuturu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.706899,
+    "lng": 81.3928768,
+    "type": "highway",
+    "name": "Narsingapeta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.5973071,
+    "lng": 81.3428279,
+    "type": "highway",
+    "name": "Pedda Mattapalle Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.6610599,
+    "lng": 81.0768977,
+    "type": "highway",
+    "name": "Chintalacheruvu Center",
+    "name_en": null
+  },
+  {
+    "lat": 17.8425823,
+    "lng": 81.6649926,
+    "type": "attraction",
+    "name": "Tani Madugu",
+    "name_en": null
+  },
+  {
+    "lat": 17.7030746,
+    "lng": 81.8772143,
+    "type": "attraction",
+    "name": "Duma Dara",
+    "name_en": null
   }
 ]

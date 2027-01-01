@@ -152,5 +152,40 @@
     "type": "station",
     "name": "Nimdih",
     "name_en": null
+  },
+  {
+    "lat": 22.7769568,
+    "lng": 86.144636,
+    "type": "highway",
+    "name": "Parallel Road",
+    "name_en": null
+  },
+  {
+    "lat": 23.1165185,
+    "lng": 85.8621629,
+    "type": "highway",
+    "name": "Milan chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.7767665,
+    "lng": 86.1463913,
+    "type": "highway",
+    "name": "NIT Jamshedour",
+    "name_en": null
+  },
+  {
+    "lat": 22.7790632,
+    "lng": 86.1437663,
+    "type": "highway",
+    "name": "Pandey Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.7009679,
+    "lng": 85.9255311,
+    "type": "attraction",
+    "name": "Birsa Munda Stadium",
+    "name_en": null
   }
 ]

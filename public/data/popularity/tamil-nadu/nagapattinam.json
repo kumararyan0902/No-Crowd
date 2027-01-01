@@ -180,5 +180,26 @@
     "lat": 10.884495,
     "lng": 79.7023011,
     "popularity": 2
+  },
+  {
+    "name": "East Coast Road",
+    "type": "highway",
+    "lat": 10.7572281,
+    "lng": 79.8247738,
+    "popularity": 2
+  },
+  {
+    "name": "East Coast Road",
+    "type": "highway",
+    "lat": 10.8256707,
+    "lng": 79.8359594,
+    "popularity": 1
+  },
+  {
+    "name": "Venmani Martyrs Symbol",
+    "type": "attraction",
+    "lat": 10.709229,
+    "lng": 79.7347483,
+    "popularity": 3
   }
 ]

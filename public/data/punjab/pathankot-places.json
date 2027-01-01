@@ -173,5 +173,40 @@
     "type": "place_of_worship",
     "name": "peer baba",
     "name_en": null
+  },
+  {
+    "lat": 32.2722043,
+    "lng": 75.6477838,
+    "type": "station",
+    "name": "Pathankot Junction",
+    "name_en": null
+  },
+  {
+    "lat": 32.2708546,
+    "lng": 75.5929946,
+    "type": "market",
+    "name": "DetailingPros",
+    "name_en": null
+  },
+  {
+    "lat": 32.3780231,
+    "lng": 75.6752031,
+    "type": "market",
+    "name": "Gol Market Ground",
+    "name_en": null
+  },
+  {
+    "lat": 32.2700344,
+    "lng": 75.6556531,
+    "type": "highway",
+    "name": "Patel Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 32.3285697,
+    "lng": 75.585752,
+    "type": "highway",
+    "name": "Arjun Farmhouse",
+    "name_en": null
   }
 ]

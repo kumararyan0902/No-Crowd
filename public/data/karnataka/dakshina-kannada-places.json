@@ -2861,5 +2861,369 @@
     "type": "market",
     "name": "Urva Store Market",
     "name_en": null
+  },
+  {
+    "lat": 12.9552234,
+    "lng": 75.3813519,
+    "type": "bus_station",
+    "name": "KSRTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.8797167,
+    "lng": 74.8403994,
+    "type": "mall",
+    "name": "Empire Mall",
+    "name_en": null
+  },
+  {
+    "lat": 13.0854343,
+    "lng": 74.7946271,
+    "type": "marketplace",
+    "name": "Karnad Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.9890233,
+    "lng": 74.8010189,
+    "type": "marketplace",
+    "name": "Surathkal Old Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.5575751,
+    "lng": 75.3924012,
+    "type": "bus_station",
+    "name": "Private Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.8907458,
+    "lng": 74.853982,
+    "type": "highway",
+    "name": "Basaveshwara Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8898435,
+    "lng": 74.8527559,
+    "type": "highway",
+    "name": "George Fernandes Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.8746401,
+    "lng": 74.840101,
+    "type": "highway",
+    "name": "Kodailbail (Navabharath) Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8886607,
+    "lng": 74.8349976,
+    "type": "highway",
+    "name": "Ladyhill Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0912123,
+    "lng": 74.7868093,
+    "type": "market",
+    "name": "Mulki Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.8576132,
+    "lng": 74.8383211,
+    "type": "market",
+    "name": "Forum Fiza Mall",
+    "name_en": null
+  },
+  {
+    "lat": 12.8827016,
+    "lng": 74.8394863,
+    "type": "highway",
+    "name": "Ballal Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 12.8764803,
+    "lng": 74.8479697,
+    "type": "highway",
+    "name": "Bunts Hostel Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8748804,
+    "lng": 74.855309,
+    "type": "highway",
+    "name": "Cherry Square",
+    "name_en": null
+  },
+  {
+    "lat": 12.8733948,
+    "lng": 74.85213,
+    "type": "highway",
+    "name": "Collector Gate Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0857639,
+    "lng": 74.7943409,
+    "type": "highway",
+    "name": "Dr. K Shama Shetty Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8679005,
+    "lng": 74.8422839,
+    "type": "highway",
+    "name": "Hampanakatte Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.5943747,
+    "lng": 75.3358482,
+    "type": "highway",
+    "name": "Jalsoor Gate",
+    "name_en": null
+  },
+  {
+    "lat": 12.8733745,
+    "lng": 74.8512085,
+    "type": "highway",
+    "name": "Juice Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.872591,
+    "lng": 74.8485718,
+    "type": "highway",
+    "name": "Jyothi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9576665,
+    "lng": 74.933664,
+    "type": "market",
+    "name": "Kaikamba Market Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 13.0630788,
+    "lng": 74.8471601,
+    "type": "highway",
+    "name": "Kinnigoli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9102126,
+    "lng": 74.8363056,
+    "type": "highway",
+    "name": "Kottara Chowki",
+    "name_en": null
+  },
+  {
+    "lat": 12.6752851,
+    "lng": 75.6058035,
+    "type": "highway",
+    "name": "Kumaradhara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.8994826,
+    "lng": 74.8440172,
+    "type": "highway",
+    "name": "Kuntikan Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.7638664,
+    "lng": 75.103569,
+    "type": "market",
+    "name": "Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.8676322,
+    "lng": 74.8413117,
+    "type": "market",
+    "name": "Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 13.0660002,
+    "lng": 74.8599141,
+    "type": "highway",
+    "name": "Moorukaveri",
+    "name_en": null
+  },
+  {
+    "lat": 12.891873,
+    "lng": 74.8353807,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 12.8838579,
+    "lng": 74.8637349,
+    "type": "highway",
+    "name": "Nanthur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.7805678,
+    "lng": 75.1832755,
+    "type": "highway",
+    "name": "Pearls Biriyani Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.8746547,
+    "lng": 74.8400177,
+    "type": "highway",
+    "name": "Rashtrakavi Govinda Pai Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9850955,
+    "lng": 74.8015872,
+    "type": "highway",
+    "name": "S Square Fabrics",
+    "name_en": null
+  },
+  {
+    "lat": 12.5199358,
+    "lng": 75.4819896,
+    "type": "highway",
+    "name": "Subramaya Temple Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.763545,
+    "lng": 75.1015532,
+    "type": "highway",
+    "name": "Vitla Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.845633,
+    "lng": 74.8529483,
+    "type": "highway",
+    "name": "Morgan Gate New Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8626391,
+    "lng": 74.8469999,
+    "type": "market",
+    "name": "Smart Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8615557,
+    "lng": 74.8368272,
+    "type": "highway",
+    "name": "State Bank Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8608957,
+    "lng": 74.8389466,
+    "type": "highway",
+    "name": "A B Shetty Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8676104,
+    "lng": 74.8577984,
+    "type": "highway",
+    "name": "Father Muller Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8523152,
+    "lng": 74.8391957,
+    "type": "highway",
+    "name": "More Super Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.6657816,
+    "lng": 75.1984013,
+    "type": "highway",
+    "name": "Renja",
+    "name_en": null
+  },
+  {
+    "lat": 12.8636437,
+    "lng": 74.8463027,
+    "type": "highway",
+    "name": "Ananda Shetty Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8890788,
+    "lng": 74.8302454,
+    "type": "market",
+    "name": "Urwa Market Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 12.8891572,
+    "lng": 74.8325173,
+    "type": "market",
+    "name": "Urwa Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.9900546,
+    "lng": 75.3309271,
+    "type": "attraction",
+    "name": "SDM stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.984736,
+    "lng": 74.801574,
+    "type": "attraction",
+    "name": "Pererira Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 12.973987,
+    "lng": 74.796574,
+    "type": "beach",
+    "name": "Hosabettu Beach",
+    "name_en": null
+  },
+  {
+    "lat": 12.8726515,
+    "lng": 74.9343099,
+    "type": "attraction",
+    "name": "Adyar falls",
+    "name_en": null
+  },
+  {
+    "lat": 13.1054343,
+    "lng": 75.4147196,
+    "type": "attraction",
+    "name": "Bandaje Abbi",
+    "name_en": null
+  },
+  {
+    "lat": 12.8673888,
+    "lng": 74.86239,
+    "type": "attraction",
+    "name": "Father Muller Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.6605539,
+    "lng": 75.6377625,
+    "type": "attraction",
+    "name": "Kumara Parvatha Waterfalls",
+    "name_en": null
   }
 ]

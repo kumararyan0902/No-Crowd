@@ -68,5 +68,54 @@
     "lat": 24.5944117,
     "lng": 92.3292511,
     "popularity": 1
+  },
+  {
+    "name": "Baribgool Tiniali",
+    "type": "highway",
+    "lat": 24.7731629,
+    "lng": 92.4838542,
+    "popularity": 2
+  },
+  {
+    "name": "Lakhi Bazar",
+    "type": "highway",
+    "lat": 24.8701923,
+    "lng": 92.3571873,
+    "popularity": 1
+  },
+  {
+    "name": "Balia Tiniali",
+    "type": "highway",
+    "lat": 24.7707775,
+    "lng": 92.3267412,
+    "popularity": 1
+  },
+  {
+    "name": "Barak River Bank",
+    "type": "highway",
+    "lat": 24.8772875,
+    "lng": 92.5167114,
+    "popularity": 1
+  },
+  {
+    "name": "Girishganj Bazar",
+    "type": "highway",
+    "lat": 24.8833601,
+    "lng": 92.310023,
+    "popularity": 1
+  },
+  {
+    "name": "DSA Stadium, Karimganj",
+    "type": "attraction",
+    "lat": 24.8691471,
+    "lng": 92.3571929,
+    "popularity": 3
+  },
+  {
+    "name": "Saifullah Khalid Stadium",
+    "type": "attraction",
+    "lat": 24.8571685,
+    "lng": 92.4784788,
+    "popularity": 2
   }
 ]

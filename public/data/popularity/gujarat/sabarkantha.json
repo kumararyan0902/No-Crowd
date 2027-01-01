@@ -145,5 +145,75 @@
     "lat": 23.6261111,
     "lng": 72.8447222,
     "popularity": 2
+  },
+  {
+    "name": "Complex",
+    "type": "market",
+    "lat": 23.467921,
+    "lng": 73.1090365,
+    "popularity": 2
+  },
+  {
+    "name": "Bazar Road",
+    "type": "market",
+    "lat": 24.0306335,
+    "lng": 73.0437343,
+    "popularity": 2
+  },
+  {
+    "name": "Main Market Road",
+    "type": "market",
+    "lat": 23.4661514,
+    "lng": 73.1133283,
+    "popularity": 2
+  },
+  {
+    "name": "Vijaynagar Crossing",
+    "type": "highway",
+    "lat": 23.8895668,
+    "lng": 73.0338896,
+    "popularity": 1
+  },
+  {
+    "name": "ત્રણ રસ્તા",
+    "type": "highway",
+    "lat": 23.5940728,
+    "lng": 72.9619491,
+    "popularity": 1
+  },
+  {
+    "name": "Chhapariya Circle",
+    "type": "highway",
+    "lat": 23.593322,
+    "lng": 72.9655122,
+    "popularity": 1
+  },
+  {
+    "name": "Engineer Circle",
+    "type": "highway",
+    "lat": 23.5972066,
+    "lng": 72.9684248,
+    "popularity": 1
+  },
+  {
+    "name": "Mahavirnagar Circle",
+    "type": "highway",
+    "lat": 23.5970883,
+    "lng": 72.9693061,
+    "popularity": 1
+  },
+  {
+    "name": "Tower Chowk",
+    "type": "highway",
+    "lat": 23.5969681,
+    "lng": 72.9631611,
+    "popularity": 1
+  },
+  {
+    "name": "Ankol Mata Vav",
+    "type": "attraction",
+    "lat": 23.728024,
+    "lng": 72.8506484,
+    "popularity": 3
   }
 ]

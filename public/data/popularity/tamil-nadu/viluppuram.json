@@ -222,5 +222,89 @@
     "lat": 12.0277778,
     "lng": 79.6522222,
     "popularity": 2
+  },
+  {
+    "name": "Tindivanam Old Bus Stand",
+    "type": "bus_station",
+    "lat": 12.226689,
+    "lng": 79.6486864,
+    "popularity": 3
+  },
+  {
+    "name": "Villupuram New Bus Stand",
+    "type": "bus_station",
+    "lat": 11.9307719,
+    "lng": 79.482219,
+    "popularity": 3
+  },
+  {
+    "name": "East Coast Road",
+    "type": "highway",
+    "lat": 11.9676378,
+    "lng": 79.8378277,
+    "popularity": 2
+  },
+  {
+    "name": "Koliyanoor X Road",
+    "type": "highway",
+    "lat": 11.926316,
+    "lng": 79.5496804,
+    "popularity": 2
+  },
+  {
+    "name": "Karthick Computers",
+    "type": "market",
+    "lat": 12.2569027,
+    "lng": 79.4174122,
+    "popularity": 1
+  },
+  {
+    "name": "mitta mandagapatu check post",
+    "type": "highway",
+    "lat": 11.88129,
+    "lng": 79.6703372,
+    "popularity": 1
+  },
+  {
+    "name": "Pondy Tourister / South Indian Junction",
+    "type": "highway",
+    "lat": 11.9589254,
+    "lng": 79.8361519,
+    "popularity": 1
+  },
+  {
+    "name": "Rusi Milk Junction",
+    "type": "highway",
+    "lat": 11.9390323,
+    "lng": 79.4978494,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Bazaar",
+    "type": "market",
+    "lat": 12.2560735,
+    "lng": 79.4168978,
+    "popularity": 1
+  },
+  {
+    "name": "Palmyra Circle",
+    "type": "highway",
+    "lat": 12.0119287,
+    "lng": 79.812494,
+    "popularity": 1
+  },
+  {
+    "name": "Thiruvakkarai National Fossil Wood Park",
+    "type": "park",
+    "lat": 12.0194161,
+    "lng": 79.655661,
+    "popularity": 2
+  },
+  {
+    "name": "Kanishka",
+    "type": "attraction",
+    "lat": 11.9420883,
+    "lng": 79.4947078,
+    "popularity": 1
   }
 ]

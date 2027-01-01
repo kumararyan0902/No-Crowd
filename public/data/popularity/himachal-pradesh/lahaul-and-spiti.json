@@ -103,5 +103,33 @@
     "lat": 32.61537,
     "lng": 77.14689,
     "popularity": 2
+  },
+  {
+    "name": "Main market",
+    "type": "market",
+    "lat": 32.2250081,
+    "lng": 78.0726417,
+    "popularity": 3
+  },
+  {
+    "name": "Koksar Falls",
+    "type": "attraction",
+    "lat": 32.4095137,
+    "lng": 77.2331851,
+    "popularity": 2
+  },
+  {
+    "name": "Sissu waterfall",
+    "type": "attraction",
+    "lat": 32.466602,
+    "lng": 77.1222891,
+    "popularity": 1
+  },
+  {
+    "name": "Sunni Bhunku Pass",
+    "type": "attraction",
+    "lat": 32.5262873,
+    "lng": 76.8696792,
+    "popularity": 1
   }
 ]

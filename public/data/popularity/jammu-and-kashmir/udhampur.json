@@ -96,5 +96,33 @@
     "lat": 32.920771,
     "lng": 75.1347358,
     "popularity": 1
+  },
+  {
+    "name": "Prince Food Junction",
+    "type": "highway",
+    "lat": 32.8971501,
+    "lng": 75.0303484,
+    "popularity": 2
+  },
+  {
+    "name": "Chenaini Bazar Road",
+    "type": "market",
+    "lat": 33.0335228,
+    "lng": 75.2848741,
+    "popularity": 1
+  },
+  {
+    "name": "Chenaini Bazar Road",
+    "type": "market",
+    "lat": 33.0397112,
+    "lng": 75.283767,
+    "popularity": 1
+  },
+  {
+    "name": "Subash Sports Stadiu,",
+    "type": "attraction",
+    "lat": 32.9320926,
+    "lng": 75.1459287,
+    "popularity": 3
   }
 ]

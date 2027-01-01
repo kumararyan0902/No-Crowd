@@ -376,5 +376,33 @@
     "type": "place_of_worship",
     "name": "somanna gutta",
     "name_en": null
+  },
+  {
+    "lat": 18.8945981,
+    "lng": 79.1474217,
+    "type": "highway",
+    "name": "Rayapatnam",
+    "name_en": null
+  },
+  {
+    "lat": 18.623664,
+    "lng": 78.9499007,
+    "type": "highway",
+    "name": "maha gandhi junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.7986308,
+    "lng": 78.9237787,
+    "type": "attraction",
+    "name": "Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 18.820025,
+    "lng": 78.7079029,
+    "type": "attraction",
+    "name": "College Ground",
+    "name_en": null
   }
 ]

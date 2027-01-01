@@ -152,5 +152,26 @@
     "lat": 24.6091788,
     "lng": 72.7249594,
     "popularity": 1
+  },
+  {
+    "name": "subhash circle",
+    "type": "highway",
+    "lat": 24.6583301,
+    "lng": 72.9288221,
+    "popularity": 3
+  },
+  {
+    "name": "Baba Bhimraw Ambadkar",
+    "type": "highway",
+    "lat": 24.5915656,
+    "lng": 72.709054,
+    "popularity": 2
+  },
+  {
+    "name": "Main Market",
+    "type": "market",
+    "lat": 24.5927252,
+    "lng": 72.7092258,
+    "popularity": 1
   }
 ]

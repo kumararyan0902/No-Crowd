@@ -215,5 +215,754 @@
     "lat": 12.4105706,
     "lng": 76.4217651,
     "popularity": 2
+  },
+  {
+    "name": "Hardinge Circle",
+    "type": "highway",
+    "lat": 12.3071578,
+    "lng": 76.6601323,
+    "popularity": 3
+  },
+  {
+    "name": "Alanahalli Circle",
+    "type": "highway",
+    "lat": 12.3024123,
+    "lng": 76.6923866,
+    "popularity": 3
+  },
+  {
+    "name": "Ashoka Circle",
+    "type": "highway",
+    "lat": 12.295288,
+    "lng": 76.6420909,
+    "popularity": 3
+  },
+  {
+    "name": "Babu Jagajivanram CIrcle",
+    "type": "highway",
+    "lat": 12.3150602,
+    "lng": 76.6452998,
+    "popularity": 3
+  },
+  {
+    "name": "Chamundi Hill Road",
+    "type": "highway",
+    "lat": 12.275074,
+    "lng": 76.6709598,
+    "popularity": 3
+  },
+  {
+    "name": "Chandru Construction materials",
+    "type": "market",
+    "lat": 12.3470492,
+    "lng": 76.6152254,
+    "popularity": 3
+  },
+  {
+    "name": "Complex",
+    "type": "market",
+    "lat": 12.3248654,
+    "lng": 76.6240391,
+    "popularity": 3
+  },
+  {
+    "name": "Deve Gowda Circle",
+    "type": "highway",
+    "lat": 12.3047583,
+    "lng": 76.7037945,
+    "popularity": 2
+  },
+  {
+    "name": "Eatery",
+    "type": "market",
+    "lat": 12.3374904,
+    "lng": 76.6145061,
+    "popularity": 2
+  },
+  {
+    "name": "Field Marshal K. M. Cariappa Circle",
+    "type": "highway",
+    "lat": 12.3110087,
+    "lng": 76.6445232,
+    "popularity": 2
+  },
+  {
+    "name": "Five Light Circle",
+    "type": "highway",
+    "lat": 12.3180149,
+    "lng": 76.659491,
+    "popularity": 2
+  },
+  {
+    "name": "Fountain Circle",
+    "type": "highway",
+    "lat": 12.3250995,
+    "lng": 76.6585556,
+    "popularity": 2
+  },
+  {
+    "name": "FTS Circle",
+    "type": "highway",
+    "lat": 12.3228332,
+    "lng": 76.6606998,
+    "popularity": 2
+  },
+  {
+    "name": "Highway Circle",
+    "type": "highway",
+    "lat": 12.3306421,
+    "lng": 76.6455716,
+    "popularity": 2
+  },
+  {
+    "name": "Kozhikode - Kollegal Highway",
+    "type": "highway",
+    "lat": 12.299311,
+    "lng": 76.6789386,
+    "popularity": 2
+  },
+  {
+    "name": "M. A. Srinivasan Circle",
+    "type": "highway",
+    "lat": 12.2911146,
+    "lng": 76.6464846,
+    "popularity": 2
+  },
+  {
+    "name": "M. N. Jois Circle",
+    "type": "highway",
+    "lat": 12.3063943,
+    "lng": 76.6438025,
+    "popularity": 2
+  },
+  {
+    "name": "Maharana Pratap Simhaji Circle",
+    "type": "highway",
+    "lat": 12.2979852,
+    "lng": 76.671214,
+    "popularity": 2
+  },
+  {
+    "name": "Rachaiah Circle",
+    "type": "highway",
+    "lat": 12.3028017,
+    "lng": 76.6529853,
+    "popularity": 2
+  },
+  {
+    "name": "Ramaswamy Circle",
+    "type": "highway",
+    "lat": 12.3026265,
+    "lng": 76.6432505,
+    "popularity": 2
+  },
+  {
+    "name": "Reliance Smart Bazaar",
+    "type": "market",
+    "lat": 12.3007022,
+    "lng": 76.6424802,
+    "popularity": 2
+  },
+  {
+    "name": "Siddaramaiah Circle",
+    "type": "highway",
+    "lat": 12.2658018,
+    "lng": 76.6049998,
+    "popularity": 2
+  },
+  {
+    "name": "Srikanteshvara Iyer Circle",
+    "type": "highway",
+    "lat": 12.2989969,
+    "lng": 76.6427391,
+    "popularity": 2
+  },
+  {
+    "name": "T. N. Narasimhamurthy Circle",
+    "type": "highway",
+    "lat": 12.3322195,
+    "lng": 76.6562793,
+    "popularity": 2
+  },
+  {
+    "name": "Vivekananda Circle",
+    "type": "highway",
+    "lat": 12.2764395,
+    "lng": 76.6230604,
+    "popularity": 2
+  },
+  {
+    "name": "Agrahara Circle",
+    "type": "highway",
+    "lat": 12.2979228,
+    "lng": 76.651855,
+    "popularity": 2
+  },
+  {
+    "name": "Andolana Circle",
+    "type": "highway",
+    "lat": 12.2874427,
+    "lng": 76.6172879,
+    "popularity": 2
+  },
+  {
+    "name": "Ekalavya Circle",
+    "type": "highway",
+    "lat": 12.3030708,
+    "lng": 76.639551,
+    "popularity": 2
+  },
+  {
+    "name": "Gadadhara Circle",
+    "type": "highway",
+    "lat": 12.2899714,
+    "lng": 76.6220825,
+    "popularity": 1
+  },
+  {
+    "name": "Kautilya Circle",
+    "type": "highway",
+    "lat": 12.3070549,
+    "lng": 76.6396323,
+    "popularity": 1
+  },
+  {
+    "name": "Krishna Rajendra Circle",
+    "type": "highway",
+    "lat": 12.3087663,
+    "lng": 76.6530885,
+    "popularity": 1
+  },
+  {
+    "name": "Mahatma Gandhi Circle",
+    "type": "highway",
+    "lat": 12.2996169,
+    "lng": 76.6389884,
+    "popularity": 1
+  },
+  {
+    "name": "New Statue Circle",
+    "type": "highway",
+    "lat": 12.308274,
+    "lng": 76.6558354,
+    "popularity": 1
+  },
+  {
+    "name": "S. Nijalingappa Circle",
+    "type": "highway",
+    "lat": 12.2961028,
+    "lng": 76.6257432,
+    "popularity": 1
+  },
+  {
+    "name": "Ta. Ra. Su. Circle",
+    "type": "highway",
+    "lat": 12.3224422,
+    "lng": 76.6367858,
+    "popularity": 1
+  },
+  {
+    "name": "Vishveshvaraiah Circle",
+    "type": "highway",
+    "lat": 12.3144554,
+    "lng": 76.6513457,
+    "popularity": 1
+  },
+  {
+    "name": "Abhishek Circle",
+    "type": "highway",
+    "lat": 12.3443805,
+    "lng": 76.6144524,
+    "popularity": 2
+  },
+  {
+    "name": "Ballal Circle Bus Stop",
+    "type": "highway",
+    "lat": 12.2958994,
+    "lng": 76.642162,
+    "popularity": 2
+  },
+  {
+    "name": "Bangalore Nilgiri Road",
+    "type": "highway",
+    "lat": 12.3138097,
+    "lng": 76.6590156,
+    "popularity": 2
+  },
+  {
+    "name": "Basavaraj Circle",
+    "type": "highway",
+    "lat": 12.3248773,
+    "lng": 76.6020725,
+    "popularity": 2
+  },
+  {
+    "name": "Bazar Street",
+    "type": "market",
+    "lat": 12.1205351,
+    "lng": 76.6888042,
+    "popularity": 2
+  },
+  {
+    "name": "Cauvery Circle",
+    "type": "highway",
+    "lat": 12.3457683,
+    "lng": 76.6085291,
+    "popularity": 2
+  },
+  {
+    "name": "Dasappa Circle",
+    "type": "highway",
+    "lat": 12.3133426,
+    "lng": 76.6449751,
+    "popularity": 2
+  },
+  {
+    "name": "Hampi Circle",
+    "type": "highway",
+    "lat": 12.3416263,
+    "lng": 76.6061318,
+    "popularity": 1
+  },
+  {
+    "name": "Harding Circle",
+    "type": "highway",
+    "lat": 12.3062132,
+    "lng": 76.6609834,
+    "popularity": 1
+  },
+  {
+    "name": "Hoysala Circle",
+    "type": "highway",
+    "lat": 12.3386943,
+    "lng": 76.6053703,
+    "popularity": 1
+  },
+  {
+    "name": "Hoysala Circle",
+    "type": "highway",
+    "lat": 12.3432269,
+    "lng": 76.6035391,
+    "popularity": 1
+  },
+  {
+    "name": "Jaipur Junction",
+    "type": "highway",
+    "lat": 12.333312,
+    "lng": 76.6281912,
+    "popularity": 1
+  },
+  {
+    "name": "K.D. Circle - Krishnadevaraya Circle",
+    "type": "highway",
+    "lat": 12.3379973,
+    "lng": 76.6088625,
+    "popularity": 1
+  },
+  {
+    "name": "Kitturu Rani Chennamma Circle",
+    "type": "highway",
+    "lat": 12.3464435,
+    "lng": 76.6047672,
+    "popularity": 1
+  },
+  {
+    "name": "L I C Circle",
+    "type": "highway",
+    "lat": 12.3335717,
+    "lng": 76.6561302,
+    "popularity": 1
+  },
+  {
+    "name": "M. L. Somasundaram Circle",
+    "type": "highway",
+    "lat": 12.298298,
+    "lng": 76.666592,
+    "popularity": 1
+  },
+  {
+    "name": "Madegaowda Circle",
+    "type": "highway",
+    "lat": 12.3465372,
+    "lng": 76.614776,
+    "popularity": 1
+  },
+  {
+    "name": "Mayura Circle",
+    "type": "highway",
+    "lat": 12.3472932,
+    "lng": 76.6110663,
+    "popularity": 1
+  },
+  {
+    "name": "More Store",
+    "type": "highway",
+    "lat": 12.3491884,
+    "lng": 76.618387,
+    "popularity": 1
+  },
+  {
+    "name": "Netaji Subhashchandra Bose Circle",
+    "type": "highway",
+    "lat": 12.3200004,
+    "lng": 76.6477652,
+    "popularity": 1
+  },
+  {
+    "name": "Panchavati Circle",
+    "type": "highway",
+    "lat": 12.324449,
+    "lng": 76.6246405,
+    "popularity": 1
+  },
+  {
+    "name": "Puttu Gopala Setty Circle",
+    "type": "highway",
+    "lat": 12.3148579,
+    "lng": 76.6477978,
+    "popularity": 1
+  },
+  {
+    "name": "Sanjeevini Circle",
+    "type": "highway",
+    "lat": 12.3476717,
+    "lng": 76.626659,
+    "popularity": 1
+  },
+  {
+    "name": "Sankranthi Circle",
+    "type": "highway",
+    "lat": 12.3445232,
+    "lng": 76.6060235,
+    "popularity": 1
+  },
+  {
+    "name": "Sankranthi Circle;Karnataka Bank",
+    "type": "highway",
+    "lat": 12.3444429,
+    "lng": 76.6058482,
+    "popularity": 1
+  },
+  {
+    "name": "Triveni Circle",
+    "type": "highway",
+    "lat": 12.3202104,
+    "lng": 76.6914057,
+    "popularity": 1
+  },
+  {
+    "name": "Varunal Canal Road",
+    "type": "highway",
+    "lat": 12.3542553,
+    "lng": 76.6612149,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Square",
+    "type": "highway",
+    "lat": 12.3106883,
+    "lng": 76.6549103,
+    "popularity": 1
+  },
+  {
+    "name": "H. S. Kempegowda Circle",
+    "type": "highway",
+    "lat": 12.304683,
+    "lng": 76.6340655,
+    "popularity": 1
+  },
+  {
+    "name": "Matru Mandali Circle",
+    "type": "highway",
+    "lat": 12.3224843,
+    "lng": 76.6292962,
+    "popularity": 1
+  },
+  {
+    "name": "Agaram Rangaiah Circle",
+    "type": "highway",
+    "lat": 12.3058412,
+    "lng": 76.647314,
+    "popularity": 1
+  },
+  {
+    "name": "Balagangadharanatha Swami Circle",
+    "type": "highway",
+    "lat": 12.2963322,
+    "lng": 76.6318913,
+    "popularity": 1
+  },
+  {
+    "name": "Barakki Ramegowda Circle",
+    "type": "highway",
+    "lat": 12.2962122,
+    "lng": 76.6345499,
+    "popularity": 1
+  },
+  {
+    "name": "Chandramani Circle",
+    "type": "highway",
+    "lat": 12.2869025,
+    "lng": 76.6223593,
+    "popularity": 1
+  },
+  {
+    "name": "Clock Tower",
+    "type": "highway",
+    "lat": 12.3098913,
+    "lng": 76.6561452,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. Shivakumaraswamy Circle",
+    "type": "highway",
+    "lat": 12.293615,
+    "lng": 76.6251677,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. U. R. Anantamurthy Circle",
+    "type": "highway",
+    "lat": 12.2963734,
+    "lng": 76.6289426,
+    "popularity": 1
+  },
+  {
+    "name": "Gurikar Marimallappa Circle",
+    "type": "highway",
+    "lat": 12.3066383,
+    "lng": 76.6509978,
+    "popularity": 1
+  },
+  {
+    "name": "K. N. Shivalingaiah Circle",
+    "type": "highway",
+    "lat": 12.3060975,
+    "lng": 76.6457858,
+    "popularity": 1
+  },
+  {
+    "name": "Kannegowda Circle",
+    "type": "highway",
+    "lat": 12.2958868,
+    "lng": 76.6376173,
+    "popularity": 1
+  },
+  {
+    "name": "Mysore Diganta Circle",
+    "type": "highway",
+    "lat": 12.2955605,
+    "lng": 76.6173669,
+    "popularity": 1
+  },
+  {
+    "name": "P. R. Thippeswamy Circle",
+    "type": "highway",
+    "lat": 12.3064969,
+    "lng": 76.6258072,
+    "popularity": 1
+  },
+  {
+    "name": "Post Office Circle",
+    "type": "highway",
+    "lat": 12.3140638,
+    "lng": 76.6565842,
+    "popularity": 1
+  },
+  {
+    "name": "Shankarnag Circle",
+    "type": "highway",
+    "lat": 12.3072116,
+    "lng": 76.6159358,
+    "popularity": 1
+  },
+  {
+    "name": "Siddappa Square",
+    "type": "highway",
+    "lat": 12.298309,
+    "lng": 76.6474093,
+    "popularity": 1
+  },
+  {
+    "name": "Bisilu Maramma Circle",
+    "type": "highway",
+    "lat": 12.30242,
+    "lng": 76.6166145,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. Girish Karnad Circle",
+    "type": "highway",
+    "lat": 12.2929055,
+    "lng": 76.6280562,
+    "popularity": 1
+  },
+  {
+    "name": "Kesare Arch Circle Bus Stop",
+    "type": "highway",
+    "lat": 12.3317473,
+    "lng": 76.6624076,
+    "popularity": 1
+  },
+  {
+    "name": "Khadri Shamanna Circle",
+    "type": "highway",
+    "lat": 12.307646,
+    "lng": 76.647593,
+    "popularity": 1
+  },
+  {
+    "name": "Kuri Mandi",
+    "type": "market",
+    "lat": 12.3372261,
+    "lng": 76.6651867,
+    "popularity": 1
+  },
+  {
+    "name": "M. N. Thimmaiah Circle",
+    "type": "highway",
+    "lat": 12.3079061,
+    "lng": 76.646062,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 12.2866477,
+    "lng": 76.626633,
+    "popularity": 1
+  },
+  {
+    "name": "Pailvan Basavaiah Circle",
+    "type": "highway",
+    "lat": 12.2986281,
+    "lng": 76.637447,
+    "popularity": 1
+  },
+  {
+    "name": "Prof. K. Ramadas Circle",
+    "type": "highway",
+    "lat": 12.2899102,
+    "lng": 76.6272486,
+    "popularity": 1
+  },
+  {
+    "name": "Purnachandra Tejasvi Circle",
+    "type": "highway",
+    "lat": 12.2921271,
+    "lng": 76.6313596,
+    "popularity": 1
+  },
+  {
+    "name": "Sangitha Vidvan Devendrappa Circle",
+    "type": "highway",
+    "lat": 12.3125939,
+    "lng": 76.6475444,
+    "popularity": 1
+  },
+  {
+    "name": "Sindhuvalli Anantamurthy Circle",
+    "type": "highway",
+    "lat": 12.2872621,
+    "lng": 76.6246846,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Chandramaulishvara Circle",
+    "type": "highway",
+    "lat": 12.2989063,
+    "lng": 76.6347896,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Sushamindratirtha Sripadangalavara Circle",
+    "type": "highway",
+    "lat": 12.3040615,
+    "lng": 76.6470682,
+    "popularity": 1
+  },
+  {
+    "name": "Tibbadevi Circle",
+    "type": "highway",
+    "lat": 12.2923378,
+    "lng": 76.6175418,
+    "popularity": 1
+  },
+  {
+    "name": "Chittaranjan Palace",
+    "type": "attraction",
+    "lat": 12.3222738,
+    "lng": 76.6174845,
+    "popularity": 3
+  },
+  {
+    "name": "Keshava Temple",
+    "type": "attraction",
+    "lat": 12.2757724,
+    "lng": 76.8816131,
+    "popularity": 3
+  },
+  {
+    "name": "Mysore Palace",
+    "type": "attraction",
+    "lat": 12.3053965,
+    "lng": 76.6556614,
+    "popularity": 3
+  },
+  {
+    "name": "Mahishasura",
+    "type": "attraction",
+    "lat": 12.2750725,
+    "lng": 76.6709592,
+    "popularity": 3
+  },
+  {
+    "name": "DD Urs Multipurpose Stadium",
+    "type": "attraction",
+    "lat": 12.3028932,
+    "lng": 76.6606673,
+    "popularity": 2
+  },
+  {
+    "name": "Lokaranjan Aquarium",
+    "type": "attraction",
+    "lat": 12.3048059,
+    "lng": 76.6639439,
+    "popularity": 2
+  },
+  {
+    "name": "Vishwam Museum",
+    "type": "museum",
+    "lat": 12.284184,
+    "lng": 76.6581876,
+    "popularity": 2
+  },
+  {
+    "name": "View Tower",
+    "type": "attraction",
+    "lat": 12.3161934,
+    "lng": 76.6437739,
+    "popularity": 1
+  },
+  {
+    "name": "Bird Sanctuary",
+    "type": "attraction",
+    "lat": 12.2847302,
+    "lng": 76.6563783,
+    "popularity": 2
+  },
+  {
+    "name": "Gangotri Glades",
+    "type": "attraction",
+    "lat": 12.3123135,
+    "lng": 76.6257122,
+    "popularity": 1
+  },
+  {
+    "name": "Manasa Indoor Stadium",
+    "type": "attraction",
+    "lat": 12.310961,
+    "lng": 76.6254212,
+    "popularity": 1
   }
 ]

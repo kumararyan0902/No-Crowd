@@ -89,5 +89,96 @@
     "lat": 29.4658567,
     "lng": 77.7072355,
     "popularity": 1
+  },
+  {
+    "name": "aloo mandi",
+    "type": "market",
+    "lat": 29.4717099,
+    "lng": 77.6946373,
+    "popularity": 3
+  },
+  {
+    "name": "daal mandi",
+    "type": "market",
+    "lat": 29.4713166,
+    "lng": 77.6957634,
+    "popularity": 3
+  },
+  {
+    "name": "Old NH58",
+    "type": "highway",
+    "lat": 29.4468551,
+    "lng": 77.6976661,
+    "popularity": 2
+  },
+  {
+    "name": "Old NH58",
+    "type": "highway",
+    "lat": 29.4685876,
+    "lng": 77.6961093,
+    "popularity": 2
+  },
+  {
+    "name": "sadar baazaar",
+    "type": "market",
+    "lat": 29.471123,
+    "lng": 77.7005346,
+    "popularity": 2
+  },
+  {
+    "name": "sd market",
+    "type": "market",
+    "lat": 29.4712523,
+    "lng": 77.6987447,
+    "popularity": 2
+  },
+  {
+    "name": "Muzzafarnagar-Mirapur Marg",
+    "type": "highway",
+    "lat": 29.4654858,
+    "lng": 77.7045925,
+    "popularity": 1
+  },
+  {
+    "name": "Rana Chowk",
+    "type": "highway",
+    "lat": 29.4295185,
+    "lng": 77.6988553,
+    "popularity": 1
+  },
+  {
+    "name": "shiv chowk",
+    "type": "highway",
+    "lat": 29.4716109,
+    "lng": 77.6967287,
+    "popularity": 1
+  },
+  {
+    "name": "Maharshi Dayanand Chowk",
+    "type": "highway",
+    "lat": 29.2860936,
+    "lng": 77.4686603,
+    "popularity": 1
+  },
+  {
+    "name": "Mahaveer Chowk",
+    "type": "highway",
+    "lat": 29.4654796,
+    "lng": 77.7045906,
+    "popularity": 1
+  },
+  {
+    "name": "Tikait Chowk",
+    "type": "highway",
+    "lat": 29.4608622,
+    "lng": 77.7116663,
+    "popularity": 1
+  },
+  {
+    "name": "Chaksamand Gate",
+    "type": "highway",
+    "lat": 29.207412,
+    "lng": 77.7765638,
+    "popularity": 1
   }
 ]

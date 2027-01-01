@@ -166,5 +166,96 @@
     "lat": 21.4724045,
     "lng": 83.9686009,
     "popularity": 1
+  },
+  {
+    "name": "Mid Town Complex",
+    "type": "mall",
+    "lat": 21.4796703,
+    "lng": 83.9787904,
+    "popularity": 3
+  },
+  {
+    "name": "Nelson Mandela Chowk",
+    "type": "highway",
+    "lat": 21.4557314,
+    "lng": 83.9765237,
+    "popularity": 3
+  },
+  {
+    "name": "Ainthapali Chowk",
+    "type": "highway",
+    "lat": 21.4943578,
+    "lng": 83.9863569,
+    "popularity": 2
+  },
+  {
+    "name": "Bhutapara Chowk",
+    "type": "highway",
+    "lat": 21.4615648,
+    "lng": 83.9819638,
+    "popularity": 2
+  },
+  {
+    "name": "Birsa Munda Chowk Ainthapali",
+    "type": "highway",
+    "lat": 21.493553,
+    "lng": 83.9887113,
+    "popularity": 2
+  },
+  {
+    "name": "Sambalpur City Railway Station Square",
+    "type": "highway",
+    "lat": 21.4753833,
+    "lng": 84.0040063,
+    "popularity": 2
+  },
+  {
+    "name": "Cherupara Chowk",
+    "type": "highway",
+    "lat": 21.4768752,
+    "lng": 83.9634879,
+    "popularity": 1
+  },
+  {
+    "name": "Modipara Chowk",
+    "type": "highway",
+    "lat": 21.4709252,
+    "lng": 83.9687823,
+    "popularity": 1
+  },
+  {
+    "name": "Royal Food Junction",
+    "type": "highway",
+    "lat": 21.4676479,
+    "lng": 83.9884344,
+    "popularity": 1
+  },
+  {
+    "name": "Pani Tank Chowk Sambalpur",
+    "type": "highway",
+    "lat": 21.4720171,
+    "lng": 83.9719275,
+    "popularity": 1
+  },
+  {
+    "name": "Veer Surendra Sai Stadium",
+    "type": "attraction",
+    "lat": 21.4665734,
+    "lng": 83.9860737,
+    "popularity": 1
+  },
+  {
+    "name": "Open Air Stadium",
+    "type": "attraction",
+    "lat": 21.4974338,
+    "lng": 83.9045606,
+    "popularity": 1
+  },
+  {
+    "name": "Gudguda Waterfalls",
+    "type": "attraction",
+    "lat": 21.7358224,
+    "lng": 84.6228146,
+    "popularity": 1
   }
 ]

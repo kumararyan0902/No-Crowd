@@ -187,5 +187,131 @@
     "lat": 19.9145512,
     "lng": 79.1052888,
     "popularity": 1
+  },
+  {
+    "name": "Gandhi Square, Warora",
+    "type": "highway",
+    "lat": 20.228966,
+    "lng": 79.0032028,
+    "popularity": 2
+  },
+  {
+    "name": "Mutton Market",
+    "type": "market",
+    "lat": 20.6171549,
+    "lng": 79.8548389,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar Square",
+    "type": "highway",
+    "lat": 20.2313978,
+    "lng": 79.0026268,
+    "popularity": 2
+  },
+  {
+    "name": "Christanand Square",
+    "type": "highway",
+    "lat": 20.6083992,
+    "lng": 79.8559266,
+    "popularity": 2
+  },
+  {
+    "name": "Dr. Ambedkar Chowk",
+    "type": "highway",
+    "lat": 19.9370544,
+    "lng": 79.3198406,
+    "popularity": 2
+  },
+  {
+    "name": "Fawara Chowk",
+    "type": "highway",
+    "lat": 20.6087289,
+    "lng": 79.8593489,
+    "popularity": 1
+  },
+  {
+    "name": "Food junction",
+    "type": "highway",
+    "lat": 19.7811766,
+    "lng": 79.3664532,
+    "popularity": 1
+  },
+  {
+    "name": "Nawegaon More",
+    "type": "highway",
+    "lat": 20.0335233,
+    "lng": 79.3295047,
+    "popularity": 1
+  },
+  {
+    "name": "Renuka Mata Chowk",
+    "type": "highway",
+    "lat": 20.6116111,
+    "lng": 79.8605371,
+    "popularity": 1
+  },
+  {
+    "name": "Sant Ravidas Square",
+    "type": "highway",
+    "lat": 20.6121541,
+    "lng": 79.8592852,
+    "popularity": 1
+  },
+  {
+    "name": "Shahid Hemant Karkare Chowk (Bagla chauk)",
+    "type": "highway",
+    "lat": 19.9395439,
+    "lng": 79.3086331,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Chowk",
+    "type": "highway",
+    "lat": 20.6085988,
+    "lng": 79.8581983,
+    "popularity": 1
+  },
+  {
+    "name": "Visapur Naka",
+    "type": "highway",
+    "lat": 19.8916373,
+    "lng": 79.3380767,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 19.948481,
+    "lng": 79.2910296,
+    "popularity": 1
+  },
+  {
+    "name": "Nawegaon More",
+    "type": "highway",
+    "lat": 19.8553175,
+    "lng": 79.707149,
+    "popularity": 1
+  },
+  {
+    "name": "Lalpeth Monoliths",
+    "type": "attraction",
+    "lat": 19.9304518,
+    "lng": 79.305608,
+    "popularity": 3
+  },
+  {
+    "name": "Manikgarh Fort",
+    "type": "attraction",
+    "lat": 19.6741863,
+    "lng": 79.1253362,
+    "popularity": 3
+  },
+  {
+    "name": "Hirapur Dolmen",
+    "type": "attraction",
+    "lat": 20.6236335,
+    "lng": 79.5296313,
+    "popularity": 2
   }
 ]

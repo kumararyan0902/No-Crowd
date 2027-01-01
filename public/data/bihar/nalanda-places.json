@@ -467,5 +467,75 @@
     "type": "place_of_worship",
     "name": "Temple",
     "name_en": null
+  },
+  {
+    "lat": 25.3832721,
+    "lng": 85.5037099,
+    "type": "market",
+    "name": "groceries shop",
+    "name_en": null
+  },
+  {
+    "lat": 25.3247904,
+    "lng": 85.4043788,
+    "type": "market",
+    "name": "bangle market gali",
+    "name_en": null
+  },
+  {
+    "lat": 25.2063817,
+    "lng": 85.5255127,
+    "type": "highway",
+    "name": "Kachahari chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.1988117,
+    "lng": 85.5301647,
+    "type": "highway",
+    "name": "Khandakpar chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 25.1969653,
+    "lng": 85.5296841,
+    "type": "highway",
+    "name": "Khandakpar Pulpar chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 25.2058126,
+    "lng": 85.5289388,
+    "type": "highway",
+    "name": "naisarai chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 25.2064372,
+    "lng": 85.5347026,
+    "type": "highway",
+    "name": "NCC More bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 25.0590024,
+    "lng": 85.318292,
+    "type": "market",
+    "name": "Amirganj Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 25.2053242,
+    "lng": 85.5203486,
+    "type": "highway",
+    "name": "bhaisasur chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.2053172,
+    "lng": 85.5040737,
+    "type": "attraction",
+    "name": "Tomb of Malik Ibrahim Bayu",
+    "name_en": null
   }
 ]

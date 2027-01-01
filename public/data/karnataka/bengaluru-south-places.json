@@ -488,5 +488,54 @@
     "type": "bus_station",
     "name": "Sangama Mekedatu Bus Service",
     "name_en": null
+  },
+  {
+    "lat": 12.6569236,
+    "lng": 77.2042101,
+    "type": "highway",
+    "name": "D T Ramu Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.5084384,
+    "lng": 77.4263293,
+    "type": "highway",
+    "name": "Tore Bekuppe Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8009975,
+    "lng": 77.314647,
+    "type": "highway",
+    "name": "Sugganahalli Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.4983395,
+    "lng": 77.2951528,
+    "type": "attraction",
+    "name": "Kabbaldurga Fort",
+    "name_en": null
+  },
+  {
+    "lat": 12.8000904,
+    "lng": 77.3954033,
+    "type": "attraction",
+    "name": "Jnana Vikas College Grounds",
+    "name_en": null
+  },
+  {
+    "lat": 12.3515083,
+    "lng": 77.4459464,
+    "type": "attraction",
+    "name": "Chunchi Falls",
+    "name_en": null
+  },
+  {
+    "lat": 12.2584997,
+    "lng": 77.4475194,
+    "type": "attraction",
+    "name": "Mekedatu",
+    "name_en": null
   }
 ]

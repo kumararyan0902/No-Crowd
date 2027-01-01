@@ -152,5 +152,292 @@
     "lat": 34.1047714,
     "lng": 74.7941451,
     "popularity": 2
+  },
+  {
+    "name": "JN Shopping Complex",
+    "type": "mall",
+    "lat": 34.15017,
+    "lng": 74.8084088,
+    "popularity": 3
+  },
+  {
+    "name": "Alamgari Bazar Chowk",
+    "type": "market",
+    "lat": 34.1144829,
+    "lng": 74.8065607,
+    "popularity": 2
+  },
+  {
+    "name": "Jamia Market",
+    "type": "market",
+    "lat": 34.0983462,
+    "lng": 74.8100079,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi Bus Adda",
+    "type": "market",
+    "lat": 34.1006864,
+    "lng": 74.7649607,
+    "popularity": 2
+  },
+  {
+    "name": "Bemina Crossing Bus Stop",
+    "type": "highway",
+    "lat": 34.0817936,
+    "lng": 74.7844666,
+    "popularity": 2
+  },
+  {
+    "name": "Bhat Complex",
+    "type": "marketplace",
+    "lat": 34.0709599,
+    "lng": 74.7879438,
+    "popularity": 2
+  },
+  {
+    "name": "Fruit mandi Bus Stop",
+    "type": "market",
+    "lat": 34.1004893,
+    "lng": 74.7676095,
+    "popularity": 2
+  },
+  {
+    "name": "Hazaari Bazaar- Nowhatta Road",
+    "type": "market",
+    "lat": 34.097911,
+    "lng": 74.8191697,
+    "popularity": 2
+  },
+  {
+    "name": "Hazari Bazar Kharmohalla link passage sway",
+    "type": "market",
+    "lat": 34.0972398,
+    "lng": 74.8200875,
+    "popularity": 2
+  },
+  {
+    "name": "India Post- Post Office(Lal Chowk Sub post Office)",
+    "type": "highway",
+    "lat": 34.0716624,
+    "lng": 74.8106367,
+    "popularity": 1
+  },
+  {
+    "name": "Jahangir Chowk Bus Stop",
+    "type": "highway",
+    "lat": 34.0716547,
+    "lng": 74.8043587,
+    "popularity": 1
+  },
+  {
+    "name": "Jamia Chowk Nowgam",
+    "type": "highway",
+    "lat": 34.0314309,
+    "lng": 74.821375,
+    "popularity": 1
+  },
+  {
+    "name": "Kathi Junction",
+    "type": "highway",
+    "lat": 34.0294176,
+    "lng": 74.797947,
+    "popularity": 1
+  },
+  {
+    "name": "Kukar Bazar road",
+    "type": "market",
+    "lat": 34.070658,
+    "lng": 74.8084274,
+    "popularity": 1
+  },
+  {
+    "name": "Mobile and More Multibrand Shop",
+    "type": "highway",
+    "lat": 34.0418802,
+    "lng": 74.8097421,
+    "popularity": 1
+  },
+  {
+    "name": "Momos Junction",
+    "type": "highway",
+    "lat": 34.1912363,
+    "lng": 74.8074034,
+    "popularity": 1
+  },
+  {
+    "name": "Nagbal Chowk",
+    "type": "highway",
+    "lat": 34.1962481,
+    "lng": 74.8068369,
+    "popularity": 1
+  },
+  {
+    "name": "Nowgam Byepass Chowk",
+    "type": "highway",
+    "lat": 34.0269429,
+    "lng": 74.8246915,
+    "popularity": 1
+  },
+  {
+    "name": "Passenger Bus Stop Humhaama Chowk",
+    "type": "highway",
+    "lat": 34.0216911,
+    "lng": 74.7703763,
+    "popularity": 1
+  },
+  {
+    "name": "Puhar chowk",
+    "type": "highway",
+    "lat": 34.0281807,
+    "lng": 74.8303496,
+    "popularity": 1
+  },
+  {
+    "name": "Shiraz Chowk (شیراز چوک)",
+    "type": "highway",
+    "lat": 34.0918969,
+    "lng": 74.8192378,
+    "popularity": 1
+  },
+  {
+    "name": "UCO Bank Lal Chowk Branch",
+    "type": "highway",
+    "lat": 34.0718003,
+    "lng": 74.8100272,
+    "popularity": 1
+  },
+  {
+    "name": "مہجور چوک",
+    "type": "highway",
+    "lat": 34.0400717,
+    "lng": 74.8774422,
+    "popularity": 1
+  },
+  {
+    "name": "Crossing Mart",
+    "type": "highway",
+    "lat": 34.1498588,
+    "lng": 74.8365253,
+    "popularity": 1
+  },
+  {
+    "name": "Fountain Chowk Rainawari",
+    "type": "highway",
+    "lat": 34.0979879,
+    "lng": 74.8229,
+    "popularity": 1
+  },
+  {
+    "name": "Guroo Bazar Bridge",
+    "type": "market",
+    "lat": 34.0839716,
+    "lng": 74.8021243,
+    "popularity": 1
+  },
+  {
+    "name": "Jawahar Nagar Chowk",
+    "type": "highway",
+    "lat": 34.0639626,
+    "lng": 74.8129853,
+    "popularity": 1
+  },
+  {
+    "name": "Kathi Junction",
+    "type": "highway",
+    "lat": 34.0679666,
+    "lng": 74.8302562,
+    "popularity": 1
+  },
+  {
+    "name": "Kathi Junction",
+    "type": "highway",
+    "lat": 34.0786472,
+    "lng": 74.7993272,
+    "popularity": 1
+  },
+  {
+    "name": "Lal Mandi Foot Bridge",
+    "type": "market",
+    "lat": 34.0682366,
+    "lng": 74.812477,
+    "popularity": 1
+  },
+  {
+    "name": "Nawab Bazar Bridge",
+    "type": "market",
+    "lat": 34.0894167,
+    "lng": 74.8011789,
+    "popularity": 1
+  },
+  {
+    "name": "Pack More Pay Less",
+    "type": "highway",
+    "lat": 34.0783843,
+    "lng": 74.8087236,
+    "popularity": 1
+  },
+  {
+    "name": "Kathi Darwaza",
+    "type": "attraction",
+    "lat": 34.1038074,
+    "lng": 74.8214874,
+    "popularity": 3
+  },
+  {
+    "name": "Imambara Qadeem Zadibal",
+    "type": "attraction",
+    "lat": 34.1106696,
+    "lng": 74.8028686,
+    "popularity": 3
+  },
+  {
+    "name": "Sangeen Darwaza",
+    "type": "attraction",
+    "lat": 34.10932,
+    "lng": 74.8118322,
+    "popularity": 3
+  },
+  {
+    "name": "Tomb of Zain-ul-Abudin's mother",
+    "type": "attraction",
+    "lat": 34.0950342,
+    "lng": 74.8062253,
+    "popularity": 3
+  },
+  {
+    "name": "Sher Garhi Palace",
+    "type": "attraction",
+    "lat": 34.0730673,
+    "lng": 74.8058669,
+    "popularity": 2
+  },
+  {
+    "name": "Oont Kadal",
+    "type": "attraction",
+    "lat": 34.1226506,
+    "lng": 74.8715722,
+    "popularity": 2
+  },
+  {
+    "name": "Bakshi Stadium",
+    "type": "attraction",
+    "lat": 34.0631767,
+    "lng": 74.8049169,
+    "popularity": 2
+  },
+  {
+    "name": "Sher-i-Kashmir Cricket Stadium",
+    "type": "attraction",
+    "lat": 34.0720299,
+    "lng": 74.834798,
+    "popularity": 2
+  },
+  {
+    "name": "TRC Polo Synthetic Turf Ground",
+    "type": "attraction",
+    "lat": 34.0742128,
+    "lng": 74.8275792,
+    "popularity": 1
   }
 ]

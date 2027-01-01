@@ -271,5 +271,82 @@
     "type": "place_of_worship",
     "name": "tampel",
     "name_en": null
+  },
+  {
+    "lat": 27.1135963,
+    "lng": 78.5891444,
+    "type": "highway",
+    "name": "Etah Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1070904,
+    "lng": 78.5892464,
+    "type": "highway",
+    "name": "Etah Tiraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1065247,
+    "lng": 78.5901765,
+    "type": "highway",
+    "name": "Mainpuri Tiraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1541029,
+    "lng": 78.4062334,
+    "type": "highway",
+    "name": "Nagla Bari Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.3330386,
+    "lng": 78.6780581,
+    "type": "highway",
+    "name": "Saray Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.3237864,
+    "lng": 78.6747157,
+    "type": "highway",
+    "name": "Usamanpur Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1576891,
+    "lng": 78.4012454,
+    "type": "highway",
+    "name": "Ramleela Ground, Firozabad",
+    "name_en": null
+  },
+  {
+    "lat": 27.2318798,
+    "lng": 78.5027766,
+    "type": "highway",
+    "name": "hathwant crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1979835,
+    "lng": 78.4671243,
+    "type": "highway",
+    "name": "kalupura crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.2890109,
+    "lng": 78.3633227,
+    "type": "market",
+    "name": "Om Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.3461411,
+    "lng": 78.5972005,
+    "type": "attraction",
+    "name": "Paindat Cricket Stadium",
+    "name_en": null
   }
 ]

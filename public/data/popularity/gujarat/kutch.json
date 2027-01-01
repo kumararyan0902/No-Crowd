@@ -250,5 +250,222 @@
     "lat": 23.0171222,
     "lng": 69.9011745,
     "popularity": 2
+  },
+  {
+    "name": "Airport Circle",
+    "type": "highway",
+    "lat": 23.2305207,
+    "lng": 69.6622756,
+    "popularity": 3
+  },
+  {
+    "name": "Anchor Circle",
+    "type": "highway",
+    "lat": 23.2393448,
+    "lng": 69.6759716,
+    "popularity": 2
+  },
+  {
+    "name": "Banking circle",
+    "type": "highway",
+    "lat": 23.0658493,
+    "lng": 70.1396882,
+    "popularity": 2
+  },
+  {
+    "name": "Jubilee Circle",
+    "type": "highway",
+    "lat": 23.2418958,
+    "lng": 69.6669812,
+    "popularity": 2
+  },
+  {
+    "name": "Madhapar Police Circle",
+    "type": "highway",
+    "lat": 23.2404583,
+    "lng": 69.7110226,
+    "popularity": 2
+  },
+  {
+    "name": "New Station Circle",
+    "type": "highway",
+    "lat": 23.2495531,
+    "lng": 69.673951,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bus Stand Circle",
+    "type": "highway",
+    "lat": 23.2493105,
+    "lng": 69.6723997,
+    "popularity": 2
+  },
+  {
+    "name": "RTO Circle",
+    "type": "highway",
+    "lat": 23.2383595,
+    "lng": 69.6810387,
+    "popularity": 2
+  },
+  {
+    "name": "Tap Circle",
+    "type": "highway",
+    "lat": 23.2471329,
+    "lng": 69.7004877,
+    "popularity": 2
+  },
+  {
+    "name": "VD Circle",
+    "type": "highway",
+    "lat": 23.2464395,
+    "lng": 69.6725494,
+    "popularity": 1
+  },
+  {
+    "name": "Zero Point",
+    "type": "highway",
+    "lat": 22.8371418,
+    "lng": 69.6955446,
+    "popularity": 1
+  },
+  {
+    "name": "Check Post",
+    "type": "highway",
+    "lat": 23.6689072,
+    "lng": 69.7100453,
+    "popularity": 1
+  },
+  {
+    "name": "Jawahar Chowk",
+    "type": "highway",
+    "lat": 22.8395395,
+    "lng": 69.7240505,
+    "popularity": 1
+  },
+  {
+    "name": "Khatri Chowk",
+    "type": "highway",
+    "lat": 23.2576603,
+    "lng": 69.6732684,
+    "popularity": 1
+  },
+  {
+    "name": "Pipri Tree Junction",
+    "type": "highway",
+    "lat": 22.9734089,
+    "lng": 69.7238159,
+    "popularity": 1
+  },
+  {
+    "name": "Sona Wala Naka",
+    "type": "highway",
+    "lat": 22.8364494,
+    "lng": 69.3494218,
+    "popularity": 1
+  },
+  {
+    "name": "Y Junction",
+    "type": "highway",
+    "lat": 22.7958898,
+    "lng": 69.6843424,
+    "popularity": 1
+  },
+  {
+    "name": "Dhordo Gorewali-Bhagadio",
+    "type": "highway",
+    "lat": 23.8020434,
+    "lng": 69.4982631,
+    "popularity": 1
+  },
+  {
+    "name": "lilashah circle",
+    "type": "highway",
+    "lat": 23.0718603,
+    "lng": 70.131655,
+    "popularity": 1
+  },
+  {
+    "name": "Zhanda chowk",
+    "type": "highway",
+    "lat": 23.0686446,
+    "lng": 70.1393569,
+    "popularity": 1
+  },
+  {
+    "name": "Kachra Bapa Circle",
+    "type": "highway",
+    "lat": 23.3050608,
+    "lng": 70.5056024,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazar Road",
+    "type": "market",
+    "lat": 23.3044747,
+    "lng": 70.506512,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Samadhi",
+    "type": "highway",
+    "lat": 23.0687655,
+    "lng": 70.1352221,
+    "popularity": 1
+  },
+  {
+    "name": "Kharwa Chowk",
+    "type": "highway",
+    "lat": 22.8346445,
+    "lng": 69.722467,
+    "popularity": 1
+  },
+  {
+    "name": "Mod Bhakhari",
+    "type": "highway",
+    "lat": 23.3713714,
+    "lng": 69.6014356,
+    "popularity": 1
+  },
+  {
+    "name": "Aina Mahal",
+    "type": "attraction",
+    "lat": 23.2552911,
+    "lng": 69.6687396,
+    "popularity": 3
+  },
+  {
+    "name": "Rao Lakhpatji Chhatri",
+    "type": "attraction",
+    "lat": 23.2458594,
+    "lng": 69.657943,
+    "popularity": 3
+  },
+  {
+    "name": "Tera Fort",
+    "type": "attraction",
+    "lat": 23.2893619,
+    "lng": 68.9384341,
+    "popularity": 3
+  },
+  {
+    "name": "Juni Kuran",
+    "type": "attraction",
+    "lat": 23.9442134,
+    "lng": 69.7540211,
+    "popularity": 2
+  },
+  {
+    "name": "Dholavira Museum",
+    "type": "museum",
+    "lat": 23.8854554,
+    "lng": 70.2166646,
+    "popularity": 1
+  },
+  {
+    "name": "Radhi-Krishna Temple",
+    "type": "attraction",
+    "lat": 23.2201811,
+    "lng": 69.7373988,
+    "popularity": 1
   }
 ]

@@ -138,5 +138,54 @@
     "lat": 34.0274332,
     "lng": 74.6054916,
     "popularity": 1
+  },
+  {
+    "name": "Mazhama Railway Station Junction",
+    "type": "highway",
+    "lat": 34.1007379,
+    "lng": 74.6185915,
+    "popularity": 2
+  },
+  {
+    "name": "Narbal Crossing",
+    "type": "highway",
+    "lat": 34.1212416,
+    "lng": 74.6786471,
+    "popularity": 2
+  },
+  {
+    "name": "Aarth-Narbal Juction, Russu",
+    "type": "highway",
+    "lat": 34.0810987,
+    "lng": 74.6471174,
+    "popularity": 1
+  },
+  {
+    "name": "khanpora Junction",
+    "type": "highway",
+    "lat": 34.1025241,
+    "lng": 74.6457049,
+    "popularity": 1
+  },
+  {
+    "name": "School Road",
+    "type": "highway",
+    "lat": 34.0798357,
+    "lng": 74.6415247,
+    "popularity": 1
+  },
+  {
+    "name": "SAYYID SAIF UDDIN KHANSAHIB BUKHARI",
+    "type": "attraction",
+    "lat": 34.0276705,
+    "lng": 74.6054557,
+    "popularity": 3
+  },
+  {
+    "name": "Sukh Nag Waterfall",
+    "type": "attraction",
+    "lat": 33.8844092,
+    "lng": 74.5738231,
+    "popularity": 1
   }
 ]

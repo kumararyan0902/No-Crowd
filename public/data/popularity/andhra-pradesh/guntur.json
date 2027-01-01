@@ -180,5 +180,320 @@
     "lat": 16.403604,
     "lng": 80.5602638,
     "popularity": 1
+  },
+  {
+    "name": "Kothur Lanka Bus Stop",
+    "type": "bus_station",
+    "lat": 16.2644769,
+    "lng": 80.8014241,
+    "popularity": 3
+  },
+  {
+    "name": "All India Institute Of Medical Sciences ( AIIMS ) Road",
+    "type": "highway",
+    "lat": 16.4463608,
+    "lng": 80.5739758,
+    "popularity": 3
+  },
+  {
+    "name": "Chuttagunta Circle",
+    "type": "highway",
+    "lat": 16.2910064,
+    "lng": 80.4256435,
+    "popularity": 3
+  },
+  {
+    "name": "Factory Outlet",
+    "type": "market",
+    "lat": 16.3520068,
+    "lng": 80.4358812,
+    "popularity": 2
+  },
+  {
+    "name": "Granite shop",
+    "type": "market",
+    "lat": 16.3511028,
+    "lng": 80.4381218,
+    "popularity": 2
+  },
+  {
+    "name": "Shivaji Junction",
+    "type": "highway",
+    "lat": 16.2385786,
+    "lng": 80.6525293,
+    "popularity": 2
+  },
+  {
+    "name": "Tea Shop",
+    "type": "market",
+    "lat": 16.3514578,
+    "lng": 80.4373728,
+    "popularity": 2
+  },
+  {
+    "name": "Tiles And Granites",
+    "type": "market",
+    "lat": 16.333668,
+    "lng": 80.4381837,
+    "popularity": 2
+  },
+  {
+    "name": "Tiles and Granites",
+    "type": "market",
+    "lat": 16.3495554,
+    "lng": 80.4374447,
+    "popularity": 2
+  },
+  {
+    "name": "Tiles Shop",
+    "type": "market",
+    "lat": 16.351202,
+    "lng": 80.4372855,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Stop , Andhra Pradesh High Court",
+    "type": "bus_station",
+    "lat": 16.5213555,
+    "lng": 80.4871733,
+    "popularity": 3
+  },
+  {
+    "name": "vasavi cloth market",
+    "type": "market",
+    "lat": 16.3063224,
+    "lng": 80.4641026,
+    "popularity": 1
+  },
+  {
+    "name": "Chuttagunta Circle Bus Stop",
+    "type": "highway",
+    "lat": 16.2908406,
+    "lng": 80.4255379,
+    "popularity": 2
+  },
+  {
+    "name": "Comrade Pucchalapalli Sundarayya Chowk",
+    "type": "highway",
+    "lat": 16.4955672,
+    "lng": 80.5866653,
+    "popularity": 2
+  },
+  {
+    "name": "Food Junction",
+    "type": "highway",
+    "lat": 16.4818388,
+    "lng": 80.6114037,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 16.2381111,
+    "lng": 80.6495821,
+    "popularity": 2
+  },
+  {
+    "name": "HIgh School bazar",
+    "type": "market",
+    "lat": 16.3030081,
+    "lng": 80.6055925,
+    "popularity": 2
+  },
+  {
+    "name": "Kalyanam Bazar",
+    "type": "market",
+    "lat": 16.29271,
+    "lng": 80.6456562,
+    "popularity": 1
+  },
+  {
+    "name": "Kotha bazar Road",
+    "type": "market",
+    "lat": 16.070632,
+    "lng": 80.332145,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazaar",
+    "type": "market",
+    "lat": 16.4229012,
+    "lng": 80.5666344,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 16.2387964,
+    "lng": 80.6532542,
+    "popularity": 1
+  },
+  {
+    "name": "Tenali Market Road",
+    "type": "market",
+    "lat": 16.2379011,
+    "lng": 80.6445151,
+    "popularity": 1
+  },
+  {
+    "name": "Urabavi center",
+    "type": "highway",
+    "lat": 16.3973356,
+    "lng": 80.6258015,
+    "popularity": 1
+  },
+  {
+    "name": "Y Junction",
+    "type": "highway",
+    "lat": 16.3280389,
+    "lng": 80.4838545,
+    "popularity": 1
+  },
+  {
+    "name": "Zanda Chettu Bazar",
+    "type": "market",
+    "lat": 16.2392377,
+    "lng": 80.6382844,
+    "popularity": 1
+  },
+  {
+    "name": "Collector Office Road",
+    "type": "highway",
+    "lat": 16.2947382,
+    "lng": 80.4372951,
+    "popularity": 1
+  },
+  {
+    "name": "Pattabhipuram Road",
+    "type": "highway",
+    "lat": 16.2977693,
+    "lng": 80.4319391,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar statue",
+    "type": "highway",
+    "lat": 16.4247402,
+    "lng": 80.6271563,
+    "popularity": 1
+  },
+  {
+    "name": "Bose Centre",
+    "type": "highway",
+    "lat": 16.2994585,
+    "lng": 80.449703,
+    "popularity": 1
+  },
+  {
+    "name": "Eswaramma circle well",
+    "type": "highway",
+    "lat": 16.3591871,
+    "lng": 80.5326481,
+    "popularity": 1
+  },
+  {
+    "name": "Pusulur Main Road Center",
+    "type": "highway",
+    "lat": 16.0794924,
+    "lng": 80.3962545,
+    "popularity": 1
+  },
+  {
+    "name": "Reddipalem level crossing",
+    "type": "highway",
+    "lat": 16.3086379,
+    "lng": 80.4536755,
+    "popularity": 1
+  },
+  {
+    "name": "Kummari Bazar",
+    "type": "market",
+    "lat": 16.432044,
+    "lng": 80.5706419,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazaar",
+    "type": "market",
+    "lat": 16.4321219,
+    "lng": 80.5684918,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 16.3045294,
+    "lng": 80.4429629,
+    "popularity": 1
+  },
+  {
+    "name": "Shoroff Bazar",
+    "type": "market",
+    "lat": 16.4305574,
+    "lng": 80.5691652,
+    "popularity": 1
+  },
+  {
+    "name": "Vaddeswaram Center",
+    "type": "highway",
+    "lat": 16.4472192,
+    "lng": 80.6115604,
+    "popularity": 1
+  },
+  {
+    "name": "Brahmananda Reddy Stadium",
+    "type": "attraction",
+    "lat": 16.2902902,
+    "lng": 80.4543394,
+    "popularity": 3
+  },
+  {
+    "name": "Indoor Stadium",
+    "type": "attraction",
+    "lat": 16.4427283,
+    "lng": 80.6227674,
+    "popularity": 2
+  },
+  {
+    "name": "Jai Hanuman Badminton Academy",
+    "type": "attraction",
+    "lat": 16.4857223,
+    "lng": 80.574988,
+    "popularity": 1
+  },
+  {
+    "name": "DVC Stadium",
+    "type": "attraction",
+    "lat": 16.0684882,
+    "lng": 80.5522552,
+    "popularity": 1
+  },
+  {
+    "name": "NTR Stadium",
+    "type": "attraction",
+    "lat": 16.3121619,
+    "lng": 80.4231718,
+    "popularity": 1
+  },
+  {
+    "name": "pichikkala guntaa",
+    "type": "attraction",
+    "lat": 16.3054979,
+    "lng": 80.4418194,
+    "popularity": 1
+  },
+  {
+    "name": "Sree Patibandla Seetaramaiah High School",
+    "type": "attraction",
+    "lat": 16.3118475,
+    "lng": 80.4241661,
+    "popularity": 1
+  },
+  {
+    "name": "Tenali Indoor Stadium",
+    "type": "attraction",
+    "lat": 16.2476584,
+    "lng": 80.6331945,
+    "popularity": 1
   }
 ]

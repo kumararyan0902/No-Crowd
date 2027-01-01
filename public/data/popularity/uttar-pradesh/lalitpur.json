@@ -96,5 +96,33 @@
     "lat": 24.5177778,
     "lng": 78.2466667,
     "popularity": 2
+  },
+  {
+    "name": "Galla Mandi",
+    "type": "market",
+    "lat": 24.677528,
+    "lng": 78.4347387,
+    "popularity": 1
+  },
+  {
+    "name": "Dashavatara Temple",
+    "type": "attraction",
+    "lat": 24.5269808,
+    "lng": 78.2400314,
+    "popularity": 3
+  },
+  {
+    "name": "Deogarh Jain Temples",
+    "type": "attraction",
+    "lat": 24.5179361,
+    "lng": 78.2461689,
+    "popularity": 2
+  },
+  {
+    "name": "DISTRICT SPORT STADIUM LALITPUR",
+    "type": "attraction",
+    "lat": 24.6774773,
+    "lng": 78.4381541,
+    "popularity": 1
   }
 ]

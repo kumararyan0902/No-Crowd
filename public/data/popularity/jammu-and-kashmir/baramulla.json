@@ -138,5 +138,40 @@
     "lat": 34.0829167,
     "lng": 74.0586111,
     "popularity": 2
+  },
+  {
+    "name": "Babareshi-Gulmarg cross",
+    "type": "highway",
+    "lat": 34.0635189,
+    "lng": 74.4161739,
+    "popularity": 1
+  },
+  {
+    "name": "Majlis (Kathi Junction)",
+    "type": "highway",
+    "lat": 34.3062601,
+    "lng": 74.4418081,
+    "popularity": 1
+  },
+  {
+    "name": "Sangrama Chowk",
+    "type": "highway",
+    "lat": 34.2436015,
+    "lng": 74.4483294,
+    "popularity": 1
+  },
+  {
+    "name": "Shankargaurisvara Temple",
+    "type": "attraction",
+    "lat": 34.157745,
+    "lng": 74.5569316,
+    "popularity": 3
+  },
+  {
+    "name": "Parihaspore Ruins",
+    "type": "attraction",
+    "lat": 34.1569559,
+    "lng": 74.6484051,
+    "popularity": 2
   }
 ]

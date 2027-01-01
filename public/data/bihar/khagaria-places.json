@@ -187,5 +187,19 @@
     "type": "station",
     "name": "Alauli",
     "name_en": null
+  },
+  {
+    "lat": 25.4107006,
+    "lng": 86.6569909,
+    "type": "highway",
+    "name": "Bus Stand (Gandhi Chowk)",
+    "name_en": null
+  },
+  {
+    "lat": 25.4110478,
+    "lng": 86.6570698,
+    "type": "highway",
+    "name": "Junction point",
+    "name_en": null
   }
 ]

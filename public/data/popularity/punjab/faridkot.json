@@ -103,5 +103,47 @@
     "lat": 30.6582994,
     "lng": 74.7360045,
     "popularity": 1
+  },
+  {
+    "name": "Bajakhana Chowk",
+    "type": "highway",
+    "lat": 30.4464908,
+    "lng": 74.8878224,
+    "popularity": 2
+  },
+  {
+    "name": "Jhoke Sarkari and Kauni Junction",
+    "type": "highway",
+    "lat": 30.7346467,
+    "lng": 74.5425492,
+    "popularity": 1
+  },
+  {
+    "name": "Main Chownk",
+    "type": "highway",
+    "lat": 30.7648343,
+    "lng": 74.54254,
+    "popularity": 1
+  },
+  {
+    "name": "Chaina Bazaar",
+    "type": "market",
+    "lat": 30.4475919,
+    "lng": 74.8806982,
+    "popularity": 1
+  },
+  {
+    "name": "Kabaddi Stadium",
+    "type": "attraction",
+    "lat": 30.4545089,
+    "lng": 74.9739956,
+    "popularity": 3
+  },
+  {
+    "name": "Jaito Cricket Club",
+    "type": "attraction",
+    "lat": 30.4521076,
+    "lng": 74.8820253,
+    "popularity": 2
   }
 ]

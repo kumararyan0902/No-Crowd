@@ -103,5 +103,26 @@
     "lat": 23.911457,
     "lng": 71.9133726,
     "popularity": 2
+  },
+  {
+    "name": "Suresh Mehta Chok",
+    "type": "highway",
+    "lat": 24.1693444,
+    "lng": 72.4352028,
+    "popularity": 1
+  },
+  {
+    "name": "Kirtistambh",
+    "type": "attraction",
+    "lat": 24.1741772,
+    "lng": 72.4328297,
+    "popularity": 3
+  },
+  {
+    "name": "Mithivav",
+    "type": "attraction",
+    "lat": 24.1688626,
+    "lng": 72.4433328,
+    "popularity": 2
   }
 ]

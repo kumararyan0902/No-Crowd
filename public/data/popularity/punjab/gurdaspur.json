@@ -138,5 +138,61 @@
     "lat": 31.821367,
     "lng": 75.3774838,
     "popularity": 2
+  },
+  {
+    "name": "Ramgarh Chawnk",
+    "type": "highway",
+    "lat": 31.8198972,
+    "lng": 75.3742057,
+    "popularity": 2
+  },
+  {
+    "name": "Jhaz Chowk",
+    "type": "highway",
+    "lat": 32.0414509,
+    "lng": 75.4086376,
+    "popularity": 3
+  },
+  {
+    "name": "Guru Ravidas Chowk",
+    "type": "highway",
+    "lat": 32.0525717,
+    "lng": 75.4119268,
+    "popularity": 2
+  },
+  {
+    "name": "Hindu Bazaar",
+    "type": "market",
+    "lat": 31.8193353,
+    "lng": 75.3755573,
+    "popularity": 2
+  },
+  {
+    "name": "Main Bazaar Gali",
+    "type": "market",
+    "lat": 31.820379,
+    "lng": 75.3765984,
+    "popularity": 1
+  },
+  {
+    "name": "Prabhakar Chawk",
+    "type": "highway",
+    "lat": 31.8216066,
+    "lng": 75.3765482,
+    "popularity": 1
+  },
+  {
+    "name": "Shawala Chowk",
+    "type": "highway",
+    "lat": 31.8191716,
+    "lng": 75.3764116,
+    "popularity": 1
+  },
+  {
+    "name": "Ahmadiyya Chowk",
+    "type": "highway",
+    "lat": 31.8187544,
+    "lng": 75.3776894,
+    "popularity": 1
   }
 ]

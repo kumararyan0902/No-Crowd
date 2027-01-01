@@ -159,5 +159,47 @@
     "lat": 18.3969087,
     "lng": 75.9459947,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 18.1851223,
+    "lng": 76.0393346,
+    "popularity": 2
+  },
+  {
+    "name": "Chattrapati Shivaji Chowk",
+    "type": "highway",
+    "lat": 18.1853405,
+    "lng": 76.0419702,
+    "popularity": 2
+  },
+  {
+    "name": "Madina Chowk",
+    "type": "highway",
+    "lat": 18.171585,
+    "lng": 76.0420624,
+    "popularity": 1
+  },
+  {
+    "name": "More Multispeciality Hospital",
+    "type": "highway",
+    "lat": 18.2666344,
+    "lng": 75.4602014,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. Sachin More Hospital",
+    "type": "highway",
+    "lat": 18.2716549,
+    "lng": 75.4524205,
+    "popularity": 1
+  },
+  {
+    "name": "Naldurg Fort",
+    "type": "attraction",
+    "lat": 17.8177309,
+    "lng": 76.2881011,
+    "popularity": 3
   }
 ]

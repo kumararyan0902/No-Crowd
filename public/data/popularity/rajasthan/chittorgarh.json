@@ -131,5 +131,40 @@
     "lat": 24.9584741,
     "lng": 75.5931745,
     "popularity": 2
+  },
+  {
+    "name": "Mangalwad Choraha",
+    "type": "highway",
+    "lat": 24.6079848,
+    "lng": 74.299147,
+    "popularity": 2
+  },
+  {
+    "name": "Bhakt Meera Bai Circle",
+    "type": "highway",
+    "lat": 24.6625263,
+    "lng": 74.3988881,
+    "popularity": 1
+  },
+  {
+    "name": "Victory Tower",
+    "type": "attraction",
+    "lat": 24.8878265,
+    "lng": 74.645124,
+    "popularity": 3
+  },
+  {
+    "name": "Menal Falls",
+    "type": "attraction",
+    "lat": 25.0949511,
+    "lng": 75.1719099,
+    "popularity": 1
+  },
+  {
+    "name": "Chudiya Falls",
+    "type": "attraction",
+    "lat": 24.9305823,
+    "lng": 75.5720397,
+    "popularity": 1
   }
 ]

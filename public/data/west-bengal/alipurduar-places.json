@@ -271,5 +271,33 @@
     "type": "attraction",
     "name": "Masanikhola viewpoint",
     "name_en": null
+  },
+  {
+    "lat": 26.858816,
+    "lng": 89.3809503,
+    "type": "market",
+    "name": "Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.4953615,
+    "lng": 89.5269634,
+    "type": "highway",
+    "name": "Madhab More",
+    "name_en": null
+  },
+  {
+    "lat": 26.4903246,
+    "lng": 89.5265698,
+    "type": "highway",
+    "name": "Sathir More",
+    "name_en": null
+  },
+  {
+    "lat": 26.4954602,
+    "lng": 89.5285328,
+    "type": "highway",
+    "name": "Winni Cakes & More",
+    "name_en": null
   }
 ]

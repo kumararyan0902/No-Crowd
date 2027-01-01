@@ -89,5 +89,33 @@
     "lat": 21.9858203,
     "lng": 83.1060247,
     "popularity": 1
+  },
+  {
+    "name": "Kabeer Chowk",
+    "type": "highway",
+    "lat": 21.8796093,
+    "lng": 83.3929374,
+    "popularity": 3
+  },
+  {
+    "name": "AGRESAN CHOWK",
+    "type": "highway",
+    "lat": 21.9870447,
+    "lng": 83.1055105,
+    "popularity": 2
+  },
+  {
+    "name": "Shaheed Chowk",
+    "type": "highway",
+    "lat": 21.8914459,
+    "lng": 83.3983259,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Chowk",
+    "type": "highway",
+    "lat": 21.9896125,
+    "lng": 83.1047942,
+    "popularity": 1
   }
 ]

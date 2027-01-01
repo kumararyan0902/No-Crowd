@@ -1398,5 +1398,222 @@
     "type": "attraction",
     "name": "White Desert",
     "name_en": null
+  },
+  {
+    "lat": 23.2305207,
+    "lng": 69.6622756,
+    "type": "highway",
+    "name": "Airport Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2393448,
+    "lng": 69.6759716,
+    "type": "highway",
+    "name": "Anchor Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.0658493,
+    "lng": 70.1396882,
+    "type": "highway",
+    "name": "Banking circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2418958,
+    "lng": 69.6669812,
+    "type": "highway",
+    "name": "Jubilee Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2404583,
+    "lng": 69.7110226,
+    "type": "highway",
+    "name": "Madhapar Police Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2495531,
+    "lng": 69.673951,
+    "type": "highway",
+    "name": "New Station Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2493105,
+    "lng": 69.6723997,
+    "type": "highway",
+    "name": "Old Bus Stand Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2383595,
+    "lng": 69.6810387,
+    "type": "highway",
+    "name": "RTO Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2471329,
+    "lng": 69.7004877,
+    "type": "highway",
+    "name": "Tap Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.2464395,
+    "lng": 69.6725494,
+    "type": "highway",
+    "name": "VD Circle",
+    "name_en": null
+  },
+  {
+    "lat": 22.8371418,
+    "lng": 69.6955446,
+    "type": "highway",
+    "name": "Zero Point",
+    "name_en": null
+  },
+  {
+    "lat": 23.6689072,
+    "lng": 69.7100453,
+    "type": "highway",
+    "name": "Check Post",
+    "name_en": null
+  },
+  {
+    "lat": 22.8395395,
+    "lng": 69.7240505,
+    "type": "highway",
+    "name": "Jawahar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.2576603,
+    "lng": 69.6732684,
+    "type": "highway",
+    "name": "Khatri Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.9734089,
+    "lng": 69.7238159,
+    "type": "highway",
+    "name": "Pipri Tree Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.8364494,
+    "lng": 69.3494218,
+    "type": "highway",
+    "name": "Sona Wala Naka",
+    "name_en": null
+  },
+  {
+    "lat": 22.7958898,
+    "lng": 69.6843424,
+    "type": "highway",
+    "name": "Y Junction",
+    "name_en": null
+  },
+  {
+    "lat": 23.8020434,
+    "lng": 69.4982631,
+    "type": "highway",
+    "name": "Dhordo Gorewali-Bhagadio",
+    "name_en": null
+  },
+  {
+    "lat": 23.0718603,
+    "lng": 70.131655,
+    "type": "highway",
+    "name": "lilashah circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.0686446,
+    "lng": 70.1393569,
+    "type": "highway",
+    "name": "Zhanda chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.3050608,
+    "lng": 70.5056024,
+    "type": "highway",
+    "name": "Kachra Bapa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.3044747,
+    "lng": 70.506512,
+    "type": "market",
+    "name": "Main Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 23.0687655,
+    "lng": 70.1352221,
+    "type": "highway",
+    "name": "Gandhi Samadhi",
+    "name_en": null
+  },
+  {
+    "lat": 22.8346445,
+    "lng": 69.722467,
+    "type": "highway",
+    "name": "Kharwa Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.3713714,
+    "lng": 69.6014356,
+    "type": "highway",
+    "name": "Mod Bhakhari",
+    "name_en": null
+  },
+  {
+    "lat": 23.2552911,
+    "lng": 69.6687396,
+    "type": "attraction",
+    "name": "Aina Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 23.2458594,
+    "lng": 69.657943,
+    "type": "attraction",
+    "name": "Rao Lakhpatji Chhatri",
+    "name_en": null
+  },
+  {
+    "lat": 23.2893619,
+    "lng": 68.9384341,
+    "type": "attraction",
+    "name": "Tera Fort",
+    "name_en": null
+  },
+  {
+    "lat": 23.9442134,
+    "lng": 69.7540211,
+    "type": "attraction",
+    "name": "Juni Kuran",
+    "name_en": null
+  },
+  {
+    "lat": 23.8854554,
+    "lng": 70.2166646,
+    "type": "museum",
+    "name": "Dholavira Museum",
+    "name_en": null
+  },
+  {
+    "lat": 23.2201811,
+    "lng": 69.7373988,
+    "type": "attraction",
+    "name": "Radhi-Krishna Temple",
+    "name_en": null
   }
 ]

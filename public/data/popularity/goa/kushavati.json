@@ -194,5 +194,75 @@
     "lat": 15.1866069,
     "lng": 74.0945996,
     "popularity": 2
+  },
+  {
+    "name": "Dr. B. R. Ambedkar Roundabout",
+    "type": "highway",
+    "lat": 15.2584748,
+    "lng": 74.1053165,
+    "popularity": 2
+  },
+  {
+    "name": "Codli Tisk",
+    "type": "highway",
+    "lat": 15.3564883,
+    "lng": 74.1238145,
+    "popularity": 2
+  },
+  {
+    "name": "Curchorem Market Bus Stop",
+    "type": "market",
+    "lat": 15.263895,
+    "lng": 74.111404,
+    "popularity": 2
+  },
+  {
+    "name": "Agonda junction",
+    "type": "highway",
+    "lat": 15.0417307,
+    "lng": 73.9894356,
+    "popularity": 1
+  },
+  {
+    "name": "Cleopatra Junction",
+    "type": "highway",
+    "lat": 15.0101856,
+    "lng": 74.0290883,
+    "popularity": 1
+  },
+  {
+    "name": "Cabo de Rama",
+    "type": "attraction",
+    "lat": 15.0886314,
+    "lng": 73.9216425,
+    "popularity": 3
+  },
+  {
+    "name": "Mainapi Waterfall",
+    "type": "attraction",
+    "lat": 15.0693792,
+    "lng": 74.2568918,
+    "popularity": 1
+  },
+  {
+    "name": "Pali Falls",
+    "type": "attraction",
+    "lat": 15.0964676,
+    "lng": 74.2473784,
+    "popularity": 1
+  },
+  {
+    "name": "Savari Waterfalls",
+    "type": "attraction",
+    "lat": 15.061318,
+    "lng": 74.2317869,
+    "popularity": 1
+  },
+  {
+    "name": "Tambdi Surla waterfall",
+    "type": "attraction",
+    "lat": 15.4217996,
+    "lng": 74.2658419,
+    "popularity": 1
   }
 ]

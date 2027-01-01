@@ -110,5 +110,26 @@
     "lat": 26.6792339,
     "lng": 94.6438257,
     "popularity": 1
+  },
+  {
+    "name": "PETROL PUMP",
+    "type": "market",
+    "lat": 26.6752355,
+    "lng": 94.6438939,
+    "popularity": 3
+  },
+  {
+    "name": "Police Point (Town Square)",
+    "type": "highway",
+    "lat": 26.3239215,
+    "lng": 94.521494,
+    "popularity": 2
+  },
+  {
+    "name": "Longkong waterfall",
+    "type": "attraction",
+    "lat": 26.3936748,
+    "lng": 94.6368469,
+    "popularity": 1
   }
 ]

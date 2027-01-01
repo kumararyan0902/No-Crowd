@@ -117,5 +117,40 @@
     "type": "place_of_worship",
     "name": "Rijong",
     "name_en": null
+  },
+  {
+    "lat": 34.5587986,
+    "lng": 76.126511,
+    "type": "market",
+    "name": "Kargil Co-Operative Market",
+    "name_en": null
+  },
+  {
+    "lat": 34.5534706,
+    "lng": 76.1269266,
+    "type": "highway",
+    "name": "Fatima Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 34.5584884,
+    "lng": 76.1262642,
+    "type": "highway",
+    "name": "Khumeini Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 34.5600353,
+    "lng": 76.1262819,
+    "type": "highway",
+    "name": "Lal Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 34.5478157,
+    "lng": 76.1403332,
+    "type": "attraction",
+    "name": "Khree-Sultan-Cho",
+    "name_en": null
   }
 ]

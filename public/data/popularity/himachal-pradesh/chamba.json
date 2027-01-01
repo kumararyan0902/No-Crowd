@@ -124,5 +124,33 @@
     "lat": 32.5558607,
     "lng": 76.1230983,
     "popularity": 2
+  },
+  {
+    "name": "Kilar Main Market Road",
+    "type": "market",
+    "lat": 33.0793528,
+    "lng": 76.4112571,
+    "popularity": 3
+  },
+  {
+    "name": "Kilar Main Market Road",
+    "type": "market",
+    "lat": 33.0802136,
+    "lng": 76.402803,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 32.5365127,
+    "lng": 75.9760722,
+    "popularity": 1
+  },
+  {
+    "name": "Panchpula",
+    "type": "attraction",
+    "lat": 32.5262393,
+    "lng": 75.989454,
+    "popularity": 1
   }
 ]

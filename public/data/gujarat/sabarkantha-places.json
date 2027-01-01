@@ -684,5 +684,75 @@
     "type": "place_of_worship",
     "name": "Gayatri Shaktipith",
     "name_en": null
+  },
+  {
+    "lat": 23.467921,
+    "lng": 73.1090365,
+    "type": "market",
+    "name": "Complex",
+    "name_en": null
+  },
+  {
+    "lat": 24.0306335,
+    "lng": 73.0437343,
+    "type": "market",
+    "name": "Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 23.4661514,
+    "lng": 73.1133283,
+    "type": "market",
+    "name": "Main Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 23.8895668,
+    "lng": 73.0338896,
+    "type": "highway",
+    "name": "Vijaynagar Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 23.5940728,
+    "lng": 72.9619491,
+    "type": "highway",
+    "name": "ત્રણ રસ્તા",
+    "name_en": null
+  },
+  {
+    "lat": 23.593322,
+    "lng": 72.9655122,
+    "type": "highway",
+    "name": "Chhapariya Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.5972066,
+    "lng": 72.9684248,
+    "type": "highway",
+    "name": "Engineer Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.5970883,
+    "lng": 72.9693061,
+    "type": "highway",
+    "name": "Mahavirnagar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.5969681,
+    "lng": 72.9631611,
+    "type": "highway",
+    "name": "Tower Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 23.728024,
+    "lng": 72.8506484,
+    "type": "attraction",
+    "name": "Ankol Mata Vav",
+    "name_en": null
   }
 ]

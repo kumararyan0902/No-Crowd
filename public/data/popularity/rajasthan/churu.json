@@ -110,5 +110,19 @@
     "lat": 28.2932984,
     "lng": 74.9661912,
     "popularity": 1
+  },
+  {
+    "name": "Private Bus Stand",
+    "type": "bus_station",
+    "lat": 28.4431593,
+    "lng": 74.5058111,
+    "popularity": 3
+  },
+  {
+    "name": "Dharmstoop",
+    "type": "highway",
+    "lat": 28.2925292,
+    "lng": 74.9706971,
+    "popularity": 1
   }
 ]

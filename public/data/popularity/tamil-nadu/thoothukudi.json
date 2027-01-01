@@ -215,5 +215,82 @@
     "lat": 8.6310822,
     "lng": 77.9096259,
     "popularity": 2
+  },
+  {
+    "name": "Tuticorin Airport",
+    "type": "airport",
+    "lat": 8.7251713,
+    "lng": 78.0254386,
+    "popularity": 3
+  },
+  {
+    "name": "Monday Market",
+    "type": "marketplace",
+    "lat": 8.427623,
+    "lng": 78.0266907,
+    "popularity": 2
+  },
+  {
+    "name": "Tuticorin Bypass",
+    "type": "highway",
+    "lat": 8.7559536,
+    "lng": 78.1703216,
+    "popularity": 2
+  },
+  {
+    "name": "Meignanapuram - Munanjipatti Road",
+    "type": "highway",
+    "lat": 8.5175114,
+    "lng": 77.8581334,
+    "popularity": 1
+  },
+  {
+    "name": "Thailapuram - Meignanapuram - Kayamozhi - Gandhipuram Road",
+    "type": "highway",
+    "lat": 8.484286,
+    "lng": 78.0458696,
+    "popularity": 1
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 8.5561158,
+    "lng": 77.9725437,
+    "popularity": 2
+  },
+  {
+    "name": "Tuticorin Bypass",
+    "type": "highway",
+    "lat": 8.7648711,
+    "lng": 78.1330481,
+    "popularity": 1
+  },
+  {
+    "name": "Bazar Road",
+    "type": "market",
+    "lat": 8.4181824,
+    "lng": 77.94816,
+    "popularity": 1
+  },
+  {
+    "name": "Adichanallur Archaeological Site",
+    "type": "attraction",
+    "lat": 8.6251761,
+    "lng": 77.867959,
+    "popularity": 3
+  },
+  {
+    "name": "Chief Minister's Mini Stadium",
+    "type": "attraction",
+    "lat": 8.6591232,
+    "lng": 77.9514158,
+    "popularity": 1
+  },
+  {
+    "name": "உபகார மாதா ஆலயம்",
+    "type": "attraction",
+    "lat": 8.4174458,
+    "lng": 77.9457014,
+    "popularity": 1
   }
 ]

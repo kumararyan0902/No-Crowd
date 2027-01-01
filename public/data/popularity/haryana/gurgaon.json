@@ -166,5 +166,530 @@
     "lat": 28.424416,
     "lng": 77.1414767,
     "popularity": 1
+  },
+  {
+    "name": "JMD Galleria",
+    "type": "market",
+    "lat": 28.4207952,
+    "lng": 77.0383523,
+    "popularity": 3
+  },
+  {
+    "name": "JSS Realty Infratech",
+    "type": "market",
+    "lat": 28.4193119,
+    "lng": 77.0380179,
+    "popularity": 3
+  },
+  {
+    "name": "MGF Metropolitan Mall",
+    "type": "market",
+    "lat": 28.4808082,
+    "lng": 77.0802514,
+    "popularity": 3
+  },
+  {
+    "name": "Omaxe Mall",
+    "type": "market",
+    "lat": 28.4110953,
+    "lng": 77.0432588,
+    "popularity": 3
+  },
+  {
+    "name": "Plaza Mall",
+    "type": "market",
+    "lat": 28.4776773,
+    "lng": 77.0731202,
+    "popularity": 3
+  },
+  {
+    "name": "Qutub Plaza",
+    "type": "market",
+    "lat": 28.4718378,
+    "lng": 77.1019372,
+    "popularity": 3
+  },
+  {
+    "name": "Scottish Mall",
+    "type": "market",
+    "lat": 28.4110001,
+    "lng": 77.0410653,
+    "popularity": 2
+  },
+  {
+    "name": "Sikanderpur Fish Market",
+    "type": "market",
+    "lat": 28.4806723,
+    "lng": 77.0923863,
+    "popularity": 2
+  },
+  {
+    "name": "Tech Park",
+    "type": "market",
+    "lat": 28.4183646,
+    "lng": 77.0384289,
+    "popularity": 2
+  },
+  {
+    "name": "AIT Chowk",
+    "type": "highway",
+    "lat": 28.4312897,
+    "lng": 77.1052711,
+    "popularity": 2
+  },
+  {
+    "name": "Amar Shahid Rao Rupchand Chowk",
+    "type": "highway",
+    "lat": 28.4299306,
+    "lng": 77.0912734,
+    "popularity": 2
+  },
+  {
+    "name": "Ansal Plaza",
+    "type": "market",
+    "lat": 28.5113571,
+    "lng": 77.0416701,
+    "popularity": 2
+  },
+  {
+    "name": "Bikanerwala",
+    "type": "market",
+    "lat": 28.4161868,
+    "lng": 77.0847275,
+    "popularity": 2
+  },
+  {
+    "name": "Central Plaza Mall",
+    "type": "market",
+    "lat": 28.4428328,
+    "lng": 77.1008526,
+    "popularity": 2
+  },
+  {
+    "name": "Dr Ambedkar Chowk",
+    "type": "highway",
+    "lat": 28.4369374,
+    "lng": 77.0672715,
+    "popularity": 2
+  },
+  {
+    "name": "Element One",
+    "type": "market",
+    "lat": 28.4199838,
+    "lng": 77.0504929,
+    "popularity": 2
+  },
+  {
+    "name": "Lieutenant Atul Katariya Chowk",
+    "type": "highway",
+    "lat": 28.4813791,
+    "lng": 77.0489557,
+    "popularity": 2
+  },
+  {
+    "name": "Rezang La Chowk",
+    "type": "highway",
+    "lat": 28.5101348,
+    "lng": 77.0418195,
+    "popularity": 2
+  },
+  {
+    "name": "Sapphire 57",
+    "type": "market",
+    "lat": 28.4291091,
+    "lng": 77.0752026,
+    "popularity": 1
+  },
+  {
+    "name": "Super Mart I",
+    "type": "market",
+    "lat": 28.4624267,
+    "lng": 77.0873776,
+    "popularity": 1
+  },
+  {
+    "name": "Super Mart II",
+    "type": "market",
+    "lat": 28.4615219,
+    "lng": 77.0879903,
+    "popularity": 1
+  },
+  {
+    "name": "The Spa Space",
+    "type": "market",
+    "lat": 28.4735202,
+    "lng": 77.0476603,
+    "popularity": 1
+  },
+  {
+    "name": "Time Centre",
+    "type": "market",
+    "lat": 28.4353585,
+    "lng": 77.1048021,
+    "popularity": 1
+  },
+  {
+    "name": "Vyapar Kendra",
+    "type": "market",
+    "lat": 28.460232,
+    "lng": 77.0837223,
+    "popularity": 1
+  },
+  {
+    "name": "Bilaspur Chowk",
+    "type": "highway",
+    "lat": 28.2886447,
+    "lng": 76.8601575,
+    "popularity": 2
+  },
+  {
+    "name": "Bristol Chowk",
+    "type": "highway",
+    "lat": 28.4788656,
+    "lng": 77.0942935,
+    "popularity": 2
+  },
+  {
+    "name": "CD Chowk",
+    "type": "highway",
+    "lat": 28.4123958,
+    "lng": 77.0414941,
+    "popularity": 2
+  },
+  {
+    "name": "Hero Honda Chowk",
+    "type": "highway",
+    "lat": 28.4360145,
+    "lng": 77.0103267,
+    "popularity": 2
+  },
+  {
+    "name": "IMT Chowk",
+    "type": "highway",
+    "lat": 28.3616618,
+    "lng": 76.9402147,
+    "popularity": 2
+  },
+  {
+    "name": "Kushboo Chowk",
+    "type": "highway",
+    "lat": 28.4684774,
+    "lng": 77.1088227,
+    "popularity": 2
+  },
+  {
+    "name": "Maruti Kunj More Bus Stop",
+    "type": "highway",
+    "lat": 28.361112,
+    "lng": 77.0605403,
+    "popularity": 2
+  },
+  {
+    "name": "Marutikunj More",
+    "type": "highway",
+    "lat": 28.3612345,
+    "lng": 77.0608222,
+    "popularity": 2
+  },
+  {
+    "name": "MLA Flats T Point Crossing",
+    "type": "highway",
+    "lat": 28.467966,
+    "lng": 77.0941899,
+    "popularity": 2
+  },
+  {
+    "name": "Sadar Bazar Main Road",
+    "type": "market",
+    "lat": 28.4593991,
+    "lng": 77.0265375,
+    "popularity": 2
+  },
+  {
+    "name": "Sikanderpur Chowk",
+    "type": "highway",
+    "lat": 28.4816734,
+    "lng": 77.0944223,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Chowk",
+    "type": "highway",
+    "lat": 28.4277156,
+    "lng": 77.0371069,
+    "popularity": 1
+  },
+  {
+    "name": "Arrow Mall",
+    "type": "market",
+    "lat": 28.3752978,
+    "lng": 76.9628972,
+    "popularity": 1
+  },
+  {
+    "name": "Good Earth Sixty 9",
+    "type": "market",
+    "lat": 28.3906656,
+    "lng": 77.0316332,
+    "popularity": 1
+  },
+  {
+    "name": "Market Basket",
+    "type": "market",
+    "lat": 28.4683005,
+    "lng": 77.0025103,
+    "popularity": 1
+  },
+  {
+    "name": "Tristaar",
+    "type": "market",
+    "lat": 28.4120454,
+    "lng": 76.91005,
+    "popularity": 1
+  },
+  {
+    "name": "AKD Tower",
+    "type": "market",
+    "lat": 28.4767578,
+    "lng": 77.0459622,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk / Indira Colony",
+    "type": "highway",
+    "lat": 28.4350775,
+    "lng": 77.0655972,
+    "popularity": 1
+  },
+  {
+    "name": "Atlas Chowk",
+    "type": "highway",
+    "lat": 28.4911241,
+    "lng": 77.0809851,
+    "popularity": 1
+  },
+  {
+    "name": "Atlas Chowk E-Rickshaw Stand",
+    "type": "highway",
+    "lat": 28.4909177,
+    "lng": 77.0808752,
+    "popularity": 1
+  },
+  {
+    "name": "Bakhtawar Chowk (B)",
+    "type": "highway",
+    "lat": 28.4385589,
+    "lng": 77.0526503,
+    "popularity": 1
+  },
+  {
+    "name": "Bharti Infratel Chowk",
+    "type": "highway",
+    "lat": 28.492357,
+    "lng": 77.0821224,
+    "popularity": 1
+  },
+  {
+    "name": "DLF Square",
+    "type": "highway",
+    "lat": 28.490142,
+    "lng": 77.0828864,
+    "popularity": 1
+  },
+  {
+    "name": "Fountain Chowk",
+    "type": "highway",
+    "lat": 28.4634564,
+    "lng": 77.0336532,
+    "popularity": 1
+  },
+  {
+    "name": "Genpact Circle",
+    "type": "highway",
+    "lat": 28.4494009,
+    "lng": 77.0996271,
+    "popularity": 1
+  },
+  {
+    "name": "Genpact Chowk",
+    "type": "highway",
+    "lat": 28.4505242,
+    "lng": 77.0986683,
+    "popularity": 1
+  },
+  {
+    "name": "IFFCO Chowk Metro Station Gate #1",
+    "type": "highway",
+    "lat": 28.4722325,
+    "lng": 77.0727233,
+    "popularity": 1
+  },
+  {
+    "name": "IFFCO Chowk Metro Station Gate #2",
+    "type": "highway",
+    "lat": 28.4716096,
+    "lng": 77.0722428,
+    "popularity": 1
+  },
+  {
+    "name": "IFFCO Chowk Metro Station Gate #3",
+    "type": "highway",
+    "lat": 28.4716627,
+    "lng": 77.0728156,
+    "popularity": 1
+  },
+  {
+    "name": "Khushboo Chowk",
+    "type": "highway",
+    "lat": 28.4663341,
+    "lng": 77.1067005,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 28.4657793,
+    "lng": 77.099319,
+    "popularity": 1
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 28.5125087,
+    "lng": 77.0458866,
+    "popularity": 1
+  },
+  {
+    "name": "Old Railway Road",
+    "type": "highway",
+    "lat": 28.4793503,
+    "lng": 77.0151611,
+    "popularity": 1
+  },
+  {
+    "name": "Rajesh Pilot Gurjar Chowk",
+    "type": "highway",
+    "lat": 28.4168638,
+    "lng": 77.0898226,
+    "popularity": 1
+  },
+  {
+    "name": "Samrat Mihirbhoj Gurjar Chowk",
+    "type": "highway",
+    "lat": 28.3939999,
+    "lng": 77.0659928,
+    "popularity": 1
+  },
+  {
+    "name": "Sector 54 Chowk Metro Station",
+    "type": "highway",
+    "lat": 28.4325516,
+    "lng": 77.1053401,
+    "popularity": 1
+  },
+  {
+    "name": "Shyam Chowk",
+    "type": "highway",
+    "lat": 28.4957101,
+    "lng": 77.0860672,
+    "popularity": 1
+  },
+  {
+    "name": "Tigra Village Chowk/Gurugram University",
+    "type": "highway",
+    "lat": 28.4245157,
+    "lng": 77.0690683,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 28.4723208,
+    "lng": 77.08934,
+    "popularity": 1
+  },
+  {
+    "name": "Bhadana Chowk",
+    "type": "highway",
+    "lat": 28.3611266,
+    "lng": 77.0752582,
+    "popularity": 1
+  },
+  {
+    "name": "Bharat Chowk",
+    "type": "highway",
+    "lat": 28.3611838,
+    "lng": 77.0711088,
+    "popularity": 1
+  },
+  {
+    "name": "Huda Market Road",
+    "type": "market",
+    "lat": 28.4278726,
+    "lng": 77.1002822,
+    "popularity": 1
+  },
+  {
+    "name": "Huda Market Road",
+    "type": "market",
+    "lat": 28.4746841,
+    "lng": 77.0100287,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road.",
+    "type": "market",
+    "lat": 28.5097286,
+    "lng": 77.0525654,
+    "popularity": 1
+  },
+  {
+    "name": "MKM Market Road",
+    "type": "market",
+    "lat": 28.4246358,
+    "lng": 77.0878116,
+    "popularity": 1
+  },
+  {
+    "name": "Tulip Chowk",
+    "type": "highway",
+    "lat": 28.3945546,
+    "lng": 77.0308813,
+    "popularity": 1
+  },
+  {
+    "name": "Pataudi Palace",
+    "type": "attraction",
+    "lat": 28.3197742,
+    "lng": 76.7827325,
+    "popularity": 3
+  },
+  {
+    "name": "Baoli Ghaus Ali Shah",
+    "type": "attraction",
+    "lat": 28.4501476,
+    "lng": 76.8258962,
+    "popularity": 3
+  },
+  {
+    "name": "Tau Devi Lal Cricket Stadium",
+    "type": "attraction",
+    "lat": 28.4430099,
+    "lng": 77.035825,
+    "popularity": 1
+  },
+  {
+    "name": "Night sky viewing spot",
+    "type": "attraction",
+    "lat": 28.2581141,
+    "lng": 77.0215261,
+    "popularity": 1
+  },
+  {
+    "name": "Tau Devi Lal Football Stadium",
+    "type": "attraction",
+    "lat": 28.4403791,
+    "lng": 77.0366021,
+    "popularity": 1
   }
 ]

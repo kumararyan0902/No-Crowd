@@ -2350,5 +2350,663 @@
     "type": "place_of_worship",
     "name": "temple",
     "name_en": null
+  },
+  {
+    "lat": 27.1763172,
+    "lng": 77.9856532,
+    "type": "marketplace",
+    "name": "Shabji Mendi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1394564,
+    "lng": 77.9987432,
+    "type": "market",
+    "name": "DEFENCE COLONY SABZI MANDI",
+    "name_en": null
+  },
+  {
+    "lat": 27.1643662,
+    "lng": 78.0089799,
+    "type": "highway",
+    "name": "Pratapura crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1675807,
+    "lng": 78.0363714,
+    "type": "market",
+    "name": "Purani Mandi Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1795144,
+    "lng": 78.0164234,
+    "type": "highway",
+    "name": "Bijli Ghar Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.2209508,
+    "lng": 77.9995589,
+    "type": "highway",
+    "name": "Samshan Ghat",
+    "name_en": null
+  },
+  {
+    "lat": 27.1625203,
+    "lng": 78.0368318,
+    "type": "highway",
+    "name": "Babu Jagjivan Ram Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 27.1763293,
+    "lng": 77.985874,
+    "type": "highway",
+    "name": "Bhogipura Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1887795,
+    "lng": 77.9620523,
+    "type": "highway",
+    "name": "Bodla Crossing toward Sikandra",
+    "name_en": null
+  },
+  {
+    "lat": 27.2063132,
+    "lng": 77.9531392,
+    "type": "highway",
+    "name": "Deviram's Food Circle, Sikandra",
+    "name_en": null
+  },
+  {
+    "lat": 27.1350729,
+    "lng": 77.7839627,
+    "type": "market",
+    "name": "galla mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1643878,
+    "lng": 78.0418499,
+    "type": "highway",
+    "name": "Gummat Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1966257,
+    "lng": 78.0018173,
+    "type": "highway",
+    "name": "Hari Parwat Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.2016015,
+    "lng": 78.0272958,
+    "type": "market",
+    "name": "Jeevni Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.206467,
+    "lng": 78.0300421,
+    "type": "market",
+    "name": "Jeevni Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.1955373,
+    "lng": 78.0242733,
+    "type": "market",
+    "name": "Jeoni Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.2107801,
+    "lng": 77.9897956,
+    "type": "highway",
+    "name": "Khandari Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.2089509,
+    "lng": 78.0443557,
+    "type": "market",
+    "name": "mandi choraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1834457,
+    "lng": 77.9708603,
+    "type": "highway",
+    "name": "Maruti State Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.2825465,
+    "lng": 78.082677,
+    "type": "highway",
+    "name": "Mudi Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1829274,
+    "lng": 78.00104,
+    "type": "highway",
+    "name": "Nalband Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1676658,
+    "lng": 78.0060742,
+    "type": "highway",
+    "name": "Namner Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1718548,
+    "lng": 77.9729025,
+    "type": "highway",
+    "name": "prathvinath fatak",
+    "name_en": null
+  },
+  {
+    "lat": 27.1717484,
+    "lng": 77.9726809,
+    "type": "highway",
+    "name": "Railway Crossing Prathvinath Fatak",
+    "name_en": null
+  },
+  {
+    "lat": 27.1893136,
+    "lng": 78.0011723,
+    "type": "highway",
+    "name": "Raja Mandi Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1799755,
+    "lng": 77.9772979,
+    "type": "highway",
+    "name": "Ram Nagar Puliya",
+    "name_en": null
+  },
+  {
+    "lat": 27.2029623,
+    "lng": 78.0397658,
+    "type": "highway",
+    "name": "Rambagh Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1037897,
+    "lng": 77.9960679,
+    "type": "highway",
+    "name": "Rohta Bypass",
+    "name_en": null
+  },
+  {
+    "lat": 27.1769163,
+    "lng": 77.9889176,
+    "type": "market",
+    "name": "Rui Ki Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1761675,
+    "lng": 77.9888968,
+    "type": "highway",
+    "name": "rui ki mandi churaha",
+    "name_en": null
+  },
+  {
+    "lat": 27.2090492,
+    "lng": 78.0446897,
+    "type": "market",
+    "name": "Sabji Mandi to Narich",
+    "name_en": null
+  },
+  {
+    "lat": 27.137323,
+    "lng": 77.7818722,
+    "type": "market",
+    "name": "sbji mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1437434,
+    "lng": 77.7773413,
+    "type": "market",
+    "name": "sbji mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1607841,
+    "lng": 77.7680911,
+    "type": "market",
+    "name": "sbji mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1923431,
+    "lng": 78.0007979,
+    "type": "highway",
+    "name": "St. John's Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.181283,
+    "lng": 78.0014444,
+    "type": "highway",
+    "name": "Subhash Park",
+    "name_en": null
+  },
+  {
+    "lat": 27.2087162,
+    "lng": 78.0165826,
+    "type": "highway",
+    "name": "Sultan Ganj Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.2062967,
+    "lng": 78.0308437,
+    "type": "highway",
+    "name": "Water Works Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.2068644,
+    "lng": 78.0303086,
+    "type": "highway",
+    "name": "Waterworks Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1877406,
+    "lng": 78.0125932,
+    "type": "market",
+    "name": "Fuarra Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.2061687,
+    "lng": 77.9977313,
+    "type": "highway",
+    "name": "Surya Nagar Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.179745,
+    "lng": 77.9547026,
+    "type": "highway",
+    "name": "Awadhpuri Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1617284,
+    "lng": 78.0350143,
+    "type": "highway",
+    "name": "cake & More",
+    "name_en": null
+  },
+  {
+    "lat": 27.1634557,
+    "lng": 78.0035683,
+    "type": "highway",
+    "name": "Deepo Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1925352,
+    "lng": 78.0162916,
+    "type": "highway",
+    "name": "Dhuliaganjchauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1940922,
+    "lng": 78.0101445,
+    "type": "highway",
+    "name": "Ghatia Aajam Khan Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1907948,
+    "lng": 77.9907883,
+    "type": "market",
+    "name": "Loha Mandi Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1871121,
+    "lng": 77.9889673,
+    "type": "market",
+    "name": "Loha Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.1908288,
+    "lng": 77.9903757,
+    "type": "highway",
+    "name": "Lohamandi Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1978438,
+    "lng": 77.9937469,
+    "type": "highway",
+    "name": "Madia Katra Crossing, Agra",
+    "name_en": null
+  },
+  {
+    "lat": 27.1793605,
+    "lng": 77.9888964,
+    "type": "market",
+    "name": "Meena Bazar Field Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.1589736,
+    "lng": 78.0136434,
+    "type": "highway",
+    "name": "Nand Cinema Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 27.1808957,
+    "lng": 77.9972765,
+    "type": "highway",
+    "name": "Pachkuyan Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1673922,
+    "lng": 78.0187931,
+    "type": "highway",
+    "name": "Police Chowki Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1840676,
+    "lng": 78.0182164,
+    "type": "highway",
+    "name": "Rawat Pada Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.943182,
+    "lng": 77.8192627,
+    "type": "market",
+    "name": "Sabji Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1776645,
+    "lng": 77.9889548,
+    "type": "highway",
+    "name": "Shahganj Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.1791185,
+    "lng": 77.9942114,
+    "type": "market",
+    "name": "shortcut of meena bazar field",
+    "name_en": null
+  },
+  {
+    "lat": 27.1704345,
+    "lng": 77.9841974,
+    "type": "highway",
+    "name": "Arjun Nagar Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.188106,
+    "lng": 77.9963362,
+    "type": "highway",
+    "name": "Balka Basti Fatak",
+    "name_en": null
+  },
+  {
+    "lat": 27.3300836,
+    "lng": 78.1895875,
+    "type": "highway",
+    "name": "Barhan Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.2119973,
+    "lng": 78.0262398,
+    "type": "highway",
+    "name": "Chandni Chowk Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1863165,
+    "lng": 78.005759,
+    "type": "highway",
+    "name": "Hanuman Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1852575,
+    "lng": 78.0143826,
+    "type": "market",
+    "name": "Hing Ki Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.1807689,
+    "lng": 78.0152696,
+    "type": "highway",
+    "name": "Hotel Madina Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1895252,
+    "lng": 78.0097382,
+    "type": "highway",
+    "name": "Kali Wadi Chorha",
+    "name_en": null
+  },
+  {
+    "lat": 27.2147606,
+    "lng": 78.0187565,
+    "type": "highway",
+    "name": "Kamla Nagar (Main Market)",
+    "name_en": null
+  },
+  {
+    "lat": 27.2145936,
+    "lng": 78.0213812,
+    "type": "market",
+    "name": "Kamla Nagar Main Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.2048148,
+    "lng": 77.9577239,
+    "type": "highway",
+    "name": "Kargil Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 27.185693,
+    "lng": 78.0310533,
+    "type": "market",
+    "name": "Laxmi Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.2233259,
+    "lng": 77.9382415,
+    "type": "market",
+    "name": "Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.1813675,
+    "lng": 78.0090373,
+    "type": "highway",
+    "name": "Meera Husaini Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1866524,
+    "lng": 78.0106898,
+    "type": "highway",
+    "name": "Patel Nagar Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1864298,
+    "lng": 78.0183317,
+    "type": "market",
+    "name": "Pipal Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 27.1867526,
+    "lng": 77.9796693,
+    "type": "highway",
+    "name": "Pratap Nagar Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.1826643,
+    "lng": 77.9971149,
+    "type": "market",
+    "name": "Sabji Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1865034,
+    "lng": 78.0312262,
+    "type": "market",
+    "name": "Sai Baba Market",
+    "name_en": null
+  },
+  {
+    "lat": 27.149101,
+    "lng": 77.7737973,
+    "type": "market",
+    "name": "sbji mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1548318,
+    "lng": 77.7707587,
+    "type": "market",
+    "name": "sbji mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1786312,
+    "lng": 77.7598995,
+    "type": "market",
+    "name": "sbji mandi",
+    "name_en": null
+  },
+  {
+    "lat": 27.1936564,
+    "lng": 78.0064733,
+    "type": "highway",
+    "name": "St. John's Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 27.0948093,
+    "lng": 77.6628094,
+    "type": "attraction",
+    "name": "Jama Masjid",
+    "name_en": null
+  },
+  {
+    "lat": 27.2153018,
+    "lng": 77.9427206,
+    "type": "attraction",
+    "name": "Mariam's Tomb",
+    "name_en": null
+  },
+  {
+    "lat": 27.2204201,
+    "lng": 77.9503982,
+    "type": "attraction",
+    "name": "Akbar's tomb and mausoleum",
+    "name_en": null
+  },
+  {
+    "lat": 27.0978309,
+    "lng": 77.6661199,
+    "type": "attraction",
+    "name": "Diwan-i Khas",
+    "name_en": null
+  },
+  {
+    "lat": 27.0964969,
+    "lng": 77.6648538,
+    "type": "attraction",
+    "name": "Jodha Bai palace",
+    "name_en": null
+  },
+  {
+    "lat": 27.096871,
+    "lng": 77.6654149,
+    "type": "attraction",
+    "name": "Miriam's House",
+    "name_en": null
+  },
+  {
+    "lat": 27.1753047,
+    "lng": 78.0263372,
+    "type": "attraction",
+    "name": "Jhalkaribai Statue",
+    "name_en": null
+  },
+  {
+    "lat": 27.2013676,
+    "lng": 78.0140539,
+    "type": "park",
+    "name": "KD Paliwal Park",
+    "name_en": null
+  },
+  {
+    "lat": 27.1635521,
+    "lng": 78.0038257,
+    "type": "attraction",
+    "name": "Jhansi Rani Laxmibhai Statue",
+    "name_en": null
+  },
+  {
+    "lat": 27.0978212,
+    "lng": 77.6658343,
+    "type": "attraction",
+    "name": "Daulat Khana",
+    "name_en": null
+  },
+  {
+    "lat": 27.1795433,
+    "lng": 78.0420235,
+    "type": "attraction",
+    "name": "Mehtab Bagh",
+    "name_en": null
+  },
+  {
+    "lat": 27.1927843,
+    "lng": 78.0313997,
+    "type": "attraction",
+    "name": "Tomb of Itimad ud Daulah",
+    "name_en": null
+  },
+  {
+    "lat": 27.1940389,
+    "lng": 77.9652844,
+    "type": "attraction",
+    "name": "Eklavya Stadium",
+    "name_en": null
   }
 ]

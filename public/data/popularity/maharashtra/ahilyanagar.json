@@ -201,5 +201,159 @@
     "lat": 18.444367,
     "lng": 74.726371,
     "popularity": 2
+  },
+  {
+    "name": "Kolhar Bust Stand",
+    "type": "bus_station",
+    "lat": 19.5386292,
+    "lng": 74.535794,
+    "popularity": 3
+  },
+  {
+    "name": "Patrakar Chowk",
+    "type": "highway",
+    "lat": 19.1064556,
+    "lng": 74.7356017,
+    "popularity": 2
+  },
+  {
+    "name": "Swapnil Super Market",
+    "type": "market",
+    "lat": 19.1327013,
+    "lng": 74.739263,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market Yard",
+    "type": "market",
+    "lat": 19.0843469,
+    "lng": 74.741932,
+    "popularity": 1
+  },
+  {
+    "name": "Chandni Chowk",
+    "type": "highway",
+    "lat": 19.092484,
+    "lng": 74.747212,
+    "popularity": 2
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Chowk",
+    "type": "highway",
+    "lat": 19.6194918,
+    "lng": 74.6567264,
+    "popularity": 2
+  },
+  {
+    "name": "Dilli gate chowk",
+    "type": "highway",
+    "lat": 19.0978375,
+    "lng": 74.7323488,
+    "popularity": 2
+  },
+  {
+    "name": "Kashti Phata",
+    "type": "highway",
+    "lat": 18.5505656,
+    "lng": 74.5837599,
+    "popularity": 1
+  },
+  {
+    "name": "Kinetic chauk",
+    "type": "highway",
+    "lat": 19.0740311,
+    "lng": 74.7259127,
+    "popularity": 1
+  },
+  {
+    "name": "Namdev Chowk",
+    "type": "highway",
+    "lat": 19.1269131,
+    "lng": 74.7502546,
+    "popularity": 1
+  },
+  {
+    "name": "Nepti Phata",
+    "type": "highway",
+    "lat": 19.0956873,
+    "lng": 74.7298164,
+    "popularity": 1
+  },
+  {
+    "name": "Shriram Chowk",
+    "type": "highway",
+    "lat": 19.1252249,
+    "lng": 74.7496619,
+    "popularity": 1
+  },
+  {
+    "name": "sudhakar shahane jewellers sayyad baba chowk",
+    "type": "highway",
+    "lat": 19.5692397,
+    "lng": 74.211156,
+    "popularity": 1
+  },
+  {
+    "name": "Yeola Naka",
+    "type": "highway",
+    "lat": 19.8969013,
+    "lng": 74.4821824,
+    "popularity": 1
+  },
+  {
+    "name": "Swatantryaveer Savarkar Chowk",
+    "type": "highway",
+    "lat": 19.8803724,
+    "lng": 74.4794248,
+    "popularity": 1
+  },
+  {
+    "name": "Laxmibai shinde Circle",
+    "type": "highway",
+    "lat": 19.7704588,
+    "lng": 74.477696,
+    "popularity": 1
+  },
+  {
+    "name": "Mahatma Phule Chowk",
+    "type": "highway",
+    "lat": 19.5864858,
+    "lng": 74.2102416,
+    "popularity": 1
+  },
+  {
+    "name": "Ahmadnagar Fort",
+    "type": "attraction",
+    "lat": 19.0954122,
+    "lng": 74.7555434,
+    "popularity": 3
+  },
+  {
+    "name": "Dharmaveergad",
+    "type": "attraction",
+    "lat": 18.5094306,
+    "lng": 74.7058153,
+    "popularity": 3
+  },
+  {
+    "name": "Sangamner Municipal Cricket Stadium",
+    "type": "attraction",
+    "lat": 19.5719721,
+    "lng": 74.2044372,
+    "popularity": 2
+  },
+  {
+    "name": "Wadia Park Stadium",
+    "type": "attraction",
+    "lat": 19.0878114,
+    "lng": 74.7339172,
+    "popularity": 2
+  },
+  {
+    "name": "Public theater and Gate 3 for Darshan",
+    "type": "attraction",
+    "lat": 19.7663248,
+    "lng": 74.47748,
+    "popularity": 1
   }
 ]

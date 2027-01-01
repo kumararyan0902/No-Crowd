@@ -187,5 +187,26 @@
     "type": "station",
     "name": "Mananpur Railway Station",
     "name_en": null
+  },
+  {
+    "lat": 25.2647759,
+    "lng": 86.0585404,
+    "type": "highway",
+    "name": "chauhatta",
+    "name_en": null
+  },
+  {
+    "lat": 25.0983565,
+    "lng": 86.0744262,
+    "type": "highway",
+    "name": "Ramgarh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.1898162,
+    "lng": 86.1070865,
+    "type": "highway",
+    "name": "Vidyapeeth chowk",
+    "name_en": null
   }
 ]

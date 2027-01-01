@@ -341,5 +341,40 @@
     "type": "place_of_worship",
     "name": "Ganpati Dada Temple",
     "name_en": null
+  },
+  {
+    "lat": 23.8526567,
+    "lng": 72.127728,
+    "type": "market",
+    "name": "BusStation To Palika Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 23.96862,
+    "lng": 72.3380882,
+    "type": "highway",
+    "name": "Umru Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.9194128,
+    "lng": 72.3792531,
+    "type": "attraction",
+    "name": "Rudra Mahalaya",
+    "name_en": null
+  },
+  {
+    "lat": 23.8615126,
+    "lng": 72.098693,
+    "type": "attraction",
+    "name": "Sahastralinga Tank",
+    "name_en": null
+  },
+  {
+    "lat": 23.8663058,
+    "lng": 72.0964619,
+    "type": "attraction",
+    "name": "Shaikh Farid Tomb",
+    "name_en": null
   }
 ]

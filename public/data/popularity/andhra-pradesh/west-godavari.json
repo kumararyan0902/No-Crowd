@@ -159,5 +159,82 @@
     "lat": 16.5125414,
     "lng": 81.7439207,
     "popularity": 1
+  },
+  {
+    "name": "Rashtrapati Road",
+    "type": "highway",
+    "lat": 16.7540155,
+    "lng": 81.6869572,
+    "popularity": 3
+  },
+  {
+    "name": "Reliance Mart",
+    "type": "market",
+    "lat": 16.5450945,
+    "lng": 81.5253893,
+    "popularity": 3
+  },
+  {
+    "name": "Tetali Y junction",
+    "type": "highway",
+    "lat": 16.7597615,
+    "lng": 81.6654964,
+    "popularity": 2
+  },
+  {
+    "name": "Vegetable market",
+    "type": "market",
+    "lat": 16.5233977,
+    "lng": 81.6904876,
+    "popularity": 2
+  },
+  {
+    "name": "Pydiparru Y junction",
+    "type": "highway",
+    "lat": 16.7574521,
+    "lng": 81.6691713,
+    "popularity": 2
+  },
+  {
+    "name": "Sriram Hotel \"Y\" Junction Pydiparru, Tanuku",
+    "type": "highway",
+    "lat": 16.7597465,
+    "lng": 81.6650924,
+    "popularity": 1
+  },
+  {
+    "name": "Victory Bazar",
+    "type": "market",
+    "lat": 16.5193223,
+    "lng": 81.715507,
+    "popularity": 1
+  },
+  {
+    "name": "Square",
+    "type": "highway",
+    "lat": 16.5828883,
+    "lng": 81.5882539,
+    "popularity": 1
+  },
+  {
+    "name": "Uppakapadu Junction Roads",
+    "type": "highway",
+    "lat": 16.8184047,
+    "lng": 81.4889364,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 16.6890762,
+    "lng": 81.6084359,
+    "popularity": 1
+  },
+  {
+    "name": "Sravanthi Aquariums",
+    "type": "attraction",
+    "lat": 16.7631362,
+    "lng": 81.6942835,
+    "popularity": 1
   }
 ]

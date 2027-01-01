@@ -128,6 +128,59 @@ class TestAddPlaces(unittest.TestCase):
         self.assertEqual(counts, {"Travel": 0, "Markets": 1, "Sights": 0})
         self.assertIn(out_pop[1]["popularity"], (1, 2, 3))
 
+    def test_sights_survive_when_hubs_exceed_350(self) -> None:
+        hubs = [
+            add_places.Candidate(
+                name=f"Hub {i}",
+                norm_name=f"hub {i}",
+                place_type="highway",
+                category="Travel",
+                group="A",
+                lat=20.0 + i * 0.01,
+                lng=85.0,
+                score=100 + i,
+            )
+            for i in range(600)
+        ]
+        sights = [
+            add_places.Candidate(
+                name=f"Sight {i}",
+                norm_name=f"sight {i}",
+                place_type="attraction",
+                category="Sights",
+                group="B",
+                lat=21.0 + i * 0.01,
+                lng=85.0,
+                score=1 + i,
+            )
+            for i in range(200)
+        ]
+        kept = add_places.deduplicate_and_rank_district(hubs + sights, [], limit=500)
+        self.assertEqual(len(kept), 500)
+        kept_hubs = [c for c in kept if c.group == "A"]
+        kept_sights = [c for c in kept if c.group == "B"]
+        self.assertEqual(len(kept_hubs), 350)
+        self.assertEqual(len(kept_sights), 150)
+        self.assertEqual(kept_hubs[0].name, "Hub 599")
+        self.assertEqual(kept_sights[0].name, "Sight 199")
+
+    def test_500_limit_with_small_custom_limit(self) -> None:
+        hubs = [
+            add_places.Candidate(
+                name=f"SmallHub {i}",
+                norm_name=f"smallhub {i}",
+                place_type="highway",
+                category="Travel",
+                group="A",
+                lat=20.0 + i * 0.01,
+                lng=85.0,
+                score=10,
+            )
+            for i in range(10)
+        ]
+        kept = add_places.deduplicate_and_rank_district(hubs, [], limit=5)
+        self.assertEqual(len(kept), 5)
+
     def test_500_limit_with_hubs_first(self) -> None:
         hubs = [
             add_places.Candidate(

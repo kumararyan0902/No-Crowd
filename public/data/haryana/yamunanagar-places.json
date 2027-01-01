@@ -187,5 +187,26 @@
     "type": "place_of_worship",
     "name": "swarswati",
     "name_en": null
+  },
+  {
+    "lat": 30.1556055,
+    "lng": 77.3110077,
+    "type": "highway",
+    "name": "Jagadhari Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.1189941,
+    "lng": 77.2664529,
+    "type": "highway",
+    "name": "Viswakarma chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.1337402,
+    "lng": 77.3075989,
+    "type": "attraction",
+    "name": "Tejli Stadium",
+    "name_en": null
   }
 ]

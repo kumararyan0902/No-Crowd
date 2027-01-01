@@ -593,5 +593,54 @@
     "type": "attraction",
     "name": "Whisper Wave Waterfall",
     "name_en": null
+  },
+  {
+    "lat": 11.6517143,
+    "lng": 92.7430655,
+    "type": "market",
+    "name": "Raja enterprises",
+    "name_en": null
+  },
+  {
+    "lat": 11.8310027,
+    "lng": 93.0311685,
+    "type": "market",
+    "name": "ANIDCO (GOVT) Wine Shop",
+    "name_en": null
+  },
+  {
+    "lat": 10.5773172,
+    "lng": 92.5562918,
+    "type": "market",
+    "name": "Indira Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 12.0305234,
+    "lng": 92.994265,
+    "type": "highway",
+    "name": "Govind Nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.6693286,
+    "lng": 92.7463079,
+    "type": "attraction",
+    "name": "Netaji Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 11.6743597,
+    "lng": 92.7478586,
+    "type": "attraction",
+    "name": "Cellular Jail",
+    "name_en": null
+  },
+  {
+    "lat": 11.6718569,
+    "lng": 92.7468228,
+    "type": "attraction",
+    "name": "Museum cum Aquarium",
+    "name_en": null
   }
 ]

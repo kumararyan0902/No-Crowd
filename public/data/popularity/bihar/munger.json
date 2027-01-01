@@ -89,5 +89,26 @@
     "lat": 25.3087826,
     "lng": 86.4848956,
     "popularity": 1
+  },
+  {
+    "name": "Bari Bazar Road",
+    "type": "market",
+    "lat": 25.3752905,
+    "lng": 86.4724784,
+    "popularity": 2
+  },
+  {
+    "name": "Betwan Bazar Road",
+    "type": "market",
+    "lat": 25.3681688,
+    "lng": 86.4734408,
+    "popularity": 1
+  },
+  {
+    "name": "JSA ground",
+    "type": "attraction",
+    "lat": 25.3135076,
+    "lng": 86.5000719,
+    "popularity": 3
   }
 ]

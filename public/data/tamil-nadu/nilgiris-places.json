@@ -1076,5 +1076,229 @@
     "type": "museum",
     "name": "Tribal research centre museum",
     "name_en": null
+  },
+  {
+    "lat": 11.4119551,
+    "lng": 76.7096571,
+    "type": "market",
+    "name": "Farmers' Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.4094364,
+    "lng": 76.7133844,
+    "type": "market",
+    "name": "Haridas Bhagath",
+    "name_en": null
+  },
+  {
+    "lat": 11.4257315,
+    "lng": 76.8658851,
+    "type": "highway",
+    "name": "Ramchand Square",
+    "name_en": null
+  },
+  {
+    "lat": 11.422911,
+    "lng": 76.8661657,
+    "type": "highway",
+    "name": "Udhagamandalam - Kotagiri - Mettupalayam - Sathy - Gobi - Erode Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.4251824,
+    "lng": 76.8733617,
+    "type": "highway",
+    "name": "Udhagamandalam - Kotagiri - Mettupalayam - Sathy - Gobi - Erode Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.4056299,
+    "lng": 76.7043552,
+    "type": "highway",
+    "name": "ATC Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.3548805,
+    "lng": 76.8002772,
+    "type": "highway",
+    "name": "Coonoor - Kattabettu Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.3785427,
+    "lng": 76.7012757,
+    "type": "highway",
+    "name": "Udhagai - Kaikatty Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.5165495,
+    "lng": 76.2743543,
+    "type": "highway",
+    "name": "Cherambadi Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.4189576,
+    "lng": 76.7291094,
+    "type": "highway",
+    "name": "Doddabetta Turnoff",
+    "name_en": null
+  },
+  {
+    "lat": 11.4953438,
+    "lng": 76.3366805,
+    "type": "highway",
+    "name": "Eliyas Kadai Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.4123646,
+    "lng": 76.7083143,
+    "type": "highway",
+    "name": "Fashion Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.3777309,
+    "lng": 76.7305802,
+    "type": "highway",
+    "name": "Ketti valley-lovedale Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.4191962,
+    "lng": 76.8625395,
+    "type": "market",
+    "name": "Main Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.4223163,
+    "lng": 76.8632483,
+    "type": "market",
+    "name": "Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.4132976,
+    "lng": 76.6983137,
+    "type": "highway",
+    "name": "Ooty Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.3783121,
+    "lng": 76.7429541,
+    "type": "highway",
+    "name": "RC001",
+    "name_en": null
+  },
+  {
+    "lat": 11.378248,
+    "lng": 76.7439734,
+    "type": "highway",
+    "name": "Yellahanalli Bazzar",
+    "name_en": null
+  },
+  {
+    "lat": 11.411447,
+    "lng": 76.7029437,
+    "type": "highway",
+    "name": "SBI Circle",
+    "name_en": null
+  },
+  {
+    "lat": 11.3490166,
+    "lng": 76.8008966,
+    "type": "highway",
+    "name": "Bedford Circle",
+    "name_en": null
+  },
+  {
+    "lat": 11.5380357,
+    "lng": 76.2625031,
+    "type": "highway",
+    "name": "Kayooni Junction",
+    "name_en": null
+  },
+  {
+    "lat": 11.4048396,
+    "lng": 76.6993949,
+    "type": "market",
+    "name": "Main Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 11.4077731,
+    "lng": 76.7066263,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 11.3167266,
+    "lng": 76.8361499,
+    "type": "attraction",
+    "name": "Droog Fort",
+    "name_en": null
+  },
+  {
+    "lat": 11.3844457,
+    "lng": 76.8551844,
+    "type": "attraction",
+    "name": "Catherine Falls - Geddhehaada Halla",
+    "name_en": null
+  },
+  {
+    "lat": 11.4178362,
+    "lng": 76.7109967,
+    "type": "attraction",
+    "name": "Heritage Gate Building",
+    "name_en": null
+  },
+  {
+    "lat": 11.4144644,
+    "lng": 76.7115509,
+    "type": "attraction",
+    "name": "Anna Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 11.4156422,
+    "lng": 76.71057,
+    "type": "attraction",
+    "name": "Breeks Open Air Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 11.4711923,
+    "lng": 76.3738,
+    "type": "attraction",
+    "name": "Devala Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 11.5850743,
+    "lng": 76.5961943,
+    "type": "attraction",
+    "name": "Moyar Falls",
+    "name_en": null
+  },
+  {
+    "lat": 11.3095696,
+    "lng": 76.5765306,
+    "type": "attraction",
+    "name": "Seven Cascades",
+    "name_en": null
+  },
+  {
+    "lat": 11.5986994,
+    "lng": 76.7171227,
+    "type": "attraction",
+    "name": "Sigur Falls",
+    "name_en": null
   }
 ]

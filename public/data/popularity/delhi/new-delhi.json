@@ -215,5 +215,880 @@
     "lat": 28.6075,
     "lng": 77.2394444,
     "popularity": 2
+  },
+  {
+    "name": "Shivaji Bridge",
+    "type": "station",
+    "lat": 28.6334521,
+    "lng": 77.2266682,
+    "popularity": 3
+  },
+  {
+    "name": "Dilli Haat - INA (Pink Line)",
+    "type": "station",
+    "lat": 28.5736524,
+    "lng": 77.2075857,
+    "popularity": 3
+  },
+  {
+    "name": "Gole Market",
+    "type": "market",
+    "lat": 28.6337455,
+    "lng": 77.2055952,
+    "popularity": 2
+  },
+  {
+    "name": "Janpath Old Mini Market",
+    "type": "marketplace",
+    "lat": 28.6290546,
+    "lng": 77.218906,
+    "popularity": 2
+  },
+  {
+    "name": "Beguz Zaidi Market Moti Bagh south facing",
+    "type": "marketplace",
+    "lat": 28.5841789,
+    "lng": 77.1785337,
+    "popularity": 2
+  },
+  {
+    "name": "Nafed Bazaar",
+    "type": "market",
+    "lat": 28.5727423,
+    "lng": 77.2103483,
+    "popularity": 2
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 28.5760712,
+    "lng": 77.099195,
+    "popularity": 2
+  },
+  {
+    "name": "A-Block",
+    "type": "market",
+    "lat": 28.6328869,
+    "lng": 77.2178963,
+    "popularity": 2
+  },
+  {
+    "name": "B-Block",
+    "type": "market",
+    "lat": 28.6342143,
+    "lng": 77.2188981,
+    "popularity": 2
+  },
+  {
+    "name": "Bengali Market Park",
+    "type": "market",
+    "lat": 28.6309676,
+    "lng": 77.2301167,
+    "popularity": 2
+  },
+  {
+    "name": "D-Block",
+    "type": "market",
+    "lat": 28.6338824,
+    "lng": 77.2211472,
+    "popularity": 2
+  },
+  {
+    "name": "E-Block",
+    "type": "market",
+    "lat": 28.6326938,
+    "lng": 77.2215524,
+    "popularity": 2
+  },
+  {
+    "name": "F-Block",
+    "type": "market",
+    "lat": 28.6313502,
+    "lng": 77.2205522,
+    "popularity": 2
+  },
+  {
+    "name": "G Block",
+    "type": "market",
+    "lat": 28.6328522,
+    "lng": 77.21701,
+    "popularity": 2
+  },
+  {
+    "name": "H-Block",
+    "type": "market",
+    "lat": 28.6349383,
+    "lng": 77.2185655,
+    "popularity": 2
+  },
+  {
+    "name": "K-Block",
+    "type": "market",
+    "lat": 28.6351322,
+    "lng": 77.220589,
+    "popularity": 2
+  },
+  {
+    "name": "L-Block",
+    "type": "market",
+    "lat": 28.6344392,
+    "lng": 77.2218134,
+    "popularity": 2
+  },
+  {
+    "name": "M-Block",
+    "type": "market",
+    "lat": 28.6326722,
+    "lng": 77.2224438,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi House Gol Chakkar Park",
+    "type": "market",
+    "lat": 28.625694,
+    "lng": 77.2319457,
+    "popularity": 1
+  },
+  {
+    "name": "N-Block",
+    "type": "market",
+    "lat": 28.6306644,
+    "lng": 77.2209133,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary 29",
+    "type": "highway",
+    "lat": 28.5985338,
+    "lng": 77.1875345,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary 39",
+    "type": "highway",
+    "lat": 28.5870128,
+    "lng": 77.1891039,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary 41",
+    "type": "highway",
+    "lat": 28.5960187,
+    "lng": 77.1937867,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary no 37",
+    "type": "highway",
+    "lat": 28.589499,
+    "lng": 77.1828829,
+    "popularity": 1
+  },
+  {
+    "name": "rotary no 4",
+    "type": "highway",
+    "lat": 28.616376,
+    "lng": 77.2250056,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary Number 5",
+    "type": "highway",
+    "lat": 28.6197394,
+    "lng": 77.2271648,
+    "popularity": 1
+  },
+  {
+    "name": "Santushti Complex",
+    "type": "market",
+    "lat": 28.5949521,
+    "lng": 77.1981376,
+    "popularity": 1
+  },
+  {
+    "name": "Barar Square",
+    "type": "highway",
+    "lat": 28.6073975,
+    "lng": 77.1417894,
+    "popularity": 2
+  },
+  {
+    "name": "Bikaji Kama Place Flyover",
+    "type": "highway",
+    "lat": 28.5695339,
+    "lng": 77.1896436,
+    "popularity": 2
+  },
+  {
+    "name": "Brar Square",
+    "type": "highway",
+    "lat": 28.6073188,
+    "lng": 77.1408667,
+    "popularity": 2
+  },
+  {
+    "name": "Brar Square Nursery",
+    "type": "highway",
+    "lat": 28.6091442,
+    "lng": 77.1412725,
+    "popularity": 2
+  },
+  {
+    "name": "Dhaula Kuan Flyover",
+    "type": "highway",
+    "lat": 28.5944558,
+    "lng": 77.1664506,
+    "popularity": 2
+  },
+  {
+    "name": "Goldy Tummy Junction",
+    "type": "highway",
+    "lat": 28.5970075,
+    "lng": 77.1323985,
+    "popularity": 2
+  },
+  {
+    "name": "Gopinath Bazaar",
+    "type": "market",
+    "lat": 28.5964396,
+    "lng": 77.1358177,
+    "popularity": 2
+  },
+  {
+    "name": "Gopinath Bazar",
+    "type": "market",
+    "lat": 28.5967322,
+    "lng": 77.1349593,
+    "popularity": 2
+  },
+  {
+    "name": "Gopinath Circle",
+    "type": "highway",
+    "lat": 28.5962922,
+    "lng": 77.1317864,
+    "popularity": 2
+  },
+  {
+    "name": "Maharana Pratap Chowk",
+    "type": "highway",
+    "lat": 28.5878092,
+    "lng": 77.1504559,
+    "popularity": 1
+  },
+  {
+    "name": "Med Square Plus",
+    "type": "highway",
+    "lat": 28.5737345,
+    "lng": 77.2176811,
+    "popularity": 1
+  },
+  {
+    "name": "Palam More/CGDA",
+    "type": "highway",
+    "lat": 28.5681997,
+    "lng": 77.1297634,
+    "popularity": 1
+  },
+  {
+    "name": "Sabz Burj Circle",
+    "type": "highway",
+    "lat": 28.5933158,
+    "lng": 77.2433077,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar Cantonment Metro Station Lift Number 3",
+    "type": "market",
+    "lat": 28.5768764,
+    "lng": 77.1115641,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar Road",
+    "type": "market",
+    "lat": 28.6047621,
+    "lng": 77.1274183,
+    "popularity": 1
+  },
+  {
+    "name": "AFWWA Complex",
+    "type": "market",
+    "lat": 28.5743131,
+    "lng": 77.0930442,
+    "popularity": 1
+  },
+  {
+    "name": "C-Block",
+    "type": "market",
+    "lat": 28.6343699,
+    "lng": 77.2202864,
+    "popularity": 1
+  },
+  {
+    "name": "Panchkuian Furniture Mart",
+    "type": "market",
+    "lat": 28.6309033,
+    "lng": 77.2061433,
+    "popularity": 1
+  },
+  {
+    "name": "Sabji Mandi",
+    "type": "market",
+    "lat": 28.6294932,
+    "lng": 77.1997024,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar Park",
+    "type": "market",
+    "lat": 28.5948444,
+    "lng": 77.1207918,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 28.5663943,
+    "lng": 77.1368178,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 28.5738419,
+    "lng": 77.0943925,
+    "popularity": 1
+  },
+  {
+    "name": "Akbar Road",
+    "type": "highway",
+    "lat": 28.6096316,
+    "lng": 77.2246705,
+    "popularity": 1
+  },
+  {
+    "name": "Bazar Lane",
+    "type": "market",
+    "lat": 28.629948,
+    "lng": 77.2312313,
+    "popularity": 1
+  },
+  {
+    "name": "Gol Dakkhana Roundabout",
+    "type": "highway",
+    "lat": 28.6263582,
+    "lng": 77.2065591,
+    "popularity": 1
+  },
+  {
+    "name": "Have more",
+    "type": "highway",
+    "lat": 28.6077919,
+    "lng": 77.2297742,
+    "popularity": 1
+  },
+  {
+    "name": "Kasturba Gandhi Marg Crossing",
+    "type": "highway",
+    "lat": 28.6219722,
+    "lng": 77.2238024,
+    "popularity": 1
+  },
+  {
+    "name": "Lodhi Road Crossing",
+    "type": "highway",
+    "lat": 28.5916086,
+    "lng": 77.223506,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi House Chowk",
+    "type": "market",
+    "lat": 28.6252617,
+    "lng": 77.2320746,
+    "popularity": 1
+  },
+  {
+    "name": "Motilal Nehru Place",
+    "type": "highway",
+    "lat": 28.6062095,
+    "lng": 77.2179864,
+    "popularity": 1
+  },
+  {
+    "name": "Outer Circle",
+    "type": "highway",
+    "lat": 28.6299412,
+    "lng": 77.2202079,
+    "popularity": 1
+  },
+  {
+    "name": "Outer Circle",
+    "type": "highway",
+    "lat": 28.6336483,
+    "lng": 77.2166964,
+    "popularity": 1
+  },
+  {
+    "name": "Outer Circle",
+    "type": "highway",
+    "lat": 28.635245,
+    "lng": 77.221492,
+    "popularity": 1
+  },
+  {
+    "name": "Patel Chowk Gate No. 3",
+    "type": "highway",
+    "lat": 28.6226262,
+    "lng": 77.2138823,
+    "popularity": 1
+  },
+  {
+    "name": "Prime Chowk",
+    "type": "highway",
+    "lat": 28.6087069,
+    "lng": 77.2085744,
+    "popularity": 1
+  },
+  {
+    "name": "Prithviraj Road Crossing",
+    "type": "highway",
+    "lat": 28.5974906,
+    "lng": 77.2199887,
+    "popularity": 1
+  },
+  {
+    "name": "Raja Bazar Road",
+    "type": "market",
+    "lat": 28.6313761,
+    "lng": 77.2125678,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary 10",
+    "type": "highway",
+    "lat": 28.5792215,
+    "lng": 77.1899206,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary 13",
+    "type": "highway",
+    "lat": 28.6031941,
+    "lng": 77.2237352,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary 38",
+    "type": "highway",
+    "lat": 28.5879623,
+    "lng": 77.1858659,
+    "popularity": 1
+  },
+  {
+    "name": "rotary no 10",
+    "type": "highway",
+    "lat": 28.5974504,
+    "lng": 77.2111906,
+    "popularity": 1
+  },
+  {
+    "name": "rotary no 11",
+    "type": "highway",
+    "lat": 28.6002287,
+    "lng": 77.2178577,
+    "popularity": 1
+  },
+  {
+    "name": "rotary no 15",
+    "type": "highway",
+    "lat": 28.6096285,
+    "lng": 77.2245727,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary Number 2",
+    "type": "highway",
+    "lat": 28.6214645,
+    "lng": 77.2155773,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary Number 32",
+    "type": "highway",
+    "lat": 28.6073934,
+    "lng": 77.2054168,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary Number 34",
+    "type": "highway",
+    "lat": 28.610222,
+    "lng": 77.2118846,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary Number 45",
+    "type": "highway",
+    "lat": 28.6166445,
+    "lng": 77.2123707,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary Number 49",
+    "type": "highway",
+    "lat": 28.6236154,
+    "lng": 77.2001137,
+    "popularity": 1
+  },
+  {
+    "name": "Roundabout n°36",
+    "type": "highway",
+    "lat": 28.5852639,
+    "lng": 77.184449,
+    "popularity": 1
+  },
+  {
+    "name": "Super Bazar",
+    "type": "market",
+    "lat": 28.6326895,
+    "lng": 77.2231153,
+    "popularity": 1
+  },
+  {
+    "name": "Teen Murti Haifa Chowk",
+    "type": "highway",
+    "lat": 28.6045524,
+    "lng": 77.1984916,
+    "popularity": 1
+  },
+  {
+    "name": "The Mandi Chowk",
+    "type": "highway",
+    "lat": 28.6315592,
+    "lng": 77.2162083,
+    "popularity": 1
+  },
+  {
+    "name": "Windsor Place",
+    "type": "highway",
+    "lat": 28.6193434,
+    "lng": 77.2188646,
+    "popularity": 1
+  },
+  {
+    "name": "Chakna Junction",
+    "type": "highway",
+    "lat": 28.6335515,
+    "lng": 77.206498,
+    "popularity": 1
+  },
+  {
+    "name": "Daksh Study Circle",
+    "type": "highway",
+    "lat": 28.5951735,
+    "lng": 77.1222481,
+    "popularity": 1
+  },
+  {
+    "name": "Duplicate of Sarojini Nagar Market",
+    "type": "market",
+    "lat": 28.5795186,
+    "lng": 77.1967415,
+    "popularity": 1
+  },
+  {
+    "name": "Geeta Ashram Sadar Bazar",
+    "type": "market",
+    "lat": 28.5918183,
+    "lng": 77.1210586,
+    "popularity": 1
+  },
+  {
+    "name": "Kalpana Study Circle",
+    "type": "highway",
+    "lat": 28.5944788,
+    "lng": 77.1217917,
+    "popularity": 1
+  },
+  {
+    "name": "Lodhi Colony Market",
+    "type": "market",
+    "lat": 28.584501,
+    "lng": 77.2233692,
+    "popularity": 1
+  },
+  {
+    "name": "More Lines",
+    "type": "highway",
+    "lat": 28.5831114,
+    "lng": 77.1166418,
+    "popularity": 1
+  },
+  {
+    "name": "Palam More",
+    "type": "highway",
+    "lat": 28.5806729,
+    "lng": 77.1236831,
+    "popularity": 1
+  },
+  {
+    "name": "Rajiv Chowk Metro Gate No 6",
+    "type": "highway",
+    "lat": 28.6315921,
+    "lng": 77.2192365,
+    "popularity": 1
+  },
+  {
+    "name": "Rotary Number 47",
+    "type": "highway",
+    "lat": 28.6201499,
+    "lng": 77.206305,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar",
+    "type": "market",
+    "lat": 28.5948871,
+    "lng": 77.1225551,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar Road",
+    "type": "market",
+    "lat": 28.5799232,
+    "lng": 77.1148907,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar Road",
+    "type": "market",
+    "lat": 28.5858039,
+    "lng": 77.1178996,
+    "popularity": 1
+  },
+  {
+    "name": "Sadar Bazar Road",
+    "type": "market",
+    "lat": 28.5939284,
+    "lng": 77.1219795,
+    "popularity": 1
+  },
+  {
+    "name": "Science Study Circle",
+    "type": "highway",
+    "lat": 28.5933612,
+    "lng": 77.1219326,
+    "popularity": 1
+  },
+  {
+    "name": "Tigris Road Junction",
+    "type": "highway",
+    "lat": 28.5895524,
+    "lng": 77.1286115,
+    "popularity": 1
+  },
+  {
+    "name": "Triveni Shopping Complex",
+    "type": "market",
+    "lat": 28.5869462,
+    "lng": 77.1358496,
+    "popularity": 1
+  },
+  {
+    "name": "Sabz Burj",
+    "type": "attraction",
+    "lat": 28.5931654,
+    "lng": 77.2436354,
+    "popularity": 3
+  },
+  {
+    "name": "Agrasen ki Baoli",
+    "type": "attraction",
+    "lat": 28.6260842,
+    "lng": 77.2250118,
+    "popularity": 3
+  },
+  {
+    "name": "Buddha Jayanti Park",
+    "type": "park",
+    "lat": 28.6154806,
+    "lng": 77.1775121,
+    "popularity": 3
+  },
+  {
+    "name": "Doctor Swayam Prasad Mukherjee Swimming Pool Complex",
+    "type": "attraction",
+    "lat": 28.6224205,
+    "lng": 77.1930064,
+    "popularity": 3
+  },
+  {
+    "name": "Lodhi Gardens",
+    "type": "park",
+    "lat": 28.5933452,
+    "lng": 77.219919,
+    "popularity": 3
+  },
+  {
+    "name": "Malcha Mahal",
+    "type": "attraction",
+    "lat": 28.6095619,
+    "lng": 77.181097,
+    "popularity": 3
+  },
+  {
+    "name": "National Police Memorial Complex",
+    "type": "park",
+    "lat": 28.603388,
+    "lng": 77.1937639,
+    "popularity": 3
+  },
+  {
+    "name": "Netaji Subhash Chandra Bose's canopy",
+    "type": "attraction",
+    "lat": 28.612841,
+    "lng": 77.231137,
+    "popularity": 3
+  },
+  {
+    "name": "Talkatora Gardens",
+    "type": "park",
+    "lat": 28.6238791,
+    "lng": 77.194477,
+    "popularity": 3
+  },
+  {
+    "name": "Talkatora Indoor Stadium",
+    "type": "attraction",
+    "lat": 28.6253603,
+    "lng": 77.1953462,
+    "popularity": 3
+  },
+  {
+    "name": "Tomb of Muhammad Shah Sayyid",
+    "type": "attraction",
+    "lat": 28.5910085,
+    "lng": 77.2182854,
+    "popularity": 3
+  },
+  {
+    "name": "Tomb of Sikandar Lodhi",
+    "type": "attraction",
+    "lat": 28.5963023,
+    "lng": 77.2215511,
+    "popularity": 2
+  },
+  {
+    "name": "Jaipur Column",
+    "type": "attraction",
+    "lat": 28.6142483,
+    "lng": 77.2018009,
+    "popularity": 2
+  },
+  {
+    "name": "Shish Gumbad",
+    "type": "attraction",
+    "lat": 28.5937612,
+    "lng": 77.2201934,
+    "popularity": 2
+  },
+  {
+    "name": "Indira Gandhi Assassination Point",
+    "type": "attraction",
+    "lat": 28.6006552,
+    "lng": 77.2062126,
+    "popularity": 2
+  },
+  {
+    "name": "Kushak Mahal",
+    "type": "attraction",
+    "lat": 28.6032851,
+    "lng": 77.1981757,
+    "popularity": 2
+  },
+  {
+    "name": "Sher Shah Suri Gate",
+    "type": "attraction",
+    "lat": 28.6086925,
+    "lng": 77.2390304,
+    "popularity": 2
+  },
+  {
+    "name": "Mahatma Gandhi",
+    "type": "attraction",
+    "lat": 28.6178986,
+    "lng": 77.209002,
+    "popularity": 2
+  },
+  {
+    "name": "Delhi 1939-1945 War Memorial",
+    "type": "attraction",
+    "lat": 28.6162422,
+    "lng": 77.1454507,
+    "popularity": 2
+  },
+  {
+    "name": "Uprashtrapati Bhavan",
+    "type": "attraction",
+    "lat": 28.6163754,
+    "lng": 77.2036448,
+    "popularity": 2
+  },
+  {
+    "name": "Ultimate Warrior Site",
+    "type": "attraction",
+    "lat": 28.6150158,
+    "lng": 77.2312216,
+    "popularity": 2
+  },
+  {
+    "name": "Baba Baghel Sikh Museum",
+    "type": "museum",
+    "lat": 28.6259824,
+    "lng": 77.2090322,
+    "popularity": 2
+  },
+  {
+    "name": "Karnail Singh Stadium",
+    "type": "attraction",
+    "lat": 28.6381315,
+    "lng": 77.2163703,
+    "popularity": 2
+  },
+  {
+    "name": "Major Dhyan Chand National Stadium",
+    "type": "attraction",
+    "lat": 28.6124091,
+    "lng": 77.2374392,
+    "popularity": 1
+  },
+  {
+    "name": "Pusarla Venkata Sindhu Indoor Stadium",
+    "type": "attraction",
+    "lat": 28.5943033,
+    "lng": 77.1312727,
+    "popularity": 1
+  },
+  {
+    "name": "Angels Wing Steel Structure",
+    "type": "attraction",
+    "lat": 28.6192692,
+    "lng": 77.2406037,
+    "popularity": 1
+  },
+  {
+    "name": "Laser Cut Steel Structure",
+    "type": "attraction",
+    "lat": 28.6166999,
+    "lng": 77.240566,
+    "popularity": 1
+  },
+  {
+    "name": "Harbaksh Stadium",
+    "type": "attraction",
+    "lat": 28.5921038,
+    "lng": 77.1332635,
+    "popularity": 1
   }
 ]

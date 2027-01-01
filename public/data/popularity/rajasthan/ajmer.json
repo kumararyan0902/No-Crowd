@@ -173,5 +173,19 @@
     "lat": 26.0622677,
     "lng": 75.0131764,
     "popularity": 1
+  },
+  {
+    "name": "Pushkar Merta Highway",
+    "type": "highway",
+    "lat": 26.4700345,
+    "lng": 74.6414558,
+    "popularity": 1
+  },
+  {
+    "name": "Kishangarh",
+    "type": "park",
+    "lat": 26.5885585,
+    "lng": 74.861097,
+    "popularity": 3
   }
 ]

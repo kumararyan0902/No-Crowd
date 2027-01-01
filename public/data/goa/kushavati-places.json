@@ -880,5 +880,75 @@
     "type": "beach",
     "name": "Polem Hidden Beach",
     "name_en": null
+  },
+  {
+    "lat": 15.2584748,
+    "lng": 74.1053165,
+    "type": "highway",
+    "name": "Dr. B. R. Ambedkar Roundabout",
+    "name_en": null
+  },
+  {
+    "lat": 15.3564883,
+    "lng": 74.1238145,
+    "type": "highway",
+    "name": "Codli Tisk",
+    "name_en": null
+  },
+  {
+    "lat": 15.263895,
+    "lng": 74.111404,
+    "type": "market",
+    "name": "Curchorem Market Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.0417307,
+    "lng": 73.9894356,
+    "type": "highway",
+    "name": "Agonda junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.0101856,
+    "lng": 74.0290883,
+    "type": "highway",
+    "name": "Cleopatra Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.0886314,
+    "lng": 73.9216425,
+    "type": "attraction",
+    "name": "Cabo de Rama",
+    "name_en": null
+  },
+  {
+    "lat": 15.0693792,
+    "lng": 74.2568918,
+    "type": "attraction",
+    "name": "Mainapi Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 15.0964676,
+    "lng": 74.2473784,
+    "type": "attraction",
+    "name": "Pali Falls",
+    "name_en": null
+  },
+  {
+    "lat": 15.061318,
+    "lng": 74.2317869,
+    "type": "attraction",
+    "name": "Savari Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 15.4217996,
+    "lng": 74.2658419,
+    "type": "attraction",
+    "name": "Tambdi Surla waterfall",
+    "name_en": null
   }
 ]

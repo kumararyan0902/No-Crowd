@@ -313,5 +313,19 @@
     "type": "attraction",
     "name": "Top Station",
     "name_en": null
+  },
+  {
+    "lat": 10.0492914,
+    "lng": 77.591882,
+    "type": "highway",
+    "name": "Devathanapatti - Varusanadu Road",
+    "name_en": null
+  },
+  {
+    "lat": 9.6128314,
+    "lng": 77.1756251,
+    "type": "highway",
+    "name": "Thekkadi Kavala",
+    "name_en": null
   }
 ]

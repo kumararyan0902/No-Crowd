@@ -61,5 +61,40 @@
     "lat": 20.6930314,
     "lng": 81.3774762,
     "popularity": 1
+  },
+  {
+    "name": "petrol pump",
+    "type": "market",
+    "lat": 20.57914,
+    "lng": 81.070968,
+    "popularity": 3
+  },
+  {
+    "name": "Durga Chowk",
+    "type": "highway",
+    "lat": 20.4880896,
+    "lng": 81.087729,
+    "popularity": 2
+  },
+  {
+    "name": "Gupta Chowk",
+    "type": "highway",
+    "lat": 20.5828623,
+    "lng": 81.0716362,
+    "popularity": 1
+  },
+  {
+    "name": "Labour Chowk",
+    "type": "highway",
+    "lat": 20.5878655,
+    "lng": 81.0748759,
+    "popularity": 1
+  },
+  {
+    "name": "Niyogi Chowk",
+    "type": "highway",
+    "lat": 20.5882018,
+    "lng": 81.072004,
+    "popularity": 1
   }
 ]

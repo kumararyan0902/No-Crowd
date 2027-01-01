@@ -376,5 +376,40 @@
     "type": "attraction",
     "name": "viliage",
     "name_en": null
+  },
+  {
+    "lat": 27.3053317,
+    "lng": 88.2516561,
+    "type": "museum",
+    "name": "Museum on third floor",
+    "name_en": null
+  },
+  {
+    "lat": 27.3132467,
+    "lng": 88.1905497,
+    "type": "attraction",
+    "name": "Rimbi Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 27.2786175,
+    "lng": 88.1674613,
+    "type": "attraction",
+    "name": "Changey Waterfalls, Sikkim",
+    "name_en": null
+  },
+  {
+    "lat": 27.3716673,
+    "lng": 88.2368301,
+    "type": "attraction",
+    "name": "Ganesh Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 27.3570766,
+    "lng": 88.2349565,
+    "type": "attraction",
+    "name": "Phamrong falls",
+    "name_en": null
   }
 ]

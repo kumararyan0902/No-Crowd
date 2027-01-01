@@ -789,5 +789,33 @@
     "type": "bus_station",
     "name": "vanji nagar busstop",
     "name_en": null
+  },
+  {
+    "lat": 8.9080041,
+    "lng": 77.3934653,
+    "type": "market",
+    "name": "Kamaraj Market Internal",
+    "name_en": null
+  },
+  {
+    "lat": 8.9083086,
+    "lng": 77.3937984,
+    "type": "market",
+    "name": "Kamarajar Market Main",
+    "name_en": null
+  },
+  {
+    "lat": 8.9725569,
+    "lng": 77.2463802,
+    "type": "market",
+    "name": "Market North Street",
+    "name_en": null
+  },
+  {
+    "lat": 8.8998491,
+    "lng": 77.2956778,
+    "type": "attraction",
+    "name": "Old Falls, Courtallam",
+    "name_en": null
   }
 ]

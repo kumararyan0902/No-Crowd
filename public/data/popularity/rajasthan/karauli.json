@@ -124,5 +124,26 @@
     "lat": 26.7426822,
     "lng": 76.6383511,
     "popularity": 1
+  },
+  {
+    "name": "KODAR MOD",
+    "type": "highway",
+    "lat": 26.5395372,
+    "lng": 77.0813422,
+    "popularity": 2
+  },
+  {
+    "name": "Chungi Naka Kotra Dhahar, Hindaun city",
+    "type": "highway",
+    "lat": 26.6111006,
+    "lng": 77.0652521,
+    "popularity": 1
+  },
+  {
+    "name": "Patel Stadium Tursangpura",
+    "type": "attraction",
+    "lat": 26.3106594,
+    "lng": 76.7457587,
+    "popularity": 3
   }
 ]

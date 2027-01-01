@@ -215,5 +215,901 @@
     "lat": 26.9262837,
     "lng": 75.8268671,
     "popularity": 2
+  },
+  {
+    "name": "Bajri Mandi",
+    "type": "market",
+    "lat": 26.9150327,
+    "lng": 75.7299855,
+    "popularity": 3
+  },
+  {
+    "name": "Jaipur International Airport",
+    "type": "airport",
+    "lat": 26.8260443,
+    "lng": 75.8148539,
+    "popularity": 3
+  },
+  {
+    "name": "Vidhyadhar Nagar Bus Depot (RSRTC)",
+    "type": "bus_station",
+    "lat": 26.9643422,
+    "lng": 75.7726822,
+    "popularity": 3
+  },
+  {
+    "name": "Khadi Gramodyog Bhandar",
+    "type": "market",
+    "lat": 26.8771666,
+    "lng": 75.7989319,
+    "popularity": 3
+  },
+  {
+    "name": "Madhur Millan Lawn and Hall",
+    "type": "market",
+    "lat": 26.8334103,
+    "lng": 75.7710154,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi",
+    "type": "market",
+    "lat": 27.3792521,
+    "lng": 75.9571589,
+    "popularity": 2
+  },
+  {
+    "name": "Rajdhani Krishi Upaj Mandi, Sikar Road",
+    "type": "market",
+    "lat": 26.9899341,
+    "lng": 75.7697619,
+    "popularity": 2
+  },
+  {
+    "name": "Reliance Super Market",
+    "type": "market",
+    "lat": 26.9908212,
+    "lng": 75.7734941,
+    "popularity": 2
+  },
+  {
+    "name": "Souk",
+    "type": "market",
+    "lat": 26.9219944,
+    "lng": 75.8257078,
+    "popularity": 2
+  },
+  {
+    "name": "Surajpole Anaj Mandi",
+    "type": "market",
+    "lat": 26.9156342,
+    "lng": 75.8461547,
+    "popularity": 2
+  },
+  {
+    "name": "Dwarkapuri Circle",
+    "type": "highway",
+    "lat": 26.8008463,
+    "lng": 75.8398285,
+    "popularity": 2
+  },
+  {
+    "name": "Jaleb Chowk",
+    "type": "highway",
+    "lat": 26.986916,
+    "lng": 75.8510916,
+    "popularity": 2
+  },
+  {
+    "name": "Shyam Nagar Circle",
+    "type": "highway",
+    "lat": 26.8968407,
+    "lng": 75.7676949,
+    "popularity": 1
+  },
+  {
+    "name": "B2 Bypass Circle",
+    "type": "highway",
+    "lat": 26.8384552,
+    "lng": 75.7937575,
+    "popularity": 2
+  },
+  {
+    "name": "Bajri Mandi Road",
+    "type": "market",
+    "lat": 26.9152148,
+    "lng": 75.7293307,
+    "popularity": 2
+  },
+  {
+    "name": "Bapu Bazaar",
+    "type": "market",
+    "lat": 26.9164585,
+    "lng": 75.8227741,
+    "popularity": 2
+  },
+  {
+    "name": "Chandpol Bazaar",
+    "type": "market",
+    "lat": 26.9254152,
+    "lng": 75.8143876,
+    "popularity": 2
+  },
+  {
+    "name": "Chhoti Chaupar",
+    "type": "highway",
+    "lat": 26.9244458,
+    "lng": 75.818357,
+    "popularity": 2
+  },
+  {
+    "name": "Collectorate Circle, Panipech",
+    "type": "highway",
+    "lat": 26.925997,
+    "lng": 75.7937023,
+    "popularity": 2
+  },
+  {
+    "name": "DCM Circle",
+    "type": "highway",
+    "lat": 26.8987863,
+    "lng": 75.7584067,
+    "popularity": 2
+  },
+  {
+    "name": "Durgapura Circle",
+    "type": "highway",
+    "lat": 26.8498636,
+    "lng": 75.7937101,
+    "popularity": 2
+  },
+  {
+    "name": "GANDHI CIRCLE",
+    "type": "highway",
+    "lat": 26.884389,
+    "lng": 75.8124124,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Nagar Mod",
+    "type": "highway",
+    "lat": 26.8866439,
+    "lng": 75.8027416,
+    "popularity": 2
+  },
+  {
+    "name": "Gangauri Bazaar",
+    "type": "market",
+    "lat": 26.9267469,
+    "lng": 75.8189046,
+    "popularity": 2
+  },
+  {
+    "name": "Gaurav Tower II",
+    "type": "mall",
+    "lat": 26.855521,
+    "lng": 75.8072377,
+    "popularity": 2
+  },
+  {
+    "name": "Ghat Darwaja Bazaar Road",
+    "type": "market",
+    "lat": 26.9134668,
+    "lng": 75.8327017,
+    "popularity": 2
+  },
+  {
+    "name": "Ghat ki Guni Circle",
+    "type": "highway",
+    "lat": 26.9011462,
+    "lng": 75.8434368,
+    "popularity": 2
+  },
+  {
+    "name": "Gopalpura Mod",
+    "type": "highway",
+    "lat": 26.8624115,
+    "lng": 75.7955857,
+    "popularity": 2
+  },
+  {
+    "name": "Goshala Shyopur Mod",
+    "type": "highway",
+    "lat": 26.810917,
+    "lng": 75.8029955,
+    "popularity": 2
+  },
+  {
+    "name": "Hathroi Chowk",
+    "type": "highway",
+    "lat": 26.9150248,
+    "lng": 75.7953209,
+    "popularity": 2
+  },
+  {
+    "name": "Janta Store Circle",
+    "type": "highway",
+    "lat": 26.8901924,
+    "lng": 75.8092953,
+    "popularity": 2
+  },
+  {
+    "name": "Jawahar Circle",
+    "type": "highway",
+    "lat": 26.8406354,
+    "lng": 75.8038037,
+    "popularity": 2
+  },
+  {
+    "name": "JDA circle",
+    "type": "highway",
+    "lat": 26.8924446,
+    "lng": 75.8137198,
+    "popularity": 2
+  },
+  {
+    "name": "JECC - Sitapura Circle",
+    "type": "highway",
+    "lat": 26.7840437,
+    "lng": 75.827764,
+    "popularity": 2
+  },
+  {
+    "name": "Johari Bazar",
+    "type": "market",
+    "lat": 26.9151644,
+    "lng": 75.8245884,
+    "popularity": 2
+  },
+  {
+    "name": "Kishanpole Bazar Road",
+    "type": "market",
+    "lat": 26.9237604,
+    "lng": 75.818256,
+    "popularity": 2
+  },
+  {
+    "name": "Lata Circle",
+    "type": "highway",
+    "lat": 26.9426724,
+    "lng": 75.7618911,
+    "popularity": 2
+  },
+  {
+    "name": "Moti Dungri circle",
+    "type": "highway",
+    "lat": 26.8996848,
+    "lng": 75.8195644,
+    "popularity": 2
+  },
+  {
+    "name": "Nandpuri Mod",
+    "type": "highway",
+    "lat": 26.9013032,
+    "lng": 75.7832123,
+    "popularity": 2
+  },
+  {
+    "name": "Narayan Singh Circle",
+    "type": "highway",
+    "lat": 26.8991808,
+    "lng": 75.8121466,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Bazaar",
+    "type": "market",
+    "lat": 26.9173101,
+    "lng": 75.8187536,
+    "popularity": 2
+  },
+  {
+    "name": "New Aatish Market Metro Station",
+    "type": "market",
+    "lat": 26.8802086,
+    "lng": 75.7653084,
+    "popularity": 2
+  },
+  {
+    "name": "New Gate Circle",
+    "type": "highway",
+    "lat": 26.9158205,
+    "lng": 75.8208977,
+    "popularity": 1
+  },
+  {
+    "name": "Nindar mod",
+    "type": "highway",
+    "lat": 27.0118587,
+    "lng": 75.7693344,
+    "popularity": 1
+  },
+  {
+    "name": "Panipech Circle",
+    "type": "highway",
+    "lat": 26.9381886,
+    "lng": 75.785817,
+    "popularity": 1
+  },
+  {
+    "name": "Police Station Gandhi Circle",
+    "type": "highway",
+    "lat": 26.8840927,
+    "lng": 75.8129569,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Nagar Mod",
+    "type": "highway",
+    "lat": 26.901718,
+    "lng": 75.7774188,
+    "popularity": 1
+  },
+  {
+    "name": "Rambagh Circle",
+    "type": "highway",
+    "lat": 26.8941137,
+    "lng": 75.8079616,
+    "popularity": 1
+  },
+  {
+    "name": "Ramganj Bazaar",
+    "type": "market",
+    "lat": 26.9220223,
+    "lng": 75.8308834,
+    "popularity": 1
+  },
+  {
+    "name": "Ridhi Sidhi Circle",
+    "type": "highway",
+    "lat": 26.8735448,
+    "lng": 75.7765874,
+    "popularity": 1
+  },
+  {
+    "name": "Sanganer Circle / Airport Circle",
+    "type": "highway",
+    "lat": 26.8191159,
+    "lng": 75.7971742,
+    "popularity": 1
+  },
+  {
+    "name": "Sanjay Bazaar",
+    "type": "market",
+    "lat": 26.9150852,
+    "lng": 75.8289712,
+    "popularity": 1
+  },
+  {
+    "name": "Sbbj Bank Circle",
+    "type": "highway",
+    "lat": 26.896856,
+    "lng": 75.7391003,
+    "popularity": 1
+  },
+  {
+    "name": "Sodala Police Thana Circle",
+    "type": "highway",
+    "lat": 26.9027939,
+    "lng": 75.7747902,
+    "popularity": 1
+  },
+  {
+    "name": "Sujrapol Bazaar Road",
+    "type": "market",
+    "lat": 26.9199846,
+    "lng": 75.8408739,
+    "popularity": 1
+  },
+  {
+    "name": "Sujrapol Bazaar Road",
+    "type": "market",
+    "lat": 26.921031,
+    "lng": 75.8354759,
+    "popularity": 1
+  },
+  {
+    "name": "Teenmurti circle",
+    "type": "highway",
+    "lat": 26.8987582,
+    "lng": 75.8167024,
+    "popularity": 1
+  },
+  {
+    "name": "Theekariya Mod",
+    "type": "highway",
+    "lat": 26.8487556,
+    "lng": 75.6331454,
+    "popularity": 1
+  },
+  {
+    "name": "Transport Nagar Flyover",
+    "type": "highway",
+    "lat": 26.9041399,
+    "lng": 75.8441779,
+    "popularity": 1
+  },
+  {
+    "name": "Tripolia Bazaar",
+    "type": "market",
+    "lat": 26.923539,
+    "lng": 75.8238373,
+    "popularity": 1
+  },
+  {
+    "name": "Ambabari Circle",
+    "type": "highway",
+    "lat": 26.944313,
+    "lng": 75.7773582,
+    "popularity": 1
+  },
+  {
+    "name": "Brahmpuri Road",
+    "type": "highway",
+    "lat": 26.9374617,
+    "lng": 75.8250181,
+    "popularity": 1
+  },
+  {
+    "name": "Jyoti Rao phule Circle",
+    "type": "highway",
+    "lat": 26.8912089,
+    "lng": 75.7734917,
+    "popularity": 1
+  },
+  {
+    "name": "Pannadhay Circle",
+    "type": "highway",
+    "lat": 26.8073133,
+    "lng": 75.8221339,
+    "popularity": 1
+  },
+  {
+    "name": "Sanga Circle",
+    "type": "highway",
+    "lat": 26.81566,
+    "lng": 75.7842423,
+    "popularity": 1
+  },
+  {
+    "name": "Tuesday Market",
+    "type": "market",
+    "lat": 26.9583441,
+    "lng": 75.7111394,
+    "popularity": 1
+  },
+  {
+    "name": "Vidhyadhar Chowk",
+    "type": "highway",
+    "lat": 26.9713387,
+    "lng": 75.7775255,
+    "popularity": 1
+  },
+  {
+    "name": "Acharya Tulsi Circle",
+    "type": "highway",
+    "lat": 26.8900825,
+    "lng": 75.8192873,
+    "popularity": 1
+  },
+  {
+    "name": "Alka Circle",
+    "type": "highway",
+    "lat": 26.9654832,
+    "lng": 75.7740456,
+    "popularity": 1
+  },
+  {
+    "name": "Apex Circle",
+    "type": "highway",
+    "lat": 26.8548854,
+    "lng": 75.8243634,
+    "popularity": 1
+  },
+  {
+    "name": "Bais Godam circle",
+    "type": "highway",
+    "lat": 26.9018905,
+    "lng": 75.7939081,
+    "popularity": 1
+  },
+  {
+    "name": "Calgiri Hospital Mod",
+    "type": "highway",
+    "lat": 26.8558353,
+    "lng": 75.8202452,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Marg Circle",
+    "type": "highway",
+    "lat": 26.8856362,
+    "lng": 75.8073919,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 26.9882503,
+    "lng": 75.8552991,
+    "popularity": 1
+  },
+  {
+    "name": "High court circle",
+    "type": "highway",
+    "lat": 26.8986036,
+    "lng": 75.8002444,
+    "popularity": 1
+  },
+  {
+    "name": "JNU Mod",
+    "type": "highway",
+    "lat": 26.8475366,
+    "lng": 75.8566399,
+    "popularity": 1
+  },
+  {
+    "name": "Kanwatia Circle",
+    "type": "highway",
+    "lat": 26.9453884,
+    "lng": 75.7983594,
+    "popularity": 1
+  },
+  {
+    "name": "Khatipura Circle",
+    "type": "highway",
+    "lat": 26.9230548,
+    "lng": 75.7452808,
+    "popularity": 1
+  },
+  {
+    "name": "Khatipura Mod",
+    "type": "highway",
+    "lat": 26.9228574,
+    "lng": 75.744715,
+    "popularity": 1
+  },
+  {
+    "name": "LBS College Mod",
+    "type": "highway",
+    "lat": 26.8892676,
+    "lng": 75.8217713,
+    "popularity": 1
+  },
+  {
+    "name": "Muhana Mandi Road",
+    "type": "market",
+    "lat": 26.8413515,
+    "lng": 75.7613308,
+    "popularity": 1
+  },
+  {
+    "name": "Police Station Subhash Chowk , Jaipur",
+    "type": "highway",
+    "lat": 26.9290701,
+    "lng": 75.8324821,
+    "popularity": 1
+  },
+  {
+    "name": "Ramgarh Mod",
+    "type": "highway",
+    "lat": 26.9440494,
+    "lng": 75.8396035,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Chowk",
+    "type": "highway",
+    "lat": 26.9292783,
+    "lng": 75.8309236,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Chowk , Jaipur",
+    "type": "highway",
+    "lat": 26.9292166,
+    "lng": 75.8318158,
+    "popularity": 1
+  },
+  {
+    "name": "Ahinsa Circle",
+    "type": "highway",
+    "lat": 26.9143028,
+    "lng": 75.8056867,
+    "popularity": 1
+  },
+  {
+    "name": "Akshardham Mandir Circle",
+    "type": "highway",
+    "lat": 26.9019393,
+    "lng": 75.7389036,
+    "popularity": 1
+  },
+  {
+    "name": "Amrapali circle",
+    "type": "highway",
+    "lat": 26.9115079,
+    "lng": 75.7438297,
+    "popularity": 1
+  },
+  {
+    "name": "Bajri Mandi Road",
+    "type": "market",
+    "lat": 26.9152511,
+    "lng": 75.7222873,
+    "popularity": 1
+  },
+  {
+    "name": "Chatrala Circle",
+    "type": "highway",
+    "lat": 26.7791956,
+    "lng": 75.8420225,
+    "popularity": 1
+  },
+  {
+    "name": "Dhada Market",
+    "type": "market",
+    "lat": 26.9189938,
+    "lng": 75.8278092,
+    "popularity": 1
+  },
+  {
+    "name": "Ghat Darwaja Bazaar Road",
+    "type": "market",
+    "lat": 26.9184722,
+    "lng": 75.834219,
+    "popularity": 1
+  },
+  {
+    "name": "Global Circle Sitapura",
+    "type": "highway",
+    "lat": 26.7875574,
+    "lng": 75.8263996,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Bazaar",
+    "type": "market",
+    "lat": 26.9185285,
+    "lng": 75.8133835,
+    "popularity": 1
+  },
+  {
+    "name": "Jharkhand Mod",
+    "type": "highway",
+    "lat": 26.9212035,
+    "lng": 75.7541587,
+    "popularity": 1
+  },
+  {
+    "name": "Madho Singh Circle",
+    "type": "highway",
+    "lat": 26.9306238,
+    "lng": 75.7935901,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 26.8775646,
+    "lng": 75.7961619,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 26.8795159,
+    "lng": 75.7894492,
+    "popularity": 1
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 26.9732173,
+    "lng": 75.7643616,
+    "popularity": 1
+  },
+  {
+    "name": "Mini Market Road",
+    "type": "market",
+    "lat": 26.9357025,
+    "lng": 75.7217735,
+    "popularity": 1
+  },
+  {
+    "name": "Moti Katla Bazaar",
+    "type": "market",
+    "lat": 26.9286042,
+    "lng": 75.8342359,
+    "popularity": 1
+  },
+  {
+    "name": "NRI Circle",
+    "type": "highway",
+    "lat": 26.8070431,
+    "lng": 75.8360906,
+    "popularity": 1
+  },
+  {
+    "name": "Nursery Circle",
+    "type": "highway",
+    "lat": 26.9113676,
+    "lng": 75.7390981,
+    "popularity": 1
+  },
+  {
+    "name": "Pannadhaya Circle",
+    "type": "highway",
+    "lat": 26.8069656,
+    "lng": 75.8218614,
+    "popularity": 1
+  },
+  {
+    "name": "Rajender Chowk",
+    "type": "highway",
+    "lat": 26.9280265,
+    "lng": 75.7640423,
+    "popularity": 1
+  },
+  {
+    "name": "Sagat Singh Chowk",
+    "type": "highway",
+    "lat": 26.9210611,
+    "lng": 75.7543918,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir Chowk",
+    "type": "highway",
+    "lat": 26.7819641,
+    "lng": 75.9120903,
+    "popularity": 1
+  },
+  {
+    "name": "Sitapura Circle",
+    "type": "highway",
+    "lat": 26.7807913,
+    "lng": 75.8292171,
+    "popularity": 1
+  },
+  {
+    "name": "Statue circle",
+    "type": "highway",
+    "lat": 26.90816,
+    "lng": 75.8042984,
+    "popularity": 1
+  },
+  {
+    "name": "Thali & more",
+    "type": "highway",
+    "lat": 26.9109569,
+    "lng": 75.805667,
+    "popularity": 1
+  },
+  {
+    "name": "Vaishali Circle",
+    "type": "highway",
+    "lat": 26.914925,
+    "lng": 75.742984,
+    "popularity": 1
+  },
+  {
+    "name": "Vijay Dwar",
+    "type": "highway",
+    "lat": 26.9059178,
+    "lng": 75.7527872,
+    "popularity": 1
+  },
+  {
+    "name": "Sawai Mansingh Stadium",
+    "type": "attraction",
+    "lat": 26.8940176,
+    "lng": 75.803232,
+    "popularity": 3
+  },
+  {
+    "name": "Sisodiya Rani Bagh",
+    "type": "attraction",
+    "lat": 26.8993641,
+    "lng": 75.85874,
+    "popularity": 3
+  },
+  {
+    "name": "Ram Niwas Public Gardens",
+    "type": "park",
+    "lat": 26.912269,
+    "lng": 75.8193632,
+    "popularity": 3
+  },
+  {
+    "name": "Samode Palace",
+    "type": "attraction",
+    "lat": 27.2052031,
+    "lng": 75.8055471,
+    "popularity": 3
+  },
+  {
+    "name": "Stepwell Panna Meena",
+    "type": "attraction",
+    "lat": 26.9912076,
+    "lng": 75.851227,
+    "popularity": 3
+  },
+  {
+    "name": "Jaivan Canon",
+    "type": "attraction",
+    "lat": 26.9799818,
+    "lng": 75.8438155,
+    "popularity": 3
+  },
+  {
+    "name": "Royal Gaitor",
+    "type": "attraction",
+    "lat": 26.9429133,
+    "lng": 75.8246611,
+    "popularity": 3
+  },
+  {
+    "name": "GROUND",
+    "type": "attraction",
+    "lat": 26.9053762,
+    "lng": 75.1856066,
+    "popularity": 3
+  },
+  {
+    "name": "Khejroli Stadium",
+    "type": "attraction",
+    "lat": 27.3416007,
+    "lng": 75.7024639,
+    "popularity": 3
+  },
+  {
+    "name": "Nahargah Fort",
+    "type": "attraction",
+    "lat": 26.9375014,
+    "lng": 75.8157252,
+    "popularity": 2
+  },
+  {
+    "name": "Sanganer Stadium",
+    "type": "attraction",
+    "lat": 26.8196381,
+    "lng": 75.7834217,
+    "popularity": 2
+  },
+  {
+    "name": "shahpura stadium",
+    "type": "attraction",
+    "lat": 27.4004854,
+    "lng": 75.9662642,
+    "popularity": 1
+  },
+  {
+    "name": "Chitrakoot Stadium",
+    "type": "attraction",
+    "lat": 26.9005112,
+    "lng": 75.7352905,
+    "popularity": 1
+  },
+  {
+    "name": "Mubarak Mahal",
+    "type": "museum",
+    "lat": 26.9257299,
+    "lng": 75.8236334,
+    "popularity": 1
+  },
+  {
+    "name": "Papad ke Hanuman Ji Waterfall",
+    "type": "attraction",
+    "lat": 26.968185,
+    "lng": 75.8032588,
+    "popularity": 1
+  },
+  {
+    "name": "Vdhyadhar Nagar Stadium",
+    "type": "attraction",
+    "lat": 26.9702684,
+    "lng": 75.7852429,
+    "popularity": 1
   }
 ]

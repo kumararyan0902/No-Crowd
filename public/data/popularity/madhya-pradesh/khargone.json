@@ -89,5 +89,33 @@
     "lat": 21.8225278,
     "lng": 75.4546667,
     "popularity": 2
+  },
+  {
+    "name": "Krishi Upaj  Mandi",
+    "type": "market",
+    "lat": 21.8644894,
+    "lng": 75.9688295,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi",
+    "type": "market",
+    "lat": 21.8667018,
+    "lng": 75.9681251,
+    "popularity": 1
+  },
+  {
+    "name": "Tinchhali Square",
+    "type": "highway",
+    "lat": 22.4700363,
+    "lng": 76.0979973,
+    "popularity": 1
+  },
+  {
+    "name": "Jam Gate",
+    "type": "attraction",
+    "lat": 22.3571811,
+    "lng": 75.7354178,
+    "popularity": 3
   }
 ]

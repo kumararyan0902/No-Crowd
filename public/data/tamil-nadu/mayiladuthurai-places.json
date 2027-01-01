@@ -705,5 +705,19 @@
     "type": "beach",
     "name": "Toduvai Beach",
     "name_en": null
+  },
+  {
+    "lat": 11.1019284,
+    "lng": 79.6505101,
+    "type": "bus_station",
+    "name": "Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 11.1347321,
+    "lng": 79.6434496,
+    "type": "market",
+    "name": "Market",
+    "name_en": null
   }
 ]

@@ -89,5 +89,54 @@
     "lat": 20.3664029,
     "lng": 77.2479507,
     "popularity": 1
+  },
+  {
+    "name": "Retail Area",
+    "type": "market",
+    "lat": 20.369952,
+    "lng": 77.2515778,
+    "popularity": 3
+  },
+  {
+    "name": "APMC Market Yard Entry Road",
+    "type": "market",
+    "lat": 20.3731747,
+    "lng": 77.2475575,
+    "popularity": 2
+  },
+  {
+    "name": "Bazar Road",
+    "type": "market",
+    "lat": 20.3677073,
+    "lng": 77.2491821,
+    "popularity": 2
+  },
+  {
+    "name": "Laxmichand High School Road",
+    "type": "highway",
+    "lat": 20.3715352,
+    "lng": 77.2486821,
+    "popularity": 1
+  },
+  {
+    "name": "NJC English School Road",
+    "type": "highway",
+    "lat": 20.3733688,
+    "lng": 77.2466507,
+    "popularity": 1
+  },
+  {
+    "name": "Shelu Bazar",
+    "type": "market",
+    "lat": 20.3836827,
+    "lng": 77.2128196,
+    "popularity": 1
+  },
+  {
+    "name": "Shelu Bazar",
+    "type": "market",
+    "lat": 20.3972518,
+    "lng": 77.2311511,
+    "popularity": 1
   }
 ]

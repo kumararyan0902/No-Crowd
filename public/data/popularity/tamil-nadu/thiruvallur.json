@@ -194,5 +194,117 @@
     "lat": 13.0716113,
     "lng": 80.1147984,
     "popularity": 2
+  },
+  {
+    "name": "Podaturpet Bus Station",
+    "type": "bus_station",
+    "lat": 13.2831482,
+    "lng": 79.4835647,
+    "popularity": 3
+  },
+  {
+    "name": "Thiruvalangadu",
+    "type": "station",
+    "lat": 13.0904025,
+    "lng": 79.7634037,
+    "popularity": 2
+  },
+  {
+    "name": "Chennai - Thiruvallur High Road",
+    "type": "highway",
+    "lat": 13.1241724,
+    "lng": 80.0523731,
+    "popularity": 2
+  },
+  {
+    "name": "DMart",
+    "type": "market",
+    "lat": 13.0454302,
+    "lng": 80.1182913,
+    "popularity": 2
+  },
+  {
+    "name": "Kavitha Timber Shop",
+    "type": "market",
+    "lat": 13.2845512,
+    "lng": 80.2386604,
+    "popularity": 2
+  },
+  {
+    "name": "Pothur Road",
+    "type": "highway",
+    "lat": 13.1934763,
+    "lng": 80.1539105,
+    "popularity": 2
+  },
+  {
+    "name": "Avadi Check-post junction",
+    "type": "highway",
+    "lat": 13.1193608,
+    "lng": 80.094919,
+    "popularity": 1
+  },
+  {
+    "name": "Junction of Mambakkam Road and Athanoor Road",
+    "type": "highway",
+    "lat": 13.3666924,
+    "lng": 80.1387208,
+    "popularity": 1
+  },
+  {
+    "name": "Nehru Bazar Road",
+    "type": "market",
+    "lat": 13.1193123,
+    "lng": 80.1024663,
+    "popularity": 1
+  },
+  {
+    "name": "Pattabiram Roundtana",
+    "type": "highway",
+    "lat": 13.1243162,
+    "lng": 80.0528517,
+    "popularity": 1
+  },
+  {
+    "name": "Redhills Market",
+    "type": "market",
+    "lat": 13.1894981,
+    "lng": 80.1873829,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 13.1167875,
+    "lng": 80.0639777,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market road",
+    "type": "market",
+    "lat": 13.116092,
+    "lng": 80.064122,
+    "popularity": 1
+  },
+  {
+    "name": "Veltech junction",
+    "type": "highway",
+    "lat": 13.1667315,
+    "lng": 80.09838,
+    "popularity": 1
+  },
+  {
+    "name": "Fort Geldria",
+    "type": "attraction",
+    "lat": 13.419446,
+    "lng": 80.3164221,
+    "popularity": 3
+  },
+  {
+    "name": "Ajeya Stadium",
+    "type": "attraction",
+    "lat": 13.1326434,
+    "lng": 80.102173,
+    "popularity": 1
   }
 ]

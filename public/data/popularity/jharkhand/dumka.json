@@ -103,5 +103,40 @@
     "lat": 24.1552494,
     "lng": 87.6752528,
     "popularity": 1
+  },
+  {
+    "name": "old bus stand",
+    "type": "bus_station",
+    "lat": 24.2640901,
+    "lng": 87.2496237,
+    "popularity": 3
+  },
+  {
+    "name": "Haripur bazar",
+    "type": "market",
+    "lat": 24.305939,
+    "lng": 87.0635301,
+    "popularity": 2
+  },
+  {
+    "name": "Karudih more",
+    "type": "highway",
+    "lat": 24.4049467,
+    "lng": 87.4861634,
+    "popularity": 1
+  },
+  {
+    "name": "sabji mandi road",
+    "type": "market",
+    "lat": 24.2699828,
+    "lng": 87.2480908,
+    "popularity": 1
+  },
+  {
+    "name": "Sabzi Mandi Road",
+    "type": "market",
+    "lat": 24.2687429,
+    "lng": 87.2495606,
+    "popularity": 1
   }
 ]

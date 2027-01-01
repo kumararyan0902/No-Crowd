@@ -173,5 +173,117 @@
     "lat": 26.3808333,
     "lng": 89.5138889,
     "popularity": 2
+  },
+  {
+    "name": "Khagrabari Chowpathy",
+    "type": "highway",
+    "lat": 26.3451967,
+    "lng": 89.4481949,
+    "popularity": 2
+  },
+  {
+    "name": "Bharat Petroleum",
+    "type": "market",
+    "lat": 26.3387603,
+    "lng": 88.8007091,
+    "popularity": 2
+  },
+  {
+    "name": "Indian Oil",
+    "type": "market",
+    "lat": 26.3387917,
+    "lng": 88.800447,
+    "popularity": 1
+  },
+  {
+    "name": "Indian Oil",
+    "type": "market",
+    "lat": 26.3642951,
+    "lng": 88.9064661,
+    "popularity": 1
+  },
+  {
+    "name": "Bhawal More",
+    "type": "highway",
+    "lat": 26.3095945,
+    "lng": 89.4500731,
+    "popularity": 2
+  },
+  {
+    "name": "Changrabandha Bazaar Bus Stop",
+    "type": "market",
+    "lat": 26.4132248,
+    "lng": 88.9224601,
+    "popularity": 2
+  },
+  {
+    "name": "Morapora",
+    "type": "highway",
+    "lat": 26.3145389,
+    "lng": 89.4504622,
+    "popularity": 1
+  },
+  {
+    "name": "Post office more",
+    "type": "highway",
+    "lat": 26.3403395,
+    "lng": 89.2130528,
+    "popularity": 1
+  },
+  {
+    "name": "Ranirhat Bazar",
+    "type": "market",
+    "lat": 26.5044653,
+    "lng": 88.9580014,
+    "popularity": 1
+  },
+  {
+    "name": "Jaliatari More",
+    "type": "highway",
+    "lat": 26.4029123,
+    "lng": 88.900576,
+    "popularity": 1
+  },
+  {
+    "name": "Kadamtala More",
+    "type": "highway",
+    "lat": 26.3518991,
+    "lng": 88.9072851,
+    "popularity": 1
+  },
+  {
+    "name": "Laxmi bazar road",
+    "type": "market",
+    "lat": 26.1946417,
+    "lng": 89.4709964,
+    "popularity": 1
+  },
+  {
+    "name": "Balasi-Moranga Bazaar Sub-Rd",
+    "type": "market",
+    "lat": 26.5222277,
+    "lng": 89.0554391,
+    "popularity": 1
+  },
+  {
+    "name": "Tin Bigha Corridor",
+    "type": "attraction",
+    "lat": 26.3009261,
+    "lng": 88.9838583,
+    "popularity": 3
+  },
+  {
+    "name": "Cooch Behar Stadium",
+    "type": "attraction",
+    "lat": 26.3243367,
+    "lng": 89.4403149,
+    "popularity": 3
+  },
+  {
+    "name": "M J N Stadium",
+    "type": "attraction",
+    "lat": 26.3191054,
+    "lng": 89.4474628,
+    "popularity": 2
   }
 ]

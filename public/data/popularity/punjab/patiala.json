@@ -145,5 +145,68 @@
     "lat": 30.340382,
     "lng": 76.3806563,
     "popularity": 1
+  },
+  {
+    "name": "22 Number Market",
+    "type": "market",
+    "lat": 30.342931,
+    "lng": 76.3786919,
+    "popularity": 2
+  },
+  {
+    "name": "Fountain Chowk",
+    "type": "highway",
+    "lat": 30.3312524,
+    "lng": 76.3893786,
+    "popularity": 2
+  },
+  {
+    "name": "Gagan Chowk",
+    "type": "highway",
+    "lat": 30.4927809,
+    "lng": 76.6005078,
+    "popularity": 1
+  },
+  {
+    "name": "Liberty Chowk",
+    "type": "highway",
+    "lat": 30.4596344,
+    "lng": 76.5716832,
+    "popularity": 1
+  },
+  {
+    "name": "OLD Sabzi Mandi Rd.",
+    "type": "market",
+    "lat": 30.3257096,
+    "lng": 76.3968565,
+    "popularity": 1
+  },
+  {
+    "name": "Railway road crossing no. 23",
+    "type": "highway",
+    "lat": 30.3402307,
+    "lng": 76.3665841,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Road Crossing No. 24",
+    "type": "highway",
+    "lat": 30.3399606,
+    "lng": 76.3567927,
+    "popularity": 1
+  },
+  {
+    "name": "Bahadurgarh Fort",
+    "type": "attraction",
+    "lat": 30.3641633,
+    "lng": 76.4713658,
+    "popularity": 3
+  },
+  {
+    "name": "Dhruv Pandove Stadium",
+    "type": "attraction",
+    "lat": 30.3388493,
+    "lng": 76.3905425,
+    "popularity": 2
   }
 ]

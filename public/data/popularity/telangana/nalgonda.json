@@ -159,5 +159,68 @@
     "lat": 16.7157152,
     "lng": 78.9739931,
     "popularity": 1
+  },
+  {
+    "name": "TGSRTC Old Bus Station , Devarakonda",
+    "type": "bus_station",
+    "lat": 16.6915639,
+    "lng": 78.919519,
+    "popularity": 3
+  },
+  {
+    "name": "Kirana and general store",
+    "type": "market",
+    "lat": 17.0242826,
+    "lng": 79.3395334,
+    "popularity": 2
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 16.7173472,
+    "lng": 78.9768221,
+    "popularity": 2
+  },
+  {
+    "name": "SPT Market",
+    "type": "market",
+    "lat": 17.0575918,
+    "lng": 79.2701252,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.0642719,
+    "lng": 79.2658783,
+    "popularity": 1
+  },
+  {
+    "name": "RAJIV CHOWK",
+    "type": "highway",
+    "lat": 16.873826,
+    "lng": 79.5661356,
+    "popularity": 1
+  },
+  {
+    "name": "Marriguda Junction",
+    "type": "highway",
+    "lat": 16.940954,
+    "lng": 78.8585555,
+    "popularity": 1
+  },
+  {
+    "name": "Nagarjuna Govt. College Ground",
+    "type": "attraction",
+    "lat": 17.062343,
+    "lng": 79.2650958,
+    "popularity": 2
+  },
+  {
+    "name": "NGCOLLEGE",
+    "type": "attraction",
+    "lat": 17.05191,
+    "lng": 79.2820533,
+    "popularity": 1
   }
 ]

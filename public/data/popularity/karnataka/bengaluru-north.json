@@ -138,5 +138,117 @@
     "lat": 13.1424106,
     "lng": 77.7340989,
     "popularity": 1
+  },
+  {
+    "name": "DMart",
+    "type": "market",
+    "lat": 13.2540862,
+    "lng": 77.7172888,
+    "popularity": 3
+  },
+  {
+    "name": "Ghati Junction",
+    "type": "highway",
+    "lat": 13.3338433,
+    "lng": 77.5318945,
+    "popularity": 3
+  },
+  {
+    "name": "PitStopHub",
+    "type": "market",
+    "lat": 13.2168545,
+    "lng": 77.7520224,
+    "popularity": 2
+  },
+  {
+    "name": "TB Circle",
+    "type": "highway",
+    "lat": 13.3115542,
+    "lng": 77.5417186,
+    "popularity": 2
+  },
+  {
+    "name": "The Quad",
+    "type": "market",
+    "lat": 13.1993043,
+    "lng": 77.7095333,
+    "popularity": 1
+  },
+  {
+    "name": "Bank Circle",
+    "type": "highway",
+    "lat": 13.2579554,
+    "lng": 77.5528399,
+    "popularity": 2
+  },
+  {
+    "name": "Channabyregowda Circle",
+    "type": "highway",
+    "lat": 13.0719001,
+    "lng": 77.7869256,
+    "popularity": 2
+  },
+  {
+    "name": "KEB Circle",
+    "type": "highway",
+    "lat": 13.3112225,
+    "lng": 77.5419977,
+    "popularity": 2
+  },
+  {
+    "name": "Santhe Circle",
+    "type": "highway",
+    "lat": 13.0775503,
+    "lng": 77.8017205,
+    "popularity": 1
+  },
+  {
+    "name": "Sondekoppa Circle",
+    "type": "highway",
+    "lat": 13.0923961,
+    "lng": 77.3951948,
+    "popularity": 1
+  },
+  {
+    "name": "Sondekoppa Circle Nelamangala",
+    "type": "highway",
+    "lat": 13.092335,
+    "lng": 77.3947533,
+    "popularity": 1
+  },
+  {
+    "name": "Soukya Hospital Junction",
+    "type": "highway",
+    "lat": 12.9881152,
+    "lng": 77.7820117,
+    "popularity": 1
+  },
+  {
+    "name": "Tumkur Road Junction",
+    "type": "highway",
+    "lat": 13.0972683,
+    "lng": 77.3862965,
+    "popularity": 1
+  },
+  {
+    "name": "Bazaar Street",
+    "type": "market",
+    "lat": 13.0985722,
+    "lng": 77.3970217,
+    "popularity": 1
+  },
+  {
+    "name": "Rangappa Circle",
+    "type": "highway",
+    "lat": 13.2874101,
+    "lng": 77.5439652,
+    "popularity": 1
+  },
+  {
+    "name": "KEB Circle",
+    "type": "highway",
+    "lat": 13.2653223,
+    "lng": 77.5649786,
+    "popularity": 1
   }
 ]

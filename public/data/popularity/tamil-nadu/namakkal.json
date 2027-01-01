@@ -173,5 +173,33 @@
     "lat": 11.3793646,
     "lng": 77.8956292,
     "popularity": 2
+  },
+  {
+    "name": "Omalur - Sankari - Thiruchengodu - Paramathi Road",
+    "type": "highway",
+    "lat": 11.3839138,
+    "lng": 77.8947385,
+    "popularity": 3
+  },
+  {
+    "name": "Valaraigate",
+    "type": "highway",
+    "lat": 11.3660602,
+    "lng": 77.8887513,
+    "popularity": 1
+  },
+  {
+    "name": "Indoor stadium",
+    "type": "attraction",
+    "lat": 11.4781948,
+    "lng": 78.0007714,
+    "popularity": 2
+  },
+  {
+    "name": "Kolli hills waterfalls",
+    "type": "attraction",
+    "lat": 11.264605,
+    "lng": 78.389022,
+    "popularity": 1
   }
 ]

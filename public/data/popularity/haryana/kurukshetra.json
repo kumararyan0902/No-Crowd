@@ -152,5 +152,54 @@
     "lat": 29.9806573,
     "lng": 76.8464324,
     "popularity": 1
+  },
+  {
+    "name": "Hissar Ambala Road",
+    "type": "highway",
+    "lat": 29.9806683,
+    "lng": 76.5844867,
+    "popularity": 2
+  },
+  {
+    "name": "Commette Bazar",
+    "type": "market",
+    "lat": 30.1694315,
+    "lng": 76.8688146,
+    "popularity": 2
+  },
+  {
+    "name": "Jagdish park chownk",
+    "type": "highway",
+    "lat": 30.1702796,
+    "lng": 76.8679295,
+    "popularity": 1
+  },
+  {
+    "name": "way to sarafa bazar",
+    "type": "market",
+    "lat": 30.169719,
+    "lng": 76.8705567,
+    "popularity": 1
+  },
+  {
+    "name": "Sarafa Bazar",
+    "type": "market",
+    "lat": 30.1684578,
+    "lng": 76.8696954,
+    "popularity": 1
+  },
+  {
+    "name": "Killa Sikhan",
+    "type": "attraction",
+    "lat": 30.1641323,
+    "lng": 76.870172,
+    "popularity": 3
+  },
+  {
+    "name": "Droṇācārya Stadium",
+    "type": "attraction",
+    "lat": 29.9676076,
+    "lng": 76.8648256,
+    "popularity": 1
   }
 ]

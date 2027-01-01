@@ -110,5 +110,33 @@
     "lat": 29.2683507,
     "lng": 76.30109,
     "popularity": 1
+  },
+  {
+    "name": "SH 12",
+    "type": "highway",
+    "lat": 29.3254817,
+    "lng": 76.299814,
+    "popularity": 2
+  },
+  {
+    "name": "Food junction bakers Safidon",
+    "type": "highway",
+    "lat": 29.4071066,
+    "lng": 76.6662455,
+    "popularity": 1
+  },
+  {
+    "name": "Maharaja Janmejai Stadium",
+    "type": "attraction",
+    "lat": 29.4060799,
+    "lng": 76.6622856,
+    "popularity": 3
+  },
+  {
+    "name": "arjun stadium",
+    "type": "attraction",
+    "lat": 29.3153146,
+    "lng": 76.3198296,
+    "popularity": 1
   }
 ]

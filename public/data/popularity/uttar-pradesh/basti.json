@@ -75,5 +75,26 @@
     "lat": 26.7696512,
     "lng": 82.3937025,
     "popularity": 1
+  },
+  {
+    "name": "Ramrekha Chowk",
+    "type": "highway",
+    "lat": 26.7748357,
+    "lng": 82.3897223,
+    "popularity": 2
+  },
+  {
+    "name": "Rauta Chauraha",
+    "type": "highway",
+    "lat": 26.7982939,
+    "lng": 82.7316366,
+    "popularity": 1
+  },
+  {
+    "name": "Rani Talash Kunwari Tiraha, Amorha Khas",
+    "type": "attraction",
+    "lat": 26.7646315,
+    "lng": 82.390208,
+    "popularity": 3
   }
 ]

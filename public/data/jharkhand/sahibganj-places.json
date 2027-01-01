@@ -131,5 +131,33 @@
     "type": "station",
     "name": "Bonidanga",
     "name_en": null
+  },
+  {
+    "lat": 25.0301911,
+    "lng": 87.6142007,
+    "type": "highway",
+    "name": "Harinchara More",
+    "name_en": null
+  },
+  {
+    "lat": 24.8524005,
+    "lng": 87.7627065,
+    "type": "highway",
+    "name": "Pathana Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 24.9044225,
+    "lng": 87.5783676,
+    "type": "highway",
+    "name": "Raksi more",
+    "name_en": null
+  },
+  {
+    "lat": 25.2059556,
+    "lng": 87.7259481,
+    "type": "attraction",
+    "name": "Motijharna Falls",
+    "name_en": null
   }
 ]

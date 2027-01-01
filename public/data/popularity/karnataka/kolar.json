@@ -103,5 +103,54 @@
     "lat": 12.895451,
     "lng": 77.8655978,
     "popularity": 1
+  },
+  {
+    "name": "Mahatma Gandhi Circle",
+    "type": "highway",
+    "lat": 12.9583986,
+    "lng": 78.2711478,
+    "popularity": 3
+  },
+  {
+    "name": "Lakkur Circle",
+    "type": "highway",
+    "lat": 12.9275766,
+    "lng": 77.8861213,
+    "popularity": 2
+  },
+  {
+    "name": "Rajpet Junction Roads",
+    "type": "highway",
+    "lat": 12.9171043,
+    "lng": 78.4474887,
+    "popularity": 2
+  },
+  {
+    "name": "Doom Light Circle",
+    "type": "highway",
+    "lat": 13.1303356,
+    "lng": 78.131572,
+    "popularity": 1
+  },
+  {
+    "name": "Five Lights",
+    "type": "highway",
+    "lat": 12.9597912,
+    "lng": 78.2567825,
+    "popularity": 1
+  },
+  {
+    "name": "Old Market Road",
+    "type": "market",
+    "lat": 13.1639634,
+    "lng": 78.3893458,
+    "popularity": 1
+  },
+  {
+    "name": "BEML Sports Complex",
+    "type": "attraction",
+    "lat": 12.9804059,
+    "lng": 78.2404982,
+    "popularity": 1
   }
 ]

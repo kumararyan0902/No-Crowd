@@ -159,5 +159,96 @@
     "lat": 16.869058,
     "lng": 78.1038643,
     "popularity": 1
+  },
+  {
+    "name": "The Chennai Family Shopping Mall",
+    "type": "mall",
+    "lat": 16.7458114,
+    "lng": 77.9893585,
+    "popularity": 3
+  },
+  {
+    "name": "1 Town Chowratha",
+    "type": "highway",
+    "lat": 16.7391781,
+    "lng": 77.9901834,
+    "popularity": 3
+  },
+  {
+    "name": "Clock Tower Circle",
+    "type": "highway",
+    "lat": 16.7461732,
+    "lng": 77.9880325,
+    "popularity": 2
+  },
+  {
+    "name": "Hyundai",
+    "type": "market",
+    "lat": 16.7611375,
+    "lng": 78.0594269,
+    "popularity": 2
+  },
+  {
+    "name": "Pista House Mandi",
+    "type": "market",
+    "lat": 16.7561306,
+    "lng": 78.0463951,
+    "popularity": 2
+  },
+  {
+    "name": "Reliance Smart",
+    "type": "market",
+    "lat": 16.7523909,
+    "lng": 78.0090868,
+    "popularity": 2
+  },
+  {
+    "name": "Reynolds Service Center",
+    "type": "market",
+    "lat": 16.7622848,
+    "lng": 78.0591728,
+    "popularity": 1
+  },
+  {
+    "name": "Santosh Automobiles",
+    "type": "market",
+    "lat": 16.9465151,
+    "lng": 78.1841685,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Station Circle",
+    "type": "highway",
+    "lat": 16.756496,
+    "lng": 77.9994532,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 16.7471375,
+    "lng": 77.985783,
+    "popularity": 1
+  },
+  {
+    "name": "Collector Bunglow Chowrastha",
+    "type": "highway",
+    "lat": 16.7507089,
+    "lng": 77.989555,
+    "popularity": 1
+  },
+  {
+    "name": "Pan Chowratha",
+    "type": "highway",
+    "lat": 16.7442086,
+    "lng": 77.9881579,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Mandir Chowrastha",
+    "type": "highway",
+    "lat": 16.7424113,
+    "lng": 77.9882662,
+    "popularity": 1
   }
 ]

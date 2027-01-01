@@ -180,5 +180,110 @@
     "lat": 11.577375,
     "lng": 78.154508,
     "popularity": 2
+  },
+  {
+    "name": "Kondalampatti Roundabout",
+    "type": "highway",
+    "lat": 11.6327537,
+    "lng": 78.1272491,
+    "popularity": 2
+  },
+  {
+    "name": "Roundabout",
+    "type": "highway",
+    "lat": 11.667522,
+    "lng": 78.1248119,
+    "popularity": 2
+  },
+  {
+    "name": "Salem Junction - Yercaud Road",
+    "type": "highway",
+    "lat": 11.7855668,
+    "lng": 78.2110544,
+    "popularity": 1
+  },
+  {
+    "name": "kadai Veedhi Bazaar st",
+    "type": "market",
+    "lat": 11.7410582,
+    "lng": 78.0436227,
+    "popularity": 1
+  },
+  {
+    "name": "kadai Veedhi  Bazaar st",
+    "type": "market",
+    "lat": 11.747099,
+    "lng": 78.0466946,
+    "popularity": 1
+  },
+  {
+    "name": "Karungalptti Market",
+    "type": "market",
+    "lat": 11.6408043,
+    "lng": 78.1572944,
+    "popularity": 1
+  },
+  {
+    "name": "Squre Market",
+    "type": "market",
+    "lat": 11.7896367,
+    "lng": 77.7992893,
+    "popularity": 1
+  },
+  {
+    "name": "V Market Rd",
+    "type": "market",
+    "lat": 11.6532479,
+    "lng": 78.1597958,
+    "popularity": 1
+  },
+  {
+    "name": "Salem Market Yard",
+    "type": "market",
+    "lat": 11.6550296,
+    "lng": 78.143419,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 11.6550682,
+    "lng": 78.1636675,
+    "popularity": 1
+  },
+  {
+    "name": "Sankagiri Fort",
+    "type": "attraction",
+    "lat": 11.4792256,
+    "lng": 77.8639376,
+    "popularity": 3
+  },
+  {
+    "name": "Attur Fort",
+    "type": "attraction",
+    "lat": 11.6034611,
+    "lng": 78.5996193,
+    "popularity": 3
+  },
+  {
+    "name": "Bose Maidan",
+    "type": "attraction",
+    "lat": 11.6518426,
+    "lng": 78.1582888,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Stadium",
+    "type": "attraction",
+    "lat": 11.6602147,
+    "lng": 78.1530671,
+    "popularity": 2
+  },
+  {
+    "name": "Kiliyur Falls",
+    "type": "attraction",
+    "lat": 11.7905963,
+    "lng": 78.1970883,
+    "popularity": 1
   }
 ]

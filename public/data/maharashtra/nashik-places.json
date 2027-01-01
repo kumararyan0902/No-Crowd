@@ -2427,5 +2427,355 @@
     "type": "place_of_worship",
     "name": "nasardi start point",
     "name_en": null
+  },
+  {
+    "lat": 19.721802,
+    "lng": 74.1353927,
+    "type": "market",
+    "name": "Gauri Textile Market",
+    "name_en": null
+  },
+  {
+    "lat": 19.9726096,
+    "lng": 73.7939247,
+    "type": "highway",
+    "name": "Shree Sant Savata Mali Marg",
+    "name_en": null
+  },
+  {
+    "lat": 19.9632062,
+    "lng": 73.7351479,
+    "type": "highway",
+    "name": "XLO Point/CTR Circle",
+    "name_en": null
+  },
+  {
+    "lat": 19.9930189,
+    "lng": 73.7762924,
+    "type": "highway",
+    "name": "Chandak Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.0037884,
+    "lng": 73.758008,
+    "type": "highway",
+    "name": "Cycle Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.0068704,
+    "lng": 73.7848958,
+    "type": "highway",
+    "name": "Ashok Stambh Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.0107871,
+    "lng": 73.8102096,
+    "type": "highway",
+    "name": "Aurangabad Naka",
+    "name_en": null
+  },
+  {
+    "lat": 20.0193909,
+    "lng": 73.8315421,
+    "type": "highway",
+    "name": "Bali Maharaj Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.0170125,
+    "lng": 73.8265751,
+    "type": "highway",
+    "name": "Bali Maharaj Chowk Exit",
+    "name_en": null
+  },
+  {
+    "lat": 20.0235375,
+    "lng": 73.8385552,
+    "type": "highway",
+    "name": "Bali Maharaj Chowk Exit",
+    "name_en": null
+  },
+  {
+    "lat": 19.9540877,
+    "lng": 73.8377054,
+    "type": "highway",
+    "name": "Bytco Point",
+    "name_en": null
+  },
+  {
+    "lat": 19.9941144,
+    "lng": 73.7970784,
+    "type": "highway",
+    "name": "Dwarka Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.0102211,
+    "lng": 73.7641369,
+    "type": "highway",
+    "name": "KBT Circle",
+    "name_en": null
+  },
+  {
+    "lat": 19.8607121,
+    "lng": 73.6770786,
+    "type": "market",
+    "name": "Market Road (मार्केट रोड)",
+    "name_en": null
+  },
+  {
+    "lat": 20.5590246,
+    "lng": 74.521149,
+    "type": "highway",
+    "name": "More Accident Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.9870794,
+    "lng": 73.7839866,
+    "type": "highway",
+    "name": "Mumbai Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.9870096,
+    "lng": 73.7841145,
+    "type": "highway",
+    "name": "Mumbai Naka Water Fountain",
+    "name_en": null
+  },
+  {
+    "lat": 19.933998,
+    "lng": 73.7323494,
+    "type": "highway",
+    "name": "Octroi Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.9832429,
+    "lng": 73.7183019,
+    "type": "highway",
+    "name": "Papayas Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.9566521,
+    "lng": 73.7581059,
+    "type": "highway",
+    "name": "Pathardi Phata",
+    "name_en": null
+  },
+  {
+    "lat": 20.0112872,
+    "lng": 73.7606437,
+    "type": "highway",
+    "name": "Prasad Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.0067015,
+    "lng": 73.7893859,
+    "type": "highway",
+    "name": "Raviwar Karanja Circle",
+    "name_en": null
+  },
+  {
+    "lat": 19.9439192,
+    "lng": 73.7439345,
+    "type": "highway",
+    "name": "Sahityaratna Lokshahir Annabhau Sathe Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.9943476,
+    "lng": 73.7902328,
+    "type": "highway",
+    "name": "Sarda Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.01194,
+    "lng": 73.7582945,
+    "type": "highway",
+    "name": "Shaheed Smarak Circle",
+    "name_en": null
+  },
+  {
+    "lat": 20.0072451,
+    "lng": 73.7714661,
+    "type": "highway",
+    "name": "Spectrum Signal",
+    "name_en": null
+  },
+  {
+    "lat": 19.9877237,
+    "lng": 73.7838415,
+    "type": "highway",
+    "name": "Tandoor Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.9979571,
+    "lng": 73.7683151,
+    "type": "market",
+    "name": "Tibetan Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 19.9943224,
+    "lng": 73.7718144,
+    "type": "highway",
+    "name": "Trimbak Road",
+    "name_en": null
+  },
+  {
+    "lat": 19.9784047,
+    "lng": 73.8439171,
+    "type": "highway",
+    "name": "Varjeshwari Friend Circle Garden",
+    "name_en": null
+  },
+  {
+    "lat": 19.9340601,
+    "lng": 73.8129529,
+    "type": "highway",
+    "name": "Varkari Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.009305,
+    "lng": 73.7667735,
+    "type": "highway",
+    "name": "Vidya Vikas CIrcle",
+    "name_en": null
+  },
+  {
+    "lat": 19.994043,
+    "lng": 73.7939983,
+    "type": "highway",
+    "name": "Wadala Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.9693873,
+    "lng": 73.7550227,
+    "type": "highway",
+    "name": "Jeans Junction",
+    "name_en": null
+  },
+  {
+    "lat": 19.9772452,
+    "lng": 73.7595108,
+    "type": "highway",
+    "name": "Kalbhairav Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.9737165,
+    "lng": 73.7658554,
+    "type": "highway",
+    "name": "Maharana Pratap Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.0078709,
+    "lng": 73.7636984,
+    "type": "highway",
+    "name": "NP Circle",
+    "name_en": null
+  },
+  {
+    "lat": 19.9956295,
+    "lng": 73.8000438,
+    "type": "highway",
+    "name": "Dwarka Circle Exit",
+    "name_en": null
+  },
+  {
+    "lat": 20.0073792,
+    "lng": 73.7948402,
+    "type": "highway",
+    "name": "Hanuman Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.9958239,
+    "lng": 73.7921577,
+    "type": "highway",
+    "name": "Mandal Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.995133,
+    "lng": 73.804476,
+    "type": "highway",
+    "name": "More Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.9719549,
+    "lng": 73.7453953,
+    "type": "highway",
+    "name": "More kaka house",
+    "name_en": null
+  },
+  {
+    "lat": 19.937527,
+    "lng": 73.545104,
+    "type": "highway",
+    "name": "Shree P. P. More Dada Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 20.7238038,
+    "lng": 73.9447698,
+    "type": "attraction",
+    "name": "Salher Fort",
+    "name_en": null
+  },
+  {
+    "lat": 20.01495,
+    "lng": 73.8158199,
+    "type": "attraction",
+    "name": "Minatai Thakare Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 19.9855488,
+    "lng": 73.7793287,
+    "type": "attraction",
+    "name": "Municipal Corporation Ground",
+    "name_en": null
+  },
+  {
+    "lat": 19.985005,
+    "lng": 73.7589633,
+    "type": "attraction",
+    "name": "Anna Patil Ground",
+    "name_en": null
+  },
+  {
+    "lat": 20.0326488,
+    "lng": 73.8070341,
+    "type": "attraction",
+    "name": "Pavanraj Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 19.9799373,
+    "lng": 73.7939369,
+    "type": "attraction",
+    "name": "Heart Convent Garden",
+    "name_en": null
+  },
+  {
+    "lat": 19.5984384,
+    "lng": 73.6540938,
+    "type": "attraction",
+    "name": "Kulang Fort",
+    "name_en": null
   }
 ]

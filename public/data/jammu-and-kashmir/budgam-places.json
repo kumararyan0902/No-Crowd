@@ -439,5 +439,54 @@
     "type": "market",
     "name": "chadoora main market",
     "name_en": null
+  },
+  {
+    "lat": 34.1007379,
+    "lng": 74.6185915,
+    "type": "highway",
+    "name": "Mazhama Railway Station Junction",
+    "name_en": null
+  },
+  {
+    "lat": 34.1212416,
+    "lng": 74.6786471,
+    "type": "highway",
+    "name": "Narbal Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 34.0810987,
+    "lng": 74.6471174,
+    "type": "highway",
+    "name": "Aarth-Narbal Juction, Russu",
+    "name_en": null
+  },
+  {
+    "lat": 34.1025241,
+    "lng": 74.6457049,
+    "type": "highway",
+    "name": "khanpora Junction",
+    "name_en": null
+  },
+  {
+    "lat": 34.0798357,
+    "lng": 74.6415247,
+    "type": "highway",
+    "name": "School Road",
+    "name_en": null
+  },
+  {
+    "lat": 34.0276705,
+    "lng": 74.6054557,
+    "type": "attraction",
+    "name": "SAYYID SAIF UDDIN KHANSAHIB BUKHARI",
+    "name_en": null
+  },
+  {
+    "lat": 33.8844092,
+    "lng": 74.5738231,
+    "type": "attraction",
+    "name": "Sukh Nag Waterfall",
+    "name_en": null
   }
 ]

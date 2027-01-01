@@ -89,5 +89,19 @@
     "lat": 25.4638053,
     "lng": 86.6312105,
     "popularity": 1
+  },
+  {
+    "name": "Bus Stand (Gandhi Chowk)",
+    "type": "highway",
+    "lat": 25.4107006,
+    "lng": 86.6569909,
+    "popularity": 3
+  },
+  {
+    "name": "Junction point",
+    "type": "highway",
+    "lat": 25.4110478,
+    "lng": 86.6570698,
+    "popularity": 1
   }
 ]

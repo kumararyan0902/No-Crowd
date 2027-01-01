@@ -222,5 +222,33 @@
     "type": "place_of_worship",
     "name": "Shiv Mandir",
     "name_en": null
+  },
+  {
+    "lat": 25.7835263,
+    "lng": 87.4577354,
+    "type": "highway",
+    "name": "Argara Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.7600061,
+    "lng": 87.4734464,
+    "type": "highway",
+    "name": "SWAD JUNCTION",
+    "name_en": null
+  },
+  {
+    "lat": 25.7842677,
+    "lng": 87.4752663,
+    "type": "attraction",
+    "name": "Indira Gandhi Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 25.7698795,
+    "lng": 87.4382999,
+    "type": "attraction",
+    "name": "School Ground 2",
+    "name_en": null
   }
 ]

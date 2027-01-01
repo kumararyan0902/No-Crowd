@@ -152,5 +152,96 @@
     "lat": 11.1336111,
     "lng": 77.3988889,
     "popularity": 2
+  },
+  {
+    "name": "New Bus Stand, Tiruppur",
+    "type": "bus_station",
+    "lat": 11.1320062,
+    "lng": 77.3411932,
+    "popularity": 3
+  },
+  {
+    "name": "Thekalur weekly market",
+    "type": "marketplace",
+    "lat": 11.1547068,
+    "lng": 77.2140595,
+    "popularity": 3
+  },
+  {
+    "name": "Bustand Roundabout",
+    "type": "highway",
+    "lat": 11.0053286,
+    "lng": 77.5609963,
+    "popularity": 2
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 11.0872185,
+    "lng": 77.3433045,
+    "popularity": 2
+  },
+  {
+    "name": "Palladam - Avinashi - Puliyampatti Road",
+    "type": "highway",
+    "lat": 11.2426921,
+    "lng": 77.2378966,
+    "popularity": 2
+  },
+  {
+    "name": "Police Station Roundabout",
+    "type": "highway",
+    "lat": 11.0017301,
+    "lng": 77.5625515,
+    "popularity": 2
+  },
+  {
+    "name": "Avinashi - Tirupur - Palladam - Pollachi",
+    "type": "highway",
+    "lat": 11.1095586,
+    "lng": 77.338906,
+    "popularity": 1
+  },
+  {
+    "name": "Daily market road",
+    "type": "market",
+    "lat": 11.0070111,
+    "lng": 77.5605253,
+    "popularity": 1
+  },
+  {
+    "name": "Dharapuram Bazaar Road",
+    "type": "market",
+    "lat": 10.7365176,
+    "lng": 77.5219277,
+    "popularity": 1
+  },
+  {
+    "name": "Thasavanaickenpatty Pirivu",
+    "type": "highway",
+    "lat": 10.8946418,
+    "lng": 77.5281239,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 18m",
+    "type": "attraction",
+    "lat": 10.2683664,
+    "lng": 77.3089027,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 20m",
+    "type": "attraction",
+    "lat": 10.2869381,
+    "lng": 77.3374482,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 20m",
+    "type": "attraction",
+    "lat": 10.2934613,
+    "lng": 77.2679654,
+    "popularity": 1
   }
 ]

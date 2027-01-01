@@ -110,5 +110,33 @@
     "lat": 29.6933071,
     "lng": 77.0048449,
     "popularity": 1
+  },
+  {
+    "name": "Margin Free Market",
+    "type": "market",
+    "lat": 29.7043021,
+    "lng": 77.0118068,
+    "popularity": 1
+  },
+  {
+    "name": "Main Market Road",
+    "type": "market",
+    "lat": 29.5046622,
+    "lng": 76.9955579,
+    "popularity": 2
+  },
+  {
+    "name": "Namaste Chowk",
+    "type": "highway",
+    "lat": 29.6686359,
+    "lng": 76.9909379,
+    "popularity": 1
+  },
+  {
+    "name": "Karan Stadium",
+    "type": "attraction",
+    "lat": 29.6984955,
+    "lng": 76.9852976,
+    "popularity": 3
   }
 ]

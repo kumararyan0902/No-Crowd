@@ -306,5 +306,47 @@
     "type": "place_of_worship",
     "name": "Hanuman Temple",
     "name_en": null
+  },
+  {
+    "lat": 24.2356099,
+    "lng": 83.0545222,
+    "type": "highway",
+    "name": "Beejpur Mod",
+    "name_en": null
+  },
+  {
+    "lat": 24.2272827,
+    "lng": 83.0439844,
+    "type": "highway",
+    "name": "Hi-Tech Mod",
+    "name_en": null
+  },
+  {
+    "lat": 24.237266,
+    "lng": 83.0584446,
+    "type": "highway",
+    "name": "Khar Pathar Mod",
+    "name_en": null
+  },
+  {
+    "lat": 24.2041103,
+    "lng": 83.0241924,
+    "type": "highway",
+    "name": "Pipari Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 24.2270704,
+    "lng": 83.0339602,
+    "type": "highway",
+    "name": "Plant 2 Warehouse Corner",
+    "name_en": null
+  },
+  {
+    "lat": 24.5468311,
+    "lng": 82.962425,
+    "type": "attraction",
+    "name": "Agori Fort",
+    "name_en": null
   }
 ]

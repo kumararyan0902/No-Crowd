@@ -75,5 +75,19 @@
     "lat": 21.9506182,
     "lng": 74.3400571,
     "popularity": 1
+  },
+  {
+    "name": "Smarak Chowk",
+    "type": "highway",
+    "lat": 21.5636189,
+    "lng": 74.2126699,
+    "popularity": 3
+  },
+  {
+    "name": "Mod",
+    "type": "highway",
+    "lat": 21.5924994,
+    "lng": 74.314506,
+    "popularity": 1
   }
 ]

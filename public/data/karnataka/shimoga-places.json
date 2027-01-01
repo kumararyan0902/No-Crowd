@@ -1286,5 +1286,103 @@
     "type": "market",
     "name": "Tirthahalli Market",
     "name_en": null
+  },
+  {
+    "lat": 14.1691474,
+    "lng": 75.0208969,
+    "type": "bus_station",
+    "name": "Government Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 13.8084135,
+    "lng": 75.2492086,
+    "type": "marketplace",
+    "name": "APMC Vegetable Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.9295204,
+    "lng": 75.5742789,
+    "type": "highway",
+    "name": "Ameer Ahmad Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.9411481,
+    "lng": 75.5824859,
+    "type": "highway",
+    "name": "KEB Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.9362199,
+    "lng": 75.5761572,
+    "type": "highway",
+    "name": "Mahavira Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.9384881,
+    "lng": 75.584199,
+    "type": "highway",
+    "name": "Shankar Mutt Road",
+    "name_en": null
+  },
+  {
+    "lat": 13.9383865,
+    "lng": 75.5696274,
+    "type": "highway",
+    "name": "Ambedkar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.7263981,
+    "lng": 75.349831,
+    "type": "highway",
+    "name": "CK Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.929707,
+    "lng": 75.5753028,
+    "type": "market",
+    "name": "Gandhi Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 13.9479342,
+    "lng": 75.549352,
+    "type": "highway",
+    "name": "Hudco Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.6906831,
+    "lng": 75.2464804,
+    "type": "highway",
+    "name": "Kuvempu Circle",
+    "name_en": null
+  },
+  {
+    "lat": 14.2710767,
+    "lng": 75.3564211,
+    "type": "highway",
+    "name": "Masoor Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.719316,
+    "lng": 75.1208929,
+    "type": "attraction",
+    "name": "Kavaledurga Fort",
+    "name_en": null
+  },
+  {
+    "lat": 13.9397011,
+    "lng": 75.5777588,
+    "type": "attraction",
+    "name": "Nehru Indoor Stadium",
+    "name_en": null
   }
 ]

@@ -145,5 +145,110 @@
     "lat": 26.0184389,
     "lng": 93.7921629,
     "popularity": 1
+  },
+  {
+    "name": "Municipal Market Complex #2 Area",
+    "type": "marketplace",
+    "lat": 26.511003,
+    "lng": 93.9728855,
+    "popularity": 3
+  },
+  {
+    "name": "Tokani Circle",
+    "type": "highway",
+    "lat": 26.5105923,
+    "lng": 93.9677466,
+    "popularity": 2
+  },
+  {
+    "name": "Amolapatty — East Junction",
+    "type": "highway",
+    "lat": 26.510672,
+    "lng": 93.9800289,
+    "popularity": 2
+  },
+  {
+    "name": "Goronga",
+    "type": "highway",
+    "lat": 26.42966,
+    "lng": 94.0320506,
+    "popularity": 2
+  },
+  {
+    "name": "Kuralguri Chariali",
+    "type": "highway",
+    "lat": 26.6643454,
+    "lng": 93.981848,
+    "popularity": 1
+  },
+  {
+    "name": "Paanch Ali",
+    "type": "highway",
+    "lat": 26.5104075,
+    "lng": 93.9791079,
+    "popularity": 1
+  },
+  {
+    "name": "Singorajan Tiniali",
+    "type": "highway",
+    "lat": 26.6542622,
+    "lng": 93.984256,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Bazaar Main Street",
+    "type": "market",
+    "lat": 26.510649,
+    "lng": 93.9722797,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Bazaar Street # 1",
+    "type": "market",
+    "lat": 26.510246,
+    "lng": 93.9715791,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Bazaar Street # 2",
+    "type": "market",
+    "lat": 26.5104837,
+    "lng": 93.971562,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Bazaar Street # 3",
+    "type": "market",
+    "lat": 26.5110772,
+    "lng": 93.9715795,
+    "popularity": 1
+  },
+  {
+    "name": "Zaman Market Street",
+    "type": "market",
+    "lat": 26.5097387,
+    "lng": 93.9701216,
+    "popularity": 1
+  },
+  {
+    "name": "T-Junction, Singorajan Gaon",
+    "type": "highway",
+    "lat": 26.6574711,
+    "lng": 93.999456,
+    "popularity": 1
+  },
+  {
+    "name": "GDSA Stadium",
+    "type": "attraction",
+    "lat": 26.5128129,
+    "lng": 93.9705219,
+    "popularity": 3
+  },
+  {
+    "name": "Joypukhuri Stadium",
+    "type": "attraction",
+    "lat": 26.2609304,
+    "lng": 94.010187,
+    "popularity": 2
   }
 ]

@@ -446,5 +446,26 @@
     "type": "place_of_worship",
     "name": "Gurudwara",
     "name_en": null
+  },
+  {
+    "lat": 22.6929586,
+    "lng": 72.8589773,
+    "type": "bus_station",
+    "name": "Old Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 22.6947627,
+    "lng": 72.8596266,
+    "type": "highway",
+    "name": "Kathi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 22.6940343,
+    "lng": 72.8580861,
+    "type": "market",
+    "name": "Sindhi Market",
+    "name_en": null
   }
 ]

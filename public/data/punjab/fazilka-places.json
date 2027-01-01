@@ -509,5 +509,103 @@
     "type": "place_of_worship",
     "name": "Yog Sadhna Kendra",
     "name_en": null
+  },
+  {
+    "lat": 30.1436992,
+    "lng": 74.201425,
+    "type": "highway",
+    "name": "Bus Stand Road",
+    "name_en": null
+  },
+  {
+    "lat": 30.6018153,
+    "lng": 74.2563082,
+    "type": "market",
+    "name": "Bahmni bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 30.1430033,
+    "lng": 74.1979535,
+    "type": "highway",
+    "name": "Bhagat Singh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.6045488,
+    "lng": 74.255945,
+    "type": "market",
+    "name": "Indra Market",
+    "name_en": null
+  },
+  {
+    "lat": 30.6051752,
+    "lng": 74.2553833,
+    "type": "market",
+    "name": "Indra Market Street",
+    "name_en": null
+  },
+  {
+    "lat": 30.6049652,
+    "lng": 74.250676,
+    "type": "highway",
+    "name": "Shaheed Udham Singh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.1414017,
+    "lng": 74.192023,
+    "type": "highway",
+    "name": "Vir Hakikat Rai Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.405848,
+    "lng": 74.0241627,
+    "type": "highway",
+    "name": "Shastri",
+    "name_en": null
+  },
+  {
+    "lat": 30.4035326,
+    "lng": 74.0234818,
+    "type": "market",
+    "name": "Wool Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 30.6049488,
+    "lng": 74.2574829,
+    "type": "market",
+    "name": "Books Market",
+    "name_en": null
+  },
+  {
+    "lat": 30.6047945,
+    "lng": 74.2589967,
+    "type": "market",
+    "name": "Railway Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 30.606464,
+    "lng": 74.2569427,
+    "type": "market",
+    "name": "Thana bazar",
+    "name_en": null
+  },
+  {
+    "lat": 30.1449138,
+    "lng": 74.2004056,
+    "type": "attraction",
+    "name": "Nehru Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 30.6105564,
+    "lng": 74.2649335,
+    "type": "attraction",
+    "name": "Sports Stadium",
+    "name_en": null
   }
 ]

@@ -138,5 +138,47 @@
     "lat": 25.1060376,
     "lng": 84.0021629,
     "popularity": 1
+  },
+  {
+    "name": "POSTOFFICE CHAURAHA",
+    "type": "highway",
+    "lat": 24.9538385,
+    "lng": 84.0143469,
+    "popularity": 3
+  },
+  {
+    "name": "Ambedkar chowk",
+    "type": "highway",
+    "lat": 24.9048888,
+    "lng": 84.176934,
+    "popularity": 2
+  },
+  {
+    "name": "DAV public school, tenduni chowk ,ara road",
+    "type": "highway",
+    "lat": 25.2263789,
+    "lng": 84.2707826,
+    "popularity": 1
+  },
+  {
+    "name": "Thana chowk",
+    "type": "highway",
+    "lat": 24.9001733,
+    "lng": 84.1830916,
+    "popularity": 1
+  },
+  {
+    "name": "Tomb of Sher Shah Suri",
+    "type": "attraction",
+    "lat": 24.948056,
+    "lng": 84.0092721,
+    "popularity": 2
+  },
+  {
+    "name": "RB aquarium house",
+    "type": "attraction",
+    "lat": 25.2234014,
+    "lng": 84.2644674,
+    "popularity": 1
   }
 ]

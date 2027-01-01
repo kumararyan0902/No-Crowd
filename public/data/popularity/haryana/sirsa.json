@@ -110,5 +110,61 @@
     "lat": 29.5516538,
     "lng": 75.0145876,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 29.5329113,
+    "lng": 75.0353425,
+    "popularity": 3
+  },
+  {
+    "name": "Parshuram Chowk",
+    "type": "highway",
+    "lat": 29.5320625,
+    "lng": 75.0317768,
+    "popularity": 2
+  },
+  {
+    "name": "Bansal Eye Hospital, Valmiki Chowk",
+    "type": "highway",
+    "lat": 29.5366869,
+    "lng": 75.0227366,
+    "popularity": 2
+  },
+  {
+    "name": "jagdev singh chowk",
+    "type": "highway",
+    "lat": 29.5370237,
+    "lng": 75.028491,
+    "popularity": 2
+  },
+  {
+    "name": "Neeraj Hospital, Shiv Chowk",
+    "type": "highway",
+    "lat": 29.5363591,
+    "lng": 75.0241897,
+    "popularity": 1
+  },
+  {
+    "name": "Shah Satnam Ji Cricket Stadium",
+    "type": "attraction",
+    "lat": 29.4719713,
+    "lng": 75.0751056,
+    "popularity": 1
+  },
+  {
+    "name": "Bansudhar- Stadium",
+    "type": "attraction",
+    "lat": 29.5956579,
+    "lng": 74.9792611,
+    "popularity": 1
+  },
+  {
+    "name": "Sarpanch Gurmej Residence",
+    "type": "attraction",
+    "lat": 29.5619507,
+    "lng": 74.6323366,
+    "popularity": 1
   }
 ]

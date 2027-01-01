@@ -110,5 +110,19 @@
     "type": "station",
     "name": "Yadudih",
     "name_en": null
+  },
+  {
+    "lat": 24.5379761,
+    "lng": 85.4195635,
+    "type": "station",
+    "name": "Dilwa",
+    "name_en": null
+  },
+  {
+    "lat": 24.4310307,
+    "lng": 85.517066,
+    "type": "highway",
+    "name": "Bypass More",
+    "name_en": null
   }
 ]

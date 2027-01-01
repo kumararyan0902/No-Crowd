@@ -40,5 +40,19 @@
     "lat": 25.6808002,
     "lng": 94.2738242,
     "popularity": 1
+  },
+  {
+    "name": "Village Square",
+    "type": "highway",
+    "lat": 25.590662,
+    "lng": 94.3828886,
+    "popularity": 3
+  },
+  {
+    "name": "Kühuba",
+    "type": "highway",
+    "lat": 25.6153838,
+    "lng": 94.3371299,
+    "popularity": 1
   }
 ]

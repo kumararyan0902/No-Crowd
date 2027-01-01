@@ -124,5 +124,96 @@
     "type": "station",
     "name": "New Mansurpur",
     "name_en": null
+  },
+  {
+    "lat": 29.4717099,
+    "lng": 77.6946373,
+    "type": "market",
+    "name": "aloo mandi",
+    "name_en": null
+  },
+  {
+    "lat": 29.4713166,
+    "lng": 77.6957634,
+    "type": "market",
+    "name": "daal mandi",
+    "name_en": null
+  },
+  {
+    "lat": 29.4468551,
+    "lng": 77.6976661,
+    "type": "highway",
+    "name": "Old NH58",
+    "name_en": null
+  },
+  {
+    "lat": 29.4685876,
+    "lng": 77.6961093,
+    "type": "highway",
+    "name": "Old NH58",
+    "name_en": null
+  },
+  {
+    "lat": 29.471123,
+    "lng": 77.7005346,
+    "type": "market",
+    "name": "sadar baazaar",
+    "name_en": null
+  },
+  {
+    "lat": 29.4712523,
+    "lng": 77.6987447,
+    "type": "market",
+    "name": "sd market",
+    "name_en": null
+  },
+  {
+    "lat": 29.4654858,
+    "lng": 77.7045925,
+    "type": "highway",
+    "name": "Muzzafarnagar-Mirapur Marg",
+    "name_en": null
+  },
+  {
+    "lat": 29.4295185,
+    "lng": 77.6988553,
+    "type": "highway",
+    "name": "Rana Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.4716109,
+    "lng": 77.6967287,
+    "type": "highway",
+    "name": "shiv chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.2860936,
+    "lng": 77.4686603,
+    "type": "highway",
+    "name": "Maharshi Dayanand Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.4654796,
+    "lng": 77.7045906,
+    "type": "highway",
+    "name": "Mahaveer Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.4608622,
+    "lng": 77.7116663,
+    "type": "highway",
+    "name": "Tikait Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.207412,
+    "lng": 77.7765638,
+    "type": "highway",
+    "name": "Chaksamand Gate",
+    "name_en": null
   }
 ]

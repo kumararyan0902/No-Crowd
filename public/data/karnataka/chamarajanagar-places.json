@@ -320,5 +320,54 @@
     "type": "attraction",
     "name": "Moyar Gorge",
     "name_en": null
+  },
+  {
+    "lat": 11.9274732,
+    "lng": 76.9374718,
+    "type": "market",
+    "name": "Small Bazar Street",
+    "name_en": null
+  },
+  {
+    "lat": 11.9255071,
+    "lng": 76.9371812,
+    "type": "highway",
+    "name": "Mahaveera Circle",
+    "name_en": null
+  },
+  {
+    "lat": 11.9241108,
+    "lng": 76.9372678,
+    "type": "market",
+    "name": "Big Bazaar Street",
+    "name_en": null
+  },
+  {
+    "lat": 11.9239081,
+    "lng": 76.9322803,
+    "type": "attraction",
+    "name": "District stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.1184195,
+    "lng": 77.7758632,
+    "type": "attraction",
+    "name": "Hogenakkal Falls",
+    "name_en": null
+  },
+  {
+    "lat": 12.2876507,
+    "lng": 77.1848074,
+    "type": "attraction",
+    "name": "Barachukki Falls",
+    "name_en": null
+  },
+  {
+    "lat": 12.2933932,
+    "lng": 77.1688277,
+    "type": "attraction",
+    "name": "Gaganachukki Falls",
+    "name_en": null
   }
 ]

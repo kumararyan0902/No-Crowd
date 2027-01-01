@@ -159,5 +159,47 @@
     "lat": 16.2031504,
     "lng": 77.3542263,
     "popularity": 1
+  },
+  {
+    "name": "Valmiki Circle",
+    "type": "highway",
+    "lat": 15.9986824,
+    "lng": 77.0425573,
+    "popularity": 1
+  },
+  {
+    "name": "Kota Cross",
+    "type": "highway",
+    "lat": 16.2007299,
+    "lng": 76.6650404,
+    "popularity": 1
+  },
+  {
+    "name": "Raichur Fort",
+    "type": "attraction",
+    "lat": 16.1991259,
+    "lng": 77.3492329,
+    "popularity": 3
+  },
+  {
+    "name": "Mahatma Gandhi Kridangana",
+    "type": "attraction",
+    "lat": 16.2039664,
+    "lng": 77.3440205,
+    "popularity": 2
+  },
+  {
+    "name": "Manvi taluk stadium",
+    "type": "attraction",
+    "lat": 15.9922232,
+    "lng": 77.0518399,
+    "popularity": 2
+  },
+  {
+    "name": "Daruwala Stadium",
+    "type": "attraction",
+    "lat": 16.1970715,
+    "lng": 76.6611032,
+    "popularity": 1
   }
 ]

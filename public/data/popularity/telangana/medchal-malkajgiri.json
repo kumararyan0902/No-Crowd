@@ -201,5 +201,537 @@
     "lat": 17.4928374,
     "lng": 78.3918744,
     "popularity": 1
+  },
+  {
+    "name": "Bharat Nagar",
+    "type": "station",
+    "lat": 17.4641604,
+    "lng": 78.4300051,
+    "popularity": 3
+  },
+  {
+    "name": "Begumpet Airport",
+    "type": "airport",
+    "lat": 17.4527058,
+    "lng": 78.4655389,
+    "popularity": 3
+  },
+  {
+    "name": "METRO",
+    "type": "market",
+    "lat": 17.391879,
+    "lng": 78.5599637,
+    "popularity": 3
+  },
+  {
+    "name": "Bod Uppal T Junction",
+    "type": "highway",
+    "lat": 17.4047427,
+    "lng": 78.5870346,
+    "popularity": 3
+  },
+  {
+    "name": "D Mart supar market",
+    "type": "market",
+    "lat": 17.3995504,
+    "lng": 78.5389643,
+    "popularity": 3
+  },
+  {
+    "name": "ECIL Junction",
+    "type": "highway",
+    "lat": 17.4734483,
+    "lng": 78.5708991,
+    "popularity": 3
+  },
+  {
+    "name": "Fresh Super Market",
+    "type": "market",
+    "lat": 17.4430934,
+    "lng": 78.4616058,
+    "popularity": 3
+  },
+  {
+    "name": "Harsha Toyota Express Service",
+    "type": "market",
+    "lat": 17.5007628,
+    "lng": 78.3887732,
+    "popularity": 2
+  },
+  {
+    "name": "Hema Durga Mall",
+    "type": "market",
+    "lat": 17.4021586,
+    "lng": 78.5719665,
+    "popularity": 2
+  },
+  {
+    "name": "Hyderabad - Karimnagar Highway",
+    "type": "highway",
+    "lat": 17.5271289,
+    "lng": 78.5227441,
+    "popularity": 2
+  },
+  {
+    "name": "IDL Lake Fast Food. (Only after 8 pm)",
+    "type": "market",
+    "lat": 17.4782677,
+    "lng": 78.414897,
+    "popularity": 2
+  },
+  {
+    "name": "JSP Honda",
+    "type": "market",
+    "lat": 17.4786213,
+    "lng": 78.4185244,
+    "popularity": 2
+  },
+  {
+    "name": "Kalamandir",
+    "type": "market",
+    "lat": 17.4953194,
+    "lng": 78.4001981,
+    "popularity": 2
+  },
+  {
+    "name": "KBN MACHINE TOOLS",
+    "type": "market",
+    "lat": 17.4629218,
+    "lng": 78.4532891,
+    "popularity": 2
+  },
+  {
+    "name": "Manjeera Trinity Commercial",
+    "type": "market",
+    "lat": 17.4899506,
+    "lng": 78.3931253,
+    "popularity": 2
+  },
+  {
+    "name": "Metro Cash and Carry",
+    "type": "market",
+    "lat": 17.4806916,
+    "lng": 78.4197754,
+    "popularity": 2
+  },
+  {
+    "name": "Mr Mandi",
+    "type": "market",
+    "lat": 17.4085472,
+    "lng": 78.598649,
+    "popularity": 2
+  },
+  {
+    "name": "Narsapur X Roads",
+    "type": "highway",
+    "lat": 17.467062,
+    "lng": 78.4457452,
+    "popularity": 2
+  },
+  {
+    "name": "PANCHABHAKSHYA",
+    "type": "market",
+    "lat": 17.4812942,
+    "lng": 78.3936573,
+    "popularity": 2
+  },
+  {
+    "name": "vijetha super market",
+    "type": "market",
+    "lat": 17.5319816,
+    "lng": 78.4875034,
+    "popularity": 2
+  },
+  {
+    "name": "Vijetha Supermarket",
+    "type": "market",
+    "lat": 17.5058607,
+    "lng": 78.3868348,
+    "popularity": 2
+  },
+  {
+    "name": "ALEAP Circle",
+    "type": "highway",
+    "lat": 17.5317307,
+    "lng": 78.3940471,
+    "popularity": 2
+  },
+  {
+    "name": "AOC junction",
+    "type": "highway",
+    "lat": 17.4590147,
+    "lng": 78.5150612,
+    "popularity": 2
+  },
+  {
+    "name": "Chilkanagar Crossroads",
+    "type": "highway",
+    "lat": 17.4212351,
+    "lng": 78.5642161,
+    "popularity": 2
+  },
+  {
+    "name": "Elephant Circle",
+    "type": "highway",
+    "lat": 17.5208894,
+    "lng": 78.3963124,
+    "popularity": 1
+  },
+  {
+    "name": "INCOIS",
+    "type": "highway",
+    "lat": 17.5256335,
+    "lng": 78.3947977,
+    "popularity": 1
+  },
+  {
+    "name": "Maruti Suzuki Showroom",
+    "type": "market",
+    "lat": 17.4411411,
+    "lng": 78.5657396,
+    "popularity": 1
+  },
+  {
+    "name": "MORE SUPER MARKET",
+    "type": "market",
+    "lat": 17.4769414,
+    "lng": 78.5562809,
+    "popularity": 1
+  },
+  {
+    "name": "Peacock Circle",
+    "type": "highway",
+    "lat": 17.5165084,
+    "lng": 78.3962567,
+    "popularity": 1
+  },
+  {
+    "name": "Reliance Super Market",
+    "type": "market",
+    "lat": 17.4858426,
+    "lng": 78.5373064,
+    "popularity": 1
+  },
+  {
+    "name": "Syed",
+    "type": "market",
+    "lat": 17.5007727,
+    "lng": 78.6604041,
+    "popularity": 1
+  },
+  {
+    "name": "Three Monkeys Circle",
+    "type": "highway",
+    "lat": 17.5186665,
+    "lng": 78.3962865,
+    "popularity": 1
+  },
+  {
+    "name": "Vijetha Super Market",
+    "type": "market",
+    "lat": 17.5154674,
+    "lng": 78.395971,
+    "popularity": 1
+  },
+  {
+    "name": "Alugaddabhavi Junction",
+    "type": "highway",
+    "lat": 17.4346045,
+    "lng": 78.5125669,
+    "popularity": 2
+  },
+  {
+    "name": "Bright Study Circle",
+    "type": "highway",
+    "lat": 17.4992487,
+    "lng": 78.5119022,
+    "popularity": 2
+  },
+  {
+    "name": "Fuel Up Proteins and More",
+    "type": "highway",
+    "lat": 17.5425333,
+    "lng": 78.4929166,
+    "popularity": 1
+  },
+  {
+    "name": "G-Square",
+    "type": "highway",
+    "lat": 17.4740039,
+    "lng": 78.568856,
+    "popularity": 1
+  },
+  {
+    "name": "HPS Junction",
+    "type": "highway",
+    "lat": 17.4439858,
+    "lng": 78.4608645,
+    "popularity": 1
+  },
+  {
+    "name": "Kukatpally Y junction",
+    "type": "highway",
+    "lat": 17.4755769,
+    "lng": 78.4236389,
+    "popularity": 1
+  },
+  {
+    "name": "market colony",
+    "type": "market",
+    "lat": 17.3978823,
+    "lng": 78.5386342,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 17.5269457,
+    "lng": 78.3582319,
+    "popularity": 1
+  },
+  {
+    "name": "Moosapet Jn",
+    "type": "highway",
+    "lat": 17.469786,
+    "lng": 78.4275808,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4914426,
+    "lng": 78.6023836,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4918634,
+    "lng": 78.4089417,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4998221,
+    "lng": 78.4774556,
+    "popularity": 1
+  },
+  {
+    "name": "More retail store",
+    "type": "highway",
+    "lat": 17.4997237,
+    "lng": 78.4774555,
+    "popularity": 1
+  },
+  {
+    "name": "More Super Market",
+    "type": "highway",
+    "lat": 17.4058822,
+    "lng": 78.5866749,
+    "popularity": 1
+  },
+  {
+    "name": "Suraram Market Road",
+    "type": "market",
+    "lat": 17.5402741,
+    "lng": 78.4353914,
+    "popularity": 1
+  },
+  {
+    "name": "Uppal Circle",
+    "type": "highway",
+    "lat": 17.4013224,
+    "lng": 78.5596644,
+    "popularity": 1
+  },
+  {
+    "name": "Uppal 'X' Roads",
+    "type": "highway",
+    "lat": 17.4015458,
+    "lng": 78.560195,
+    "popularity": 1
+  },
+  {
+    "name": "Uppal Vegetable Market",
+    "type": "market",
+    "lat": 17.4028389,
+    "lng": 78.571062,
+    "popularity": 1
+  },
+  {
+    "name": "Ushodaya Super Market",
+    "type": "market",
+    "lat": 17.49991,
+    "lng": 78.5917954,
+    "popularity": 1
+  },
+  {
+    "name": "Hemanagar Crossroads",
+    "type": "highway",
+    "lat": 17.4209611,
+    "lng": 78.5645115,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4500557,
+    "lng": 78.5349163,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.498029,
+    "lng": 78.4093927,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.501687,
+    "lng": 78.540273,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.5226521,
+    "lng": 78.396508,
+    "popularity": 1
+  },
+  {
+    "name": "Moti Nagar X Roads",
+    "type": "highway",
+    "lat": 17.4541529,
+    "lng": 78.4225012,
+    "popularity": 1
+  },
+  {
+    "name": "Neredmet Crossroad",
+    "type": "highway",
+    "lat": 17.4817934,
+    "lng": 78.5365647,
+    "popularity": 1
+  },
+  {
+    "name": "Protein And More",
+    "type": "highway",
+    "lat": 17.4791672,
+    "lng": 78.5592154,
+    "popularity": 1
+  },
+  {
+    "name": "Bhoodevi nagar junction bus stop",
+    "type": "highway",
+    "lat": 17.4919718,
+    "lng": 78.5049825,
+    "popularity": 1
+  },
+  {
+    "name": "fruit market ln",
+    "type": "market",
+    "lat": 17.373683,
+    "lng": 78.5370944,
+    "popularity": 1
+  },
+  {
+    "name": "ktr area",
+    "type": "highway",
+    "lat": 17.514376,
+    "lng": 78.3804132,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.3723791,
+    "lng": 78.5456459,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4554716,
+    "lng": 78.4227384,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4989509,
+    "lng": 78.593733,
+    "popularity": 1
+  },
+  {
+    "name": "Show and Tell",
+    "type": "highway",
+    "lat": 17.5379264,
+    "lng": 78.3847287,
+    "popularity": 1
+  },
+  {
+    "name": "traffic signals",
+    "type": "highway",
+    "lat": 17.4945665,
+    "lng": 78.3889729,
+    "popularity": 1
+  },
+  {
+    "name": "Rajiv Gandhi International Cricket Stadium",
+    "type": "attraction",
+    "lat": 17.4059756,
+    "lng": 78.550388,
+    "popularity": 3
+  },
+  {
+    "name": "main gate",
+    "type": "attraction",
+    "lat": 17.5139086,
+    "lng": 78.5495671,
+    "popularity": 2
+  },
+  {
+    "name": "Ocean Blue Aquariums",
+    "type": "attraction",
+    "lat": 17.5247508,
+    "lng": 78.3714477,
+    "popularity": 2
+  },
+  {
+    "name": "Tennis & Shuttle Court",
+    "type": "attraction",
+    "lat": 17.4032378,
+    "lng": 78.5598109,
+    "popularity": 2
+  },
+  {
+    "name": "Uppal Municipal Stadium",
+    "type": "attraction",
+    "lat": 17.4032341,
+    "lng": 78.5593237,
+    "popularity": 2
+  },
+  {
+    "name": "Osmania University Stadium",
+    "type": "attraction",
+    "lat": 17.4236486,
+    "lng": 78.5313157,
+    "popularity": 1
+  },
+  {
+    "name": "Stadium",
+    "type": "attraction",
+    "lat": 17.6059719,
+    "lng": 78.5470018,
+    "popularity": 1
+  },
+  {
+    "name": "Lakshmi Ganesh Aquarium",
+    "type": "attraction",
+    "lat": 17.5185807,
+    "lng": 78.3957388,
+    "popularity": 1
   }
 ]

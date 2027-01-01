@@ -236,5 +236,376 @@
     "lat": 12.6099747,
     "lng": 80.0593139,
     "popularity": 2
+  },
+  {
+    "name": "Kilambakkam Moffusil Terminus",
+    "type": "bus_station",
+    "lat": 12.872165,
+    "lng": 80.0818846,
+    "popularity": 3
+  },
+  {
+    "name": "Tambaram MTC Terminus",
+    "type": "bus_station",
+    "lat": 12.9253393,
+    "lng": 80.1167451,
+    "popularity": 3
+  },
+  {
+    "name": "Jeyachandran",
+    "type": "market",
+    "lat": 12.952779,
+    "lng": 80.1873387,
+    "popularity": 2
+  },
+  {
+    "name": "MIT Flyover",
+    "type": "highway",
+    "lat": 12.9470331,
+    "lng": 80.1368934,
+    "popularity": 2
+  },
+  {
+    "name": "PAARR Hypermarket",
+    "type": "market",
+    "lat": 12.903333,
+    "lng": 80.1833528,
+    "popularity": 2
+  },
+  {
+    "name": "Pallavaram Flyover",
+    "type": "highway",
+    "lat": 12.9603916,
+    "lng": 80.1453753,
+    "popularity": 2
+  },
+  {
+    "name": "Perungalathur Flyover",
+    "type": "highway",
+    "lat": 12.8927611,
+    "lng": 80.0859901,
+    "popularity": 2
+  },
+  {
+    "name": "Nilgris super market",
+    "type": "market",
+    "lat": 12.9289576,
+    "lng": 80.1160554,
+    "popularity": 1
+  },
+  {
+    "name": "Bazaar Road",
+    "type": "market",
+    "lat": 12.9688091,
+    "lng": 80.1464826,
+    "popularity": 2
+  },
+  {
+    "name": "Camp Road Junction",
+    "type": "highway",
+    "lat": 12.9225277,
+    "lng": 80.1429919,
+    "popularity": 2
+  },
+  {
+    "name": "Chengalpattu Junction",
+    "type": "highway",
+    "lat": 12.6933514,
+    "lng": 79.9809297,
+    "popularity": 2
+  },
+  {
+    "name": "Eachangadu Junction",
+    "type": "highway",
+    "lat": 12.9494528,
+    "lng": 80.1838235,
+    "popularity": 2
+  },
+  {
+    "name": "Eachankadu junction",
+    "type": "highway",
+    "lat": 12.9491156,
+    "lng": 80.1839603,
+    "popularity": 2
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 12.8450426,
+    "lng": 80.2275479,
+    "popularity": 2
+  },
+  {
+    "name": "Medavakkam Junction",
+    "type": "highway",
+    "lat": 12.9198324,
+    "lng": 80.1825361,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 12.8078695,
+    "lng": 80.226857,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 12.9222393,
+    "lng": 80.0946633,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 12.9230073,
+    "lng": 80.1597381,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 12.949222,
+    "lng": 80.1389598,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 12.9744402,
+    "lng": 80.1349055,
+    "popularity": 1
+  },
+  {
+    "name": "Poonjeri",
+    "type": "highway",
+    "lat": 12.6147885,
+    "lng": 80.1702046,
+    "popularity": 1
+  },
+  {
+    "name": "Sadras",
+    "type": "highway",
+    "lat": 12.5487469,
+    "lng": 80.1431718,
+    "popularity": 1
+  },
+  {
+    "name": "Thaiyur Market Road",
+    "type": "market",
+    "lat": 12.7853473,
+    "lng": 80.2130768,
+    "popularity": 1
+  },
+  {
+    "name": "The Square",
+    "type": "highway",
+    "lat": 12.8311626,
+    "lng": 80.2303494,
+    "popularity": 1
+  },
+  {
+    "name": "The Village Road",
+    "type": "highway",
+    "lat": 12.740341,
+    "lng": 80.2009669,
+    "popularity": 1
+  },
+  {
+    "name": "Vandalur Road Junction",
+    "type": "highway",
+    "lat": 12.7887581,
+    "lng": 80.2212533,
+    "popularity": 1
+  },
+  {
+    "name": "Mariamman Koil",
+    "type": "market",
+    "lat": 12.847214,
+    "lng": 80.2076565,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 12.6109033,
+    "lng": 80.1898315,
+    "popularity": 1
+  },
+  {
+    "name": "Cowl Bazaar Road",
+    "type": "market",
+    "lat": 12.9881807,
+    "lng": 80.1511248,
+    "popularity": 1
+  },
+  {
+    "name": "MORE",
+    "type": "highway",
+    "lat": 12.9154934,
+    "lng": 80.1527869,
+    "popularity": 1
+  },
+  {
+    "name": "New Cowl Bazaar Bridge",
+    "type": "market",
+    "lat": 12.9945009,
+    "lng": 80.1487767,
+    "popularity": 1
+  },
+  {
+    "name": "Pallavaram - Cowl Bazar Road",
+    "type": "market",
+    "lat": 12.9849477,
+    "lng": 80.1476794,
+    "popularity": 1
+  },
+  {
+    "name": "Pozhichalur - Cowl Bazaar Road",
+    "type": "market",
+    "lat": 12.990413,
+    "lng": 80.1459029,
+    "popularity": 1
+  },
+  {
+    "name": "Birds Area",
+    "type": "attraction",
+    "lat": 12.8813015,
+    "lng": 80.0849225,
+    "popularity": 3
+  },
+  {
+    "name": "Chimpanzee",
+    "type": "attraction",
+    "lat": 12.8801593,
+    "lng": 80.0856065,
+    "popularity": 3
+  },
+  {
+    "name": "Giraffe",
+    "type": "attraction",
+    "lat": 12.8786782,
+    "lng": 80.0867618,
+    "popularity": 3
+  },
+  {
+    "name": "Hanuman Langur",
+    "type": "attraction",
+    "lat": 12.8809458,
+    "lng": 80.0839328,
+    "popularity": 3
+  },
+  {
+    "name": "Hindu House",
+    "type": "museum",
+    "lat": 12.8229336,
+    "lng": 80.2433524,
+    "popularity": 2
+  },
+  {
+    "name": "Indian wild Elephant",
+    "type": "attraction",
+    "lat": 12.8796393,
+    "lng": 80.0906475,
+    "popularity": 2
+  },
+  {
+    "name": "Syrian Christian House",
+    "type": "museum",
+    "lat": 12.8224852,
+    "lng": 80.2434157,
+    "popularity": 2
+  },
+  {
+    "name": "White Tiger",
+    "type": "attraction",
+    "lat": 12.8840147,
+    "lng": 80.0926295,
+    "popularity": 2
+  },
+  {
+    "name": "Zebra",
+    "type": "attraction",
+    "lat": 12.8790152,
+    "lng": 80.086435,
+    "popularity": 2
+  },
+  {
+    "name": "Capped Langur",
+    "type": "attraction",
+    "lat": 12.8803224,
+    "lng": 80.0838896,
+    "popularity": 1
+  },
+  {
+    "name": "Covelong Beach",
+    "type": "beach",
+    "lat": 12.7947804,
+    "lng": 80.2510664,
+    "popularity": 1
+  },
+  {
+    "name": "Lion Enclosure",
+    "type": "attraction",
+    "lat": 12.8813122,
+    "lng": 80.0886278,
+    "popularity": 1
+  },
+  {
+    "name": "NESCO BasketBall Court",
+    "type": "attraction",
+    "lat": 12.5050666,
+    "lng": 80.1565902,
+    "popularity": 1
+  },
+  {
+    "name": "Nilgai Enclosure",
+    "type": "attraction",
+    "lat": 12.8816534,
+    "lng": 80.0882265,
+    "popularity": 1
+  },
+  {
+    "name": "Otter",
+    "type": "attraction",
+    "lat": 12.8824342,
+    "lng": 80.088855,
+    "popularity": 1
+  },
+  {
+    "name": "Paramankeni",
+    "type": "beach",
+    "lat": 12.3625679,
+    "lng": 80.0786742,
+    "popularity": 1
+  },
+  {
+    "name": "Sambar",
+    "type": "attraction",
+    "lat": 12.8828293,
+    "lng": 80.0900113,
+    "popularity": 1
+  },
+  {
+    "name": "Savanna Baboon",
+    "type": "attraction",
+    "lat": 12.8804747,
+    "lng": 80.0848131,
+    "popularity": 1
+  },
+  {
+    "name": "Squirrels",
+    "type": "attraction",
+    "lat": 12.8837453,
+    "lng": 80.0909995,
+    "popularity": 1
+  },
+  {
+    "name": "Tiger",
+    "type": "attraction",
+    "lat": 12.8822421,
+    "lng": 80.0904365,
+    "popularity": 1
   }
 ]

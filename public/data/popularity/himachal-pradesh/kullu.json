@@ -166,5 +166,481 @@
     "lat": 32.111859,
     "lng": 77.1674323,
     "popularity": 2
+  },
+  {
+    "name": "Ardarsh Market",
+    "type": "market",
+    "lat": 32.2450425,
+    "lng": 77.1893892,
+    "popularity": 3
+  },
+  {
+    "name": "Food Junction",
+    "type": "highway",
+    "lat": 32.3135931,
+    "lng": 77.1564832,
+    "popularity": 3
+  },
+  {
+    "name": "Siyali Mahadev Market",
+    "type": "market",
+    "lat": 32.244007,
+    "lng": 77.188497,
+    "popularity": 3
+  },
+  {
+    "name": "Ardash Market",
+    "type": "market",
+    "lat": 32.245058,
+    "lng": 77.1892774,
+    "popularity": 3
+  },
+  {
+    "name": "Subzi Mandi Chowk",
+    "type": "highway",
+    "lat": 31.8871355,
+    "lng": 77.1466413,
+    "popularity": 2
+  },
+  {
+    "name": "Chaudah Mod campsite",
+    "type": "highway",
+    "lat": 32.3192386,
+    "lng": 77.2075284,
+    "popularity": 2
+  },
+  {
+    "name": "Lakkar bazar to Bag road",
+    "type": "market",
+    "lat": 31.8838313,
+    "lng": 77.1744755,
+    "popularity": 1
+  },
+  {
+    "name": "Cricket Ground",
+    "type": "attraction",
+    "lat": 31.9555406,
+    "lng": 77.1108201,
+    "popularity": 3
+  },
+  {
+    "name": "Falls",
+    "type": "attraction",
+    "lat": 32.1932377,
+    "lng": 77.1855694,
+    "popularity": 3
+  },
+  {
+    "name": "Jibhi waterfall",
+    "type": "attraction",
+    "lat": 31.5860065,
+    "lng": 77.3518493,
+    "popularity": 3
+  },
+  {
+    "name": "100m shanag waterfall",
+    "type": "attraction",
+    "lat": 32.2761755,
+    "lng": 77.1687131,
+    "popularity": 2
+  },
+  {
+    "name": "10m falls",
+    "type": "attraction",
+    "lat": 32.2502454,
+    "lng": 77.2059116,
+    "popularity": 2
+  },
+  {
+    "name": "30m falls",
+    "type": "attraction",
+    "lat": 32.2504645,
+    "lng": 77.2042737,
+    "popularity": 2
+  },
+  {
+    "name": "30m Waterfall",
+    "type": "attraction",
+    "lat": 32.2798699,
+    "lng": 77.1528987,
+    "popularity": 2
+  },
+  {
+    "name": "50m falls",
+    "type": "attraction",
+    "lat": 32.2119406,
+    "lng": 77.182738,
+    "popularity": 2
+  },
+  {
+    "name": "Barsai Falls",
+    "type": "attraction",
+    "lat": 32.1600609,
+    "lng": 77.2001078,
+    "popularity": 2
+  },
+  {
+    "name": "Chooie Waterfall",
+    "type": "attraction",
+    "lat": 31.6325987,
+    "lng": 77.397173,
+    "popularity": 2
+  },
+  {
+    "name": "Crystal waterfall",
+    "type": "attraction",
+    "lat": 32.1421126,
+    "lng": 77.2049178,
+    "popularity": 2
+  },
+  {
+    "name": "Falls",
+    "type": "attraction",
+    "lat": 31.934293,
+    "lng": 77.3521274,
+    "popularity": 2
+  },
+  {
+    "name": "Falls",
+    "type": "attraction",
+    "lat": 31.9586119,
+    "lng": 77.3558955,
+    "popularity": 2
+  },
+  {
+    "name": "Falls",
+    "type": "attraction",
+    "lat": 32.2824729,
+    "lng": 77.1516562,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 100m",
+    "type": "attraction",
+    "lat": 31.9742761,
+    "lng": 77.5995362,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 100m",
+    "type": "attraction",
+    "lat": 32.0206073,
+    "lng": 77.2207761,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 105m",
+    "type": "attraction",
+    "lat": 32.0468334,
+    "lng": 77.2235012,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 10m",
+    "type": "attraction",
+    "lat": 32.0984926,
+    "lng": 77.246367,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 138m",
+    "type": "attraction",
+    "lat": 32.2064194,
+    "lng": 77.1809323,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 150m",
+    "type": "attraction",
+    "lat": 32.375721,
+    "lng": 77.1726867,
+    "popularity": 2
+  },
+  {
+    "name": "Falls (20m)",
+    "type": "attraction",
+    "lat": 31.7419172,
+    "lng": 77.4030984,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 23m",
+    "type": "attraction",
+    "lat": 32.0120653,
+    "lng": 77.4495792,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 23m",
+    "type": "attraction",
+    "lat": 32.0419299,
+    "lng": 77.3157912,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 29m",
+    "type": "attraction",
+    "lat": 32.1202625,
+    "lng": 77.3101204,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 33m",
+    "type": "attraction",
+    "lat": 32.0450601,
+    "lng": 77.3113542,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 36m",
+    "type": "attraction",
+    "lat": 32.0423954,
+    "lng": 77.3117781,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 40m",
+    "type": "attraction",
+    "lat": 32.0531238,
+    "lng": 77.2714484,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 45m",
+    "type": "attraction",
+    "lat": 32.1837594,
+    "lng": 77.3421122,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 45m",
+    "type": "attraction",
+    "lat": 32.3703306,
+    "lng": 77.2060811,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 53m",
+    "type": "attraction",
+    "lat": 32.0409403,
+    "lng": 77.4347413,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 55m",
+    "type": "attraction",
+    "lat": 32.0676856,
+    "lng": 77.2793958,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 56m",
+    "type": "attraction",
+    "lat": 32.1844239,
+    "lng": 77.2443143,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 60m",
+    "type": "attraction",
+    "lat": 31.7848097,
+    "lng": 77.478177,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 70m",
+    "type": "attraction",
+    "lat": 31.9778755,
+    "lng": 77.1881121,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 72m",
+    "type": "attraction",
+    "lat": 32.0849585,
+    "lng": 77.2870025,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 74m",
+    "type": "attraction",
+    "lat": 32.3632837,
+    "lng": 77.0801816,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 75m",
+    "type": "attraction",
+    "lat": 32.3452514,
+    "lng": 77.2342586,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 95m",
+    "type": "attraction",
+    "lat": 32.1860089,
+    "lng": 77.3402581,
+    "popularity": 1
+  },
+  {
+    "name": "Falls 98m",
+    "type": "attraction",
+    "lat": 32.1873918,
+    "lng": 77.2471097,
+    "popularity": 1
+  },
+  {
+    "name": "Galun waterfall",
+    "type": "attraction",
+    "lat": 32.1681242,
+    "lng": 77.1166892,
+    "popularity": 1
+  },
+  {
+    "name": "Jana waterfalls",
+    "type": "attraction",
+    "lat": 32.0543804,
+    "lng": 77.1728468,
+    "popularity": 1
+  },
+  {
+    "name": "Kanyal Falls",
+    "type": "attraction",
+    "lat": 32.2200873,
+    "lng": 77.1605594,
+    "popularity": 1
+  },
+  {
+    "name": "Kho waterfall",
+    "type": "attraction",
+    "lat": 32.2490139,
+    "lng": 77.1237041,
+    "popularity": 1
+  },
+  {
+    "name": "Lower Jogini Falls",
+    "type": "attraction",
+    "lat": 32.2751982,
+    "lng": 77.1880097,
+    "popularity": 1
+  },
+  {
+    "name": "Nilmal waterfalls",
+    "type": "attraction",
+    "lat": 32.2536277,
+    "lng": 77.1602209,
+    "popularity": 1
+  },
+  {
+    "name": "Orionwaterfall",
+    "type": "attraction",
+    "lat": 32.11873,
+    "lng": 77.1840268,
+    "popularity": 1
+  },
+  {
+    "name": "Rahani Waterfall",
+    "type": "attraction",
+    "lat": 32.2505693,
+    "lng": 77.2037544,
+    "popularity": 1
+  },
+  {
+    "name": "Ralla Fall",
+    "type": "attraction",
+    "lat": 32.3324349,
+    "lng": 77.2155615,
+    "popularity": 1
+  },
+  {
+    "name": "Sajla Waterfall",
+    "type": "attraction",
+    "lat": 32.173199,
+    "lng": 77.2022703,
+    "popularity": 1
+  },
+  {
+    "name": "Selva Waterfall",
+    "type": "attraction",
+    "lat": 32.2674633,
+    "lng": 77.1914762,
+    "popularity": 1
+  },
+  {
+    "name": "small Waterfall",
+    "type": "attraction",
+    "lat": 32.2568796,
+    "lng": 77.1997575,
+    "popularity": 1
+  },
+  {
+    "name": "Solang waterfall",
+    "type": "attraction",
+    "lat": 32.3243963,
+    "lng": 77.1629527,
+    "popularity": 1
+  },
+  {
+    "name": "Tashi waterfalls",
+    "type": "attraction",
+    "lat": 32.3324434,
+    "lng": 77.1987243,
+    "popularity": 1
+  },
+  {
+    "name": "Togo waterfall",
+    "type": "attraction",
+    "lat": 32.2713806,
+    "lng": 77.1949094,
+    "popularity": 1
+  },
+  {
+    "name": "Upper Jogini Falls",
+    "type": "attraction",
+    "lat": 32.2767439,
+    "lng": 77.1905539,
+    "popularity": 1
+  },
+  {
+    "name": "Water",
+    "type": "attraction",
+    "lat": 32.2685098,
+    "lng": 77.2179898,
+    "popularity": 1
+  },
+  {
+    "name": "WaterBank",
+    "type": "attraction",
+    "lat": 32.2578099,
+    "lng": 77.1944067,
+    "popularity": 1
+  },
+  {
+    "name": "Waterfall",
+    "type": "attraction",
+    "lat": 31.7219612,
+    "lng": 77.3551623,
+    "popularity": 1
+  },
+  {
+    "name": "Waterfall",
+    "type": "attraction",
+    "lat": 31.72773,
+    "lng": 77.3579181,
+    "popularity": 1
+  },
+  {
+    "name": "WaterFall",
+    "type": "attraction",
+    "lat": 31.9974321,
+    "lng": 77.4861357,
+    "popularity": 1
+  },
+  {
+    "name": "Waterfall Karpich",
+    "type": "attraction",
+    "lat": 32.2688768,
+    "lng": 77.1705268,
+    "popularity": 1
   }
 ]

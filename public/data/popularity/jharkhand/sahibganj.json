@@ -47,5 +47,33 @@
     "lat": 24.9279658,
     "lng": 87.6479749,
     "popularity": 1
+  },
+  {
+    "name": "Harinchara More",
+    "type": "highway",
+    "lat": 25.0301911,
+    "lng": 87.6142007,
+    "popularity": 3
+  },
+  {
+    "name": "Pathana Chowk",
+    "type": "highway",
+    "lat": 24.8524005,
+    "lng": 87.7627065,
+    "popularity": 2
+  },
+  {
+    "name": "Raksi more",
+    "type": "highway",
+    "lat": 24.9044225,
+    "lng": 87.5783676,
+    "popularity": 1
+  },
+  {
+    "name": "Motijharna Falls",
+    "type": "attraction",
+    "lat": 25.2059556,
+    "lng": 87.7259481,
+    "popularity": 1
   }
 ]

@@ -320,5 +320,33 @@
     "type": "place_of_worship",
     "name": "Swaminarayan",
     "name_en": null
+  },
+  {
+    "lat": 21.6385976,
+    "lng": 69.6227517,
+    "type": "highway",
+    "name": "KAMLABAUGH CIRCLE",
+    "name_en": null
+  },
+  {
+    "lat": 21.6405955,
+    "lng": 69.6060033,
+    "type": "highway",
+    "name": "Sudama Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.6432333,
+    "lng": 69.6011493,
+    "type": "highway",
+    "name": "Shitla Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.6408621,
+    "lng": 69.601195,
+    "type": "highway",
+    "name": "Manek Chowk",
+    "name_en": null
   }
 ]

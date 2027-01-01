@@ -117,5 +117,33 @@
     "lat": 20.8025831,
     "lng": 85.1972697,
     "popularity": 2
+  },
+  {
+    "name": "Ballahar Chhak, Talcher, Odisha",
+    "type": "highway",
+    "lat": 20.9206169,
+    "lng": 85.2222692,
+    "popularity": 2
+  },
+  {
+    "name": "Maratira Hospital, Chhak",
+    "type": "highway",
+    "lat": 20.824375,
+    "lng": 84.97327,
+    "popularity": 1
+  },
+  {
+    "name": "Angul Stadium",
+    "type": "attraction",
+    "lat": 20.835722,
+    "lng": 85.0975871,
+    "popularity": 3
+  },
+  {
+    "name": "BLACK DIAMOND",
+    "type": "attraction",
+    "lat": 20.9266383,
+    "lng": 85.1513617,
+    "popularity": 1
   }
 ]

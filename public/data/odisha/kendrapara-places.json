@@ -96,5 +96,26 @@
     "type": "place_of_worship",
     "name": "Patrapur Dargah",
     "name_en": null
+  },
+  {
+    "lat": 20.7330349,
+    "lng": 86.6958026,
+    "type": "market",
+    "name": "Ashok Bazar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.5717065,
+    "lng": 86.7131436,
+    "type": "market",
+    "name": "Rajnagar Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 20.4078714,
+    "lng": 86.4154759,
+    "type": "highway",
+    "name": "Akhua - Podana Narasingpur Junction",
+    "name_en": null
   }
 ]

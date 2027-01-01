@@ -61,5 +61,19 @@
     "lat": 26.1880456,
     "lng": 78.9393887,
     "popularity": 1
+  },
+  {
+    "name": "Bhind Bypass",
+    "type": "highway",
+    "lat": 26.5553694,
+    "lng": 78.8028084,
+    "popularity": 3
+  },
+  {
+    "name": "Indira Ghandhi Stadium Lahar",
+    "type": "attraction",
+    "lat": 26.2124734,
+    "lng": 78.9407426,
+    "popularity": 1
   }
 ]

@@ -152,5 +152,47 @@
     "lat": 22.214577,
     "lng": 80.4584242,
     "popularity": 1
+  },
+  {
+    "name": "Hanuman Chowk",
+    "type": "highway",
+    "lat": 21.8122071,
+    "lng": 80.1947546,
+    "popularity": 3
+  },
+  {
+    "name": "Kali Putli Chowk",
+    "type": "highway",
+    "lat": 21.8163723,
+    "lng": 80.1846583,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar chowk",
+    "type": "highway",
+    "lat": 22.104885,
+    "lng": 80.5487088,
+    "popularity": 1
+  },
+  {
+    "name": "Jay stambh chowk",
+    "type": "highway",
+    "lat": 22.1027308,
+    "lng": 80.5492082,
+    "popularity": 1
+  },
+  {
+    "name": "Rani Durgavati Chowk",
+    "type": "highway",
+    "lat": 22.1037217,
+    "lng": 80.5489188,
+    "popularity": 1
+  },
+  {
+    "name": "Mulna Stadium",
+    "type": "attraction",
+    "lat": 21.8132379,
+    "lng": 80.1817465,
+    "popularity": 2
   }
 ]

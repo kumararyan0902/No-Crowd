@@ -670,5 +670,26 @@
     "type": "place_of_worship",
     "name": "chamunda mata mandir",
     "name_en": null
+  },
+  {
+    "lat": 24.6583301,
+    "lng": 72.9288221,
+    "type": "highway",
+    "name": "subhash circle",
+    "name_en": null
+  },
+  {
+    "lat": 24.5915656,
+    "lng": 72.709054,
+    "type": "highway",
+    "name": "Baba Bhimraw Ambadkar",
+    "name_en": null
+  },
+  {
+    "lat": 24.5927252,
+    "lng": 72.7092258,
+    "type": "market",
+    "name": "Main Market",
+    "name_en": null
   }
 ]

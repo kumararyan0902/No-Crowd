@@ -110,5 +110,61 @@
     "lat": 28.4583629,
     "lng": 76.3977927,
     "popularity": 1
+  },
+  {
+    "name": "Bawal Road",
+    "type": "highway",
+    "lat": 28.1790971,
+    "lng": 76.6117991,
+    "popularity": 3
+  },
+  {
+    "name": "Bawal Chowk",
+    "type": "highway",
+    "lat": 28.0938894,
+    "lng": 76.590628,
+    "popularity": 2
+  },
+  {
+    "name": "Jeevli Bazaar",
+    "type": "market",
+    "lat": 28.1984687,
+    "lng": 76.6129604,
+    "popularity": 2
+  },
+  {
+    "name": "Maharaja Agrasen Chowk",
+    "type": "highway",
+    "lat": 28.1931389,
+    "lng": 76.6111225,
+    "popularity": 2
+  },
+  {
+    "name": "Moti Chowk",
+    "type": "highway",
+    "lat": 28.1982658,
+    "lng": 76.6136688,
+    "popularity": 1
+  },
+  {
+    "name": "Shivam Chowk",
+    "type": "highway",
+    "lat": 28.1898053,
+    "lng": 76.6180191,
+    "popularity": 1
+  },
+  {
+    "name": "Dharuhera Chungi",
+    "type": "highway",
+    "lat": 28.1975241,
+    "lng": 76.6241802,
+    "popularity": 1
+  },
+  {
+    "name": "Maharana Pratap Chowk",
+    "type": "highway",
+    "lat": 28.189442,
+    "lng": 76.6139991,
+    "popularity": 1
   }
 ]

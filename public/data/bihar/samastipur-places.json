@@ -278,5 +278,19 @@
     "type": "station",
     "name": "Belari Halt",
     "name_en": null
+  },
+  {
+    "lat": 25.5639338,
+    "lng": 85.614073,
+    "type": "highway",
+    "name": "Bindgama Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.8524659,
+    "lng": 85.7863659,
+    "type": "attraction",
+    "name": "Railway Indira Stadium",
+    "name_en": null
   }
 ]

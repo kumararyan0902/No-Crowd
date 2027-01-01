@@ -159,5 +159,40 @@
     "lat": 23.7855556,
     "lng": 87.3705556,
     "popularity": 2
+  },
+  {
+    "name": "Kamarshal More",
+    "type": "highway",
+    "lat": 23.7893933,
+    "lng": 87.3784692,
+    "popularity": 2
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 23.6660349,
+    "lng": 87.6950265,
+    "popularity": 1
+  },
+  {
+    "name": "Pakurtala More",
+    "type": "highway",
+    "lat": 23.791085,
+    "lng": 87.3748377,
+    "popularity": 1
+  },
+  {
+    "name": "Powerhouse More",
+    "type": "highway",
+    "lat": 23.790619,
+    "lng": 87.389276,
+    "popularity": 1
+  },
+  {
+    "name": "Dubrajpur Municipality Stadium",
+    "type": "attraction",
+    "lat": 23.7874195,
+    "lng": 87.3650404,
+    "popularity": 3
   }
 ]

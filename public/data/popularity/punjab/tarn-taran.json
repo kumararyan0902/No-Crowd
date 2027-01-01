@@ -145,5 +145,61 @@
     "lat": 31.4821143,
     "lng": 75.2541713,
     "popularity": 1
+  },
+  {
+    "name": "Bhikhiwind",
+    "type": "highway",
+    "lat": 31.3453244,
+    "lng": 74.6914266,
+    "popularity": 2
+  },
+  {
+    "name": "Jhabbal",
+    "type": "highway",
+    "lat": 31.4889932,
+    "lng": 74.7841555,
+    "popularity": 2
+  },
+  {
+    "name": "Main Bazaar",
+    "type": "market",
+    "lat": 31.3374845,
+    "lng": 74.9518773,
+    "popularity": 1
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 31.2939378,
+    "lng": 75.0194675,
+    "popularity": 1
+  },
+  {
+    "name": "Patti Stadium",
+    "type": "attraction",
+    "lat": 31.2872139,
+    "lng": 74.852178,
+    "popularity": 3
+  },
+  {
+    "name": "Kabaddi Stadium Gharyala",
+    "type": "attraction",
+    "lat": 31.2344457,
+    "lng": 74.7306755,
+    "popularity": 2
+  },
+  {
+    "name": "Guru Arjun Dev Stadium",
+    "type": "attraction",
+    "lat": 31.2583756,
+    "lng": 74.9898389,
+    "popularity": 1
+  },
+  {
+    "name": "Mohanpura Stadium",
+    "type": "attraction",
+    "lat": 31.2989855,
+    "lng": 74.9932527,
+    "popularity": 1
   }
 ]

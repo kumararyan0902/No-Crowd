@@ -383,5 +383,40 @@
     "type": "attraction",
     "name": "Ningli Nalah Waterfall",
     "name_en": null
+  },
+  {
+    "lat": 34.0635189,
+    "lng": 74.4161739,
+    "type": "highway",
+    "name": "Babareshi-Gulmarg cross",
+    "name_en": null
+  },
+  {
+    "lat": 34.3062601,
+    "lng": 74.4418081,
+    "type": "highway",
+    "name": "Majlis (Kathi Junction)",
+    "name_en": null
+  },
+  {
+    "lat": 34.2436015,
+    "lng": 74.4483294,
+    "type": "highway",
+    "name": "Sangrama Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 34.157745,
+    "lng": 74.5569316,
+    "type": "attraction",
+    "name": "Shankargaurisvara Temple",
+    "name_en": null
+  },
+  {
+    "lat": 34.1569559,
+    "lng": 74.6484051,
+    "type": "attraction",
+    "name": "Parihaspore Ruins",
+    "name_en": null
   }
 ]

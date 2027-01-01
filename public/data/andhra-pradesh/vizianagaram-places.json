@@ -1958,5 +1958,628 @@
     "type": "market",
     "name": "US POLO ASSN",
     "name_en": null
+  },
+  {
+    "lat": 17.9752555,
+    "lng": 83.5090287,
+    "type": "airport",
+    "name": "Alluri Sitarama Raju International Airport",
+    "name_en": null
+  },
+  {
+    "lat": 17.9944048,
+    "lng": 83.4715041,
+    "type": "highway",
+    "name": "Alluri Seetharamaraju International Airport Interchange at NH16 Bhoghapuram",
+    "name_en": null
+  },
+  {
+    "lat": 18.0865697,
+    "lng": 83.3867837,
+    "type": "highway",
+    "name": "Aruna Jute Mills",
+    "name_en": null
+  },
+  {
+    "lat": 18.0315679,
+    "lng": 83.5004802,
+    "type": "highway",
+    "name": "Bhoghapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.0628333,
+    "lng": 83.5249864,
+    "type": "highway",
+    "name": "Natavalasa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.0840363,
+    "lng": 83.3858262,
+    "type": "highway",
+    "name": "Y Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4068671,
+    "lng": 83.8161117,
+    "type": "highway",
+    "name": "Valteru ( Walteru 0 Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.1137927,
+    "lng": 83.4131458,
+    "type": "highway",
+    "name": "3 Lamps Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2611899,
+    "lng": 83.5134776,
+    "type": "highway",
+    "name": "Achutapuram Rd Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4747375,
+    "lng": 83.4307708,
+    "type": "highway",
+    "name": "Akulakatta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1157659,
+    "lng": 83.4146495,
+    "type": "highway",
+    "name": "Ambati Satram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1181746,
+    "lng": 83.4181343,
+    "type": "highway",
+    "name": "Ashok Nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1098707,
+    "lng": 83.4079604,
+    "type": "highway",
+    "name": "Balaji Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5717392,
+    "lng": 83.3490455,
+    "type": "market",
+    "name": "Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.0457234,
+    "lng": 83.2925995,
+    "type": "highway",
+    "name": "Bheemasinghi Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.0454651,
+    "lng": 83.2925969,
+    "type": "highway",
+    "name": "Bhimasingi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1054224,
+    "lng": 83.4077485,
+    "type": "highway",
+    "name": "Biryani's And More",
+    "name_en": null
+  },
+  {
+    "lat": 18.1728563,
+    "lng": 83.127664,
+    "type": "highway",
+    "name": "Boddavara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1813383,
+    "lng": 83.5907404,
+    "type": "highway",
+    "name": "Boppadam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.6090175,
+    "lng": 83.4476432,
+    "type": "highway",
+    "name": "Chintada Junction Raods",
+    "name_en": null
+  },
+  {
+    "lat": 18.1159185,
+    "lng": 83.4094929,
+    "type": "highway",
+    "name": "Clock Tower Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1094229,
+    "lng": 83.4205687,
+    "type": "highway",
+    "name": "Dasanna peta Rythu Bazar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1097896,
+    "lng": 83.4196694,
+    "type": "market",
+    "name": "Dasannapeta Rythu Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.1065142,
+    "lng": 83.3954748,
+    "type": "highway",
+    "name": "Ettu Bridge Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1115761,
+    "lng": 83.412815,
+    "type": "highway",
+    "name": "Fort Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.9805636,
+    "lng": 83.170322,
+    "type": "highway",
+    "name": "Gold Star Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1107907,
+    "lng": 83.4150954,
+    "type": "highway",
+    "name": "Gumchi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1034441,
+    "lng": 83.4092135,
+    "type": "highway",
+    "name": "Ice Factory Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.0986769,
+    "lng": 83.4322594,
+    "type": "highway",
+    "name": "Jammu Narayanapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.2998123,
+    "lng": 83.3879746,
+    "type": "highway",
+    "name": "Jinnam Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.0769445,
+    "lng": 83.3794968,
+    "type": "highway",
+    "name": "Jonnavalasa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1176837,
+    "lng": 83.4150923,
+    "type": "highway",
+    "name": "Kamma Street Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1168807,
+    "lng": 83.407336,
+    "type": "highway",
+    "name": "Kanyaka Parameswari Temple Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3391383,
+    "lng": 83.584983,
+    "type": "highway",
+    "name": "Kapusambham Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1108558,
+    "lng": 83.4126089,
+    "type": "highway",
+    "name": "KOTA junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1228556,
+    "lng": 83.4175515,
+    "type": "highway",
+    "name": "Kothapet Ring Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1221475,
+    "lng": 83.4157723,
+    "type": "highway",
+    "name": "Kothapet Water Tanks Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.8965789,
+    "lng": 83.1854323,
+    "type": "highway",
+    "name": "Kothavalasa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.0476448,
+    "lng": 83.3216643,
+    "type": "highway",
+    "name": "Kumaram /Sugar Factory Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.1072353,
+    "lng": 83.3967468,
+    "type": "highway",
+    "name": "Mayuri Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1033036,
+    "lng": 83.4089057,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 18.1170172,
+    "lng": 83.4003653,
+    "type": "highway",
+    "name": "N C S Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.0626614,
+    "lng": 83.5251109,
+    "type": "highway",
+    "name": "Nathavalasa Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.1558994,
+    "lng": 83.4469578,
+    "type": "highway",
+    "name": "Nellimarla X Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.1168635,
+    "lng": 83.4099558,
+    "type": "highway",
+    "name": "New Poorna Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4548984,
+    "lng": 83.5312758,
+    "type": "highway",
+    "name": "Panukuvalasa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.449075,
+    "lng": 83.5630408,
+    "type": "highway",
+    "name": "Perumali  Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.126509,
+    "lng": 83.4228893,
+    "type": "highway",
+    "name": "Phool Bagh Colony Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5343423,
+    "lng": 83.4489952,
+    "type": "highway",
+    "name": "Pinapenki Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.4098267,
+    "lng": 83.6966344,
+    "type": "highway",
+    "name": "Pogiri Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.1104766,
+    "lng": 83.1714351,
+    "type": "highway",
+    "name": "Pothanapalle Center",
+    "name_en": null
+  },
+  {
+    "lat": 18.1077515,
+    "lng": 83.1663299,
+    "type": "highway",
+    "name": "Pothanapalle Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1160127,
+    "lng": 83.4083601,
+    "type": "market",
+    "name": "Prince Wallace Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.4898715,
+    "lng": 83.2828779,
+    "type": "highway",
+    "name": "Ramabhadrapuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5195601,
+    "lng": 83.4689122,
+    "type": "highway",
+    "name": "Rejeru Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.102341,
+    "lng": 83.4162776,
+    "type": "highway",
+    "name": "S V N Nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1129047,
+    "lng": 83.4099318,
+    "type": "highway",
+    "name": "Satya Lodge Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1169834,
+    "lng": 83.401284,
+    "type": "highway",
+    "name": "SBI Main Branch Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1089889,
+    "lng": 83.4118316,
+    "type": "highway",
+    "name": "Simhachalam Building Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1638592,
+    "lng": 83.2543784,
+    "type": "highway",
+    "name": "Thamarapalli Center",
+    "name_en": null
+  },
+  {
+    "lat": 18.1668133,
+    "lng": 83.249685,
+    "type": "highway",
+    "name": "Thamarapalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.256255,
+    "lng": 83.5465633,
+    "type": "highway",
+    "name": "Thondrangi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4669669,
+    "lng": 83.476209,
+    "type": "highway",
+    "name": "Uttaravalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3713551,
+    "lng": 83.3537571,
+    "type": "highway",
+    "name": "Vangara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1025063,
+    "lng": 83.4187539,
+    "type": "highway",
+    "name": "Varun Motors Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1171362,
+    "lng": 83.3975695,
+    "type": "highway",
+    "name": "Venkata Lakshmi Theatre Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.4330178,
+    "lng": 83.6825261,
+    "type": "highway",
+    "name": "Venkatarayudu Agraharm Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1064958,
+    "lng": 83.3955295,
+    "type": "highway",
+    "name": "Vizianagaram Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.1187293,
+    "lng": 83.3876929,
+    "type": "highway",
+    "name": "Collectorate Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.1193057,
+    "lng": 83.3936204,
+    "type": "market",
+    "name": "Shree Balaji Cloth Centre",
+    "name_en": null
+  },
+  {
+    "lat": 18.1395586,
+    "lng": 83.2277522,
+    "type": "highway",
+    "name": "Bonangi Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1186334,
+    "lng": 83.4099053,
+    "type": "highway",
+    "name": "Fire Office Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.5009007,
+    "lng": 83.4386074,
+    "type": "highway",
+    "name": "Kotipalli Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.1233867,
+    "lng": 83.2043012,
+    "type": "highway",
+    "name": "Kottam Junction Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.1180043,
+    "lng": 83.4105416,
+    "type": "highway",
+    "name": "Nehru Park Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.9755253,
+    "lng": 83.0156002,
+    "type": "highway",
+    "name": "Vavilapadu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.118259,
+    "lng": 83.3902969,
+    "type": "market",
+    "name": "Balaji Textile Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.1188209,
+    "lng": 83.3877336,
+    "type": "highway",
+    "name": "Collectorate Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1112375,
+    "lng": 83.3884591,
+    "type": "highway",
+    "name": "M R Hospital Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1090928,
+    "lng": 83.382913,
+    "type": "highway",
+    "name": "Pal nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1085955,
+    "lng": 83.3905523,
+    "type": "highway",
+    "name": "R and B Guest House Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.1086364,
+    "lng": 83.3892442,
+    "type": "market",
+    "name": "Rythu Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.1172113,
+    "lng": 83.4085866,
+    "type": "highway",
+    "name": "Vizianagaram Old Bus Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.3467356,
+    "lng": 83.2024801,
+    "type": "attraction",
+    "name": "Andra Fort",
+    "name_en": null
+  },
+  {
+    "lat": 18.5748128,
+    "lng": 83.3577369,
+    "type": "attraction",
+    "name": "Bobbili Fort",
+    "name_en": null
+  },
+  {
+    "lat": 18.1159932,
+    "lng": 83.4094734,
+    "type": "attraction",
+    "name": "Clock Tower",
+    "name_en": null
+  },
+  {
+    "lat": 18.1761741,
+    "lng": 83.4866915,
+    "type": "attraction",
+    "name": "Buddhist Monastery Ruins",
+    "name_en": null
+  },
+  {
+    "lat": 18.1068407,
+    "lng": 83.4109703,
+    "type": "attraction",
+    "name": "MR Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 18.1092332,
+    "lng": 83.4333993,
+    "type": "attraction",
+    "name": "Skating Yard",
+    "name_en": null
   }
 ]

@@ -208,5 +208,19 @@
     "lat": 9.8507034,
     "lng": 79.0495628,
     "popularity": 2
+  },
+  {
+    "name": "Market Bus Stop",
+    "type": "market",
+    "lat": 9.2846129,
+    "lng": 79.3133803,
+    "popularity": 1
+  },
+  {
+    "name": "Dhanushkodi",
+    "type": "attraction",
+    "lat": 9.1779185,
+    "lng": 79.4176993,
+    "popularity": 3
   }
 ]

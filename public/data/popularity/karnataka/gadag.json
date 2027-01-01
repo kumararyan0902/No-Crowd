@@ -138,5 +138,40 @@
     "lat": 15.41,
     "lng": 75.61,
     "popularity": 2
+  },
+  {
+    "name": "Ambabhavani Circle",
+    "type": "highway",
+    "lat": 15.4430934,
+    "lng": 75.6427118,
+    "popularity": 1
+  },
+  {
+    "name": "More Supermarket",
+    "type": "highway",
+    "lat": 15.4218836,
+    "lng": 75.6228879,
+    "popularity": 1
+  },
+  {
+    "name": "College playing fields",
+    "type": "attraction",
+    "lat": 15.4227431,
+    "lng": 75.5653722,
+    "popularity": 3
+  },
+  {
+    "name": "Hulakoti Stadium",
+    "type": "attraction",
+    "lat": 15.4222392,
+    "lng": 75.5415378,
+    "popularity": 2
+  },
+  {
+    "name": "KH Patil Statium",
+    "type": "attraction",
+    "lat": 15.4290628,
+    "lng": 75.6425667,
+    "popularity": 1
   }
 ]

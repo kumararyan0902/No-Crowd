@@ -89,5 +89,33 @@
     "lat": 21.8720583,
     "lng": 84.0456769,
     "popularity": 1
+  },
+  {
+    "name": "Bombay Chowk",
+    "type": "highway",
+    "lat": 21.8761864,
+    "lng": 84.0153344,
+    "popularity": 3
+  },
+  {
+    "name": "Jharsuguda Bypass",
+    "type": "highway",
+    "lat": 21.9341612,
+    "lng": 84.0336708,
+    "popularity": 2
+  },
+  {
+    "name": "Badheimunda Chowk",
+    "type": "highway",
+    "lat": 21.8628467,
+    "lng": 84.0394708,
+    "popularity": 1
+  },
+  {
+    "name": "VSS Stadium , Mandalia",
+    "type": "attraction",
+    "lat": 21.8474516,
+    "lng": 83.9134988,
+    "popularity": 1
   }
 ]

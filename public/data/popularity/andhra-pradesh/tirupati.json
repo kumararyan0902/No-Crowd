@@ -187,5 +187,292 @@
     "lat": 13.7007802,
     "lng": 80.0298398,
     "popularity": 1
+  },
+  {
+    "name": "Srinivasa APSRTC Bus Station Terminal",
+    "type": "bus_station",
+    "lat": 13.629896,
+    "lng": 79.4267391,
+    "popularity": 3
+  },
+  {
+    "name": "Alipiri Garuda Circle",
+    "type": "highway",
+    "lat": 13.647082,
+    "lng": 79.405892,
+    "popularity": 3
+  },
+  {
+    "name": "Annamaya Circle",
+    "type": "highway",
+    "lat": 13.6225068,
+    "lng": 79.4178384,
+    "popularity": 3
+  },
+  {
+    "name": "Annamya Circle",
+    "type": "highway",
+    "lat": 13.6225379,
+    "lng": 79.4178434,
+    "popularity": 2
+  },
+  {
+    "name": "Cherlopalli Circle",
+    "type": "highway",
+    "lat": 13.6142589,
+    "lng": 79.363499,
+    "popularity": 2
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 13.6411375,
+    "lng": 79.4260681,
+    "popularity": 2
+  },
+  {
+    "name": "Garuda Circle",
+    "type": "highway",
+    "lat": 13.6806741,
+    "lng": 79.3509901,
+    "popularity": 2
+  },
+  {
+    "name": "Garudadri Nagar Circle",
+    "type": "highway",
+    "lat": 13.6722985,
+    "lng": 79.3512914,
+    "popularity": 2
+  },
+  {
+    "name": "Kaalur Cross",
+    "type": "highway",
+    "lat": 13.602683,
+    "lng": 79.3433677,
+    "popularity": 2
+  },
+  {
+    "name": "Leela Mahal Circle",
+    "type": "highway",
+    "lat": 13.6418214,
+    "lng": 79.4276914,
+    "popularity": 2
+  },
+  {
+    "name": "Naiduketa - Tirupathi Inter Chnage | NH16 - NH71 Interchange",
+    "type": "highway",
+    "lat": 13.9034421,
+    "lng": 79.9090153,
+    "popularity": 2
+  },
+  {
+    "name": "Nandi Circle",
+    "type": "highway",
+    "lat": 13.6539426,
+    "lng": 79.4203914,
+    "popularity": 2
+  },
+  {
+    "name": "Service Road",
+    "type": "highway",
+    "lat": 13.6482081,
+    "lng": 79.5318124,
+    "popularity": 2
+  },
+  {
+    "name": "Tirumala Outer Ring Road",
+    "type": "highway",
+    "lat": 13.689264,
+    "lng": 79.3519079,
+    "popularity": 2
+  },
+  {
+    "name": "Central Shopping Complex",
+    "type": "market",
+    "lat": 13.681207,
+    "lng": 79.3498762,
+    "popularity": 1
+  },
+  {
+    "name": "Tirumala Outer Ring Road",
+    "type": "highway",
+    "lat": 13.686338,
+    "lng": 79.3422467,
+    "popularity": 1
+  },
+  {
+    "name": "Tirumala Ring Road",
+    "type": "highway",
+    "lat": 13.6822433,
+    "lng": 79.3414057,
+    "popularity": 1
+  },
+  {
+    "name": "Bazaar street",
+    "type": "market",
+    "lat": 13.7498026,
+    "lng": 79.7035272,
+    "popularity": 2
+  },
+  {
+    "name": "Flower Market Street",
+    "type": "market",
+    "lat": 13.6300176,
+    "lng": 79.4157622,
+    "popularity": 1
+  },
+  {
+    "name": "Gogarbham Circle",
+    "type": "highway",
+    "lat": 13.689234,
+    "lng": 79.3518748,
+    "popularity": 1
+  },
+  {
+    "name": "Kapilatheertham Circle-Tpt",
+    "type": "highway",
+    "lat": 13.6537384,
+    "lng": 79.4201197,
+    "popularity": 1
+  },
+  {
+    "name": "Korlakunta X Roads",
+    "type": "highway",
+    "lat": 14.0496313,
+    "lng": 79.2937929,
+    "popularity": 1
+  },
+  {
+    "name": "Lepakshi Circle",
+    "type": "highway",
+    "lat": 13.6806803,
+    "lng": 79.3510219,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Kodur Center",
+    "type": "highway",
+    "lat": 13.9597321,
+    "lng": 79.3499512,
+    "popularity": 1
+  },
+  {
+    "name": "Raviguntapalem Junction Roads",
+    "type": "highway",
+    "lat": 13.9210256,
+    "lng": 80.1453182,
+    "popularity": 1
+  },
+  {
+    "name": "Rayala Cheruvu Junction Roads",
+    "type": "highway",
+    "lat": 13.5038193,
+    "lng": 79.3861365,
+    "popularity": 1
+  },
+  {
+    "name": "Renigunta-Khader Basha Circle",
+    "type": "highway",
+    "lat": 13.6373608,
+    "lng": 79.5035821,
+    "popularity": 1
+  },
+  {
+    "name": "Shar Bypass Junction",
+    "type": "highway",
+    "lat": 13.7001539,
+    "lng": 80.0231584,
+    "popularity": 1
+  },
+  {
+    "name": "Sri City Junction Roads",
+    "type": "highway",
+    "lat": 13.5766391,
+    "lng": 80.04397,
+    "popularity": 1
+  },
+  {
+    "name": "Tirumalapudi X Roads",
+    "type": "highway",
+    "lat": 14.005827,
+    "lng": 79.7722874,
+    "popularity": 1
+  },
+  {
+    "name": "Vakadu Junction Bus Stop",
+    "type": "highway",
+    "lat": 14.0043966,
+    "lng": 80.071438,
+    "popularity": 1
+  },
+  {
+    "name": "Padmavati Nagar Circle",
+    "type": "highway",
+    "lat": 13.6769475,
+    "lng": 79.3480763,
+    "popularity": 1
+  },
+  {
+    "name": "Bhavani Nagar Circle",
+    "type": "highway",
+    "lat": 13.6391609,
+    "lng": 79.4186962,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 13.6430854,
+    "lng": 79.418571,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Hospital, Pakala Junction",
+    "type": "highway",
+    "lat": 13.45268,
+    "lng": 79.1193927,
+    "popularity": 1
+  },
+  {
+    "name": "Sabson Junction",
+    "type": "highway",
+    "lat": 13.6446017,
+    "lng": 79.4187832,
+    "popularity": 1
+  },
+  {
+    "name": "Chinna Bazaar Street",
+    "type": "market",
+    "lat": 13.6336961,
+    "lng": 79.4156723,
+    "popularity": 1
+  },
+  {
+    "name": "More For You",
+    "type": "highway",
+    "lat": 13.619163,
+    "lng": 79.4225659,
+    "popularity": 1
+  },
+  {
+    "name": "Telugu Thalli Circle",
+    "type": "highway",
+    "lat": 13.6160446,
+    "lng": 79.3908736,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Varahaswamy Temple",
+    "type": "place_of_worship",
+    "lat": 13.6848738,
+    "lng": 79.3476409,
+    "popularity": 3
+  },
+  {
+    "name": "Chandragiri Fort",
+    "type": "attraction",
+    "lat": 13.5830317,
+    "lng": 79.3052847,
+    "popularity": 3
   }
 ]

@@ -152,5 +152,47 @@
     "lat": 17.95762,
     "lng": 79.60936,
     "popularity": 2
+  },
+  {
+    "name": "R&B Junction Colony",
+    "type": "highway",
+    "lat": 17.6515111,
+    "lng": 79.6021378,
+    "popularity": 3
+  },
+  {
+    "name": "JS Retail area",
+    "type": "market",
+    "lat": 17.6998029,
+    "lng": 79.4955794,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi Bazar Road",
+    "type": "market",
+    "lat": 17.987226,
+    "lng": 79.5991441,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi Bazar Rd",
+    "type": "market",
+    "lat": 17.9848929,
+    "lng": 79.5972009,
+    "popularity": 1
+  },
+  {
+    "name": "CRICKET STADIUM",
+    "type": "attraction",
+    "lat": 17.7026019,
+    "lng": 79.5002422,
+    "popularity": 1
+  },
+  {
+    "name": "SHEKAR CRICKET STADIUM",
+    "type": "attraction",
+    "lat": 17.7025794,
+    "lng": 79.4986616,
+    "popularity": 1
   }
 ]

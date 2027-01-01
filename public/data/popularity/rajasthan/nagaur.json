@@ -110,5 +110,40 @@
     "lat": 27.2045847,
     "lng": 73.7289042,
     "popularity": 1
+  },
+  {
+    "name": "Collectorate Shri Ram Circle",
+    "type": "highway",
+    "lat": 27.2000556,
+    "lng": 73.7265537,
+    "popularity": 3
+  },
+  {
+    "name": "Nagaur Railway Circle",
+    "type": "highway",
+    "lat": 27.2001406,
+    "lng": 73.7253084,
+    "popularity": 2
+  },
+  {
+    "name": "Ramsiya",
+    "type": "highway",
+    "lat": 27.1361797,
+    "lng": 73.74121,
+    "popularity": 1
+  },
+  {
+    "name": "Sugan Singh Circle",
+    "type": "highway",
+    "lat": 27.2037754,
+    "lng": 73.723076,
+    "popularity": 1
+  },
+  {
+    "name": "Nagaur Stadium",
+    "type": "attraction",
+    "lat": 27.1881518,
+    "lng": 73.7441927,
+    "popularity": 1
   }
 ]

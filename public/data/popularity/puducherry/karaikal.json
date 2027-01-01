@@ -89,5 +89,26 @@
     "lat": 10.9283888,
     "lng": 79.7585611,
     "popularity": 1
+  },
+  {
+    "name": "Market street",
+    "type": "market",
+    "lat": 10.9223157,
+    "lng": 79.8336128,
+    "popularity": 2
+  },
+  {
+    "name": "Thirunallaru Signal",
+    "type": "highway",
+    "lat": 10.9217342,
+    "lng": 79.8327661,
+    "popularity": 1
+  },
+  {
+    "name": "Karaikal Indoor Stadium",
+    "type": "attraction",
+    "lat": 10.919114,
+    "lng": 79.8405604,
+    "popularity": 3
   }
 ]

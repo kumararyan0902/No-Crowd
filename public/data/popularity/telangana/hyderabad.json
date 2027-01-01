@@ -215,5 +215,1062 @@
     "lat": 17.3956767,
     "lng": 78.477401,
     "popularity": 3
+  },
+  {
+    "name": "Ameerpet (Blue Line)",
+    "type": "station",
+    "lat": 17.4352864,
+    "lng": 78.4447834,
+    "popularity": 3
+  },
+  {
+    "name": "Mahatma Gandhi Bus Station (Red Line)",
+    "type": "station",
+    "lat": 17.3798572,
+    "lng": 78.4862022,
+    "popularity": 3
+  },
+  {
+    "name": "Mehboob Chowk Clock Tower",
+    "type": "highway",
+    "lat": 17.3618794,
+    "lng": 78.4709135,
+    "popularity": 3
+  },
+  {
+    "name": "Parade Grounds (Green Line)",
+    "type": "station",
+    "lat": 17.4444775,
+    "lng": 78.497584,
+    "popularity": 3
+  },
+  {
+    "name": "Bowenpally Jn",
+    "type": "highway",
+    "lat": 17.4639643,
+    "lng": 78.4727622,
+    "popularity": 2
+  },
+  {
+    "name": "MBNR Crossroads",
+    "type": "highway",
+    "lat": 17.3266852,
+    "lng": 78.4764523,
+    "popularity": 2
+  },
+  {
+    "name": "Nagarjuna Circle",
+    "type": "highway",
+    "lat": 17.4257659,
+    "lng": 78.4488691,
+    "popularity": 2
+  },
+  {
+    "name": "Paradise Crossroads",
+    "type": "highway",
+    "lat": 17.4433023,
+    "lng": 78.4874673,
+    "popularity": 2
+  },
+  {
+    "name": "Punjagutta Junction",
+    "type": "highway",
+    "lat": 17.4268209,
+    "lng": 78.4524103,
+    "popularity": 2
+  },
+  {
+    "name": "Sacred Space",
+    "type": "market",
+    "lat": 17.4418582,
+    "lng": 78.5047121,
+    "popularity": 2
+  },
+  {
+    "name": "Sangeet Circle",
+    "type": "highway",
+    "lat": 17.4407883,
+    "lng": 78.5054404,
+    "popularity": 2
+  },
+  {
+    "name": "SBH Crossroads",
+    "type": "highway",
+    "lat": 17.4430948,
+    "lng": 78.4956555,
+    "popularity": 2
+  },
+  {
+    "name": "smartview overseas",
+    "type": "market",
+    "lat": 17.4028407,
+    "lng": 78.463,
+    "popularity": 2
+  },
+  {
+    "name": "St. Paul's Book Store",
+    "type": "market",
+    "lat": 17.4425477,
+    "lng": 78.5021,
+    "popularity": 2
+  },
+  {
+    "name": "YMCA Secunderabad Junction",
+    "type": "highway",
+    "lat": 17.4429976,
+    "lng": 78.4984798,
+    "popularity": 2
+  },
+  {
+    "name": "barkat pura circle",
+    "type": "highway",
+    "lat": 17.392608,
+    "lng": 78.496952,
+    "popularity": 2
+  },
+  {
+    "name": "Jamia Masjid Road",
+    "type": "highway",
+    "lat": 17.3919947,
+    "lng": 78.4578727,
+    "popularity": 2
+  },
+  {
+    "name": "MCEME Circle",
+    "type": "highway",
+    "lat": 17.4833632,
+    "lng": 78.5161943,
+    "popularity": 1
+  },
+  {
+    "name": "Abids to MJ Market Road",
+    "type": "market",
+    "lat": 17.3839148,
+    "lng": 78.4751937,
+    "popularity": 2
+  },
+  {
+    "name": "Abids to MJ Market Road",
+    "type": "market",
+    "lat": 17.3885264,
+    "lng": 78.4762293,
+    "popularity": 2
+  },
+  {
+    "name": "Ajantha Gate Junction",
+    "type": "highway",
+    "lat": 17.387014,
+    "lng": 78.4725124,
+    "popularity": 2
+  },
+  {
+    "name": "Begum Bazar Road",
+    "type": "market",
+    "lat": 17.3746453,
+    "lng": 78.475179,
+    "popularity": 2
+  },
+  {
+    "name": "Begum Bazar Road",
+    "type": "market",
+    "lat": 17.3762044,
+    "lng": 78.4699164,
+    "popularity": 2
+  },
+  {
+    "name": "Charminar Circle",
+    "type": "highway",
+    "lat": 17.36135,
+    "lng": 78.474629,
+    "popularity": 2
+  },
+  {
+    "name": "Chatta Bazar Road",
+    "type": "market",
+    "lat": 17.3690484,
+    "lng": 78.4777821,
+    "popularity": 2
+  },
+  {
+    "name": "comsary bazar",
+    "type": "market",
+    "lat": 17.4658298,
+    "lng": 78.4742503,
+    "popularity": 2
+  },
+  {
+    "name": "Esamia Bazar Rd",
+    "type": "market",
+    "lat": 17.3827778,
+    "lng": 78.4884329,
+    "popularity": 2
+  },
+  {
+    "name": "Esmaniya Bazar Road",
+    "type": "market",
+    "lat": 17.3848972,
+    "lng": 78.4960707,
+    "popularity": 2
+  },
+  {
+    "name": "Gashmandi X Roads",
+    "type": "highway",
+    "lat": 17.4331766,
+    "lng": 78.4931423,
+    "popularity": 2
+  },
+  {
+    "name": "Ghansi Bazar",
+    "type": "market",
+    "lat": 17.3671339,
+    "lng": 78.4709717,
+    "popularity": 2
+  },
+  {
+    "name": "Golkonda Road",
+    "type": "highway",
+    "lat": 17.3958522,
+    "lng": 78.4278488,
+    "popularity": 2
+  },
+  {
+    "name": "Golkonda X Roads",
+    "type": "highway",
+    "lat": 17.4111126,
+    "lng": 78.4980056,
+    "popularity": 2
+  },
+  {
+    "name": "Greenlands Junction",
+    "type": "highway",
+    "lat": 17.4352512,
+    "lng": 78.4553505,
+    "popularity": 2
+  },
+  {
+    "name": "Himayath Nagar Jn",
+    "type": "highway",
+    "lat": 17.4006116,
+    "lng": 78.4881125,
+    "popularity": 2
+  },
+  {
+    "name": "Hindi Maha Vidyalay Jn",
+    "type": "highway",
+    "lat": 17.4013958,
+    "lng": 78.5089472,
+    "popularity": 2
+  },
+  {
+    "name": "Jagdish Market road",
+    "type": "market",
+    "lat": 17.3919914,
+    "lng": 78.4753332,
+    "popularity": 2
+  },
+  {
+    "name": "Jubilee Check Post Jn;Jubilee Hills Checkpost",
+    "type": "highway",
+    "lat": 17.426555,
+    "lng": 78.4155514,
+    "popularity": 2
+  },
+  {
+    "name": "Kattamaisamma Junction",
+    "type": "highway",
+    "lat": 17.4127422,
+    "lng": 78.4783239,
+    "popularity": 2
+  },
+  {
+    "name": "KBR Park Jn",
+    "type": "highway",
+    "lat": 17.4230389,
+    "lng": 78.426448,
+    "popularity": 2
+  },
+  {
+    "name": "khairtabad market road",
+    "type": "market",
+    "lat": 17.412503,
+    "lng": 78.4618418,
+    "popularity": 2
+  },
+  {
+    "name": "KRG TeleCom Pvt.Ltd.",
+    "type": "market",
+    "lat": 17.3866178,
+    "lng": 78.4830179,
+    "popularity": 2
+  },
+  {
+    "name": "Lal Bazar",
+    "type": "market",
+    "lat": 17.4785608,
+    "lng": 78.5110259,
+    "popularity": 2
+  },
+  {
+    "name": "Maitrivanam Junction",
+    "type": "highway",
+    "lat": 17.4352963,
+    "lng": 78.4456334,
+    "popularity": 1
+  },
+  {
+    "name": "Malakpet Market",
+    "type": "market",
+    "lat": 17.3743569,
+    "lng": 78.5032335,
+    "popularity": 1
+  },
+  {
+    "name": "MCH Market road",
+    "type": "market",
+    "lat": 17.4335256,
+    "lng": 78.4489498,
+    "popularity": 1
+  },
+  {
+    "name": "Meena bazar Lane",
+    "type": "market",
+    "lat": 17.3895112,
+    "lng": 78.4769019,
+    "popularity": 1
+  },
+  {
+    "name": "Mir Alam Mandi Road",
+    "type": "market",
+    "lat": 17.3650724,
+    "lng": 78.4795348,
+    "popularity": 1
+  },
+  {
+    "name": "Mir Chowk Police Station",
+    "type": "highway",
+    "lat": 17.3636186,
+    "lng": 78.480489,
+    "popularity": 1
+  },
+  {
+    "name": "Monappa Junction",
+    "type": "highway",
+    "lat": 17.4289507,
+    "lng": 78.4553775,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4021361,
+    "lng": 78.4842358,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4057061,
+    "lng": 78.4955046,
+    "popularity": 1
+  },
+  {
+    "name": "More Megastore",
+    "type": "highway",
+    "lat": 17.4170807,
+    "lng": 78.4534942,
+    "popularity": 1
+  },
+  {
+    "name": "More Super Market",
+    "type": "highway",
+    "lat": 17.4178073,
+    "lng": 78.5192864,
+    "popularity": 1
+  },
+  {
+    "name": "Murgi chowk",
+    "type": "highway",
+    "lat": 17.3608502,
+    "lng": 78.4699088,
+    "popularity": 1
+  },
+  {
+    "name": "Nagarjuna Circle Bus Stop",
+    "type": "highway",
+    "lat": 17.4272928,
+    "lng": 78.4450291,
+    "popularity": 1
+  },
+  {
+    "name": "Nala Bazar Road",
+    "type": "market",
+    "lat": 17.4365227,
+    "lng": 78.4945853,
+    "popularity": 1
+  },
+  {
+    "name": "Nalgonda X Roads",
+    "type": "highway",
+    "lat": 17.3750927,
+    "lng": 78.4984123,
+    "popularity": 1
+  },
+  {
+    "name": "Narayanguda X Roads",
+    "type": "highway",
+    "lat": 17.3983134,
+    "lng": 78.4931872,
+    "popularity": 1
+  },
+  {
+    "name": "Pan Bazar road",
+    "type": "market",
+    "lat": 17.4346068,
+    "lng": 78.4893071,
+    "popularity": 1
+  },
+  {
+    "name": "Paradise X Roads",
+    "type": "highway",
+    "lat": 17.4418622,
+    "lng": 78.4875697,
+    "popularity": 1
+  },
+  {
+    "name": "Patny",
+    "type": "highway",
+    "lat": 17.4404028,
+    "lng": 78.495426,
+    "popularity": 1
+  },
+  {
+    "name": "Patny",
+    "type": "highway",
+    "lat": 17.4456876,
+    "lng": 78.4962671,
+    "popularity": 1
+  },
+  {
+    "name": "Patny X Roads",
+    "type": "highway",
+    "lat": 17.440372,
+    "lng": 78.4953458,
+    "popularity": 1
+  },
+  {
+    "name": "Picket Junction",
+    "type": "highway",
+    "lat": 17.4489946,
+    "lng": 78.4964614,
+    "popularity": 1
+  },
+  {
+    "name": "Ranigunj Jn",
+    "type": "highway",
+    "lat": 17.4329519,
+    "lng": 78.4884095,
+    "popularity": 1
+  },
+  {
+    "name": "Rathifile Bus Stand Jn",
+    "type": "highway",
+    "lat": 17.435032,
+    "lng": 78.5055623,
+    "popularity": 1
+  },
+  {
+    "name": "Regimental Bazar Main Road",
+    "type": "market",
+    "lat": 17.4348489,
+    "lng": 78.5048957,
+    "popularity": 1
+  },
+  {
+    "name": "Road Number 1",
+    "type": "highway",
+    "lat": 17.4183728,
+    "lng": 78.4483344,
+    "popularity": 1
+  },
+  {
+    "name": "Roop Lal Bazar Street",
+    "type": "market",
+    "lat": 17.3496432,
+    "lng": 78.4712133,
+    "popularity": 1
+  },
+  {
+    "name": "Salarjung Bridge",
+    "type": "highway",
+    "lat": 17.375175,
+    "lng": 78.4805857,
+    "popularity": 1
+  },
+  {
+    "name": "Sangeet Crossroads",
+    "type": "highway",
+    "lat": 17.4406788,
+    "lng": 78.5053562,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Vallabhai Patel Chowk",
+    "type": "highway",
+    "lat": 17.4005027,
+    "lng": 78.470276,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Nagar Colony Jn",
+    "type": "highway",
+    "lat": 17.4271293,
+    "lng": 78.4395929,
+    "popularity": 1
+  },
+  {
+    "name": "Sultan Bazar road",
+    "type": "market",
+    "lat": 17.3860245,
+    "lng": 78.4852981,
+    "popularity": 1
+  },
+  {
+    "name": "Super Bazaar",
+    "type": "market",
+    "lat": 17.3724345,
+    "lng": 78.5092099,
+    "popularity": 1
+  },
+  {
+    "name": "Tadbund Junction",
+    "type": "highway",
+    "lat": 17.4568019,
+    "lng": 78.4849664,
+    "popularity": 1
+  },
+  {
+    "name": "Tilak Nagar X Roads",
+    "type": "highway",
+    "lat": 17.3939494,
+    "lng": 78.5108191,
+    "popularity": 1
+  },
+  {
+    "name": "Troop Bazar main road",
+    "type": "market",
+    "lat": 17.3853048,
+    "lng": 78.4777831,
+    "popularity": 1
+  },
+  {
+    "name": "Troop Bazar Rd",
+    "type": "market",
+    "lat": 17.3807447,
+    "lng": 78.4710603,
+    "popularity": 1
+  },
+  {
+    "name": "Troop Bazar Road",
+    "type": "market",
+    "lat": 17.3824241,
+    "lng": 78.4701931,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market Road",
+    "type": "market",
+    "lat": 17.399117,
+    "lng": 78.5026946,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market Road",
+    "type": "market",
+    "lat": 17.4118783,
+    "lng": 78.4616778,
+    "popularity": 1
+  },
+  {
+    "name": "Vidya Nagar Junction",
+    "type": "highway",
+    "lat": 17.4011066,
+    "lng": 78.5088212,
+    "popularity": 1
+  },
+  {
+    "name": "Womens College to Esamia Bazar Road",
+    "type": "market",
+    "lat": 17.3809219,
+    "lng": 78.4917159,
+    "popularity": 1
+  },
+  {
+    "name": "CUT WORKS PANIPAT HANDLOOMS",
+    "type": "market",
+    "lat": 17.3852467,
+    "lng": 78.4701316,
+    "popularity": 1
+  },
+  {
+    "name": "Dinesh Stores",
+    "type": "market",
+    "lat": 17.3865425,
+    "lng": 78.440025,
+    "popularity": 1
+  },
+  {
+    "name": "Distillery Road",
+    "type": "highway",
+    "lat": 17.4329419,
+    "lng": 78.490758,
+    "popularity": 1
+  },
+  {
+    "name": "Khairatabad Market Road",
+    "type": "market",
+    "lat": 17.4106948,
+    "lng": 78.463831,
+    "popularity": 1
+  },
+  {
+    "name": "LUCKNOW CHIKAN",
+    "type": "market",
+    "lat": 17.3848624,
+    "lng": 78.4715085,
+    "popularity": 1
+  },
+  {
+    "name": "Sahifa Masjid Road",
+    "type": "highway",
+    "lat": 17.3761426,
+    "lng": 78.4922664,
+    "popularity": 1
+  },
+  {
+    "name": "Victoria Grain Market",
+    "type": "market",
+    "lat": 17.433671,
+    "lng": 78.4916346,
+    "popularity": 1
+  },
+  {
+    "name": "BVB Jn",
+    "type": "highway",
+    "lat": 17.4191381,
+    "lng": 78.4125369,
+    "popularity": 1
+  },
+  {
+    "name": "Churi Bazaar Road",
+    "type": "market",
+    "lat": 17.3712032,
+    "lng": 78.4637874,
+    "popularity": 1
+  },
+  {
+    "name": "Clock Tower Circle Bus",
+    "type": "highway",
+    "lat": 17.440645,
+    "lng": 78.4971759,
+    "popularity": 1
+  },
+  {
+    "name": "Gowlipura Market Road",
+    "type": "market",
+    "lat": 17.3492508,
+    "lng": 78.4783629,
+    "popularity": 1
+  },
+  {
+    "name": "Hussain Sagar Junction",
+    "type": "highway",
+    "lat": 17.4351829,
+    "lng": 78.465705,
+    "popularity": 1
+  },
+  {
+    "name": "khairtabad market road",
+    "type": "market",
+    "lat": 17.4177399,
+    "lng": 78.4622696,
+    "popularity": 1
+  },
+  {
+    "name": "Lal Bazar",
+    "type": "market",
+    "lat": 17.481109,
+    "lng": 78.5151111,
+    "popularity": 1
+  },
+  {
+    "name": "MOD EARTH - THE BOHO HOUSE",
+    "type": "highway",
+    "lat": 17.4168518,
+    "lng": 78.4316376,
+    "popularity": 1
+  },
+  {
+    "name": "MORE",
+    "type": "highway",
+    "lat": 17.4131673,
+    "lng": 78.4899867,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.430295,
+    "lng": 78.425256,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.4763321,
+    "lng": 78.4986006,
+    "popularity": 1
+  },
+  {
+    "name": "More Super Market",
+    "type": "highway",
+    "lat": 17.4279413,
+    "lng": 78.5173551,
+    "popularity": 1
+  },
+  {
+    "name": "Ramaram",
+    "type": "highway",
+    "lat": 17.3593427,
+    "lng": 78.4433643,
+    "popularity": 1
+  },
+  {
+    "name": "Regimental bazaar main road",
+    "type": "market",
+    "lat": 17.4390256,
+    "lng": 78.4990037,
+    "popularity": 1
+  },
+  {
+    "name": "Regimental Bazar Main Road",
+    "type": "market",
+    "lat": 17.4375286,
+    "lng": 78.4998468,
+    "popularity": 1
+  },
+  {
+    "name": "Rezimental Bazar Street Number 1",
+    "type": "market",
+    "lat": 17.4355434,
+    "lng": 78.5019357,
+    "popularity": 1
+  },
+  {
+    "name": "Road No. 12",
+    "type": "highway",
+    "lat": 17.4145182,
+    "lng": 78.4255184,
+    "popularity": 1
+  },
+  {
+    "name": "Time Square-The Landmark Hotel",
+    "type": "highway",
+    "lat": 17.4405701,
+    "lng": 78.4974861,
+    "popularity": 1
+  },
+  {
+    "name": "Tivoli Jn",
+    "type": "highway",
+    "lat": 17.4488476,
+    "lng": 78.4928348,
+    "popularity": 1
+  },
+  {
+    "name": "Warisguda Chowrastha",
+    "type": "highway",
+    "lat": 17.4198175,
+    "lng": 78.5167118,
+    "popularity": 1
+  },
+  {
+    "name": "Wholesale Market",
+    "type": "market",
+    "lat": 17.4693252,
+    "lng": 78.4948647,
+    "popularity": 1
+  },
+  {
+    "name": "Akbar Bazaar Street",
+    "type": "market",
+    "lat": 17.3733853,
+    "lng": 78.4655726,
+    "popularity": 1
+  },
+  {
+    "name": "Bangladesh Cloth Market Road",
+    "type": "market",
+    "lat": 17.419805,
+    "lng": 78.4958044,
+    "popularity": 1
+  },
+  {
+    "name": "Barkas Market Rd",
+    "type": "market",
+    "lat": 17.3164387,
+    "lng": 78.4839482,
+    "popularity": 1
+  },
+  {
+    "name": "Barkas Market Road",
+    "type": "market",
+    "lat": 17.3166418,
+    "lng": 78.4830255,
+    "popularity": 1
+  },
+  {
+    "name": "Barkathpura Jn",
+    "type": "highway",
+    "lat": 17.3942502,
+    "lng": 78.4949785,
+    "popularity": 1
+  },
+  {
+    "name": "Churi Bazaar Road",
+    "type": "market",
+    "lat": 17.3744548,
+    "lng": 78.4719728,
+    "popularity": 1
+  },
+  {
+    "name": "Ghansi Bazar road",
+    "type": "market",
+    "lat": 17.3669582,
+    "lng": 78.4731648,
+    "popularity": 1
+  },
+  {
+    "name": "gun bazaar road",
+    "type": "market",
+    "lat": 17.4477601,
+    "lng": 78.4754073,
+    "popularity": 1
+  },
+  {
+    "name": "KLNY Rythu Market Road",
+    "type": "market",
+    "lat": 17.4487552,
+    "lng": 78.4419892,
+    "popularity": 1
+  },
+  {
+    "name": "Malakpet Mutton Market Road",
+    "type": "market",
+    "lat": 17.3762493,
+    "lng": 78.5004719,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Galli",
+    "type": "market",
+    "lat": 17.4177126,
+    "lng": 78.4963129,
+    "popularity": 1
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 17.3859065,
+    "lng": 78.4333447,
+    "popularity": 1
+  },
+  {
+    "name": "Market road",
+    "type": "market",
+    "lat": 17.4351937,
+    "lng": 78.4957242,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.446636,
+    "lng": 78.4472569,
+    "popularity": 1
+  },
+  {
+    "name": "mp",
+    "type": "highway",
+    "lat": 17.3615623,
+    "lng": 78.4912292,
+    "popularity": 1
+  },
+  {
+    "name": "Administrative Staff College of India",
+    "type": "attraction",
+    "lat": 17.4152809,
+    "lng": 78.4589815,
+    "popularity": 3
+  },
+  {
+    "name": "British Residency",
+    "type": "attraction",
+    "lat": 17.3836253,
+    "lng": 78.4869643,
+    "popularity": 3
+  },
+  {
+    "name": "Chanchalguda Central Jail",
+    "type": "attraction",
+    "lat": 17.3664439,
+    "lng": 78.4998541,
+    "popularity": 3
+  },
+  {
+    "name": "Errum Manzil Palace",
+    "type": "attraction",
+    "lat": 17.419467,
+    "lng": 78.4546239,
+    "popularity": 3
+  },
+  {
+    "name": "Indira Park",
+    "type": "park",
+    "lat": 17.4141802,
+    "lng": 78.4828461,
+    "popularity": 3
+  },
+  {
+    "name": "Jalagam Vengal Rao Park",
+    "type": "park",
+    "lat": 17.4229881,
+    "lng": 78.4481217,
+    "popularity": 3
+  },
+  {
+    "name": "Lal Bahadur Shastri Stadium",
+    "type": "attraction",
+    "lat": 17.3996658,
+    "lng": 78.472972,
+    "popularity": 3
+  },
+  {
+    "name": "Lumbini Park",
+    "type": "park",
+    "lat": 17.409552,
+    "lng": 78.4728314,
+    "popularity": 3
+  },
+  {
+    "name": "Paigah Tombs",
+    "type": "attraction",
+    "lat": 17.3440862,
+    "lng": 78.5037814,
+    "popularity": 3
+  },
+  {
+    "name": "Hill Fort",
+    "type": "attraction",
+    "lat": 17.4033147,
+    "lng": 78.4738347,
+    "popularity": 3
+  },
+  {
+    "name": "High Court of Telangana",
+    "type": "attraction",
+    "lat": 17.3691653,
+    "lng": 78.4721325,
+    "popularity": 3
+  },
+  {
+    "name": "State Library",
+    "type": "attraction",
+    "lat": 17.3741567,
+    "lng": 78.4782198,
+    "popularity": 3
+  },
+  {
+    "name": "The English and Foreign Languages University (EFLU)",
+    "type": "park",
+    "lat": 17.4240617,
+    "lng": 78.5245005,
+    "popularity": 2
+  },
+  {
+    "name": "Begumpet Hockey Astroturf Stadium",
+    "type": "attraction",
+    "lat": 17.4445119,
+    "lng": 78.478535,
+    "popularity": 2
+  },
+  {
+    "name": "ground",
+    "type": "attraction",
+    "lat": 17.4115548,
+    "lng": 78.5029234,
+    "popularity": 2
+  },
+  {
+    "name": "ground",
+    "type": "attraction",
+    "lat": 17.4220728,
+    "lng": 78.5195814,
+    "popularity": 2
+  },
+  {
+    "name": "Quli Qutub Shah Stadium",
+    "type": "attraction",
+    "lat": 17.3676643,
+    "lng": 78.469766,
+    "popularity": 2
+  },
+  {
+    "name": "Telangana State Archaeology Museum",
+    "type": "museum",
+    "lat": 17.3992311,
+    "lng": 78.4703179,
+    "popularity": 2
+  },
+  {
+    "name": "Kotla Vijayabhaskara Reddy Indoor Stadium",
+    "type": "attraction",
+    "lat": 17.4348583,
+    "lng": 78.4261013,
+    "popularity": 2
+  },
+  {
+    "name": "aq",
+    "type": "attraction",
+    "lat": 17.4181258,
+    "lng": 78.4822357,
+    "popularity": 2
+  },
+  {
+    "name": "Malakpet Race Course",
+    "type": "attraction",
+    "lat": 17.3802897,
+    "lng": 78.5076531,
+    "popularity": 1
+  },
+  {
+    "name": "Rajalingaiah Kabaddi Stadium",
+    "type": "attraction",
+    "lat": 17.3805673,
+    "lng": 78.4411194,
+    "popularity": 1
+  },
+  {
+    "name": "Siddhartha Nagar Indoor Stadium and Cultural centre",
+    "type": "attraction",
+    "lat": 17.4430435,
+    "lng": 78.4328314,
+    "popularity": 1
+  },
+  {
+    "name": "ss stadium",
+    "type": "attraction",
+    "lat": 17.4360685,
+    "lng": 78.5403105,
+    "popularity": 1
   }
 ]

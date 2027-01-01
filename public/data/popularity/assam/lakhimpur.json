@@ -103,5 +103,33 @@
     "lat": 27.2644719,
     "lng": 94.0223145,
     "popularity": 1
+  },
+  {
+    "name": "Style Bazaar",
+    "type": "market",
+    "lat": 27.2357216,
+    "lng": 94.1053001,
+    "popularity": 3
+  },
+  {
+    "name": "Lakhimi Chariali",
+    "type": "highway",
+    "lat": 27.2340177,
+    "lng": 94.1022383,
+    "popularity": 2
+  },
+  {
+    "name": "Daily Bazaar Road",
+    "type": "market",
+    "lat": 27.2351088,
+    "lng": 94.1003944,
+    "popularity": 1
+  },
+  {
+    "name": "Dejoo Market Road",
+    "type": "market",
+    "lat": 27.2603927,
+    "lng": 94.0226064,
+    "popularity": 1
   }
 ]

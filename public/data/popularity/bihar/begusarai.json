@@ -124,5 +124,33 @@
     "lat": 25.624555,
     "lng": 85.9247365,
     "popularity": 1
+  },
+  {
+    "name": "Agapur chwok",
+    "type": "highway",
+    "lat": 25.6061933,
+    "lng": 85.9484715,
+    "popularity": 3
+  },
+  {
+    "name": "phatak Chowk",
+    "type": "highway",
+    "lat": 25.6247137,
+    "lng": 85.9125465,
+    "popularity": 2
+  },
+  {
+    "name": "Samsa chowk",
+    "type": "highway",
+    "lat": 25.623771,
+    "lng": 85.9267016,
+    "popularity": 1
+  },
+  {
+    "name": "Township Stadium",
+    "type": "attraction",
+    "lat": 25.4178772,
+    "lng": 86.1066648,
+    "popularity": 1
   }
 ]

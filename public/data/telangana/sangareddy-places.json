@@ -985,5 +985,124 @@
     "type": "bus_station",
     "name": "sri sai dhaba zahirabad",
     "name_en": null
+  },
+  {
+    "lat": 17.4948943,
+    "lng": 78.315687,
+    "type": "highway",
+    "name": "BHEL Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.5100374,
+    "lng": 78.2962035,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 17.6557869,
+    "lng": 77.7788052,
+    "type": "highway",
+    "name": "Lingampally",
+    "name_en": null
+  },
+  {
+    "lat": 17.6294199,
+    "lng": 78.091715,
+    "type": "market",
+    "name": "SubCentre, Kindi Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 17.5091218,
+    "lng": 78.3004614,
+    "type": "highway",
+    "name": "Beeramguda Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.9080386,
+    "lng": 77.8811239,
+    "type": "market",
+    "name": "govt market yard road",
+    "name_en": null
+  },
+  {
+    "lat": 17.5465024,
+    "lng": 78.2131863,
+    "type": "highway",
+    "name": "Isnapur Cross Roads",
+    "name_en": null
+  },
+  {
+    "lat": 17.9083216,
+    "lng": 77.8818386,
+    "type": "market",
+    "name": "market road",
+    "name_en": null
+  },
+  {
+    "lat": 17.6061721,
+    "lng": 78.0839562,
+    "type": "highway",
+    "name": "More supermarket",
+    "name_en": null
+  },
+  {
+    "lat": 17.5096089,
+    "lng": 78.3178843,
+    "type": "market",
+    "name": "More Supermarket",
+    "name_en": null
+  },
+  {
+    "lat": 17.6197787,
+    "lng": 77.9526102,
+    "type": "highway",
+    "name": "Gandhi chowk",
+    "name_en": null
+  },
+  {
+    "lat": 17.6288749,
+    "lng": 78.0868181,
+    "type": "market",
+    "name": "Friday Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.5506838,
+    "lng": 78.1649446,
+    "type": "highway",
+    "name": "Gandhi Square",
+    "name_en": null
+  },
+  {
+    "lat": 17.6281181,
+    "lng": 78.0853398,
+    "type": "market",
+    "name": "Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.5027799,
+    "lng": 78.2918983,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.4933995,
+    "lng": 78.3086033,
+    "type": "attraction",
+    "name": "Dr B R Ambedkar stadium",
+    "name_en": null
+  },
+  {
+    "lat": 17.6776423,
+    "lng": 77.6127207,
+    "type": "attraction",
+    "name": "Bagareddy Stadium",
+    "name_en": null
   }
 ]

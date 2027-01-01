@@ -117,5 +117,26 @@
     "lat": 24.8240323,
     "lng": 93.9436887,
     "popularity": 1
+  },
+  {
+    "name": "Manipur State Transport - Bus to Moreh",
+    "type": "bus_station",
+    "lat": 24.7955653,
+    "lng": 93.9403237,
+    "popularity": 1
+  },
+  {
+    "name": "Khuman Lampak Main Stadium",
+    "type": "attraction",
+    "lat": 24.8226938,
+    "lng": 93.9523016,
+    "popularity": 3
+  },
+  {
+    "name": "Luwangpokpa Cricket Stadium",
+    "type": "attraction",
+    "lat": 24.8667989,
+    "lng": 93.9233754,
+    "popularity": 2
   }
 ]

@@ -89,5 +89,26 @@
     "lat": 19.0470628,
     "lng": 78.6429728,
     "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 19.0904191,
+    "lng": 78.3400855,
+    "popularity": 2
+  },
+  {
+    "name": "NTR Mini Stadium",
+    "type": "attraction",
+    "lat": 19.0967281,
+    "lng": 78.3420256,
+    "popularity": 3
+  },
+  {
+    "name": "Vasthapur Waterfall",
+    "type": "attraction",
+    "lat": 19.2152093,
+    "lng": 78.4681036,
+    "popularity": 1
   }
 ]

@@ -187,5 +187,222 @@
     "lat": 16.5667,
     "lng": 74.65,
     "popularity": 2
+  },
+  {
+    "name": "Ambedkar Circle",
+    "type": "highway",
+    "lat": 16.7251444,
+    "lng": 75.064888,
+    "popularity": 3
+  },
+  {
+    "name": "Ashoka Circle",
+    "type": "highway",
+    "lat": 15.8626405,
+    "lng": 74.524029,
+    "popularity": 3
+  },
+  {
+    "name": "Belgaum - Panaji Highway",
+    "type": "highway",
+    "lat": 15.8672503,
+    "lng": 74.5109049,
+    "popularity": 3
+  },
+  {
+    "name": "Bogarvase Circle",
+    "type": "highway",
+    "lat": 15.8593118,
+    "lng": 74.5080955,
+    "popularity": 2
+  },
+  {
+    "name": "Goaves Circle",
+    "type": "highway",
+    "lat": 15.8404495,
+    "lng": 74.5088932,
+    "popularity": 2
+  },
+  {
+    "name": "Rani Chennamma Circle",
+    "type": "highway",
+    "lat": 15.8672812,
+    "lng": 74.5117037,
+    "popularity": 2
+  },
+  {
+    "name": "RTO Circle",
+    "type": "highway",
+    "lat": 15.8663149,
+    "lng": 74.5184961,
+    "popularity": 2
+  },
+  {
+    "name": "Nath Pai Circle",
+    "type": "highway",
+    "lat": 15.8396278,
+    "lng": 74.5173998,
+    "popularity": 1
+  },
+  {
+    "name": "Basaveshwar Circle",
+    "type": "highway",
+    "lat": 15.8400649,
+    "lng": 74.5089512,
+    "popularity": 2
+  },
+  {
+    "name": "Chinchini Cross",
+    "type": "highway",
+    "lat": 16.4183514,
+    "lng": 74.5355597,
+    "popularity": 2
+  },
+  {
+    "name": "Dharmaveer Sambhaji Chowk",
+    "type": "highway",
+    "lat": 15.8582912,
+    "lng": 74.5067035,
+    "popularity": 2
+  },
+  {
+    "name": "Gogte Circle",
+    "type": "highway",
+    "lat": 15.8479703,
+    "lng": 74.5069398,
+    "popularity": 1
+  },
+  {
+    "name": "Khade Bazar",
+    "type": "market",
+    "lat": 15.8624504,
+    "lng": 74.5217101,
+    "popularity": 1
+  },
+  {
+    "name": "RTO Cross Chikodi",
+    "type": "highway",
+    "lat": 16.4204005,
+    "lng": 74.5596633,
+    "popularity": 1
+  },
+  {
+    "name": "Sanchayani Circle",
+    "type": "highway",
+    "lat": 15.8581916,
+    "lng": 74.5063406,
+    "popularity": 1
+  },
+  {
+    "name": "Sangolli Rayanna Circle",
+    "type": "highway",
+    "lat": 15.8662923,
+    "lng": 74.5184819,
+    "popularity": 1
+  },
+  {
+    "name": "Shindoli Junction",
+    "type": "highway",
+    "lat": 15.8593423,
+    "lng": 74.5743933,
+    "popularity": 1
+  },
+  {
+    "name": "Uchagaon Cross",
+    "type": "highway",
+    "lat": 15.8760262,
+    "lng": 74.4300955,
+    "popularity": 1
+  },
+  {
+    "name": "Viraj Junction",
+    "type": "highway",
+    "lat": 16.5371295,
+    "lng": 74.3194317,
+    "popularity": 1
+  },
+  {
+    "name": "Bhendi Bazar",
+    "type": "market",
+    "lat": 15.8588373,
+    "lng": 74.5163373,
+    "popularity": 1
+  },
+  {
+    "name": "Khade Bazar",
+    "type": "market",
+    "lat": 15.8612408,
+    "lng": 74.514907,
+    "popularity": 1
+  },
+  {
+    "name": "Pimpal Katta",
+    "type": "highway",
+    "lat": 15.6386365,
+    "lng": 74.5116572,
+    "popularity": 1
+  },
+  {
+    "name": "Shaurya Circle",
+    "type": "highway",
+    "lat": 15.8614567,
+    "lng": 74.4961958,
+    "popularity": 1
+  },
+  {
+    "name": "Bazar Galli",
+    "type": "market",
+    "lat": 15.8392731,
+    "lng": 74.523219,
+    "popularity": 1
+  },
+  {
+    "name": "Tilak Chowk",
+    "type": "highway",
+    "lat": 15.8575168,
+    "lng": 74.5093063,
+    "popularity": 1
+  },
+  {
+    "name": "Belgaum Fort",
+    "type": "attraction",
+    "lat": 15.8580851,
+    "lng": 74.5244721,
+    "popularity": 3
+  },
+  {
+    "name": "Bhojaraja Desai Stadium",
+    "type": "attraction",
+    "lat": 16.7250115,
+    "lng": 75.0580067,
+    "popularity": 2
+  },
+  {
+    "name": "KSCA Stadium",
+    "type": "attraction",
+    "lat": 15.8860294,
+    "lng": 74.5464326,
+    "popularity": 2
+  },
+  {
+    "name": "Kalasa Falls",
+    "type": "attraction",
+    "lat": 15.6789114,
+    "lng": 74.1896746,
+    "popularity": 1
+  },
+  {
+    "name": "Chikhale Waterfalls",
+    "type": "attraction",
+    "lat": 15.6613098,
+    "lng": 74.2543495,
+    "popularity": 1
+  },
+  {
+    "name": "Gokak Falls",
+    "type": "attraction",
+    "lat": 16.1923761,
+    "lng": 74.7769884,
+    "popularity": 1
   }
 ]

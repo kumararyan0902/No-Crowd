@@ -586,5 +586,54 @@
     "type": "bus_station",
     "name": "TGSRTC Bus Stand ,  Chandrugonda",
     "name_en": null
+  },
+  {
+    "lat": 17.556212,
+    "lng": 80.617074,
+    "type": "marketplace",
+    "name": "Vastra Shopping Mall",
+    "name_en": null
+  },
+  {
+    "lat": 17.6700853,
+    "lng": 80.8959697,
+    "type": "highway",
+    "name": "Dr.BR Ambedkar statue",
+    "name_en": null
+  },
+  {
+    "lat": 17.5881675,
+    "lng": 80.3217839,
+    "type": "market",
+    "name": "JAGADAMBA CENTER TO MARKET ROAD",
+    "name_en": null
+  },
+  {
+    "lat": 17.5859106,
+    "lng": 80.3243507,
+    "type": "highway",
+    "name": "Jagdamba Center",
+    "name_en": null
+  },
+  {
+    "lat": 17.5966899,
+    "lng": 80.7021021,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 17.4560547,
+    "lng": 81.1252132,
+    "type": "highway",
+    "name": "Nandipadu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 17.9111806,
+    "lng": 80.79839,
+    "type": "attraction",
+    "name": "Badradri Stadium",
+    "name_en": null
   }
 ]

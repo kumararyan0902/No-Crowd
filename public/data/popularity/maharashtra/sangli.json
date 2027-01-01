@@ -173,5 +173,173 @@
     "lat": 17.0111482,
     "lng": 74.0813155,
     "popularity": 1
+  },
+  {
+    "name": "Market Yard",
+    "type": "market",
+    "lat": 16.8545353,
+    "lng": 74.5859683,
+    "popularity": 3
+  },
+  {
+    "name": "Pushpraj Chowk",
+    "type": "highway",
+    "lat": 16.8540833,
+    "lng": 74.5802174,
+    "popularity": 3
+  },
+  {
+    "name": "Sant Gadgebaba Maharaj Chowk",
+    "type": "highway",
+    "lat": 16.8518599,
+    "lng": 74.5796995,
+    "popularity": 2
+  },
+  {
+    "name": "Walchand Hostel",
+    "type": "market",
+    "lat": 16.8440591,
+    "lng": 74.6035764,
+    "popularity": 2
+  },
+  {
+    "name": "Ashta naka",
+    "type": "highway",
+    "lat": 17.04477,
+    "lng": 74.2688954,
+    "popularity": 2
+  },
+  {
+    "name": "Chinar Circle",
+    "type": "highway",
+    "lat": 16.8454197,
+    "lng": 74.5953722,
+    "popularity": 2
+  },
+  {
+    "name": "Civil Hospital Chowk",
+    "type": "highway",
+    "lat": 16.8535486,
+    "lng": 74.5740637,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chowk Police Station",
+    "type": "highway",
+    "lat": 16.8412131,
+    "lng": 74.6372586,
+    "popularity": 1
+  },
+  {
+    "name": "Khirwade Phata",
+    "type": "highway",
+    "lat": 17.0434375,
+    "lng": 73.9900221,
+    "popularity": 1
+  },
+  {
+    "name": "Market Yard Road",
+    "type": "market",
+    "lat": 16.8275296,
+    "lng": 74.644262,
+    "popularity": 1
+  },
+  {
+    "name": "Patel Chowk",
+    "type": "highway",
+    "lat": 16.8618606,
+    "lng": 74.5657506,
+    "popularity": 1
+  },
+  {
+    "name": "PETH NAKA",
+    "type": "highway",
+    "lat": 17.0580692,
+    "lng": 74.2317937,
+    "popularity": 1
+  },
+  {
+    "name": "Rajan Khot Chowk",
+    "type": "highway",
+    "lat": 16.8561309,
+    "lng": 74.5622017,
+    "popularity": 1
+  },
+  {
+    "name": "Shastri Chowk",
+    "type": "highway",
+    "lat": 16.8134404,
+    "lng": 74.6478975,
+    "popularity": 1
+  },
+  {
+    "name": "Shendgewadi Phata",
+    "type": "highway",
+    "lat": 17.0474272,
+    "lng": 73.9885853,
+    "popularity": 1
+  },
+  {
+    "name": "Hasara Chowk",
+    "type": "highway",
+    "lat": 16.8385228,
+    "lng": 74.5877948,
+    "popularity": 1
+  },
+  {
+    "name": "Swarajya Chowk",
+    "type": "highway",
+    "lat": 16.8450255,
+    "lng": 74.5685339,
+    "popularity": 1
+  },
+  {
+    "name": "Amba Chowk",
+    "type": "highway",
+    "lat": 16.8749509,
+    "lng": 74.6022065,
+    "popularity": 1
+  },
+  {
+    "name": "Panchshil Chowk",
+    "type": "highway",
+    "lat": 16.8173999,
+    "lng": 74.6501899,
+    "popularity": 1
+  },
+  {
+    "name": "Yashvant Nagar Chowk",
+    "type": "highway",
+    "lat": 16.8750314,
+    "lng": 74.5999388,
+    "popularity": 1
+  },
+  {
+    "name": "Machhindragad",
+    "type": "attraction",
+    "lat": 17.163955,
+    "lng": 74.2687897,
+    "popularity": 3
+  },
+  {
+    "name": "Shivaji Stadium",
+    "type": "attraction",
+    "lat": 16.8210461,
+    "lng": 74.6421431,
+    "popularity": 2
+  },
+  {
+    "name": "Tarun Bharat Stadium",
+    "type": "attraction",
+    "lat": 16.8582961,
+    "lng": 74.5633582,
+    "popularity": 2
+  },
+  {
+    "name": "Indoor Stadium",
+    "type": "attraction",
+    "lat": 17.0522849,
+    "lng": 74.272663,
+    "popularity": 1
   }
 ]

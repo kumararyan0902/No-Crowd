@@ -47,5 +47,19 @@
     "lat": 26.4376334,
     "lng": 84.3949548,
     "popularity": 1
+  },
+  {
+    "name": "Banjari More Bus Stand",
+    "type": "highway",
+    "lat": 26.4719519,
+    "lng": 84.4346647,
+    "popularity": 3
+  },
+  {
+    "name": "MINZ",
+    "type": "attraction",
+    "lat": 26.4677263,
+    "lng": 84.4413494,
+    "popularity": 1
   }
 ]

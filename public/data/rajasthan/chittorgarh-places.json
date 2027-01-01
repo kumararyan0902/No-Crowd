@@ -425,5 +425,40 @@
     "type": "place_of_worship",
     "name": "Tulja Bhavani Temple",
     "name_en": null
+  },
+  {
+    "lat": 24.6079848,
+    "lng": 74.299147,
+    "type": "highway",
+    "name": "Mangalwad Choraha",
+    "name_en": null
+  },
+  {
+    "lat": 24.6625263,
+    "lng": 74.3988881,
+    "type": "highway",
+    "name": "Bhakt Meera Bai Circle",
+    "name_en": null
+  },
+  {
+    "lat": 24.8878265,
+    "lng": 74.645124,
+    "type": "attraction",
+    "name": "Victory Tower",
+    "name_en": null
+  },
+  {
+    "lat": 25.0949511,
+    "lng": 75.1719099,
+    "type": "attraction",
+    "name": "Menal Falls",
+    "name_en": null
+  },
+  {
+    "lat": 24.9305823,
+    "lng": 75.5720397,
+    "type": "attraction",
+    "name": "Chudiya Falls",
+    "name_en": null
   }
 ]

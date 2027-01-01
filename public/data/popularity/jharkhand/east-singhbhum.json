@@ -166,5 +166,96 @@
     "lat": 22.8023606,
     "lng": 86.2020962,
     "popularity": 1
+  },
+  {
+    "name": "Mango chowk",
+    "type": "highway",
+    "lat": 22.8203668,
+    "lng": 86.2123962,
+    "popularity": 3
+  },
+  {
+    "name": "KALIMATI ROAD",
+    "type": "highway",
+    "lat": 22.7710189,
+    "lng": 86.2006281,
+    "popularity": 2
+  },
+  {
+    "name": "jugsalai golchakkar",
+    "type": "highway",
+    "lat": 22.777533,
+    "lng": 86.1865935,
+    "popularity": 2
+  },
+  {
+    "name": "Kharkai Link Road",
+    "type": "highway",
+    "lat": 22.7952891,
+    "lng": 86.1795828,
+    "popularity": 2
+  },
+  {
+    "name": "Sakchi",
+    "type": "market",
+    "lat": 22.8062935,
+    "lng": 86.2081826,
+    "popularity": 1
+  },
+  {
+    "name": "Subarnrekha Link Road",
+    "type": "highway",
+    "lat": 22.8115538,
+    "lng": 86.2013872,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market Bistupur",
+    "type": "market",
+    "lat": 22.7928658,
+    "lng": 86.1863396,
+    "popularity": 1
+  },
+  {
+    "name": "Baridih Chowk",
+    "type": "highway",
+    "lat": 22.795936,
+    "lng": 86.2438602,
+    "popularity": 1
+  },
+  {
+    "name": "Bata chowk",
+    "type": "highway",
+    "lat": 22.7761243,
+    "lng": 86.1857179,
+    "popularity": 1
+  },
+  {
+    "name": "Inner Circle Road",
+    "type": "highway",
+    "lat": 22.7994077,
+    "lng": 86.1813917,
+    "popularity": 1
+  },
+  {
+    "name": "JRD Tata Sports Complex Stadium",
+    "type": "attraction",
+    "lat": 22.8060124,
+    "lng": 86.1935338,
+    "popularity": 3
+  },
+  {
+    "name": "Keenan Stadium",
+    "type": "attraction",
+    "lat": 22.8057781,
+    "lng": 86.1915212,
+    "popularity": 2
+  },
+  {
+    "name": "Sumant Moolgaokar Stadium",
+    "type": "attraction",
+    "lat": 22.7761928,
+    "lng": 86.2537919,
+    "popularity": 1
   }
 ]

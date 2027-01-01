@@ -173,5 +173,96 @@
     "lat": 13.368477,
     "lng": 77.6838938,
     "popularity": 1
+  },
+  {
+    "name": "Town Circle",
+    "type": "highway",
+    "lat": 13.6096622,
+    "lng": 77.5186149,
+    "popularity": 3
+  },
+  {
+    "name": "Bangalore Circle",
+    "type": "highway",
+    "lat": 13.6085209,
+    "lng": 77.5169575,
+    "popularity": 3
+  },
+  {
+    "name": "BB Cross",
+    "type": "highway",
+    "lat": 13.6433891,
+    "lng": 77.5424099,
+    "popularity": 2
+  },
+  {
+    "name": "Estate Cross",
+    "type": "highway",
+    "lat": 13.6487636,
+    "lng": 77.5460746,
+    "popularity": 2
+  },
+  {
+    "name": "H Cross",
+    "type": "highway",
+    "lat": 13.2426374,
+    "lng": 77.9303912,
+    "popularity": 2
+  },
+  {
+    "name": "Jangamakote circle Flag point",
+    "type": "highway",
+    "lat": 13.2620458,
+    "lng": 77.8466345,
+    "popularity": 2
+  },
+  {
+    "name": "Kaiwara Cross",
+    "type": "highway",
+    "lat": 13.3269299,
+    "lng": 77.9925317,
+    "popularity": 1
+  },
+  {
+    "name": "MG Circle",
+    "type": "highway",
+    "lat": 13.6101595,
+    "lng": 77.5172308,
+    "popularity": 1
+  },
+  {
+    "name": "Mini Vidhana Soudha Junction",
+    "type": "highway",
+    "lat": 13.5725924,
+    "lng": 77.5090728,
+    "popularity": 1
+  },
+  {
+    "name": "Old RTO Junction",
+    "type": "highway",
+    "lat": 13.6386067,
+    "lng": 77.5172711,
+    "popularity": 1
+  },
+  {
+    "name": "SH-94 Junction",
+    "type": "highway",
+    "lat": 13.6630331,
+    "lng": 77.5879742,
+    "popularity": 1
+  },
+  {
+    "name": "Thondebhavi Junction",
+    "type": "highway",
+    "lat": 13.503709,
+    "lng": 77.5150593,
+    "popularity": 1
+  },
+  {
+    "name": "Jhansi Rani Lakshmi Bai Stadium",
+    "type": "attraction",
+    "lat": 13.399332,
+    "lng": 78.0524471,
+    "popularity": 1
   }
 ]

@@ -124,5 +124,61 @@
     "lat": 24.7883088,
     "lng": 93.0245268,
     "popularity": 1
+  },
+  {
+    "name": "NH53",
+    "type": "highway",
+    "lat": 24.8312196,
+    "lng": 92.8019701,
+    "popularity": 2
+  },
+  {
+    "name": "Amul point",
+    "type": "highway",
+    "lat": 24.6842862,
+    "lng": 92.7491911,
+    "popularity": 2
+  },
+  {
+    "name": "Assam university Main Gate",
+    "type": "highway",
+    "lat": 24.6919729,
+    "lng": 92.7512254,
+    "popularity": 2
+  },
+  {
+    "name": "Bhowal Point",
+    "type": "highway",
+    "lat": 24.8258471,
+    "lng": 92.8003912,
+    "popularity": 1
+  },
+  {
+    "name": "Capital Point",
+    "type": "highway",
+    "lat": 24.8314406,
+    "lng": 92.8007162,
+    "popularity": 1
+  },
+  {
+    "name": "gumrah Bazar",
+    "type": "highway",
+    "lat": 24.9784731,
+    "lng": 92.5206435,
+    "popularity": 1
+  },
+  {
+    "name": "U point",
+    "type": "highway",
+    "lat": 24.6877152,
+    "lng": 92.7498007,
+    "popularity": 1
+  },
+  {
+    "name": "District Sports Association Stadium",
+    "type": "attraction",
+    "lat": 24.8296888,
+    "lng": 92.7987665,
+    "popularity": 3
   }
 ]

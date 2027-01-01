@@ -649,5 +649,47 @@
     "type": "market",
     "name": "noorie wedding shop",
     "name_en": null
+  },
+  {
+    "lat": 17.6515111,
+    "lng": 79.6021378,
+    "type": "highway",
+    "name": "R&B Junction Colony",
+    "name_en": null
+  },
+  {
+    "lat": 17.6998029,
+    "lng": 79.4955794,
+    "type": "market",
+    "name": "JS Retail area",
+    "name_en": null
+  },
+  {
+    "lat": 17.987226,
+    "lng": 79.5991441,
+    "type": "market",
+    "name": "Mandi Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 17.9848929,
+    "lng": 79.5972009,
+    "type": "market",
+    "name": "Mandi Bazar Rd",
+    "name_en": null
+  },
+  {
+    "lat": 17.7026019,
+    "lng": 79.5002422,
+    "type": "attraction",
+    "name": "CRICKET STADIUM",
+    "name_en": null
+  },
+  {
+    "lat": 17.7025794,
+    "lng": 79.4986616,
+    "type": "attraction",
+    "name": "SHEKAR CRICKET STADIUM",
+    "name_en": null
   }
 ]

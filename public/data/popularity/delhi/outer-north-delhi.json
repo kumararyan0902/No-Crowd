@@ -89,5 +89,187 @@
     "lat": 28.8315334,
     "lng": 77.0074964,
     "popularity": 1
+  },
+  {
+    "name": "Ghevra",
+    "type": "station",
+    "lat": 28.6913435,
+    "lng": 76.9977711,
+    "popularity": 3
+  },
+  {
+    "name": "Nangloi",
+    "type": "station",
+    "lat": 28.6862813,
+    "lng": 77.0573608,
+    "popularity": 3
+  },
+  {
+    "name": "Auchandi Border",
+    "type": "highway",
+    "lat": 28.8290555,
+    "lng": 76.988396,
+    "popularity": 2
+  },
+  {
+    "name": "Bawana Chowk",
+    "type": "highway",
+    "lat": 28.8000985,
+    "lng": 77.0354657,
+    "popularity": 2
+  },
+  {
+    "name": "Bawana Chowk Bus Stand",
+    "type": "highway",
+    "lat": 28.7995194,
+    "lng": 77.0353524,
+    "popularity": 2
+  },
+  {
+    "name": "Ghevra Mod",
+    "type": "highway",
+    "lat": 28.6857251,
+    "lng": 76.9944883,
+    "popularity": 2
+  },
+  {
+    "name": "Harewali Mod",
+    "type": "highway",
+    "lat": 28.8185866,
+    "lng": 77.0027781,
+    "popularity": 2
+  },
+  {
+    "name": "Harewali Mod / Harewali Crossing",
+    "type": "highway",
+    "lat": 28.818522,
+    "lng": 77.0027552,
+    "popularity": 2
+  },
+  {
+    "name": "Nangal Mod",
+    "type": "highway",
+    "lat": 28.8116476,
+    "lng": 77.0108712,
+    "popularity": 2
+  },
+  {
+    "name": "Shani Bazar Road",
+    "type": "market",
+    "lat": 28.6655449,
+    "lng": 77.0606646,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Bazar Road",
+    "type": "market",
+    "lat": 28.6656538,
+    "lng": 77.0538461,
+    "popularity": 1
+  },
+  {
+    "name": "Narela Mandi",
+    "type": "market",
+    "lat": 28.8465675,
+    "lng": 77.0875528,
+    "popularity": 1
+  },
+  {
+    "name": "Narela Mandi Extn",
+    "type": "market",
+    "lat": 28.8438505,
+    "lng": 77.0883755,
+    "popularity": 1
+  },
+  {
+    "name": "Friday Market road",
+    "type": "market",
+    "lat": 28.7074995,
+    "lng": 77.0721213,
+    "popularity": 1
+  },
+  {
+    "name": "Ghevra Main Chowk",
+    "type": "highway",
+    "lat": 28.6963158,
+    "lng": 76.9978217,
+    "popularity": 1
+  },
+  {
+    "name": "Kanjhawala Chowk",
+    "type": "highway",
+    "lat": 28.7377129,
+    "lng": 77.0075389,
+    "popularity": 1
+  },
+  {
+    "name": "Mangal Bazaar road",
+    "type": "market",
+    "lat": 28.7216392,
+    "lng": 77.0660255,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Bazar Road",
+    "type": "market",
+    "lat": 28.7045208,
+    "lng": 77.0851291,
+    "popularity": 1
+  },
+  {
+    "name": "Sunday Bazaar road",
+    "type": "market",
+    "lat": 28.7096177,
+    "lng": 77.0723188,
+    "popularity": 1
+  },
+  {
+    "name": "Budh Bazar road",
+    "type": "market",
+    "lat": 28.7065023,
+    "lng": 77.0634507,
+    "popularity": 1
+  },
+  {
+    "name": "Budh Bazar road",
+    "type": "market",
+    "lat": 28.726501,
+    "lng": 77.0603247,
+    "popularity": 1
+  },
+  {
+    "name": "Choudhary Ramdev Chowk",
+    "type": "highway",
+    "lat": 28.8581149,
+    "lng": 77.0933442,
+    "popularity": 1
+  },
+  {
+    "name": "Shani Bazar road",
+    "type": "market",
+    "lat": 28.6691495,
+    "lng": 77.0745568,
+    "popularity": 1
+  },
+  {
+    "name": "Barwala Cricket Stadium",
+    "type": "attraction",
+    "lat": 28.7697587,
+    "lng": 77.061632,
+    "popularity": 3
+  },
+  {
+    "name": "Rajiv Gandhi Stadium (Bawana, Delhi)",
+    "type": "attraction",
+    "lat": 28.8020808,
+    "lng": 77.0284361,
+    "popularity": 2
+  },
+  {
+    "name": "Mini Stadium",
+    "type": "attraction",
+    "lat": 28.7956636,
+    "lng": 77.1376879,
+    "popularity": 1
   }
 ]

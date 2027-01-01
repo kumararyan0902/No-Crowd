@@ -75,5 +75,40 @@
     "lat": 33.0510931,
     "lng": 74.6436576,
     "popularity": 1
+  },
+  {
+    "name": "Main Bazaar",
+    "type": "market",
+    "lat": 32.9925227,
+    "lng": 74.9328579,
+    "popularity": 1
+  },
+  {
+    "name": "Upper Bazaar",
+    "type": "market",
+    "lat": 32.994211,
+    "lng": 74.9357555,
+    "popularity": 1
+  },
+  {
+    "name": "Bhimgarh Fort",
+    "type": "attraction",
+    "lat": 33.0773276,
+    "lng": 74.8337639,
+    "popularity": 3
+  },
+  {
+    "name": "Katra Cricket Stadium",
+    "type": "attraction",
+    "lat": 32.9910295,
+    "lng": 74.9254856,
+    "popularity": 2
+  },
+  {
+    "name": "Siarh Baba Waterfalls",
+    "type": "attraction",
+    "lat": 33.1139383,
+    "lng": 74.7876692,
+    "popularity": 1
   }
 ]

@@ -271,5 +271,61 @@
     "type": "station",
     "name": "Sethal",
     "name_en": null
+  },
+  {
+    "lat": 28.3485463,
+    "lng": 79.4202636,
+    "type": "highway",
+    "name": "Chowki Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 28.3551165,
+    "lng": 79.4178288,
+    "type": "highway",
+    "name": "Patel Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.3639341,
+    "lng": 79.4150377,
+    "type": "highway",
+    "name": "Kutubkhana",
+    "name_en": null
+  },
+  {
+    "lat": 28.3905102,
+    "lng": 79.4405671,
+    "type": "market",
+    "name": "mandi samiti gate",
+    "name_en": null
+  },
+  {
+    "lat": 28.3893375,
+    "lng": 79.4381441,
+    "type": "market",
+    "name": "Mandi Samiti Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.3974678,
+    "lng": 79.4437858,
+    "type": "market",
+    "name": "Mandi Samiti Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.4072433,
+    "lng": 79.4612794,
+    "type": "market",
+    "name": "Mandi Samiti Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.3660388,
+    "lng": 79.4077401,
+    "type": "market",
+    "name": "Bara Bazar Road",
+    "name_en": null
   }
 ]

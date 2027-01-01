@@ -369,5 +369,40 @@
     "type": "place_of_worship",
     "name": "Temple",
     "name_en": null
+  },
+  {
+    "lat": 27.2000556,
+    "lng": 73.7265537,
+    "type": "highway",
+    "name": "Collectorate Shri Ram Circle",
+    "name_en": null
+  },
+  {
+    "lat": 27.2001406,
+    "lng": 73.7253084,
+    "type": "highway",
+    "name": "Nagaur Railway Circle",
+    "name_en": null
+  },
+  {
+    "lat": 27.1361797,
+    "lng": 73.74121,
+    "type": "highway",
+    "name": "Ramsiya",
+    "name_en": null
+  },
+  {
+    "lat": 27.2037754,
+    "lng": 73.723076,
+    "type": "highway",
+    "name": "Sugan Singh Circle",
+    "name_en": null
+  },
+  {
+    "lat": 27.1881518,
+    "lng": 73.7441927,
+    "type": "attraction",
+    "name": "Nagaur Stadium",
+    "name_en": null
   }
 ]

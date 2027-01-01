@@ -222,5 +222,593 @@
     "lat": 30.8571597,
     "lng": 75.8955908,
     "popularity": 1
+  },
+  {
+    "name": "Aarti Chowk",
+    "type": "highway",
+    "lat": 30.9004224,
+    "lng": 75.826866,
+    "popularity": 3
+  },
+  {
+    "name": "Books Market Parking",
+    "type": "market",
+    "lat": 30.9165147,
+    "lng": 75.8516408,
+    "popularity": 3
+  },
+  {
+    "name": "Gill Bypass",
+    "type": "highway",
+    "lat": 30.8491109,
+    "lng": 75.860204,
+    "popularity": 3
+  },
+  {
+    "name": "Sabzi Mandi",
+    "type": "market",
+    "lat": 30.8495473,
+    "lng": 75.8608962,
+    "popularity": 3
+  },
+  {
+    "name": "ARORA Lights",
+    "type": "highway",
+    "lat": 30.8749518,
+    "lng": 75.8590084,
+    "popularity": 3
+  },
+  {
+    "name": "Bhaibala Chowk",
+    "type": "highway",
+    "lat": 30.9020766,
+    "lng": 75.8320156,
+    "popularity": 2
+  },
+  {
+    "name": "Bhaiwala Chowk",
+    "type": "highway",
+    "lat": 30.9021139,
+    "lng": 75.8321147,
+    "popularity": 2
+  },
+  {
+    "name": "Books Market",
+    "type": "market",
+    "lat": 30.9160337,
+    "lng": 75.8521026,
+    "popularity": 2
+  },
+  {
+    "name": "Chaura Bazaar Road",
+    "type": "market",
+    "lat": 30.8360683,
+    "lng": 76.1895123,
+    "popularity": 2
+  },
+  {
+    "name": "Dana Mandi Road",
+    "type": "market",
+    "lat": 30.7229921,
+    "lng": 75.6345757,
+    "popularity": 2
+  },
+  {
+    "name": "Dana Mandi Road",
+    "type": "market",
+    "lat": 30.879861,
+    "lng": 75.8417285,
+    "popularity": 2
+  },
+  {
+    "name": "Dana Mandi Road",
+    "type": "market",
+    "lat": 30.8865749,
+    "lng": 75.8245158,
+    "popularity": 2
+  },
+  {
+    "name": "Dholewal Chowk",
+    "type": "highway",
+    "lat": 30.8942551,
+    "lng": 75.8697313,
+    "popularity": 2
+  },
+  {
+    "name": "Falahi Junction",
+    "type": "highway",
+    "lat": 30.7783963,
+    "lng": 75.8551989,
+    "popularity": 2
+  },
+  {
+    "name": "garg market road",
+    "type": "market",
+    "lat": 30.8355736,
+    "lng": 76.1903954,
+    "popularity": 2
+  },
+  {
+    "name": "Hari Singh Nalwa Chowk",
+    "type": "highway",
+    "lat": 30.6566841,
+    "lng": 75.5998881,
+    "popularity": 2
+  },
+  {
+    "name": "Hero Bakery Chowk",
+    "type": "highway",
+    "lat": 30.891133,
+    "lng": 75.828263,
+    "popularity": 2
+  },
+  {
+    "name": "Jagraon Pull",
+    "type": "highway",
+    "lat": 30.908924,
+    "lng": 75.8516006,
+    "popularity": 2
+  },
+  {
+    "name": "Jamalpur Chowk",
+    "type": "highway",
+    "lat": 30.9010225,
+    "lng": 75.9095265,
+    "popularity": 2
+  },
+  {
+    "name": "Main MArket",
+    "type": "market",
+    "lat": 30.8899644,
+    "lng": 75.8664985,
+    "popularity": 2
+  },
+  {
+    "name": "Main Market Ram Nagar",
+    "type": "market",
+    "lat": 30.8867712,
+    "lng": 75.87067,
+    "popularity": 2
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 30.8446101,
+    "lng": 75.8811126,
+    "popularity": 2
+  },
+  {
+    "name": "Mata Rani Bazaar",
+    "type": "market",
+    "lat": 30.9183321,
+    "lng": 75.8500585,
+    "popularity": 2
+  },
+  {
+    "name": "Pakora Junction",
+    "type": "highway",
+    "lat": 30.7775118,
+    "lng": 75.854766,
+    "popularity": 2
+  },
+  {
+    "name": "Service Road",
+    "type": "highway",
+    "lat": 30.9366214,
+    "lng": 75.8380345,
+    "popularity": 2
+  },
+  {
+    "name": "Sher Shah Suri Marg - GT Road",
+    "type": "highway",
+    "lat": 30.8914943,
+    "lng": 75.8841245,
+    "popularity": 2
+  },
+  {
+    "name": "Sher Shah Suri Marg - GT Road",
+    "type": "highway",
+    "lat": 30.936652,
+    "lng": 75.8385444,
+    "popularity": 2
+  },
+  {
+    "name": "Sherpur Chowk",
+    "type": "highway",
+    "lat": 30.8852062,
+    "lng": 75.8870772,
+    "popularity": 2
+  },
+  {
+    "name": "Talwandi Bazar Street",
+    "type": "market",
+    "lat": 30.6481583,
+    "lng": 75.6000322,
+    "popularity": 1
+  },
+  {
+    "name": "Fountain Chowk",
+    "type": "highway",
+    "lat": 30.9137541,
+    "lng": 75.8401971,
+    "popularity": 1
+  },
+  {
+    "name": "Baba Than Singh Chowk",
+    "type": "highway",
+    "lat": 30.914344,
+    "lng": 75.8662932,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagwan Chownk",
+    "type": "highway",
+    "lat": 30.8825134,
+    "lng": 75.8664436,
+    "popularity": 1
+  },
+  {
+    "name": "bhagwan chowk",
+    "type": "highway",
+    "lat": 30.882717,
+    "lng": 75.8666334,
+    "popularity": 1
+  },
+  {
+    "name": "Chaura Bazar Road",
+    "type": "market",
+    "lat": 30.9173355,
+    "lng": 75.8524502,
+    "popularity": 1
+  },
+  {
+    "name": "Committee Bazar Street",
+    "type": "market",
+    "lat": 30.64733,
+    "lng": 75.6021443,
+    "popularity": 1
+  },
+  {
+    "name": "Daba Chowk",
+    "type": "highway",
+    "lat": 30.8702641,
+    "lng": 75.8669044,
+    "popularity": 1
+  },
+  {
+    "name": "Dana Mandi Road",
+    "type": "market",
+    "lat": 30.6027617,
+    "lng": 75.6534751,
+    "popularity": 1
+  },
+  {
+    "name": "Dana Mandi Road",
+    "type": "market",
+    "lat": 30.6696523,
+    "lng": 75.4525601,
+    "popularity": 1
+  },
+  {
+    "name": "Electric Market",
+    "type": "market",
+    "lat": 30.9164236,
+    "lng": 75.8531111,
+    "popularity": 1
+  },
+  {
+    "name": "Electric Market",
+    "type": "market",
+    "lat": 30.9164592,
+    "lng": 75.8601444,
+    "popularity": 1
+  },
+  {
+    "name": "Gaushala Chowk",
+    "type": "highway",
+    "lat": 30.9178517,
+    "lng": 75.8666146,
+    "popularity": 1
+  },
+  {
+    "name": "Ghwadi-Bhutta Intersection",
+    "type": "highway",
+    "lat": 30.7758102,
+    "lng": 75.8969725,
+    "popularity": 1
+  },
+  {
+    "name": "Gol Market Road",
+    "type": "market",
+    "lat": 30.8952954,
+    "lng": 75.907863,
+    "popularity": 1
+  },
+  {
+    "name": "Gold bazaar",
+    "type": "market",
+    "lat": 30.8391692,
+    "lng": 75.9736927,
+    "popularity": 1
+  },
+  {
+    "name": "Gulati Chowk",
+    "type": "highway",
+    "lat": 30.8883016,
+    "lng": 75.8402513,
+    "popularity": 1
+  },
+  {
+    "name": "Gurh Mandi",
+    "type": "market",
+    "lat": 30.9159056,
+    "lng": 75.8544747,
+    "popularity": 1
+  },
+  {
+    "name": "Ittan Wala Chowk",
+    "type": "highway",
+    "lat": 30.8747767,
+    "lng": 75.8670412,
+    "popularity": 1
+  },
+  {
+    "name": "Jasa Singh Ramgarhia Chowk",
+    "type": "highway",
+    "lat": 30.8858865,
+    "lng": 75.8636273,
+    "popularity": 1
+  },
+  {
+    "name": "Kambal Market",
+    "type": "market",
+    "lat": 30.9147082,
+    "lng": 75.85441,
+    "popularity": 1
+  },
+  {
+    "name": "Karim Pura Bazar",
+    "type": "market",
+    "lat": 30.9098004,
+    "lng": 75.8536444,
+    "popularity": 1
+  },
+  {
+    "name": "Kesarganj Mandi",
+    "type": "market",
+    "lat": 30.914563,
+    "lng": 75.8530863,
+    "popularity": 1
+  },
+  {
+    "name": "Khwaja Kothi chowk",
+    "type": "highway",
+    "lat": 30.914445,
+    "lng": 75.8609654,
+    "popularity": 1
+  },
+  {
+    "name": "Kutba Bazar Street",
+    "type": "market",
+    "lat": 30.6457947,
+    "lng": 75.6007127,
+    "popularity": 1
+  },
+  {
+    "name": "Lakkar Bazar",
+    "type": "market",
+    "lat": 30.9121164,
+    "lng": 75.8582827,
+    "popularity": 1
+  },
+  {
+    "name": "Main Circle Barwala",
+    "type": "highway",
+    "lat": 30.8474674,
+    "lng": 76.0251897,
+    "popularity": 1
+  },
+  {
+    "name": "MAIN MARKET BHAGWAN CHOWK ROAD",
+    "type": "market",
+    "lat": 30.8806122,
+    "lng": 75.8664725,
+    "popularity": 1
+  },
+  {
+    "name": "Old Grain Market Road",
+    "type": "market",
+    "lat": 30.7951105,
+    "lng": 75.4731483,
+    "popularity": 1
+  },
+  {
+    "name": "Phullanwal Chowk",
+    "type": "highway",
+    "lat": 30.8713077,
+    "lng": 75.8130498,
+    "popularity": 1
+  },
+  {
+    "name": "Saban Bazaar",
+    "type": "market",
+    "lat": 30.913248,
+    "lng": 75.8537135,
+    "popularity": 1
+  },
+  {
+    "name": "Thana Bazar Street",
+    "type": "market",
+    "lat": 30.646667,
+    "lng": 75.5989877,
+    "popularity": 1
+  },
+  {
+    "name": "Trunk Bazar",
+    "type": "market",
+    "lat": 30.9143247,
+    "lng": 75.857394,
+    "popularity": 1
+  },
+  {
+    "name": "Wool Bazar",
+    "type": "market",
+    "lat": 30.9123607,
+    "lng": 75.8564239,
+    "popularity": 1
+  },
+  {
+    "name": "Doraha Sarai",
+    "type": "attraction",
+    "lat": 30.7981463,
+    "lng": 76.021658,
+    "popularity": 3
+  },
+  {
+    "name": "PAU Athletic Track",
+    "type": "attraction",
+    "lat": 30.8977632,
+    "lng": 75.8145205,
+    "popularity": 3
+  },
+  {
+    "name": "Sran Lashkari Khan",
+    "type": "attraction",
+    "lat": 30.7549271,
+    "lng": 76.0900954,
+    "popularity": 3
+  },
+  {
+    "name": "Gym cum Stadium",
+    "type": "attraction",
+    "lat": 30.8656271,
+    "lng": 76.2802633,
+    "popularity": 3
+  },
+  {
+    "name": "Bassian Grounds",
+    "type": "attraction",
+    "lat": 30.6561205,
+    "lng": 75.5426667,
+    "popularity": 2
+  },
+  {
+    "name": "Kalgidhar Stadium",
+    "type": "attraction",
+    "lat": 30.7009642,
+    "lng": 75.5207393,
+    "popularity": 2
+  },
+  {
+    "name": "GHG College Ground",
+    "type": "attraction",
+    "lat": 30.7731383,
+    "lng": 75.6517755,
+    "popularity": 1
+  },
+  {
+    "name": "GNDP Hockey Ground",
+    "type": "attraction",
+    "lat": 30.8575627,
+    "lng": 75.8634123,
+    "popularity": 1
+  },
+  {
+    "name": "Ground",
+    "type": "attraction",
+    "lat": 30.6695516,
+    "lng": 75.7961629,
+    "popularity": 1
+  },
+  {
+    "name": "Guru Gobind Singh Stadium",
+    "type": "attraction",
+    "lat": 30.6587014,
+    "lng": 75.592822,
+    "popularity": 1
+  },
+  {
+    "name": "Latala Sports Stadium",
+    "type": "attraction",
+    "lat": 30.6852765,
+    "lng": 75.7598604,
+    "popularity": 1
+  },
+  {
+    "name": "Nathowal Grounds",
+    "type": "attraction",
+    "lat": 30.6197897,
+    "lng": 75.5215861,
+    "popularity": 1
+  },
+  {
+    "name": "Playground",
+    "type": "attraction",
+    "lat": 30.6326957,
+    "lng": 75.5384466,
+    "popularity": 1
+  },
+  {
+    "name": "School Ground",
+    "type": "attraction",
+    "lat": 30.7071071,
+    "lng": 75.7131996,
+    "popularity": 1
+  },
+  {
+    "name": "Shaheed Kartar Singh Sarabha Stadium",
+    "type": "attraction",
+    "lat": 30.7528076,
+    "lng": 75.7000051,
+    "popularity": 1
+  },
+  {
+    "name": "Sports Ground",
+    "type": "attraction",
+    "lat": 30.6134384,
+    "lng": 75.5668477,
+    "popularity": 1
+  },
+  {
+    "name": "Sports Stadium",
+    "type": "attraction",
+    "lat": 30.7770004,
+    "lng": 75.7266404,
+    "popularity": 1
+  },
+  {
+    "name": "Sports Stadium Sidhwan Khurd",
+    "type": "attraction",
+    "lat": 30.8381199,
+    "lng": 75.5484019,
+    "popularity": 1
+  },
+  {
+    "name": "Dushera Ground",
+    "type": "attraction",
+    "lat": 30.8614273,
+    "lng": 75.8691697,
+    "popularity": 1
+  },
+  {
+    "name": "lehal stadium and playground",
+    "type": "attraction",
+    "lat": 30.688151,
+    "lng": 75.9632389,
+    "popularity": 1
+  },
+  {
+    "name": "Singhpura colony",
+    "type": "attraction",
+    "lat": 30.912044,
+    "lng": 75.7754481,
+    "popularity": 1
+  },
+  {
+    "name": "Volleyball Court",
+    "type": "attraction",
+    "lat": 30.8609825,
+    "lng": 75.8381366,
+    "popularity": 1
   }
 ]

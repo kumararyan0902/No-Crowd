@@ -54,5 +54,40 @@
     "lat": 22.809764,
     "lng": 86.0857553,
     "popularity": 1
+  },
+  {
+    "name": "Parallel Road",
+    "type": "highway",
+    "lat": 22.7769568,
+    "lng": 86.144636,
+    "popularity": 1
+  },
+  {
+    "name": "Milan chowk",
+    "type": "highway",
+    "lat": 23.1165185,
+    "lng": 85.8621629,
+    "popularity": 2
+  },
+  {
+    "name": "NIT Jamshedour",
+    "type": "highway",
+    "lat": 22.7767665,
+    "lng": 86.1463913,
+    "popularity": 1
+  },
+  {
+    "name": "Pandey Chowk",
+    "type": "highway",
+    "lat": 22.7790632,
+    "lng": 86.1437663,
+    "popularity": 1
+  },
+  {
+    "name": "Birsa Munda Stadium",
+    "type": "attraction",
+    "lat": 22.7009679,
+    "lng": 85.9255311,
+    "popularity": 3
   }
 ]

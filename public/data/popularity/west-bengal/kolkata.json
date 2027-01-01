@@ -208,5 +208,600 @@
     "lat": 22.5699371,
     "lng": 88.3459205,
     "popularity": 2
+  },
+  {
+    "name": "Majerhat",
+    "type": "station",
+    "lat": 22.5191466,
+    "lng": 88.3236555,
+    "popularity": 3
+  },
+  {
+    "name": "Garia 5no. bus terminus",
+    "type": "bus_station",
+    "lat": 22.4665276,
+    "lng": 88.3782874,
+    "popularity": 2
+  },
+  {
+    "name": "Behala Notun Bajar",
+    "type": "market",
+    "lat": 22.499795,
+    "lng": 88.3169762,
+    "popularity": 2
+  },
+  {
+    "name": "Dakshinapan Shopping Complex",
+    "type": "market",
+    "lat": 22.5088716,
+    "lng": 88.366662,
+    "popularity": 2
+  },
+  {
+    "name": "Reliance Smart Bazaar",
+    "type": "market",
+    "lat": 22.5659542,
+    "lng": 88.3694548,
+    "popularity": 2
+  },
+  {
+    "name": "Thakur Bazar Pukur",
+    "type": "market",
+    "lat": 22.4626824,
+    "lng": 88.3067167,
+    "popularity": 2
+  },
+  {
+    "name": "Camac Car Bazar",
+    "type": "market",
+    "lat": 22.5441562,
+    "lng": 88.3526502,
+    "popularity": 2
+  },
+  {
+    "name": "Manihar Community Hall - Shyam Bazar",
+    "type": "market",
+    "lat": 22.5987919,
+    "lng": 88.3771686,
+    "popularity": 1
+  },
+  {
+    "name": "Bata More",
+    "type": "highway",
+    "lat": 22.5789842,
+    "lng": 88.3649858,
+    "popularity": 2
+  },
+  {
+    "name": "Belgachia More",
+    "type": "highway",
+    "lat": 22.6052471,
+    "lng": 88.3840518,
+    "popularity": 2
+  },
+  {
+    "name": "Camac Street - AJC Bose Road Crossing",
+    "type": "highway",
+    "lat": 22.5415351,
+    "lng": 88.3518671,
+    "popularity": 2
+  },
+  {
+    "name": "Chandni Chowk Gate 1",
+    "type": "highway",
+    "lat": 22.5666445,
+    "lng": 88.353813,
+    "popularity": 2
+  },
+  {
+    "name": "Chandni Chowk Gate 2",
+    "type": "highway",
+    "lat": 22.5669305,
+    "lng": 88.3538733,
+    "popularity": 2
+  },
+  {
+    "name": "Chandni Chowk Gate 3",
+    "type": "highway",
+    "lat": 22.5676574,
+    "lng": 88.3562241,
+    "popularity": 2
+  },
+  {
+    "name": "Chandni Chowk Gate 4",
+    "type": "highway",
+    "lat": 22.5679885,
+    "lng": 88.3567485,
+    "popularity": 1
+  },
+  {
+    "name": "Chandni Chowk Gate 5",
+    "type": "highway",
+    "lat": 22.5681184,
+    "lng": 88.3564155,
+    "popularity": 1
+  },
+  {
+    "name": "Chartala More",
+    "type": "highway",
+    "lat": 22.50308,
+    "lng": 88.312929,
+    "popularity": 1
+  },
+  {
+    "name": "Chiriya more",
+    "type": "highway",
+    "lat": 22.61818,
+    "lng": 88.3791799,
+    "popularity": 1
+  },
+  {
+    "name": "Garia More traffic police kiosk",
+    "type": "highway",
+    "lat": 22.4657701,
+    "lng": 88.3778076,
+    "popularity": 1
+  },
+  {
+    "name": "Gol Park",
+    "type": "highway",
+    "lat": 22.5160175,
+    "lng": 88.3661787,
+    "popularity": 1
+  },
+  {
+    "name": "Machua Bazar Ln",
+    "type": "market",
+    "lat": 22.5793451,
+    "lng": 88.3642106,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 22.5495698,
+    "lng": 88.4006654,
+    "popularity": 1
+  },
+  {
+    "name": "Pantaloons/V.I.P. Market",
+    "type": "market",
+    "lat": 22.5748662,
+    "lng": 88.3898821,
+    "popularity": 1
+  },
+  {
+    "name": "Parama Circle",
+    "type": "highway",
+    "lat": 22.5424759,
+    "lng": 88.3984631,
+    "popularity": 1
+  },
+  {
+    "name": "Park Circus 7-point;JBS Haldane Avenue",
+    "type": "highway",
+    "lat": 22.5433189,
+    "lng": 88.3661202,
+    "popularity": 1
+  },
+  {
+    "name": "Pora Bazar Lane",
+    "type": "market",
+    "lat": 22.5381347,
+    "lng": 88.3480585,
+    "popularity": 1
+  },
+  {
+    "name": "Rajabazaar Crossing",
+    "type": "highway",
+    "lat": 22.5755184,
+    "lng": 88.3733021,
+    "popularity": 1
+  },
+  {
+    "name": "Satin Sen Sarani",
+    "type": "highway",
+    "lat": 22.5800361,
+    "lng": 88.3905192,
+    "popularity": 1
+  },
+  {
+    "name": "Shyam Bazar Five Point Crossing",
+    "type": "market",
+    "lat": 22.6019224,
+    "lng": 88.3736714,
+    "popularity": 1
+  },
+  {
+    "name": "Shyam Bazar Street",
+    "type": "market",
+    "lat": 22.5985217,
+    "lng": 88.3658737,
+    "popularity": 1
+  },
+  {
+    "name": "Simulatala Bazar",
+    "type": "market",
+    "lat": 22.4916643,
+    "lng": 88.3152017,
+    "popularity": 1
+  },
+  {
+    "name": "Sovabazar Metro crossing",
+    "type": "highway",
+    "lat": 22.5902693,
+    "lng": 88.3637941,
+    "popularity": 1
+  },
+  {
+    "name": "State Highway 1",
+    "type": "highway",
+    "lat": 22.601788,
+    "lng": 88.3736057,
+    "popularity": 1
+  },
+  {
+    "name": "Surya Sen Crossing",
+    "type": "highway",
+    "lat": 22.5726043,
+    "lng": 88.3669606,
+    "popularity": 1
+  },
+  {
+    "name": "Tea Junction",
+    "type": "highway",
+    "lat": 22.5605185,
+    "lng": 88.351773,
+    "popularity": 1
+  },
+  {
+    "name": "Yamaha Music Square",
+    "type": "highway",
+    "lat": 22.5418884,
+    "lng": 88.3518636,
+    "popularity": 1
+  },
+  {
+    "name": "Chandni Chowk",
+    "type": "highway",
+    "lat": 22.5640235,
+    "lng": 88.3608177,
+    "popularity": 1
+  },
+  {
+    "name": "CIT More",
+    "type": "highway",
+    "lat": 22.5628512,
+    "lng": 88.3962626,
+    "popularity": 1
+  },
+  {
+    "name": "Don Bosco Circle",
+    "type": "highway",
+    "lat": 22.5448416,
+    "lng": 88.3705103,
+    "popularity": 1
+  },
+  {
+    "name": "Fenwick Bazar Street",
+    "type": "market",
+    "lat": 22.5600251,
+    "lng": 88.3537539,
+    "popularity": 1
+  },
+  {
+    "name": "Hatibagan Crossing",
+    "type": "highway",
+    "lat": 22.5946072,
+    "lng": 88.3708896,
+    "popularity": 1
+  },
+  {
+    "name": "Jhinjhira Bazaar",
+    "type": "market",
+    "lat": 22.517233,
+    "lng": 88.2978143,
+    "popularity": 1
+  },
+  {
+    "name": "Joramandir Bazar",
+    "type": "market",
+    "lat": 22.5615882,
+    "lng": 88.4026968,
+    "popularity": 1
+  },
+  {
+    "name": "Market St",
+    "type": "market",
+    "lat": 22.5607296,
+    "lng": 88.3541183,
+    "popularity": 1
+  },
+  {
+    "name": "Mohananda Crossing BUs Stop",
+    "type": "highway",
+    "lat": 22.5015283,
+    "lng": 88.3209192,
+    "popularity": 1
+  },
+  {
+    "name": "more. Supermarket",
+    "type": "highway",
+    "lat": 22.5572596,
+    "lng": 88.3547888,
+    "popularity": 1
+  },
+  {
+    "name": "Old China Bazar Street",
+    "type": "market",
+    "lat": 22.5765333,
+    "lng": 88.3508123,
+    "popularity": 1
+  },
+  {
+    "name": "Palmer Bazar Rd",
+    "type": "market",
+    "lat": 22.5620109,
+    "lng": 88.3779211,
+    "popularity": 1
+  },
+  {
+    "name": "Piccadilly Square",
+    "type": "highway",
+    "lat": 22.5384486,
+    "lng": 88.3542805,
+    "popularity": 1
+  },
+  {
+    "name": "Radha Bazar St",
+    "type": "market",
+    "lat": 22.5738399,
+    "lng": 88.3519564,
+    "popularity": 1
+  },
+  {
+    "name": "Radha Bazar Street",
+    "type": "market",
+    "lat": 22.5731953,
+    "lng": 88.3522938,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Nagar More Bus Stop",
+    "type": "highway",
+    "lat": 22.543479,
+    "lng": 88.2946904,
+    "popularity": 1
+  },
+  {
+    "name": "Rashmoni Bazar",
+    "type": "market",
+    "lat": 22.5636583,
+    "lng": 88.3921864,
+    "popularity": 1
+  },
+  {
+    "name": "Sarkar Bazar",
+    "type": "market",
+    "lat": 22.5650116,
+    "lng": 88.3853893,
+    "popularity": 1
+  },
+  {
+    "name": "Subway Jadavpur Crossing",
+    "type": "highway",
+    "lat": 22.4961634,
+    "lng": 88.3743033,
+    "popularity": 1
+  },
+  {
+    "name": "Taltala bazar",
+    "type": "market",
+    "lat": 22.5563202,
+    "lng": 88.3583221,
+    "popularity": 1
+  },
+  {
+    "name": "Tea Junction",
+    "type": "highway",
+    "lat": 22.5510748,
+    "lng": 88.3543936,
+    "popularity": 1
+  },
+  {
+    "name": "Airport More",
+    "type": "highway",
+    "lat": 22.5132553,
+    "lng": 88.3023394,
+    "popularity": 1
+  },
+  {
+    "name": "Anath Babu Bazar Ln",
+    "type": "market",
+    "lat": 22.5883595,
+    "lng": 88.3644959,
+    "popularity": 1
+  },
+  {
+    "name": "Biggies Burgers ‘n’ More",
+    "type": "highway",
+    "lat": 22.5497952,
+    "lng": 88.3503077,
+    "popularity": 1
+  },
+  {
+    "name": "Jahura Bazar Lane",
+    "type": "market",
+    "lat": 22.5157682,
+    "lng": 88.381232,
+    "popularity": 1
+  },
+  {
+    "name": "Deshapriya Park",
+    "type": "park",
+    "lat": 22.5184197,
+    "lng": 88.3535149,
+    "popularity": 3
+  },
+  {
+    "name": "Lascar War Memorial",
+    "type": "attraction",
+    "lat": 22.553012,
+    "lng": 88.3287991,
+    "popularity": 3
+  },
+  {
+    "name": "East Bengal Ground",
+    "type": "attraction",
+    "lat": 22.5595696,
+    "lng": 88.3437805,
+    "popularity": 3
+  },
+  {
+    "name": "Eden Gardens",
+    "type": "attraction",
+    "lat": 22.5645353,
+    "lng": 88.3431899,
+    "popularity": 3
+  },
+  {
+    "name": "Millennium Park",
+    "type": "park",
+    "lat": 22.5742888,
+    "lng": 88.3450309,
+    "popularity": 3
+  },
+  {
+    "name": "Mohammedan Sporting Ground",
+    "type": "attraction",
+    "lat": 22.5623737,
+    "lng": 88.3458609,
+    "popularity": 3
+  },
+  {
+    "name": "Mohun Bagan Ground",
+    "type": "attraction",
+    "lat": 22.5620206,
+    "lng": 88.3422187,
+    "popularity": 3
+  },
+  {
+    "name": "Rabindra Sarobar Stadium",
+    "type": "attraction",
+    "lat": 22.5116452,
+    "lng": 88.3522493,
+    "popularity": 3
+  },
+  {
+    "name": "Alipore Zoo",
+    "type": "park",
+    "lat": 22.5372342,
+    "lng": 88.3318286,
+    "popularity": 2
+  },
+  {
+    "name": "College Square Park",
+    "type": "park",
+    "lat": 22.5746534,
+    "lng": 88.3639048,
+    "popularity": 2
+  },
+  {
+    "name": "Kolkata Race Course",
+    "type": "attraction",
+    "lat": 22.5442205,
+    "lng": 88.3368994,
+    "popularity": 2
+  },
+  {
+    "name": "Maidan",
+    "type": "park",
+    "lat": 22.553229,
+    "lng": 88.3456232,
+    "popularity": 2
+  },
+  {
+    "name": "Park Circus Maidan",
+    "type": "park",
+    "lat": 22.5432486,
+    "lng": 88.3700673,
+    "popularity": 2
+  },
+  {
+    "name": "Victoria Memorial Garden",
+    "type": "park",
+    "lat": 22.5448952,
+    "lng": 88.3428981,
+    "popularity": 2
+  },
+  {
+    "name": "Curzon Park",
+    "type": "park",
+    "lat": 22.5649532,
+    "lng": 88.3496744,
+    "popularity": 2
+  },
+  {
+    "name": "Kishore Bharati Krirangan",
+    "type": "attraction",
+    "lat": 22.4942051,
+    "lng": 88.3945735,
+    "popularity": 2
+  },
+  {
+    "name": "Mohor Kunja",
+    "type": "park",
+    "lat": 22.5436717,
+    "lng": 88.3446186,
+    "popularity": 2
+  },
+  {
+    "name": "Vijay Durg",
+    "type": "attraction",
+    "lat": 22.5550369,
+    "lng": 88.3375221,
+    "popularity": 2
+  },
+  {
+    "name": "Harish Park",
+    "type": "park",
+    "lat": 22.5305628,
+    "lng": 88.3437287,
+    "popularity": 2
+  },
+  {
+    "name": "Gitanjali Stadium",
+    "type": "attraction",
+    "lat": 22.5151249,
+    "lng": 88.3940886,
+    "popularity": 2
+  },
+  {
+    "name": "Job Charnock’s Mausoleum",
+    "type": "attraction",
+    "lat": 22.5709564,
+    "lng": 88.3457893,
+    "popularity": 2
+  },
+  {
+    "name": "Easter Railways Sports Stadium",
+    "type": "attraction",
+    "lat": 22.4919437,
+    "lng": 88.3193702,
+    "popularity": 1
+  },
+  {
+    "name": "Paribesh Bhavan",
+    "type": "museum",
+    "lat": 22.5619295,
+    "lng": 88.4090661,
+    "popularity": 1
+  },
+  {
+    "name": "Aquaelegance",
+    "type": "attraction",
+    "lat": 22.4912219,
+    "lng": 88.3766003,
+    "popularity": 1
   }
 ]

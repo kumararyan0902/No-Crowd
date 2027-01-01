@@ -96,5 +96,33 @@
     "lat": 20.4178916,
     "lng": 72.8358719,
     "popularity": 1
+  },
+  {
+    "name": "Daman Airport",
+    "type": "airport",
+    "lat": 20.4323511,
+    "lng": 72.842036,
+    "popularity": 3
+  },
+  {
+    "name": "Rutvish Organic",
+    "type": "market",
+    "lat": 20.4209382,
+    "lng": 72.8416268,
+    "popularity": 1
+  },
+  {
+    "name": "Mashal Chowk",
+    "type": "highway",
+    "lat": 20.4216836,
+    "lng": 72.8410623,
+    "popularity": 1
+  },
+  {
+    "name": "Old Daman Lighthouse",
+    "type": "attraction",
+    "lat": 20.4100003,
+    "lng": 72.8311823,
+    "popularity": 2
   }
 ]

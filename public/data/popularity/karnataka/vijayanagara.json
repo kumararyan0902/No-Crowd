@@ -187,5 +187,96 @@
     "lat": 15.3177967,
     "lng": 76.4688676,
     "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 14.8174632,
+    "lng": 76.0882133,
+    "popularity": 3
+  },
+  {
+    "name": "APMC Circle",
+    "type": "highway",
+    "lat": 15.0186876,
+    "lng": 75.9259393,
+    "popularity": 2
+  },
+  {
+    "name": "Eti Shambunath Circle",
+    "type": "highway",
+    "lat": 15.0200992,
+    "lng": 75.9274692,
+    "popularity": 2
+  },
+  {
+    "name": "Madalagatti Circle",
+    "type": "highway",
+    "lat": 15.0220493,
+    "lng": 75.9290546,
+    "popularity": 2
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 14.7860521,
+    "lng": 75.9863161,
+    "popularity": 2
+  },
+  {
+    "name": "Sri Shiva Sagar Food Junction",
+    "type": "highway",
+    "lat": 15.3367287,
+    "lng": 76.5194714,
+    "popularity": 1
+  },
+  {
+    "name": "East Sule Bazaar Arcade",
+    "type": "market",
+    "lat": 15.3336618,
+    "lng": 76.4699198,
+    "popularity": 1
+  },
+  {
+    "name": "Jai Bheem Circle",
+    "type": "highway",
+    "lat": 15.2751189,
+    "lng": 76.3849763,
+    "popularity": 1
+  },
+  {
+    "name": "Saï Baba circle bus stop",
+    "type": "highway",
+    "lat": 15.2613393,
+    "lng": 76.3717686,
+    "popularity": 1
+  },
+  {
+    "name": "Taluk Stadium",
+    "type": "attraction",
+    "lat": 15.0154543,
+    "lng": 75.9316492,
+    "popularity": 3
+  },
+  {
+    "name": "Harapanahalli Taluk Stadium",
+    "type": "attraction",
+    "lat": 14.7899798,
+    "lng": 75.9808879,
+    "popularity": 1
+  },
+  {
+    "name": "Stone Chariot",
+    "type": "attraction",
+    "lat": 15.342256,
+    "lng": 76.4758983,
+    "popularity": 1
+  },
+  {
+    "name": "Big",
+    "type": "attraction",
+    "lat": 15.3326673,
+    "lng": 76.4384746,
+    "popularity": 1
   }
 ]

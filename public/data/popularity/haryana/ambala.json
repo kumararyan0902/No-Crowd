@@ -131,5 +131,124 @@
     "lat": 30.469348,
     "lng": 77.124348,
     "popularity": 1
+  },
+  {
+    "name": "Grain Market",
+    "type": "market",
+    "lat": 30.2663197,
+    "lng": 77.058184,
+    "popularity": 3
+  },
+  {
+    "name": "Jaggi City Center",
+    "type": "market",
+    "lat": 30.3684941,
+    "lng": 76.7996223,
+    "popularity": 3
+  },
+  {
+    "name": "Manav Chowk",
+    "type": "highway",
+    "lat": 30.3677041,
+    "lng": 76.7668003,
+    "popularity": 2
+  },
+  {
+    "name": "NH1",
+    "type": "market",
+    "lat": 30.3123534,
+    "lng": 76.8420743,
+    "popularity": 2
+  },
+  {
+    "name": "Saha Chowk",
+    "type": "highway",
+    "lat": 30.3005859,
+    "lng": 76.968673,
+    "popularity": 2
+  },
+  {
+    "name": "Aggarsain chowk",
+    "type": "highway",
+    "lat": 30.3757083,
+    "lng": 76.7730799,
+    "popularity": 2
+  },
+  {
+    "name": "Baldev Nagar Chowk",
+    "type": "highway",
+    "lat": 30.3907196,
+    "lng": 76.7912306,
+    "popularity": 1
+  },
+  {
+    "name": "Geeta Gopal Chowk",
+    "type": "highway",
+    "lat": 30.3429402,
+    "lng": 76.8439634,
+    "popularity": 1
+  },
+  {
+    "name": "Guru Gobind Singh Chowk",
+    "type": "highway",
+    "lat": 30.3382096,
+    "lng": 76.8592868,
+    "popularity": 1
+  },
+  {
+    "name": "Major Yogesh Gupta Chowk",
+    "type": "highway",
+    "lat": 30.3406463,
+    "lng": 76.8439468,
+    "popularity": 1
+  },
+  {
+    "name": "Naraingarh Old Main Market",
+    "type": "market",
+    "lat": 30.4774668,
+    "lng": 77.1262615,
+    "popularity": 1
+  },
+  {
+    "name": "Dr. Arora's Dental Square",
+    "type": "highway",
+    "lat": 30.375673,
+    "lng": 76.777916,
+    "popularity": 1
+  },
+  {
+    "name": "Jagadhari Gate",
+    "type": "highway",
+    "lat": 30.3834931,
+    "lng": 76.7756247,
+    "popularity": 1
+  },
+  {
+    "name": "Naraingarh old Main market Road",
+    "type": "market",
+    "lat": 30.4817101,
+    "lng": 77.1285884,
+    "popularity": 1
+  },
+  {
+    "name": "War Heroes Memorial Stadium",
+    "type": "attraction",
+    "lat": 30.3406687,
+    "lng": 76.8359447,
+    "popularity": 2
+  },
+  {
+    "name": "Kharga War Memorial & Stadium",
+    "type": "attraction",
+    "lat": 30.3608868,
+    "lng": 76.8406866,
+    "popularity": 1
+  },
+  {
+    "name": "Rajiv Ghandi Sports Complex",
+    "type": "attraction",
+    "lat": 30.3512352,
+    "lng": 76.776354,
+    "popularity": 1
   }
 ]

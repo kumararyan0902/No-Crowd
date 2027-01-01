@@ -131,5 +131,68 @@
     "lat": 31.356683,
     "lng": 75.817388,
     "popularity": 1
+  },
+  {
+    "name": "gilco green1313",
+    "type": "market",
+    "lat": 31.2457443,
+    "lng": 75.7746964,
+    "popularity": 3
+  },
+  {
+    "name": "Mandi",
+    "type": "market",
+    "lat": 31.2198657,
+    "lng": 75.2064468,
+    "popularity": 2
+  },
+  {
+    "name": "Main Bazaar Road",
+    "type": "market",
+    "lat": 31.2147791,
+    "lng": 75.1945774,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Road",
+    "type": "market",
+    "lat": 31.2119753,
+    "lng": 75.1990024,
+    "popularity": 1
+  },
+  {
+    "name": "T Junction",
+    "type": "highway",
+    "lat": 31.2244728,
+    "lng": 75.7663803,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 31.5500554,
+    "lng": 75.3396811,
+    "popularity": 1
+  },
+  {
+    "name": "Guru Nanak Stadium",
+    "type": "attraction",
+    "lat": 31.2136233,
+    "lng": 75.1876055,
+    "popularity": 2
+  },
+  {
+    "name": "Guru Nanak Stadium",
+    "type": "attraction",
+    "lat": 31.3780392,
+    "lng": 75.3951252,
+    "popularity": 2
+  },
+  {
+    "name": "Akal Stadium",
+    "type": "attraction",
+    "lat": 31.21904,
+    "lng": 75.7591703,
+    "popularity": 1
   }
 ]

@@ -215,5 +215,250 @@
     "lat": 11.911233,
     "lng": 79.7606095,
     "popularity": 2
+  },
+  {
+    "name": "Nellithope Market",
+    "type": "marketplace",
+    "lat": 11.9316854,
+    "lng": 79.8104294,
+    "popularity": 3
+  },
+  {
+    "name": "East Coast Road",
+    "type": "highway",
+    "lat": 11.9562662,
+    "lng": 79.8265746,
+    "popularity": 3
+  },
+  {
+    "name": "Anna Square",
+    "type": "highway",
+    "lat": 11.930351,
+    "lng": 79.8238042,
+    "popularity": 2
+  },
+  {
+    "name": "Venkata Subba Reddy Square",
+    "type": "highway",
+    "lat": 11.930994,
+    "lng": 79.8205779,
+    "popularity": 1
+  },
+  {
+    "name": "Aavin Junction",
+    "type": "highway",
+    "lat": 11.9420658,
+    "lng": 79.7987881,
+    "popularity": 2
+  },
+  {
+    "name": "Aavin junction",
+    "type": "highway",
+    "lat": 11.9561723,
+    "lng": 79.8251203,
+    "popularity": 2
+  },
+  {
+    "name": "Indira Gandhi Square",
+    "type": "highway",
+    "lat": 11.9315188,
+    "lng": 79.8065829,
+    "popularity": 2
+  },
+  {
+    "name": "Indira Gandhi Square Bus Stop (Towards Villupuram)",
+    "type": "highway",
+    "lat": 11.9315661,
+    "lng": 79.8070277,
+    "popularity": 2
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 11.8970556,
+    "lng": 79.8038328,
+    "popularity": 2
+  },
+  {
+    "name": "Rajiv Gandhi Square (ECR)",
+    "type": "highway",
+    "lat": 11.9420824,
+    "lng": 79.8082001,
+    "popularity": 2
+  },
+  {
+    "name": "Sivaji Ganesan Statue Junction",
+    "type": "highway",
+    "lat": 11.9560068,
+    "lng": 79.8263357,
+    "popularity": 2
+  },
+  {
+    "name": "Sivaji Statue Junction",
+    "type": "highway",
+    "lat": 11.9565051,
+    "lng": 79.8266163,
+    "popularity": 1
+  },
+  {
+    "name": "Viliyanur Junction",
+    "type": "highway",
+    "lat": 11.9190649,
+    "lng": 79.7570172,
+    "popularity": 1
+  },
+  {
+    "name": "Fb fashion boutique",
+    "type": "market",
+    "lat": 11.9155175,
+    "lng": 79.804832,
+    "popularity": 1
+  },
+  {
+    "name": "Mr.Broiler chiken centre",
+    "type": "market",
+    "lat": 11.914947,
+    "lng": 79.8027831,
+    "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 12.0178326,
+    "lng": 79.8536072,
+    "popularity": 1
+  },
+  {
+    "name": "Villian store",
+    "type": "market",
+    "lat": 11.9223341,
+    "lng": 79.8214781,
+    "popularity": 1
+  },
+  {
+    "name": "Karikalampakkam Junction",
+    "type": "highway",
+    "lat": 11.8647938,
+    "lng": 79.7485855,
+    "popularity": 1
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 11.9116986,
+    "lng": 79.7567657,
+    "popularity": 1
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 11.9312849,
+    "lng": 79.813645,
+    "popularity": 1
+  },
+  {
+    "name": "mudaliyarpet market street",
+    "type": "market",
+    "lat": 11.9219081,
+    "lng": 79.8152318,
+    "popularity": 1
+  },
+  {
+    "name": "Old Market Street",
+    "type": "market",
+    "lat": 11.920863,
+    "lng": 79.8142323,
+    "popularity": 1
+  },
+  {
+    "name": "Street of Bazar Saint-Laurent",
+    "type": "market",
+    "lat": 11.9278191,
+    "lng": 79.8315505,
+    "popularity": 1
+  },
+  {
+    "name": "Ambur Salai Goverment Hospital Junction",
+    "type": "highway",
+    "lat": 11.9330175,
+    "lng": 79.8322133,
+    "popularity": 1
+  },
+  {
+    "name": "Arikamedu Early Historic Site",
+    "type": "attraction",
+    "lat": 11.9021245,
+    "lng": 79.8197261,
+    "popularity": 3
+  },
+  {
+    "name": "V. Venkatasubba Reddiar",
+    "type": "attraction",
+    "lat": 11.9309996,
+    "lng": 79.8205905,
+    "popularity": 3
+  },
+  {
+    "name": "Puducherry Armed Police (PAP) Ground",
+    "type": "attraction",
+    "lat": 11.9502011,
+    "lng": 79.7956084,
+    "popularity": 2
+  },
+  {
+    "name": "Indira Gandhi",
+    "type": "attraction",
+    "lat": 11.9215521,
+    "lng": 79.8290512,
+    "popularity": 2
+  },
+  {
+    "name": "Varma Aqua point",
+    "type": "attraction",
+    "lat": 11.9419272,
+    "lng": 79.8085815,
+    "popularity": 1
+  },
+  {
+    "name": "G.M.C. Balyogi stadium",
+    "type": "attraction",
+    "lat": 16.733974,
+    "lng": 82.2100704,
+    "popularity": 1
+  },
+  {
+    "name": "Mahe Indoor Stadium",
+    "type": "attraction",
+    "lat": 11.70143,
+    "lng": 75.5418384,
+    "popularity": 1
+  },
+  {
+    "name": "Botanical Garden Aquarium",
+    "type": "attraction",
+    "lat": 11.9297545,
+    "lng": 79.8236771,
+    "popularity": 1
+  },
+  {
+    "name": "Aqua Guru",
+    "type": "attraction",
+    "lat": 11.9325246,
+    "lng": 79.8282872,
+    "popularity": 1
+  },
+  {
+    "name": "Chinna Kalapet Beach",
+    "type": "beach",
+    "lat": 12.0183477,
+    "lng": 79.8630814,
+    "popularity": 1
+  },
+  {
+    "name": "Thiruvallur Stadium",
+    "type": "attraction",
+    "lat": 12.0274087,
+    "lng": 79.8489113,
+    "popularity": 1
   }
 ]

@@ -187,5 +187,208 @@
     "lat": 25.589507,
     "lng": 81.6393905,
     "popularity": 1
+  },
+  {
+    "name": "Chowk",
+    "type": "highway",
+    "lat": 25.4384419,
+    "lng": 81.8340224,
+    "popularity": 3
+  },
+  {
+    "name": "Chatham Lines",
+    "type": "highway",
+    "lat": 25.469972,
+    "lng": 81.862427,
+    "popularity": 2
+  },
+  {
+    "name": "Grand Trunk Road",
+    "type": "highway",
+    "lat": 25.4391927,
+    "lng": 81.8232105,
+    "popularity": 2
+  },
+  {
+    "name": "Jawaharlal Nehru Road",
+    "type": "highway",
+    "lat": 25.4482186,
+    "lng": 81.8634646,
+    "popularity": 2
+  },
+  {
+    "name": "Krishna Market",
+    "type": "market",
+    "lat": 25.4693098,
+    "lng": 81.8555232,
+    "popularity": 2
+  },
+  {
+    "name": "New Bairhana Chauraha",
+    "type": "highway",
+    "lat": 25.4401281,
+    "lng": 81.8630377,
+    "popularity": 2
+  },
+  {
+    "name": "Old Bairhana Chauraha",
+    "type": "highway",
+    "lat": 25.4396025,
+    "lng": 81.8608515,
+    "popularity": 1
+  },
+  {
+    "name": "Open gym",
+    "type": "market",
+    "lat": 25.456327,
+    "lng": 81.8595652,
+    "popularity": 1
+  },
+  {
+    "name": "Manmohan Park",
+    "type": "highway",
+    "lat": 25.4622026,
+    "lng": 81.8504362,
+    "popularity": 1
+  },
+  {
+    "name": "bank road crossing",
+    "type": "highway",
+    "lat": 25.468299,
+    "lng": 81.8546445,
+    "popularity": 1
+  },
+  {
+    "name": "colonelganj square",
+    "type": "highway",
+    "lat": 25.4552857,
+    "lng": 81.8624239,
+    "popularity": 1
+  },
+  {
+    "name": "crossing",
+    "type": "highway",
+    "lat": 25.4699967,
+    "lng": 81.8624486,
+    "popularity": 1
+  },
+  {
+    "name": "Mirzapur Road",
+    "type": "highway",
+    "lat": 25.3905277,
+    "lng": 81.8632552,
+    "popularity": 1
+  },
+  {
+    "name": "Muirabad chauraha",
+    "type": "highway",
+    "lat": 25.4737355,
+    "lng": 81.8477571,
+    "popularity": 1
+  },
+  {
+    "name": "Naini Bazar Road",
+    "type": "market",
+    "lat": 25.395406,
+    "lng": 81.8625511,
+    "popularity": 1
+  },
+  {
+    "name": "Naini Bridge",
+    "type": "highway",
+    "lat": 25.4143219,
+    "lng": 81.8573509,
+    "popularity": 1
+  },
+  {
+    "name": "Sabji mandi",
+    "type": "market",
+    "lat": 25.3957498,
+    "lng": 81.864112,
+    "popularity": 1
+  },
+  {
+    "name": "Chowk Police Station",
+    "type": "highway",
+    "lat": 25.4372308,
+    "lng": 81.8330585,
+    "popularity": 1
+  },
+  {
+    "name": "HASHIMPUR CHAURAHA",
+    "type": "highway",
+    "lat": 25.4605633,
+    "lng": 81.8658512,
+    "popularity": 1
+  },
+  {
+    "name": "Jogi Beer",
+    "type": "highway",
+    "lat": 25.4419669,
+    "lng": 81.8135543,
+    "popularity": 1
+  },
+  {
+    "name": "Panchsheel Chauraha",
+    "type": "highway",
+    "lat": 25.4572507,
+    "lng": 81.7531209,
+    "popularity": 1
+  },
+  {
+    "name": "Madan Mohan Malaviya Park",
+    "type": "park",
+    "lat": 25.4321277,
+    "lng": 81.862075,
+    "popularity": 3
+  },
+  {
+    "name": "Chandrashekhar Azad Park",
+    "type": "park",
+    "lat": 25.453541,
+    "lng": 81.8478846,
+    "popularity": 3
+  },
+  {
+    "name": "Allahabad Pillar",
+    "type": "attraction",
+    "lat": 25.4312915,
+    "lng": 81.8751251,
+    "popularity": 2
+  },
+  {
+    "name": "Khusrau Bagh",
+    "type": "park",
+    "lat": 25.4423142,
+    "lng": 81.8206008,
+    "popularity": 2
+  },
+  {
+    "name": "Ulta Qila",
+    "type": "attraction",
+    "lat": 25.426273,
+    "lng": 81.8999501,
+    "popularity": 2
+  },
+  {
+    "name": "Jawahar Planetarium",
+    "type": "museum",
+    "lat": 25.4588372,
+    "lng": 81.8603473,
+    "popularity": 2
+  },
+  {
+    "name": "Madan Mohan Malviya Stadium",
+    "type": "attraction",
+    "lat": 25.4521833,
+    "lng": 81.8476123,
+    "popularity": 1
+  },
+  {
+    "name": "Fish World",
+    "type": "attraction",
+    "lat": 25.4310182,
+    "lng": 81.8261426,
+    "popularity": 1
   }
 ]

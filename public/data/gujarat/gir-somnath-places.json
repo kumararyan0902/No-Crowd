@@ -572,5 +572,19 @@
     "type": "bus_station",
     "name": "Una",
     "name_en": null
+  },
+  {
+    "lat": 20.9075217,
+    "lng": 70.368308,
+    "type": "market",
+    "name": "Satta Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.8869643,
+    "lng": 70.4056932,
+    "type": "highway",
+    "name": "Veer Hamirji Gohil Statue",
+    "name_en": null
   }
 ]

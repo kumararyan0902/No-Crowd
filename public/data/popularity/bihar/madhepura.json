@@ -82,5 +82,26 @@
     "lat": 25.8988599,
     "lng": 86.9928422,
     "popularity": 1
+  },
+  {
+    "name": "Middle Chowk",
+    "type": "highway",
+    "lat": 25.8947423,
+    "lng": 86.9919046,
+    "popularity": 3
+  },
+  {
+    "name": "Murliganj Market Road",
+    "type": "market",
+    "lat": 25.8966883,
+    "lng": 86.9955213,
+    "popularity": 2
+  },
+  {
+    "name": "Murliganj Market Road",
+    "type": "market",
+    "lat": 25.8977172,
+    "lng": 86.9891476,
+    "popularity": 1
   }
 ]

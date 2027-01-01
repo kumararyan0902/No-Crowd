@@ -222,5 +222,754 @@
     "lat": 22.9566,
     "lng": 72.6136,
     "popularity": 2
+  },
+  {
+    "name": "Manel Chowk",
+    "type": "highway",
+    "lat": 23.0231798,
+    "lng": 72.5889516,
+    "popularity": 2
+  },
+  {
+    "name": "Airport Road",
+    "type": "highway",
+    "lat": 23.0859554,
+    "lng": 72.6300609,
+    "popularity": 2
+  },
+  {
+    "name": "Akhbarnagar Circle",
+    "type": "highway",
+    "lat": 23.067403,
+    "lng": 72.5625858,
+    "popularity": 2
+  },
+  {
+    "name": "Anjali Cross Roads",
+    "type": "highway",
+    "lat": 23.0044515,
+    "lng": 72.5530996,
+    "popularity": 2
+  },
+  {
+    "name": "Ankur",
+    "type": "highway",
+    "lat": 23.0589283,
+    "lng": 72.5554847,
+    "popularity": 2
+  },
+  {
+    "name": "Archana Fashion",
+    "type": "market",
+    "lat": 23.0638315,
+    "lng": 72.5824306,
+    "popularity": 2
+  },
+  {
+    "name": "Darpan Circle / Crossroads",
+    "type": "highway",
+    "lat": 23.0467021,
+    "lng": 72.5535586,
+    "popularity": 2
+  },
+  {
+    "name": "Dehgam Circle",
+    "type": "highway",
+    "lat": 23.089138,
+    "lng": 72.6872121,
+    "popularity": 2
+  },
+  {
+    "name": "Dharnidhar Cross Roads",
+    "type": "highway",
+    "lat": 23.0090297,
+    "lng": 72.5484465,
+    "popularity": 2
+  },
+  {
+    "name": "Khokhra Junction",
+    "type": "highway",
+    "lat": 23.0018897,
+    "lng": 72.6189168,
+    "popularity": 2
+  },
+  {
+    "name": "Maharana Pratap Circle",
+    "type": "highway",
+    "lat": 23.0532264,
+    "lng": 72.5905621,
+    "popularity": 2
+  },
+  {
+    "name": "Manekbaug Cross Roads",
+    "type": "highway",
+    "lat": 23.0174303,
+    "lng": 72.5442662,
+    "popularity": 2
+  },
+  {
+    "name": "Naroda Patia Circle",
+    "type": "highway",
+    "lat": 23.0648128,
+    "lng": 72.6429672,
+    "popularity": 2
+  },
+  {
+    "name": "Nehrunagar Circle",
+    "type": "highway",
+    "lat": 23.0223373,
+    "lng": 72.5428404,
+    "popularity": 2
+  },
+  {
+    "name": "Panchvati Cross Roads",
+    "type": "highway",
+    "lat": 23.0224997,
+    "lng": 72.5561653,
+    "popularity": 2
+  },
+  {
+    "name": "Panjarapole Cross Roads",
+    "type": "highway",
+    "lat": 23.0271214,
+    "lng": 72.5447405,
+    "popularity": 2
+  },
+  {
+    "name": "Prahlad Nagar Cross Roads",
+    "type": "highway",
+    "lat": 23.0119139,
+    "lng": 72.5067186,
+    "popularity": 2
+  },
+  {
+    "name": "Reliance Market",
+    "type": "marketplace",
+    "lat": 23.044668,
+    "lng": 72.5880369,
+    "popularity": 2
+  },
+  {
+    "name": "RTO Circle",
+    "type": "highway",
+    "lat": 23.0685821,
+    "lng": 72.5816973,
+    "popularity": 2
+  },
+  {
+    "name": "Sahajanand College Cross Roads",
+    "type": "highway",
+    "lat": 23.0251665,
+    "lng": 72.5431598,
+    "popularity": 2
+  },
+  {
+    "name": "Sanand Cross Roads",
+    "type": "highway",
+    "lat": 22.987056,
+    "lng": 72.494803,
+    "popularity": 2
+  },
+  {
+    "name": "Sardar Patel Crossroads",
+    "type": "highway",
+    "lat": 23.0475919,
+    "lng": 72.5618599,
+    "popularity": 2
+  },
+  {
+    "name": "Shivranjani Cross Roads",
+    "type": "highway",
+    "lat": 23.0243736,
+    "lng": 72.5302305,
+    "popularity": 2
+  },
+  {
+    "name": "Shyamal Cross Roads",
+    "type": "highway",
+    "lat": 23.014644,
+    "lng": 72.530545,
+    "popularity": 2
+  },
+  {
+    "name": "Subhash Bridge Circle",
+    "type": "highway",
+    "lat": 23.0662884,
+    "lng": 72.5831489,
+    "popularity": 2
+  },
+  {
+    "name": "Surdhara Circle",
+    "type": "highway",
+    "lat": 23.0528029,
+    "lng": 72.5258215,
+    "popularity": 1
+  },
+  {
+    "name": "Ghuma BRTS terminal",
+    "type": "bus_station",
+    "lat": 23.0309359,
+    "lng": 72.4483279,
+    "popularity": 2
+  },
+  {
+    "name": "Ambawadi Circle",
+    "type": "highway",
+    "lat": 23.0224613,
+    "lng": 72.5505847,
+    "popularity": 1
+  },
+  {
+    "name": "BRTS Star Bazar",
+    "type": "market",
+    "lat": 23.0261686,
+    "lng": 72.5241704,
+    "popularity": 1
+  },
+  {
+    "name": "Commerce Six Roads Circle",
+    "type": "highway",
+    "lat": 23.0397161,
+    "lng": 72.554814,
+    "popularity": 1
+  },
+  {
+    "name": "Dudheshwar Circle",
+    "type": "highway",
+    "lat": 23.051847,
+    "lng": 72.5809414,
+    "popularity": 1
+  },
+  {
+    "name": "Jodhpur Cross Roads",
+    "type": "highway",
+    "lat": 23.02566,
+    "lng": 72.5265928,
+    "popularity": 1
+  },
+  {
+    "name": "Judges Bunglow Cross Roads",
+    "type": "highway",
+    "lat": 23.0367178,
+    "lng": 72.5164276,
+    "popularity": 1
+  },
+  {
+    "name": "Law Garden Circle",
+    "type": "highway",
+    "lat": 23.0246426,
+    "lng": 72.5596451,
+    "popularity": 1
+  },
+  {
+    "name": "Law Garden Tap Circle",
+    "type": "highway",
+    "lat": 23.02814,
+    "lng": 72.5607171,
+    "popularity": 1
+  },
+  {
+    "name": "Mithakhali Six Roads Circle / Cross Roads",
+    "type": "highway",
+    "lat": 23.0311894,
+    "lng": 72.5641639,
+    "popularity": 1
+  },
+  {
+    "name": "Mother Teresa Square",
+    "type": "highway",
+    "lat": 23.0226119,
+    "lng": 72.5819981,
+    "popularity": 1
+  },
+  {
+    "name": "Prabhat Chowk",
+    "type": "highway",
+    "lat": 23.0682058,
+    "lng": 72.5439427,
+    "popularity": 1
+  },
+  {
+    "name": "Site",
+    "type": "market",
+    "lat": 23.041026,
+    "lng": 72.5270422,
+    "popularity": 1
+  },
+  {
+    "name": "Airport Circle",
+    "type": "highway",
+    "lat": 23.0814432,
+    "lng": 72.6164959,
+    "popularity": 1
+  },
+  {
+    "name": "Airport Circle bus stop",
+    "type": "highway",
+    "lat": 23.0813883,
+    "lng": 72.6167476,
+    "popularity": 1
+  },
+  {
+    "name": "Akha Bhagat Chowk",
+    "type": "highway",
+    "lat": 23.0224593,
+    "lng": 72.5937037,
+    "popularity": 1
+  },
+  {
+    "name": "AKHBAR NAGAR CIRCLE",
+    "type": "highway",
+    "lat": 23.0674245,
+    "lng": 72.5645716,
+    "popularity": 1
+  },
+  {
+    "name": "Aslali Circle",
+    "type": "highway",
+    "lat": 22.9292451,
+    "lng": 72.5953806,
+    "popularity": 1
+  },
+  {
+    "name": "Bhadaj circle BRTS",
+    "type": "highway",
+    "lat": 23.0830981,
+    "lng": 72.4951871,
+    "popularity": 1
+  },
+  {
+    "name": "Cam_04",
+    "type": "highway",
+    "lat": 23.0147748,
+    "lng": 72.5641452,
+    "popularity": 1
+  },
+  {
+    "name": "Chandola Octroi Naka",
+    "type": "highway",
+    "lat": 22.9821643,
+    "lng": 72.5857084,
+    "popularity": 1
+  },
+  {
+    "name": "Express Highway Junction",
+    "type": "highway",
+    "lat": 22.9873084,
+    "lng": 72.6276786,
+    "popularity": 1
+  },
+  {
+    "name": "FSL Junction",
+    "type": "highway",
+    "lat": 23.0525693,
+    "lng": 72.610266,
+    "popularity": 1
+  },
+  {
+    "name": "Hanspura/Dehgam naka police station",
+    "type": "highway",
+    "lat": 23.08872,
+    "lng": 72.686768,
+    "popularity": 1
+  },
+  {
+    "name": "Hatkeshwar Circle",
+    "type": "highway",
+    "lat": 22.9993349,
+    "lng": 72.6245126,
+    "popularity": 1
+  },
+  {
+    "name": "Helmet Cross Road",
+    "type": "highway",
+    "lat": 23.0452033,
+    "lng": 72.5419335,
+    "popularity": 1
+  },
+  {
+    "name": "Iskcon Cross Roads",
+    "type": "highway",
+    "lat": 23.027257,
+    "lng": 72.5074821,
+    "popularity": 1
+  },
+  {
+    "name": "Memco Circle",
+    "type": "highway",
+    "lat": 23.0648065,
+    "lng": 72.6429797,
+    "popularity": 1
+  },
+  {
+    "name": "Naranpura Cross Road",
+    "type": "highway",
+    "lat": 23.0535983,
+    "lng": 72.5469783,
+    "popularity": 1
+  },
+  {
+    "name": "Pakwan Cross Roads",
+    "type": "highway",
+    "lat": 23.0387493,
+    "lng": 72.511849,
+    "popularity": 1
+  },
+  {
+    "name": "Sahpur Chakla",
+    "type": "highway",
+    "lat": 23.0393587,
+    "lng": 72.5797442,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Patel Ring Road",
+    "type": "highway",
+    "lat": 22.9875809,
+    "lng": 72.4715957,
+    "popularity": 1
+  },
+  {
+    "name": "Shantipura circle",
+    "type": "highway",
+    "lat": 22.9875271,
+    "lng": 72.4713459,
+    "popularity": 1
+  },
+  {
+    "name": "Vijay Cross Roads",
+    "type": "highway",
+    "lat": 23.0426444,
+    "lng": 72.5491036,
+    "popularity": 1
+  },
+  {
+    "name": "Vishala Circle",
+    "type": "highway",
+    "lat": 22.9954377,
+    "lng": 72.5335129,
+    "popularity": 1
+  },
+  {
+    "name": "गाय सर्कल gay circle",
+    "type": "highway",
+    "lat": 22.9273298,
+    "lng": 72.5413739,
+    "popularity": 1
+  },
+  {
+    "name": "ShrenikBhai Plaza",
+    "type": "highway",
+    "lat": 23.0376058,
+    "lng": 72.5497911,
+    "popularity": 1
+  },
+  {
+    "name": "Sonal Cross Roads",
+    "type": "highway",
+    "lat": 23.051334,
+    "lng": 72.5336676,
+    "popularity": 1
+  },
+  {
+    "name": "Star Bazaar",
+    "type": "market",
+    "lat": 23.0168472,
+    "lng": 72.5155036,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Chowk",
+    "type": "highway",
+    "lat": 23.0523969,
+    "lng": 72.5336996,
+    "popularity": 1
+  },
+  {
+    "name": "Zaveri Circle",
+    "type": "highway",
+    "lat": 23.0185018,
+    "lng": 72.4945199,
+    "popularity": 1
+  },
+  {
+    "name": "Balol Nagar Cross Roads",
+    "type": "highway",
+    "lat": 23.0801307,
+    "lng": 72.5686829,
+    "popularity": 1
+  },
+  {
+    "name": "Giraffe Circle",
+    "type": "highway",
+    "lat": 23.002047,
+    "lng": 72.6035879,
+    "popularity": 1
+  },
+  {
+    "name": "Gokulnath Chowk /Meera Cinema Char Rasta",
+    "type": "highway",
+    "lat": 22.9990894,
+    "lng": 72.5932198,
+    "popularity": 1
+  },
+  {
+    "name": "Jawahar Chowk",
+    "type": "highway",
+    "lat": 22.9951368,
+    "lng": 72.6050988,
+    "popularity": 1
+  },
+  {
+    "name": "Jawahar Chowk Cross Roads",
+    "type": "highway",
+    "lat": 22.9952155,
+    "lng": 72.6041821,
+    "popularity": 1
+  },
+  {
+    "name": "Kalagi Cross Road",
+    "type": "highway",
+    "lat": 23.020183,
+    "lng": 72.560695,
+    "popularity": 1
+  },
+  {
+    "name": "Maninagar Cross Roads",
+    "type": "highway",
+    "lat": 22.997301,
+    "lng": 72.6081911,
+    "popularity": 1
+  },
+  {
+    "name": "Narang Eye Hospital, Munohwa By Pass Chowk",
+    "type": "highway",
+    "lat": 23.0482079,
+    "lng": 72.6016447,
+    "popularity": 1
+  },
+  {
+    "name": "Ramnagar Chowk",
+    "type": "highway",
+    "lat": 23.0833295,
+    "lng": 72.590104,
+    "popularity": 1
+  },
+  {
+    "name": "Sal Hospital Cross Roads",
+    "type": "highway",
+    "lat": 23.0484062,
+    "lng": 72.5232837,
+    "popularity": 1
+  },
+  {
+    "name": "Somnath Chowk",
+    "type": "highway",
+    "lat": 23.0766354,
+    "lng": 72.5383691,
+    "popularity": 1
+  },
+  {
+    "name": "Bazar road",
+    "type": "market",
+    "lat": 23.0728411,
+    "lng": 72.64062,
+    "popularity": 1
+  },
+  {
+    "name": "GST Crossing 1 (AMTS)",
+    "type": "highway",
+    "lat": 23.0844751,
+    "lng": 72.5661042,
+    "popularity": 1
+  },
+  {
+    "name": "Lakhudi Circle",
+    "type": "highway",
+    "lat": 23.0454322,
+    "lng": 72.5595729,
+    "popularity": 1
+  },
+  {
+    "name": "Manek Chowk Police Post",
+    "type": "highway",
+    "lat": 23.0232072,
+    "lng": 72.5889135,
+    "popularity": 1
+  },
+  {
+    "name": "MIthai & More",
+    "type": "highway",
+    "lat": 23.0158605,
+    "lng": 72.4684515,
+    "popularity": 1
+  },
+  {
+    "name": "Sabarmati Junction",
+    "type": "highway",
+    "lat": 23.0775605,
+    "lng": 72.5878977,
+    "popularity": 1
+  },
+  {
+    "name": "Sainik Circle",
+    "type": "highway",
+    "lat": 23.0604991,
+    "lng": 72.6519535,
+    "popularity": 1
+  },
+  {
+    "name": "Vejalpur Crossing",
+    "type": "highway",
+    "lat": 23.0023593,
+    "lng": 72.5071793,
+    "popularity": 1
+  },
+  {
+    "name": "Victoria Circle",
+    "type": "highway",
+    "lat": 23.059661,
+    "lng": 72.6545053,
+    "popularity": 1
+  },
+  {
+    "name": "Azam and Muazzam Khan's Tomb",
+    "type": "attraction",
+    "lat": 23.0019779,
+    "lng": 72.5497862,
+    "popularity": 3
+  },
+  {
+    "name": "Chharodi Park",
+    "type": "park",
+    "lat": 23.1229696,
+    "lng": 72.5406543,
+    "popularity": 3
+  },
+  {
+    "name": "Parimal Garden",
+    "type": "park",
+    "lat": 23.0203124,
+    "lng": 72.5561675,
+    "popularity": 3
+  },
+  {
+    "name": "Law Garden",
+    "type": "park",
+    "lat": 23.0264486,
+    "lng": 72.5608015,
+    "popularity": 3
+  },
+  {
+    "name": "Manek Burj",
+    "type": "attraction",
+    "lat": 23.0220794,
+    "lng": 72.5773386,
+    "popularity": 3
+  },
+  {
+    "name": "St Poet Narsinh Mehta Lake",
+    "type": "park",
+    "lat": 23.0383524,
+    "lng": 72.5288736,
+    "popularity": 3
+  },
+  {
+    "name": "Astodia Gate",
+    "type": "attraction",
+    "lat": 23.0168415,
+    "lng": 72.5909706,
+    "popularity": 3
+  },
+  {
+    "name": "Jethabhai's Stepwell",
+    "type": "attraction",
+    "lat": 22.9744693,
+    "lng": 72.6033586,
+    "popularity": 3
+  },
+  {
+    "name": "Ecology Park",
+    "type": "park",
+    "lat": 23.0460857,
+    "lng": 72.4546873,
+    "popularity": 3
+  },
+  {
+    "name": "Amritavarshini Vav",
+    "type": "attraction",
+    "lat": 23.0246644,
+    "lng": 72.5971063,
+    "popularity": 3
+  },
+  {
+    "name": "EKA Arena (The Arena/TransStadia Arena)",
+    "type": "attraction",
+    "lat": 23.0108027,
+    "lng": 72.599173,
+    "popularity": 3
+  },
+  {
+    "name": "Lokmanya Tilak Garden (Victoria Garden)",
+    "type": "park",
+    "lat": 23.0211715,
+    "lng": 72.5791055,
+    "popularity": 2
+  },
+  {
+    "name": "Oxygen Park, Sindhu Bhavan Road",
+    "type": "park",
+    "lat": 23.0413362,
+    "lng": 72.4868426,
+    "popularity": 2
+  },
+  {
+    "name": "Teen Darwaza",
+    "type": "attraction",
+    "lat": 23.0243491,
+    "lng": 72.5845551,
+    "popularity": 2
+  },
+  {
+    "name": "Ashram Building",
+    "type": "museum",
+    "lat": 23.0160701,
+    "lng": 72.5668829,
+    "popularity": 2
+  },
+  {
+    "name": "Kankaria Zoo",
+    "type": "attraction",
+    "lat": 23.0089079,
+    "lng": 72.6028358,
+    "popularity": 2
+  },
+  {
+    "name": "Police Stadium",
+    "type": "attraction",
+    "lat": 23.0564158,
+    "lng": 72.5863558,
+    "popularity": 2
+  },
+  {
+    "name": "Sakar 4",
+    "type": "attraction",
+    "lat": 23.0235187,
+    "lng": 72.5717901,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Memorial Museum",
+    "type": "museum",
+    "lat": 23.0606462,
+    "lng": 72.5808671,
+    "popularity": 1
+  },
+  {
+    "name": "Hridaya Kunj",
+    "type": "attraction",
+    "lat": 23.0599248,
+    "lng": 72.5807917,
+    "popularity": 1
   }
 ]

@@ -215,5 +215,250 @@
     "lat": 14.8981956,
     "lng": 74.2828254,
     "popularity": 2
+  },
+  {
+    "name": "APMC Yard Honnavar",
+    "type": "market",
+    "lat": 14.2977359,
+    "lng": 74.4525371,
+    "popularity": 3
+  },
+  {
+    "name": "Baleguli Cross",
+    "type": "highway",
+    "lat": 14.6922368,
+    "lng": 74.3084863,
+    "popularity": 3
+  },
+  {
+    "name": "Rani Chennamma Circle",
+    "type": "highway",
+    "lat": 15.2453415,
+    "lng": 74.6243468,
+    "popularity": 2
+  },
+  {
+    "name": "Stage",
+    "type": "highway",
+    "lat": 14.8123651,
+    "lng": 74.1270146,
+    "popularity": 2
+  },
+  {
+    "name": "Vanashree Circle",
+    "type": "highway",
+    "lat": 15.3319796,
+    "lng": 74.7667681,
+    "popularity": 2
+  },
+  {
+    "name": "Akkamahadevi Circle",
+    "type": "highway",
+    "lat": 14.6258465,
+    "lng": 74.8403913,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar circle",
+    "type": "highway",
+    "lat": 14.6149041,
+    "lng": 74.8318595,
+    "popularity": 2
+  },
+  {
+    "name": "Anmod Checkpost Junction",
+    "type": "highway",
+    "lat": 15.4394546,
+    "lng": 74.3035057,
+    "popularity": 2
+  },
+  {
+    "name": "Ashwini Circle",
+    "type": "highway",
+    "lat": 14.6231161,
+    "lng": 74.8360228,
+    "popularity": 2
+  },
+  {
+    "name": "Barchi Cross",
+    "type": "highway",
+    "lat": 15.3028609,
+    "lng": 74.6094664,
+    "popularity": 2
+  },
+  {
+    "name": "Basaveshwara circle",
+    "type": "highway",
+    "lat": 14.6188317,
+    "lng": 74.8268986,
+    "popularity": 2
+  },
+  {
+    "name": "Belawadi Mallamma circle",
+    "type": "highway",
+    "lat": 14.6227528,
+    "lng": 74.8274538,
+    "popularity": 1
+  },
+  {
+    "name": "Eshwari circle",
+    "type": "highway",
+    "lat": 14.6133656,
+    "lng": 74.8400254,
+    "popularity": 1
+  },
+  {
+    "name": "Goli Cross",
+    "type": "highway",
+    "lat": 14.5643894,
+    "lng": 74.7700889,
+    "popularity": 1
+  },
+  {
+    "name": "Hebbul Cross",
+    "type": "highway",
+    "lat": 14.6949298,
+    "lng": 74.4919626,
+    "popularity": 1
+  },
+  {
+    "name": "Kadamba Circle",
+    "type": "highway",
+    "lat": 14.6154345,
+    "lng": 74.83477,
+    "popularity": 1
+  },
+  {
+    "name": "Karka Cross",
+    "type": "highway",
+    "lat": 15.308142,
+    "lng": 74.6893096,
+    "popularity": 1
+  },
+  {
+    "name": "Kittur Rani Chennamma circle",
+    "type": "highway",
+    "lat": 14.6229709,
+    "lng": 74.8359117,
+    "popularity": 1
+  },
+  {
+    "name": "Madanageri Cross",
+    "type": "highway",
+    "lat": 14.575953,
+    "lng": 74.383443,
+    "popularity": 1
+  },
+  {
+    "name": "Marigudi circle",
+    "type": "highway",
+    "lat": 14.6125262,
+    "lng": 74.8395663,
+    "popularity": 1
+  },
+  {
+    "name": "Naganjaneya circle",
+    "type": "highway",
+    "lat": 14.6145226,
+    "lng": 74.8351843,
+    "popularity": 1
+  },
+  {
+    "name": "Ramakrishna Hegde Circle",
+    "type": "highway",
+    "lat": 14.6305203,
+    "lng": 74.8434688,
+    "popularity": 1
+  },
+  {
+    "name": "Sir. M. Vishveshvaraya circle",
+    "type": "highway",
+    "lat": 14.6209699,
+    "lng": 74.8256901,
+    "popularity": 1
+  },
+  {
+    "name": "Veeranjaneya circle",
+    "type": "highway",
+    "lat": 14.614547,
+    "lng": 74.8342013,
+    "popularity": 1
+  },
+  {
+    "name": "Bhuvaneshwari Circle",
+    "type": "highway",
+    "lat": 14.6201559,
+    "lng": 74.8325747,
+    "popularity": 1
+  },
+  {
+    "name": "Vajpayee circle",
+    "type": "highway",
+    "lat": 14.6178802,
+    "lng": 74.8329086,
+    "popularity": 1
+  },
+  {
+    "name": "CP Bazar",
+    "type": "market",
+    "lat": 14.6172231,
+    "lng": 74.8308995,
+    "popularity": 1
+  },
+  {
+    "name": "Majali Beach",
+    "type": "beach",
+    "lat": 14.8780139,
+    "lng": 74.1032161,
+    "popularity": 3
+  },
+  {
+    "name": "PVC Award winner statue",
+    "type": "attraction",
+    "lat": 14.814239,
+    "lng": 74.1273803,
+    "popularity": 3
+  },
+  {
+    "name": "Stadium",
+    "type": "attraction",
+    "lat": 15.256955,
+    "lng": 74.6193669,
+    "popularity": 1
+  },
+  {
+    "name": "Apsarakonda Falls",
+    "type": "attraction",
+    "lat": 14.2311994,
+    "lng": 74.446433,
+    "popularity": 2
+  },
+  {
+    "name": "Burude waterfalls",
+    "type": "attraction",
+    "lat": 14.3961057,
+    "lng": 74.7506732,
+    "popularity": 1
+  },
+  {
+    "name": "Karwar Aquarium",
+    "type": "attraction",
+    "lat": 14.8158203,
+    "lng": 74.1274162,
+    "popularity": 1
+  },
+  {
+    "name": "Heaven Beach",
+    "type": "beach",
+    "lat": 14.5112978,
+    "lng": 74.3588262,
+    "popularity": 1
+  },
+  {
+    "name": "Nagarmadi Waterfall",
+    "type": "attraction",
+    "lat": 14.7777132,
+    "lng": 74.1794242,
+    "popularity": 1
   }
 ]

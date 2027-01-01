@@ -173,5 +173,89 @@
     "lat": 12.7738889,
     "lng": 76.3916667,
     "popularity": 2
+  },
+  {
+    "name": "Madduru Bus Stand",
+    "type": "bus_station",
+    "lat": 12.5896432,
+    "lng": 77.0447374,
+    "popularity": 3
+  },
+  {
+    "name": "Bangalore-Mysore Road",
+    "type": "highway",
+    "lat": 12.4173291,
+    "lng": 76.6713038,
+    "popularity": 3
+  },
+  {
+    "name": "Big Bazar",
+    "type": "market",
+    "lat": 12.5284272,
+    "lng": 76.9019085,
+    "popularity": 2
+  },
+  {
+    "name": "Kolli Circle",
+    "type": "highway",
+    "lat": 12.5948683,
+    "lng": 77.0523548,
+    "popularity": 2
+  },
+  {
+    "name": "Paschimavahini",
+    "type": "highway",
+    "lat": 12.4172708,
+    "lng": 76.671266,
+    "popularity": 1
+  },
+  {
+    "name": "Roll’s Junction",
+    "type": "highway",
+    "lat": 12.5165099,
+    "lng": 76.8821752,
+    "popularity": 1
+  },
+  {
+    "name": "DL Fins and Feathers",
+    "type": "attraction",
+    "lat": 12.5225923,
+    "lng": 76.8949445,
+    "popularity": 2
+  },
+  {
+    "name": "Vishveshwarayya Stadium",
+    "type": "attraction",
+    "lat": 12.5253183,
+    "lng": 76.8925365,
+    "popularity": 1
+  },
+  {
+    "name": "Aquarium",
+    "type": "attraction",
+    "lat": 12.4225387,
+    "lng": 76.5748434,
+    "popularity": 1
+  },
+  {
+    "name": "Balamuri Waterfall",
+    "type": "attraction",
+    "lat": 12.413395,
+    "lng": 76.6059608,
+    "popularity": 1
+  },
+  {
+    "name": "Shimshapura Falls",
+    "type": "attraction",
+    "lat": 12.3480324,
+    "lng": 77.1972939,
+    "popularity": 1
+  },
+  {
+    "name": "Yedmuri Falls",
+    "type": "attraction",
+    "lat": 12.4155882,
+    "lng": 76.5941864,
+    "popularity": 1
   }
 ]

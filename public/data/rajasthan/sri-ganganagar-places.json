@@ -488,5 +488,26 @@
     "type": "place_of_worship",
     "name": "Ramdev mandir",
     "name_en": null
+  },
+  {
+    "lat": 29.9299155,
+    "lng": 73.8715128,
+    "type": "highway",
+    "name": "Gandhi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 29.4080889,
+    "lng": 73.6354095,
+    "type": "highway",
+    "name": "MAGHEWALI DHANI MOD",
+    "name_en": null
+  },
+  {
+    "lat": 29.5988905,
+    "lng": 73.9162731,
+    "type": "highway",
+    "name": "32 MOD",
+    "name_en": null
   }
 ]

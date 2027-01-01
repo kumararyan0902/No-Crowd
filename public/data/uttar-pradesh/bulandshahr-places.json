@@ -208,5 +208,26 @@
     "type": "place_of_worship",
     "name": "Pathwari Temple",
     "name_en": null
+  },
+  {
+    "lat": 28.4168907,
+    "lng": 77.8252322,
+    "type": "highway",
+    "name": "Bhoor Choraha",
+    "name_en": null
+  },
+  {
+    "lat": 28.4069288,
+    "lng": 77.8496483,
+    "type": "highway",
+    "name": "Kala Aam",
+    "name_en": null
+  },
+  {
+    "lat": 28.6214445,
+    "lng": 77.8072804,
+    "type": "market",
+    "name": "grocery shop",
+    "name_en": null
   }
 ]

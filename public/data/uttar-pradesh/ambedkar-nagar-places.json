@@ -236,5 +236,33 @@
     "type": "place_of_worship",
     "name": "masjid",
     "name_en": null
+  },
+  {
+    "lat": 26.3055374,
+    "lng": 83.0743955,
+    "type": "highway",
+    "name": "Mata Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.5532225,
+    "lng": 82.6553411,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 26.3046995,
+    "lng": 83.0790612,
+    "type": "highway",
+    "name": "Singh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.3036346,
+    "lng": 83.0770847,
+    "type": "market",
+    "name": "purani bazar",
+    "name_en": null
   }
 ]

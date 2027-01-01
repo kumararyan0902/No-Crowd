@@ -754,7 +754,8 @@ export function buildPanelSections({
 
 /**
  * Selects up to maxCount best-known places in a category for heatmap glow rendering,
- * always including crowd hubs and an optional selectedId.
+ * always including Super Packed venues and an optional selectedId.
+ * Other crowd hubs are prioritized in ranked order up to maxCount.
  */
 export function selectHeatmapGlowPlaces(
   spots = [],
@@ -802,9 +803,19 @@ export function selectHeatmapGlowPlaces(
   const picked = [];
   const pickedKeys = new Set();
 
-  // Always include crowd hubs and Super Packed mega-event venues
+  // Always include Super Packed mega-event venues
   for (const spot of ranked) {
-    if (!isCrowdHub(spot) && spot.level !== 'Super Packed') continue;
+    if (spot.level !== 'Super Packed') continue;
+    const key = getKey(spot);
+    if (pickedKeys.has(key)) continue;
+    pickedKeys.add(key);
+    picked.push(spot);
+  }
+
+  // Add other crowd hubs in ranked order only while under the limit
+  for (const spot of ranked) {
+    if (picked.length >= limit) break;
+    if (!isCrowdHub(spot)) continue;
     const key = getKey(spot);
     if (pickedKeys.has(key)) continue;
     pickedKeys.add(key);

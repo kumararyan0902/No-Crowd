@@ -117,5 +117,33 @@
     "type": "station",
     "name": "Dharamjaigarh Road",
     "name_en": null
+  },
+  {
+    "lat": 21.8796093,
+    "lng": 83.3929374,
+    "type": "highway",
+    "name": "Kabeer Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.9870447,
+    "lng": 83.1055105,
+    "type": "highway",
+    "name": "AGRESAN CHOWK",
+    "name_en": null
+  },
+  {
+    "lat": 21.8914459,
+    "lng": 83.3983259,
+    "type": "highway",
+    "name": "Shaheed Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.9896125,
+    "lng": 83.1047942,
+    "type": "highway",
+    "name": "Subhash Chowk",
+    "name_en": null
   }
 ]

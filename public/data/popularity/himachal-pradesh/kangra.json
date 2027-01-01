@@ -222,5 +222,313 @@
     "lat": 32.1018604,
     "lng": 76.270042,
     "popularity": 2
+  },
+  {
+    "name": "Fish and Poultry Market",
+    "type": "market",
+    "lat": 32.1115495,
+    "lng": 76.5359615,
+    "popularity": 3
+  },
+  {
+    "name": "New Sabzi Mandi",
+    "type": "market",
+    "lat": 32.1042723,
+    "lng": 76.534654,
+    "popularity": 3
+  },
+  {
+    "name": "Old Sabzi Mandi",
+    "type": "market",
+    "lat": 32.11186,
+    "lng": 76.5358346,
+    "popularity": 2
+  },
+  {
+    "name": "Sabzi mandi",
+    "type": "market",
+    "lat": 32.110937,
+    "lng": 76.5397541,
+    "popularity": 2
+  },
+  {
+    "name": "Banoi Chowk",
+    "type": "highway",
+    "lat": 32.17295,
+    "lng": 76.25674,
+    "popularity": 2
+  },
+  {
+    "name": "College Chowk",
+    "type": "highway",
+    "lat": 32.1058641,
+    "lng": 76.2746032,
+    "popularity": 2
+  },
+  {
+    "name": "Dari Bazaar",
+    "type": "market",
+    "lat": 32.1972369,
+    "lng": 76.3410769,
+    "popularity": 2
+  },
+  {
+    "name": "Fatehpur Chowk",
+    "type": "highway",
+    "lat": 32.1898498,
+    "lng": 76.3547208,
+    "popularity": 2
+  },
+  {
+    "name": "Gaggal Chowk",
+    "type": "highway",
+    "lat": 32.1534207,
+    "lng": 76.2701689,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Chowk",
+    "type": "highway",
+    "lat": 31.8786066,
+    "lng": 76.2253855,
+    "popularity": 2
+  },
+  {
+    "name": "Jangi Ram Chowk",
+    "type": "highway",
+    "lat": 32.1097457,
+    "lng": 76.5343121,
+    "popularity": 2
+  },
+  {
+    "name": "Kachehri Chowk",
+    "type": "highway",
+    "lat": 32.207014,
+    "lng": 76.3222845,
+    "popularity": 2
+  },
+  {
+    "name": "Kotwali Bazaar Chowk",
+    "type": "highway",
+    "lat": 32.2207099,
+    "lng": 76.3189061,
+    "popularity": 2
+  },
+  {
+    "name": "Mainjha Chowk",
+    "type": "highway",
+    "lat": 32.1107928,
+    "lng": 76.4921121,
+    "popularity": 2
+  },
+  {
+    "name": "Mataur Chowk",
+    "type": "highway",
+    "lat": 32.1309629,
+    "lng": 76.2954076,
+    "popularity": 1
+  },
+  {
+    "name": "McLeod Square",
+    "type": "highway",
+    "lat": 32.2386401,
+    "lng": 76.3235035,
+    "popularity": 1
+  },
+  {
+    "name": "Narwana Chowk",
+    "type": "highway",
+    "lat": 32.171927,
+    "lng": 76.3861466,
+    "popularity": 1
+  },
+  {
+    "name": "Piru Singh Chowk",
+    "type": "highway",
+    "lat": 32.1789286,
+    "lng": 76.3786765,
+    "popularity": 1
+  },
+  {
+    "name": "Post Office Junction",
+    "type": "highway",
+    "lat": 32.2116448,
+    "lng": 76.3211248,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Chowk",
+    "type": "highway",
+    "lat": 32.1106905,
+    "lng": 76.5333637,
+    "popularity": 1
+  },
+  {
+    "name": "Sheela Chowk",
+    "type": "highway",
+    "lat": 32.1968364,
+    "lng": 76.3436295,
+    "popularity": 1
+  },
+  {
+    "name": "Sheela Chowk (To Gaggal)",
+    "type": "highway",
+    "lat": 32.1967511,
+    "lng": 76.3434561,
+    "popularity": 1
+  },
+  {
+    "name": "SSB Chowk",
+    "type": "highway",
+    "lat": 32.1136853,
+    "lng": 76.5228884,
+    "popularity": 1
+  },
+  {
+    "name": "SSB Chowk Bus Stop",
+    "type": "highway",
+    "lat": 32.1137365,
+    "lng": 76.5229629,
+    "popularity": 1
+  },
+  {
+    "name": "Tehsil Chowk",
+    "type": "highway",
+    "lat": 32.1014578,
+    "lng": 76.2730615,
+    "popularity": 1
+  },
+  {
+    "name": "V Square Garment",
+    "type": "highway",
+    "lat": 32.1850451,
+    "lng": 76.3680787,
+    "popularity": 1
+  },
+  {
+    "name": "Retail Outlet",
+    "type": "market",
+    "lat": 32.2258465,
+    "lng": 76.3244044,
+    "popularity": 1
+  },
+  {
+    "name": "Nangal Chowk",
+    "type": "highway",
+    "lat": 31.9186111,
+    "lng": 76.1034154,
+    "popularity": 1
+  },
+  {
+    "name": "Pragpur Market",
+    "type": "market",
+    "lat": 31.820466,
+    "lng": 76.2119866,
+    "popularity": 1
+  },
+  {
+    "name": "Pragpur Market",
+    "type": "market",
+    "lat": 31.8250385,
+    "lng": 76.2112123,
+    "popularity": 1
+  },
+  {
+    "name": "Purba Chowk",
+    "type": "highway",
+    "lat": 31.9608808,
+    "lng": 76.4418687,
+    "popularity": 1
+  },
+  {
+    "name": "Chaugan Chowk",
+    "type": "highway",
+    "lat": 32.0325061,
+    "lng": 76.7212706,
+    "popularity": 1
+  },
+  {
+    "name": "Dolma Chowk",
+    "type": "highway",
+    "lat": 32.2371257,
+    "lng": 76.324103,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 32.0363687,
+    "lng": 76.7143961,
+    "popularity": 1
+  },
+  {
+    "name": "Ghoomakad Chowk",
+    "type": "highway",
+    "lat": 32.1985531,
+    "lng": 76.3671899,
+    "popularity": 1
+  },
+  {
+    "name": "Masrerhar Chowk",
+    "type": "highway",
+    "lat": 32.1559589,
+    "lng": 76.316362,
+    "popularity": 1
+  },
+  {
+    "name": "Cpt. Vikram Batra Indoor Stadium",
+    "type": "attraction",
+    "lat": 32.1100096,
+    "lng": 76.5450948,
+    "popularity": 3
+  },
+  {
+    "name": "Dharamsala Police Stadium",
+    "type": "attraction",
+    "lat": 32.2038874,
+    "lng": 76.3239102,
+    "popularity": 3
+  },
+  {
+    "name": "Bathu ki Ladi",
+    "type": "attraction",
+    "lat": 32.0472444,
+    "lng": 76.0037566,
+    "popularity": 3
+  },
+  {
+    "name": "HPCA Stadium",
+    "type": "attraction",
+    "lat": 32.1975966,
+    "lng": 76.3259009,
+    "popularity": 2
+  },
+  {
+    "name": "འགྲེམས་སྟོན། Musuem",
+    "type": "museum",
+    "lat": 32.2257445,
+    "lng": 76.3245291,
+    "popularity": 1
+  },
+  {
+    "name": "Galu waterfall",
+    "type": "attraction",
+    "lat": 32.2685317,
+    "lng": 76.329904,
+    "popularity": 1
+  },
+  {
+    "name": "Khopcha waterfall",
+    "type": "attraction",
+    "lat": 32.0700691,
+    "lng": 76.7401372,
+    "popularity": 1
+  },
+  {
+    "name": "Manuni Falls",
+    "type": "attraction",
+    "lat": 32.2101783,
+    "lng": 76.3741423,
+    "popularity": 1
   }
 ]

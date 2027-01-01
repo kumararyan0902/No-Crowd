@@ -152,5 +152,152 @@
     "lat": 15.1331806,
     "lng": 77.6261889,
     "popularity": 2
+  },
+  {
+    "name": "Platform 2 & 3",
+    "type": "station",
+    "lat": 14.6864082,
+    "lng": 77.5950011,
+    "popularity": 3
+  },
+  {
+    "name": "Anantapur Main Road",
+    "type": "highway",
+    "lat": 14.6811095,
+    "lng": 77.5962149,
+    "popularity": 3
+  },
+  {
+    "name": "Ashok Pillar Junction",
+    "type": "highway",
+    "lat": 14.9104405,
+    "lng": 78.001627,
+    "popularity": 3
+  },
+  {
+    "name": "Guntakal Main Road",
+    "type": "highway",
+    "lat": 15.1531449,
+    "lng": 77.3742569,
+    "popularity": 2
+  },
+  {
+    "name": "Rtc Circle",
+    "type": "highway",
+    "lat": 14.906944,
+    "lng": 78.0163344,
+    "popularity": 2
+  },
+  {
+    "name": "Singanamala Circle",
+    "type": "highway",
+    "lat": 14.7812012,
+    "lng": 77.7163543,
+    "popularity": 2
+  },
+  {
+    "name": "Varli Cross",
+    "type": "highway",
+    "lat": 14.506587,
+    "lng": 77.2154303,
+    "popularity": 2
+  },
+  {
+    "name": "Devagiri Cross Roads",
+    "type": "highway",
+    "lat": 14.9694912,
+    "lng": 76.9746543,
+    "popularity": 2
+  },
+  {
+    "name": "Gopalapuram Junction",
+    "type": "highway",
+    "lat": 14.7474332,
+    "lng": 77.0131795,
+    "popularity": 1
+  },
+  {
+    "name": "Kottalapalli Junction",
+    "type": "highway",
+    "lat": 15.0118756,
+    "lng": 77.2088993,
+    "popularity": 1
+  },
+  {
+    "name": "Laxmi Bazar I Road",
+    "type": "market",
+    "lat": 14.6953698,
+    "lng": 76.8565983,
+    "popularity": 1
+  },
+  {
+    "name": "More For You",
+    "type": "highway",
+    "lat": 14.683901,
+    "lng": 77.5884312,
+    "popularity": 1
+  },
+  {
+    "name": "Vajrakarur Junction Roads",
+    "type": "highway",
+    "lat": 15.0266136,
+    "lng": 77.3838478,
+    "popularity": 1
+  },
+  {
+    "name": "Veparalla Cross",
+    "type": "highway",
+    "lat": 14.7044134,
+    "lng": 77.041382,
+    "popularity": 1
+  },
+  {
+    "name": "Veparalla Junction",
+    "type": "highway",
+    "lat": 14.7139937,
+    "lng": 77.0363506,
+    "popularity": 1
+  },
+  {
+    "name": "Saptagiri Circle",
+    "type": "highway",
+    "lat": 14.6776543,
+    "lng": 77.6026731,
+    "popularity": 1
+  },
+  {
+    "name": "Three Roads Junction",
+    "type": "highway",
+    "lat": 15.0640823,
+    "lng": 77.4798761,
+    "popularity": 1
+  },
+  {
+    "name": "Laxmi Bazar 2nd Road",
+    "type": "market",
+    "lat": 14.6943214,
+    "lng": 76.8556106,
+    "popularity": 1
+  },
+  {
+    "name": "More For You",
+    "type": "highway",
+    "lat": 14.669528,
+    "lng": 77.5990717,
+    "popularity": 1
+  },
+  {
+    "name": "S Mallapuram Junction Roads",
+    "type": "highway",
+    "lat": 14.3576742,
+    "lng": 77.1345358,
+    "popularity": 1
+  },
+  {
+    "name": "P.T.C Ground",
+    "type": "attraction",
+    "lat": 14.6814604,
+    "lng": 77.5914147,
+    "popularity": 2
   }
 ]

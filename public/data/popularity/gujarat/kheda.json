@@ -145,5 +145,26 @@
     "lat": 22.7544106,
     "lng": 73.1490273,
     "popularity": 2
+  },
+  {
+    "name": "Old Bus Station",
+    "type": "bus_station",
+    "lat": 22.6929586,
+    "lng": 72.8589773,
+    "popularity": 3
+  },
+  {
+    "name": "Kathi Junction",
+    "type": "highway",
+    "lat": 22.6947627,
+    "lng": 72.8596266,
+    "popularity": 2
+  },
+  {
+    "name": "Sindhi Market",
+    "type": "market",
+    "lat": 22.6940343,
+    "lng": 72.8580861,
+    "popularity": 1
   }
 ]

@@ -719,5 +719,26 @@
     "type": "beach",
     "name": "Vellapanam Beach",
     "name_en": null
+  },
+  {
+    "lat": 10.7572281,
+    "lng": 79.8247738,
+    "type": "highway",
+    "name": "East Coast Road",
+    "name_en": null
+  },
+  {
+    "lat": 10.8256707,
+    "lng": 79.8359594,
+    "type": "highway",
+    "name": "East Coast Road",
+    "name_en": null
+  },
+  {
+    "lat": 10.709229,
+    "lng": 79.7347483,
+    "type": "attraction",
+    "name": "Venmani Martyrs Symbol",
+    "name_en": null
   }
 ]

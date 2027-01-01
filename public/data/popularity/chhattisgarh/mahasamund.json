@@ -82,5 +82,19 @@
     "lat": 21.1122972,
     "lng": 82.093955,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 21.1133316,
+    "lng": 82.0955849,
+    "popularity": 3
+  },
+  {
+    "name": "Ghosadhar falls",
+    "type": "attraction",
+    "lat": 21.202475,
+    "lng": 83.1362915,
+    "popularity": 1
   }
 ]

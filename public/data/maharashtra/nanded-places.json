@@ -635,5 +635,40 @@
     "type": "place_of_worship",
     "name": "Vitthal Rukmai Mandir",
     "name_en": null
+  },
+  {
+    "lat": 18.6915878,
+    "lng": 77.7378641,
+    "type": "market",
+    "name": "Sagroli Bajaarpeth",
+    "name_en": null
+  },
+  {
+    "lat": 19.1607557,
+    "lng": 77.3052491,
+    "type": "highway",
+    "name": "Dr. More Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.190055,
+    "lng": 77.288056,
+    "type": "highway",
+    "name": "More Clinic",
+    "name_en": null
+  },
+  {
+    "lat": 18.8117468,
+    "lng": 77.5430427,
+    "type": "highway",
+    "name": "More Hospital",
+    "name_en": null
+  },
+  {
+    "lat": 19.1547733,
+    "lng": 77.3096362,
+    "type": "highway",
+    "name": "Vazirabad Road",
+    "name_en": null
   }
 ]

@@ -117,5 +117,47 @@
     "type": "station",
     "name": "Ekdil",
     "name_en": null
+  },
+  {
+    "lat": 26.7805211,
+    "lng": 79.0074584,
+    "type": "market",
+    "name": "Etawah Pradarshani",
+    "name_en": null
+  },
+  {
+    "lat": 26.9665452,
+    "lng": 78.9574661,
+    "type": "attraction",
+    "name": "Saifai International Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.955537,
+    "lng": 78.9582986,
+    "type": "attraction",
+    "name": "Master Chandgi Ram Hockey Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.9671048,
+    "lng": 78.9602076,
+    "type": "attraction",
+    "name": "Athletics Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.7661188,
+    "lng": 78.9981815,
+    "type": "museum",
+    "name": "Interpretation Centre",
+    "name_en": null
+  },
+  {
+    "lat": 26.780537,
+    "lng": 79.0048031,
+    "type": "attraction",
+    "name": "Mahatma Jyotiba Phule stadium",
+    "name_en": null
   }
 ]

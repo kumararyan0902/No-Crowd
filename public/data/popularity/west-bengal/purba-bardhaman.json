@@ -173,5 +173,96 @@
     "lat": 23.1513083,
     "lng": 88.0438944,
     "popularity": 2
+  },
+  {
+    "name": "Bharat Petroleum",
+    "type": "market",
+    "lat": 23.2453857,
+    "lng": 87.8687799,
+    "popularity": 3
+  },
+  {
+    "name": "Burdwan Railway Flyover",
+    "type": "highway",
+    "lat": 23.2509743,
+    "lng": 87.8683161,
+    "popularity": 2
+  },
+  {
+    "name": "HP",
+    "type": "market",
+    "lat": 23.2371062,
+    "lng": 87.866503,
+    "popularity": 2
+  },
+  {
+    "name": "Raniganj Bazar Park",
+    "type": "market",
+    "lat": 23.24139,
+    "lng": 87.8668809,
+    "popularity": 2
+  },
+  {
+    "name": "Sadarghat Puratan Bazar park",
+    "type": "market",
+    "lat": 23.2185385,
+    "lng": 87.8532215,
+    "popularity": 2
+  },
+  {
+    "name": "Bazar Road",
+    "type": "market",
+    "lat": 23.5812438,
+    "lng": 88.2276803,
+    "popularity": 1
+  },
+  {
+    "name": "Borojpota Masjid Market Road",
+    "type": "market",
+    "lat": 23.4657072,
+    "lng": 88.3344426,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 23.2440821,
+    "lng": 87.8677744,
+    "popularity": 1
+  },
+  {
+    "name": "Shyamsundar Bazar Bus Stand",
+    "type": "market",
+    "lat": 23.1055815,
+    "lng": 87.8677698,
+    "popularity": 1
+  },
+  {
+    "name": "Shyamsundar Bazar Road",
+    "type": "market",
+    "lat": 23.1051014,
+    "lng": 87.8677251,
+    "popularity": 1
+  },
+  {
+    "name": "Raina Bazar Road",
+    "type": "market",
+    "lat": 23.0708659,
+    "lng": 87.9027193,
+    "popularity": 1
+  },
+  {
+    "name": "Curzon Gate",
+    "type": "attraction",
+    "lat": 23.2404226,
+    "lng": 87.8675511,
+    "popularity": 3
+  },
+  {
+    "name": "Kalna Stadium",
+    "type": "attraction",
+    "lat": 23.2211719,
+    "lng": 88.3575763,
+    "popularity": 1
   }
 ]

@@ -96,5 +96,40 @@
     "lat": 29.8063648,
     "lng": 76.3921269,
     "popularity": 1
+  },
+  {
+    "name": "Brahamanand Chowk",
+    "type": "highway",
+    "lat": 29.7716442,
+    "lng": 76.557234,
+    "popularity": 3
+  },
+  {
+    "name": "Girdhar Chowk",
+    "type": "highway",
+    "lat": 29.7710546,
+    "lng": 76.5649007,
+    "popularity": 2
+  },
+  {
+    "name": "Shaheed Udham Singh Chownk",
+    "type": "highway",
+    "lat": 30.048161,
+    "lng": 76.3338681,
+    "popularity": 1
+  },
+  {
+    "name": "Bansal Hospital, Pehowa Chowk",
+    "type": "highway",
+    "lat": 29.8058124,
+    "lng": 76.4045987,
+    "popularity": 1
+  },
+  {
+    "name": "Pehowa Chowk",
+    "type": "highway",
+    "lat": 29.804181,
+    "lng": 76.4039229,
+    "popularity": 1
   }
 ]

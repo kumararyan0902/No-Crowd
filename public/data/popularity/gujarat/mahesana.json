@@ -194,5 +194,236 @@
     "lat": 23.5443,
     "lng": 72.443161,
     "popularity": 2
+  },
+  {
+    "name": "Ahmedabad Palanpur State Highway SH41",
+    "type": "highway",
+    "lat": 23.6426395,
+    "lng": 72.3856813,
+    "popularity": 2
+  },
+  {
+    "name": "Hub Town",
+    "type": "market",
+    "lat": 23.5936457,
+    "lng": 72.3821741,
+    "popularity": 2
+  },
+  {
+    "name": "Manav ashram circle",
+    "type": "highway",
+    "lat": 23.6149918,
+    "lng": 72.4079759,
+    "popularity": 2
+  },
+  {
+    "name": "Modhera Chowkdi",
+    "type": "highway",
+    "lat": 23.5943065,
+    "lng": 72.3789505,
+    "popularity": 2
+  },
+  {
+    "name": "pALAVASNA",
+    "type": "highway",
+    "lat": 23.5675395,
+    "lng": 72.3711357,
+    "popularity": 2
+  },
+  {
+    "name": "Zulelal Chock",
+    "type": "highway",
+    "lat": 23.6093123,
+    "lng": 72.3964577,
+    "popularity": 1
+  },
+  {
+    "name": "Ashram chowk",
+    "type": "highway",
+    "lat": 23.6150291,
+    "lng": 72.4080196,
+    "popularity": 1
+  },
+  {
+    "name": "Bazar road",
+    "type": "market",
+    "lat": 23.5010129,
+    "lng": 72.0472576,
+    "popularity": 1
+  },
+  {
+    "name": "Dwarkapuri Junction",
+    "type": "highway",
+    "lat": 23.6074835,
+    "lng": 72.3759037,
+    "popularity": 1
+  },
+  {
+    "name": "Fatepura bypass circle",
+    "type": "highway",
+    "lat": 23.6426209,
+    "lng": 72.3856972,
+    "popularity": 1
+  },
+  {
+    "name": "Golden Square - Bavan nu Neliyu",
+    "type": "highway",
+    "lat": 23.6168947,
+    "lng": 72.3511339,
+    "popularity": 1
+  },
+  {
+    "name": "Hiranagar Chowk",
+    "type": "highway",
+    "lat": 23.6141357,
+    "lng": 72.3965441,
+    "popularity": 1
+  },
+  {
+    "name": "Radhanpur circle police station",
+    "type": "highway",
+    "lat": 23.6056242,
+    "lng": 72.3816721,
+    "popularity": 1
+  },
+  {
+    "name": "Radhanpur Cross Roads Circle",
+    "type": "highway",
+    "lat": 23.6059266,
+    "lng": 72.3814628,
+    "popularity": 1
+  },
+  {
+    "name": "Ramosna chokdi circle",
+    "type": "highway",
+    "lat": 23.6170412,
+    "lng": 72.3852558,
+    "popularity": 1
+  },
+  {
+    "name": "Rayka chowk",
+    "type": "highway",
+    "lat": 23.3876605,
+    "lng": 72.3075881,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Patel Statue at Modhera Circle",
+    "type": "highway",
+    "lat": 23.5942871,
+    "lng": 72.3789417,
+    "popularity": 1
+  },
+  {
+    "name": "Shivala Circle",
+    "type": "highway",
+    "lat": 23.544207,
+    "lng": 72.3803386,
+    "popularity": 1
+  },
+  {
+    "name": "Somnath Chowk",
+    "type": "highway",
+    "lat": 23.6113426,
+    "lng": 72.3968221,
+    "popularity": 1
+  },
+  {
+    "name": "Vishnagar chokdi circle",
+    "type": "highway",
+    "lat": 23.6896789,
+    "lng": 72.5404494,
+    "popularity": 1
+  },
+  {
+    "name": "Zulelal Chowk",
+    "type": "highway",
+    "lat": 23.609302,
+    "lng": 72.3964572,
+    "popularity": 1
+  },
+  {
+    "name": "Toranvali Matano Chowk",
+    "type": "highway",
+    "lat": 23.6020196,
+    "lng": 72.3916256,
+    "popularity": 1
+  },
+  {
+    "name": "Modhera Circle",
+    "type": "highway",
+    "lat": 23.5976434,
+    "lng": 72.3757414,
+    "popularity": 1
+  },
+  {
+    "name": "sak market road",
+    "type": "market",
+    "lat": 23.6008661,
+    "lng": 72.3925616,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Patel Stadium",
+    "type": "attraction",
+    "lat": 23.6062214,
+    "lng": 72.3939426,
+    "popularity": 3
+  },
+  {
+    "name": "Rajmahal",
+    "type": "attraction",
+    "lat": 23.6081875,
+    "lng": 72.3933728,
+    "popularity": 3
+  },
+  {
+    "name": "Jasmalnathji Mahadev Temple",
+    "type": "attraction",
+    "lat": 23.5834239,
+    "lng": 72.5902791,
+    "popularity": 3
+  },
+  {
+    "name": "Biladi Bag (Mahatma Gandhi garden)",
+    "type": "park",
+    "lat": 23.6103265,
+    "lng": 72.397612,
+    "popularity": 3
+  },
+  {
+    "name": "Boter Kothani Vav",
+    "type": "attraction",
+    "lat": 23.6034676,
+    "lng": 72.4012626,
+    "popularity": 2
+  },
+  {
+    "name": "Hawa Mahal",
+    "type": "attraction",
+    "lat": 23.5837275,
+    "lng": 72.1365306,
+    "popularity": 2
+  },
+  {
+    "name": "Modhera Vav",
+    "type": "attraction",
+    "lat": 23.5826778,
+    "lng": 72.1369998,
+    "popularity": 2
+  },
+  {
+    "name": "Rajgadhi Timbo, Umta",
+    "type": "attraction",
+    "lat": 23.7812146,
+    "lng": 72.555335,
+    "popularity": 2
+  },
+  {
+    "name": "Sivai Mata Temple",
+    "type": "attraction",
+    "lat": 23.8029908,
+    "lng": 72.3169871,
+    "popularity": 2
   }
 ]

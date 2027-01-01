@@ -187,5 +187,131 @@
     "lat": 17.344002,
     "lng": 76.8508979,
     "popularity": 2
+  },
+  {
+    "name": "Main bus station",
+    "type": "bus_station",
+    "lat": 17.3262263,
+    "lng": 76.8174555,
+    "popularity": 2
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "marketplace",
+    "lat": 17.1779992,
+    "lng": 77.2776067,
+    "popularity": 2
+  },
+  {
+    "name": "Jagat Circle",
+    "type": "highway",
+    "lat": 17.3340943,
+    "lng": 76.8365391,
+    "popularity": 2
+  },
+  {
+    "name": "Ring Road",
+    "type": "highway",
+    "lat": 17.3284289,
+    "lng": 76.8081,
+    "popularity": 2
+  },
+  {
+    "name": "Sardar Vallabhai Patel Chowk",
+    "type": "highway",
+    "lat": 17.3191197,
+    "lng": 76.8273573,
+    "popularity": 2
+  },
+  {
+    "name": "Annapurna Circle",
+    "type": "highway",
+    "lat": 17.3307579,
+    "lng": 76.8350015,
+    "popularity": 1
+  },
+  {
+    "name": "Basaveshwara Circle",
+    "type": "highway",
+    "lat": 17.1306716,
+    "lng": 76.9345159,
+    "popularity": 1
+  },
+  {
+    "name": "basaveshwara circle Bus Stop",
+    "type": "highway",
+    "lat": 17.3638006,
+    "lng": 76.8489247,
+    "popularity": 1
+  },
+  {
+    "name": "Jewargi Circle",
+    "type": "highway",
+    "lat": 17.3243779,
+    "lng": 76.8202312,
+    "popularity": 1
+  },
+  {
+    "name": "Kanakadasa Circle",
+    "type": "highway",
+    "lat": 17.1236404,
+    "lng": 76.9293112,
+    "popularity": 1
+  },
+  {
+    "name": "Police chowk",
+    "type": "highway",
+    "lat": 17.3420527,
+    "lng": 76.8377602,
+    "popularity": 1
+  },
+  {
+    "name": "Shastri Chowk",
+    "type": "highway",
+    "lat": 17.1268783,
+    "lng": 76.9388928,
+    "popularity": 1
+  },
+  {
+    "name": "Subash Chandra Bose Circle",
+    "type": "highway",
+    "lat": 17.1224914,
+    "lng": 76.9405153,
+    "popularity": 1
+  },
+  {
+    "name": "Super Market Bus Stand",
+    "type": "market",
+    "lat": 17.3391965,
+    "lng": 76.8351753,
+    "popularity": 1
+  },
+  {
+    "name": "Gulbarga Fort",
+    "type": "attraction",
+    "lat": 17.3409448,
+    "lng": 76.8311411,
+    "popularity": 3
+  },
+  {
+    "name": "Brahmi Script Stone",
+    "type": "attraction",
+    "lat": 16.8353008,
+    "lng": 76.9337846,
+    "popularity": 3
+  },
+  {
+    "name": "The Great Stupa of Netherworlds",
+    "type": "attraction",
+    "lat": 16.835448,
+    "lng": 76.9342916,
+    "popularity": 2
+  },
+  {
+    "name": "Chandreshekar Patil Stadium",
+    "type": "attraction",
+    "lat": 17.3192163,
+    "lng": 76.8377619,
+    "popularity": 1
   }
 ]

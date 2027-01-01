@@ -1405,5 +1405,369 @@
     "type": "market",
     "name": "times square MALL",
     "name_en": null
+  },
+  {
+    "lat": 30.1912897,
+    "lng": 78.1843922,
+    "type": "airport",
+    "name": "Dehradun Airport",
+    "name_en": null
+  },
+  {
+    "lat": 30.1076269,
+    "lng": 78.293464,
+    "type": "market",
+    "name": "Archit Infotech",
+    "name_en": null
+  },
+  {
+    "lat": 30.3290471,
+    "lng": 78.0466622,
+    "type": "highway",
+    "name": "Globe Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.2887944,
+    "lng": 77.9967812,
+    "type": "highway",
+    "name": "ISBT Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.2883453,
+    "lng": 78.0239285,
+    "type": "highway",
+    "name": "Kargi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3069899,
+    "lng": 78.0168753,
+    "type": "highway",
+    "name": "Laal Pul Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3047109,
+    "lng": 78.0120928,
+    "type": "market",
+    "name": "Niranjanpur Sabji Mandi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3715349,
+    "lng": 78.0774646,
+    "type": "highway",
+    "name": "Rajpur Road",
+    "name_en": null
+  },
+  {
+    "lat": 30.2923664,
+    "lng": 77.9997681,
+    "type": "highway",
+    "name": "Shimla Bypass Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3329526,
+    "lng": 78.0538222,
+    "type": "mall",
+    "name": "crossroads mall K",
+    "name_en": null
+  },
+  {
+    "lat": 30.0719102,
+    "lng": 78.2606387,
+    "type": "highway",
+    "name": "Rishikesh Bypass",
+    "name_en": null
+  },
+  {
+    "lat": 30.3219511,
+    "lng": 78.0453984,
+    "type": "highway",
+    "name": "Subhash Road",
+    "name_en": null
+  },
+  {
+    "lat": 30.4601431,
+    "lng": 78.0668303,
+    "type": "highway",
+    "name": "Baba Saheb Doctor Bhim Rao Ambedkar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3343402,
+    "lng": 78.0524132,
+    "type": "highway",
+    "name": "Bhel Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3945126,
+    "lng": 77.7602537,
+    "type": "highway",
+    "name": "Desh Kalyan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3358516,
+    "lng": 78.054864,
+    "type": "highway",
+    "name": "Dilaram Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.1141185,
+    "lng": 78.2838108,
+    "type": "highway",
+    "name": "Gaura Devi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.1871327,
+    "lng": 78.1606528,
+    "type": "highway",
+    "name": "GIANI ICECREAM AND MORE...",
+    "name_en": null
+  },
+  {
+    "lat": 30.4599797,
+    "lng": 78.0646076,
+    "type": "highway",
+    "name": "Imperial Square",
+    "name_en": null
+  },
+  {
+    "lat": 30.2859268,
+    "lng": 78.0655924,
+    "type": "highway",
+    "name": "Jogiwala chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.406636,
+    "lng": 78.0866503,
+    "type": "highway",
+    "name": "Kuthal Gate",
+    "name_en": null
+  },
+  {
+    "lat": 30.3237411,
+    "lng": 78.0456184,
+    "type": "highway",
+    "name": "Lansdown Chowk Fountain",
+    "name_en": null
+  },
+  {
+    "lat": 30.4600055,
+    "lng": 78.0665168,
+    "type": "highway",
+    "name": "Library Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.2627993,
+    "lng": 78.086252,
+    "type": "highway",
+    "name": "Miyanwala chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3213643,
+    "lng": 78.0374401,
+    "type": "market",
+    "name": "Moti Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 30.3215189,
+    "lng": 78.0375424,
+    "type": "highway",
+    "name": "Moti Bazar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.4191343,
+    "lng": 78.0801865,
+    "type": "highway",
+    "name": "Nikasi Chowki",
+    "name_en": null
+  },
+  {
+    "lat": 30.4181563,
+    "lng": 78.0746154,
+    "type": "highway",
+    "name": "Paani Wala More",
+    "name_en": null
+  },
+  {
+    "lat": 30.3202555,
+    "lng": 78.0371112,
+    "type": "market",
+    "name": "Paltan Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 30.3174005,
+    "lng": 78.0338201,
+    "type": "market",
+    "name": "Paltan Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 30.3153048,
+    "lng": 78.0376598,
+    "type": "highway",
+    "name": "Prince Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3373767,
+    "lng": 78.0565939,
+    "type": "highway",
+    "name": "Rolls Junction",
+    "name_en": null
+  },
+  {
+    "lat": 30.321445,
+    "lng": 78.0384877,
+    "type": "highway",
+    "name": "The Chandni Chowk Collection",
+    "name_en": null
+  },
+  {
+    "lat": 30.3093239,
+    "lng": 78.048737,
+    "type": "highway",
+    "name": "Araghar chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3332539,
+    "lng": 78.0107364,
+    "type": "highway",
+    "name": "Ballupur Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3247726,
+    "lng": 78.0517468,
+    "type": "highway",
+    "name": "Survey Chowk Fountain",
+    "name_en": null
+  },
+  {
+    "lat": 30.3193859,
+    "lng": 78.0325098,
+    "type": "highway",
+    "name": "Bhandari Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.35331,
+    "lng": 78.0246529,
+    "type": "highway",
+    "name": "Garhi Cantonment Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.3185181,
+    "lng": 78.0335288,
+    "type": "highway",
+    "name": "Hanuman Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.2768199,
+    "lng": 77.9943276,
+    "type": "market",
+    "name": "Krishna Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 30.3184591,
+    "lng": 78.034656,
+    "type": "highway",
+    "name": "Pipal Mandi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 30.318563,
+    "lng": 78.0337405,
+    "type": "market",
+    "name": "Sabzi Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 30.2596208,
+    "lng": 77.9980691,
+    "type": "market",
+    "name": "TIBET MARKET ROAD",
+    "name_en": null
+  },
+  {
+    "lat": 30.3407832,
+    "lng": 78.0505209,
+    "type": "highway",
+    "name": "Uttarkhand Food Junction",
+    "name_en": null
+  },
+  {
+    "lat": 30.296835,
+    "lng": 78.1056565,
+    "type": "attraction",
+    "name": "Rajiv Gandhi International Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 30.3425978,
+    "lng": 78.0983261,
+    "type": "attraction",
+    "name": "Khalanga War Memorial",
+    "name_en": null
+  },
+  {
+    "lat": 30.3243248,
+    "lng": 78.0418653,
+    "type": "attraction",
+    "name": "Clock Tower",
+    "name_en": null
+  },
+  {
+    "lat": 30.3246344,
+    "lng": 78.0449031,
+    "type": "attraction",
+    "name": "Pavillion Ground",
+    "name_en": null
+  },
+  {
+    "lat": 30.1125407,
+    "lng": 78.3031757,
+    "type": "museum",
+    "name": "Gallery of Sikh Martyrs",
+    "name_en": null
+  },
+  {
+    "lat": 30.7130556,
+    "lng": 77.9571737,
+    "type": "attraction",
+    "name": "Mini Stadium Quansi",
+    "name_en": null
+  },
+  {
+    "lat": 30.3043114,
+    "lng": 78.0406773,
+    "type": "attraction",
+    "name": "Prithviraj Sports Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 30.4111721,
+    "lng": 78.0980666,
+    "type": "attraction",
+    "name": "Shikhar Falls",
+    "name_en": null
   }
 ]

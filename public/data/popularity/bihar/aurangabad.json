@@ -89,5 +89,19 @@
     "lat": 24.7556417,
     "lng": 84.3734136,
     "popularity": 1
+  },
+  {
+    "name": "Ramesh Chowk",
+    "type": "highway",
+    "lat": 24.7529923,
+    "lng": 84.3738593,
+    "popularity": 1
+  },
+  {
+    "name": "Bhakharua More",
+    "type": "highway",
+    "lat": 25.0297848,
+    "lng": 84.4169492,
+    "popularity": 3
   }
 ]

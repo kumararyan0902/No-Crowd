@@ -348,5 +348,586 @@
     "lat": 20.1848232,
     "lng": 85.6211883,
     "popularity": 2
+  },
+  {
+    "name": "Bhaiji Hotel",
+    "type": "mall",
+    "lat": 20.2424757,
+    "lng": 85.7638392,
+    "popularity": 3
+  },
+  {
+    "name": "Market Building",
+    "type": "marketplace",
+    "lat": 20.2644569,
+    "lng": 85.8339429,
+    "popularity": 3
+  },
+  {
+    "name": "LANE -02",
+    "type": "marketplace",
+    "lat": 20.1406302,
+    "lng": 85.509158,
+    "popularity": 3
+  },
+  {
+    "name": "LANE -03",
+    "type": "marketplace",
+    "lat": 20.1405004,
+    "lng": 85.5091716,
+    "popularity": 3
+  },
+  {
+    "name": "Bazaar Kolkata",
+    "type": "market",
+    "lat": 20.2424787,
+    "lng": 85.7639998,
+    "popularity": 2
+  },
+  {
+    "name": "Big Bazaar",
+    "type": "market",
+    "lat": 20.3535917,
+    "lng": 85.8262453,
+    "popularity": 2
+  },
+  {
+    "name": "120 Batallion square",
+    "type": "highway",
+    "lat": 20.27558,
+    "lng": 85.8254527,
+    "popularity": 2
+  },
+  {
+    "name": "AG square bus stop",
+    "type": "highway",
+    "lat": 20.2667504,
+    "lng": 85.8290475,
+    "popularity": 2
+  },
+  {
+    "name": "Bakaxijagabandhu Chowk Square",
+    "type": "highway",
+    "lat": 20.1586844,
+    "lng": 85.6058305,
+    "popularity": 2
+  },
+  {
+    "name": "Barunei Square",
+    "type": "highway",
+    "lat": 20.1738347,
+    "lng": 85.6324226,
+    "popularity": 2
+  },
+  {
+    "name": "Bata Mangala Square",
+    "type": "highway",
+    "lat": 20.1679007,
+    "lng": 85.6170247,
+    "popularity": 2
+  },
+  {
+    "name": "Chandi Chua Chowk Square",
+    "type": "highway",
+    "lat": 20.1879781,
+    "lng": 85.6119344,
+    "popularity": 2
+  },
+  {
+    "name": "Chill Junction",
+    "type": "highway",
+    "lat": 20.390398,
+    "lng": 85.8254496,
+    "popularity": 2
+  },
+  {
+    "name": "CITY COLONY",
+    "type": "highway",
+    "lat": 20.1629543,
+    "lng": 85.6081529,
+    "popularity": 2
+  },
+  {
+    "name": "Collector Chowk Square",
+    "type": "highway",
+    "lat": 20.1654571,
+    "lng": 85.6140014,
+    "popularity": 2
+  },
+  {
+    "name": "CRPF Square",
+    "type": "highway",
+    "lat": 20.2845723,
+    "lng": 85.8082248,
+    "popularity": 2
+  },
+  {
+    "name": "Gada Khordha Square",
+    "type": "highway",
+    "lat": 20.1715115,
+    "lng": 85.6234322,
+    "popularity": 2
+  },
+  {
+    "name": "Jayadev Vihar Square",
+    "type": "highway",
+    "lat": 20.2953226,
+    "lng": 85.8248421,
+    "popularity": 2
+  },
+  {
+    "name": "Kalinga Studio Square",
+    "type": "highway",
+    "lat": 20.2878662,
+    "lng": 85.7812248,
+    "popularity": 2
+  },
+  {
+    "name": "Kalpana Sq.",
+    "type": "highway",
+    "lat": 20.2582931,
+    "lng": 85.8414175,
+    "popularity": 2
+  },
+  {
+    "name": "Khordha Bypass Square",
+    "type": "highway",
+    "lat": 20.1859033,
+    "lng": 85.6444822,
+    "popularity": 2
+  },
+  {
+    "name": "Khordha Hospital Chowk Square",
+    "type": "highway",
+    "lat": 20.1890855,
+    "lng": 85.6081938,
+    "popularity": 2
+  },
+  {
+    "name": "Kolathia Square",
+    "type": "highway",
+    "lat": 20.2540484,
+    "lng": 85.7857655,
+    "popularity": 2
+  },
+  {
+    "name": "Kuradhamala Square",
+    "type": "highway",
+    "lat": 20.1310012,
+    "lng": 85.5858427,
+    "popularity": 2
+  },
+  {
+    "name": "Lingipur Chowk",
+    "type": "highway",
+    "lat": 20.2137892,
+    "lng": 85.8536106,
+    "popularity": 2
+  },
+  {
+    "name": "Makunda Prasad Square",
+    "type": "highway",
+    "lat": 20.1884147,
+    "lng": 85.6378282,
+    "popularity": 2
+  },
+  {
+    "name": "NAC Market Road",
+    "type": "market",
+    "lat": 20.1865435,
+    "lng": 85.6212369,
+    "popularity": 1
+  },
+  {
+    "name": "NAC MARKET SQUARE",
+    "type": "highway",
+    "lat": 20.1865676,
+    "lng": 85.6212294,
+    "popularity": 1
+  },
+  {
+    "name": "Naka Gate Chowk",
+    "type": "highway",
+    "lat": 20.2724106,
+    "lng": 85.7836548,
+    "popularity": 1
+  },
+  {
+    "name": "Nandan Kaanan Square",
+    "type": "highway",
+    "lat": 20.3955512,
+    "lng": 85.8268403,
+    "popularity": 1
+  },
+  {
+    "name": "New Bus Stand Square",
+    "type": "highway",
+    "lat": 20.1737755,
+    "lng": 85.6142386,
+    "popularity": 1
+  },
+  {
+    "name": "NILADRI VIHAR",
+    "type": "highway",
+    "lat": 20.1855839,
+    "lng": 85.6289662,
+    "popularity": 1
+  },
+  {
+    "name": "Old Fire Station Square",
+    "type": "highway",
+    "lat": 20.1860385,
+    "lng": 85.6259626,
+    "popularity": 1
+  },
+  {
+    "name": "Old Station Bazaar",
+    "type": "market",
+    "lat": 20.2642693,
+    "lng": 85.8445048,
+    "popularity": 1
+  },
+  {
+    "name": "P N College Square",
+    "type": "highway",
+    "lat": 20.1797751,
+    "lng": 85.6415876,
+    "popularity": 1
+  },
+  {
+    "name": "Pitapali Square Khordha",
+    "type": "highway",
+    "lat": 20.1974322,
+    "lng": 85.6589425,
+    "popularity": 1
+  },
+  {
+    "name": "Power House Square",
+    "type": "highway",
+    "lat": 20.2747774,
+    "lng": 85.825008,
+    "popularity": 1
+  },
+  {
+    "name": "Rajmahal Sq.",
+    "type": "highway",
+    "lat": 20.2616676,
+    "lng": 85.836644,
+    "popularity": 1
+  },
+  {
+    "name": "Ravi Talkies Sq.",
+    "type": "highway",
+    "lat": 20.2446271,
+    "lng": 85.8411142,
+    "popularity": 1
+  },
+  {
+    "name": "Thali Junction",
+    "type": "highway",
+    "lat": 20.296674,
+    "lng": 85.8328299,
+    "popularity": 1
+  },
+  {
+    "name": "Traffic Chowk Square",
+    "type": "highway",
+    "lat": 20.186292,
+    "lng": 85.6222837,
+    "popularity": 1
+  },
+  {
+    "name": "Indradhanu Market Park",
+    "type": "market",
+    "lat": 20.2942041,
+    "lng": 85.8154532,
+    "popularity": 1
+  },
+  {
+    "name": "Balianta Bazar Road",
+    "type": "market",
+    "lat": 20.3128439,
+    "lng": 85.8832913,
+    "popularity": 1
+  },
+  {
+    "name": "BHALIABADI -01",
+    "type": "highway",
+    "lat": 20.1724815,
+    "lng": 85.6118007,
+    "popularity": 1
+  },
+  {
+    "name": "BHALIABADI -02",
+    "type": "highway",
+    "lat": 20.171696,
+    "lng": 85.6095262,
+    "popularity": 1
+  },
+  {
+    "name": "Hospital Square",
+    "type": "highway",
+    "lat": 20.1400512,
+    "lng": 85.509776,
+    "popularity": 1
+  },
+  {
+    "name": "kalupadaghat market road",
+    "type": "market",
+    "lat": 19.8939026,
+    "lng": 85.4004282,
+    "popularity": 1
+  },
+  {
+    "name": "KANTA CHOWK SQUARE",
+    "type": "highway",
+    "lat": 20.1699989,
+    "lng": 85.6109049,
+    "popularity": 1
+  },
+  {
+    "name": "Laxmi Bazar Square",
+    "type": "highway",
+    "lat": 20.1399307,
+    "lng": 85.5103691,
+    "popularity": 1
+  },
+  {
+    "name": "MACHA MARKET SQUARE",
+    "type": "highway",
+    "lat": 20.1405779,
+    "lng": 85.5106462,
+    "popularity": 1
+  },
+  {
+    "name": "Netaji Square",
+    "type": "highway",
+    "lat": 20.1381998,
+    "lng": 85.5204257,
+    "popularity": 1
+  },
+  {
+    "name": "Palla Hat Chowk Square",
+    "type": "highway",
+    "lat": 20.1723865,
+    "lng": 85.6132995,
+    "popularity": 1
+  },
+  {
+    "name": "PANITANKI SQUARE",
+    "type": "highway",
+    "lat": 20.1396489,
+    "lng": 85.5118052,
+    "popularity": 1
+  },
+  {
+    "name": "S J College Square",
+    "type": "highway",
+    "lat": 20.1340866,
+    "lng": 85.5341906,
+    "popularity": 1
+  },
+  {
+    "name": "SBI Bank Chowk",
+    "type": "highway",
+    "lat": 20.1833835,
+    "lng": 85.6202851,
+    "popularity": 1
+  },
+  {
+    "name": "SSVM School Square",
+    "type": "highway",
+    "lat": 20.1385587,
+    "lng": 85.5156249,
+    "popularity": 1
+  },
+  {
+    "name": "Unit 1 market road",
+    "type": "market",
+    "lat": 20.2599447,
+    "lng": 85.8308723,
+    "popularity": 1
+  },
+  {
+    "name": "Airport Square",
+    "type": "highway",
+    "lat": 20.2521839,
+    "lng": 85.8247997,
+    "popularity": 1
+  },
+  {
+    "name": "Bazaar Sahi",
+    "type": "market",
+    "lat": 19.7800575,
+    "lng": 85.1700111,
+    "popularity": 1
+  },
+  {
+    "name": "Capital Hospital Square",
+    "type": "highway",
+    "lat": 20.257528,
+    "lng": 85.8227994,
+    "popularity": 1
+  },
+  {
+    "name": "Dalatola Post office Square",
+    "type": "highway",
+    "lat": 20.1447136,
+    "lng": 85.5105667,
+    "popularity": 1
+  },
+  {
+    "name": "dumuduma bazar road",
+    "type": "market",
+    "lat": 20.2420839,
+    "lng": 85.7859484,
+    "popularity": 1
+  },
+  {
+    "name": "Forest Park Square",
+    "type": "highway",
+    "lat": 20.2556521,
+    "lng": 85.8261665,
+    "popularity": 1
+  },
+  {
+    "name": "Gopabandhu Square",
+    "type": "highway",
+    "lat": 20.2697239,
+    "lng": 85.8131483,
+    "popularity": 1
+  },
+  {
+    "name": "GURUJANGA SQUARE",
+    "type": "highway",
+    "lat": 20.1931523,
+    "lng": 85.6230593,
+    "popularity": 1
+  },
+  {
+    "name": "Khurdha Station Square",
+    "type": "highway",
+    "lat": 20.1558127,
+    "lng": 85.5943611,
+    "popularity": 1
+  },
+  {
+    "name": "LAXMI SQUARE",
+    "type": "highway",
+    "lat": 20.1446232,
+    "lng": 85.5059578,
+    "popularity": 1
+  },
+  {
+    "name": "Old Bazaar",
+    "type": "market",
+    "lat": 19.7814604,
+    "lng": 85.1691266,
+    "popularity": 1
+  },
+  {
+    "name": "TEMPUL SQUARE",
+    "type": "highway",
+    "lat": 20.1425161,
+    "lng": 85.5190289,
+    "popularity": 1
+  },
+  {
+    "name": "Unit 4 market road",
+    "type": "market",
+    "lat": 20.2771394,
+    "lng": 85.8334849,
+    "popularity": 1
+  },
+  {
+    "name": "Tribal Museum",
+    "type": "museum",
+    "lat": 20.2830016,
+    "lng": 85.8068456,
+    "popularity": 3
+  },
+  {
+    "name": "Kalabhoomi",
+    "type": "museum",
+    "lat": 20.2503758,
+    "lng": 85.8074091,
+    "popularity": 3
+  },
+  {
+    "name": "Indira Gandhi Park",
+    "type": "park",
+    "lat": 20.2697557,
+    "lng": 85.832815,
+    "popularity": 3
+  },
+  {
+    "name": "Ekamra Kanan",
+    "type": "park",
+    "lat": 20.3030527,
+    "lng": 85.7997299,
+    "popularity": 3
+  },
+  {
+    "name": "Banpur",
+    "type": "attraction",
+    "lat": 19.779589,
+    "lng": 85.1690418,
+    "popularity": 3
+  },
+  {
+    "name": "Kalinga Stadium",
+    "type": "attraction",
+    "lat": 20.2879193,
+    "lng": 85.8238625,
+    "popularity": 2
+  },
+  {
+    "name": "Kalinga Stadium Gate# 4",
+    "type": "attraction",
+    "lat": 20.2890295,
+    "lng": 85.8259251,
+    "popularity": 2
+  },
+  {
+    "name": "Kalinga Stadium Main Entrance, Gate# 3",
+    "type": "attraction",
+    "lat": 20.2878497,
+    "lng": 85.8261471,
+    "popularity": 2
+  },
+  {
+    "name": "Census Colony Park- South",
+    "type": "attraction",
+    "lat": 20.2781204,
+    "lng": 85.7940858,
+    "popularity": 1
+  },
+  {
+    "name": "KIIT Cricket Ground",
+    "type": "attraction",
+    "lat": 20.357262,
+    "lng": 85.817816,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Indoor Stadium",
+    "type": "attraction",
+    "lat": 20.3241248,
+    "lng": 85.8267702,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Stadium",
+    "type": "attraction",
+    "lat": 20.3225179,
+    "lng": 85.8291104,
+    "popularity": 1
+  },
+  {
+    "name": "Biju Pattnaik Indoor Stadium",
+    "type": "attraction",
+    "lat": 20.3260717,
+    "lng": 85.8045544,
+    "popularity": 1
   }
 ]

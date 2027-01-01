@@ -1629,5 +1629,236 @@
     "type": "bus_station",
     "name": "VRL IT Park Bus stand",
     "name_en": null
+  },
+  {
+    "lat": 15.4548398,
+    "lng": 75.0072731,
+    "type": "highway",
+    "name": "Court Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.3540596,
+    "lng": 75.1308257,
+    "type": "highway",
+    "name": "Hosur Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.455341,
+    "lng": 74.998031,
+    "type": "highway",
+    "name": "KCD Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.3531351,
+    "lng": 75.1650106,
+    "type": "market",
+    "name": "Railway General Stores",
+    "name_en": null
+  },
+  {
+    "lat": 15.3502623,
+    "lng": 75.1376244,
+    "type": "highway",
+    "name": "Rani Chennamma Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.350252,
+    "lng": 75.1071048,
+    "type": "market",
+    "name": "Big Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 15.3466503,
+    "lng": 75.1448744,
+    "type": "market",
+    "name": "Harsha Complex",
+    "name_en": null
+  },
+  {
+    "lat": 15.3498469,
+    "lng": 75.1113463,
+    "type": "market",
+    "name": "Urban Oasis Mall",
+    "name_en": null
+  },
+  {
+    "lat": 15.4647934,
+    "lng": 75.0136719,
+    "type": "highway",
+    "name": "Chatrapati Shivaji Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.4559669,
+    "lng": 74.9934471,
+    "type": "highway",
+    "name": "Dasanakoppa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.3547687,
+    "lng": 75.1416511,
+    "type": "highway",
+    "name": "Desai Cross",
+    "name_en": null
+  },
+  {
+    "lat": 15.4520745,
+    "lng": 75.301385,
+    "type": "highway",
+    "name": "Gandhi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.4601564,
+    "lng": 75.0154917,
+    "type": "highway",
+    "name": "Gandhi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 15.3597698,
+    "lng": 75.1467632,
+    "type": "highway",
+    "name": "Keshavapur Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.4512501,
+    "lng": 74.9934237,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 15.3947957,
+    "lng": 75.0836184,
+    "type": "highway",
+    "name": "More Supermarket",
+    "name_en": null
+  },
+  {
+    "lat": 15.3424544,
+    "lng": 75.1384889,
+    "type": "market",
+    "name": "Navale Market Main Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.352384,
+    "lng": 75.1340527,
+    "type": "highway",
+    "name": "Onake Obavva junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.3538109,
+    "lng": 75.1311494,
+    "type": "highway",
+    "name": "Sangolli Rayanna Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.4515598,
+    "lng": 74.9934314,
+    "type": "highway",
+    "name": "Saptapur Bhavi",
+    "name_en": null
+  },
+  {
+    "lat": 15.4475272,
+    "lng": 75.0120482,
+    "type": "highway",
+    "name": "Toll Naka",
+    "name_en": null
+  },
+  {
+    "lat": 15.451684,
+    "lng": 75.0065972,
+    "type": "highway",
+    "name": "Ulavi Channabasaveshwara Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.3728128,
+    "lng": 75.1172406,
+    "type": "highway",
+    "name": "Unkal Cross",
+    "name_en": null
+  },
+  {
+    "lat": 15.4596466,
+    "lng": 75.0116707,
+    "type": "highway",
+    "name": "Vivekananda Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.4546576,
+    "lng": 75.0067172,
+    "type": "highway",
+    "name": "VRL Court Circle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 15.394409,
+    "lng": 75.102312,
+    "type": "market",
+    "name": "Agricultural Produce Market Committee Yard",
+    "name_en": null
+  },
+  {
+    "lat": 15.3925292,
+    "lng": 75.081555,
+    "type": "highway",
+    "name": "Basaveshwara Circle",
+    "name_en": null
+  },
+  {
+    "lat": 15.3286032,
+    "lng": 75.1495809,
+    "type": "highway",
+    "name": "Bidnal Cross",
+    "name_en": null
+  },
+  {
+    "lat": 15.3462837,
+    "lng": 75.1455276,
+    "type": "highway",
+    "name": "Ganeshpet Junction",
+    "name_en": null
+  },
+  {
+    "lat": 15.343463,
+    "lng": 75.1422186,
+    "type": "market",
+    "name": "Navale Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.4591771,
+    "lng": 75.0054589,
+    "type": "attraction",
+    "name": "R N Shetty Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 15.3505066,
+    "lng": 75.1428973,
+    "type": "attraction",
+    "name": "Nehru Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 15.3598363,
+    "lng": 75.134285,
+    "type": "attraction",
+    "name": "KIMS Playground",
+    "name_en": null
   }
 ]

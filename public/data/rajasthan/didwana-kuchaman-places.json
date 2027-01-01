@@ -348,5 +348,19 @@
     "type": "place_of_worship",
     "name": "temple",
     "name_en": null
+  },
+  {
+    "lat": 27.2781977,
+    "lng": 74.4923573,
+    "type": "market",
+    "name": "Market Rest Area",
+    "name_en": null
+  },
+  {
+    "lat": 27.0766855,
+    "lng": 75.1359379,
+    "type": "highway",
+    "name": "Naka Ki Dhani",
+    "name_en": null
   }
 ]

@@ -173,5 +173,173 @@
     "lat": 25.2989157,
     "lng": 91.5834487,
     "popularity": 1
+  },
+  {
+    "name": "Barik Point",
+    "type": "highway",
+    "lat": 25.5669775,
+    "lng": 91.8829312,
+    "popularity": 3
+  },
+  {
+    "name": "Mawsynram market bypass",
+    "type": "market",
+    "lat": 25.2984072,
+    "lng": 91.5780405,
+    "popularity": 3
+  },
+  {
+    "name": "Police Bazar Road",
+    "type": "market",
+    "lat": 25.5767625,
+    "lng": 91.8814974,
+    "popularity": 2
+  },
+  {
+    "name": "Batti Bazar",
+    "type": "market",
+    "lat": 25.5641438,
+    "lng": 91.8767885,
+    "popularity": 2
+  },
+  {
+    "name": "Cement And Bricks Shop",
+    "type": "market",
+    "lat": 25.5908372,
+    "lng": 91.8768063,
+    "popularity": 2
+  },
+  {
+    "name": "Don Bosco Square",
+    "type": "highway",
+    "lat": 25.5698816,
+    "lng": 91.8935312,
+    "popularity": 1
+  },
+  {
+    "name": "Netaji Subhas Chandra Square",
+    "type": "highway",
+    "lat": 25.5791759,
+    "lng": 91.8843175,
+    "popularity": 1
+  },
+  {
+    "name": "Polo Junction",
+    "type": "highway",
+    "lat": 25.5813725,
+    "lng": 91.8876077,
+    "popularity": 1
+  },
+  {
+    "name": "Polo Point",
+    "type": "highway",
+    "lat": 25.5813649,
+    "lng": 91.8875845,
+    "popularity": 1
+  },
+  {
+    "name": "Jawaharlal Nehru Stadium",
+    "type": "attraction",
+    "lat": 25.5800748,
+    "lng": 91.8941181,
+    "popularity": 3
+  },
+  {
+    "name": "Umsawrang Falls",
+    "type": "attraction",
+    "lat": 25.3202036,
+    "lng": 91.5976222,
+    "popularity": 2
+  },
+  {
+    "name": "Urktung Falls",
+    "type": "attraction",
+    "lat": 25.3197903,
+    "lng": 91.5926769,
+    "popularity": 2
+  },
+  {
+    "name": "Kshaid Arsdad",
+    "type": "attraction",
+    "lat": 25.3111247,
+    "lng": 91.7608937,
+    "popularity": 2
+  },
+  {
+    "name": "Kshaid Um Lwai",
+    "type": "attraction",
+    "lat": 25.3114338,
+    "lng": 91.7595767,
+    "popularity": 2
+  },
+  {
+    "name": "Root Waterfall",
+    "type": "attraction",
+    "lat": 25.311917,
+    "lng": 91.7598006,
+    "popularity": 1
+  },
+  {
+    "name": "Seven Sisters Waterfalls Viewpoint",
+    "type": "attraction",
+    "lat": 25.2385508,
+    "lng": 91.7328035,
+    "popularity": 1
+  },
+  {
+    "name": "Stieh Maw",
+    "type": "attraction",
+    "lat": 25.3123398,
+    "lng": 91.7605361,
+    "popularity": 1
+  },
+  {
+    "name": "Trap Falls",
+    "type": "attraction",
+    "lat": 25.2563671,
+    "lng": 91.6918784,
+    "popularity": 1
+  },
+  {
+    "name": "Bishop waterfall",
+    "type": "attraction",
+    "lat": 25.5819549,
+    "lng": 91.8424814,
+    "popularity": 1
+  },
+  {
+    "name": "Cathedral of Mary Help of Christians",
+    "type": "attraction",
+    "lat": 25.5684009,
+    "lng": 91.8913797,
+    "popularity": 1
+  },
+  {
+    "name": "Krem Dam Waterfall",
+    "type": "attraction",
+    "lat": 25.3117832,
+    "lng": 91.5938573,
+    "popularity": 1
+  },
+  {
+    "name": "Pantumai Waterfall",
+    "type": "attraction",
+    "lat": 25.1820018,
+    "lng": 91.9576518,
+    "popularity": 1
+  },
+  {
+    "name": "Umseiniong Falls",
+    "type": "attraction",
+    "lat": 25.2220148,
+    "lng": 91.5681969,
+    "popularity": 1
+  },
+  {
+    "name": "Weikynmei",
+    "type": "attraction",
+    "lat": 25.248432,
+    "lng": 91.5728585,
+    "popularity": 1
   }
 ]

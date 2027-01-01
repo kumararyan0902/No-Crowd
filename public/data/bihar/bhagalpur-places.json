@@ -432,5 +432,61 @@
     "type": "market",
     "name": "RK mart",
     "name_en": null
+  },
+  {
+    "lat": 25.2371734,
+    "lng": 86.9745583,
+    "type": "highway",
+    "name": "Gurhatta Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.2506921,
+    "lng": 86.9897773,
+    "type": "highway",
+    "name": "Kachahari Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.2370955,
+    "lng": 86.9778201,
+    "type": "highway",
+    "name": "Panhatta Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.3815446,
+    "lng": 87.1873069,
+    "type": "highway",
+    "name": "Rangra Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.2367744,
+    "lng": 86.9812938,
+    "type": "highway",
+    "name": "Sitlasthan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.2464868,
+    "lng": 86.9872054,
+    "type": "highway",
+    "name": "Trimurti Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.2445214,
+    "lng": 86.9755326,
+    "type": "highway",
+    "name": "Variety chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.2436912,
+    "lng": 86.7362563,
+    "type": "attraction",
+    "name": "Krishnanand Stadium",
+    "name_en": null
   }
 ]

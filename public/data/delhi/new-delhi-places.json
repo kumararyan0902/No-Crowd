@@ -1188,5 +1188,880 @@
     "type": "place_of_worship",
     "name": "vinayak mandir",
     "name_en": null
+  },
+  {
+    "lat": 28.6334521,
+    "lng": 77.2266682,
+    "type": "station",
+    "name": "Shivaji Bridge",
+    "name_en": null
+  },
+  {
+    "lat": 28.5736524,
+    "lng": 77.2075857,
+    "type": "station",
+    "name": "Dilli Haat - INA (Pink Line)",
+    "name_en": null
+  },
+  {
+    "lat": 28.6337455,
+    "lng": 77.2055952,
+    "type": "market",
+    "name": "Gole Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.6290546,
+    "lng": 77.218906,
+    "type": "marketplace",
+    "name": "Janpath Old Mini Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5841789,
+    "lng": 77.1785337,
+    "type": "marketplace",
+    "name": "Beguz Zaidi Market Moti Bagh south facing",
+    "name_en": null
+  },
+  {
+    "lat": 28.5727423,
+    "lng": 77.2103483,
+    "type": "market",
+    "name": "Nafed Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5760712,
+    "lng": 77.099195,
+    "type": "market",
+    "name": "Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.6328869,
+    "lng": 77.2178963,
+    "type": "market",
+    "name": "A-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6342143,
+    "lng": 77.2188981,
+    "type": "market",
+    "name": "B-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6309676,
+    "lng": 77.2301167,
+    "type": "market",
+    "name": "Bengali Market Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.6338824,
+    "lng": 77.2211472,
+    "type": "market",
+    "name": "D-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6326938,
+    "lng": 77.2215524,
+    "type": "market",
+    "name": "E-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6313502,
+    "lng": 77.2205522,
+    "type": "market",
+    "name": "F-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6328522,
+    "lng": 77.21701,
+    "type": "market",
+    "name": "G Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6349383,
+    "lng": 77.2185655,
+    "type": "market",
+    "name": "H-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6351322,
+    "lng": 77.220589,
+    "type": "market",
+    "name": "K-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6344392,
+    "lng": 77.2218134,
+    "type": "market",
+    "name": "L-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6326722,
+    "lng": 77.2224438,
+    "type": "market",
+    "name": "M-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.625694,
+    "lng": 77.2319457,
+    "type": "market",
+    "name": "Mandi House Gol Chakkar Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.6306644,
+    "lng": 77.2209133,
+    "type": "market",
+    "name": "N-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.5985338,
+    "lng": 77.1875345,
+    "type": "highway",
+    "name": "Rotary 29",
+    "name_en": null
+  },
+  {
+    "lat": 28.5870128,
+    "lng": 77.1891039,
+    "type": "highway",
+    "name": "Rotary 39",
+    "name_en": null
+  },
+  {
+    "lat": 28.5960187,
+    "lng": 77.1937867,
+    "type": "highway",
+    "name": "Rotary 41",
+    "name_en": null
+  },
+  {
+    "lat": 28.589499,
+    "lng": 77.1828829,
+    "type": "highway",
+    "name": "Rotary no 37",
+    "name_en": null
+  },
+  {
+    "lat": 28.616376,
+    "lng": 77.2250056,
+    "type": "highway",
+    "name": "rotary no 4",
+    "name_en": null
+  },
+  {
+    "lat": 28.6197394,
+    "lng": 77.2271648,
+    "type": "highway",
+    "name": "Rotary Number 5",
+    "name_en": null
+  },
+  {
+    "lat": 28.5949521,
+    "lng": 77.1981376,
+    "type": "market",
+    "name": "Santushti Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.6073975,
+    "lng": 77.1417894,
+    "type": "highway",
+    "name": "Barar Square",
+    "name_en": null
+  },
+  {
+    "lat": 28.5695339,
+    "lng": 77.1896436,
+    "type": "highway",
+    "name": "Bikaji Kama Place Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 28.6073188,
+    "lng": 77.1408667,
+    "type": "highway",
+    "name": "Brar Square",
+    "name_en": null
+  },
+  {
+    "lat": 28.6091442,
+    "lng": 77.1412725,
+    "type": "highway",
+    "name": "Brar Square Nursery",
+    "name_en": null
+  },
+  {
+    "lat": 28.5944558,
+    "lng": 77.1664506,
+    "type": "highway",
+    "name": "Dhaula Kuan Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 28.5970075,
+    "lng": 77.1323985,
+    "type": "highway",
+    "name": "Goldy Tummy Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.5964396,
+    "lng": 77.1358177,
+    "type": "market",
+    "name": "Gopinath Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5967322,
+    "lng": 77.1349593,
+    "type": "market",
+    "name": "Gopinath Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5962922,
+    "lng": 77.1317864,
+    "type": "highway",
+    "name": "Gopinath Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.5878092,
+    "lng": 77.1504559,
+    "type": "highway",
+    "name": "Maharana Pratap Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.5737345,
+    "lng": 77.2176811,
+    "type": "highway",
+    "name": "Med Square Plus",
+    "name_en": null
+  },
+  {
+    "lat": 28.5681997,
+    "lng": 77.1297634,
+    "type": "highway",
+    "name": "Palam More/CGDA",
+    "name_en": null
+  },
+  {
+    "lat": 28.5933158,
+    "lng": 77.2433077,
+    "type": "highway",
+    "name": "Sabz Burj Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.5768764,
+    "lng": 77.1115641,
+    "type": "market",
+    "name": "Sadar Bazar Cantonment Metro Station Lift Number 3",
+    "name_en": null
+  },
+  {
+    "lat": 28.6047621,
+    "lng": 77.1274183,
+    "type": "market",
+    "name": "Sadar Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.5743131,
+    "lng": 77.0930442,
+    "type": "market",
+    "name": "AFWWA Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.6343699,
+    "lng": 77.2202864,
+    "type": "market",
+    "name": "C-Block",
+    "name_en": null
+  },
+  {
+    "lat": 28.6309033,
+    "lng": 77.2061433,
+    "type": "market",
+    "name": "Panchkuian Furniture Mart",
+    "name_en": null
+  },
+  {
+    "lat": 28.6294932,
+    "lng": 77.1997024,
+    "type": "market",
+    "name": "Sabji Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 28.5948444,
+    "lng": 77.1207918,
+    "type": "market",
+    "name": "Sadar Bazar Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.5663943,
+    "lng": 77.1368178,
+    "type": "market",
+    "name": "Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.5738419,
+    "lng": 77.0943925,
+    "type": "market",
+    "name": "Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.6096316,
+    "lng": 77.2246705,
+    "type": "highway",
+    "name": "Akbar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.629948,
+    "lng": 77.2312313,
+    "type": "market",
+    "name": "Bazar Lane",
+    "name_en": null
+  },
+  {
+    "lat": 28.6263582,
+    "lng": 77.2065591,
+    "type": "highway",
+    "name": "Gol Dakkhana Roundabout",
+    "name_en": null
+  },
+  {
+    "lat": 28.6077919,
+    "lng": 77.2297742,
+    "type": "highway",
+    "name": "Have more",
+    "name_en": null
+  },
+  {
+    "lat": 28.6219722,
+    "lng": 77.2238024,
+    "type": "highway",
+    "name": "Kasturba Gandhi Marg Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.5916086,
+    "lng": 77.223506,
+    "type": "highway",
+    "name": "Lodhi Road Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.6252617,
+    "lng": 77.2320746,
+    "type": "market",
+    "name": "Mandi House Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6062095,
+    "lng": 77.2179864,
+    "type": "highway",
+    "name": "Motilal Nehru Place",
+    "name_en": null
+  },
+  {
+    "lat": 28.6299412,
+    "lng": 77.2202079,
+    "type": "highway",
+    "name": "Outer Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.6336483,
+    "lng": 77.2166964,
+    "type": "highway",
+    "name": "Outer Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.635245,
+    "lng": 77.221492,
+    "type": "highway",
+    "name": "Outer Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.6226262,
+    "lng": 77.2138823,
+    "type": "highway",
+    "name": "Patel Chowk Gate No. 3",
+    "name_en": null
+  },
+  {
+    "lat": 28.6087069,
+    "lng": 77.2085744,
+    "type": "highway",
+    "name": "Prime Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.5974906,
+    "lng": 77.2199887,
+    "type": "highway",
+    "name": "Prithviraj Road Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.6313761,
+    "lng": 77.2125678,
+    "type": "market",
+    "name": "Raja Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.5792215,
+    "lng": 77.1899206,
+    "type": "highway",
+    "name": "Rotary 10",
+    "name_en": null
+  },
+  {
+    "lat": 28.6031941,
+    "lng": 77.2237352,
+    "type": "highway",
+    "name": "Rotary 13",
+    "name_en": null
+  },
+  {
+    "lat": 28.5879623,
+    "lng": 77.1858659,
+    "type": "highway",
+    "name": "Rotary 38",
+    "name_en": null
+  },
+  {
+    "lat": 28.5974504,
+    "lng": 77.2111906,
+    "type": "highway",
+    "name": "rotary no 10",
+    "name_en": null
+  },
+  {
+    "lat": 28.6002287,
+    "lng": 77.2178577,
+    "type": "highway",
+    "name": "rotary no 11",
+    "name_en": null
+  },
+  {
+    "lat": 28.6096285,
+    "lng": 77.2245727,
+    "type": "highway",
+    "name": "rotary no 15",
+    "name_en": null
+  },
+  {
+    "lat": 28.6214645,
+    "lng": 77.2155773,
+    "type": "highway",
+    "name": "Rotary Number 2",
+    "name_en": null
+  },
+  {
+    "lat": 28.6073934,
+    "lng": 77.2054168,
+    "type": "highway",
+    "name": "Rotary Number 32",
+    "name_en": null
+  },
+  {
+    "lat": 28.610222,
+    "lng": 77.2118846,
+    "type": "highway",
+    "name": "Rotary Number 34",
+    "name_en": null
+  },
+  {
+    "lat": 28.6166445,
+    "lng": 77.2123707,
+    "type": "highway",
+    "name": "Rotary Number 45",
+    "name_en": null
+  },
+  {
+    "lat": 28.6236154,
+    "lng": 77.2001137,
+    "type": "highway",
+    "name": "Rotary Number 49",
+    "name_en": null
+  },
+  {
+    "lat": 28.5852639,
+    "lng": 77.184449,
+    "type": "highway",
+    "name": "Roundabout n°36",
+    "name_en": null
+  },
+  {
+    "lat": 28.6326895,
+    "lng": 77.2231153,
+    "type": "market",
+    "name": "Super Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.6045524,
+    "lng": 77.1984916,
+    "type": "highway",
+    "name": "Teen Murti Haifa Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6315592,
+    "lng": 77.2162083,
+    "type": "highway",
+    "name": "The Mandi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6193434,
+    "lng": 77.2188646,
+    "type": "highway",
+    "name": "Windsor Place",
+    "name_en": null
+  },
+  {
+    "lat": 28.6335515,
+    "lng": 77.206498,
+    "type": "highway",
+    "name": "Chakna Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.5951735,
+    "lng": 77.1222481,
+    "type": "highway",
+    "name": "Daksh Study Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.5795186,
+    "lng": 77.1967415,
+    "type": "market",
+    "name": "Duplicate of Sarojini Nagar Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5918183,
+    "lng": 77.1210586,
+    "type": "market",
+    "name": "Geeta Ashram Sadar Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5944788,
+    "lng": 77.1217917,
+    "type": "highway",
+    "name": "Kalpana Study Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.584501,
+    "lng": 77.2233692,
+    "type": "market",
+    "name": "Lodhi Colony Market",
+    "name_en": null
+  },
+  {
+    "lat": 28.5831114,
+    "lng": 77.1166418,
+    "type": "highway",
+    "name": "More Lines",
+    "name_en": null
+  },
+  {
+    "lat": 28.5806729,
+    "lng": 77.1236831,
+    "type": "highway",
+    "name": "Palam More",
+    "name_en": null
+  },
+  {
+    "lat": 28.6315921,
+    "lng": 77.2192365,
+    "type": "highway",
+    "name": "Rajiv Chowk Metro Gate No 6",
+    "name_en": null
+  },
+  {
+    "lat": 28.6201499,
+    "lng": 77.206305,
+    "type": "highway",
+    "name": "Rotary Number 47",
+    "name_en": null
+  },
+  {
+    "lat": 28.5948871,
+    "lng": 77.1225551,
+    "type": "market",
+    "name": "Sadar Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 28.5799232,
+    "lng": 77.1148907,
+    "type": "market",
+    "name": "Sadar Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.5858039,
+    "lng": 77.1178996,
+    "type": "market",
+    "name": "Sadar Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.5939284,
+    "lng": 77.1219795,
+    "type": "market",
+    "name": "Sadar Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.5933612,
+    "lng": 77.1219326,
+    "type": "highway",
+    "name": "Science Study Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.5895524,
+    "lng": 77.1286115,
+    "type": "highway",
+    "name": "Tigris Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.5869462,
+    "lng": 77.1358496,
+    "type": "market",
+    "name": "Triveni Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.5931654,
+    "lng": 77.2436354,
+    "type": "attraction",
+    "name": "Sabz Burj",
+    "name_en": null
+  },
+  {
+    "lat": 28.6260842,
+    "lng": 77.2250118,
+    "type": "attraction",
+    "name": "Agrasen ki Baoli",
+    "name_en": null
+  },
+  {
+    "lat": 28.6154806,
+    "lng": 77.1775121,
+    "type": "park",
+    "name": "Buddha Jayanti Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.6224205,
+    "lng": 77.1930064,
+    "type": "attraction",
+    "name": "Doctor Swayam Prasad Mukherjee Swimming Pool Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.5933452,
+    "lng": 77.219919,
+    "type": "park",
+    "name": "Lodhi Gardens",
+    "name_en": null
+  },
+  {
+    "lat": 28.6095619,
+    "lng": 77.181097,
+    "type": "attraction",
+    "name": "Malcha Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.603388,
+    "lng": 77.1937639,
+    "type": "park",
+    "name": "National Police Memorial Complex",
+    "name_en": null
+  },
+  {
+    "lat": 28.612841,
+    "lng": 77.231137,
+    "type": "attraction",
+    "name": "Netaji Subhash Chandra Bose's canopy",
+    "name_en": null
+  },
+  {
+    "lat": 28.6238791,
+    "lng": 77.194477,
+    "type": "park",
+    "name": "Talkatora Gardens",
+    "name_en": null
+  },
+  {
+    "lat": 28.6253603,
+    "lng": 77.1953462,
+    "type": "attraction",
+    "name": "Talkatora Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 28.5910085,
+    "lng": 77.2182854,
+    "type": "attraction",
+    "name": "Tomb of Muhammad Shah Sayyid",
+    "name_en": null
+  },
+  {
+    "lat": 28.5963023,
+    "lng": 77.2215511,
+    "type": "attraction",
+    "name": "Tomb of Sikandar Lodhi",
+    "name_en": null
+  },
+  {
+    "lat": 28.6142483,
+    "lng": 77.2018009,
+    "type": "attraction",
+    "name": "Jaipur Column",
+    "name_en": null
+  },
+  {
+    "lat": 28.5937612,
+    "lng": 77.2201934,
+    "type": "attraction",
+    "name": "Shish Gumbad",
+    "name_en": null
+  },
+  {
+    "lat": 28.6006552,
+    "lng": 77.2062126,
+    "type": "attraction",
+    "name": "Indira Gandhi Assassination Point",
+    "name_en": null
+  },
+  {
+    "lat": 28.6032851,
+    "lng": 77.1981757,
+    "type": "attraction",
+    "name": "Kushak Mahal",
+    "name_en": null
+  },
+  {
+    "lat": 28.6086925,
+    "lng": 77.2390304,
+    "type": "attraction",
+    "name": "Sher Shah Suri Gate",
+    "name_en": null
+  },
+  {
+    "lat": 28.6178986,
+    "lng": 77.209002,
+    "type": "attraction",
+    "name": "Mahatma Gandhi",
+    "name_en": null
+  },
+  {
+    "lat": 28.6162422,
+    "lng": 77.1454507,
+    "type": "attraction",
+    "name": "Delhi 1939-1945 War Memorial",
+    "name_en": null
+  },
+  {
+    "lat": 28.6163754,
+    "lng": 77.2036448,
+    "type": "attraction",
+    "name": "Uprashtrapati Bhavan",
+    "name_en": null
+  },
+  {
+    "lat": 28.6150158,
+    "lng": 77.2312216,
+    "type": "attraction",
+    "name": "Ultimate Warrior Site",
+    "name_en": null
+  },
+  {
+    "lat": 28.6259824,
+    "lng": 77.2090322,
+    "type": "museum",
+    "name": "Baba Baghel Sikh Museum",
+    "name_en": null
+  },
+  {
+    "lat": 28.6381315,
+    "lng": 77.2163703,
+    "type": "attraction",
+    "name": "Karnail Singh Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 28.6124091,
+    "lng": 77.2374392,
+    "type": "attraction",
+    "name": "Major Dhyan Chand National Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 28.5943033,
+    "lng": 77.1312727,
+    "type": "attraction",
+    "name": "Pusarla Venkata Sindhu Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 28.6192692,
+    "lng": 77.2406037,
+    "type": "attraction",
+    "name": "Angels Wing Steel Structure",
+    "name_en": null
+  },
+  {
+    "lat": 28.6166999,
+    "lng": 77.240566,
+    "type": "attraction",
+    "name": "Laser Cut Steel Structure",
+    "name_en": null
+  },
+  {
+    "lat": 28.5921038,
+    "lng": 77.1332635,
+    "type": "attraction",
+    "name": "Harbaksh Stadium",
+    "name_en": null
   }
 ]

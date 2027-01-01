@@ -201,5 +201,26 @@
     "type": "station",
     "name": "New Bamour Gaon",
     "name_en": null
+  },
+  {
+    "lat": 26.5004762,
+    "lng": 77.8559875,
+    "type": "highway",
+    "name": "More Ka Pura",
+    "name_en": null
+  },
+  {
+    "lat": 26.5848206,
+    "lng": 78.2487082,
+    "type": "attraction",
+    "name": "Kakanmath",
+    "name_en": null
+  },
+  {
+    "lat": 26.4900943,
+    "lng": 77.9821578,
+    "type": "attraction",
+    "name": "Dr Bhim Rao Amedkar Stadium",
+    "name_en": null
   }
 ]

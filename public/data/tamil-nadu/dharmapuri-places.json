@@ -502,5 +502,26 @@
     "type": "bus_station",
     "name": "Valaithottam",
     "name_en": null
+  },
+  {
+    "lat": 12.2373785,
+    "lng": 78.2703709,
+    "type": "highway",
+    "name": "Hogenakkal – Pennagaram – Dharmapuri – Tirupattur Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.1365171,
+    "lng": 78.1617054,
+    "type": "highway",
+    "name": "Varanasi - Kanniyakumari Road (Old NH7)",
+    "name_en": null
+  },
+  {
+    "lat": 12.0129698,
+    "lng": 78.3965408,
+    "type": "attraction",
+    "name": "Tangrakottai",
+    "name_en": null
   }
 ]

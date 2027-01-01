@@ -145,5 +145,124 @@
     "lat": 17.6806908,
     "lng": 77.6256271,
     "popularity": 1
+  },
+  {
+    "name": "BHEL Junction",
+    "type": "highway",
+    "lat": 17.4948943,
+    "lng": 78.315687,
+    "popularity": 3
+  },
+  {
+    "name": "DMart",
+    "type": "market",
+    "lat": 17.5100374,
+    "lng": 78.2962035,
+    "popularity": 3
+  },
+  {
+    "name": "Lingampally",
+    "type": "highway",
+    "lat": 17.6557869,
+    "lng": 77.7788052,
+    "popularity": 2
+  },
+  {
+    "name": "SubCentre, Kindi Bazar",
+    "type": "market",
+    "lat": 17.6294199,
+    "lng": 78.091715,
+    "popularity": 2
+  },
+  {
+    "name": "Beeramguda Junction",
+    "type": "highway",
+    "lat": 17.5091218,
+    "lng": 78.3004614,
+    "popularity": 2
+  },
+  {
+    "name": "govt market yard road",
+    "type": "market",
+    "lat": 17.9080386,
+    "lng": 77.8811239,
+    "popularity": 2
+  },
+  {
+    "name": "Isnapur Cross Roads",
+    "type": "highway",
+    "lat": 17.5465024,
+    "lng": 78.2131863,
+    "popularity": 2
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 17.9083216,
+    "lng": 77.8818386,
+    "popularity": 1
+  },
+  {
+    "name": "More supermarket",
+    "type": "highway",
+    "lat": 17.6061721,
+    "lng": 78.0839562,
+    "popularity": 1
+  },
+  {
+    "name": "More Supermarket",
+    "type": "market",
+    "lat": 17.5096089,
+    "lng": 78.3178843,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi chowk",
+    "type": "highway",
+    "lat": 17.6197787,
+    "lng": 77.9526102,
+    "popularity": 1
+  },
+  {
+    "name": "Friday Market Road",
+    "type": "market",
+    "lat": 17.6288749,
+    "lng": 78.0868181,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Square",
+    "type": "highway",
+    "lat": 17.5506838,
+    "lng": 78.1649446,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 17.6281181,
+    "lng": 78.0853398,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 17.5027799,
+    "lng": 78.2918983,
+    "popularity": 1
+  },
+  {
+    "name": "Dr B R Ambedkar stadium",
+    "type": "attraction",
+    "lat": 17.4933995,
+    "lng": 78.3086033,
+    "popularity": 1
+  },
+  {
+    "name": "Bagareddy Stadium",
+    "type": "attraction",
+    "lat": 17.6776423,
+    "lng": 77.6127207,
+    "popularity": 1
   }
 ]

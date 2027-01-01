@@ -96,5 +96,33 @@
     "lat": 24.3292257,
     "lng": 85.8714565,
     "popularity": 1
+  },
+  {
+    "name": "Kowar more",
+    "type": "highway",
+    "lat": 24.2246871,
+    "lng": 86.1866168,
+    "popularity": 2
+  },
+  {
+    "name": "Madhuban more",
+    "type": "highway",
+    "lat": 24.0350248,
+    "lng": 86.150478,
+    "popularity": 1
+  },
+  {
+    "name": "Veer Kunwar Singh Chowk",
+    "type": "highway",
+    "lat": 24.1811402,
+    "lng": 86.3142228,
+    "popularity": 1
+  },
+  {
+    "name": "Giridih Stadium",
+    "type": "attraction",
+    "lat": 24.1754015,
+    "lng": 86.2864291,
+    "popularity": 3
   }
 ]

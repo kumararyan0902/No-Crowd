@@ -663,5 +663,54 @@
     "type": "place_of_worship",
     "name": "St. Michael's All Angels Curch",
     "name_en": null
+  },
+  {
+    "lat": 12.9583986,
+    "lng": 78.2711478,
+    "type": "highway",
+    "name": "Mahatma Gandhi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9275766,
+    "lng": 77.8861213,
+    "type": "highway",
+    "name": "Lakkur Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9171043,
+    "lng": 78.4474887,
+    "type": "highway",
+    "name": "Rajpet Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 13.1303356,
+    "lng": 78.131572,
+    "type": "highway",
+    "name": "Doom Light Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9597912,
+    "lng": 78.2567825,
+    "type": "highway",
+    "name": "Five Lights",
+    "name_en": null
+  },
+  {
+    "lat": 13.1639634,
+    "lng": 78.3893458,
+    "type": "market",
+    "name": "Old Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.9804059,
+    "lng": 78.2404982,
+    "type": "attraction",
+    "name": "BEML Sports Complex",
+    "name_en": null
   }
 ]

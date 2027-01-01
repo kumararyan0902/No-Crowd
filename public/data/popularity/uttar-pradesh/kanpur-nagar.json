@@ -180,5 +180,103 @@
     "lat": 26.4262977,
     "lng": 80.3258863,
     "popularity": 1
+  },
+  {
+    "name": "Kalyanpur",
+    "type": "station",
+    "lat": 26.5037242,
+    "lng": 80.2525656,
+    "popularity": 3
+  },
+  {
+    "name": "Ghantaghar Chowraha",
+    "type": "highway",
+    "lat": 26.4572307,
+    "lng": 80.3498636,
+    "popularity": 2
+  },
+  {
+    "name": "Old Shopping Complex",
+    "type": "market",
+    "lat": 26.5115307,
+    "lng": 80.2364232,
+    "popularity": 2
+  },
+  {
+    "name": "Kalpi Road",
+    "type": "highway",
+    "lat": 26.4615999,
+    "lng": 80.2941785,
+    "popularity": 2
+  },
+  {
+    "name": "Chakeri mod",
+    "type": "highway",
+    "lat": 26.3834431,
+    "lng": 80.4141214,
+    "popularity": 2
+  },
+  {
+    "name": "Kargil circle",
+    "type": "highway",
+    "lat": 26.5104644,
+    "lng": 80.2353431,
+    "popularity": 1
+  },
+  {
+    "name": "Minakshi Jewellers Chauraha",
+    "type": "highway",
+    "lat": 26.4390112,
+    "lng": 80.2943126,
+    "popularity": 1
+  },
+  {
+    "name": "Shaheed Aman Chowk",
+    "type": "highway",
+    "lat": 26.4719023,
+    "lng": 80.313873,
+    "popularity": 1
+  },
+  {
+    "name": "Solar Square",
+    "type": "highway",
+    "lat": 26.4403867,
+    "lng": 80.3103086,
+    "popularity": 1
+  },
+  {
+    "name": "Shankh Traffic Circle",
+    "type": "highway",
+    "lat": 26.452605,
+    "lng": 80.3689564,
+    "popularity": 1
+  },
+  {
+    "name": "Mathur Vaishya Chowk",
+    "type": "highway",
+    "lat": 26.4622589,
+    "lng": 80.337154,
+    "popularity": 1
+  },
+  {
+    "name": "Company Bagh Chauraha",
+    "type": "highway",
+    "lat": 26.4909566,
+    "lng": 80.3161306,
+    "popularity": 1
+  },
+  {
+    "name": "Cylinder Chauraha",
+    "type": "highway",
+    "lat": 26.489007,
+    "lng": 80.2650062,
+    "popularity": 1
+  },
+  {
+    "name": "Green Park Stadium",
+    "type": "attraction",
+    "lat": 26.4820969,
+    "lng": 80.3477668,
+    "popularity": 3
   }
 ]

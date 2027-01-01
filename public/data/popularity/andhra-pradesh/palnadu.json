@@ -173,5 +173,96 @@
     "lat": 16.1619315,
     "lng": 79.9806328,
     "popularity": 1
+  },
+  {
+    "name": "Podili junction",
+    "type": "highway",
+    "lat": 16.0033693,
+    "lng": 79.6854108,
+    "popularity": 2
+  },
+  {
+    "name": "Anupu Archaeological site Junction",
+    "type": "highway",
+    "lat": 16.5050534,
+    "lng": 79.2811151,
+    "popularity": 2
+  },
+  {
+    "name": "Brahmanapalle Junction Bus Stop",
+    "type": "highway",
+    "lat": 16.5217186,
+    "lng": 79.834801,
+    "popularity": 2
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 16.2337568,
+    "lng": 80.0532425,
+    "popularity": 1
+  },
+  {
+    "name": "Paluvai Junction",
+    "type": "highway",
+    "lat": 16.5457954,
+    "lng": 79.5188594,
+    "popularity": 1
+  },
+  {
+    "name": "Tammavaram Junction",
+    "type": "highway",
+    "lat": 16.5750081,
+    "lng": 80.286673,
+    "popularity": 1
+  },
+  {
+    "name": "Uppalapadu Junction Road",
+    "type": "highway",
+    "lat": 16.358209,
+    "lng": 79.4016976,
+    "popularity": 1
+  },
+  {
+    "name": "paramata bazar",
+    "type": "market",
+    "lat": 16.0608712,
+    "lng": 79.83234,
+    "popularity": 1
+  },
+  {
+    "name": "Bellamkonda Fort",
+    "type": "attraction",
+    "lat": 16.5057712,
+    "lng": 80.0151973,
+    "popularity": 3
+  },
+  {
+    "name": "Kondavidu Kota",
+    "type": "attraction",
+    "lat": 16.2503954,
+    "lng": 80.261188,
+    "popularity": 3
+  },
+  {
+    "name": "Nagarjunakonda",
+    "type": "attraction",
+    "lat": 16.5219773,
+    "lng": 79.2407175,
+    "popularity": 2
+  },
+  {
+    "name": "Etthipothala Waterfalls",
+    "type": "attraction",
+    "lat": 16.5376543,
+    "lng": 79.408134,
+    "popularity": 1
+  },
+  {
+    "name": "KODALA SIVA PRASAD RAO  STADIUM",
+    "type": "attraction",
+    "lat": 16.2491219,
+    "lng": 80.0553308,
+    "popularity": 1
   }
 ]

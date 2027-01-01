@@ -96,5 +96,75 @@
     "lat": 23.1147115,
     "lng": 81.6988839,
     "popularity": 1
+  },
+  {
+    "name": "Durga Mandir Mod",
+    "type": "highway",
+    "lat": 23.1712669,
+    "lng": 81.5925582,
+    "popularity": 3
+  },
+  {
+    "name": "Narayan Mod",
+    "type": "highway",
+    "lat": 23.1734058,
+    "lng": 81.9449734,
+    "popularity": 2
+  },
+  {
+    "name": "Bhaad Mod",
+    "type": "highway",
+    "lat": 23.1374156,
+    "lng": 82.0254929,
+    "popularity": 2
+  },
+  {
+    "name": "Indira Tiraha",
+    "type": "highway",
+    "lat": 23.1143498,
+    "lng": 81.7008412,
+    "popularity": 1
+  },
+  {
+    "name": "Payari Crossing",
+    "type": "highway",
+    "lat": 23.1386063,
+    "lng": 81.9740969,
+    "popularity": 1
+  },
+  {
+    "name": "Raj Ngr Stadium Square",
+    "type": "highway",
+    "lat": 23.1888513,
+    "lng": 82.138272,
+    "popularity": 1
+  },
+  {
+    "name": "Shri Devi Mod",
+    "type": "highway",
+    "lat": 23.1992154,
+    "lng": 82.138727,
+    "popularity": 1
+  },
+  {
+    "name": "33 KV Substation Mod",
+    "type": "highway",
+    "lat": 23.190471,
+    "lng": 82.1284933,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagat Singh Chauk",
+    "type": "highway",
+    "lat": 23.1932639,
+    "lng": 82.1313954,
+    "popularity": 1
+  },
+  {
+    "name": "Raj Nagar Stadium",
+    "type": "attraction",
+    "lat": 23.1888627,
+    "lng": 82.1395106,
+    "popularity": 2
   }
 ]

@@ -180,5 +180,159 @@
     "lat": 27.625789,
     "lng": 75.405935,
     "popularity": 1
+  },
+  {
+    "name": "Bus stand, Nawalgarh Road, Sikar",
+    "type": "bus_station",
+    "lat": 27.6210049,
+    "lng": 75.1538163,
+    "popularity": 3
+  },
+  {
+    "name": "Aayam Academy",
+    "type": "market",
+    "lat": 27.6228818,
+    "lng": 75.1613453,
+    "popularity": 3
+  },
+  {
+    "name": "Bajrang Kaanta",
+    "type": "highway",
+    "lat": 27.6032016,
+    "lng": 75.1510446,
+    "popularity": 3
+  },
+  {
+    "name": "Market Basket",
+    "type": "market",
+    "lat": 27.42188,
+    "lng": 75.820674,
+    "popularity": 2
+  },
+  {
+    "name": "Piprali Circle",
+    "type": "highway",
+    "lat": 27.6280687,
+    "lng": 75.1792485,
+    "popularity": 2
+  },
+  {
+    "name": "Reliance Smart Bazar",
+    "type": "market",
+    "lat": 27.8095919,
+    "lng": 75.0334792,
+    "popularity": 2
+  },
+  {
+    "name": "Sikar Bypass Road",
+    "type": "highway",
+    "lat": 27.5726775,
+    "lng": 75.1536504,
+    "popularity": 2
+  },
+  {
+    "name": "Laxmi Market",
+    "type": "market",
+    "lat": 27.5266014,
+    "lng": 74.9127662,
+    "popularity": 1
+  },
+  {
+    "name": "Badalwas centre",
+    "type": "highway",
+    "lat": 27.4639883,
+    "lng": 75.0845599,
+    "popularity": 2
+  },
+  {
+    "name": "Bhagat Singh circle",
+    "type": "highway",
+    "lat": 27.6196133,
+    "lng": 75.1504265,
+    "popularity": 2
+  },
+  {
+    "name": "Bhawani Banna circle",
+    "type": "highway",
+    "lat": 27.4675986,
+    "lng": 75.0840655,
+    "popularity": 1
+  },
+  {
+    "name": "Ganpat Singh Garhwal Samrti",
+    "type": "highway",
+    "lat": 27.6198225,
+    "lng": 75.1501284,
+    "popularity": 1
+  },
+  {
+    "name": "Gorana circle",
+    "type": "highway",
+    "lat": 27.4618858,
+    "lng": 75.0848015,
+    "popularity": 1
+  },
+  {
+    "name": "Hawda circle",
+    "type": "highway",
+    "lat": 27.4651869,
+    "lng": 75.0843374,
+    "popularity": 1
+  },
+  {
+    "name": "Jamnalal Bajaj Circle",
+    "type": "highway",
+    "lat": 27.6032157,
+    "lng": 75.1510764,
+    "popularity": 1
+  },
+  {
+    "name": "Main Market Road",
+    "type": "market",
+    "lat": 27.4167139,
+    "lng": 75.8213821,
+    "popularity": 1
+  },
+  {
+    "name": "Rajput Circle",
+    "type": "highway",
+    "lat": 27.4667617,
+    "lng": 75.0842291,
+    "popularity": 1
+  },
+  {
+    "name": "Sikar Junction Restaurant and Cafe",
+    "type": "highway",
+    "lat": 27.6185143,
+    "lng": 75.1509874,
+    "popularity": 1
+  },
+  {
+    "name": "Sugan singh Mansi ji circle",
+    "type": "highway",
+    "lat": 27.4636244,
+    "lng": 75.0692066,
+    "popularity": 1
+  },
+  {
+    "name": "Krshi Upaj Mandi Sikar",
+    "type": "market",
+    "lat": 27.6013107,
+    "lng": 75.1587266,
+    "popularity": 1
+  },
+  {
+    "name": "Zila Stadium Sikar",
+    "type": "attraction",
+    "lat": 27.583218,
+    "lng": 75.1452599,
+    "popularity": 1
+  },
+  {
+    "name": "Baba Keshav Das Stadium",
+    "type": "attraction",
+    "lat": 27.6222398,
+    "lng": 75.1545632,
+    "popularity": 1
   }
 ]

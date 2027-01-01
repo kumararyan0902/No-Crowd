@@ -138,5 +138,33 @@
     "type": "place_of_worship",
     "name": "vishwakarma temple",
     "name_en": null
+  },
+  {
+    "lat": 20.4323511,
+    "lng": 72.842036,
+    "type": "airport",
+    "name": "Daman Airport",
+    "name_en": null
+  },
+  {
+    "lat": 20.4209382,
+    "lng": 72.8416268,
+    "type": "market",
+    "name": "Rutvish Organic",
+    "name_en": null
+  },
+  {
+    "lat": 20.4216836,
+    "lng": 72.8410623,
+    "type": "highway",
+    "name": "Mashal Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.4100003,
+    "lng": 72.8311823,
+    "type": "attraction",
+    "name": "Old Daman Lighthouse",
+    "name_en": null
   }
 ]

@@ -145,5 +145,82 @@
     "lat": 15.282245,
     "lng": 78.5068647,
     "popularity": 1
+  },
+  {
+    "name": "Srisailam - Sundipenta Junction Roads",
+    "type": "highway",
+    "lat": 16.0505571,
+    "lng": 78.9012356,
+    "popularity": 3
+  },
+  {
+    "name": "Bandi Atmakur Center",
+    "type": "highway",
+    "lat": 15.5779427,
+    "lng": 78.5286112,
+    "popularity": 3
+  },
+  {
+    "name": "Bazaar Road",
+    "type": "market",
+    "lat": 15.283939,
+    "lng": 78.5098343,
+    "popularity": 2
+  },
+  {
+    "name": "Chigurman Circle",
+    "type": "highway",
+    "lat": 15.2887002,
+    "lng": 77.8578786,
+    "popularity": 2
+  },
+  {
+    "name": "main bazar road",
+    "type": "market",
+    "lat": 15.4901068,
+    "lng": 78.489884,
+    "popularity": 2
+  },
+  {
+    "name": "Narasimha Swamy Temple Centre",
+    "type": "highway",
+    "lat": 15.3894936,
+    "lng": 78.6693397,
+    "popularity": 1
+  },
+  {
+    "name": "Talamudi X Roads",
+    "type": "highway",
+    "lat": 15.6807555,
+    "lng": 78.3885586,
+    "popularity": 1
+  },
+  {
+    "name": "Fish market area",
+    "type": "market",
+    "lat": 16.0787217,
+    "lng": 78.9175474,
+    "popularity": 1
+  },
+  {
+    "name": "Phaladara Panchadara",
+    "type": "attraction",
+    "lat": 16.0533619,
+    "lng": 78.8910942,
+    "popularity": 1
+  },
+  {
+    "name": "cricket stadium",
+    "type": "attraction",
+    "lat": 15.3212098,
+    "lng": 78.2287591,
+    "popularity": 1
+  },
+  {
+    "name": "View point Bheemuni kolanu",
+    "type": "attraction",
+    "lat": 16.0313771,
+    "lng": 78.8835117,
+    "popularity": 1
   }
 ]

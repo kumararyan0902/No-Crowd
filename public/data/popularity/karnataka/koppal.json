@@ -159,5 +159,40 @@
     "lat": 15.3773552,
     "lng": 76.5039437,
     "popularity": 1
+  },
+  {
+    "name": "Basaveshwara Circle",
+    "type": "highway",
+    "lat": 15.7552093,
+    "lng": 76.1928068,
+    "popularity": 3
+  },
+  {
+    "name": "Hagedala Cross",
+    "type": "highway",
+    "lat": 15.6903928,
+    "lng": 76.0452528,
+    "popularity": 2
+  },
+  {
+    "name": "Shree ambigara chowdayya circle kuknur",
+    "type": "highway",
+    "lat": 15.5030575,
+    "lng": 75.9953614,
+    "popularity": 1
+  },
+  {
+    "name": "Kranthiveera sangolli rayanna circle channappanahalli",
+    "type": "highway",
+    "lat": 15.5191603,
+    "lng": 75.9997669,
+    "popularity": 1
+  },
+  {
+    "name": "Swimming spot",
+    "type": "attraction",
+    "lat": 15.3456118,
+    "lng": 76.4353769,
+    "popularity": 1
   }
 ]

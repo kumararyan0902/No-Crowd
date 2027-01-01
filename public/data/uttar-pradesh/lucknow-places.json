@@ -1370,5 +1370,579 @@
     "type": "bus_station",
     "name": "Vridavan",
     "name_en": null
+  },
+  {
+    "lat": 26.7655479,
+    "lng": 80.9214811,
+    "type": "highway",
+    "name": "Mata Ramabai Ambedkar Maidan",
+    "name_en": null
+  },
+  {
+    "lat": 26.8706977,
+    "lng": 80.9610133,
+    "type": "station",
+    "name": "Badshah Nagar",
+    "name_en": null
+  },
+  {
+    "lat": 26.8128229,
+    "lng": 80.9014284,
+    "type": "highway",
+    "name": "Alambagh Chowraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8019735,
+    "lng": 80.8958788,
+    "type": "highway",
+    "name": "Awadh Chowraha (Crossroads)",
+    "name_en": null
+  },
+  {
+    "lat": 26.8802496,
+    "lng": 80.9912221,
+    "type": "highway",
+    "name": "C-Block Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8732554,
+    "lng": 80.9577209,
+    "type": "market",
+    "name": "Gol Market Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8264144,
+    "lng": 80.9099223,
+    "type": "highway",
+    "name": "Kanpur-Lucknow Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.8019474,
+    "lng": 81.0186138,
+    "type": "highway",
+    "name": "Lucknow Vikas Pardhikaran Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8741702,
+    "lng": 81.0272865,
+    "type": "market",
+    "name": "market",
+    "name_en": null
+  },
+  {
+    "lat": 26.8552006,
+    "lng": 80.9358862,
+    "type": "highway",
+    "name": "Netaji Subash Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8544392,
+    "lng": 80.9357371,
+    "type": "highway",
+    "name": "Parivartan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8763623,
+    "lng": 80.9914681,
+    "type": "highway",
+    "name": "Sant Birbal Das Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8306665,
+    "lng": 80.9541315,
+    "type": "highway",
+    "name": "Somnath dwar",
+    "name_en": null
+  },
+  {
+    "lat": 26.8552044,
+    "lng": 80.9358779,
+    "type": "highway",
+    "name": "Subhash Chowk Park",
+    "name_en": null
+  },
+  {
+    "lat": 26.8506438,
+    "lng": 80.9656374,
+    "type": "highway",
+    "name": "1090 Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.987011,
+    "lng": 81.018766,
+    "type": "market",
+    "name": "BEHTA",
+    "name_en": null
+  },
+  {
+    "lat": 26.855156,
+    "lng": 80.96746,
+    "type": "highway",
+    "name": "Guru Ravidas Circle",
+    "name_en": null
+  },
+  {
+    "lat": 26.8586994,
+    "lng": 80.9847413,
+    "type": "highway",
+    "name": "Lohia Park Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8370668,
+    "lng": 80.9207114,
+    "type": "highway",
+    "name": "Naka Hindola Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8620021,
+    "lng": 80.9110693,
+    "type": "market",
+    "name": "Raja Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 26.8554839,
+    "lng": 80.9718199,
+    "type": "highway",
+    "name": "Samta Mulak Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.865346,
+    "lng": 80.9115373,
+    "type": "highway",
+    "name": "Charak Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8747162,
+    "lng": 81.0271947,
+    "type": "market",
+    "name": "Chinhat Galla Mandi Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.8747791,
+    "lng": 81.0266167,
+    "type": "highway",
+    "name": "Chinhat Tiraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8691555,
+    "lng": 80.9256551,
+    "type": "highway",
+    "name": "Daliganj Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.7813381,
+    "lng": 80.9897173,
+    "type": "highway",
+    "name": "Felix Square",
+    "name_en": null
+  },
+  {
+    "lat": 26.8675634,
+    "lng": 80.9564273,
+    "type": "market",
+    "name": "Gol Market Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 26.8726246,
+    "lng": 80.9574508,
+    "type": "market",
+    "name": "Gol Market Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 26.8466525,
+    "lng": 80.9462966,
+    "type": "highway",
+    "name": "Hazratganj Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8393533,
+    "lng": 80.9347984,
+    "type": "highway",
+    "name": "Husainganj Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.864639,
+    "lng": 80.9144992,
+    "type": "highway",
+    "name": "Medical College Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8287174,
+    "lng": 80.9618563,
+    "type": "highway",
+    "name": "Pioneer Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8657739,
+    "lng": 80.9088933,
+    "type": "highway",
+    "name": "Police Chowki Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8730112,
+    "lng": 80.995911,
+    "type": "highway",
+    "name": "Polytechnic Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.7937338,
+    "lng": 81.0053778,
+    "type": "highway",
+    "name": "Shopping square 1",
+    "name_en": null
+  },
+  {
+    "lat": 26.7933657,
+    "lng": 81.0059031,
+    "type": "highway",
+    "name": "Shopping square 2",
+    "name_en": null
+  },
+  {
+    "lat": 26.8553756,
+    "lng": 80.9515156,
+    "type": "highway",
+    "name": "Sikandar Bagh Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8657483,
+    "lng": 80.9091259,
+    "type": "highway",
+    "name": "Chowk Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.9087777,
+    "lng": 80.9568963,
+    "type": "highway",
+    "name": "Tedhi Puliya Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.847101,
+    "lng": 80.9757684,
+    "type": "highway",
+    "name": "Ambedkar Memorial Park",
+    "name_en": null
+  },
+  {
+    "lat": 26.8813225,
+    "lng": 80.9795011,
+    "type": "highway",
+    "name": "Amrapali Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8805709,
+    "lng": 80.9841483,
+    "type": "highway",
+    "name": "B-Block Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8540469,
+    "lng": 80.9945863,
+    "type": "highway",
+    "name": "Capt. Manoj Pandey Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8475037,
+    "lng": 80.987164,
+    "type": "highway",
+    "name": "CMS Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8429328,
+    "lng": 80.9977994,
+    "type": "highway",
+    "name": "Dyal Paradise Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8523238,
+    "lng": 80.9723197,
+    "type": "market",
+    "name": "Food Valley",
+    "name_en": null
+  },
+  {
+    "lat": 26.8792572,
+    "lng": 80.9789419,
+    "type": "highway",
+    "name": "Gole Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8498747,
+    "lng": 80.9314541,
+    "type": "highway",
+    "name": "Kaiserbagh Circus",
+    "name_en": null
+  },
+  {
+    "lat": 26.8612226,
+    "lng": 80.9834332,
+    "type": "market",
+    "name": "LDA Shopping Center",
+    "name_en": null
+  },
+  {
+    "lat": 26.8843242,
+    "lng": 80.9598536,
+    "type": "highway",
+    "name": "Rahim Nagar Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8504222,
+    "lng": 80.9718471,
+    "type": "highway",
+    "name": "Samajik Parivartan Prateek Sthal",
+    "name_en": null
+  },
+  {
+    "lat": 26.8768597,
+    "lng": 80.9782997,
+    "type": "highway",
+    "name": "Shalimar Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8773182,
+    "lng": 80.9524459,
+    "type": "highway",
+    "name": "Channilal Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8756773,
+    "lng": 80.9580117,
+    "type": "highway",
+    "name": "Classic Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8819549,
+    "lng": 80.9482387,
+    "type": "highway",
+    "name": "Kapoorthala Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8820484,
+    "lng": 80.948268,
+    "type": "highway",
+    "name": "Kapurthala Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8685514,
+    "lng": 80.9977903,
+    "type": "market",
+    "name": "Mandi Parishad Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.8614327,
+    "lng": 80.9930206,
+    "type": "highway",
+    "name": "Mithai Wala Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8382756,
+    "lng": 80.923278,
+    "type": "highway",
+    "name": "Naka Hindola",
+    "name_en": null
+  },
+  {
+    "lat": 26.6269169,
+    "lng": 80.9258559,
+    "type": "market",
+    "name": "Sisendi Bazaar Street",
+    "name_en": null
+  },
+  {
+    "lat": 26.8612001,
+    "lng": 80.9056099,
+    "type": "highway",
+    "name": "Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.877767,
+    "lng": 80.9581282,
+    "type": "highway",
+    "name": "Wireless Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8070156,
+    "lng": 80.9098714,
+    "type": "highway",
+    "name": "Azad Nagar Tiraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8540866,
+    "lng": 80.9946403,
+    "type": "highway",
+    "name": "Captain Manoj Pandey Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8858782,
+    "lng": 80.9560053,
+    "type": "market",
+    "name": "Dandaiya Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.849864,
+    "lng": 80.9314374,
+    "type": "highway",
+    "name": "Kaisharbagh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.8096419,
+    "lng": 80.9042977,
+    "type": "highway",
+    "name": "Natkhera Road Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8504591,
+    "lng": 80.9722624,
+    "type": "highway",
+    "name": "Parivartan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 26.880439,
+    "lng": 80.9662443,
+    "type": "highway",
+    "name": "Sarvodaya Nagar Chauraha",
+    "name_en": null
+  },
+  {
+    "lat": 26.8255956,
+    "lng": 80.8822116,
+    "type": "highway",
+    "name": "Surya Nagar Railway Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 26.8112566,
+    "lng": 81.0168132,
+    "type": "attraction",
+    "name": "BRSABV Ekana Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.8550647,
+    "lng": 80.9801489,
+    "type": "park",
+    "name": "Ram Manohar Lohia Park",
+    "name_en": null
+  },
+  {
+    "lat": 26.8085588,
+    "lng": 80.9197398,
+    "type": "park",
+    "name": "Manyawar Shri Kanshiram Ji Green Eco Garden",
+    "name_en": null
+  },
+  {
+    "lat": 26.8352039,
+    "lng": 80.9877117,
+    "type": "park",
+    "name": "Janeshwar Mishra Park",
+    "name_en": null
+  },
+  {
+    "lat": 26.8712103,
+    "lng": 80.9122156,
+    "type": "attraction",
+    "name": "Rumi Gate",
+    "name_en": null
+  },
+  {
+    "lat": 26.8112572,
+    "lng": 81.0167842,
+    "type": "attraction",
+    "name": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.8288868,
+    "lng": 80.9273881,
+    "type": "attraction",
+    "name": "WP 7287",
+    "name_en": null
+  },
+  {
+    "lat": 26.8838358,
+    "lng": 81.0586579,
+    "type": "attraction",
+    "name": "Dr. Akhilesh Das Gupta Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.8131718,
+    "lng": 81.0199957,
+    "type": "attraction",
+    "name": "Ekana Football Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.81248,
+    "lng": 81.01867,
+    "type": "attraction",
+    "name": "Ekana International Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 26.9375613,
+    "lng": 80.9737473,
+    "type": "attraction",
+    "name": "The Creators Cricket Ground Lucknow",
+    "name_en": null
+  },
+  {
+    "lat": 26.8720195,
+    "lng": 81.0213482,
+    "type": "attraction",
+    "name": "BhimRao Ambedkar Stadium",
+    "name_en": null
   }
 ]

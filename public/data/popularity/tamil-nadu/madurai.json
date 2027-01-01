@@ -201,5 +201,159 @@
     "lat": 9.93,
     "lng": 78.0997222,
     "popularity": 2
+  },
+  {
+    "name": "Fatima College Junction",
+    "type": "highway",
+    "lat": 9.9460556,
+    "lng": 78.0990844,
+    "popularity": 3
+  },
+  {
+    "name": "Guru Theatre Junction",
+    "type": "highway",
+    "lat": 9.9366543,
+    "lng": 78.0975312,
+    "popularity": 2
+  },
+  {
+    "name": "Madurai Ring Road",
+    "type": "highway",
+    "lat": 9.929807,
+    "lng": 78.1690915,
+    "popularity": 2
+  },
+  {
+    "name": "Moolakkarai Interchange",
+    "type": "highway",
+    "lat": 9.891389,
+    "lng": 78.0756905,
+    "popularity": 2
+  },
+  {
+    "name": "Paththu Thoon Junction",
+    "type": "highway",
+    "lat": 9.905662,
+    "lng": 78.0986427,
+    "popularity": 2
+  },
+  {
+    "name": "Sellur - Kulamangalam Road",
+    "type": "highway",
+    "lat": 9.9709326,
+    "lng": 78.1188697,
+    "popularity": 1
+  },
+  {
+    "name": "Varanasi - Kanniyakumari Road (Old NH7)",
+    "type": "highway",
+    "lat": 9.9457632,
+    "lng": 78.0999854,
+    "popularity": 1
+  },
+  {
+    "name": "Mal Super Market",
+    "type": "market",
+    "lat": 9.920834,
+    "lng": 78.147778,
+    "popularity": 1
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 9.7208469,
+    "lng": 77.8522388,
+    "popularity": 1
+  },
+  {
+    "name": "Market street",
+    "type": "market",
+    "lat": 9.823257,
+    "lng": 77.9839674,
+    "popularity": 1
+  },
+  {
+    "name": "Meenakshi Bazaar Road",
+    "type": "market",
+    "lat": 9.9251755,
+    "lng": 78.1132171,
+    "popularity": 1
+  },
+  {
+    "name": "Rathna Super Market",
+    "type": "market",
+    "lat": 9.9648532,
+    "lng": 77.7889185,
+    "popularity": 1
+  },
+  {
+    "name": "Sithiraikara 1st Street, Keela Market Street",
+    "type": "market",
+    "lat": 9.9202784,
+    "lng": 78.1245396,
+    "popularity": 1
+  },
+  {
+    "name": "Small Bazaar street",
+    "type": "market",
+    "lat": 9.8223023,
+    "lng": 77.9850413,
+    "popularity": 1
+  },
+  {
+    "name": "Vegetable Market (weekly)",
+    "type": "market",
+    "lat": 10.0821607,
+    "lng": 77.9661613,
+    "popularity": 1
+  },
+  {
+    "name": "Zudio - Iyyapan Square, Madurai",
+    "type": "highway",
+    "lat": 9.9434162,
+    "lng": 78.1295667,
+    "popularity": 1
+  },
+  {
+    "name": "Big Bazaar street",
+    "type": "market",
+    "lat": 9.8209044,
+    "lng": 77.9824207,
+    "popularity": 1
+  },
+  {
+    "name": "I - Market",
+    "type": "market",
+    "lat": 9.9230129,
+    "lng": 78.1588781,
+    "popularity": 1
+  },
+  {
+    "name": "Madurai International Hockey Stadium",
+    "type": "attraction",
+    "lat": 9.9409441,
+    "lng": 78.1439185,
+    "popularity": 3
+  },
+  {
+    "name": "MGR Race Course Stadium",
+    "type": "attraction",
+    "lat": 9.940245,
+    "lng": 78.143009,
+    "popularity": 3
+  },
+  {
+    "name": "Hockey",
+    "type": "attraction",
+    "lat": 9.9411946,
+    "lng": 78.1433106,
+    "popularity": 2
+  },
+  {
+    "name": "Kalaingar Centenary Aeruthazhuvuthal Arena",
+    "type": "attraction",
+    "lat": 10.0754301,
+    "lng": 78.0576984,
+    "popularity": 2
   }
 ]

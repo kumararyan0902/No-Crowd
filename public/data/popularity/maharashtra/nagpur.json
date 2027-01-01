@@ -208,5 +208,803 @@
     "lat": 21.398881,
     "lng": 79.331511,
     "popularity": 2
+  },
+  {
+    "name": "Chitroli Square",
+    "type": "station",
+    "lat": 21.149639,
+    "lng": 79.1103943,
+    "popularity": 3
+  },
+  {
+    "name": "Mahal Square",
+    "type": "highway",
+    "lat": 21.1448414,
+    "lng": 79.1080981,
+    "popularity": 3
+  },
+  {
+    "name": "Aath Rasta Chowk",
+    "type": "highway",
+    "lat": 21.1225435,
+    "lng": 79.0643257,
+    "popularity": 3
+  },
+  {
+    "name": "Bhole Petrol Pump Square",
+    "type": "highway",
+    "lat": 21.1462388,
+    "lng": 79.0675969,
+    "popularity": 3
+  },
+  {
+    "name": "DMart",
+    "type": "market",
+    "lat": 21.032024,
+    "lng": 79.0005894,
+    "popularity": 3
+  },
+  {
+    "name": "Dr. Ambedkar Square",
+    "type": "highway",
+    "lat": 21.1483139,
+    "lng": 79.128776,
+    "popularity": 3
+  },
+  {
+    "name": "Gondwana Square",
+    "type": "highway",
+    "lat": 21.1730283,
+    "lng": 79.0835536,
+    "popularity": 2
+  },
+  {
+    "name": "Mate Chowk",
+    "type": "highway",
+    "lat": 21.1216195,
+    "lng": 79.0564801,
+    "popularity": 2
+  },
+  {
+    "name": "Patrakar Colony Square",
+    "type": "highway",
+    "lat": 21.1457408,
+    "lng": 79.0721293,
+    "popularity": 2
+  },
+  {
+    "name": "Krida Chowk",
+    "type": "highway",
+    "lat": 21.1296585,
+    "lng": 79.1049856,
+    "popularity": 2
+  },
+  {
+    "name": "Medical Square",
+    "type": "highway",
+    "lat": 21.1314506,
+    "lng": 79.0977196,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Nagar Square",
+    "type": "highway",
+    "lat": 21.1403457,
+    "lng": 79.0554595,
+    "popularity": 1
+  },
+  {
+    "name": "Tukdoji Maharaj Square",
+    "type": "highway",
+    "lat": 21.1233796,
+    "lng": 79.1049752,
+    "popularity": 1
+  },
+  {
+    "name": "Agresan Square",
+    "type": "highway",
+    "lat": 21.1509152,
+    "lng": 79.1037408,
+    "popularity": 2
+  },
+  {
+    "name": "Ahinsa Square",
+    "type": "highway",
+    "lat": 21.1505658,
+    "lng": 79.0629735,
+    "popularity": 2
+  },
+  {
+    "name": "Ashok Square",
+    "type": "highway",
+    "lat": 21.1366355,
+    "lng": 79.1031771,
+    "popularity": 2
+  },
+  {
+    "name": "Babu Hardas L N Square",
+    "type": "highway",
+    "lat": 21.2131613,
+    "lng": 79.1975245,
+    "popularity": 2
+  },
+  {
+    "name": "Bajaj Nagar Square",
+    "type": "highway",
+    "lat": 21.1302292,
+    "lng": 79.0626447,
+    "popularity": 2
+  },
+  {
+    "name": "Bank of India ATM Ajni Square Branch",
+    "type": "highway",
+    "lat": 21.1156969,
+    "lng": 79.0710115,
+    "popularity": 2
+  },
+  {
+    "name": "Bramhani Fata",
+    "type": "highway",
+    "lat": 21.2373726,
+    "lng": 78.9039357,
+    "popularity": 2
+  },
+  {
+    "name": "Central Bazar Road",
+    "type": "market",
+    "lat": 21.1301873,
+    "lng": 79.0627498,
+    "popularity": 2
+  },
+  {
+    "name": "Central Bazar Road",
+    "type": "market",
+    "lat": 21.1350349,
+    "lng": 79.0782393,
+    "popularity": 2
+  },
+  {
+    "name": "Chhatrapati Shivaji Chowk",
+    "type": "highway",
+    "lat": 21.2155399,
+    "lng": 79.194611,
+    "popularity": 2
+  },
+  {
+    "name": "Dahi Bazar Flyover",
+    "type": "market",
+    "lat": 21.1565037,
+    "lng": 79.1155615,
+    "popularity": 2
+  },
+  {
+    "name": "Derndayal Upadhyay Square",
+    "type": "highway",
+    "lat": 21.1261438,
+    "lng": 79.0639526,
+    "popularity": 2
+  },
+  {
+    "name": "Dr Babasaheb Ambedkar Chowk",
+    "type": "highway",
+    "lat": 21.3943901,
+    "lng": 79.3228282,
+    "popularity": 2
+  },
+  {
+    "name": "Futala Square",
+    "type": "highway",
+    "lat": 21.1490412,
+    "lng": 79.040821,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 21.3937924,
+    "lng": 79.3267611,
+    "popularity": 2
+  },
+  {
+    "name": "Jagnade Chowk",
+    "type": "highway",
+    "lat": 21.3902013,
+    "lng": 79.3352559,
+    "popularity": 2
+  },
+  {
+    "name": "Jai Santaji Chowk Bhilgaon",
+    "type": "highway",
+    "lat": 21.1961298,
+    "lng": 79.1439148,
+    "popularity": 2
+  },
+  {
+    "name": "Japanese Garden Square",
+    "type": "highway",
+    "lat": 21.1612022,
+    "lng": 79.0665079,
+    "popularity": 2
+  },
+  {
+    "name": "Jhansi Rani Square",
+    "type": "highway",
+    "lat": 21.1411618,
+    "lng": 79.0801886,
+    "popularity": 2
+  },
+  {
+    "name": "Kashibai Deval",
+    "type": "highway",
+    "lat": 21.1380824,
+    "lng": 79.1030028,
+    "popularity": 2
+  },
+  {
+    "name": "Khamla Chowk",
+    "type": "highway",
+    "lat": 21.1120764,
+    "lng": 79.0650411,
+    "popularity": 2
+  },
+  {
+    "name": "Ladies Club Square",
+    "type": "highway",
+    "lat": 21.1541999,
+    "lng": 79.0640686,
+    "popularity": 2
+  },
+  {
+    "name": "law collage square",
+    "type": "highway",
+    "lat": 21.1466437,
+    "lng": 79.0619847,
+    "popularity": 2
+  },
+  {
+    "name": "Law College Square",
+    "type": "highway",
+    "lat": 21.1468151,
+    "lng": 79.0618908,
+    "popularity": 2
+  },
+  {
+    "name": "Laxmi Nagar Square",
+    "type": "highway",
+    "lat": 21.1254686,
+    "lng": 79.0639778,
+    "popularity": 2
+  },
+  {
+    "name": "Leela More Chest Clinic",
+    "type": "highway",
+    "lat": 21.1362143,
+    "lng": 79.0817758,
+    "popularity": 2
+  },
+  {
+    "name": "Liberty Square",
+    "type": "highway",
+    "lat": 21.1571751,
+    "lng": 79.0797216,
+    "popularity": 1
+  },
+  {
+    "name": "LIC Square",
+    "type": "highway",
+    "lat": 21.1556187,
+    "lng": 79.0817574,
+    "popularity": 1
+  },
+  {
+    "name": "Maharaja Baug Square",
+    "type": "highway",
+    "lat": 21.1452485,
+    "lng": 79.0744199,
+    "popularity": 1
+  },
+  {
+    "name": "Manewada Square",
+    "type": "highway",
+    "lat": 21.1051881,
+    "lng": 79.1024825,
+    "popularity": 1
+  },
+  {
+    "name": "Mangalmurti Chowk",
+    "type": "highway",
+    "lat": 21.1178029,
+    "lng": 79.0344316,
+    "popularity": 1
+  },
+  {
+    "name": "Mangalwar Bazar Road",
+    "type": "market",
+    "lat": 21.1869189,
+    "lng": 79.0951185,
+    "popularity": 1
+  },
+  {
+    "name": "Mangalwari Bazaar Marg",
+    "type": "market",
+    "lat": 21.1645474,
+    "lng": 79.0813242,
+    "popularity": 1
+  },
+  {
+    "name": "Mankapur Square",
+    "type": "highway",
+    "lat": 21.1876196,
+    "lng": 79.0788911,
+    "popularity": 1
+  },
+  {
+    "name": "Md Rafi Chowk",
+    "type": "highway",
+    "lat": 21.1792146,
+    "lng": 79.1175942,
+    "popularity": 1
+  },
+  {
+    "name": "Mhalgi Nagar Square",
+    "type": "highway",
+    "lat": 21.1071117,
+    "lng": 79.1191744,
+    "popularity": 1
+  },
+  {
+    "name": "Mohammad Rafi Square",
+    "type": "highway",
+    "lat": 21.1583654,
+    "lng": 79.0658274,
+    "popularity": 1
+  },
+  {
+    "name": "Pagal Khana Chowk",
+    "type": "highway",
+    "lat": 21.1753263,
+    "lng": 79.0792811,
+    "popularity": 1
+  },
+  {
+    "name": "Panchsheel Talkies Square",
+    "type": "highway",
+    "lat": 21.1388895,
+    "lng": 79.0794414,
+    "popularity": 1
+  },
+  {
+    "name": "Pratap Nagar Square",
+    "type": "highway",
+    "lat": 21.1137148,
+    "lng": 79.0567838,
+    "popularity": 1
+  },
+  {
+    "name": "Rahate Square",
+    "type": "highway",
+    "lat": 21.1308657,
+    "lng": 79.0768361,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Coolar Square",
+    "type": "highway",
+    "lat": 21.1416924,
+    "lng": 79.1035272,
+    "popularity": 1
+  },
+  {
+    "name": "Ramnagar Chowk",
+    "type": "highway",
+    "lat": 21.1465392,
+    "lng": 79.4004434,
+    "popularity": 1
+  },
+  {
+    "name": "Rana Pratap Square",
+    "type": "highway",
+    "lat": 21.1136549,
+    "lng": 79.0567294,
+    "popularity": 1
+  },
+  {
+    "name": "Ravi Nagar Chowk",
+    "type": "highway",
+    "lat": 21.1473063,
+    "lng": 79.0561251,
+    "popularity": 1
+  },
+  {
+    "name": "RBI Square",
+    "type": "highway",
+    "lat": 21.1526445,
+    "lng": 79.0809738,
+    "popularity": 1
+  },
+  {
+    "name": "RCOEM IT Square",
+    "type": "highway",
+    "lat": 21.1773238,
+    "lng": 79.0614865,
+    "popularity": 1
+  },
+  {
+    "name": "Shahid Bhagatsingh Square",
+    "type": "highway",
+    "lat": 21.1490662,
+    "lng": 79.1144195,
+    "popularity": 1
+  },
+  {
+    "name": "Shaniwar Bazar road",
+    "type": "market",
+    "lat": 21.1045536,
+    "lng": 79.0650627,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Maharaj chowk",
+    "type": "highway",
+    "lat": 21.1131942,
+    "lng": 79.0457687,
+    "popularity": 1
+  },
+  {
+    "name": "Shubhash Nagar Square",
+    "type": "highway",
+    "lat": 21.1244994,
+    "lng": 79.0445731,
+    "popularity": 1
+  },
+  {
+    "name": "Smriti Square",
+    "type": "highway",
+    "lat": 21.1590848,
+    "lng": 79.0795164,
+    "popularity": 1
+  },
+  {
+    "name": "Suyog Square",
+    "type": "highway",
+    "lat": 21.1066473,
+    "lng": 79.0835125,
+    "popularity": 1
+  },
+  {
+    "name": "Trimurti Nagar Chowk",
+    "type": "highway",
+    "lat": 21.114812,
+    "lng": 79.0407694,
+    "popularity": 1
+  },
+  {
+    "name": "Tukaram Maharaj Chowk",
+    "type": "highway",
+    "lat": 21.1100929,
+    "lng": 79.1174569,
+    "popularity": 1
+  },
+  {
+    "name": "TV Tower Square",
+    "type": "highway",
+    "lat": 21.1669954,
+    "lng": 79.0538104,
+    "popularity": 1
+  },
+  {
+    "name": "Vardhaman Nagar Square",
+    "type": "highway",
+    "lat": 21.1481071,
+    "lng": 79.1341693,
+    "popularity": 1
+  },
+  {
+    "name": "Variety Square",
+    "type": "highway",
+    "lat": 21.1434953,
+    "lng": 79.0809881,
+    "popularity": 1
+  },
+  {
+    "name": "Mahal Vegetable Market",
+    "type": "market",
+    "lat": 21.1450149,
+    "lng": 79.1084595,
+    "popularity": 1
+  },
+  {
+    "name": "Rakshak Bandhu Super Bazar",
+    "type": "market",
+    "lat": 21.1206587,
+    "lng": 79.104539,
+    "popularity": 1
+  },
+  {
+    "name": "Abhyankar Square",
+    "type": "highway",
+    "lat": 21.128756,
+    "lng": 79.0574036,
+    "popularity": 1
+  },
+  {
+    "name": "Baidyanath Square",
+    "type": "highway",
+    "lat": 21.1360784,
+    "lng": 79.0962202,
+    "popularity": 1
+  },
+  {
+    "name": "Besa Square",
+    "type": "highway",
+    "lat": 21.0849744,
+    "lng": 79.0955504,
+    "popularity": 1
+  },
+  {
+    "name": "Central Bazar Road",
+    "type": "market",
+    "lat": 21.1317489,
+    "lng": 79.0681431,
+    "popularity": 1
+  },
+  {
+    "name": "Central Bazar Road",
+    "type": "market",
+    "lat": 21.1334236,
+    "lng": 79.0732318,
+    "popularity": 1
+  },
+  {
+    "name": "CP Club Square",
+    "type": "highway",
+    "lat": 21.1549805,
+    "lng": 79.0560432,
+    "popularity": 1
+  },
+  {
+    "name": "GPO Square",
+    "type": "highway",
+    "lat": 21.153631,
+    "lng": 79.0683027,
+    "popularity": 1
+  },
+  {
+    "name": "Hislop College Square",
+    "type": "highway",
+    "lat": 21.1483233,
+    "lng": 79.0722574,
+    "popularity": 1
+  },
+  {
+    "name": "Hostel Gate junction",
+    "type": "highway",
+    "lat": 21.1233996,
+    "lng": 79.0477087,
+    "popularity": 1
+  },
+  {
+    "name": "Maha Bank Square",
+    "type": "highway",
+    "lat": 21.1412806,
+    "lng": 79.0826547,
+    "popularity": 1
+  },
+  {
+    "name": "Manas Chowk",
+    "type": "highway",
+    "lat": 21.1457743,
+    "lng": 79.0882286,
+    "popularity": 1
+  },
+  {
+    "name": "Maulana Natik Square",
+    "type": "highway",
+    "lat": 21.1473923,
+    "lng": 79.1017754,
+    "popularity": 1
+  },
+  {
+    "name": "Nagpur Junction",
+    "type": "highway",
+    "lat": 21.1522374,
+    "lng": 79.0891033,
+    "popularity": 1
+  },
+  {
+    "name": "Raja Rani Square",
+    "type": "highway",
+    "lat": 21.1495201,
+    "lng": 79.0678788,
+    "popularity": 1
+  },
+  {
+    "name": "Sant Santaji Jagnade Maharaj Square",
+    "type": "highway",
+    "lat": 21.1386721,
+    "lng": 79.1196131,
+    "popularity": 1
+  },
+  {
+    "name": "Shaniwar Bazar Road",
+    "type": "market",
+    "lat": 21.1062502,
+    "lng": 79.0514655,
+    "popularity": 1
+  },
+  {
+    "name": "University Library Square",
+    "type": "highway",
+    "lat": 21.1393902,
+    "lng": 79.0732757,
+    "popularity": 1
+  },
+  {
+    "name": "VCA Square",
+    "type": "highway",
+    "lat": 21.1582586,
+    "lng": 79.0759524,
+    "popularity": 1
+  },
+  {
+    "name": "Vidhan Bhavan Square",
+    "type": "highway",
+    "lat": 21.1527488,
+    "lng": 79.0786959,
+    "popularity": 1
+  },
+  {
+    "name": "Zenda Chowk",
+    "type": "highway",
+    "lat": 21.3988281,
+    "lng": 79.3260891,
+    "popularity": 1
+  },
+  {
+    "name": "Aakashwani Square",
+    "type": "highway",
+    "lat": 21.1527638,
+    "lng": 79.0748224,
+    "popularity": 1
+  },
+  {
+    "name": "Badkas Chowk;Badkas Chowk / बडकस चौक",
+    "type": "highway",
+    "lat": 21.1475034,
+    "lng": 79.108618,
+    "popularity": 1
+  },
+  {
+    "name": "Dr Ambedkar Chowk",
+    "type": "highway",
+    "lat": 21.20633,
+    "lng": 79.1803374,
+    "popularity": 1
+  },
+  {
+    "name": "Jai Stambh Chowk",
+    "type": "highway",
+    "lat": 21.1458896,
+    "lng": 79.3961602,
+    "popularity": 1
+  },
+  {
+    "name": "Koradi Naka",
+    "type": "highway",
+    "lat": 21.2074257,
+    "lng": 79.0774049,
+    "popularity": 1
+  },
+  {
+    "name": "Market Building Road",
+    "type": "market",
+    "lat": 21.2405176,
+    "lng": 79.0795258,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 21.471786,
+    "lng": 78.5335266,
+    "popularity": 1
+  },
+  {
+    "name": "Rajkamal Square",
+    "type": "highway",
+    "lat": 21.1221527,
+    "lng": 79.1008691,
+    "popularity": 1
+  },
+  {
+    "name": "Vayu Sena Nagar Square",
+    "type": "highway",
+    "lat": 21.1614991,
+    "lng": 79.040827,
+    "popularity": 1
+  },
+  {
+    "name": "Vidarbha Cricket Association Stadium",
+    "type": "attraction",
+    "lat": 21.013594,
+    "lng": 79.0396303,
+    "popularity": 3
+  },
+  {
+    "name": "Vidharhba Cricket Association Stadium",
+    "type": "attraction",
+    "lat": 21.1571942,
+    "lng": 79.0765319,
+    "popularity": 3
+  },
+  {
+    "name": "Sitabuldi Fort",
+    "type": "attraction",
+    "lat": 21.1484113,
+    "lng": 79.0841547,
+    "popularity": 3
+  },
+  {
+    "name": "Stone Circles of Junapani",
+    "type": "attraction",
+    "lat": 21.1959609,
+    "lng": 78.9988546,
+    "popularity": 3
+  },
+  {
+    "name": "Yashwant Stadium",
+    "type": "attraction",
+    "lat": 21.1392636,
+    "lng": 79.0822517,
+    "popularity": 3
+  },
+  {
+    "name": "Chitnis Park Stadium",
+    "type": "attraction",
+    "lat": 21.1475909,
+    "lng": 79.1044403,
+    "popularity": 3
+  },
+  {
+    "name": "Museum",
+    "type": "museum",
+    "lat": 21.3941481,
+    "lng": 79.2712591,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Ground",
+    "type": "attraction",
+    "lat": 21.3902374,
+    "lng": 79.3268189,
+    "popularity": 2
+  },
+  {
+    "name": "Regional Sports Complex",
+    "type": "attraction",
+    "lat": 21.1814706,
+    "lng": 79.0768862,
+    "popularity": 2
+  },
+  {
+    "name": "Heritage Stepwell",
+    "type": "attraction",
+    "lat": 21.1371269,
+    "lng": 79.121625,
+    "popularity": 2
+  },
+  {
+    "name": "Pre-Historic Animal Park",
+    "type": "attraction",
+    "lat": 21.1460111,
+    "lng": 79.093229,
+    "popularity": 1
+  },
+  {
+    "name": "Pt. Jawaharlal Nehru stadium",
+    "type": "attraction",
+    "lat": 21.1161004,
+    "lng": 79.1070268,
+    "popularity": 1
   }
 ]

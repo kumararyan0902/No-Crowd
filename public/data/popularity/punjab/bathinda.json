@@ -152,5 +152,327 @@
     "lat": 29.9867982,
     "lng": 75.0796533,
     "popularity": 1
+  },
+  {
+    "name": "Grain Market",
+    "type": "marketplace",
+    "lat": 30.4796789,
+    "lng": 75.0934672,
+    "popularity": 3
+  },
+  {
+    "name": "100' Road",
+    "type": "highway",
+    "lat": 30.2123654,
+    "lng": 74.953408,
+    "popularity": 3
+  },
+  {
+    "name": "Bhai Ghanhiya Chowk",
+    "type": "highway",
+    "lat": 30.2371897,
+    "lng": 74.9337169,
+    "popularity": 3
+  },
+  {
+    "name": "Fouji Chowk",
+    "type": "highway",
+    "lat": 30.2109964,
+    "lng": 74.9454415,
+    "popularity": 3
+  },
+  {
+    "name": "Grain market Park",
+    "type": "market",
+    "lat": 30.2670017,
+    "lng": 75.2372048,
+    "popularity": 2
+  },
+  {
+    "name": "ITI Chowk Flyover",
+    "type": "highway",
+    "lat": 30.1897597,
+    "lng": 74.9564251,
+    "popularity": 2
+  },
+  {
+    "name": "Krishna Market",
+    "type": "market",
+    "lat": 30.2374579,
+    "lng": 74.9138884,
+    "popularity": 2
+  },
+  {
+    "name": "Arya Samaj Chowk",
+    "type": "highway",
+    "lat": 30.2106301,
+    "lng": 74.9388143,
+    "popularity": 2
+  },
+  {
+    "name": "Bank Bazaar Street",
+    "type": "market",
+    "lat": 30.2699211,
+    "lng": 75.2377069,
+    "popularity": 2
+  },
+  {
+    "name": "Bank Bazar",
+    "type": "market",
+    "lat": 30.2106463,
+    "lng": 74.9370491,
+    "popularity": 2
+  },
+  {
+    "name": "Bhunder-Mandi Kalan Road",
+    "type": "market",
+    "lat": 30.2081768,
+    "lng": 75.2391973,
+    "popularity": 2
+  },
+  {
+    "name": "Bibi Wala Chowk",
+    "type": "highway",
+    "lat": 30.2253189,
+    "lng": 74.9614694,
+    "popularity": 2
+  },
+  {
+    "name": "Bibiwala Chowk",
+    "type": "highway",
+    "lat": 30.2257544,
+    "lng": 74.9620852,
+    "popularity": 2
+  },
+  {
+    "name": "Dev Samaj Chowk",
+    "type": "highway",
+    "lat": 30.2112683,
+    "lng": 74.9382877,
+    "popularity": 2
+  },
+  {
+    "name": "Dr.Radha Krishan Marg (Dhobi Bazaar)",
+    "type": "market",
+    "lat": 30.2113735,
+    "lng": 74.9367864,
+    "popularity": 2
+  },
+  {
+    "name": "Ghora Chowk",
+    "type": "highway",
+    "lat": 30.2123962,
+    "lng": 74.9533564,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Chowk",
+    "type": "highway",
+    "lat": 30.2123912,
+    "lng": 74.9448668,
+    "popularity": 1
+  },
+  {
+    "name": "Hazi Rattan Chowk",
+    "type": "highway",
+    "lat": 30.1973001,
+    "lng": 74.9476561,
+    "popularity": 1
+  },
+  {
+    "name": "Inter Mandi OverPass",
+    "type": "market",
+    "lat": 30.2707443,
+    "lng": 75.2382121,
+    "popularity": 1
+  },
+  {
+    "name": "Inter Mandi OverPass",
+    "type": "market",
+    "lat": 30.2757522,
+    "lng": 75.2367709,
+    "popularity": 1
+  },
+  {
+    "name": "Kachery Bazar",
+    "type": "market",
+    "lat": 30.2706644,
+    "lng": 75.2363332,
+    "popularity": 1
+  },
+  {
+    "name": "Liberty Chowk",
+    "type": "highway",
+    "lat": 30.1991163,
+    "lng": 74.9468181,
+    "popularity": 1
+  },
+  {
+    "name": "more.",
+    "type": "highway",
+    "lat": 30.2709346,
+    "lng": 75.2371448,
+    "popularity": 1
+  },
+  {
+    "name": "New Market Street",
+    "type": "market",
+    "lat": 30.2718359,
+    "lng": 75.2358051,
+    "popularity": 1
+  },
+  {
+    "name": "Phul Bazaar Road",
+    "type": "market",
+    "lat": 30.2743324,
+    "lng": 75.2349506,
+    "popularity": 1
+  },
+  {
+    "name": "Talwandi Sabo-Raman Mandi Road",
+    "type": "market",
+    "lat": 29.971939,
+    "lng": 75.0380489,
+    "popularity": 1
+  },
+  {
+    "name": "Tinkoni Tinconi",
+    "type": "highway",
+    "lat": 30.2231384,
+    "lng": 74.9376139,
+    "popularity": 1
+  },
+  {
+    "name": "Grain Market Bhunder",
+    "type": "market",
+    "lat": 30.2140808,
+    "lng": 75.223749,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 30.213212,
+    "lng": 74.9342064,
+    "popularity": 1
+  },
+  {
+    "name": "More Supermarket",
+    "type": "highway",
+    "lat": 30.1957242,
+    "lng": 74.958318,
+    "popularity": 1
+  },
+  {
+    "name": "Post Office Bazar",
+    "type": "market",
+    "lat": 30.2115544,
+    "lng": 74.9344092,
+    "popularity": 1
+  },
+  {
+    "name": "Sadbhawna Chowk",
+    "type": "highway",
+    "lat": 30.2115051,
+    "lng": 74.9352875,
+    "popularity": 1
+  },
+  {
+    "name": "bhatura junction",
+    "type": "highway",
+    "lat": 30.2222962,
+    "lng": 74.926194,
+    "popularity": 1
+  },
+  {
+    "name": "Desraj School To Kikar Bazar Street",
+    "type": "market",
+    "lat": 30.2095584,
+    "lng": 74.9354973,
+    "popularity": 1
+  },
+  {
+    "name": "Kikar Bazar",
+    "type": "market",
+    "lat": 30.209996,
+    "lng": 74.9369635,
+    "popularity": 1
+  },
+  {
+    "name": "Mehna Chowk Main",
+    "type": "highway",
+    "lat": 30.2081766,
+    "lng": 74.9418344,
+    "popularity": 1
+  },
+  {
+    "name": "Mini Mehna Chowk",
+    "type": "highway",
+    "lat": 30.2081083,
+    "lng": 74.9414109,
+    "popularity": 1
+  },
+  {
+    "name": "Multania Cross",
+    "type": "highway",
+    "lat": 30.2029574,
+    "lng": 74.9350073,
+    "popularity": 1
+  },
+  {
+    "name": "Parasram Nagar Chowk",
+    "type": "highway",
+    "lat": 30.215014,
+    "lng": 74.9277576,
+    "popularity": 1
+  },
+  {
+    "name": "Sirki Bazar",
+    "type": "market",
+    "lat": 30.2076615,
+    "lng": 74.9350723,
+    "popularity": 1
+  },
+  {
+    "name": "Sirki Bazar Bathinda",
+    "type": "market",
+    "lat": 30.208444,
+    "lng": 74.9339581,
+    "popularity": 1
+  },
+  {
+    "name": "Bhai Rupa",
+    "type": "attraction",
+    "lat": 30.431994,
+    "lng": 75.2262121,
+    "popularity": 3
+  },
+  {
+    "name": "GNDTP Stadium",
+    "type": "attraction",
+    "lat": 30.2369736,
+    "lng": 74.9357962,
+    "popularity": 2
+  },
+  {
+    "name": "Hockey Stadium",
+    "type": "attraction",
+    "lat": 30.2026374,
+    "lng": 74.9450528,
+    "popularity": 2
+  },
+  {
+    "name": "Multi-Purpose Sports Stadium",
+    "type": "attraction",
+    "lat": 30.2149025,
+    "lng": 74.94643,
+    "popularity": 2
+  },
+  {
+    "name": "Yadwindera International Stadium",
+    "type": "attraction",
+    "lat": 30.3145212,
+    "lng": 75.184196,
+    "popularity": 1
   }
 ]

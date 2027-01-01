@@ -117,5 +117,33 @@
     "lat": 26.4352202,
     "lng": 82.7713412,
     "popularity": 1
+  },
+  {
+    "name": "Mata Chowk",
+    "type": "highway",
+    "lat": 26.3055374,
+    "lng": 83.0743955,
+    "popularity": 3
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 26.5532225,
+    "lng": 82.6553411,
+    "popularity": 2
+  },
+  {
+    "name": "Singh Chowk",
+    "type": "highway",
+    "lat": 26.3046995,
+    "lng": 83.0790612,
+    "popularity": 1
+  },
+  {
+    "name": "purani bazar",
+    "type": "market",
+    "lat": 26.3036346,
+    "lng": 83.0770847,
+    "popularity": 1
   }
 ]

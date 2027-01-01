@@ -187,5 +187,166 @@
     "lat": 31.1023833,
     "lng": 77.192625,
     "popularity": 2
+  },
+  {
+    "name": "Scandal Area",
+    "type": "market",
+    "lat": 31.1056501,
+    "lng": 77.171519,
+    "popularity": 3
+  },
+  {
+    "name": "The Ridge",
+    "type": "highway",
+    "lat": 31.104751,
+    "lng": 77.1748165,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar Chowk Post Office",
+    "type": "highway",
+    "lat": 31.1034772,
+    "lng": 77.1539241,
+    "popularity": 2
+  },
+  {
+    "name": "Bawa Market",
+    "type": "market",
+    "lat": 31.105884,
+    "lng": 77.1647155,
+    "popularity": 2
+  },
+  {
+    "name": "Kothkai Market Road",
+    "type": "market",
+    "lat": 31.116752,
+    "lng": 77.5404111,
+    "popularity": 2
+  },
+  {
+    "name": "Lakkar Bazaar Road",
+    "type": "market",
+    "lat": 31.1050961,
+    "lng": 77.175908,
+    "popularity": 1
+  },
+  {
+    "name": "Sanjauli Bazar",
+    "type": "market",
+    "lat": 31.1035408,
+    "lng": 77.2006379,
+    "popularity": 1
+  },
+  {
+    "name": "Sanjauli Bazar to Dhingu mata Temple",
+    "type": "market",
+    "lat": 31.1043388,
+    "lng": 77.2006834,
+    "popularity": 1
+  },
+  {
+    "name": "Tibetan Market",
+    "type": "market",
+    "lat": 31.1055835,
+    "lng": 77.1749758,
+    "popularity": 1
+  },
+  {
+    "name": "Lower Bazaar",
+    "type": "market",
+    "lat": 31.1041757,
+    "lng": 77.1734738,
+    "popularity": 1
+  },
+  {
+    "name": "Middle Bazaar",
+    "type": "market",
+    "lat": 31.1043163,
+    "lng": 77.1735451,
+    "popularity": 1
+  },
+  {
+    "name": "Sabji Mandi",
+    "type": "market",
+    "lat": 31.1035145,
+    "lng": 77.1755431,
+    "popularity": 1
+  },
+  {
+    "name": "The Mall",
+    "type": "highway",
+    "lat": 31.103732,
+    "lng": 77.1763851,
+    "popularity": 1
+  },
+  {
+    "name": "Hockey Stadium",
+    "type": "attraction",
+    "lat": 31.2021806,
+    "lng": 77.4227642,
+    "popularity": 3
+  },
+  {
+    "name": "Kufri Fun World",
+    "type": "attraction",
+    "lat": 31.0940637,
+    "lng": 77.2780516,
+    "popularity": 3
+  },
+  {
+    "name": "Stadium Area",
+    "type": "attraction",
+    "lat": 31.1199654,
+    "lng": 77.4904091,
+    "popularity": 2
+  },
+  {
+    "name": "Chadwick Falls",
+    "type": "attraction",
+    "lat": 31.1189512,
+    "lng": 77.1386404,
+    "popularity": 2
+  },
+  {
+    "name": "Kotkhai Stadium",
+    "type": "attraction",
+    "lat": 31.1180517,
+    "lng": 77.5411292,
+    "popularity": 2
+  },
+  {
+    "name": "Bankotu waterfall",
+    "type": "attraction",
+    "lat": 31.4640459,
+    "lng": 77.8412127,
+    "popularity": 1
+  },
+  {
+    "name": "Lower Waterfall",
+    "type": "attraction",
+    "lat": 31.3289774,
+    "lng": 78.1409395,
+    "popularity": 1
+  },
+  {
+    "name": "Runpoo waterfall",
+    "type": "attraction",
+    "lat": 31.4551858,
+    "lng": 77.8355136,
+    "popularity": 1
+  },
+  {
+    "name": "Rupin Waterfall",
+    "type": "attraction",
+    "lat": 31.3312211,
+    "lng": 78.1444907,
+    "popularity": 1
+  },
+  {
+    "name": "Zothi Waterfall",
+    "type": "attraction",
+    "lat": 31.2596669,
+    "lng": 77.9962478,
+    "popularity": 1
   }
 ]

@@ -523,5 +523,103 @@
     "type": "bus_station",
     "name": "Virpur Bus Station",
     "name_en": null
+  },
+  {
+    "lat": 22.3038608,
+    "lng": 70.8020298,
+    "type": "highway",
+    "name": "Dr. B R Ambedkar Chowk Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 22.2797985,
+    "lng": 70.7753964,
+    "type": "market",
+    "name": "Iscon Mall",
+    "name_en": null
+  },
+  {
+    "lat": 22.2990655,
+    "lng": 70.8013984,
+    "type": "highway",
+    "name": "Jubilee Cross Roads",
+    "name_en": null
+  },
+  {
+    "lat": 22.2922653,
+    "lng": 70.7990516,
+    "type": "highway",
+    "name": "Malaviya Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.2549527,
+    "lng": 70.7886364,
+    "type": "highway",
+    "name": "Aambedkar nagar chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.6102297,
+    "lng": 70.5828264,
+    "type": "highway",
+    "name": "Bangavadi Char Rasta",
+    "name_en": null
+  },
+  {
+    "lat": 22.294039,
+    "lng": 70.7697656,
+    "type": "highway",
+    "name": "Raiya Telephone Exchage Circle",
+    "name_en": null
+  },
+  {
+    "lat": 22.2982402,
+    "lng": 70.8013882,
+    "type": "highway",
+    "name": "Hotel Hot & More",
+    "name_en": null
+  },
+  {
+    "lat": 22.2682789,
+    "lng": 70.793509,
+    "type": "highway",
+    "name": "Swaminarayan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.2608207,
+    "lng": 70.7816299,
+    "type": "highway",
+    "name": "Bapa Sitaram Chowk (Rajkot)",
+    "name_en": null
+  },
+  {
+    "lat": 22.2555127,
+    "lng": 70.7831857,
+    "type": "highway",
+    "name": "Radha Krishna Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.3629192,
+    "lng": 70.7092043,
+    "type": "attraction",
+    "name": "Niranjan Shah Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 22.3019826,
+    "lng": 70.7889809,
+    "type": "attraction",
+    "name": "Madhavrao Sindhiya Cricket Ground",
+    "name_en": null
+  },
+  {
+    "lat": 22.3023788,
+    "lng": 70.787774,
+    "type": "attraction",
+    "name": "Veer Savarkar Indoor Stadium",
+    "name_en": null
   }
 ]

@@ -936,5 +936,26 @@
     "type": "attraction",
     "name": "Ramalinga Temple Complex",
     "name_en": null
+  },
+  {
+    "lat": 15.9095874,
+    "lng": 75.5019039,
+    "type": "bus_station",
+    "name": "Bus station",
+    "name_en": null
+  },
+  {
+    "lat": 15.872027,
+    "lng": 75.7196175,
+    "type": "market",
+    "name": "Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 15.9221735,
+    "lng": 75.685841,
+    "type": "attraction",
+    "name": "Kappe Arabatta Shilashasana",
+    "name_en": null
   }
 ]

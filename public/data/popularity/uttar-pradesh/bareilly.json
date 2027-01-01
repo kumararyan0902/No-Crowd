@@ -103,5 +103,61 @@
     "lat": 28.3840275,
     "lng": 79.3980708,
     "popularity": 1
+  },
+  {
+    "name": "Chowki Chauraha",
+    "type": "highway",
+    "lat": 28.3485463,
+    "lng": 79.4202636,
+    "popularity": 3
+  },
+  {
+    "name": "Patel Chowk",
+    "type": "highway",
+    "lat": 28.3551165,
+    "lng": 79.4178288,
+    "popularity": 2
+  },
+  {
+    "name": "Kutubkhana",
+    "type": "highway",
+    "lat": 28.3639341,
+    "lng": 79.4150377,
+    "popularity": 2
+  },
+  {
+    "name": "mandi samiti gate",
+    "type": "market",
+    "lat": 28.3905102,
+    "lng": 79.4405671,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi Samiti Road",
+    "type": "market",
+    "lat": 28.3893375,
+    "lng": 79.4381441,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Samiti Road",
+    "type": "market",
+    "lat": 28.3974678,
+    "lng": 79.4437858,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Samiti Road",
+    "type": "market",
+    "lat": 28.4072433,
+    "lng": 79.4612794,
+    "popularity": 1
+  },
+  {
+    "name": "Bara Bazar Road",
+    "type": "market",
+    "lat": 28.3660388,
+    "lng": 79.4077401,
+    "popularity": 1
   }
 ]

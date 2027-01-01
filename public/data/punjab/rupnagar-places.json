@@ -425,5 +425,26 @@
     "type": "market",
     "name": "adda market",
     "name_en": null
+  },
+  {
+    "lat": 31.2362451,
+    "lng": 76.4607954,
+    "type": "marketplace",
+    "name": "Grain Market",
+    "name_en": null
+  },
+  {
+    "lat": 31.3800402,
+    "lng": 76.3631919,
+    "type": "highway",
+    "name": "NFL Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 31.3787423,
+    "lng": 76.3438269,
+    "type": "highway",
+    "name": "Ajouli Mod",
+    "name_en": null
   }
 ]

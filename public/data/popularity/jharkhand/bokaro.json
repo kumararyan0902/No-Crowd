@@ -82,5 +82,75 @@
     "lat": 23.8007479,
     "lng": 85.8251177,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar mod/ chowk",
+    "type": "highway",
+    "lat": 23.6772009,
+    "lng": 86.1518229,
+    "popularity": 3
+  },
+  {
+    "name": "Bankmore",
+    "type": "highway",
+    "lat": 23.765471,
+    "lng": 86.0002107,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chouk",
+    "type": "highway",
+    "lat": 23.6667012,
+    "lng": 86.1402786,
+    "popularity": 2
+  },
+  {
+    "name": "Patharkatta Chouk",
+    "type": "highway",
+    "lat": 23.6621215,
+    "lng": 86.1600566,
+    "popularity": 1
+  },
+  {
+    "name": "Ram Mandir Chouk",
+    "type": "highway",
+    "lat": 23.6513891,
+    "lng": 86.154881,
+    "popularity": 1
+  },
+  {
+    "name": "Jaina More",
+    "type": "highway",
+    "lat": 23.6720449,
+    "lng": 86.0185258,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 23.7451125,
+    "lng": 85.7509757,
+    "popularity": 1
+  },
+  {
+    "name": "Bijulia More",
+    "type": "highway",
+    "lat": 23.67041,
+    "lng": 86.282532,
+    "popularity": 1
+  },
+  {
+    "name": "Gomia more",
+    "type": "highway",
+    "lat": 23.801313,
+    "lng": 85.8238746,
+    "popularity": 1
+  },
+  {
+    "name": "Mohan Kumar Mangalam Stadium",
+    "type": "attraction",
+    "lat": 23.6678922,
+    "lng": 86.1564699,
+    "popularity": 1
   }
 ]

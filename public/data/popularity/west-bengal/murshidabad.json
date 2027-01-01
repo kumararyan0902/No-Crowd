@@ -159,5 +159,68 @@
     "lat": 24.2,
     "lng": 88.2186111,
     "popularity": 2
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 23.9735383,
+    "lng": 87.9638898,
+    "popularity": 2
+  },
+  {
+    "name": "Charak Square Hospitech & Research",
+    "type": "highway",
+    "lat": 24.0957929,
+    "lng": 88.2703106,
+    "popularity": 2
+  },
+  {
+    "name": "Kalibari More Busstop",
+    "type": "highway",
+    "lat": 23.9422741,
+    "lng": 88.0424942,
+    "popularity": 2
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 24.0851278,
+    "lng": 88.2492948,
+    "popularity": 1
+  },
+  {
+    "name": "Netaji More",
+    "type": "highway",
+    "lat": 24.6228846,
+    "lng": 88.0243475,
+    "popularity": 1
+  },
+  {
+    "name": "SQUARE FIELD",
+    "type": "highway",
+    "lat": 24.0962777,
+    "lng": 88.2502593,
+    "popularity": 1
+  },
+  {
+    "name": "Alupatty Market Road",
+    "type": "market",
+    "lat": 23.959406,
+    "lng": 88.0390801,
+    "popularity": 1
+  },
+  {
+    "name": "Narasinghapur Bazar To Club More",
+    "type": "market",
+    "lat": 24.2060665,
+    "lng": 88.6987875,
+    "popularity": 1
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "attraction",
+    "lat": 24.161737,
+    "lng": 88.275339,
+    "popularity": 3
   }
 ]

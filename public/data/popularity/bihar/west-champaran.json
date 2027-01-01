@@ -117,5 +117,33 @@
     "lat": 27.4272904,
     "lng": 83.9053817,
     "popularity": 1
+  },
+  {
+    "name": "Bazar Road",
+    "type": "market",
+    "lat": 26.8000371,
+    "lng": 84.5009005,
+    "popularity": 1
+  },
+  {
+    "name": "Rampurwa Ashoka Pillars",
+    "type": "attraction",
+    "lat": 26.9985058,
+    "lng": 84.4084784,
+    "popularity": 3
+  },
+  {
+    "name": "Rampurwa Ashoka Pillars",
+    "type": "attraction",
+    "lat": 27.2699839,
+    "lng": 84.4994869,
+    "popularity": 2
+  },
+  {
+    "name": "Maharaja Stadium",
+    "type": "attraction",
+    "lat": 26.7967575,
+    "lng": 84.5044132,
+    "popularity": 1
   }
 ]

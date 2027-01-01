@@ -607,5 +607,75 @@
     "type": "bus_station",
     "name": "Vilakkethi",
     "name_en": null
+  },
+  {
+    "lat": 11.5761745,
+    "lng": 77.5883536,
+    "type": "highway",
+    "name": "Bhavani - Anthiyur - Chellampalayam Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.3480249,
+    "lng": 77.7190418,
+    "type": "highway",
+    "name": "Erode - Bhavani - Mettur - Thoppur Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.3309211,
+    "lng": 77.7273806,
+    "type": "highway",
+    "name": "Erode - Dharapuram Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.3408203,
+    "lng": 77.717228,
+    "type": "highway",
+    "name": "Erode - Dharapuram Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.2762692,
+    "lng": 77.5869115,
+    "type": "highway",
+    "name": "Perundurai - Chennimalai Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.3206047,
+    "lng": 77.7512172,
+    "type": "highway",
+    "name": "Sankari - Erode - Vellakovil Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.3480628,
+    "lng": 77.2929075,
+    "type": "highway",
+    "name": "Palayampalayam Junction Stop",
+    "name_en": null
+  },
+  {
+    "lat": 11.2447008,
+    "lng": 77.5540844,
+    "type": "highway",
+    "name": "SIPCOT (Perundurai)",
+    "name_en": null
+  },
+  {
+    "lat": 11.4527194,
+    "lng": 77.3028018,
+    "type": "attraction",
+    "name": "Ramayammal Memorial Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 11.4632282,
+    "lng": 77.430256,
+    "type": "attraction",
+    "name": "Government Indoor auditorium",
+    "name_en": null
   }
 ]

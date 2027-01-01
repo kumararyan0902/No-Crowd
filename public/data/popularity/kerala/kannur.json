@@ -250,5 +250,1517 @@
     "lat": 12.0314,
     "lng": 75.3676,
     "popularity": 2
+  },
+  {
+    "name": "Kannur Old Bus stand",
+    "type": "bus_station",
+    "lat": 11.8760809,
+    "lng": 75.3659712,
+    "popularity": 3
+  },
+  {
+    "name": "Fish market",
+    "type": "marketplace",
+    "lat": 11.9897252,
+    "lng": 75.3091235,
+    "popularity": 3
+  },
+  {
+    "name": "Payyannur New Stand",
+    "type": "bus_station",
+    "lat": 12.1082626,
+    "lng": 75.2148701,
+    "popularity": 3
+  },
+  {
+    "name": "Caltex Circle (Gandhi Circle)",
+    "type": "highway",
+    "lat": 11.8760976,
+    "lng": 75.3735454,
+    "popularity": 3
+  },
+  {
+    "name": "Dharmadam fish market",
+    "type": "market",
+    "lat": 11.7779772,
+    "lng": 75.4627117,
+    "popularity": 3
+  },
+  {
+    "name": "Fish Bazar",
+    "type": "market",
+    "lat": 11.9971706,
+    "lng": 75.2933698,
+    "popularity": 3
+  },
+  {
+    "name": "fish Market",
+    "type": "market",
+    "lat": 12.0404317,
+    "lng": 75.4261269,
+    "popularity": 3
+  },
+  {
+    "name": "Fish market,Cherupuzha",
+    "type": "market",
+    "lat": 12.2759035,
+    "lng": 75.3652447,
+    "popularity": 3
+  },
+  {
+    "name": "Gafoorkkas Super Market",
+    "type": "market",
+    "lat": 11.8718,
+    "lng": 75.5732198,
+    "popularity": 3
+  },
+  {
+    "name": "gulf bazaar duty free",
+    "type": "market",
+    "lat": 12.0403089,
+    "lng": 75.4255006,
+    "popularity": 3
+  },
+  {
+    "name": "khaleefa super market",
+    "type": "market",
+    "lat": 12.0148361,
+    "lng": 75.2758833,
+    "popularity": 3
+  },
+  {
+    "name": "KMB Metals",
+    "type": "market",
+    "lat": 11.7640691,
+    "lng": 75.5004565,
+    "popularity": 2
+  },
+  {
+    "name": "KMB Sand",
+    "type": "market",
+    "lat": 11.7639757,
+    "lng": 75.5007377,
+    "popularity": 2
+  },
+  {
+    "name": "Kpj fruits",
+    "type": "market",
+    "lat": 12.0421809,
+    "lng": 75.3618783,
+    "popularity": 2
+  },
+  {
+    "name": "Margin Free Super Market",
+    "type": "market",
+    "lat": 11.8923163,
+    "lng": 75.4695184,
+    "popularity": 2
+  },
+  {
+    "name": "Market Basket",
+    "type": "market",
+    "lat": 11.8531577,
+    "lng": 75.4151103,
+    "popularity": 2
+  },
+  {
+    "name": "Nearbi hyper market",
+    "type": "market",
+    "lat": 12.0264004,
+    "lng": 75.3674624,
+    "popularity": 2
+  },
+  {
+    "name": "Oasis Market, Kothaymukku, Payyanur",
+    "type": "market",
+    "lat": 12.1327073,
+    "lng": 75.2164719,
+    "popularity": 2
+  },
+  {
+    "name": "Old NH66",
+    "type": "highway",
+    "lat": 11.7511841,
+    "lng": 75.4866618,
+    "popularity": 2
+  },
+  {
+    "name": "Round about 01",
+    "type": "highway",
+    "lat": 11.9156331,
+    "lng": 75.559381,
+    "popularity": 2
+  },
+  {
+    "name": "Supermarket",
+    "type": "market",
+    "lat": 11.9227045,
+    "lng": 75.4766785,
+    "popularity": 2
+  },
+  {
+    "name": "Supplyco Super Market",
+    "type": "market",
+    "lat": 12.0324257,
+    "lng": 75.2657622,
+    "popularity": 2
+  },
+  {
+    "name": "Thalassery Fish Market",
+    "type": "market",
+    "lat": 11.7469809,
+    "lng": 75.4878592,
+    "popularity": 2
+  },
+  {
+    "name": "Thalassery meat market (Mutton, Beef and chicken stalls)",
+    "type": "market",
+    "lat": 11.7464913,
+    "lng": 75.4880378,
+    "popularity": 2
+  },
+  {
+    "name": "YEMEK MANDI",
+    "type": "market",
+    "lat": 12.1333468,
+    "lng": 75.2160949,
+    "popularity": 2
+  },
+  {
+    "name": "capital super market",
+    "type": "market",
+    "lat": 11.8452469,
+    "lng": 75.6370809,
+    "popularity": 2
+  },
+  {
+    "name": "city super market",
+    "type": "market",
+    "lat": 11.844437,
+    "lng": 75.6606704,
+    "popularity": 2
+  },
+  {
+    "name": "fish Market",
+    "type": "market",
+    "lat": 11.9843817,
+    "lng": 75.3612376,
+    "popularity": 2
+  },
+  {
+    "name": "Kalavara Super market",
+    "type": "market",
+    "lat": 11.7884278,
+    "lng": 75.4676953,
+    "popularity": 2
+  },
+  {
+    "name": "kannur kudumbasreenano market",
+    "type": "market",
+    "lat": 11.9836988,
+    "lng": 75.3587951,
+    "popularity": 2
+  },
+  {
+    "name": "LIBERTY SUPER MARKET",
+    "type": "market",
+    "lat": 12.0960526,
+    "lng": 75.2704525,
+    "popularity": 2
+  },
+  {
+    "name": "malabar super market",
+    "type": "market",
+    "lat": 11.9397028,
+    "lng": 75.4161788,
+    "popularity": 2
+  },
+  {
+    "name": "saras super market",
+    "type": "market",
+    "lat": 11.9843068,
+    "lng": 75.3602502,
+    "popularity": 1
+  },
+  {
+    "name": "Supplyco Super Market",
+    "type": "market",
+    "lat": 11.9399256,
+    "lng": 75.415677,
+    "popularity": 1
+  },
+  {
+    "name": "21st mile",
+    "type": "highway",
+    "lat": 11.9469735,
+    "lng": 75.6252397,
+    "popularity": 2
+  },
+  {
+    "name": "Alakode Town Junction",
+    "type": "highway",
+    "lat": 12.1914889,
+    "lng": 75.4672024,
+    "popularity": 2
+  },
+  {
+    "name": "Ammanappara",
+    "type": "highway",
+    "lat": 12.0756183,
+    "lng": 75.3273884,
+    "popularity": 2
+  },
+  {
+    "name": "Chakkarakkal Junction",
+    "type": "highway",
+    "lat": 11.8909725,
+    "lng": 75.4705833,
+    "popularity": 2
+  },
+  {
+    "name": "Cherupuzha Junction",
+    "type": "highway",
+    "lat": 12.2726213,
+    "lng": 75.3622589,
+    "popularity": 2
+  },
+  {
+    "name": "Cherupuzha Mele Bazar Stop",
+    "type": "market",
+    "lat": 12.2722536,
+    "lng": 75.3616913,
+    "popularity": 2
+  },
+  {
+    "name": "Chokli",
+    "type": "highway",
+    "lat": 11.7228542,
+    "lng": 75.5622197,
+    "popularity": 2
+  },
+  {
+    "name": "Chonadam Junction",
+    "type": "highway",
+    "lat": 11.7641789,
+    "lng": 75.5110536,
+    "popularity": 2
+  },
+  {
+    "name": "Convent Hospital junction",
+    "type": "highway",
+    "lat": 11.9930309,
+    "lng": 75.3116343,
+    "popularity": 2
+  },
+  {
+    "name": "Court Junction",
+    "type": "highway",
+    "lat": 11.7576763,
+    "lng": 75.4793352,
+    "popularity": 2
+  },
+  {
+    "name": "District Court Junction",
+    "type": "highway",
+    "lat": 11.7576763,
+    "lng": 75.4793352,
+    "popularity": 2
+  },
+  {
+    "name": "grill more",
+    "type": "highway",
+    "lat": 12.1023967,
+    "lng": 75.2284655,
+    "popularity": 2
+  },
+  {
+    "name": "juice junction",
+    "type": "highway",
+    "lat": 11.8872311,
+    "lng": 75.3717792,
+    "popularity": 2
+  },
+  {
+    "name": "Kaitheri Kappana Junction",
+    "type": "highway",
+    "lat": 11.8494831,
+    "lng": 75.5764624,
+    "popularity": 2
+  },
+  {
+    "name": "Kakkathodu market road",
+    "type": "market",
+    "lat": 12.0399222,
+    "lng": 75.359111,
+    "popularity": 2
+  },
+  {
+    "name": "Kandamkunnu Junction",
+    "type": "highway",
+    "lat": 11.8695782,
+    "lng": 75.5722223,
+    "popularity": 2
+  },
+  {
+    "name": "Kanderi Congress Office Junction",
+    "type": "highway",
+    "lat": 11.87301,
+    "lng": 75.5632009,
+    "popularity": 2
+  },
+  {
+    "name": "Karetta",
+    "type": "highway",
+    "lat": 11.8857691,
+    "lng": 75.5834444,
+    "popularity": 2
+  },
+  {
+    "name": "Kariyil Junction",
+    "type": "highway",
+    "lat": 11.8617997,
+    "lng": 75.5623199,
+    "popularity": 2
+  },
+  {
+    "name": "Keezhmadam",
+    "type": "highway",
+    "lat": 11.7292611,
+    "lng": 75.5758447,
+    "popularity": 2
+  },
+  {
+    "name": "Keyaparamba Junction",
+    "type": "highway",
+    "lat": 12.0376805,
+    "lng": 75.6752298,
+    "popularity": 2
+  },
+  {
+    "name": "Kothaymukku junction",
+    "type": "highway",
+    "lat": 12.13216,
+    "lng": 75.2165816,
+    "popularity": 2
+  },
+  {
+    "name": "Kottayam Bazar Road",
+    "type": "market",
+    "lat": 11.8229868,
+    "lng": 75.5483844,
+    "popularity": 2
+  },
+  {
+    "name": "Kottoor Junction",
+    "type": "highway",
+    "lat": 12.0403806,
+    "lng": 75.5098935,
+    "popularity": 2
+  },
+  {
+    "name": "kuppam ezhome junction",
+    "type": "highway",
+    "lat": 12.0519378,
+    "lng": 75.3431638,
+    "popularity": 2
+  },
+  {
+    "name": "madapurachal",
+    "type": "highway",
+    "lat": 11.9250826,
+    "lng": 75.7432731,
+    "popularity": 2
+  },
+  {
+    "name": "manjakkadu junction",
+    "type": "highway",
+    "lat": 12.2551732,
+    "lng": 75.3735646,
+    "popularity": 2
+  },
+  {
+    "name": "Manna Junction",
+    "type": "highway",
+    "lat": 12.0420716,
+    "lng": 75.3681301,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 11.7471157,
+    "lng": 75.4880262,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 12.0401921,
+    "lng": 75.3600159,
+    "popularity": 1
+  },
+  {
+    "name": "market road",
+    "type": "market",
+    "lat": 12.1103083,
+    "lng": 75.2185655,
+    "popularity": 1
+  },
+  {
+    "name": "Meethale Peedika",
+    "type": "highway",
+    "lat": 11.770044,
+    "lng": 75.4696402,
+    "popularity": 1
+  },
+  {
+    "name": "Mekkunnu Junction",
+    "type": "highway",
+    "lat": 11.7169157,
+    "lng": 75.5773201,
+    "popularity": 1
+  },
+  {
+    "name": "Moonam Peedika Junction",
+    "type": "highway",
+    "lat": 11.8623626,
+    "lng": 75.5677993,
+    "popularity": 1
+  },
+  {
+    "name": "Moonuperiya Junction",
+    "type": "highway",
+    "lat": 11.8326117,
+    "lng": 75.4745482,
+    "popularity": 1
+  },
+  {
+    "name": "Mowanchery Junction",
+    "type": "highway",
+    "lat": 11.8895729,
+    "lng": 75.4584463,
+    "popularity": 1
+  },
+  {
+    "name": "Mukund Junction",
+    "type": "highway",
+    "lat": 11.7482975,
+    "lng": 75.4924373,
+    "popularity": 1
+  },
+  {
+    "name": "Neerveli Junction",
+    "type": "highway",
+    "lat": 11.8783156,
+    "lng": 75.5799762,
+    "popularity": 1
+  },
+  {
+    "name": "New bazar",
+    "type": "market",
+    "lat": 12.0380634,
+    "lng": 75.3597852,
+    "popularity": 1
+  },
+  {
+    "name": "New Masjid Palunk Bazar Road",
+    "type": "market",
+    "lat": 12.0703474,
+    "lng": 75.3275383,
+    "popularity": 1
+  },
+  {
+    "name": "palapuzha",
+    "type": "highway",
+    "lat": 11.9408364,
+    "lng": 75.7322826,
+    "popularity": 1
+  },
+  {
+    "name": "Paliyathuvalappu Junction",
+    "type": "highway",
+    "lat": 11.976371,
+    "lng": 75.3418862,
+    "popularity": 1
+  },
+  {
+    "name": "Panayathamparambu",
+    "type": "highway",
+    "lat": 11.9128649,
+    "lng": 75.5050365,
+    "popularity": 1
+  },
+  {
+    "name": "Payyavoor Town Junction",
+    "type": "highway",
+    "lat": 12.0627176,
+    "lng": 75.5807876,
+    "popularity": 1
+  },
+  {
+    "name": "perumpunna",
+    "type": "highway",
+    "lat": 11.9251565,
+    "lng": 75.7367135,
+    "popularity": 1
+  },
+  {
+    "name": "Puranjan Junction",
+    "type": "highway",
+    "lat": 12.1061992,
+    "lng": 75.5345246,
+    "popularity": 1
+  },
+  {
+    "name": "Puthiyatheru Market Road",
+    "type": "market",
+    "lat": 11.9151938,
+    "lng": 75.3625473,
+    "popularity": 1
+  },
+  {
+    "name": "Ramapuram Junction",
+    "type": "highway",
+    "lat": 11.8546595,
+    "lng": 75.5749227,
+    "popularity": 1
+  },
+  {
+    "name": "Rayarome Junction",
+    "type": "highway",
+    "lat": 12.2105274,
+    "lng": 75.4403686,
+    "popularity": 1
+  },
+  {
+    "name": "South Bazar",
+    "type": "market",
+    "lat": 11.8786184,
+    "lng": 75.3746028,
+    "popularity": 1
+  },
+  {
+    "name": "Sreekandapuram Town Junction",
+    "type": "highway",
+    "lat": 12.0452396,
+    "lng": 75.5073127,
+    "popularity": 1
+  },
+  {
+    "name": "Thanthodu Juntion",
+    "type": "highway",
+    "lat": 11.9939645,
+    "lng": 75.6690952,
+    "popularity": 1
+  },
+  {
+    "name": "Uliyil Junction",
+    "type": "highway",
+    "lat": 11.953223,
+    "lng": 75.6430994,
+    "popularity": 1
+  },
+  {
+    "name": "Uruvachal",
+    "type": "highway",
+    "lat": 11.8964098,
+    "lng": 75.5839163,
+    "popularity": 1
+  },
+  {
+    "name": "Vattiprom Koolikadavu Junction",
+    "type": "highway",
+    "lat": 11.8791662,
+    "lng": 75.5544026,
+    "popularity": 1
+  },
+  {
+    "name": "Venkunnu Junction",
+    "type": "highway",
+    "lat": 12.1183739,
+    "lng": 75.5162065,
+    "popularity": 1
+  },
+  {
+    "name": "fish Market",
+    "type": "market",
+    "lat": 11.8581403,
+    "lng": 75.3757914,
+    "popularity": 1
+  },
+  {
+    "name": "A K G Junction",
+    "type": "highway",
+    "lat": 11.9266723,
+    "lng": 75.3184227,
+    "popularity": 1
+  },
+  {
+    "name": "Anchampeedika junction",
+    "type": "highway",
+    "lat": 11.9785352,
+    "lng": 75.3510453,
+    "popularity": 1
+  },
+  {
+    "name": "Angadikkadavu",
+    "type": "highway",
+    "lat": 12.031128,
+    "lng": 75.7441397,
+    "popularity": 1
+  },
+  {
+    "name": "anungode juntion",
+    "type": "highway",
+    "lat": 11.9265649,
+    "lng": 75.7709916,
+    "popularity": 1
+  },
+  {
+    "name": "aralam chappath juntion",
+    "type": "highway",
+    "lat": 11.938301,
+    "lng": 75.7661236,
+    "popularity": 1
+  },
+  {
+    "name": "Arayakkandippara Junction",
+    "type": "highway",
+    "lat": 11.908315,
+    "lng": 75.3312353,
+    "popularity": 1
+  },
+  {
+    "name": "Athazhakkunnu",
+    "type": "highway",
+    "lat": 11.9067659,
+    "lng": 75.3902739,
+    "popularity": 1
+  },
+  {
+    "name": "Athazhakkunnu Kallukettuchira",
+    "type": "highway",
+    "lat": 11.9123735,
+    "lng": 75.3846446,
+    "popularity": 1
+  },
+  {
+    "name": "ayikara fiwh market road",
+    "type": "market",
+    "lat": 11.8594385,
+    "lng": 75.3733511,
+    "popularity": 1
+  },
+  {
+    "name": "Ayyappanthode Junction",
+    "type": "highway",
+    "lat": 11.8580367,
+    "lng": 75.5447711,
+    "popularity": 1
+  },
+  {
+    "name": "Blathur Junction",
+    "type": "highway",
+    "lat": 12.0207173,
+    "lng": 75.5768534,
+    "popularity": 1
+  },
+  {
+    "name": "CH Junction",
+    "type": "highway",
+    "lat": 11.8032732,
+    "lng": 75.4840953,
+    "popularity": 1
+  },
+  {
+    "name": "Chelerimukku",
+    "type": "highway",
+    "lat": 11.9396294,
+    "lng": 75.4160125,
+    "popularity": 1
+  },
+  {
+    "name": "Deshabandu Junction",
+    "type": "highway",
+    "lat": 11.8447183,
+    "lng": 75.545252,
+    "popularity": 1
+  },
+  {
+    "name": "Deshabandu Vayanasala Junction",
+    "type": "highway",
+    "lat": 11.8431405,
+    "lng": 75.5453469,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhikkavala",
+    "type": "highway",
+    "lat": 12.1306722,
+    "lng": 75.5760972,
+    "popularity": 1
+  },
+  {
+    "name": "Hassan Mukku",
+    "type": "highway",
+    "lat": 11.8653474,
+    "lng": 75.4452583,
+    "popularity": 1
+  },
+  {
+    "name": "Kadambery junction",
+    "type": "highway",
+    "lat": 11.9975855,
+    "lng": 75.3787587,
+    "popularity": 1
+  },
+  {
+    "name": "Kaithachal Junction",
+    "type": "highway",
+    "lat": 11.8615726,
+    "lng": 75.5429718,
+    "popularity": 1
+  },
+  {
+    "name": "Kaitheri Junction",
+    "type": "highway",
+    "lat": 11.851918,
+    "lng": 75.5818417,
+    "popularity": 1
+  },
+  {
+    "name": "Kaitheri Vattappara Junction",
+    "type": "highway",
+    "lat": 11.8508118,
+    "lng": 75.5930994,
+    "popularity": 1
+  },
+  {
+    "name": "Kallikkandy Junction",
+    "type": "highway",
+    "lat": 11.7497907,
+    "lng": 75.6290585,
+    "popularity": 1
+  },
+  {
+    "name": "Kamaal Mukk Junction",
+    "type": "highway",
+    "lat": 11.8547976,
+    "lng": 75.5931633,
+    "popularity": 1
+  },
+  {
+    "name": "Kanishanmukku",
+    "type": "highway",
+    "lat": 11.9040561,
+    "lng": 75.3322155,
+    "popularity": 1
+  },
+  {
+    "name": "kannapilavu kadamberi junction",
+    "type": "highway",
+    "lat": 12.0106719,
+    "lng": 75.395246,
+    "popularity": 1
+  },
+  {
+    "name": "Kappara Kottayam Malabar Junction",
+    "type": "highway",
+    "lat": 11.8341852,
+    "lng": 75.5443276,
+    "popularity": 1
+  },
+  {
+    "name": "Kinattintavida Junction",
+    "type": "highway",
+    "lat": 11.850712,
+    "lng": 75.5448621,
+    "popularity": 1
+  },
+  {
+    "name": "Kolacherimukku",
+    "type": "highway",
+    "lat": 11.9711829,
+    "lng": 75.4090155,
+    "popularity": 1
+  },
+  {
+    "name": "koolichal Junction",
+    "type": "highway",
+    "lat": 11.9848234,
+    "lng": 75.3407271,
+    "popularity": 1
+  },
+  {
+    "name": "Kottali",
+    "type": "highway",
+    "lat": 11.9068154,
+    "lng": 75.3805467,
+    "popularity": 1
+  },
+  {
+    "name": "Kottayam Bazar Road",
+    "type": "market",
+    "lat": 11.8124148,
+    "lng": 75.5492105,
+    "popularity": 1
+  },
+  {
+    "name": "Kunhipally",
+    "type": "highway",
+    "lat": 11.8987853,
+    "lng": 75.3850792,
+    "popularity": 1
+  },
+  {
+    "name": "Madakkad Junction",
+    "type": "highway",
+    "lat": 12.1247388,
+    "lng": 75.4240179,
+    "popularity": 1
+  },
+  {
+    "name": "Manjankari Junction",
+    "type": "highway",
+    "lat": 12.0306689,
+    "lng": 75.5894432,
+    "popularity": 1
+  },
+  {
+    "name": "Mathaji Mukku",
+    "type": "highway",
+    "lat": 11.9406843,
+    "lng": 75.3103139,
+    "popularity": 1
+  },
+  {
+    "name": "Mavumthodu Junction",
+    "type": "highway",
+    "lat": 12.107659,
+    "lng": 75.6087965,
+    "popularity": 1
+  },
+  {
+    "name": "MM Square Fashion City",
+    "type": "highway",
+    "lat": 11.8670164,
+    "lng": 75.366398,
+    "popularity": 1
+  },
+  {
+    "name": "Mosco Junction",
+    "type": "highway",
+    "lat": 12.0504102,
+    "lng": 75.680489,
+    "popularity": 1
+  },
+  {
+    "name": "Nambiar Peedika Kaithachal Junction",
+    "type": "highway",
+    "lat": 11.8642753,
+    "lng": 75.5389055,
+    "popularity": 1
+  },
+  {
+    "name": "nanicheri mayyil junction",
+    "type": "highway",
+    "lat": 12.0176621,
+    "lng": 75.4016922,
+    "popularity": 1
+  },
+  {
+    "name": "Odamthode Junction",
+    "type": "highway",
+    "lat": 11.9269667,
+    "lng": 75.7594178,
+    "popularity": 1
+  },
+  {
+    "name": "Odathpalam Junction",
+    "type": "highway",
+    "lat": 12.0474073,
+    "lng": 75.5098432,
+    "popularity": 1
+  },
+  {
+    "name": "Ozhakrom Junction",
+    "type": "highway",
+    "lat": 11.9843703,
+    "lng": 75.3605014,
+    "popularity": 1
+  },
+  {
+    "name": "P P Junction",
+    "type": "highway",
+    "lat": 12.067046,
+    "lng": 75.4961775,
+    "popularity": 1
+  },
+  {
+    "name": "Pala Bazar Junction",
+    "type": "highway",
+    "lat": 11.8500185,
+    "lng": 75.5273497,
+    "popularity": 1
+  },
+  {
+    "name": "Pala Bazar Road",
+    "type": "market",
+    "lat": 11.850874,
+    "lng": 75.5273559,
+    "popularity": 1
+  },
+  {
+    "name": "Palakkode Junction",
+    "type": "highway",
+    "lat": 12.0280453,
+    "lng": 75.2256899,
+    "popularity": 1
+  },
+  {
+    "name": "Palli mukk junction",
+    "type": "highway",
+    "lat": 12.1507408,
+    "lng": 75.3104838,
+    "popularity": 1
+  },
+  {
+    "name": "Pallikkavala",
+    "type": "highway",
+    "lat": 12.0496836,
+    "lng": 75.7687556,
+    "popularity": 1
+  },
+  {
+    "name": "palliyath",
+    "type": "highway",
+    "lat": 11.9547446,
+    "lng": 75.4393978,
+    "popularity": 1
+  },
+  {
+    "name": "peringala junction",
+    "type": "highway",
+    "lat": 12.2292541,
+    "lng": 75.3782228,
+    "popularity": 1
+  },
+  {
+    "name": "perumpunna town",
+    "type": "highway",
+    "lat": 11.9163476,
+    "lng": 75.7294525,
+    "popularity": 1
+  },
+  {
+    "name": "ponnampara",
+    "type": "highway",
+    "lat": 12.2249514,
+    "lng": 75.3216999,
+    "popularity": 1
+  },
+  {
+    "name": "prabath junction",
+    "type": "highway",
+    "lat": 11.8658477,
+    "lng": 75.3666504,
+    "popularity": 1
+  },
+  {
+    "name": "prapoyil junction",
+    "type": "highway",
+    "lat": 12.2563183,
+    "lng": 75.3908497,
+    "popularity": 1
+  },
+  {
+    "name": "Pulimparamba Junction",
+    "type": "highway",
+    "lat": 12.0355995,
+    "lng": 75.3463063,
+    "popularity": 1
+  },
+  {
+    "name": "Puthanam Junction",
+    "type": "highway",
+    "lat": 12.0674779,
+    "lng": 75.5102886,
+    "popularity": 1
+  },
+  {
+    "name": "Saint Anthony's nagar",
+    "type": "highway",
+    "lat": 11.9316506,
+    "lng": 75.7464557,
+    "popularity": 1
+  },
+  {
+    "name": "Sankaranellur Pala Bazar Road",
+    "type": "market",
+    "lat": 11.8499502,
+    "lng": 75.5297003,
+    "popularity": 1
+  },
+  {
+    "name": "Savappetty Junction",
+    "type": "highway",
+    "lat": 11.9103996,
+    "lng": 75.3765852,
+    "popularity": 1
+  },
+  {
+    "name": "Shadulippalli",
+    "type": "highway",
+    "lat": 11.9001157,
+    "lng": 75.3893098,
+    "popularity": 1
+  },
+  {
+    "name": "Sun-Son Junction",
+    "type": "highway",
+    "lat": 12.1142671,
+    "lng": 75.2048039,
+    "popularity": 1
+  },
+  {
+    "name": "Temple Junction",
+    "type": "highway",
+    "lat": 12.1374476,
+    "lng": 75.5644497,
+    "popularity": 1
+  },
+  {
+    "name": "Thudimaram Junction",
+    "type": "highway",
+    "lat": 12.0600102,
+    "lng": 75.7766874,
+    "popularity": 1
+  },
+  {
+    "name": "Uduppan Kavala",
+    "type": "highway",
+    "lat": 12.1386063,
+    "lng": 75.6004839,
+    "popularity": 1
+  },
+  {
+    "name": "Uppila Peedika Junction",
+    "type": "highway",
+    "lat": 11.8400652,
+    "lng": 75.5457214,
+    "popularity": 1
+  },
+  {
+    "name": "Vaduvankulam",
+    "type": "highway",
+    "lat": 11.9563204,
+    "lng": 75.4999736,
+    "popularity": 1
+  },
+  {
+    "name": "Vaniyappara Junction",
+    "type": "highway",
+    "lat": 12.0467374,
+    "lng": 75.754985,
+    "popularity": 1
+  },
+  {
+    "name": "Vattiprom Junction",
+    "type": "highway",
+    "lat": 11.8623291,
+    "lng": 75.5462336,
+    "popularity": 1
+  },
+  {
+    "name": "vaveli puzha kanjarapuzha sangamam",
+    "type": "highway",
+    "lat": 11.9329886,
+    "lng": 75.739659,
+    "popularity": 1
+  },
+  {
+    "name": "Vesala mukk",
+    "type": "highway",
+    "lat": 11.9401801,
+    "lng": 75.4826762,
+    "popularity": 1
+  },
+  {
+    "name": "At Mukk Junction",
+    "type": "highway",
+    "lat": 11.8631925,
+    "lng": 75.556758,
+    "popularity": 1
+  },
+  {
+    "name": "Kurumbakkal Junction",
+    "type": "highway",
+    "lat": 11.8617998,
+    "lng": 75.5503278,
+    "popularity": 1
+  },
+  {
+    "name": "manalel junction",
+    "type": "highway",
+    "lat": 12.0146564,
+    "lng": 75.7225155,
+    "popularity": 1
+  },
+  {
+    "name": "puthussery palli junction",
+    "type": "highway",
+    "lat": 11.6933877,
+    "lng": 75.5816299,
+    "popularity": 1
+  },
+  {
+    "name": "Valappu Junction",
+    "type": "highway",
+    "lat": 12.1532172,
+    "lng": 75.5573666,
+    "popularity": 1
+  },
+  {
+    "name": "Vattiprom Junction",
+    "type": "highway",
+    "lat": 11.8688465,
+    "lng": 75.5469949,
+    "popularity": 1
+  },
+  {
+    "name": "Vazhayil Mukku",
+    "type": "highway",
+    "lat": 12.0895115,
+    "lng": 75.6950473,
+    "popularity": 1
+  },
+  {
+    "name": "Vivekananda Nagar Vattipram Junction",
+    "type": "highway",
+    "lat": 11.8682466,
+    "lng": 75.5499958,
+    "popularity": 1
+  },
+  {
+    "name": "Thalassery Stadium",
+    "type": "attraction",
+    "lat": 11.7507751,
+    "lng": 75.4856916,
+    "popularity": 3
+  },
+  {
+    "name": "Kannur Municipal Jawahar Stadium",
+    "type": "attraction",
+    "lat": 11.8755529,
+    "lng": 75.3681528,
+    "popularity": 3
+  },
+  {
+    "name": "St. Angelo Fort",
+    "type": "attraction",
+    "lat": 11.8538853,
+    "lng": 75.3719535,
+    "popularity": 3
+  },
+  {
+    "name": "Arrakal Museum",
+    "type": "museum",
+    "lat": 11.8594385,
+    "lng": 75.3783006,
+    "popularity": 3
+  },
+  {
+    "name": "Tellicherry Fort",
+    "type": "attraction",
+    "lat": 11.748114,
+    "lng": 75.4866287,
+    "popularity": 3
+  },
+  {
+    "name": "Mount Dilli Lighthouse",
+    "type": "attraction",
+    "lat": 12.0071613,
+    "lng": 75.2019364,
+    "popularity": 3
+  },
+  {
+    "name": "Chekkikund Mini Stadium",
+    "type": "attraction",
+    "lat": 11.9733854,
+    "lng": 75.3377216,
+    "popularity": 3
+  },
+  {
+    "name": "Chungam Mini Stadium",
+    "type": "attraction",
+    "lat": 11.7652047,
+    "lng": 75.5148804,
+    "popularity": 3
+  },
+  {
+    "name": "ek nayanar mini stadium",
+    "type": "attraction",
+    "lat": 11.8016051,
+    "lng": 75.5193247,
+    "popularity": 3
+  },
+  {
+    "name": "Kakkoth Mini Stadium",
+    "type": "attraction",
+    "lat": 11.8732868,
+    "lng": 75.4833449,
+    "popularity": 3
+  },
+  {
+    "name": "Kannapuram Panchayath Mini Stadium",
+    "type": "attraction",
+    "lat": 11.9794662,
+    "lng": 75.3063965,
+    "popularity": 3
+  },
+  {
+    "name": "Kuthuparamba municipal ground",
+    "type": "attraction",
+    "lat": 11.8309692,
+    "lng": 75.5647025,
+    "popularity": 2
+  },
+  {
+    "name": "Ministadium, Pilathara",
+    "type": "attraction",
+    "lat": 12.07726,
+    "lng": 75.2665266,
+    "popularity": 2
+  },
+  {
+    "name": "Mundayad indoor stadium",
+    "type": "attraction",
+    "lat": 11.8923412,
+    "lng": 75.4085847,
+    "popularity": 2
+  },
+  {
+    "name": "pandhakkapara mini stadiu",
+    "type": "attraction",
+    "lat": 11.8080129,
+    "lng": 75.5144431,
+    "popularity": 2
+  },
+  {
+    "name": "Soccer Pitch",
+    "type": "attraction",
+    "lat": 11.7507447,
+    "lng": 75.4857108,
+    "popularity": 2
+  },
+  {
+    "name": "St.Joseph's Stadium Vayattuparamba",
+    "type": "attraction",
+    "lat": 12.1546448,
+    "lng": 75.4655045,
+    "popularity": 2
+  },
+  {
+    "name": "Thalassery Cricket stadium",
+    "type": "attraction",
+    "lat": 11.761522,
+    "lng": 75.4810934,
+    "popularity": 2
+  },
+  {
+    "name": "arimbra mini stadium",
+    "type": "attraction",
+    "lat": 11.9950294,
+    "lng": 75.414336,
+    "popularity": 2
+  },
+  {
+    "name": "chittariparamba mini stadium",
+    "type": "attraction",
+    "lat": 11.8489655,
+    "lng": 75.6329224,
+    "popularity": 2
+  },
+  {
+    "name": "Chola Stadium",
+    "type": "attraction",
+    "lat": 12.0404387,
+    "lng": 75.1949851,
+    "popularity": 2
+  },
+  {
+    "name": "Devamatha Stadium",
+    "type": "attraction",
+    "lat": 12.0826288,
+    "lng": 75.6041393,
+    "popularity": 2
+  },
+  {
+    "name": "Irinavu Mini Stadium",
+    "type": "attraction",
+    "lat": 11.9613011,
+    "lng": 75.3189004,
+    "popularity": 2
+  },
+  {
+    "name": "kolacheri panchayath stadium",
+    "type": "attraction",
+    "lat": 11.9618327,
+    "lng": 75.4104326,
+    "popularity": 2
+  },
+  {
+    "name": "Kunhimangalam Grama Panchayat Mini Stadium",
+    "type": "attraction",
+    "lat": 12.0725349,
+    "lng": 75.2370572,
+    "popularity": 2
+  },
+  {
+    "name": "Kuttiattoor Stadium",
+    "type": "attraction",
+    "lat": 11.9588386,
+    "lng": 75.473428,
+    "popularity": 2
+  },
+  {
+    "name": "Mathil indoor stadium",
+    "type": "attraction",
+    "lat": 12.1756639,
+    "lng": 75.2573591,
+    "popularity": 1
+  },
+  {
+    "name": "Mini Stadium",
+    "type": "attraction",
+    "lat": 11.9717923,
+    "lng": 75.4096311,
+    "popularity": 1
+  },
+  {
+    "name": "mini stadium onnapramb",
+    "type": "attraction",
+    "lat": 11.9545117,
+    "lng": 75.3923756,
+    "popularity": 1
+  },
+  {
+    "name": "Municipality Mini Stadium",
+    "type": "attraction",
+    "lat": 11.9853646,
+    "lng": 75.341832,
+    "popularity": 1
+  },
+  {
+    "name": "Naduvil Grama Panchayath Mini Stadium",
+    "type": "attraction",
+    "lat": 12.1170164,
+    "lng": 75.4869429,
+    "popularity": 1
+  },
+  {
+    "name": "Panchayath Mini Stadium",
+    "type": "attraction",
+    "lat": 11.7903578,
+    "lng": 75.4671629,
+    "popularity": 1
+  },
+  {
+    "name": "Police Ground",
+    "type": "attraction",
+    "lat": 11.8757024,
+    "lng": 75.3703271,
+    "popularity": 1
+  },
+  {
+    "name": "Rendezous indoor stadium",
+    "type": "attraction",
+    "lat": 12.1226782,
+    "lng": 75.2084062,
+    "popularity": 1
+  },
+  {
+    "name": "Smashers Indoor Badminton Stadium,athazhakunnu",
+    "type": "attraction",
+    "lat": 11.9012322,
+    "lng": 75.3873754,
+    "popularity": 1
+  },
+  {
+    "name": "Yuvareshmi Club play ground",
+    "type": "attraction",
+    "lat": 11.8022974,
+    "lng": 75.4993102,
+    "popularity": 1
+  },
+  {
+    "name": "Indoor Stadium, Mele Champad",
+    "type": "attraction",
+    "lat": 11.7630991,
+    "lng": 75.5461293,
+    "popularity": 2
+  },
+  {
+    "name": "Main indoor stadium",
+    "type": "attraction",
+    "lat": 11.8914232,
+    "lng": 75.4088193,
+    "popularity": 2
+  },
+  {
+    "name": "MT aquapets",
+    "type": "attraction",
+    "lat": 12.0804478,
+    "lng": 75.2630021,
+    "popularity": 1
+  },
+  {
+    "name": "mini stadium marrakarkandi",
+    "type": "attraction",
+    "lat": 11.8587391,
+    "lng": 75.3936826,
+    "popularity": 1
+  },
+  {
+    "name": "parapram mini stadium",
+    "type": "attraction",
+    "lat": 11.8157069,
+    "lng": 75.4783297,
+    "popularity": 1
+  },
+  {
+    "name": "Sir Syed College Indoor Stadium",
+    "type": "attraction",
+    "lat": 12.0388794,
+    "lng": 75.3761201,
+    "popularity": 1
+  },
+  {
+    "name": "Golden Fish ,Aquarium",
+    "type": "attraction",
+    "lat": 12.1080316,
+    "lng": 75.2049381,
+    "popularity": 1
+  },
+  {
+    "name": "Mini Stadium",
+    "type": "attraction",
+    "lat": 12.0355829,
+    "lng": 75.5078634,
+    "popularity": 1
+  },
+  {
+    "name": "Mini Stadium Muthiyalam",
+    "type": "attraction",
+    "lat": 12.1228234,
+    "lng": 75.2400433,
+    "popularity": 1
+  },
+  {
+    "name": "Paravoor Karakkund Waterfall",
+    "type": "attraction",
+    "lat": 12.1151408,
+    "lng": 75.330143,
+    "popularity": 1
   }
 ]

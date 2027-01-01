@@ -54,5 +54,26 @@
     "lat": 29.8026867,
     "lng": 80.2490428,
     "popularity": 1
+  },
+  {
+    "name": "Didihat Market Road",
+    "type": "market",
+    "lat": 29.8025293,
+    "lng": 80.2506351,
+    "popularity": 3
+  },
+  {
+    "name": "Kalitaal",
+    "type": "attraction",
+    "lat": 29.8171094,
+    "lng": 80.0391009,
+    "popularity": 2
+  },
+  {
+    "name": "Falls 135m",
+    "type": "attraction",
+    "lat": 30.0417367,
+    "lng": 80.1669144,
+    "popularity": 1
   }
 ]

@@ -166,5 +166,145 @@
     "lat": 15.4900078,
     "lng": 80.050132,
     "popularity": 1
+  },
+  {
+    "name": "Bandlamitta circle road",
+    "type": "highway",
+    "lat": 15.5063992,
+    "lng": 80.0470552,
+    "popularity": 3
+  },
+  {
+    "name": "Chevuru Junction Roads",
+    "type": "highway",
+    "lat": 15.0010199,
+    "lng": 79.9981699,
+    "popularity": 2
+  },
+  {
+    "name": "Kotha patnam main junction",
+    "type": "highway",
+    "lat": 15.4467523,
+    "lng": 80.1652585,
+    "popularity": 2
+  },
+  {
+    "name": "Manikeshawaram Junction Roads",
+    "type": "highway",
+    "lat": 15.7769261,
+    "lng": 79.9913425,
+    "popularity": 2
+  },
+  {
+    "name": "Mundlamuri Varipalem Junction Roads",
+    "type": "highway",
+    "lat": 15.2979331,
+    "lng": 79.755605,
+    "popularity": 2
+  },
+  {
+    "name": "Naguluppalapadu Center",
+    "type": "highway",
+    "lat": 15.6401977,
+    "lng": 80.1112808,
+    "popularity": 1
+  },
+  {
+    "name": "Pokuru Center",
+    "type": "highway",
+    "lat": 15.1780724,
+    "lng": 79.8166775,
+    "popularity": 1
+  },
+  {
+    "name": "Potti Sri Ramulu Center",
+    "type": "highway",
+    "lat": 15.2147564,
+    "lng": 79.9066256,
+    "popularity": 1
+  },
+  {
+    "name": "Reddy Bazar Rd",
+    "type": "market",
+    "lat": 15.3728687,
+    "lng": 79.9418888,
+    "popularity": 1
+  },
+  {
+    "name": "Shuvarampuram X Roads",
+    "type": "highway",
+    "lat": 15.673827,
+    "lng": 79.8651114,
+    "popularity": 1
+  },
+  {
+    "name": "Tettu X Roads",
+    "type": "highway",
+    "lat": 15.0457345,
+    "lng": 79.9998999,
+    "popularity": 1
+  },
+  {
+    "name": "Toorupu Bazar Rd",
+    "type": "market",
+    "lat": 15.3728255,
+    "lng": 79.9411855,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 15.4943847,
+    "lng": 80.0490604,
+    "popularity": 1
+  },
+  {
+    "name": "Ananthavaram Village Road Junction",
+    "type": "highway",
+    "lat": 15.3397391,
+    "lng": 80.0736691,
+    "popularity": 1
+  },
+  {
+    "name": "Manikeshavaram Junction Roads",
+    "type": "highway",
+    "lat": 15.7498563,
+    "lng": 79.9699712,
+    "popularity": 1
+  },
+  {
+    "name": "Padamati Bazar Rd",
+    "type": "market",
+    "lat": 15.3731951,
+    "lng": 79.9397249,
+    "popularity": 1
+  },
+  {
+    "name": "Sarvireddipalem Village Road Junction",
+    "type": "highway",
+    "lat": 15.4454822,
+    "lng": 79.977283,
+    "popularity": 1
+  },
+  {
+    "name": "kondapi stadium",
+    "type": "attraction",
+    "lat": 15.4132017,
+    "lng": 79.857036,
+    "popularity": 3
+  },
+  {
+    "name": "Kotha patnam beach",
+    "type": "beach",
+    "lat": 15.4228806,
+    "lng": 80.1660793,
+    "popularity": 2
+  },
+  {
+    "name": "Ongole Cricket Stadium",
+    "type": "attraction",
+    "lat": 15.4977076,
+    "lng": 80.0404166,
+    "popularity": 2
   }
 ]

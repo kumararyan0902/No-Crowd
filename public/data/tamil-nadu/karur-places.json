@@ -376,5 +376,40 @@
     "type": "place_of_worship",
     "name": "thanthondrimalai,karur",
     "name_en": null
+  },
+  {
+    "lat": 10.9592084,
+    "lng": 78.0759303,
+    "type": "highway",
+    "name": "Varanasi - Kanniyakumari Road (Old NH7)",
+    "name_en": null
+  },
+  {
+    "lat": 10.9501668,
+    "lng": 78.0828553,
+    "type": "highway",
+    "name": "Veerarakkiyam - Gandhigramam - Sukkaliyur Road (Old NH67)",
+    "name_en": null
+  },
+  {
+    "lat": 11.0748202,
+    "lng": 78.0019113,
+    "type": "highway",
+    "name": "Velayuthampalayam - Noyyal - Paramathi Road",
+    "name_en": null
+  },
+  {
+    "lat": 10.9364619,
+    "lng": 78.4225878,
+    "type": "market",
+    "name": "Market/railwayStationRoad",
+    "name_en": null
+  },
+  {
+    "lat": 10.6814446,
+    "lng": 77.8576204,
+    "type": "highway",
+    "name": "sellivalasu junction",
+    "name_en": null
   }
 ]

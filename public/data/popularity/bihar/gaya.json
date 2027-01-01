@@ -208,5 +208,33 @@
     "lat": 24.93,
     "lng": 84.77,
     "popularity": 2
+  },
+  {
+    "name": "Swarajpuri Road",
+    "type": "highway",
+    "lat": 24.7922059,
+    "lng": 85.0004306,
+    "popularity": 3
+  },
+  {
+    "name": "Tekari Road",
+    "type": "highway",
+    "lat": 24.7911498,
+    "lng": 84.9930861,
+    "popularity": 2
+  },
+  {
+    "name": "IIM Bodhgaya Stadium",
+    "type": "attraction",
+    "lat": 24.678843,
+    "lng": 84.9660324,
+    "popularity": 1
+  },
+  {
+    "name": "Harihar Subramaniam stadium",
+    "type": "attraction",
+    "lat": 24.7895144,
+    "lng": 84.996295,
+    "popularity": 1
   }
 ]

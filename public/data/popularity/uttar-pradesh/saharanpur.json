@@ -110,5 +110,19 @@
     "lat": 30.1313847,
     "lng": 77.6539648,
     "popularity": 1
+  },
+  {
+    "name": "Shastri Chowk",
+    "type": "highway",
+    "lat": 29.6869299,
+    "lng": 77.6727248,
+    "popularity": 3
+  },
+  {
+    "name": "Subhash Chowk",
+    "type": "highway",
+    "lat": 29.686438,
+    "lng": 77.6746857,
+    "popularity": 1
   }
 ]

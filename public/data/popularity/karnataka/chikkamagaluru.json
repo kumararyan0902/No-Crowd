@@ -180,5 +180,152 @@
     "lat": 13.4989255,
     "lng": 75.2098608,
     "popularity": 1
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "type": "bus_station",
+    "lat": 13.5376259,
+    "lng": 75.3690379,
+    "popularity": 3
+  },
+  {
+    "name": "Hanumantappa Circle",
+    "type": "highway",
+    "lat": 13.3255815,
+    "lng": 75.7741955,
+    "popularity": 2
+  },
+  {
+    "name": "Mallandur Circle",
+    "type": "highway",
+    "lat": 13.3237302,
+    "lng": 75.7720714,
+    "popularity": 2
+  },
+  {
+    "name": "Market Bus Stop",
+    "type": "market",
+    "lat": 13.424314,
+    "lng": 75.2558736,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 13.4251905,
+    "lng": 75.2555123,
+    "popularity": 1
+  },
+  {
+    "name": "MORE Supermarket",
+    "type": "highway",
+    "lat": 13.3249176,
+    "lng": 75.7741819,
+    "popularity": 1
+  },
+  {
+    "name": "Shrungar Circle",
+    "type": "highway",
+    "lat": 13.3247423,
+    "lng": 75.7722011,
+    "popularity": 1
+  },
+  {
+    "name": "Sri Basaveshwara Junction",
+    "type": "highway",
+    "lat": 13.3340274,
+    "lng": 75.7733712,
+    "popularity": 1
+  },
+  {
+    "name": "The Gateway Hotel - TAJ",
+    "type": "market",
+    "lat": 13.337008,
+    "lng": 75.817453,
+    "popularity": 1
+  },
+  {
+    "name": "Lunch Home Circle",
+    "type": "highway",
+    "lat": 13.3266955,
+    "lng": 75.7724242,
+    "popularity": 1
+  },
+  {
+    "name": "Kudremukha Iron Ore Mine",
+    "type": "attraction",
+    "lat": 13.1915526,
+    "lng": 75.2491426,
+    "popularity": 3
+  },
+  {
+    "name": "District Stadium",
+    "type": "attraction",
+    "lat": 13.3113677,
+    "lng": 75.7730377,
+    "popularity": 3
+  },
+  {
+    "name": "Honnammana Halla",
+    "type": "attraction",
+    "lat": 13.4228947,
+    "lng": 75.7457243,
+    "popularity": 2
+  },
+  {
+    "name": "Kadambi Falls",
+    "type": "attraction",
+    "lat": 13.2364234,
+    "lng": 75.1782638,
+    "popularity": 2
+  },
+  {
+    "name": "Kalhattigiri Hilltop Falls",
+    "type": "attraction",
+    "lat": 13.5348297,
+    "lng": 75.7809449,
+    "popularity": 2
+  },
+  {
+    "name": "Kallathigiri Falls",
+    "type": "attraction",
+    "lat": 13.5492593,
+    "lng": 75.7888969,
+    "popularity": 2
+  },
+  {
+    "name": "Manikyadhara Falls",
+    "type": "attraction",
+    "lat": 13.4221962,
+    "lng": 75.7698018,
+    "popularity": 1
+  },
+  {
+    "name": "Shanti falls",
+    "type": "attraction",
+    "lat": 13.5505073,
+    "lng": 75.7654482,
+    "popularity": 1
+  },
+  {
+    "name": "Somavathi falls",
+    "type": "attraction",
+    "lat": 13.1533938,
+    "lng": 75.3035705,
+    "popularity": 1
+  },
+  {
+    "name": "Soormane falls",
+    "type": "attraction",
+    "lat": 13.2404866,
+    "lng": 75.3291958,
+    "popularity": 1
+  },
+  {
+    "name": "Ukkada Waterfalls",
+    "type": "attraction",
+    "lat": 13.4135721,
+    "lng": 75.6932439,
+    "popularity": 1
   }
 ]

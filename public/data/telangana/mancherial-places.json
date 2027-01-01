@@ -369,5 +369,26 @@
     "type": "market",
     "name": "Naspur market",
     "name_en": null
+  },
+  {
+    "lat": 18.8742687,
+    "lng": 79.4437147,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 19.1826245,
+    "lng": 79.7251117,
+    "type": "highway",
+    "name": "Chowk Metpalle",
+    "name_en": null
+  },
+  {
+    "lat": 19.0789475,
+    "lng": 79.4861922,
+    "type": "attraction",
+    "name": "Tilak Stadium",
+    "name_en": null
   }
 ]

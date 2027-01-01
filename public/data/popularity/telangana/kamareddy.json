@@ -131,5 +131,19 @@
     "lat": 18.4333303,
     "lng": 77.7113917,
     "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 18.3231405,
+    "lng": 78.3327677,
+    "popularity": 1
+  },
+  {
+    "name": "Kaulas Fort",
+    "type": "attraction",
+    "lat": 18.3224937,
+    "lng": 77.6981003,
+    "popularity": 3
   }
 ]

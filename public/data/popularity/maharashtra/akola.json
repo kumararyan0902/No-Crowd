@@ -131,5 +131,61 @@
     "lat": 20.6743989,
     "lng": 77.0323222,
     "popularity": 1
+  },
+  {
+    "name": "Akola Bus Stand",
+    "type": "bus_station",
+    "lat": 20.7075032,
+    "lng": 77.0037825,
+    "popularity": 3
+  },
+  {
+    "name": "Murtajapur (NG)",
+    "type": "station",
+    "lat": 20.7370947,
+    "lng": 77.3545864,
+    "popularity": 1
+  },
+  {
+    "name": "tower chowk",
+    "type": "highway",
+    "lat": 20.7106707,
+    "lng": 77.0031744,
+    "popularity": 1
+  },
+  {
+    "name": "cyber square internet cafe",
+    "type": "highway",
+    "lat": 20.6944222,
+    "lng": 77.0116256,
+    "popularity": 1
+  },
+  {
+    "name": "Balapur Fort",
+    "type": "attraction",
+    "lat": 20.6705363,
+    "lng": 76.7737266,
+    "popularity": 2
+  },
+  {
+    "name": "Narnala Fort",
+    "type": "attraction",
+    "lat": 21.2385711,
+    "lng": 77.0283857,
+    "popularity": 2
+  },
+  {
+    "name": "Lal Bahadur Shastri Stadium",
+    "type": "attraction",
+    "lat": 20.7113678,
+    "lng": 77.001915,
+    "popularity": 2
+  },
+  {
+    "name": "Vasant Desai Stadium",
+    "type": "attraction",
+    "lat": 20.7168237,
+    "lng": 77.0024122,
+    "popularity": 1
   }
 ]

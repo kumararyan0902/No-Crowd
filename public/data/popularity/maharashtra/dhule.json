@@ -89,5 +89,19 @@
     "lat": 21.1065512,
     "lng": 74.7293194,
     "popularity": 1
+  },
+  {
+    "name": "More Hospital",
+    "type": "highway",
+    "lat": 20.992576,
+    "lng": 74.3192799,
+    "popularity": 3
+  },
+  {
+    "name": "Sundar Super Market",
+    "type": "market",
+    "lat": 20.9911593,
+    "lng": 74.3144526,
+    "popularity": 1
   }
 ]

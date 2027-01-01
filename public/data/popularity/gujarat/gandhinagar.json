@@ -159,5 +159,166 @@
     "lat": 23.2343694,
     "lng": 72.6595097,
     "popularity": 1
+  },
+  {
+    "name": "Adalaj Circle",
+    "type": "highway",
+    "lat": 23.1683536,
+    "lng": 72.5867109,
+    "popularity": 3
+  },
+  {
+    "name": "Bharat Petroleum",
+    "type": "market",
+    "lat": 23.290409,
+    "lng": 72.7632822,
+    "popularity": 3
+  },
+  {
+    "name": "Bhat Circle",
+    "type": "highway",
+    "lat": 23.1168416,
+    "lng": 72.6312938,
+    "popularity": 2
+  },
+  {
+    "name": "CH-2",
+    "type": "highway",
+    "lat": 23.204512,
+    "lng": 72.6429107,
+    "popularity": 2
+  },
+  {
+    "name": "CH Road",
+    "type": "highway",
+    "lat": 23.212616,
+    "lng": 72.6480252,
+    "popularity": 2
+  },
+  {
+    "name": "Chiloda Circle",
+    "type": "highway",
+    "lat": 23.2265874,
+    "lng": 72.7306177,
+    "popularity": 2
+  },
+  {
+    "name": "Gh-7 Circle",
+    "type": "highway",
+    "lat": 23.2496243,
+    "lng": 72.6617665,
+    "popularity": 2
+  },
+  {
+    "name": "Hindustan Petroleum Corporation Limited",
+    "type": "market",
+    "lat": 23.2812391,
+    "lng": 72.7594714,
+    "popularity": 2
+  },
+  {
+    "name": "Swagat Circle",
+    "type": "highway",
+    "lat": 23.1857541,
+    "lng": 72.6385449,
+    "popularity": 2
+  },
+  {
+    "name": "Vaishnodevi Circle",
+    "type": "highway",
+    "lat": 23.1360886,
+    "lng": 72.5425745,
+    "popularity": 1
+  },
+  {
+    "name": "Gh-2 Circle",
+    "type": "highway",
+    "lat": 23.2082425,
+    "lng": 72.6359105,
+    "popularity": 1
+  },
+  {
+    "name": "GH-5 Circle",
+    "type": "highway",
+    "lat": 23.2331904,
+    "lng": 72.6514876,
+    "popularity": 1
+  },
+  {
+    "name": "GH-6 Circle",
+    "type": "highway",
+    "lat": 23.2413737,
+    "lng": 72.6565965,
+    "popularity": 1
+  },
+  {
+    "name": "CH 0 (Indroda) Circle",
+    "type": "highway",
+    "lat": 23.1959599,
+    "lng": 72.6396583,
+    "popularity": 1
+  },
+  {
+    "name": "Gh-0 Cross Roads",
+    "type": "highway",
+    "lat": 23.1972702,
+    "lng": 72.6313609,
+    "popularity": 1
+  },
+  {
+    "name": "GH-3 Circle",
+    "type": "highway",
+    "lat": 23.2162648,
+    "lng": 72.6410534,
+    "popularity": 1
+  },
+  {
+    "name": "Market - Gandhinagar Road",
+    "type": "market",
+    "lat": 23.1688464,
+    "lng": 72.8136706,
+    "popularity": 1
+  },
+  {
+    "name": "Sargasan Cross Road",
+    "type": "highway",
+    "lat": 23.1929432,
+    "lng": 72.6155283,
+    "popularity": 1
+  },
+  {
+    "name": "Angdi circle Fingure circle",
+    "type": "highway",
+    "lat": 23.2397845,
+    "lng": 72.5010377,
+    "popularity": 1
+  },
+  {
+    "name": "CH Road",
+    "type": "highway",
+    "lat": 23.2375706,
+    "lng": 72.6636011,
+    "popularity": 1
+  },
+  {
+    "name": "Punit Van",
+    "type": "park",
+    "lat": 23.2169472,
+    "lng": 72.6675903,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhinagar Athletic Complex",
+    "type": "attraction",
+    "lat": 23.2328917,
+    "lng": 72.635288,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhinagar Gymkhana",
+    "type": "attraction",
+    "lat": 23.2331274,
+    "lng": 72.665853,
+    "popularity": 1
   }
 ]

@@ -1776,5 +1776,75 @@
     "type": "market",
     "name": "Tech Market",
     "name_en": null
+  },
+  {
+    "lat": 22.4276371,
+    "lng": 87.3160385,
+    "type": "bus_station",
+    "name": "Midnapore Central Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 22.4248563,
+    "lng": 87.3216213,
+    "type": "highway",
+    "name": "Keranitola-KshudiramStatue-PachhurChawk",
+    "name_en": null
+  },
+  {
+    "lat": 22.7053458,
+    "lng": 87.1709897,
+    "type": "highway",
+    "name": "Koley More",
+    "name_en": null
+  },
+  {
+    "lat": 22.8448882,
+    "lng": 87.3536523,
+    "type": "highway",
+    "name": "Mairakata Sidhu Kanu More",
+    "name_en": null
+  },
+  {
+    "lat": 22.7303208,
+    "lng": 87.5113218,
+    "type": "highway",
+    "name": "The Cake N More",
+    "name_en": null
+  },
+  {
+    "lat": 22.8575649,
+    "lng": 87.3527448,
+    "type": "highway",
+    "name": "Vivek More",
+    "name_en": null
+  },
+  {
+    "lat": 22.8553273,
+    "lng": 87.3474355,
+    "type": "attraction",
+    "name": "Garhbeta Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 22.3337228,
+    "lng": 87.3248611,
+    "type": "attraction",
+    "name": "SERSA Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 22.4221076,
+    "lng": 87.3211301,
+    "type": "attraction",
+    "name": "Sri Aurobindo Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 22.3158007,
+    "lng": 87.3088561,
+    "type": "attraction",
+    "name": "TATA Sports Complex",
+    "name_en": null
   }
 ]

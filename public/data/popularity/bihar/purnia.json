@@ -103,5 +103,33 @@
     "lat": 25.7708734,
     "lng": 87.4567468,
     "popularity": 1
+  },
+  {
+    "name": "Argara Chowk",
+    "type": "highway",
+    "lat": 25.7835263,
+    "lng": 87.4577354,
+    "popularity": 2
+  },
+  {
+    "name": "SWAD JUNCTION",
+    "type": "highway",
+    "lat": 25.7600061,
+    "lng": 87.4734464,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi Stadium",
+    "type": "attraction",
+    "lat": 25.7842677,
+    "lng": 87.4752663,
+    "popularity": 3
+  },
+  {
+    "name": "School Ground 2",
+    "type": "attraction",
+    "lat": 25.7698795,
+    "lng": 87.4382999,
+    "popularity": 1
   }
 ]

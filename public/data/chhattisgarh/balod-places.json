@@ -82,5 +82,40 @@
     "type": "station",
     "name": "Sikosa",
     "name_en": null
+  },
+  {
+    "lat": 20.57914,
+    "lng": 81.070968,
+    "type": "market",
+    "name": "petrol pump",
+    "name_en": null
+  },
+  {
+    "lat": 20.4880896,
+    "lng": 81.087729,
+    "type": "highway",
+    "name": "Durga Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.5828623,
+    "lng": 81.0716362,
+    "type": "highway",
+    "name": "Gupta Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.5878655,
+    "lng": 81.0748759,
+    "type": "highway",
+    "name": "Labour Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 20.5882018,
+    "lng": 81.072004,
+    "type": "highway",
+    "name": "Niyogi Chowk",
+    "name_en": null
   }
 ]

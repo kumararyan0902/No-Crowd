@@ -201,5 +201,544 @@
     "lat": 28.5257019,
     "lng": 77.1822181,
     "popularity": 2
+  },
+  {
+    "name": "Durgabai Deshmukh South Campus",
+    "type": "station",
+    "lat": 28.5893711,
+    "lng": 77.1694369,
+    "popularity": 3
+  },
+  {
+    "name": "Aurobindo Place",
+    "type": "market",
+    "lat": 28.5519933,
+    "lng": 77.2037098,
+    "popularity": 2
+  },
+  {
+    "name": "Himadri Circle",
+    "type": "highway",
+    "lat": 28.5448514,
+    "lng": 77.1944477,
+    "popularity": 2
+  },
+  {
+    "name": "S.S. Bhattnagar Circle",
+    "type": "highway",
+    "lat": 28.5490593,
+    "lng": 77.1845316,
+    "popularity": 2
+  },
+  {
+    "name": "Vasant Square Mall",
+    "type": "market",
+    "lat": 28.5248619,
+    "lng": 77.1566458,
+    "popularity": 2
+  },
+  {
+    "name": "Alaknanda Community Centre",
+    "type": "market",
+    "lat": 28.5252825,
+    "lng": 77.2543537,
+    "popularity": 2
+  },
+  {
+    "name": "Modern Bazaar",
+    "type": "market",
+    "lat": 28.5293559,
+    "lng": 77.2194835,
+    "popularity": 1
+  },
+  {
+    "name": "Andheria Crossing",
+    "type": "highway",
+    "lat": 28.5092028,
+    "lng": 77.1789037,
+    "popularity": 2
+  },
+  {
+    "name": "Asian Market",
+    "type": "market",
+    "lat": 28.5165374,
+    "lng": 77.2213136,
+    "popularity": 2
+  },
+  {
+    "name": "Aya Nagar Crossing",
+    "type": "highway",
+    "lat": 28.4795491,
+    "lng": 77.1244435,
+    "popularity": 2
+  },
+  {
+    "name": "Chaudhary Daya Ram Chowk",
+    "type": "highway",
+    "lat": 28.5057431,
+    "lng": 77.1745757,
+    "popularity": 2
+  },
+  {
+    "name": "Chhattarpur Crossing",
+    "type": "highway",
+    "lat": 28.5049514,
+    "lng": 77.1740393,
+    "popularity": 1
+  },
+  {
+    "name": "Devli Crossing",
+    "type": "highway",
+    "lat": 28.5138992,
+    "lng": 77.2349329,
+    "popularity": 1
+  },
+  {
+    "name": "Garva Chowk",
+    "type": "highway",
+    "lat": 28.5133555,
+    "lng": 77.2366115,
+    "popularity": 1
+  },
+  {
+    "name": "Goyal Tea Junction",
+    "type": "highway",
+    "lat": 28.5875478,
+    "lng": 77.1686825,
+    "popularity": 1
+  },
+  {
+    "name": "Lado Sarai Crossing",
+    "type": "highway",
+    "lat": 28.5227562,
+    "lng": 77.1918575,
+    "popularity": 1
+  },
+  {
+    "name": "Lado Sarai Crossing",
+    "type": "highway",
+    "lat": 28.5271976,
+    "lng": 77.1900912,
+    "popularity": 1
+  },
+  {
+    "name": "Maangar Chowk",
+    "type": "highway",
+    "lat": 28.4080516,
+    "lng": 77.1947688,
+    "popularity": 1
+  },
+  {
+    "name": "Maidan Garhi Crossing",
+    "type": "highway",
+    "lat": 28.519046,
+    "lng": 77.2087497,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Road",
+    "type": "market",
+    "lat": 28.4843325,
+    "lng": 77.1614336,
+    "popularity": 1
+  },
+  {
+    "name": "Nehru People Market Road",
+    "type": "market",
+    "lat": 28.5478292,
+    "lng": 77.2527107,
+    "popularity": 1
+  },
+  {
+    "name": "Nelson Mandela Marg Crossing",
+    "type": "highway",
+    "lat": 28.5520328,
+    "lng": 77.1655331,
+    "popularity": 1
+  },
+  {
+    "name": "Saket Crossing",
+    "type": "highway",
+    "lat": 28.5175357,
+    "lng": 77.2167086,
+    "popularity": 1
+  },
+  {
+    "name": "DDA Market",
+    "type": "market",
+    "lat": 28.5617632,
+    "lng": 77.1960761,
+    "popularity": 1
+  },
+  {
+    "name": "Hauz Khas Market park",
+    "type": "market",
+    "lat": 28.5515321,
+    "lng": 77.207657,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi",
+    "type": "market",
+    "lat": 28.4399501,
+    "lng": 77.1442116,
+    "popularity": 1
+  },
+  {
+    "name": "Moonlight Sweets, E Block Market, DDA Munirka",
+    "type": "market",
+    "lat": 28.5515698,
+    "lng": 77.1738173,
+    "popularity": 1
+  },
+  {
+    "name": "Reliance Hypermarket",
+    "type": "market",
+    "lat": 28.5302008,
+    "lng": 77.2510634,
+    "popularity": 1
+  },
+  {
+    "name": "Bhansalsons",
+    "type": "market",
+    "lat": 28.5361588,
+    "lng": 77.2111537,
+    "popularity": 1
+  },
+  {
+    "name": "Chaudhary Dharmpal Chowk",
+    "type": "highway",
+    "lat": 28.5277692,
+    "lng": 77.2574933,
+    "popularity": 1
+  },
+  {
+    "name": "DDA Market Road",
+    "type": "market",
+    "lat": 28.5311976,
+    "lng": 77.2568153,
+    "popularity": 1
+  },
+  {
+    "name": "Hauz Rani Market Lane",
+    "type": "market",
+    "lat": 28.531284,
+    "lng": 77.2144508,
+    "popularity": 1
+  },
+  {
+    "name": "Madangir Market Road",
+    "type": "market",
+    "lat": 28.5214976,
+    "lng": 77.2317123,
+    "popularity": 1
+  },
+  {
+    "name": "Siri Fort Road Crossing",
+    "type": "highway",
+    "lat": 28.553116,
+    "lng": 77.2279531,
+    "popularity": 1
+  },
+  {
+    "name": "Central Workshop Circle",
+    "type": "highway",
+    "lat": 28.5440826,
+    "lng": 77.1920422,
+    "popularity": 1
+  },
+  {
+    "name": "Chaudhary Bhim Singh Chowk",
+    "type": "highway",
+    "lat": 28.528406,
+    "lng": 77.2555245,
+    "popularity": 1
+  },
+  {
+    "name": "Dada Mukhraam Chowk",
+    "type": "highway",
+    "lat": 28.5496267,
+    "lng": 77.2153978,
+    "popularity": 1
+  },
+  {
+    "name": "Dargah Hazarat Khwaja Kutub Sahab Chowk",
+    "type": "highway",
+    "lat": 28.5205391,
+    "lng": 77.1812014,
+    "popularity": 1
+  },
+  {
+    "name": "Dera Mandi Road",
+    "type": "market",
+    "lat": 28.4406513,
+    "lng": 77.150328,
+    "popularity": 1
+  },
+  {
+    "name": "Greater Kailash II, M Block Market",
+    "type": "market",
+    "lat": 28.5344091,
+    "lng": 77.2437842,
+    "popularity": 1
+  },
+  {
+    "name": "Holi Chowk",
+    "type": "highway",
+    "lat": 28.5071091,
+    "lng": 77.2017526,
+    "popularity": 1
+  },
+  {
+    "name": "Kuan Chowk",
+    "type": "highway",
+    "lat": 28.539567,
+    "lng": 77.2170202,
+    "popularity": 1
+  },
+  {
+    "name": "Late Shri Fateh Singh Chowk",
+    "type": "highway",
+    "lat": 28.5006593,
+    "lng": 77.1961294,
+    "popularity": 1
+  },
+  {
+    "name": "Malviya Nagar Crossing",
+    "type": "highway",
+    "lat": 28.5384804,
+    "lng": 77.213937,
+    "popularity": 1
+  },
+  {
+    "name": "Mandi Road",
+    "type": "market",
+    "lat": 28.4424698,
+    "lng": 77.1470999,
+    "popularity": 1
+  },
+  {
+    "name": "Mehta Chowk",
+    "type": "highway",
+    "lat": 28.5183903,
+    "lng": 77.1797678,
+    "popularity": 1
+  },
+  {
+    "name": "Mohan Singh Market",
+    "type": "market",
+    "lat": 28.5655923,
+    "lng": 77.1770881,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 28.5355285,
+    "lng": 77.216594,
+    "popularity": 1
+  },
+  {
+    "name": "Pipal Chowk",
+    "type": "highway",
+    "lat": 28.5224877,
+    "lng": 77.1711187,
+    "popularity": 1
+  },
+  {
+    "name": "SAC Circle",
+    "type": "highway",
+    "lat": 28.546657,
+    "lng": 77.1851572,
+    "popularity": 1
+  },
+  {
+    "name": "Sainik Chowk",
+    "type": "highway",
+    "lat": 28.5094505,
+    "lng": 77.2238231,
+    "popularity": 1
+  },
+  {
+    "name": "Siri Fort Crossing",
+    "type": "highway",
+    "lat": 28.5542025,
+    "lng": 77.2269827,
+    "popularity": 1
+  },
+  {
+    "name": "Snack Junction",
+    "type": "highway",
+    "lat": 28.5486186,
+    "lng": 77.2521934,
+    "popularity": 1
+  },
+  {
+    "name": "VNG Mor",
+    "type": "highway",
+    "lat": 28.5137871,
+    "lng": 77.2048303,
+    "popularity": 1
+  },
+  {
+    "name": "Azim Khan's Tomb",
+    "type": "attraction",
+    "lat": 28.5217776,
+    "lng": 77.1905415,
+    "popularity": 3
+  },
+  {
+    "name": "Tomb Of Balban",
+    "type": "attraction",
+    "lat": 28.5196749,
+    "lng": 77.1887862,
+    "popularity": 3
+  },
+  {
+    "name": "Tomb of Mohammad Quli Khan",
+    "type": "attraction",
+    "lat": 28.5224781,
+    "lng": 77.1869695,
+    "popularity": 3
+  },
+  {
+    "name": "Adham Khan's Tomb",
+    "type": "attraction",
+    "lat": 28.5230665,
+    "lng": 77.1819549,
+    "popularity": 3
+  },
+  {
+    "name": "Ala'i Darwaza",
+    "type": "attraction",
+    "lat": 28.5242242,
+    "lng": 77.185685,
+    "popularity": 3
+  },
+  {
+    "name": "Alauddin Khalji's Tomb and Madrassa",
+    "type": "attraction",
+    "lat": 28.5239546,
+    "lng": 77.1844743,
+    "popularity": 3
+  },
+  {
+    "name": "Dargah Hazrat Khwaja Qutbuddin Bakhtiyar Kaki",
+    "type": "attraction",
+    "lat": 28.5191907,
+    "lng": 77.1803256,
+    "popularity": 3
+  },
+  {
+    "name": "Feroz Shah Tughlaq's Tomb",
+    "type": "attraction",
+    "lat": 28.5530195,
+    "lng": 77.1934453,
+    "popularity": 2
+  },
+  {
+    "name": "Hauz Khas Complex",
+    "type": "attraction",
+    "lat": 28.5532006,
+    "lng": 77.1935241,
+    "popularity": 2
+  },
+  {
+    "name": "Qila Rai Pithora",
+    "type": "park",
+    "lat": 28.5196439,
+    "lng": 77.1937648,
+    "popularity": 2
+  },
+  {
+    "name": "Qutb Minar",
+    "type": "attraction",
+    "lat": 28.5244172,
+    "lng": 77.1854501,
+    "popularity": 2
+  },
+  {
+    "name": "Tomb of Shamsuddin Iltutmish",
+    "type": "attraction",
+    "lat": 28.5251747,
+    "lng": 77.1845557,
+    "popularity": 2
+  },
+  {
+    "name": "Jahaz Mahal",
+    "type": "attraction",
+    "lat": 28.5143722,
+    "lng": 77.1785585,
+    "popularity": 2
+  },
+  {
+    "name": "Alai Minar",
+    "type": "attraction",
+    "lat": 28.5258036,
+    "lng": 77.1853466,
+    "popularity": 2
+  },
+  {
+    "name": "Chhoti Gumti",
+    "type": "attraction",
+    "lat": 28.5532276,
+    "lng": 77.2018506,
+    "popularity": 2
+  },
+  {
+    "name": "Deer Park",
+    "type": "park",
+    "lat": 28.556592,
+    "lng": 77.1939967,
+    "popularity": 2
+  },
+  {
+    "name": "Quwwat-ul-Islam Mosque",
+    "type": "place_of_worship",
+    "lat": 28.5247518,
+    "lng": 77.1852161,
+    "popularity": 2
+  },
+  {
+    "name": "Sakri Gumti",
+    "type": "attraction",
+    "lat": 28.5533691,
+    "lng": 77.2013064,
+    "popularity": 2
+  },
+  {
+    "name": "The Garden of Five Senses",
+    "type": "park",
+    "lat": 28.5134132,
+    "lng": 77.1983606,
+    "popularity": 2
+  },
+  {
+    "name": "Tomb of Imam Zamin",
+    "type": "attraction",
+    "lat": 28.5242006,
+    "lng": 77.1858815,
+    "popularity": 2
+  },
+  {
+    "name": "Biran Ka Gumbad",
+    "type": "attraction",
+    "lat": 28.5555149,
+    "lng": 77.2029261,
+    "popularity": 2
+  },
+  {
+    "name": "R K Khanna Tennis Stadium",
+    "type": "attraction",
+    "lat": 28.5590582,
+    "lng": 77.1881261,
+    "popularity": 1
+  },
+  {
+    "name": "Lal Kot",
+    "type": "attraction",
+    "lat": 28.5276529,
+    "lng": 77.1813592,
+    "popularity": 1
   }
 ]

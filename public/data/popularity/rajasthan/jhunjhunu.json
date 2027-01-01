@@ -173,5 +173,47 @@
     "lat": 27.7409247,
     "lng": 75.4901459,
     "popularity": 1
+  },
+  {
+    "name": "Bhagat Singh Circle",
+    "type": "highway",
+    "lat": 28.3610878,
+    "lng": 75.6052905,
+    "popularity": 2
+  },
+  {
+    "name": "Main Market Road",
+    "type": "market",
+    "lat": 28.0000871,
+    "lng": 75.7862846,
+    "popularity": 1
+  },
+  {
+    "name": "Narnaul Mod",
+    "type": "highway",
+    "lat": 28.0928335,
+    "lng": 75.8331389,
+    "popularity": 1
+  },
+  {
+    "name": "Sabji Mandi Road",
+    "type": "market",
+    "lat": 27.7309171,
+    "lng": 75.4721983,
+    "popularity": 1
+  },
+  {
+    "name": "Khetri Mahal",
+    "type": "attraction",
+    "lat": 28.1264746,
+    "lng": 75.3949504,
+    "popularity": 3
+  },
+  {
+    "name": "Savaran Jayanti Stadium",
+    "type": "attraction",
+    "lat": 28.1136371,
+    "lng": 75.3769374,
+    "popularity": 2
   }
 ]

@@ -103,5 +103,117 @@
     "lat": 21.0994957,
     "lng": 81.0376333,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 21.096056,
+    "lng": 81.019228,
+    "popularity": 3
+  },
+  {
+    "name": "Azad Chowk",
+    "type": "highway",
+    "lat": 21.093255,
+    "lng": 81.0350928,
+    "popularity": 3
+  },
+  {
+    "name": "Basantpur Chowk",
+    "type": "highway",
+    "lat": 21.0816207,
+    "lng": 81.0215879,
+    "popularity": 2
+  },
+  {
+    "name": "Bharat Mata Chowk",
+    "type": "highway",
+    "lat": 21.0932742,
+    "lng": 81.0359962,
+    "popularity": 2
+  },
+  {
+    "name": "Fowwara Chowk",
+    "type": "highway",
+    "lat": 21.0958626,
+    "lng": 81.0315218,
+    "popularity": 2
+  },
+  {
+    "name": "Gurudwara Chowk",
+    "type": "highway",
+    "lat": 21.0969874,
+    "lng": 81.0302484,
+    "popularity": 2
+  },
+  {
+    "name": "Imam Chowk",
+    "type": "highway",
+    "lat": 21.097489,
+    "lng": 81.0336485,
+    "popularity": 1
+  },
+  {
+    "name": "Jai Stambh Chowk",
+    "type": "highway",
+    "lat": 21.0958548,
+    "lng": 81.0337014,
+    "popularity": 1
+  },
+  {
+    "name": "Lal Bahaddur Shastri Chowk",
+    "type": "highway",
+    "lat": 21.1027348,
+    "lng": 81.0345707,
+    "popularity": 1
+  },
+  {
+    "name": "Mahavir Chowk",
+    "type": "highway",
+    "lat": 21.0977069,
+    "lng": 81.0336763,
+    "popularity": 1
+  },
+  {
+    "name": "Manav Mandir Chowk",
+    "type": "highway",
+    "lat": 21.0943138,
+    "lng": 81.0337113,
+    "popularity": 1
+  },
+  {
+    "name": "old bus stand chowk",
+    "type": "highway",
+    "lat": 21.0984083,
+    "lng": 81.0399783,
+    "popularity": 1
+  },
+  {
+    "name": "Kamala College Chowk",
+    "type": "highway",
+    "lat": 21.0890638,
+    "lng": 81.0204139,
+    "popularity": 1
+  },
+  {
+    "name": "Bajrang Chowk",
+    "type": "highway",
+    "lat": 21.0991154,
+    "lng": 81.0234242,
+    "popularity": 1
+  },
+  {
+    "name": "Milan Chowk",
+    "type": "highway",
+    "lat": 21.0994924,
+    "lng": 81.0268247,
+    "popularity": 1
+  },
+  {
+    "name": "Digvijay Stadium",
+    "type": "attraction",
+    "lat": 21.0946403,
+    "lng": 81.0207101,
+    "popularity": 2
   }
 ]

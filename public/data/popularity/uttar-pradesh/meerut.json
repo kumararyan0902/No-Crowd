@@ -138,5 +138,229 @@
     "lat": 29.012625,
     "lng": 77.708895,
     "popularity": 2
+  },
+  {
+    "name": "Ganga Plaza",
+    "type": "market",
+    "lat": 28.990829,
+    "lng": 77.7064214,
+    "popularity": 3
+  },
+  {
+    "name": "Mawana Chowk",
+    "type": "highway",
+    "lat": 28.995584,
+    "lng": 77.7248058,
+    "popularity": 3
+  },
+  {
+    "name": "Begum Pul",
+    "type": "highway",
+    "lat": 28.9952807,
+    "lng": 77.7057163,
+    "popularity": 2
+  },
+  {
+    "name": "Chandni Chowk Food Court",
+    "type": "highway",
+    "lat": 28.9948144,
+    "lng": 77.7059081,
+    "popularity": 2
+  },
+  {
+    "name": "Chinese Junction",
+    "type": "highway",
+    "lat": 28.986739,
+    "lng": 77.7316364,
+    "popularity": 2
+  },
+  {
+    "name": "Chiranjeev Hospital, Indra Chowk",
+    "type": "highway",
+    "lat": 28.9803503,
+    "lng": 77.7103429,
+    "popularity": 2
+  },
+  {
+    "name": "Eves Chowk",
+    "type": "highway",
+    "lat": 28.9823605,
+    "lng": 77.7081604,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Ashram Chowk",
+    "type": "highway",
+    "lat": 28.9712099,
+    "lng": 77.7195115,
+    "popularity": 2
+  },
+  {
+    "name": "Hapur Adda",
+    "type": "highway",
+    "lat": 28.9737571,
+    "lng": 77.7135755,
+    "popularity": 2
+  },
+  {
+    "name": "HRS Chowk",
+    "type": "highway",
+    "lat": 28.9732249,
+    "lng": 77.6907147,
+    "popularity": 2
+  },
+  {
+    "name": "Indira Gandhi Chowk",
+    "type": "highway",
+    "lat": 28.9799725,
+    "lng": 77.7103347,
+    "popularity": 2
+  },
+  {
+    "name": "Jail Chungi",
+    "type": "highway",
+    "lat": 28.9790533,
+    "lng": 77.7316927,
+    "popularity": 1
+  },
+  {
+    "name": "Khadi and More",
+    "type": "highway",
+    "lat": 28.9846564,
+    "lng": 77.7060913,
+    "popularity": 1
+  },
+  {
+    "name": "Maharana Pratap Chowk",
+    "type": "highway",
+    "lat": 28.9844748,
+    "lng": 77.7063274,
+    "popularity": 1
+  },
+  {
+    "name": "S2S SQUARE",
+    "type": "highway",
+    "lat": 28.9705724,
+    "lng": 77.7232176,
+    "popularity": 1
+  },
+  {
+    "name": "Sherawat Chowk",
+    "type": "highway",
+    "lat": 29.0008049,
+    "lng": 77.7202939,
+    "popularity": 1
+  },
+  {
+    "name": "Tejgarhi Chauraha",
+    "type": "highway",
+    "lat": 28.9634962,
+    "lng": 77.7408131,
+    "popularity": 1
+  },
+  {
+    "name": "Transport Nagar Gate",
+    "type": "highway",
+    "lat": 28.9717671,
+    "lng": 77.682883,
+    "popularity": 1
+  },
+  {
+    "name": "Meerut Mandi Siding",
+    "type": "market",
+    "lat": 28.9836579,
+    "lng": 77.6914976,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagat Square",
+    "type": "highway",
+    "lat": 29.0082178,
+    "lng": 77.6914621,
+    "popularity": 1
+  },
+  {
+    "name": "Checkpost",
+    "type": "highway",
+    "lat": 28.981694,
+    "lng": 77.7382748,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Chowk",
+    "type": "highway",
+    "lat": 28.9982419,
+    "lng": 77.6987195,
+    "popularity": 1
+  },
+  {
+    "name": "Maharshi Valmiki Chowk",
+    "type": "highway",
+    "lat": 29.001546,
+    "lng": 77.698863,
+    "popularity": 1
+  },
+  {
+    "name": "Roll N More",
+    "type": "highway",
+    "lat": 28.9985756,
+    "lng": 77.6994153,
+    "popularity": 1
+  },
+  {
+    "name": "Central Market Road",
+    "type": "market",
+    "lat": 28.9650159,
+    "lng": 77.7270031,
+    "popularity": 1
+  },
+  {
+    "name": "Ghantaghar",
+    "type": "highway",
+    "lat": 28.9789059,
+    "lng": 77.6984,
+    "popularity": 1
+  },
+  {
+    "name": "Sarvodaya Puliya",
+    "type": "highway",
+    "lat": 28.9845875,
+    "lng": 77.7366309,
+    "popularity": 1
+  },
+  {
+    "name": "Sector2 Market Central Market",
+    "type": "market",
+    "lat": 28.9613166,
+    "lng": 77.7284609,
+    "popularity": 1
+  },
+  {
+    "name": "Swami Haridas Chowk",
+    "type": "highway",
+    "lat": 28.9740159,
+    "lng": 77.7307139,
+    "popularity": 1
+  },
+  {
+    "name": "Alamgirpur",
+    "type": "attraction",
+    "lat": 29.0029381,
+    "lng": 77.4846515,
+    "popularity": 3
+  },
+  {
+    "name": "Kailash Prakash Stadium",
+    "type": "attraction",
+    "lat": 28.9919693,
+    "lng": 77.7214837,
+    "popularity": 3
+  },
+  {
+    "name": "Upadhayaya Sri Gyan Sagar Stadium",
+    "type": "attraction",
+    "lat": 28.9789519,
+    "lng": 77.6874268,
+    "popularity": 1
   }
 ]

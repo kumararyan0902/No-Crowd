@@ -817,5 +817,96 @@
     "type": "market",
     "name": "vegetable and fruit market",
     "name_en": null
+  },
+  {
+    "lat": 11.1320062,
+    "lng": 77.3411932,
+    "type": "bus_station",
+    "name": "New Bus Stand, Tiruppur",
+    "name_en": null
+  },
+  {
+    "lat": 11.1547068,
+    "lng": 77.2140595,
+    "type": "marketplace",
+    "name": "Thekalur weekly market",
+    "name_en": null
+  },
+  {
+    "lat": 11.0053286,
+    "lng": 77.5609963,
+    "type": "highway",
+    "name": "Bustand Roundabout",
+    "name_en": null
+  },
+  {
+    "lat": 11.0872185,
+    "lng": 77.3433045,
+    "type": "market",
+    "name": "Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 11.2426921,
+    "lng": 77.2378966,
+    "type": "highway",
+    "name": "Palladam - Avinashi - Puliyampatti Road",
+    "name_en": null
+  },
+  {
+    "lat": 11.0017301,
+    "lng": 77.5625515,
+    "type": "highway",
+    "name": "Police Station Roundabout",
+    "name_en": null
+  },
+  {
+    "lat": 11.1095586,
+    "lng": 77.338906,
+    "type": "highway",
+    "name": "Avinashi - Tirupur - Palladam - Pollachi",
+    "name_en": null
+  },
+  {
+    "lat": 11.0070111,
+    "lng": 77.5605253,
+    "type": "market",
+    "name": "Daily market road",
+    "name_en": null
+  },
+  {
+    "lat": 10.7365176,
+    "lng": 77.5219277,
+    "type": "market",
+    "name": "Dharapuram Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 10.8946418,
+    "lng": 77.5281239,
+    "type": "highway",
+    "name": "Thasavanaickenpatty Pirivu",
+    "name_en": null
+  },
+  {
+    "lat": 10.2683664,
+    "lng": 77.3089027,
+    "type": "attraction",
+    "name": "Falls 18m",
+    "name_en": null
+  },
+  {
+    "lat": 10.2869381,
+    "lng": 77.3374482,
+    "type": "attraction",
+    "name": "Falls 20m",
+    "name_en": null
+  },
+  {
+    "lat": 10.2934613,
+    "lng": 77.2679654,
+    "type": "attraction",
+    "name": "Falls 20m",
+    "name_en": null
   }
 ]

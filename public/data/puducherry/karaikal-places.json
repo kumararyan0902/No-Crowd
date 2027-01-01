@@ -236,5 +236,26 @@
     "type": "beach",
     "name": "Pattinacherry Beach",
     "name_en": null
+  },
+  {
+    "lat": 10.9223157,
+    "lng": 79.8336128,
+    "type": "market",
+    "name": "Market street",
+    "name_en": null
+  },
+  {
+    "lat": 10.9217342,
+    "lng": 79.8327661,
+    "type": "highway",
+    "name": "Thirunallaru Signal",
+    "name_en": null
+  },
+  {
+    "lat": 10.919114,
+    "lng": 79.8405604,
+    "type": "attraction",
+    "name": "Karaikal Indoor Stadium",
+    "name_en": null
   }
 ]

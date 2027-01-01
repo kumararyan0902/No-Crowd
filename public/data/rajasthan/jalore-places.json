@@ -215,5 +215,47 @@
     "type": "place_of_worship",
     "name": "temple",
     "name_en": null
+  },
+  {
+    "lat": 25.3445773,
+    "lng": 72.6371048,
+    "type": "highway",
+    "name": "College Choraya",
+    "name_en": null
+  },
+  {
+    "lat": 25.3739717,
+    "lng": 72.7755472,
+    "type": "highway",
+    "name": "Dr. Bhimrao Ambedkar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 25.344548,
+    "lng": 72.6254356,
+    "type": "highway",
+    "name": "Hospital Circle",
+    "name_en": null
+  },
+  {
+    "lat": 25.3444884,
+    "lng": 72.6231248,
+    "type": "highway",
+    "name": "Pratap Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 25.3470982,
+    "lng": 72.6221364,
+    "type": "highway",
+    "name": "Tilak Gate",
+    "name_en": null
+  },
+  {
+    "lat": 25.3327803,
+    "lng": 72.617027,
+    "type": "attraction",
+    "name": "Jalore Fort",
+    "name_en": null
   }
 ]

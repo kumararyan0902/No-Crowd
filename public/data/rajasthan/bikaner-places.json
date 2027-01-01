@@ -649,5 +649,103 @@
     "type": "bus_station",
     "name": "RLY STN PLATFORM 6",
     "name_en": null
+  },
+  {
+    "lat": 28.2113208,
+    "lng": 73.3864662,
+    "type": "market",
+    "name": "A1 Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 28.0346984,
+    "lng": 73.413481,
+    "type": "highway",
+    "name": "Bhagthali Circle",
+    "name_en": null
+  },
+  {
+    "lat": 28.032983,
+    "lng": 73.3232759,
+    "type": "highway",
+    "name": "Choudhary Bhimsen Circle",
+    "name_en": null
+  },
+  {
+    "lat": 27.6047914,
+    "lng": 73.2491935,
+    "type": "highway",
+    "name": "Parshuram Ji chowk  ⚔️",
+    "name_en": null
+  },
+  {
+    "lat": 28.010617,
+    "lng": 73.321136,
+    "type": "market",
+    "name": "rani bazar under pass road",
+    "name_en": null
+  },
+  {
+    "lat": 27.9705335,
+    "lng": 73.3186022,
+    "type": "highway",
+    "name": "VINAYAK NAGAR CIRCLE",
+    "name_en": null
+  },
+  {
+    "lat": 28.0102242,
+    "lng": 73.3473424,
+    "type": "highway",
+    "name": "Murti Circle /statue circle JNVC",
+    "name_en": null
+  },
+  {
+    "lat": 27.996015,
+    "lng": 73.3185999,
+    "type": "highway",
+    "name": "Shiv Valley Rd",
+    "name_en": null
+  },
+  {
+    "lat": 28.0117864,
+    "lng": 73.3475441,
+    "type": "highway",
+    "name": "Yeh Dil Mange More",
+    "name_en": null
+  },
+  {
+    "lat": 28.0400551,
+    "lng": 73.3310412,
+    "type": "attraction",
+    "name": "Lalgarh",
+    "name_en": null
+  },
+  {
+    "lat": 28.0410456,
+    "lng": 73.3316925,
+    "type": "attraction",
+    "name": "Lallgarh Palace",
+    "name_en": null
+  },
+  {
+    "lat": 28.0404357,
+    "lng": 73.3312002,
+    "type": "attraction",
+    "name": "Laxmi Niwas Palace",
+    "name_en": null
+  },
+  {
+    "lat": 28.0296397,
+    "lng": 73.3255092,
+    "type": "attraction",
+    "name": "Dr. Karni Singh Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 28.0226938,
+    "lng": 73.3178201,
+    "type": "museum",
+    "name": "Prachina Cultural Centre & Museum",
+    "name_en": null
   }
 ]

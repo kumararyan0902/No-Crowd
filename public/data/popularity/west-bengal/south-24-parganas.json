@@ -201,5 +201,89 @@
     "lat": 22.3797472,
     "lng": 88.5315111,
     "popularity": 2
+  },
+  {
+    "name": "Mohammadpur Bazaar Village",
+    "type": "market",
+    "lat": 22.4115076,
+    "lng": 88.330959,
+    "popularity": 2
+  },
+  {
+    "name": "TEA STALL & Kirana Store",
+    "type": "market",
+    "lat": 22.4969005,
+    "lng": 88.2189185,
+    "popularity": 2
+  },
+  {
+    "name": "Kamalgazi Crossing",
+    "type": "highway",
+    "lat": 22.4473493,
+    "lng": 88.3919373,
+    "popularity": 3
+  },
+  {
+    "name": "Kamalgazi More",
+    "type": "highway",
+    "lat": 22.4467803,
+    "lng": 88.3902624,
+    "popularity": 2
+  },
+  {
+    "name": "Jana Vabhan",
+    "type": "market",
+    "lat": 21.7098205,
+    "lng": 88.3611109,
+    "popularity": 1
+  },
+  {
+    "name": "bata more bus stop",
+    "type": "highway",
+    "lat": 22.4994678,
+    "lng": 88.23153,
+    "popularity": 1
+  },
+  {
+    "name": "Ghasiara more",
+    "type": "highway",
+    "lat": 22.4392394,
+    "lng": 88.4431933,
+    "popularity": 1
+  },
+  {
+    "name": "Addha Bazar to Paschim Surendranagar Road",
+    "type": "market",
+    "lat": 21.8337798,
+    "lng": 88.3104684,
+    "popularity": 1
+  },
+  {
+    "name": "Satjalea Bazaar",
+    "type": "market",
+    "lat": 22.1618232,
+    "lng": 88.8680013,
+    "popularity": 1
+  },
+  {
+    "name": "Satjalea Bazaar mein Road",
+    "type": "highway",
+    "lat": 22.1664748,
+    "lng": 88.869408,
+    "popularity": 1
+  },
+  {
+    "name": "Komagata Maru Shaheed Ganj",
+    "type": "attraction",
+    "lat": 22.4893548,
+    "lng": 88.1830399,
+    "popularity": 3
+  },
+  {
+    "name": "Sajnekhali Museum",
+    "type": "museum",
+    "lat": 22.1236349,
+    "lng": 88.8305438,
+    "popularity": 1
   }
 ]

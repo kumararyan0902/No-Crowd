@@ -110,5 +110,68 @@
     "lat": 20.8532851,
     "lng": 73.3344342,
     "popularity": 1
+  },
+  {
+    "name": "Shopping Complex",
+    "type": "market",
+    "lat": 20.867782,
+    "lng": 73.1705271,
+    "popularity": 3
+  },
+  {
+    "name": "The Agrcultural Produce Market Committee,Bilimora",
+    "type": "market",
+    "lat": 20.7722905,
+    "lng": 72.9738903,
+    "popularity": 2
+  },
+  {
+    "name": "Sardar Chowk",
+    "type": "highway",
+    "lat": 20.9467067,
+    "lng": 72.9216834,
+    "popularity": 1
+  },
+  {
+    "name": "Vijalpore Road",
+    "type": "highway",
+    "lat": 20.9420733,
+    "lng": 72.9195362,
+    "popularity": 1
+  },
+  {
+    "name": "Vijalpore Road",
+    "type": "highway",
+    "lat": 20.9473231,
+    "lng": 72.9235236,
+    "popularity": 1
+  },
+  {
+    "name": "Dental Square",
+    "type": "highway",
+    "lat": 20.766568,
+    "lng": 72.975871,
+    "popularity": 2
+  },
+  {
+    "name": "Mota Bazaar Road",
+    "type": "market",
+    "lat": 20.9535766,
+    "lng": 72.9319879,
+    "popularity": 2
+  },
+  {
+    "name": "One More Cafe",
+    "type": "highway",
+    "lat": 20.7674729,
+    "lng": 72.9827834,
+    "popularity": 1
+  },
+  {
+    "name": "Uchabeda jalaram Stadium (ઉંચાબેડા જલારામ સ્ટેડિયમ )",
+    "type": "attraction",
+    "lat": 20.670932,
+    "lng": 73.0955178,
+    "popularity": 1
   }
 ]

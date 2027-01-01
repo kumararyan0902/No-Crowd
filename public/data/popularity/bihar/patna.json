@@ -194,5 +194,271 @@
     "lat": 25.611,
     "lng": 85.144,
     "popularity": 2
+  },
+  {
+    "name": "Bailey Road",
+    "type": "highway",
+    "lat": 25.6109465,
+    "lng": 85.1303154,
+    "popularity": 2
+  },
+  {
+    "name": "Jaiprakash Roundabout",
+    "type": "highway",
+    "lat": 25.6163894,
+    "lng": 85.1420566,
+    "popularity": 2
+  },
+  {
+    "name": "R Block Road Flyover",
+    "type": "highway",
+    "lat": 25.6002426,
+    "lng": 85.1259822,
+    "popularity": 2
+  },
+  {
+    "name": "Sabji Mandi",
+    "type": "market",
+    "lat": 25.6455644,
+    "lng": 85.0989407,
+    "popularity": 2
+  },
+  {
+    "name": "Station Road Flyover",
+    "type": "highway",
+    "lat": 25.6027489,
+    "lng": 85.1332983,
+    "popularity": 2
+  },
+  {
+    "name": "Uno Business Center",
+    "type": "market",
+    "lat": 25.6291546,
+    "lng": 85.1043599,
+    "popularity": 2
+  },
+  {
+    "name": "V Mart",
+    "type": "mall",
+    "lat": 25.6120989,
+    "lng": 85.1190076,
+    "popularity": 2
+  },
+  {
+    "name": "Rajendra Path",
+    "type": "highway",
+    "lat": 25.6090544,
+    "lng": 85.1470776,
+    "popularity": 1
+  },
+  {
+    "name": "Anisabad Golamber",
+    "type": "highway",
+    "lat": 25.5852812,
+    "lng": 85.0958804,
+    "popularity": 2
+  },
+  {
+    "name": "Ashiana More",
+    "type": "highway",
+    "lat": 25.6053718,
+    "lng": 85.0804673,
+    "popularity": 2
+  },
+  {
+    "name": "Beur More",
+    "type": "highway",
+    "lat": 25.5784743,
+    "lng": 85.0992885,
+    "popularity": 2
+  },
+  {
+    "name": "Dak Bungalow Chowk",
+    "type": "highway",
+    "lat": 25.6099197,
+    "lng": 85.1376887,
+    "popularity": 1
+  },
+  {
+    "name": "DPS More",
+    "type": "highway",
+    "lat": 25.6124981,
+    "lng": 85.0550484,
+    "popularity": 1
+  },
+  {
+    "name": "Gola Road More",
+    "type": "highway",
+    "lat": 25.6114843,
+    "lng": 85.0571493,
+    "popularity": 1
+  },
+  {
+    "name": "Hadtali Mod",
+    "type": "highway",
+    "lat": 25.60721,
+    "lng": 85.1176547,
+    "popularity": 1
+  },
+  {
+    "name": "Income Tax Golambar",
+    "type": "highway",
+    "lat": 25.6109894,
+    "lng": 85.1301849,
+    "popularity": 1
+  },
+  {
+    "name": "Mahendru More",
+    "type": "highway",
+    "lat": 25.6166342,
+    "lng": 85.1728204,
+    "popularity": 1
+  },
+  {
+    "name": "nmch more",
+    "type": "highway",
+    "lat": 25.6013359,
+    "lng": 85.1741665,
+    "popularity": 1
+  },
+  {
+    "name": "saguna more circle park",
+    "type": "highway",
+    "lat": 25.6233883,
+    "lng": 85.0416756,
+    "popularity": 1
+  },
+  {
+    "name": "The Premier Square",
+    "type": "highway",
+    "lat": 25.6179054,
+    "lng": 85.1488045,
+    "popularity": 1
+  },
+  {
+    "name": "Winni cakes & More",
+    "type": "highway",
+    "lat": 25.6003348,
+    "lng": 85.1309686,
+    "popularity": 1
+  },
+  {
+    "name": "Fal Mandi",
+    "type": "market",
+    "lat": 25.6070184,
+    "lng": 85.1768848,
+    "popularity": 1
+  },
+  {
+    "name": "Dinkar Chowk",
+    "type": "highway",
+    "lat": 25.6108987,
+    "lng": 85.1595649,
+    "popularity": 1
+  },
+  {
+    "name": "Mehendiganj Railway Crossing Patna City",
+    "type": "highway",
+    "lat": 25.5973601,
+    "lng": 85.2082548,
+    "popularity": 1
+  },
+  {
+    "name": "Ramnagari More",
+    "type": "highway",
+    "lat": 25.6148186,
+    "lng": 85.0822011,
+    "popularity": 1
+  },
+  {
+    "name": "AG Colony Market Road",
+    "type": "market",
+    "lat": 25.6182888,
+    "lng": 85.0919819,
+    "popularity": 1
+  },
+  {
+    "name": "Baba Chowk",
+    "type": "highway",
+    "lat": 25.6204334,
+    "lng": 85.097538,
+    "popularity": 1
+  },
+  {
+    "name": "Elite Food Junction",
+    "type": "highway",
+    "lat": 25.6220703,
+    "lng": 85.0907066,
+    "popularity": 1
+  },
+  {
+    "name": "PATEL CHOWK",
+    "type": "highway",
+    "lat": 25.5734955,
+    "lng": 85.1559642,
+    "popularity": 1
+  },
+  {
+    "name": "Buddha Smirti Park",
+    "type": "park",
+    "lat": 25.6062019,
+    "lng": 85.1361169,
+    "popularity": 3
+  },
+  {
+    "name": "Golghar",
+    "type": "attraction",
+    "lat": 25.620293,
+    "lng": 85.13947,
+    "popularity": 3
+  },
+  {
+    "name": "Shaheed Veer Kunwar Singh Azadi Park",
+    "type": "park",
+    "lat": 25.6015249,
+    "lng": 85.1289411,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Maidan",
+    "type": "park",
+    "lat": 25.6173535,
+    "lng": 85.1451546,
+    "popularity": 3
+  },
+  {
+    "name": "Moin-ul-Haq Stadium",
+    "type": "attraction",
+    "lat": 25.6080799,
+    "lng": 85.1673231,
+    "popularity": 2
+  },
+  {
+    "name": "Eco Park",
+    "type": "park",
+    "lat": 25.6017339,
+    "lng": 85.1150421,
+    "popularity": 2
+  },
+  {
+    "name": "Patliputra Stadium",
+    "type": "attraction",
+    "lat": 25.594819,
+    "lng": 85.1534578,
+    "popularity": 1
+  },
+  {
+    "name": "aanand aquarium",
+    "type": "attraction",
+    "lat": 25.5889664,
+    "lng": 85.1500042,
+    "popularity": 1
+  },
+  {
+    "name": "Aquarium Shop",
+    "type": "attraction",
+    "lat": 25.5923729,
+    "lng": 85.1748364,
+    "popularity": 1
   }
 ]

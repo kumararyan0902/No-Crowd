@@ -173,5 +173,117 @@
     "lat": 21.765831,
     "lng": 72.1457408,
     "popularity": 2
+  },
+  {
+    "name": "Nilambaug Circle Bhavnagar",
+    "type": "highway",
+    "lat": 21.7672468,
+    "lng": 72.1335922,
+    "popularity": 3
+  },
+  {
+    "name": "Talaja Jakatnaka Circle",
+    "type": "highway",
+    "lat": 21.7431914,
+    "lng": 72.1500985,
+    "popularity": 2
+  },
+  {
+    "name": "Top 3 Circle",
+    "type": "highway",
+    "lat": 21.7322722,
+    "lng": 72.1549745,
+    "popularity": 2
+  },
+  {
+    "name": "Bhagawati Circle",
+    "type": "highway",
+    "lat": 21.7364685,
+    "lng": 72.1386508,
+    "popularity": 2
+  },
+  {
+    "name": "Chitranjan Chowk",
+    "type": "highway",
+    "lat": 21.7607901,
+    "lng": 72.1404722,
+    "popularity": 2
+  },
+  {
+    "name": "Diamond Chowk",
+    "type": "highway",
+    "lat": 21.768676,
+    "lng": 72.1592746,
+    "popularity": 1
+  },
+  {
+    "name": "Meghani Circle",
+    "type": "highway",
+    "lat": 21.7688318,
+    "lng": 72.154092,
+    "popularity": 1
+  },
+  {
+    "name": "Dosa junction",
+    "type": "highway",
+    "lat": 21.7303677,
+    "lng": 72.1560547,
+    "popularity": 1
+  },
+  {
+    "name": "Lati Bazar",
+    "type": "market",
+    "lat": 21.7838656,
+    "lng": 72.1463538,
+    "popularity": 1
+  },
+  {
+    "name": "Lokhand Bazar",
+    "type": "market",
+    "lat": 21.7814571,
+    "lng": 72.1457553,
+    "popularity": 1
+  },
+  {
+    "name": "State Bank of India - Parimal Chowk",
+    "type": "highway",
+    "lat": 21.7610241,
+    "lng": 72.1461605,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagwati Circle",
+    "type": "highway",
+    "lat": 21.7362998,
+    "lng": 72.1381456,
+    "popularity": 1
+  },
+  {
+    "name": "farmers market",
+    "type": "market",
+    "lat": 21.3521016,
+    "lng": 72.0369825,
+    "popularity": 1
+  },
+  {
+    "name": "Foolwalo Chowk",
+    "type": "highway",
+    "lat": 21.4817823,
+    "lng": 71.7941782,
+    "popularity": 1
+  },
+  {
+    "name": "Talaja Caves",
+    "type": "attraction",
+    "lat": 21.3557105,
+    "lng": 72.0324922,
+    "popularity": 3
+  },
+  {
+    "name": "Angel Aquarium",
+    "type": "attraction",
+    "lat": 21.7525315,
+    "lng": 72.1645232,
+    "popularity": 2
   }
 ]

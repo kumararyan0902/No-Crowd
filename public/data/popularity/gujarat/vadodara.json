@@ -201,5 +201,229 @@
     "lat": 22.3490225,
     "lng": 73.1901313,
     "popularity": 1
+  },
+  {
+    "name": "Airport cicle",
+    "type": "highway",
+    "lat": 22.3272081,
+    "lng": 73.2137327,
+    "popularity": 3
+  },
+  {
+    "name": "Chakli Circle",
+    "type": "highway",
+    "lat": 22.3084157,
+    "lng": 73.1651603,
+    "popularity": 2
+  },
+  {
+    "name": "Channi Jakat Naka",
+    "type": "highway",
+    "lat": 22.3448244,
+    "lng": 73.1759905,
+    "popularity": 2
+  },
+  {
+    "name": "Dr. Ambedkar Circle",
+    "type": "highway",
+    "lat": 22.3105254,
+    "lng": 73.1651551,
+    "popularity": 2
+  },
+  {
+    "name": "Gai Circle",
+    "type": "highway",
+    "lat": 22.2987656,
+    "lng": 73.1720992,
+    "popularity": 2
+  },
+  {
+    "name": "Jashi Ki Rani Cirlce",
+    "type": "highway",
+    "lat": 22.3210936,
+    "lng": 73.1500614,
+    "popularity": 2
+  },
+  {
+    "name": "Kalaghoda Circle",
+    "type": "highway",
+    "lat": 22.308938,
+    "lng": 73.1880837,
+    "popularity": 2
+  },
+  {
+    "name": "Maneja Crossing",
+    "type": "highway",
+    "lat": 22.2374316,
+    "lng": 73.1886877,
+    "popularity": 2
+  },
+  {
+    "name": "Natubhai Circle",
+    "type": "highway",
+    "lat": 22.3099814,
+    "lng": 73.1586515,
+    "popularity": 2
+  },
+  {
+    "name": "Ratri bazaar",
+    "type": "market",
+    "lat": 22.325694,
+    "lng": 73.1968012,
+    "popularity": 1
+  },
+  {
+    "name": "Site",
+    "type": "market",
+    "lat": 22.294731,
+    "lng": 73.1724504,
+    "popularity": 1
+  },
+  {
+    "name": "Susen Circle",
+    "type": "highway",
+    "lat": 22.2573119,
+    "lng": 73.1991116,
+    "popularity": 1
+  },
+  {
+    "name": "Taksh Galaxy Mall",
+    "type": "market",
+    "lat": 22.2987945,
+    "lng": 73.2540708,
+    "popularity": 1
+  },
+  {
+    "name": "Vrundavan char rasta,waghodia road,vadodara",
+    "type": "highway",
+    "lat": 22.3001549,
+    "lng": 73.2384447,
+    "popularity": 1
+  },
+  {
+    "name": "Apollo Tyre circle",
+    "type": "highway",
+    "lat": 22.3233362,
+    "lng": 73.2549441,
+    "popularity": 1
+  },
+  {
+    "name": "Kothi Char Rasta",
+    "type": "highway",
+    "lat": 22.3038509,
+    "lng": 73.1950346,
+    "popularity": 1
+  },
+  {
+    "name": "L&T Circle",
+    "type": "highway",
+    "lat": 22.3249841,
+    "lng": 73.1971906,
+    "popularity": 1
+  },
+  {
+    "name": "Tower Char Rasta",
+    "type": "highway",
+    "lat": 22.3037601,
+    "lng": 73.2011135,
+    "popularity": 1
+  },
+  {
+    "name": "Pani Taki Circle",
+    "type": "highway",
+    "lat": 22.3201049,
+    "lng": 73.2068005,
+    "popularity": 1
+  },
+  {
+    "name": "Dandia Bajar crossing",
+    "type": "highway",
+    "lat": 22.2998993,
+    "lng": 73.2010665,
+    "popularity": 1
+  },
+  {
+    "name": "Dandia Bazaar Road",
+    "type": "market",
+    "lat": 22.299999,
+    "lng": 73.1980158,
+    "popularity": 1
+  },
+  {
+    "name": "GIPCL Circle",
+    "type": "highway",
+    "lat": 22.3368071,
+    "lng": 73.1926218,
+    "popularity": 1
+  },
+  {
+    "name": "Market Crossing",
+    "type": "highway",
+    "lat": 22.297533,
+    "lng": 73.201744,
+    "popularity": 1
+  },
+  {
+    "name": "Chandravali Circle",
+    "type": "highway",
+    "lat": 22.3205361,
+    "lng": 73.2013066,
+    "popularity": 1
+  },
+  {
+    "name": "Vuda Cirlce",
+    "type": "highway",
+    "lat": 22.3191907,
+    "lng": 73.1369752,
+    "popularity": 1
+  },
+  {
+    "name": "Lukshmi Villas Palace",
+    "type": "attraction",
+    "lat": 22.2936987,
+    "lng": 73.1916873,
+    "popularity": 3
+  },
+  {
+    "name": "Sayaji Baug",
+    "type": "park",
+    "lat": 22.3131353,
+    "lng": 73.1899793,
+    "popularity": 3
+  },
+  {
+    "name": "Akota Stadium",
+    "type": "attraction",
+    "lat": 22.2967156,
+    "lng": 73.1706555,
+    "popularity": 3
+  },
+  {
+    "name": "Oil and Natural Gos Corporation",
+    "type": "attraction",
+    "lat": 22.2725862,
+    "lng": 73.207274,
+    "popularity": 2
+  },
+  {
+    "name": "Baroda Cricket Association Stadium",
+    "type": "attraction",
+    "lat": 22.398617,
+    "lng": 73.2933832,
+    "popularity": 1
+  },
+  {
+    "name": "Madhav Rao Sindhiya Stadium",
+    "type": "attraction",
+    "lat": 22.2788773,
+    "lng": 73.2140314,
+    "popularity": 1
+  },
+  {
+    "name": "Railway Stadium",
+    "type": "attraction",
+    "lat": 22.2788661,
+    "lng": 73.21402,
+    "popularity": 1
   }
 ]

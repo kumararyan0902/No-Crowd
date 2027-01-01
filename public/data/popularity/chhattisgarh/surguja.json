@@ -47,5 +47,61 @@
     "lat": 22.9819851,
     "lng": 83.0412868,
     "popularity": 1
+  },
+  {
+    "name": "Chauhan Kirana Store",
+    "type": "market",
+    "lat": 23.1490919,
+    "lng": 83.1826777,
+    "popularity": 3
+  },
+  {
+    "name": "Ramanujganj Naka",
+    "type": "highway",
+    "lat": 23.1346471,
+    "lng": 83.2032963,
+    "popularity": 2
+  },
+  {
+    "name": "گاندھی چوک",
+    "type": "highway",
+    "lat": 23.1294354,
+    "lng": 83.1861602,
+    "popularity": 1
+  },
+  {
+    "name": "All India Radio, Ambikapur",
+    "type": "highway",
+    "lat": 23.1312888,
+    "lng": 83.1876877,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Chowk",
+    "type": "highway",
+    "lat": 23.1294334,
+    "lng": 83.1861629,
+    "popularity": 1
+  },
+  {
+    "name": "Pratapur Naka, Ambikapur",
+    "type": "highway",
+    "lat": 23.1369082,
+    "lng": 83.1979189,
+    "popularity": 1
+  },
+  {
+    "name": "Gandhi Stadium",
+    "type": "attraction",
+    "lat": 23.1295833,
+    "lng": 83.1881824,
+    "popularity": 2
+  },
+  {
+    "name": "Jogimara Caves",
+    "type": "attraction",
+    "lat": 22.8929563,
+    "lng": 82.9052852,
+    "popularity": 2
   }
 ]

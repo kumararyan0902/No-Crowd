@@ -558,5 +558,47 @@
     "type": "market",
     "name": "Vishal Mega mart",
     "name_en": null
+  },
+  {
+    "lat": 25.4487906,
+    "lng": 78.5695926,
+    "type": "highway",
+    "name": "Elite Square",
+    "name_en": null
+  },
+  {
+    "lat": 25.4594505,
+    "lng": 78.5448121,
+    "type": "market",
+    "name": "Sipri Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 25.4380868,
+    "lng": 78.5546083,
+    "type": "attraction",
+    "name": "WP 7656",
+    "name_en": null
+  },
+  {
+    "lat": 25.4551611,
+    "lng": 78.612811,
+    "type": "attraction",
+    "name": "Rajiv Gandhi Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 25.4529934,
+    "lng": 78.5586889,
+    "type": "attraction",
+    "name": "Major Dhyan Chand Hockey Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 25.4824802,
+    "lng": 78.5710713,
+    "type": "attraction",
+    "name": "MLB Cricket Stadium",
+    "name_en": null
   }
 ]

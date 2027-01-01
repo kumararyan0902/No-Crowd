@@ -432,5 +432,33 @@
     "type": "place_of_worship",
     "name": "Shiv Mandir",
     "name_en": null
+  },
+  {
+    "lat": 29.3254817,
+    "lng": 76.299814,
+    "type": "highway",
+    "name": "SH 12",
+    "name_en": null
+  },
+  {
+    "lat": 29.4071066,
+    "lng": 76.6662455,
+    "type": "highway",
+    "name": "Food junction bakers Safidon",
+    "name_en": null
+  },
+  {
+    "lat": 29.4060799,
+    "lng": 76.6622856,
+    "type": "attraction",
+    "name": "Maharaja Janmejai Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 29.3153146,
+    "lng": 76.3198296,
+    "type": "attraction",
+    "name": "arjun stadium",
+    "name_en": null
   }
 ]

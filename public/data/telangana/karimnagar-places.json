@@ -628,5 +628,61 @@
     "type": "market",
     "name": "manakondur market",
     "name_en": null
+  },
+  {
+    "lat": 18.4348357,
+    "lng": 79.1350753,
+    "type": "highway",
+    "name": "Rajeev chowk",
+    "name_en": null
+  },
+  {
+    "lat": 18.4337715,
+    "lng": 79.1346993,
+    "type": "highway",
+    "name": "Tower Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.4330895,
+    "lng": 79.1333033,
+    "type": "market",
+    "name": "Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 18.4337817,
+    "lng": 79.1347068,
+    "type": "highway",
+    "name": "Tower circle",
+    "name_en": null
+  },
+  {
+    "lat": 18.4551372,
+    "lng": 79.0902291,
+    "type": "market",
+    "name": "brick kiln",
+    "name_en": null
+  },
+  {
+    "lat": 18.4306078,
+    "lng": 79.1412131,
+    "type": "market",
+    "name": "Old bazar",
+    "name_en": null
+  },
+  {
+    "lat": 18.4287927,
+    "lng": 79.1276715,
+    "type": "attraction",
+    "name": "Ambedakar Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 18.4103664,
+    "lng": 79.130033,
+    "type": "attraction",
+    "name": "Gp Ground",
+    "name_en": null
   }
 ]

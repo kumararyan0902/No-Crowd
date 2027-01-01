@@ -152,5 +152,124 @@
     "lat": 28.4342916,
     "lng": 77.3244236,
     "popularity": 1
+  },
+  {
+    "name": "Faridabad-Gurgaon Road",
+    "type": "highway",
+    "lat": 28.3769714,
+    "lng": 77.2893722,
+    "popularity": 2
+  },
+  {
+    "name": "Badkhal Chowk",
+    "type": "highway",
+    "lat": 28.4276936,
+    "lng": 77.309602,
+    "popularity": 2
+  },
+  {
+    "name": "Pali Crusher Zone Crossing",
+    "type": "highway",
+    "lat": 28.4110994,
+    "lng": 77.2365582,
+    "popularity": 2
+  },
+  {
+    "name": "Badshah Khan Chowk",
+    "type": "highway",
+    "lat": 28.3921842,
+    "lng": 77.3016787,
+    "popularity": 2
+  },
+  {
+    "name": "Huda Market",
+    "type": "market",
+    "lat": 28.3636153,
+    "lng": 77.3243437,
+    "popularity": 1
+  },
+  {
+    "name": "Labour Chownk",
+    "type": "highway",
+    "lat": 28.4024015,
+    "lng": 77.3268361,
+    "popularity": 1
+  },
+  {
+    "name": "Neelam Chowk",
+    "type": "highway",
+    "lat": 28.3924049,
+    "lng": 77.3058696,
+    "popularity": 1
+  },
+  {
+    "name": "Shaheed Bhagat Singh Chowk",
+    "type": "highway",
+    "lat": 28.4071831,
+    "lng": 77.3048307,
+    "popularity": 1
+  },
+  {
+    "name": "Bata Chowk",
+    "type": "highway",
+    "lat": 28.3780267,
+    "lng": 77.3068661,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 28.3387434,
+    "lng": 77.3205478,
+    "popularity": 1
+  },
+  {
+    "name": "Chungi Chowk",
+    "type": "highway",
+    "lat": 28.4220829,
+    "lng": 77.3257704,
+    "popularity": 1
+  },
+  {
+    "name": "Maim Market Road",
+    "type": "market",
+    "lat": 28.4743922,
+    "lng": 77.3082295,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazaar Road",
+    "type": "market",
+    "lat": 28.4165794,
+    "lng": 77.318685,
+    "popularity": 1
+  },
+  {
+    "name": "Main Bazaar Road",
+    "type": "market",
+    "lat": 28.422308,
+    "lng": 77.319732,
+    "popularity": 1
+  },
+  {
+    "name": "Nathi Chowk",
+    "type": "highway",
+    "lat": 28.3860467,
+    "lng": 77.3050841,
+    "popularity": 1
+  },
+  {
+    "name": "Nahar Singh Stadium",
+    "type": "attraction",
+    "lat": 28.3870466,
+    "lng": 77.2957447,
+    "popularity": 3
+  },
+  {
+    "name": "Surajkund",
+    "type": "attraction",
+    "lat": 28.4837536,
+    "lng": 77.2829602,
+    "popularity": 3
   }
 ]

@@ -75,5 +75,96 @@
     "lat": 17.5276086,
     "lng": 81.2953897,
     "popularity": 1
+  },
+  {
+    "name": "Chatti Junction",
+    "type": "highway",
+    "lat": 17.755255,
+    "lng": 81.370652,
+    "popularity": 2
+  },
+  {
+    "name": "Gangavaram Junction",
+    "type": "highway",
+    "lat": 17.4232509,
+    "lng": 81.9126015,
+    "popularity": 2
+  },
+  {
+    "name": "Jaddangi Junction",
+    "type": "highway",
+    "lat": 17.480713,
+    "lng": 82.1557817,
+    "popularity": 2
+  },
+  {
+    "name": "Jaderu Junction",
+    "type": "highway",
+    "lat": 17.4808287,
+    "lng": 81.9658938,
+    "popularity": 2
+  },
+  {
+    "name": "Lakkavaram Junction",
+    "type": "highway",
+    "lat": 17.7539519,
+    "lng": 81.4949997,
+    "popularity": 1
+  },
+  {
+    "name": "Seethapalli Junction",
+    "type": "highway",
+    "lat": 17.4018907,
+    "lng": 81.8014809,
+    "popularity": 1
+  },
+  {
+    "name": "Cherukumpalem Junction",
+    "type": "highway",
+    "lat": 17.4643087,
+    "lng": 82.1463004,
+    "popularity": 1
+  },
+  {
+    "name": "Kuturu Junction",
+    "type": "highway",
+    "lat": 17.6978475,
+    "lng": 81.2911729,
+    "popularity": 1
+  },
+  {
+    "name": "Narsingapeta Junction",
+    "type": "highway",
+    "lat": 17.706899,
+    "lng": 81.3928768,
+    "popularity": 1
+  },
+  {
+    "name": "Pedda Mattapalle Junction",
+    "type": "highway",
+    "lat": 17.5973071,
+    "lng": 81.3428279,
+    "popularity": 1
+  },
+  {
+    "name": "Chintalacheruvu Center",
+    "type": "highway",
+    "lat": 17.6610599,
+    "lng": 81.0768977,
+    "popularity": 1
+  },
+  {
+    "name": "Tani Madugu",
+    "type": "attraction",
+    "lat": 17.8425823,
+    "lng": 81.6649926,
+    "popularity": 3
+  },
+  {
+    "name": "Duma Dara",
+    "type": "attraction",
+    "lat": 17.7030746,
+    "lng": 81.8772143,
+    "popularity": 3
   }
 ]

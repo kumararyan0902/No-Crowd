@@ -201,5 +201,33 @@
     "type": "market",
     "name": "krashi upaj galla mandi",
     "name_en": null
+  },
+  {
+    "lat": 23.01441,
+    "lng": 76.7216493,
+    "type": "highway",
+    "name": "Subash chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.7932906,
+    "lng": 77.7071578,
+    "type": "highway",
+    "name": "Tractor Nagar Colony",
+    "name_en": null
+  },
+  {
+    "lat": 23.0215944,
+    "lng": 76.8010627,
+    "type": "highway",
+    "name": "Vishswkarma_Niwas",
+    "name_en": null
+  },
+  {
+    "lat": 22.8451414,
+    "lng": 77.5389152,
+    "type": "attraction",
+    "name": "Ginnorgarh Fort",
+    "name_en": null
   }
 ]

@@ -782,5 +782,481 @@
     "type": "market",
     "name": "market place",
     "name_en": null
+  },
+  {
+    "lat": 28.7248993,
+    "lng": 77.142467,
+    "type": "station",
+    "name": "Haiderpur Village",
+    "name_en": null
+  },
+  {
+    "lat": 28.6965737,
+    "lng": 77.2236325,
+    "type": "bus_station",
+    "name": "Majnu Ka Tila",
+    "name_en": null
+  },
+  {
+    "lat": 28.7101902,
+    "lng": 77.1760838,
+    "type": "highway",
+    "name": "Azadpur Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 28.7277268,
+    "lng": 77.1447463,
+    "type": "highway",
+    "name": "Badli Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.7376117,
+    "lng": 77.1682167,
+    "type": "highway",
+    "name": "Bhalswa Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.7465488,
+    "lng": 77.1537913,
+    "type": "highway",
+    "name": "Bhaskar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7285944,
+    "lng": 77.1993251,
+    "type": "highway",
+    "name": "Burari Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.713455,
+    "lng": 77.1793713,
+    "type": "highway",
+    "name": "Chaudhary Tara Chand Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7022957,
+    "lng": 77.1952419,
+    "type": "highway",
+    "name": "Jagdish Anand Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6988198,
+    "lng": 77.2046864,
+    "type": "highway",
+    "name": "Kingsway Camp Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6676871,
+    "lng": 77.2093184,
+    "type": "highway",
+    "name": "Madan Mohan Malaviya Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7152042,
+    "lng": 77.2088859,
+    "type": "market",
+    "name": "Main Market Lane",
+    "name_en": null
+  },
+  {
+    "lat": 28.715254,
+    "lng": 77.2148933,
+    "type": "market",
+    "name": "Main Market Lane",
+    "name_en": null
+  },
+  {
+    "lat": 28.7322234,
+    "lng": 77.1519452,
+    "type": "highway",
+    "name": "Mukarba Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7227857,
+    "lng": 77.2032545,
+    "type": "highway",
+    "name": "Tara Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7129944,
+    "lng": 77.178881,
+    "type": "highway",
+    "name": "Virshiromani Maharana Pratap Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7236411,
+    "lng": 77.1754889,
+    "type": "highway",
+    "name": "Azad Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7403148,
+    "lng": 77.1629104,
+    "type": "market",
+    "name": "Friday Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.6763428,
+    "lng": 77.2025818,
+    "type": "highway",
+    "name": "Ghanta Ghar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7336566,
+    "lng": 77.1834315,
+    "type": "highway",
+    "name": "Hanuman Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7540973,
+    "lng": 77.1626676,
+    "type": "highway",
+    "name": "Holika Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7551149,
+    "lng": 77.1627003,
+    "type": "highway",
+    "name": "Jhanda Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7531954,
+    "lng": 77.1639322,
+    "type": "highway",
+    "name": "JP Pradhan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6691458,
+    "lng": 77.2079511,
+    "type": "market",
+    "name": "Police Station Sabzi Mandi",
+    "name_en": null
+  },
+  {
+    "lat": 28.7198128,
+    "lng": 77.1676607,
+    "type": "highway",
+    "name": "Sarai Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7526802,
+    "lng": 77.1633159,
+    "type": "highway",
+    "name": "Sarif Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7585008,
+    "lng": 77.1720108,
+    "type": "market",
+    "name": "Shani Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.7526193,
+    "lng": 77.163151,
+    "type": "highway",
+    "name": "Sharif Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7201303,
+    "lng": 77.1673433,
+    "type": "highway",
+    "name": "Shree Balaji Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.75852,
+    "lng": 77.1716255,
+    "type": "highway",
+    "name": "Vijay Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.728273,
+    "lng": 77.1765214,
+    "type": "highway",
+    "name": "Babul Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7465826,
+    "lng": 77.1603063,
+    "type": "highway",
+    "name": "Bajrang Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7459376,
+    "lng": 77.1602779,
+    "type": "highway",
+    "name": "Balaji Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7437524,
+    "lng": 77.1602361,
+    "type": "highway",
+    "name": "Bhandara Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7434081,
+    "lng": 77.1632098,
+    "type": "highway",
+    "name": "Choudhary Nawab Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7422549,
+    "lng": 77.1613042,
+    "type": "highway",
+    "name": "Dhara Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7413124,
+    "lng": 77.1631546,
+    "type": "highway",
+    "name": "Durga Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7513298,
+    "lng": 77.1781229,
+    "type": "highway",
+    "name": "Durga Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7513243,
+    "lng": 77.1789004,
+    "type": "highway",
+    "name": "Ganesh Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7146814,
+    "lng": 77.1770177,
+    "type": "highway",
+    "name": "Gaushala Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7483342,
+    "lng": 77.1577871,
+    "type": "highway",
+    "name": "Gola Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7412862,
+    "lng": 77.1660157,
+    "type": "highway",
+    "name": "Gurjar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7497483,
+    "lng": 77.1748963,
+    "type": "highway",
+    "name": "Happy Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7503286,
+    "lng": 77.1680995,
+    "type": "highway",
+    "name": "Holi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6801753,
+    "lng": 77.2086324,
+    "type": "highway",
+    "name": "Hot And Spicy Junction",
+    "name_en": null
+  },
+  {
+    "lat": 28.7405211,
+    "lng": 77.162444,
+    "type": "highway",
+    "name": "Jahir Pradhan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7441258,
+    "lng": 77.1677917,
+    "type": "highway",
+    "name": "Madina Gurjar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6782641,
+    "lng": 77.2079518,
+    "type": "highway",
+    "name": "Malka Ganj Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7138336,
+    "lng": 77.1761889,
+    "type": "market",
+    "name": "Mandi Marg",
+    "name_en": null
+  },
+  {
+    "lat": 28.7483123,
+    "lng": 77.1600679,
+    "type": "market",
+    "name": "Mangal Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.7591742,
+    "lng": 77.1751667,
+    "type": "market",
+    "name": "Mangal Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.7254143,
+    "lng": 77.1697369,
+    "type": "highway",
+    "name": "Mangal Bazar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7425774,
+    "lng": 77.1660418,
+    "type": "highway",
+    "name": "Numberdar Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7507758,
+    "lng": 77.1750954,
+    "type": "highway",
+    "name": "Parashuram Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7169474,
+    "lng": 77.175088,
+    "type": "highway",
+    "name": "Rakesh Bhardwaj Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7503003,
+    "lng": 77.1701401,
+    "type": "highway",
+    "name": "Ram Rahim Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7450807,
+    "lng": 77.1670487,
+    "type": "highway",
+    "name": "Rana Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7444318,
+    "lng": 77.1679873,
+    "type": "highway",
+    "name": "Shaitan Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.6815446,
+    "lng": 77.2072445,
+    "type": "highway",
+    "name": "Shake Square",
+    "name_en": null
+  },
+  {
+    "lat": 28.7421833,
+    "lng": 77.160218,
+    "type": "highway",
+    "name": "Shani Bazar Mod",
+    "name_en": null
+  },
+  {
+    "lat": 28.7437608,
+    "lng": 77.1592718,
+    "type": "market",
+    "name": "Shani Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.7507184,
+    "lng": 77.1780965,
+    "type": "highway",
+    "name": "Shiv Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.755517,
+    "lng": 77.1288013,
+    "type": "highway",
+    "name": "Siraspur Railway Crossing",
+    "name_en": null
+  },
+  {
+    "lat": 28.7465292,
+    "lng": 77.1621497,
+    "type": "highway",
+    "name": "Sooryavanshi Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7451892,
+    "lng": 77.1565964,
+    "type": "market",
+    "name": "Vir Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 28.7412937,
+    "lng": 77.164568,
+    "type": "highway",
+    "name": "Yadav Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 28.7228161,
+    "lng": 77.1968293,
+    "type": "park",
+    "name": "Coronation Park",
+    "name_en": null
+  },
+  {
+    "lat": 28.6713618,
+    "lng": 77.2107618,
+    "type": "attraction",
+    "name": "Ajitgarh",
+    "name_en": null
   }
 ]

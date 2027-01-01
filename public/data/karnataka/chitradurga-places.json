@@ -628,5 +628,33 @@
     "type": "place_of_worship",
     "name": "St Lucas Church",
     "name_en": null
+  },
+  {
+    "lat": 13.7970146,
+    "lng": 76.2934032,
+    "type": "market",
+    "name": "APMC grounds",
+    "name_en": null
+  },
+  {
+    "lat": 13.9576206,
+    "lng": 76.6127184,
+    "type": "highway",
+    "name": "Dr. B R Ambedkar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.79613,
+    "lng": 76.2846022,
+    "type": "market",
+    "name": "Market road",
+    "name_en": null
+  },
+  {
+    "lat": 14.2055356,
+    "lng": 76.3811617,
+    "type": "attraction",
+    "name": "Chandravalli",
+    "name_en": null
   }
 ]

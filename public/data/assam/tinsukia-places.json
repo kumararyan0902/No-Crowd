@@ -341,5 +341,47 @@
     "type": "place_of_worship",
     "name": "temple",
     "name_en": null
+  },
+  {
+    "lat": 27.8567325,
+    "lng": 95.7644078,
+    "type": "highway",
+    "name": "Athmile Tinali",
+    "name_en": null
+  },
+  {
+    "lat": 27.594149,
+    "lng": 95.7743069,
+    "type": "highway",
+    "name": "Betoni Tiniali",
+    "name_en": null
+  },
+  {
+    "lat": 27.4134827,
+    "lng": 95.2982658,
+    "type": "highway",
+    "name": "Deohal Tiniali",
+    "name_en": null
+  },
+  {
+    "lat": 27.4885456,
+    "lng": 95.3556654,
+    "type": "highway",
+    "name": "Thana Chariali",
+    "name_en": null
+  },
+  {
+    "lat": 27.4967734,
+    "lng": 95.3372729,
+    "type": "attraction",
+    "name": "Sharbananda Singha Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 27.4962812,
+    "lng": 95.3639315,
+    "type": "attraction",
+    "name": "Kachujan Stadium",
+    "name_en": null
   }
 ]

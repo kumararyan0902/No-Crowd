@@ -187,5 +187,54 @@
     "lat": 10.0615476,
     "lng": 78.4933801,
     "popularity": 2
+  },
+  {
+    "name": "Five Lamps",
+    "type": "highway",
+    "lat": 10.0698218,
+    "lng": 78.7690319,
+    "popularity": 1
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 10.0671424,
+    "lng": 78.763996,
+    "popularity": 1
+  },
+  {
+    "name": "Keeladi",
+    "type": "attraction",
+    "lat": 9.8638889,
+    "lng": 78.1883333,
+    "popularity": 3
+  },
+  {
+    "name": "Kanadukathan Palace",
+    "type": "attraction",
+    "lat": 10.1744172,
+    "lng": 78.7798254,
+    "popularity": 2
+  },
+  {
+    "name": "Sangham Period settlement",
+    "type": "attraction",
+    "lat": 9.8551903,
+    "lng": 78.1946792,
+    "popularity": 2
+  },
+  {
+    "name": "Esan pets and aquarium",
+    "type": "attraction",
+    "lat": 10.0616557,
+    "lng": 78.786381,
+    "popularity": 1
+  },
+  {
+    "name": "VRVM chettiars House",
+    "type": "attraction",
+    "lat": 10.1767916,
+    "lng": 78.7779049,
+    "popularity": 1
   }
 ]

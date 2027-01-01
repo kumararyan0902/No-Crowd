@@ -201,5 +201,124 @@
     "lat": 22.1839018,
     "lng": 87.9856906,
     "popularity": 2
+  },
+  {
+    "name": "Nandakumar Highroad",
+    "type": "highway",
+    "lat": 22.1885982,
+    "lng": 87.9190052,
+    "popularity": 3
+  },
+  {
+    "name": "Ranichak Center",
+    "type": "highway",
+    "lat": 22.0519336,
+    "lng": 88.0867955,
+    "popularity": 2
+  },
+  {
+    "name": "Durgachak Super market",
+    "type": "market",
+    "lat": 22.0711809,
+    "lng": 88.1381494,
+    "popularity": 2
+  },
+  {
+    "name": "Mini Market",
+    "type": "market",
+    "lat": 22.0293201,
+    "lng": 88.0622345,
+    "popularity": 1
+  },
+  {
+    "name": "Mohona Market",
+    "type": "market",
+    "lat": 22.0290218,
+    "lng": 88.0628265,
+    "popularity": 1
+  },
+  {
+    "name": "Nandakumar Market Road",
+    "type": "market",
+    "lat": 22.1890662,
+    "lng": 87.9193884,
+    "popularity": 1
+  },
+  {
+    "name": "Nandakumar Market Road",
+    "type": "market",
+    "lat": 22.1942394,
+    "lng": 87.9218576,
+    "popularity": 1
+  },
+  {
+    "name": "Mini Market",
+    "type": "market",
+    "lat": 22.023247,
+    "lng": 88.0589631,
+    "popularity": 1
+  },
+  {
+    "name": "New Digha Sea Beach Market Road",
+    "type": "market",
+    "lat": 21.6196763,
+    "lng": 87.5050989,
+    "popularity": 1
+  },
+  {
+    "name": "Marine Aquarium",
+    "type": "attraction",
+    "lat": 21.6224755,
+    "lng": 87.5180458,
+    "popularity": 3
+  },
+  {
+    "name": "Shankarpur",
+    "type": "beach",
+    "lat": 21.6354627,
+    "lng": 87.5615253,
+    "popularity": 2
+  },
+  {
+    "name": "Durgachak Stadium",
+    "type": "attraction",
+    "lat": 22.0689284,
+    "lng": 88.1365179,
+    "popularity": 2
+  },
+  {
+    "name": "IOCL Stadium",
+    "type": "attraction",
+    "lat": 22.0296449,
+    "lng": 88.0579315,
+    "popularity": 2
+  },
+  {
+    "name": "Phulbag Palace Museum",
+    "type": "museum",
+    "lat": 22.1821884,
+    "lng": 87.9850951,
+    "popularity": 1
+  },
+  {
+    "name": "Mandarmani",
+    "type": "beach",
+    "lat": 21.6518976,
+    "lng": 87.6632133,
+    "popularity": 1
+  },
+  {
+    "name": "Mandarmani",
+    "type": "beach",
+    "lat": 21.6861515,
+    "lng": 87.7528013,
+    "popularity": 1
+  },
+  {
+    "name": "Tajpur",
+    "type": "beach",
+    "lat": 21.6474897,
+    "lng": 87.6259724,
+    "popularity": 1
   }
 ]

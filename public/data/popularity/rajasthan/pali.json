@@ -110,5 +110,96 @@
     "lat": 25.1156936,
     "lng": 73.4728504,
     "popularity": 1
+  },
+  {
+    "name": "Marwar Junction",
+    "type": "highway",
+    "lat": 25.7259059,
+    "lng": 73.6097336,
+    "popularity": 3
+  },
+  {
+    "name": "KRISHI UPAJ MANDI",
+    "type": "market",
+    "lat": 25.8643381,
+    "lng": 73.7457368,
+    "popularity": 3
+  },
+  {
+    "name": "Dr. Bhim Rao Ambedkar circle",
+    "type": "highway",
+    "lat": 25.778054,
+    "lng": 73.3311202,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Circle",
+    "type": "highway",
+    "lat": 25.7805827,
+    "lng": 73.3302947,
+    "popularity": 2
+  },
+  {
+    "name": "MAHARANA PRATAP CIRCLE",
+    "type": "highway",
+    "lat": 25.86293,
+    "lng": 73.7475523,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Circle",
+    "type": "highway",
+    "lat": 25.7757778,
+    "lng": 73.3303184,
+    "popularity": 2
+  },
+  {
+    "name": "parshuram circle",
+    "type": "highway",
+    "lat": 25.7346475,
+    "lng": 73.3242603,
+    "popularity": 1
+  },
+  {
+    "name": "Subhash Chandra Bose Circle",
+    "type": "highway",
+    "lat": 25.7896127,
+    "lng": 73.3279979,
+    "popularity": 1
+  },
+  {
+    "name": "vyas Circle",
+    "type": "highway",
+    "lat": 25.767974,
+    "lng": 73.3267731,
+    "popularity": 1
+  },
+  {
+    "name": "Fatehpuriya Bazar Road",
+    "type": "market",
+    "lat": 25.7786446,
+    "lng": 73.323971,
+    "popularity": 1
+  },
+  {
+    "name": "main market sojat road",
+    "type": "market",
+    "lat": 25.8640074,
+    "lng": 73.7517351,
+    "popularity": 1
+  },
+  {
+    "name": "Sarafa Bazar Road",
+    "type": "market",
+    "lat": 25.7774633,
+    "lng": 73.3238209,
+    "popularity": 1
+  },
+  {
+    "name": "Bangur Stadium",
+    "type": "attraction",
+    "lat": 25.7982623,
+    "lng": 73.3197048,
+    "popularity": 1
   }
 ]

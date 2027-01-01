@@ -236,5 +236,327 @@
     "lat": 13.3956935,
     "lng": 74.7359642,
     "popularity": 2
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "type": "bus_station",
+    "lat": 13.6269528,
+    "lng": 74.6953493,
+    "popularity": 3
+  },
+  {
+    "name": "Udupi Service Bus Station",
+    "type": "bus_station",
+    "lat": 13.3427408,
+    "lng": 74.7472545,
+    "popularity": 3
+  },
+  {
+    "name": "Raaj Towers",
+    "type": "market",
+    "lat": 13.3445384,
+    "lng": 74.7485489,
+    "popularity": 3
+  },
+  {
+    "name": "Reliance Smart Bazar (previously Big Bazaar)",
+    "type": "market",
+    "lat": 13.3316899,
+    "lng": 74.747314,
+    "popularity": 2
+  },
+  {
+    "name": "Tiger Circle",
+    "type": "highway",
+    "lat": 13.3524094,
+    "lng": 74.7872546,
+    "popularity": 2
+  },
+  {
+    "name": "Arts And Craft",
+    "type": "market",
+    "lat": 13.3303829,
+    "lng": 74.7248541,
+    "popularity": 2
+  },
+  {
+    "name": "Chicken Shop",
+    "type": "market",
+    "lat": 13.3297394,
+    "lng": 74.7252123,
+    "popularity": 2
+  },
+  {
+    "name": "Coin Circle",
+    "type": "highway",
+    "lat": 13.3587297,
+    "lng": 74.7851542,
+    "popularity": 2
+  },
+  {
+    "name": "Fish Market",
+    "type": "market",
+    "lat": 13.3289821,
+    "lng": 74.7263357,
+    "popularity": 2
+  },
+  {
+    "name": "Grocery Shop",
+    "type": "market",
+    "lat": 13.3261198,
+    "lng": 74.7267357,
+    "popularity": 2
+  },
+  {
+    "name": "milk shop",
+    "type": "market",
+    "lat": 13.3297328,
+    "lng": 74.7245521,
+    "popularity": 1
+  },
+  {
+    "name": "Motor Pump Shop",
+    "type": "market",
+    "lat": 13.3297656,
+    "lng": 74.7253194,
+    "popularity": 1
+  },
+  {
+    "name": "Palli Cross",
+    "type": "highway",
+    "lat": 13.2836914,
+    "lng": 74.9161169,
+    "popularity": 1
+  },
+  {
+    "name": "saloon",
+    "type": "market",
+    "lat": 13.3298176,
+    "lng": 74.7249451,
+    "popularity": 1
+  },
+  {
+    "name": "Shamiyana",
+    "type": "market",
+    "lat": 13.3297463,
+    "lng": 74.7246185,
+    "popularity": 1
+  },
+  {
+    "name": "stationary",
+    "type": "market",
+    "lat": 13.3297414,
+    "lng": 74.7245937,
+    "popularity": 1
+  },
+  {
+    "name": "steel workshop",
+    "type": "market",
+    "lat": 13.3261195,
+    "lng": 74.7267751,
+    "popularity": 1
+  },
+  {
+    "name": "tiles",
+    "type": "market",
+    "lat": 13.3304061,
+    "lng": 74.7248463,
+    "popularity": 1
+  },
+  {
+    "name": "Ampar Junction",
+    "type": "highway",
+    "lat": 13.6467947,
+    "lng": 74.8232871,
+    "popularity": 2
+  },
+  {
+    "name": "Bhrahmagiri Circle",
+    "type": "highway",
+    "lat": 13.336611,
+    "lng": 74.7400364,
+    "popularity": 2
+  },
+  {
+    "name": "Brahmavar Market Road",
+    "type": "market",
+    "lat": 13.4375316,
+    "lng": 74.7453254,
+    "popularity": 2
+  },
+  {
+    "name": "Government High School, Baindooru Circle",
+    "type": "highway",
+    "lat": 13.7257907,
+    "lng": 74.7658233,
+    "popularity": 2
+  },
+  {
+    "name": "Gundupaade, Marne-Pernankila Junction",
+    "type": "highway",
+    "lat": 13.29457,
+    "lng": 74.8354872,
+    "popularity": 2
+  },
+  {
+    "name": "Halkal Junction",
+    "type": "highway",
+    "lat": 13.8281562,
+    "lng": 74.8016273,
+    "popularity": 2
+  },
+  {
+    "name": "Hirebettu Junction",
+    "type": "highway",
+    "lat": 13.3200062,
+    "lng": 74.8212828,
+    "popularity": 2
+  },
+  {
+    "name": "Ideal Circle",
+    "type": "highway",
+    "lat": 13.3383401,
+    "lng": 74.7521378,
+    "popularity": 1
+  },
+  {
+    "name": "Malpe - Manipal Road",
+    "type": "highway",
+    "lat": 13.3523415,
+    "lng": 74.7872397,
+    "popularity": 1
+  },
+  {
+    "name": "Miyar",
+    "type": "highway",
+    "lat": 13.1938053,
+    "lng": 75.0508181,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 13.3456909,
+    "lng": 74.7567979,
+    "popularity": 1
+  },
+  {
+    "name": "Nallur village",
+    "type": "highway",
+    "lat": 13.1877163,
+    "lng": 75.0791565,
+    "popularity": 1
+  },
+  {
+    "name": "Shastri Circle",
+    "type": "highway",
+    "lat": 13.6238921,
+    "lng": 74.6917252,
+    "popularity": 1
+  },
+  {
+    "name": "Malpe Fish Market",
+    "type": "market",
+    "lat": 13.3470675,
+    "lng": 74.7016951,
+    "popularity": 1
+  },
+  {
+    "name": "Beloor Cross",
+    "type": "highway",
+    "lat": 13.5488347,
+    "lng": 74.7267814,
+    "popularity": 1
+  },
+  {
+    "name": "Delattu Cross",
+    "type": "highway",
+    "lat": 13.539035,
+    "lng": 74.7319242,
+    "popularity": 1
+  },
+  {
+    "name": "Kadekar Junction",
+    "type": "highway",
+    "lat": 13.3298787,
+    "lng": 74.7249914,
+    "popularity": 1
+  },
+  {
+    "name": "Kadekar Junction Auto Stand",
+    "type": "highway",
+    "lat": 13.3299328,
+    "lng": 74.7249531,
+    "popularity": 1
+  },
+  {
+    "name": "Kedhigemane Cross",
+    "type": "highway",
+    "lat": 13.537996,
+    "lng": 74.7367743,
+    "popularity": 1
+  },
+  {
+    "name": "Upendra Pai Circle",
+    "type": "highway",
+    "lat": 13.358699,
+    "lng": 74.7850932,
+    "popularity": 1
+  },
+  {
+    "name": "Ferry crossing",
+    "type": "highway",
+    "lat": 13.4445822,
+    "lng": 74.7024522,
+    "popularity": 1
+  },
+  {
+    "name": "Ferry crossing",
+    "type": "highway",
+    "lat": 13.4463778,
+    "lng": 74.6957631,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 13.2218455,
+    "lng": 74.9976101,
+    "popularity": 1
+  },
+  {
+    "name": "Ajjarkaadu Stadium",
+    "type": "attraction",
+    "lat": 13.3318905,
+    "lng": 74.7431498,
+    "popularity": 3
+  },
+  {
+    "name": "Gandhi Maidan",
+    "type": "attraction",
+    "lat": 13.6218139,
+    "lng": 74.6912972,
+    "popularity": 3
+  },
+  {
+    "name": "SMS College Stadium",
+    "type": "attraction",
+    "lat": 13.4303226,
+    "lng": 74.7404736,
+    "popularity": 1
+  },
+  {
+    "name": "Abbi Falls, Irki Gadde, Thombattu",
+    "type": "attraction",
+    "lat": 13.6773338,
+    "lng": 74.9843549,
+    "popularity": 1
+  },
+  {
+    "name": "Kanikal falls alooru",
+    "type": "attraction",
+    "lat": 13.7531538,
+    "lng": 74.7162938,
+    "popularity": 1
   }
 ]

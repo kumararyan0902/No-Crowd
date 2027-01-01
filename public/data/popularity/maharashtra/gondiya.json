@@ -103,5 +103,40 @@
     "lat": 21.4581802,
     "lng": 80.19459,
     "popularity": 1
+  },
+  {
+    "name": "Jaistambh Chowk",
+    "type": "highway",
+    "lat": 21.4550236,
+    "lng": 80.1961219,
+    "popularity": 2
+  },
+  {
+    "name": "Mohanlal Square",
+    "type": "highway",
+    "lat": 21.4053488,
+    "lng": 79.9289102,
+    "popularity": 1
+  },
+  {
+    "name": "Durga Chowk",
+    "type": "highway",
+    "lat": 21.4588077,
+    "lng": 80.1912635,
+    "popularity": 1
+  },
+  {
+    "name": "Khoja Masjid Chowk",
+    "type": "highway",
+    "lat": 21.4583359,
+    "lng": 80.1943454,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi",
+    "type": "attraction",
+    "lat": 21.4590919,
+    "lng": 80.1954762,
+    "popularity": 3
   }
 ]

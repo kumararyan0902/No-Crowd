@@ -124,5 +124,33 @@
     "lat": 14.7215738,
     "lng": 76.748882,
     "popularity": 1
+  },
+  {
+    "name": "APMC grounds",
+    "type": "market",
+    "lat": 13.7970146,
+    "lng": 76.2934032,
+    "popularity": 2
+  },
+  {
+    "name": "Dr. B R Ambedkar Circle",
+    "type": "highway",
+    "lat": 13.9576206,
+    "lng": 76.6127184,
+    "popularity": 1
+  },
+  {
+    "name": "Market road",
+    "type": "market",
+    "lat": 13.79613,
+    "lng": 76.2846022,
+    "popularity": 1
+  },
+  {
+    "name": "Chandravalli",
+    "type": "attraction",
+    "lat": 14.2055356,
+    "lng": 76.3811617,
+    "popularity": 3
   }
 ]

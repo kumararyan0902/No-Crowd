@@ -761,5 +761,19 @@
     "type": "attraction",
     "name": "dumpling yard",
     "name_en": null
+  },
+  {
+    "lat": 26.4700345,
+    "lng": 74.6414558,
+    "type": "highway",
+    "name": "Pushkar Merta Highway",
+    "name_en": null
+  },
+  {
+    "lat": 26.5885585,
+    "lng": 74.861097,
+    "type": "park",
+    "name": "Kishangarh",
+    "name_en": null
   }
 ]

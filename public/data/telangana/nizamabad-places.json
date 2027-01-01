@@ -740,5 +740,40 @@
     "type": "market",
     "name": "weekly market",
     "name_en": null
+  },
+  {
+    "lat": 18.5819381,
+    "lng": 78.4567512,
+    "type": "bus_station",
+    "name": "sirikonda bus stop",
+    "name_en": null
+  },
+  {
+    "lat": 18.7920451,
+    "lng": 78.3079148,
+    "type": "bus_station",
+    "name": "Perkit Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 18.6723893,
+    "lng": 78.1065698,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 18.6890035,
+    "lng": 78.1174681,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 18.6878419,
+    "lng": 78.1070954,
+    "type": "market",
+    "name": "Rythu Bazar",
+    "name_en": null
   }
 ]

@@ -103,5 +103,33 @@
     "lat": 22.4075537,
     "lng": 82.5535874,
     "popularity": 1
+  },
+  {
+    "name": "SECL Road",
+    "type": "highway",
+    "lat": 22.3473882,
+    "lng": 82.7183282,
+    "popularity": 2
+  },
+  {
+    "name": "A Square restaurant",
+    "type": "highway",
+    "lat": 22.3519861,
+    "lng": 82.5510196,
+    "popularity": 1
+  },
+  {
+    "name": "Dipka stadium classic",
+    "type": "attraction",
+    "lat": 22.3488447,
+    "lng": 82.5375722,
+    "popularity": 3
+  },
+  {
+    "name": "GEVRA STADIUM",
+    "type": "attraction",
+    "lat": 22.3499431,
+    "lng": 82.5527955,
+    "popularity": 1
   }
 ]

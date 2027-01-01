@@ -75,5 +75,26 @@
     "lat": 10.7346755,
     "lng": 76.0599192,
     "popularity": 1
+  },
+  {
+    "name": "Link Road",
+    "type": "highway",
+    "lat": 10.7424219,
+    "lng": 76.0274026,
+    "popularity": 3
+  },
+  {
+    "name": "Perummukku Road",
+    "type": "highway",
+    "lat": 10.7472278,
+    "lng": 76.0262308,
+    "popularity": 1
+  },
+  {
+    "name": "Lucky Fish Aquarium",
+    "type": "attraction",
+    "lat": 10.7350088,
+    "lng": 76.0514966,
+    "popularity": 2
   }
 ]

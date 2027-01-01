@@ -26,5 +26,19 @@
     "lat": 26.7146512,
     "lng": 95.0267921,
     "popularity": 1
+  },
+  {
+    "name": "Petrol Pump",
+    "type": "market",
+    "lat": 26.7154663,
+    "lng": 95.0256718,
+    "popularity": 1
+  },
+  {
+    "name": "Local Ground Mon",
+    "type": "attraction",
+    "lat": 26.7161524,
+    "lng": 95.0226628,
+    "popularity": 3
   }
 ]

@@ -152,5 +152,33 @@
     "lat": 24.8534022,
     "lng": 79.9223667,
     "popularity": 3
+  },
+  {
+    "name": "Panna Khajuraho Road",
+    "type": "highway",
+    "lat": 24.9063284,
+    "lng": 79.5841143,
+    "popularity": 3
+  },
+  {
+    "name": "Chowk Bazaar Road",
+    "type": "market",
+    "lat": 24.9171983,
+    "lng": 79.5915882,
+    "popularity": 1
+  },
+  {
+    "name": "Pratapeshwara Temple",
+    "type": "attraction",
+    "lat": 24.8528992,
+    "lng": 79.9223138,
+    "popularity": 2
+  },
+  {
+    "name": "Raneh Falls",
+    "type": "attraction",
+    "lat": 24.8754333,
+    "lng": 80.0526416,
+    "popularity": 1
   }
 ]

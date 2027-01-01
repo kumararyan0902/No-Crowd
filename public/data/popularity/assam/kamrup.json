@@ -89,5 +89,19 @@
     "lat": 26.0945819,
     "lng": 91.5480036,
     "popularity": 1
+  },
+  {
+    "name": "Society Chowk",
+    "type": "highway",
+    "lat": 26.4291278,
+    "lng": 91.6282313,
+    "popularity": 3
+  },
+  {
+    "name": "Borka Sat Gaon High School Mini Stadium",
+    "type": "attraction",
+    "lat": 26.2825144,
+    "lng": 91.6647176,
+    "popularity": 1
   }
 ]

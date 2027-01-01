@@ -208,5 +208,194 @@
     "lat": 26.17904,
     "lng": 91.74361,
     "popularity": 2
+  },
+  {
+    "name": "Central Mall",
+    "type": "mall",
+    "lat": 26.1577179,
+    "lng": 91.7782446,
+    "popularity": 3
+  },
+  {
+    "name": "Mangalam Market",
+    "type": "marketplace",
+    "lat": 26.1708416,
+    "lng": 91.7554217,
+    "popularity": 3
+  },
+  {
+    "name": "Beltola Tiniali",
+    "type": "highway",
+    "lat": 26.1234578,
+    "lng": 91.7988085,
+    "popularity": 2
+  },
+  {
+    "name": "Exotica Greens",
+    "type": "market",
+    "lat": 26.1652615,
+    "lng": 91.7791233,
+    "popularity": 2
+  },
+  {
+    "name": "Hotel Guwahati Junction",
+    "type": "highway",
+    "lat": 26.1785771,
+    "lng": 91.7522715,
+    "popularity": 2
+  },
+  {
+    "name": "K.C. SEN ROAD PALTAN BAZAR THANA ROAD",
+    "type": "market",
+    "lat": 26.1809042,
+    "lng": 91.7519632,
+    "popularity": 2
+  },
+  {
+    "name": "Light Junction",
+    "type": "highway",
+    "lat": 26.180373,
+    "lng": 91.7454789,
+    "popularity": 2
+  },
+  {
+    "name": "Magic Square",
+    "type": "highway",
+    "lat": 26.183466,
+    "lng": 91.7417548,
+    "popularity": 2
+  },
+  {
+    "name": "Nepali Mandir, Paltan Bazaar",
+    "type": "market",
+    "lat": 26.1792195,
+    "lng": 91.7515495,
+    "popularity": 1
+  },
+  {
+    "name": "Paltan Bazar",
+    "type": "market",
+    "lat": 26.1804411,
+    "lng": 91.7461872,
+    "popularity": 1
+  },
+  {
+    "name": "Pan Bazaar",
+    "type": "market",
+    "lat": 26.1881402,
+    "lng": 91.7432205,
+    "popularity": 1
+  },
+  {
+    "name": "Rice N' More",
+    "type": "highway",
+    "lat": 26.1497968,
+    "lng": 91.7863061,
+    "popularity": 1
+  },
+  {
+    "name": "SQUARE BAR",
+    "type": "highway",
+    "lat": 26.1834673,
+    "lng": 91.7456744,
+    "popularity": 1
+  },
+  {
+    "name": "Super Market",
+    "type": "market",
+    "lat": 26.1411795,
+    "lng": 91.7961905,
+    "popularity": 1
+  },
+  {
+    "name": "THE TIME SQUARE OPTI TIME",
+    "type": "highway",
+    "lat": 26.1744627,
+    "lng": 91.7578758,
+    "popularity": 1
+  },
+  {
+    "name": "Jayanagar Chariali",
+    "type": "highway",
+    "lat": 26.1226732,
+    "lng": 91.8058403,
+    "popularity": 1
+  },
+  {
+    "name": "meat shop",
+    "type": "market",
+    "lat": 26.1094433,
+    "lng": 91.8058752,
+    "popularity": 1
+  },
+  {
+    "name": "Pandu Road",
+    "type": "highway",
+    "lat": 26.1716084,
+    "lng": 91.6862354,
+    "popularity": 1
+  },
+  {
+    "name": "Budh Bazar Road",
+    "type": "market",
+    "lat": 26.1562983,
+    "lng": 91.8382597,
+    "popularity": 1
+  },
+  {
+    "name": "PAINTS AND MORE",
+    "type": "highway",
+    "lat": 26.1773635,
+    "lng": 91.7735572,
+    "popularity": 1
+  },
+  {
+    "name": "PURE JUICE SMOOTHIES & MORE",
+    "type": "highway",
+    "lat": 26.1740118,
+    "lng": 91.7793897,
+    "popularity": 1
+  },
+  {
+    "name": "Trophy junction",
+    "type": "highway",
+    "lat": 26.1805896,
+    "lng": 91.7562701,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi Athletic Stadium",
+    "type": "attraction",
+    "lat": 26.1156537,
+    "lng": 91.7602816,
+    "popularity": 3
+  },
+  {
+    "name": "Rajiv Gandhi Indoor Stadium",
+    "type": "attraction",
+    "lat": 26.1915471,
+    "lng": 91.676552,
+    "popularity": 2
+  },
+  {
+    "name": "Dr. Bhupen Hazarika Cricket Stadium",
+    "type": "attraction",
+    "lat": 26.1452606,
+    "lng": 91.7364254,
+    "popularity": 2
+  },
+  {
+    "name": "Nehru Stadium",
+    "type": "attraction",
+    "lat": 26.1804532,
+    "lng": 91.7579492,
+    "popularity": 1
+  },
+  {
+    "name": "Maligaon Railway Stadium",
+    "type": "attraction",
+    "lat": 26.1554268,
+    "lng": 91.6993305,
+    "popularity": 1
   }
 ]

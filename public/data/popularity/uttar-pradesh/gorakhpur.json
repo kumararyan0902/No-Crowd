@@ -138,5 +138,54 @@
     "lat": 26.7724487,
     "lng": 83.4061862,
     "popularity": 1
+  },
+  {
+    "name": "Gorakhpur Airport",
+    "type": "airport",
+    "lat": 26.7362935,
+    "lng": 83.4549858,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 26.7470807,
+    "lng": 83.3731574,
+    "popularity": 1
+  },
+  {
+    "name": "Chatrasangh Chauraha",
+    "type": "highway",
+    "lat": 26.7454765,
+    "lng": 83.3797854,
+    "popularity": 1
+  },
+  {
+    "name": "Hindi Bazaar Road",
+    "type": "market",
+    "lat": 26.7461166,
+    "lng": 83.3518574,
+    "popularity": 1
+  },
+  {
+    "name": "Nauka Vihar",
+    "type": "park",
+    "lat": 26.7250959,
+    "lng": 83.3967117,
+    "popularity": 3
+  },
+  {
+    "name": "MMMUT Stadium",
+    "type": "attraction",
+    "lat": 26.7317395,
+    "lng": 83.4377596,
+    "popularity": 2
+  },
+  {
+    "name": "regional stadium",
+    "type": "attraction",
+    "lat": 26.7571059,
+    "lng": 83.3789799,
+    "popularity": 1
   }
 ]

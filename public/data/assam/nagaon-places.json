@@ -257,5 +257,47 @@
     "type": "place_of_worship",
     "name": "Shiva Sthan",
     "name_en": null
+  },
+  {
+    "lat": 26.237531,
+    "lng": 92.5173757,
+    "type": "highway",
+    "name": "Battalion Chariali",
+    "name_en": null
+  },
+  {
+    "lat": 26.5521113,
+    "lng": 92.9344408,
+    "type": "market",
+    "name": "Hospital-Market Road",
+    "name_en": null
+  },
+  {
+    "lat": 26.228066,
+    "lng": 92.5193359,
+    "type": "market",
+    "name": "Raha Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 26.2320283,
+    "lng": 92.5183078,
+    "type": "highway",
+    "name": "Raha Natun Chariali",
+    "name_en": null
+  },
+  {
+    "lat": 26.2275316,
+    "lng": 92.5195009,
+    "type": "highway",
+    "name": "Raha Purana Chariali",
+    "name_en": null
+  },
+  {
+    "lat": 26.350743,
+    "lng": 92.6845564,
+    "type": "attraction",
+    "name": "Nurul Amin Stadium",
+    "name_en": null
   }
 ]

@@ -229,5 +229,131 @@
     "lat": 22.1963784,
     "lng": 69.0200597,
     "popularity": 2
+  },
+  {
+    "name": "Central square",
+    "type": "highway",
+    "lat": 22.1296274,
+    "lng": 69.2905801,
+    "popularity": 3
+  },
+  {
+    "name": "fish place",
+    "type": "highway",
+    "lat": 22.4190964,
+    "lng": 69.0188712,
+    "popularity": 3
+  },
+  {
+    "name": "Main Place",
+    "type": "highway",
+    "lat": 22.0451209,
+    "lng": 69.166135,
+    "popularity": 2
+  },
+  {
+    "name": "Main Place",
+    "type": "highway",
+    "lat": 22.0706616,
+    "lng": 69.309402,
+    "popularity": 2
+  },
+  {
+    "name": "Market place Jat malek samaj kilo",
+    "type": "market",
+    "lat": 22.1967405,
+    "lng": 69.191532,
+    "popularity": 2
+  },
+  {
+    "name": "Noorani Central Place",
+    "type": "highway",
+    "lat": 22.4243373,
+    "lng": 69.0203723,
+    "popularity": 2
+  },
+  {
+    "name": "Station Road",
+    "type": "highway",
+    "lat": 22.2491017,
+    "lng": 68.9784599,
+    "popularity": 2
+  },
+  {
+    "name": "Dwarkadhish Market",
+    "type": "market",
+    "lat": 22.2381311,
+    "lng": 68.9681235,
+    "popularity": 1
+  },
+  {
+    "name": "Navapara New Place",
+    "type": "highway",
+    "lat": 22.1061864,
+    "lng": 69.4106693,
+    "popularity": 1
+  },
+  {
+    "name": "Samlasar place",
+    "type": "highway",
+    "lat": 22.3721255,
+    "lng": 69.1065154,
+    "popularity": 1
+  },
+  {
+    "name": "Temple hall place",
+    "type": "highway",
+    "lat": 22.2382079,
+    "lng": 68.9674706,
+    "popularity": 1
+  },
+  {
+    "name": "Anand chowk",
+    "type": "highway",
+    "lat": 22.2410533,
+    "lng": 68.9719177,
+    "popularity": 2
+  },
+  {
+    "name": "Market Street",
+    "type": "market",
+    "lat": 22.0707477,
+    "lng": 69.3091205,
+    "popularity": 1
+  },
+  {
+    "name": "Shree Vakol Dham Place",
+    "type": "highway",
+    "lat": 22.1991811,
+    "lng": 69.0721698,
+    "popularity": 1
+  },
+  {
+    "name": "Bhatvadiya Market place",
+    "type": "market",
+    "lat": 22.0508795,
+    "lng": 69.2235327,
+    "popularity": 1
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 22.095091,
+    "lng": 69.2742286,
+    "popularity": 1
+  },
+  {
+    "name": "Sea View point n°2",
+    "type": "attraction",
+    "lat": 22.2376038,
+    "lng": 68.9622782,
+    "popularity": 1
+  },
+  {
+    "name": "Sea View point n°3",
+    "type": "attraction",
+    "lat": 22.23697,
+    "lng": 68.9630579,
+    "popularity": 1
   }
 ]

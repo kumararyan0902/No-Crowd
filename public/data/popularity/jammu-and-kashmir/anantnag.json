@@ -110,5 +110,54 @@
     "lat": 33.7106268,
     "lng": 75.182176,
     "popularity": 1
+  },
+  {
+    "name": "Cheeni Chowk",
+    "type": "highway",
+    "lat": 33.7292246,
+    "lng": 75.1533776,
+    "popularity": 3
+  },
+  {
+    "name": "Kha bazar",
+    "type": "market",
+    "lat": 33.7269649,
+    "lng": 75.1531329,
+    "popularity": 2
+  },
+  {
+    "name": "Lal Chowk",
+    "type": "highway",
+    "lat": 33.7314746,
+    "lng": 75.1491789,
+    "popularity": 2
+  },
+  {
+    "name": "Mandi (fruit market)",
+    "type": "market",
+    "lat": 33.7061765,
+    "lng": 75.1529049,
+    "popularity": 1
+  },
+  {
+    "name": "Iqbal Market",
+    "type": "market",
+    "lat": 33.7349532,
+    "lng": 75.1532023,
+    "popularity": 1
+  },
+  {
+    "name": "Mattan Chowk",
+    "type": "highway",
+    "lat": 33.7329136,
+    "lng": 75.1526043,
+    "popularity": 1
+  },
+  {
+    "name": "Sorus falls",
+    "type": "attraction",
+    "lat": 33.9770774,
+    "lng": 75.3528213,
+    "popularity": 1
   }
 ]

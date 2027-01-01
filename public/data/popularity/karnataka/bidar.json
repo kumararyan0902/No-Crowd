@@ -152,5 +152,117 @@
     "lat": 17.9026201,
     "lng": 77.5379844,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Circle",
+    "type": "highway",
+    "lat": 17.9149936,
+    "lng": 77.5188365,
+    "popularity": 2
+  },
+  {
+    "name": "Ambedkar Circle",
+    "type": "highway",
+    "lat": 18.0484376,
+    "lng": 77.2127919,
+    "popularity": 2
+  },
+  {
+    "name": "Basaveshwara Chowk",
+    "type": "highway",
+    "lat": 17.9127781,
+    "lng": 77.5218454,
+    "popularity": 2
+  },
+  {
+    "name": "Ramachandra Veerappa Chowk",
+    "type": "highway",
+    "lat": 17.7743889,
+    "lng": 77.1221049,
+    "popularity": 1
+  },
+  {
+    "name": "Harallaya Circle Bus Stop",
+    "type": "highway",
+    "lat": 17.9143425,
+    "lng": 77.5158573,
+    "popularity": 2
+  },
+  {
+    "name": "Rotary Club Circle",
+    "type": "highway",
+    "lat": 17.9167987,
+    "lng": 77.5133141,
+    "popularity": 1
+  },
+  {
+    "name": "SP Circle",
+    "type": "highway",
+    "lat": 17.9054543,
+    "lng": 77.5288007,
+    "popularity": 1
+  },
+  {
+    "name": "Bidar Air Force Station",
+    "type": "airport",
+    "lat": 17.9040329,
+    "lng": 77.4796726,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Circle",
+    "type": "highway",
+    "lat": 17.7718741,
+    "lng": 77.1263486,
+    "popularity": 1
+  },
+  {
+    "name": "Basaveshwar Circle",
+    "type": "highway",
+    "lat": 17.7735724,
+    "lng": 77.1306605,
+    "popularity": 1
+  },
+  {
+    "name": "Old Adat Bazaar Road",
+    "type": "market",
+    "lat": 17.7717873,
+    "lng": 77.1306751,
+    "popularity": 1
+  },
+  {
+    "name": "Sardaar Patel Chowk",
+    "type": "highway",
+    "lat": 17.7734866,
+    "lng": 77.1279623,
+    "popularity": 1
+  },
+  {
+    "name": "Kalyani Fort",
+    "type": "attraction",
+    "lat": 17.8842558,
+    "lng": 76.9482626,
+    "popularity": 3
+  },
+  {
+    "name": "Madrasa Mahmud Gawan",
+    "type": "attraction",
+    "lat": 17.9148564,
+    "lng": 77.5301448,
+    "popularity": 3
+  },
+  {
+    "name": "Nehru Stadium",
+    "type": "attraction",
+    "lat": 17.9178887,
+    "lng": 77.5129156,
+    "popularity": 2
+  },
+  {
+    "name": "Manik Prabhu Stadium",
+    "type": "attraction",
+    "lat": 17.7859199,
+    "lng": 77.1132531,
+    "popularity": 1
   }
 ]

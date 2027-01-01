@@ -145,5 +145,33 @@
     "lat": 18.8991481,
     "lng": 78.7805692,
     "popularity": 1
+  },
+  {
+    "name": "Rayapatnam",
+    "type": "highway",
+    "lat": 18.8945981,
+    "lng": 79.1474217,
+    "popularity": 2
+  },
+  {
+    "name": "maha gandhi junction",
+    "type": "highway",
+    "lat": 18.623664,
+    "lng": 78.9499007,
+    "popularity": 1
+  },
+  {
+    "name": "Indoor Stadium",
+    "type": "attraction",
+    "lat": 18.7986308,
+    "lng": 78.9237787,
+    "popularity": 3
+  },
+  {
+    "name": "College Ground",
+    "type": "attraction",
+    "lat": 18.820025,
+    "lng": 78.7079029,
+    "popularity": 1
   }
 ]

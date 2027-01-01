@@ -82,5 +82,19 @@
     "lat": 20.7407771,
     "lng": 82.8500876,
     "popularity": 1
+  },
+  {
+    "name": "Daily Market Road",
+    "type": "market",
+    "lat": 20.7044968,
+    "lng": 83.4908349,
+    "popularity": 3
+  },
+  {
+    "name": "OFBL Sports Stadium",
+    "type": "attraction",
+    "lat": 20.381792,
+    "lng": 83.2866788,
+    "popularity": 1
   }
 ]

@@ -12899,5 +12899,2686 @@
     "type": "attraction",
     "name": "jaamun",
     "name_en": null
+  },
+  {
+    "lat": 12.9999024,
+    "lng": 77.6776703,
+    "type": "station",
+    "name": "Krishnarajapura",
+    "name_en": null
+  },
+  {
+    "lat": 12.9808281,
+    "lng": 77.5973392,
+    "type": "highway",
+    "name": "Minsk Square",
+    "name_en": null
+  },
+  {
+    "lat": 13.0206498,
+    "lng": 77.5543979,
+    "type": "marketplace",
+    "name": "Yeshwanthpur Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.9803246,
+    "lng": 77.5754733,
+    "type": "bus_station",
+    "name": "VRL Bus Station",
+    "name_en": null
+  },
+  {
+    "lat": 12.9914383,
+    "lng": 77.7196802,
+    "type": "market",
+    "name": "ABV - Artisanal Bier Village",
+    "name_en": null
+  },
+  {
+    "lat": 12.966737,
+    "lng": 77.6116999,
+    "type": "market",
+    "name": "Adarsh Opus",
+    "name_en": null
+  },
+  {
+    "lat": 12.9763204,
+    "lng": 77.6147384,
+    "type": "highway",
+    "name": "Adigas Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9440206,
+    "lng": 77.6075797,
+    "type": "highway",
+    "name": "Adugodi Police Station Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.980766,
+    "lng": 77.5747285,
+    "type": "highway",
+    "name": "Anand Rao Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9526973,
+    "lng": 77.6052097,
+    "type": "highway",
+    "name": "Anepalya Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9816154,
+    "lng": 77.6312935,
+    "type": "highway",
+    "name": "Anjaneya Temple Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9797719,
+    "lng": 77.510751,
+    "type": "highway",
+    "name": "Annapoorneshwari Main Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9833993,
+    "lng": 77.7519325,
+    "type": "market",
+    "name": "Arya Hub",
+    "name_en": null
+  },
+  {
+    "lat": 12.9653543,
+    "lng": 77.6177054,
+    "type": "highway",
+    "name": "ASC Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9170436,
+    "lng": 77.585825,
+    "type": "highway",
+    "name": "Aurobindo Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0233847,
+    "lng": 77.6295063,
+    "type": "highway",
+    "name": "Ayodhya Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.121902,
+    "lng": 77.6108084,
+    "type": "highway",
+    "name": "Bagalur Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.9841344,
+    "lng": 77.5972147,
+    "type": "highway",
+    "name": "Balekundri Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9921366,
+    "lng": 77.6041788,
+    "type": "market",
+    "name": "Bamboo Bazaar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9173163,
+    "lng": 77.5738072,
+    "type": "highway",
+    "name": "Banshankari Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.956326,
+    "lng": 77.5773485,
+    "type": "highway",
+    "name": "Basappa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9977937,
+    "lng": 77.5843929,
+    "type": "highway",
+    "name": "BDA Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9747308,
+    "lng": 77.6200714,
+    "type": "highway",
+    "name": "Begum Mahal Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0515197,
+    "lng": 77.5517644,
+    "type": "market",
+    "name": "BEL Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 12.9713235,
+    "lng": 77.6587756,
+    "type": "highway",
+    "name": "BEML Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.8166892,
+    "lng": 77.6915431,
+    "type": "market",
+    "name": "Bharat Petroleum",
+    "name_en": null
+  },
+  {
+    "lat": 12.9599526,
+    "lng": 77.6495768,
+    "type": "market",
+    "name": "Bharat Petroleum",
+    "name_en": null
+  },
+  {
+    "lat": 12.8451807,
+    "lng": 77.6602322,
+    "type": "highway",
+    "name": "BHEL",
+    "name_en": null
+  },
+  {
+    "lat": 12.9972244,
+    "lng": 77.5736912,
+    "type": "market",
+    "name": "Big Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8859949,
+    "lng": 77.5558945,
+    "type": "market",
+    "name": "Big Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.9840383,
+    "lng": 77.6405289,
+    "type": "highway",
+    "name": "Binnamangala Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9792316,
+    "lng": 77.6024496,
+    "type": "highway",
+    "name": "BRV Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0462129,
+    "lng": 77.7504126,
+    "type": "highway",
+    "name": "Budigere Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.9642735,
+    "lng": 77.6064022,
+    "type": "market",
+    "name": "BWSSB Johnson Market Service Station",
+    "name_en": null
+  },
+  {
+    "lat": 13.0708647,
+    "lng": 77.6522592,
+    "type": "market",
+    "name": "Byg Brewsky",
+    "name_en": null
+  },
+  {
+    "lat": 12.9679948,
+    "lng": 77.6003427,
+    "type": "highway",
+    "name": "Cash Pharmacy Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.975129,
+    "lng": 77.6080132,
+    "type": "highway",
+    "name": "Cauvery Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0032784,
+    "lng": 77.5840299,
+    "type": "highway",
+    "name": "Cauvery Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9896488,
+    "lng": 77.5928363,
+    "type": "highway",
+    "name": "Chandrika Hotel",
+    "name_en": null
+  },
+  {
+    "lat": 13.014543,
+    "lng": 77.6271568,
+    "type": "highway",
+    "name": "Chandrika Soap Factory Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0260401,
+    "lng": 77.6410045,
+    "type": "market",
+    "name": "Cromā",
+    "name_en": null
+  },
+  {
+    "lat": 12.9671846,
+    "lng": 77.6112337,
+    "type": "highway",
+    "name": "D'Souza Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9371519,
+    "lng": 77.6017459,
+    "type": "highway",
+    "name": "Dairy Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8180946,
+    "lng": 77.6908575,
+    "type": "market",
+    "name": "Decathlon",
+    "name_en": null
+  },
+  {
+    "lat": 12.9947699,
+    "lng": 77.7009247,
+    "type": "market",
+    "name": "Decathlon",
+    "name_en": null
+  },
+  {
+    "lat": 12.9218457,
+    "lng": 77.5601994,
+    "type": "highway",
+    "name": "Deve Gowda Petrol Bunk Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9403365,
+    "lng": 77.5250959,
+    "type": "market",
+    "name": "Divinity Mall",
+    "name_en": null
+  },
+  {
+    "lat": 12.8612279,
+    "lng": 77.7783332,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 12.8756012,
+    "lng": 77.5445025,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 13.0600321,
+    "lng": 77.5072425,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 13.1002818,
+    "lng": 77.5862189,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 12.9305192,
+    "lng": 77.5434691,
+    "type": "highway",
+    "name": "Doctor Muthuraj Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0019562,
+    "lng": 77.6120809,
+    "type": "highway",
+    "name": "Doddi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9610584,
+    "lng": 77.6416453,
+    "type": "highway",
+    "name": "Domlur Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.9609991,
+    "lng": 77.6386933,
+    "type": "highway",
+    "name": "Domlur Water Tank",
+    "name_en": null
+  },
+  {
+    "lat": 12.9580175,
+    "lng": 77.6060464,
+    "type": "highway",
+    "name": "Elgin Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9734183,
+    "lng": 77.6112701,
+    "type": "market",
+    "name": "Embassy Victoria",
+    "name_en": null
+  },
+  {
+    "lat": 12.8451484,
+    "lng": 77.6592912,
+    "type": "highway",
+    "name": "Erkadi",
+    "name_en": null
+  },
+  {
+    "lat": 13.0248672,
+    "lng": 77.7625076,
+    "type": "market",
+    "name": "Essensai 067",
+    "name_en": null
+  },
+  {
+    "lat": 13.0581776,
+    "lng": 77.7429133,
+    "type": "market",
+    "name": "FerroHub Mall",
+    "name_en": null
+  },
+  {
+    "lat": 12.9063393,
+    "lng": 77.5857314,
+    "type": "highway",
+    "name": "G R Vishwanath Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.9468755,
+    "lng": 77.7469768,
+    "type": "market",
+    "name": "Gail Gas",
+    "name_en": null
+  },
+  {
+    "lat": 12.9808127,
+    "lng": 77.5771122,
+    "type": "highway",
+    "name": "Gandhi Park",
+    "name_en": null
+  },
+  {
+    "lat": 13.0270336,
+    "lng": 77.5856029,
+    "type": "highway",
+    "name": "Ganga Nagar Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.9703505,
+    "lng": 77.6103436,
+    "type": "highway",
+    "name": "Garuda Mall Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9123268,
+    "lng": 77.6380954,
+    "type": "highway",
+    "name": "General Bipin Rawat Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9782519,
+    "lng": 77.7098094,
+    "type": "highway",
+    "name": "Graphite India Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9750272,
+    "lng": 77.625302,
+    "type": "highway",
+    "name": "Halasuru Police Station Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9540998,
+    "lng": 77.5854014,
+    "type": "highway",
+    "name": "HC Javaraya Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0453531,
+    "lng": 77.5073093,
+    "type": "highway",
+    "name": "Hesaraghatta Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.842757,
+    "lng": 77.6400922,
+    "type": "market",
+    "name": "Hindustan Petroleum Corporation Limited",
+    "name_en": null
+  },
+  {
+    "lat": 13.0366888,
+    "lng": 77.535119,
+    "type": "highway",
+    "name": "HMT Junction Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.9920674,
+    "lng": 77.715649,
+    "type": "highway",
+    "name": "Hoodi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0189574,
+    "lng": 77.655433,
+    "type": "highway",
+    "name": "Horamavu Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.9684616,
+    "lng": 77.6143042,
+    "type": "highway",
+    "name": "Hosmat Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9845539,
+    "lng": 77.5882054,
+    "type": "highway",
+    "name": "Hotel Chalukya Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0493232,
+    "lng": 77.5003156,
+    "type": "market",
+    "name": "IKEA",
+    "name_en": null
+  },
+  {
+    "lat": 12.9597753,
+    "lng": 77.5745529,
+    "type": "highway",
+    "name": "IMA Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9511079,
+    "lng": 77.7453774,
+    "type": "market",
+    "name": "Indian Auto Gas",
+    "name_en": null
+  },
+  {
+    "lat": 12.8170174,
+    "lng": 77.6912427,
+    "type": "market",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 12.9783703,
+    "lng": 77.6408671,
+    "type": "highway",
+    "name": "Indiranagar KFC Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.004674,
+    "lng": 77.6369743,
+    "type": "highway",
+    "name": "IOC Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.9785289,
+    "lng": 77.5426108,
+    "type": "highway",
+    "name": "Jaimuni Rao Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9238506,
+    "lng": 77.6399581,
+    "type": "highway",
+    "name": "Jakkasandra Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.923518,
+    "lng": 77.5762631,
+    "type": "highway",
+    "name": "JSS Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0528398,
+    "lng": 77.6460708,
+    "type": "highway",
+    "name": "K Narayanapura Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.9874472,
+    "lng": 77.518241,
+    "type": "market",
+    "name": "Kallur Silks",
+    "name_en": null
+  },
+  {
+    "lat": 13.0243012,
+    "lng": 77.6433584,
+    "type": "highway",
+    "name": "Kalyan Nagar Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.977221,
+    "lng": 77.6087484,
+    "type": "highway",
+    "name": "Kamaraja Road Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9515591,
+    "lng": 77.5905362,
+    "type": "highway",
+    "name": "Kengal Hanumanthiah Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9605004,
+    "lng": 77.5043773,
+    "type": "highway",
+    "name": "Kengunte Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.980686,
+    "lng": 77.5368214,
+    "type": "highway",
+    "name": "KHB Junction Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.9505114,
+    "lng": 77.5375367,
+    "type": "highway",
+    "name": "KIMCO Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0573603,
+    "lng": 77.5934505,
+    "type": "highway",
+    "name": "Kodigehalli Gate",
+    "name_en": null
+  },
+  {
+    "lat": 13.1036989,
+    "lng": 77.6003996,
+    "type": "highway",
+    "name": "Kogilu Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.9307344,
+    "lng": 77.6226676,
+    "type": "market",
+    "name": "Koramangala BDA Complex",
+    "name_en": null
+  },
+  {
+    "lat": 12.9757979,
+    "lng": 77.5872192,
+    "type": "highway",
+    "name": "KR Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9559512,
+    "lng": 77.7148149,
+    "type": "highway",
+    "name": "Kundalahalli Gate",
+    "name_en": null
+  },
+  {
+    "lat": 12.8392032,
+    "lng": 77.6554784,
+    "type": "highway",
+    "name": "Labzone Entry",
+    "name_en": null
+  },
+  {
+    "lat": 12.9733976,
+    "lng": 77.621548,
+    "type": "market",
+    "name": "Lido",
+    "name_en": null
+  },
+  {
+    "lat": 12.9968576,
+    "lng": 77.5714132,
+    "type": "highway",
+    "name": "Malleshwaram Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9753266,
+    "lng": 77.6143827,
+    "type": "highway",
+    "name": "Manipal Center Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9597948,
+    "lng": 77.6491103,
+    "type": "highway",
+    "name": "Manipal Hospital Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9569362,
+    "lng": 77.7012168,
+    "type": "highway",
+    "name": "Marathahalli Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.9057428,
+    "lng": 77.6010328,
+    "type": "market",
+    "name": "Maratt Estate",
+    "name_en": null
+  },
+  {
+    "lat": 12.9743601,
+    "lng": 77.6111222,
+    "type": "highway",
+    "name": "Mayo Hall Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0146078,
+    "lng": 77.5839317,
+    "type": "highway",
+    "name": "Mekhri Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9551727,
+    "lng": 77.5800042,
+    "type": "highway",
+    "name": "Minerva Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9171778,
+    "lng": 77.4940333,
+    "type": "highway",
+    "name": "Mookambika Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8801202,
+    "lng": 77.6464098,
+    "type": "market",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 12.9666585,
+    "lng": 77.6087185,
+    "type": "highway",
+    "name": "Mother Teresa Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0451175,
+    "lng": 77.6265815,
+    "type": "market",
+    "name": "MSR Elements Mall",
+    "name_en": null
+  },
+  {
+    "lat": 12.9465981,
+    "lng": 77.7470403,
+    "type": "market",
+    "name": "Naanjandri Fuel Park",
+    "name_en": null
+  },
+  {
+    "lat": 12.960926,
+    "lng": 77.5127721,
+    "type": "highway",
+    "name": "Nagarabhavi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9581877,
+    "lng": 77.5188299,
+    "type": "highway",
+    "name": "Nagarbhavi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0402568,
+    "lng": 77.6243129,
+    "type": "highway",
+    "name": "Nagawara Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.9739557,
+    "lng": 77.5773845,
+    "type": "market",
+    "name": "Nalapad Brigade Broadway",
+    "name_en": null
+  },
+  {
+    "lat": 12.9777743,
+    "lng": 77.7111668,
+    "type": "market",
+    "name": "Nandi Toyota",
+    "name_en": null
+  },
+  {
+    "lat": 12.9661326,
+    "lng": 77.5871779,
+    "type": "highway",
+    "name": "Narasimharaja Square",
+    "name_en": null
+  },
+  {
+    "lat": 12.9762686,
+    "lng": 77.5776946,
+    "type": "market",
+    "name": "National Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.8749414,
+    "lng": 77.7664447,
+    "type": "market",
+    "name": "Natura Walk",
+    "name_en": null
+  },
+  {
+    "lat": 13.0219901,
+    "lng": 77.5325221,
+    "type": "highway",
+    "name": "Netaji Subhash Chandra Bose Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.981952,
+    "lng": 77.5660153,
+    "type": "highway",
+    "name": "Okalipuram Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9938324,
+    "lng": 77.5957766,
+    "type": "highway",
+    "name": "Old Udaya TV Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.7990296,
+    "lng": 77.6611295,
+    "type": "highway",
+    "name": "Omax Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.971983,
+    "lng": 77.6071032,
+    "type": "highway",
+    "name": "Opera Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9664449,
+    "lng": 77.6140305,
+    "type": "highway",
+    "name": "Palm Grove Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.8401203,
+    "lng": 77.6598055,
+    "type": "highway",
+    "name": "Paramount",
+    "name_en": null
+  },
+  {
+    "lat": 12.9828897,
+    "lng": 77.6374158,
+    "type": "highway",
+    "name": "Police Station Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9818621,
+    "lng": 77.5947172,
+    "type": "highway",
+    "name": "Police Thimmaya Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9668222,
+    "lng": 77.6109384,
+    "type": "market",
+    "name": "Prestige Corniche",
+    "name_en": null
+  },
+  {
+    "lat": 12.9715056,
+    "lng": 77.6052935,
+    "type": "market",
+    "name": "Prestige Shivaya",
+    "name_en": null
+  },
+  {
+    "lat": 12.9708986,
+    "lng": 77.6047816,
+    "type": "highway",
+    "name": "Prof Ashirvadam Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.014062,
+    "lng": 77.5659901,
+    "type": "highway",
+    "name": "Prof. CNR Rao Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.980582,
+    "lng": 77.576934,
+    "type": "highway",
+    "name": "R Subbanna Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9796073,
+    "lng": 77.5392582,
+    "type": "highway",
+    "name": "Raheja Apartment Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9698469,
+    "lng": 77.6108054,
+    "type": "market",
+    "name": "Raheja Point",
+    "name_en": null
+  },
+  {
+    "lat": 12.9363294,
+    "lng": 77.5184637,
+    "type": "highway",
+    "name": "Rajarajeshwari Nagar Arch Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0675114,
+    "lng": 77.6335699,
+    "type": "highway",
+    "name": "Rashtrotthana Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9888497,
+    "lng": 77.5929007,
+    "type": "market",
+    "name": "Reliance Digital",
+    "name_en": null
+  },
+  {
+    "lat": 12.8908879,
+    "lng": 77.5976852,
+    "type": "market",
+    "name": "Reliance Mart",
+    "name_en": null
+  },
+  {
+    "lat": 12.9649085,
+    "lng": 77.5969091,
+    "type": "highway",
+    "name": "Richmond Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9820918,
+    "lng": 77.4513438,
+    "type": "highway",
+    "name": "Rotary 1",
+    "name_en": null
+  },
+  {
+    "lat": 12.9681288,
+    "lng": 77.454475,
+    "type": "highway",
+    "name": "Rotary 2",
+    "name_en": null
+  },
+  {
+    "lat": 12.9588565,
+    "lng": 77.453703,
+    "type": "highway",
+    "name": "Rotary 3",
+    "name_en": null
+  },
+  {
+    "lat": 12.9475849,
+    "lng": 77.450257,
+    "type": "highway",
+    "name": "Rotary 4",
+    "name_en": null
+  },
+  {
+    "lat": 13.049469,
+    "lng": 77.5079397,
+    "type": "market",
+    "name": "Royalmart Supermarket",
+    "name_en": null
+  },
+  {
+    "lat": 12.8418718,
+    "lng": 77.6648284,
+    "type": "highway",
+    "name": "RS Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.1907382,
+    "lng": 77.6461768,
+    "type": "highway",
+    "name": "Sadahalli Gate",
+    "name_en": null
+  },
+  {
+    "lat": 12.9295673,
+    "lng": 77.6152312,
+    "type": "highway",
+    "name": "Saint Johns Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9623455,
+    "lng": 77.5947934,
+    "type": "highway",
+    "name": "Saint Joseph's Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9801188,
+    "lng": 77.5711325,
+    "type": "highway",
+    "name": "Sangolli Rayanna Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9065032,
+    "lng": 77.5732672,
+    "type": "highway",
+    "name": "Sarakki Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.8454499,
+    "lng": 77.6656416,
+    "type": "highway",
+    "name": "SBI Toll Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 13.0181693,
+    "lng": 77.7630763,
+    "type": "market",
+    "name": "SBR Horizon",
+    "name_en": null
+  },
+  {
+    "lat": 12.9777342,
+    "lng": 77.5907691,
+    "type": "highway",
+    "name": "Shanthaveri Gopalagowda Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0597174,
+    "lng": 77.6481941,
+    "type": "market",
+    "name": "Shega",
+    "name_en": null
+  },
+  {
+    "lat": 13.0123571,
+    "lng": 77.5537277,
+    "type": "market",
+    "name": "Shell",
+    "name_en": null
+  },
+  {
+    "lat": 12.9822063,
+    "lng": 77.7518047,
+    "type": "market",
+    "name": "Shell Petrol Pump Hope Farm",
+    "name_en": null
+  },
+  {
+    "lat": 13.1000574,
+    "lng": 77.5889958,
+    "type": "highway",
+    "name": "Shesharipuram College Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9878513,
+    "lng": 77.5499154,
+    "type": "highway",
+    "name": "Shivanahalli Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.9662252,
+    "lng": 77.6068031,
+    "type": "highway",
+    "name": "Shoolay Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8001301,
+    "lng": 77.5775253,
+    "type": "market",
+    "name": "Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 13.0254139,
+    "lng": 77.6305274,
+    "type": "highway",
+    "name": "Sidappa Reddy Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9720542,
+    "lng": 77.5940228,
+    "type": "highway",
+    "name": "Siddalingaiah Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8455036,
+    "lng": 77.6615775,
+    "type": "highway",
+    "name": "Siemens",
+    "name_en": null
+  },
+  {
+    "lat": 12.9328451,
+    "lng": 77.4881202,
+    "type": "highway",
+    "name": "Sir M Vishweshwaria Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9612568,
+    "lng": 77.5592228,
+    "type": "highway",
+    "name": "Sirsi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9739534,
+    "lng": 77.5770485,
+    "type": "market",
+    "name": "SJR Kalpana Mall",
+    "name_en": null
+  },
+  {
+    "lat": 13.016985,
+    "lng": 77.659056,
+    "type": "market",
+    "name": "Smart Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 12.930094,
+    "lng": 77.6012496,
+    "type": "market",
+    "name": "Spar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9614234,
+    "lng": 77.6358964,
+    "type": "highway",
+    "name": "Sri Attama Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.971622,
+    "lng": 77.6068092,
+    "type": "highway",
+    "name": "St. Patrick's Square",
+    "name_en": null
+  },
+  {
+    "lat": 12.9976254,
+    "lng": 77.5502883,
+    "type": "highway",
+    "name": "Star Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9899777,
+    "lng": 77.5719577,
+    "type": "highway",
+    "name": "Subhash Nagar Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9889531,
+    "lng": 77.5740643,
+    "type": "highway",
+    "name": "Swastik Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9437077,
+    "lng": 77.5737925,
+    "type": "highway",
+    "name": "Tagore Circle Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.9321987,
+    "lng": 77.7377486,
+    "type": "highway",
+    "name": "Tarzan Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9750505,
+    "lng": 77.548396,
+    "type": "highway",
+    "name": "Toll Gate Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9638128,
+    "lng": 77.5852055,
+    "type": "highway",
+    "name": "Town Hall Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9726045,
+    "lng": 77.619715,
+    "type": "highway",
+    "name": "Trinity Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9866578,
+    "lng": 77.5888312,
+    "type": "highway",
+    "name": "Ubhayakar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9165667,
+    "lng": 77.6100871,
+    "type": "highway",
+    "name": "Udupi Garden Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9520195,
+    "lng": 77.4999203,
+    "type": "highway",
+    "name": "Ullal Junction Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.948266,
+    "lng": 77.5737469,
+    "type": "highway",
+    "name": "Vanivilas Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.956752,
+    "lng": 77.745298,
+    "type": "highway",
+    "name": "Varthur Kodi",
+    "name_en": null
+  },
+  {
+    "lat": 13.0421817,
+    "lng": 77.6135791,
+    "type": "highway",
+    "name": "Veerannapalya Flyover",
+    "name_en": null
+  },
+  {
+    "lat": 12.9556742,
+    "lng": 77.699565,
+    "type": "market",
+    "name": "Vinayaka Theatre",
+    "name_en": null
+  },
+  {
+    "lat": 12.9574639,
+    "lng": 77.7451047,
+    "type": "market",
+    "name": "Virginia Mall",
+    "name_en": null
+  },
+  {
+    "lat": 12.9787025,
+    "lng": 77.6405335,
+    "type": "market",
+    "name": "Walk In Street",
+    "name_en": null
+  },
+  {
+    "lat": 12.9737557,
+    "lng": 77.6139025,
+    "type": "highway",
+    "name": "Webbs Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.8390377,
+    "lng": 77.6589291,
+    "type": "highway",
+    "name": "Wipro",
+    "name_en": null
+  },
+  {
+    "lat": 13.0935072,
+    "lng": 77.5183826,
+    "type": "highway",
+    "name": "100 Feet Road",
+    "name_en": null
+  },
+  {
+    "lat": 13.0208305,
+    "lng": 77.5630682,
+    "type": "market",
+    "name": "Aegis Autogas",
+    "name_en": null
+  },
+  {
+    "lat": 13.0509844,
+    "lng": 77.5289276,
+    "type": "market",
+    "name": "AFWWA Shopping Complex",
+    "name_en": null
+  },
+  {
+    "lat": 12.9727292,
+    "lng": 77.5998896,
+    "type": "market",
+    "name": "Airlines",
+    "name_en": null
+  },
+  {
+    "lat": 12.9816319,
+    "lng": 77.6080862,
+    "type": "highway",
+    "name": "Alice Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9765874,
+    "lng": 77.6018308,
+    "type": "highway",
+    "name": "Anil Kumble Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9401743,
+    "lng": 77.5773055,
+    "type": "highway",
+    "name": "Arumugam Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9436955,
+    "lng": 77.5852245,
+    "type": "highway",
+    "name": "Ashoka Pillar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0978044,
+    "lng": 77.5670417,
+    "type": "highway",
+    "name": "Attur Elephant Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9348524,
+    "lng": 77.5738209,
+    "type": "highway",
+    "name": "Balappa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0064613,
+    "lng": 77.5787694,
+    "type": "highway",
+    "name": "Bashyam Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0056588,
+    "lng": 77.5651581,
+    "type": "highway",
+    "name": "Chitrapur Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8762874,
+    "lng": 77.6104403,
+    "type": "market",
+    "name": "DMart",
+    "name_en": null
+  },
+  {
+    "lat": 13.0902657,
+    "lng": 77.5567514,
+    "type": "highway",
+    "name": "Doddabettahalli Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9927311,
+    "lng": 77.6097225,
+    "type": "highway",
+    "name": "Father Servanton Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9196505,
+    "lng": 77.6128996,
+    "type": "highway",
+    "name": "Gangothri Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.032018,
+    "lng": 77.6218165,
+    "type": "highway",
+    "name": "Govindapura Cross",
+    "name_en": null
+  },
+  {
+    "lat": 13.0663726,
+    "lng": 77.6407786,
+    "type": "highway",
+    "name": "Hanumantha Gowda Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9879662,
+    "lng": 77.53746,
+    "type": "highway",
+    "name": "Havanur Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9147908,
+    "lng": 77.5855589,
+    "type": "market",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 13.093924,
+    "lng": 77.5824217,
+    "type": "market",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 13.0978239,
+    "lng": 77.5637644,
+    "type": "market",
+    "name": "Indian Oil",
+    "name_en": null
+  },
+  {
+    "lat": 12.9109641,
+    "lng": 77.5784044,
+    "type": "highway",
+    "name": "Indira Gandhi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.930224,
+    "lng": 77.5841335,
+    "type": "market",
+    "name": "Janatha Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 13.0069661,
+    "lng": 77.5818858,
+    "type": "market",
+    "name": "Janatha Bazaar Park",
+    "name_en": null
+  },
+  {
+    "lat": 13.0860311,
+    "lng": 77.555532,
+    "type": "highway",
+    "name": "Jelly Machine",
+    "name_en": null
+  },
+  {
+    "lat": 13.0144683,
+    "lng": 77.6357852,
+    "type": "highway",
+    "name": "Kammanahalli Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9378294,
+    "lng": 77.5679107,
+    "type": "highway",
+    "name": "Katteballaga Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9817159,
+    "lng": 77.6230954,
+    "type": "highway",
+    "name": "Kensington Oval Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9844651,
+    "lng": 77.5822777,
+    "type": "highway",
+    "name": "KM Nanjappa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.1035624,
+    "lng": 77.6163437,
+    "type": "highway",
+    "name": "Kogilu Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0140441,
+    "lng": 77.6393104,
+    "type": "highway",
+    "name": "Kullappa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9461847,
+    "lng": 77.5879678,
+    "type": "highway",
+    "name": "Lalbagh Siddapura Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9482897,
+    "lng": 77.5799808,
+    "type": "highway",
+    "name": "Lalbagh West Gate",
+    "name_en": null
+  },
+  {
+    "lat": 12.9766336,
+    "lng": 77.5992399,
+    "type": "highway",
+    "name": "Mahatma Gandhi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.037016,
+    "lng": 77.5659374,
+    "type": "highway",
+    "name": "MH Chandrappa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9444293,
+    "lng": 77.6028346,
+    "type": "highway",
+    "name": "MICO Factory Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9870269,
+    "lng": 77.6195683,
+    "type": "highway",
+    "name": "Mother Teresa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.055948,
+    "lng": 77.5572743,
+    "type": "highway",
+    "name": "Nagaland Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.998216,
+    "lng": 77.5530632,
+    "type": "highway",
+    "name": "Navarang Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.8599454,
+    "lng": 77.7917602,
+    "type": "market",
+    "name": "Nayara petrol",
+    "name_en": null
+  },
+  {
+    "lat": 12.9809824,
+    "lng": 77.6157065,
+    "type": "highway",
+    "name": "Neelakantan Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9882074,
+    "lng": 77.5771391,
+    "type": "highway",
+    "name": "Nehru Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9682696,
+    "lng": 77.6061806,
+    "type": "highway",
+    "name": "Old Police Station Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9264087,
+    "lng": 77.5145077,
+    "type": "highway",
+    "name": "Pattanagere Jayanna Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0199145,
+    "lng": 77.6923907,
+    "type": "market",
+    "name": "Peoples Mart",
+    "name_en": null
+  },
+  {
+    "lat": 13.0086129,
+    "lng": 77.6132408,
+    "type": "highway",
+    "name": "Periyar Nagara Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0200004,
+    "lng": 77.6745024,
+    "type": "highway",
+    "name": "Raghavendra Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9799777,
+    "lng": 77.5538143,
+    "type": "highway",
+    "name": "Rajaji Nagar 6th Block Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9366614,
+    "lng": 77.5850758,
+    "type": "highway",
+    "name": "Rani Sarala Devi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9523155,
+    "lng": 77.5768156,
+    "type": "highway",
+    "name": "Sajjan Rao Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9199419,
+    "lng": 77.6513264,
+    "type": "market",
+    "name": "Samahita Fuelling Station",
+    "name_en": null
+  },
+  {
+    "lat": 12.9757609,
+    "lng": 77.538553,
+    "type": "highway",
+    "name": "Sarvagna School Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9993698,
+    "lng": 77.5410845,
+    "type": "highway",
+    "name": "Shankar Mutt Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.098047,
+    "lng": 77.5657668,
+    "type": "market",
+    "name": "Shell",
+    "name_en": null
+  },
+  {
+    "lat": 12.9864829,
+    "lng": 77.5796937,
+    "type": "highway",
+    "name": "Shivananda Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9828951,
+    "lng": 77.6130081,
+    "type": "highway",
+    "name": "Shree Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9916988,
+    "lng": 77.6145058,
+    "type": "highway",
+    "name": "Shri TRA Thumboo Chetty Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9833097,
+    "lng": 77.5603325,
+    "type": "highway",
+    "name": "SJRC Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9730413,
+    "lng": 77.6012769,
+    "type": "highway",
+    "name": "St. Mark's Circle Plaza",
+    "name_en": null
+  },
+  {
+    "lat": 12.9730423,
+    "lng": 77.6012958,
+    "type": "highway",
+    "name": "St. Marks Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9232482,
+    "lng": 77.6122397,
+    "type": "market",
+    "name": "Swaraj Hyper Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.0162828,
+    "lng": 77.5914472,
+    "type": "highway",
+    "name": "Tagore Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0977152,
+    "lng": 77.5629097,
+    "type": "highway",
+    "name": "Tirumala Daba",
+    "name_en": null
+  },
+  {
+    "lat": 13.0486685,
+    "lng": 77.5575653,
+    "type": "highway",
+    "name": "Visveswaraya Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.008272,
+    "lng": 77.5544208,
+    "type": "highway",
+    "name": "Vivekananda College Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9467501,
+    "lng": 77.5300455,
+    "type": "highway",
+    "name": "A: Nayandahalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9244212,
+    "lng": 77.6503383,
+    "type": "highway",
+    "name": "Agara",
+    "name_en": null
+  },
+  {
+    "lat": 12.9575968,
+    "lng": 77.5189881,
+    "type": "highway",
+    "name": "Akshaya Nethralaya, Nagarabhavi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.114707,
+    "lng": 77.5789749,
+    "type": "highway",
+    "name": "Anantapura Gate",
+    "name_en": null
+  },
+  {
+    "lat": 12.716902,
+    "lng": 77.7000867,
+    "type": "highway",
+    "name": "Anekal Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9273387,
+    "lng": 77.5769552,
+    "type": "highway",
+    "name": "Avarekalu Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9418308,
+    "lng": 77.5249779,
+    "type": "highway",
+    "name": "B: Nayandahalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9568148,
+    "lng": 77.7433686,
+    "type": "highway",
+    "name": "Bakes n More",
+    "name_en": null
+  },
+  {
+    "lat": 12.9561298,
+    "lng": 77.7309743,
+    "type": "highway",
+    "name": "Balaji Layout",
+    "name_en": null
+  },
+  {
+    "lat": 12.9918092,
+    "lng": 77.6019113,
+    "type": "market",
+    "name": "Bamboo Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9358214,
+    "lng": 77.6012679,
+    "type": "highway",
+    "name": "Bangalore Dairy Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8135824,
+    "lng": 77.5810195,
+    "type": "highway",
+    "name": "Bannerughatta Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.1029839,
+    "lng": 77.5973771,
+    "type": "market",
+    "name": "Bazaar Road",
+    "name_en": null
+  },
+  {
+    "lat": 12.9440023,
+    "lng": 77.6083901,
+    "type": "market",
+    "name": "Bazaar Street",
+    "name_en": null
+  },
+  {
+    "lat": 13.0434865,
+    "lng": 77.5584517,
+    "type": "highway",
+    "name": "BEL Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0514021,
+    "lng": 77.5522068,
+    "type": "market",
+    "name": "BEL Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.1016985,
+    "lng": 77.6347868,
+    "type": "highway",
+    "name": "Bellahalli Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.9356132,
+    "lng": 77.6015627,
+    "type": "highway",
+    "name": "Bengaluru Dairy Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.987908,
+    "lng": 77.7317832,
+    "type": "market",
+    "name": "Big Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9882001,
+    "lng": 77.7311874,
+    "type": "market",
+    "name": "Big Bazar",
+    "name_en": null
+  },
+  {
+    "lat": 12.9256478,
+    "lng": 77.6250965,
+    "type": "highway",
+    "name": "Big Guys: Wings & More",
+    "name_en": null
+  },
+  {
+    "lat": 12.9608144,
+    "lng": 77.5119092,
+    "type": "highway",
+    "name": "Big Guys: Wings & More",
+    "name_en": null
+  },
+  {
+    "lat": 13.1522343,
+    "lng": 77.5689309,
+    "type": "highway",
+    "name": "Big Guys: Wings & More",
+    "name_en": null
+  },
+  {
+    "lat": 12.9579579,
+    "lng": 77.6358378,
+    "type": "highway",
+    "name": "BR Ambedkar Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9642875,
+    "lng": 77.5699161,
+    "type": "highway",
+    "name": "Briand Square",
+    "name_en": null
+  },
+  {
+    "lat": 13.083915,
+    "lng": 77.6363399,
+    "type": "highway",
+    "name": "Champaran Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9105186,
+    "lng": 77.3696985,
+    "type": "highway",
+    "name": "Chandrappa Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9101139,
+    "lng": 77.3728129,
+    "type": "highway",
+    "name": "Chandrappa Circle Aralimara",
+    "name_en": null
+  },
+  {
+    "lat": 12.8022965,
+    "lng": 77.7047382,
+    "type": "highway",
+    "name": "Chandrapura Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9147905,
+    "lng": 77.6760749,
+    "type": "highway",
+    "name": "Chat & More",
+    "name_en": null
+  },
+  {
+    "lat": 12.977344,
+    "lng": 77.622916,
+    "type": "highway",
+    "name": "Check Modu",
+    "name_en": null
+  },
+  {
+    "lat": 12.7113642,
+    "lng": 77.6994895,
+    "type": "highway",
+    "name": "Chowdareddy Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9659714,
+    "lng": 77.6252145,
+    "type": "highway",
+    "name": "Command Hospital Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9667074,
+    "lng": 77.5880067,
+    "type": "highway",
+    "name": "Corporation Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9684037,
+    "lng": 77.5894846,
+    "type": "highway",
+    "name": "Corporation Circle (Cubbon Park)",
+    "name_en": null
+  },
+  {
+    "lat": 12.9647847,
+    "lng": 77.5879442,
+    "type": "highway",
+    "name": "Corporation, Mission Road (Towards Subbiah Circle)",
+    "name_en": null
+  },
+  {
+    "lat": 12.9275729,
+    "lng": 77.5470424,
+    "type": "highway",
+    "name": "Curtains N More",
+    "name_en": null
+  },
+  {
+    "lat": 12.9464971,
+    "lng": 77.5294911,
+    "type": "highway",
+    "name": "D: Nayandahalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9356855,
+    "lng": 77.6012737,
+    "type": "highway",
+    "name": "Dairy circle (towards lakkasandra)",
+    "name_en": null
+  },
+  {
+    "lat": 12.8830212,
+    "lng": 77.7525549,
+    "type": "highway",
+    "name": "Dommasandra Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8348763,
+    "lng": 77.7849694,
+    "type": "highway",
+    "name": "Dr. bR Amedkar Circle Billapura Gate",
+    "name_en": null
+  },
+  {
+    "lat": 13.1844012,
+    "lng": 77.7155513,
+    "type": "highway",
+    "name": "Dynamatic Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9817513,
+    "lng": 77.5964389,
+    "type": "highway",
+    "name": "E: Prestige Minsk Square",
+    "name_en": null
+  },
+  {
+    "lat": 12.9383886,
+    "lng": 77.63313,
+    "type": "highway",
+    "name": "Ejipura Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9831817,
+    "lng": 77.6927116,
+    "type": "highway",
+    "name": "EMC square",
+    "name_en": null
+  },
+  {
+    "lat": 13.0036029,
+    "lng": 77.6229833,
+    "type": "highway",
+    "name": "Epics Dress Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9656756,
+    "lng": 77.6044993,
+    "type": "highway",
+    "name": "Evolve light square",
+    "name_en": null
+  },
+  {
+    "lat": 12.9799643,
+    "lng": 77.5747326,
+    "type": "highway",
+    "name": "Foto Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9685771,
+    "lng": 77.5991156,
+    "type": "highway",
+    "name": "Founder's Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9289676,
+    "lng": 77.7395354,
+    "type": "highway",
+    "name": "Fresh Meat and More",
+    "name_en": null
+  },
+  {
+    "lat": 12.9400923,
+    "lng": 77.7468721,
+    "type": "highway",
+    "name": "Gandhi Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0563105,
+    "lng": 77.5463255,
+    "type": "highway",
+    "name": "Gangamma Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9121941,
+    "lng": 77.6382957,
+    "type": "highway",
+    "name": "General Bipin Rawat Circle Memorial",
+    "name_en": null
+  },
+  {
+    "lat": 13.0290733,
+    "lng": 77.53987,
+    "type": "highway",
+    "name": "Gorguntepalaya Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.8527635,
+    "lng": 77.5879598,
+    "type": "highway",
+    "name": "Gottigere NICE Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9205751,
+    "lng": 77.6002099,
+    "type": "highway",
+    "name": "Gurappana Palya Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9603655,
+    "lng": 77.6671609,
+    "type": "market",
+    "name": "HAL Market Side road",
+    "name_en": null
+  },
+  {
+    "lat": 13.0277951,
+    "lng": 77.6327527,
+    "type": "highway",
+    "name": "Hennur Cross",
+    "name_en": null
+  },
+  {
+    "lat": 13.0276331,
+    "lng": 77.63229,
+    "type": "highway",
+    "name": "Hennur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9923439,
+    "lng": 77.7162959,
+    "type": "highway",
+    "name": "Hoodi Circle Bus Stop",
+    "name_en": null
+  },
+  {
+    "lat": 13.019412,
+    "lng": 77.6559283,
+    "type": "highway",
+    "name": "Horamavu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9306844,
+    "lng": 77.5430415,
+    "type": "highway",
+    "name": "Hosakerehalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9320718,
+    "lng": 77.6131003,
+    "type": "highway",
+    "name": "Hosur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9246881,
+    "lng": 77.4852147,
+    "type": "highway",
+    "name": "Hoysala Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9672375,
+    "lng": 77.5877704,
+    "type": "highway",
+    "name": "Hudson Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.8816172,
+    "lng": 77.5960389,
+    "type": "highway",
+    "name": "Hulimavu Gate",
+    "name_en": null
+  },
+  {
+    "lat": 12.9206601,
+    "lng": 77.6651968,
+    "type": "highway",
+    "name": "Iblur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.960682,
+    "lng": 77.7155172,
+    "type": "highway",
+    "name": "Indoori Junction",
+    "name_en": null
+  },
+  {
+    "lat": 13.0398882,
+    "lng": 77.5183596,
+    "type": "highway",
+    "name": "Jalahalli Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.92827,
+    "lng": 77.5458707,
+    "type": "market",
+    "name": "Janatha Bazaar",
+    "name_en": null
+  },
+  {
+    "lat": 12.8923153,
+    "lng": 77.5981397,
+    "type": "highway",
+    "name": "Juice Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9394213,
+    "lng": 77.6951897,
+    "type": "highway",
+    "name": "Kadubeesanahalli Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 12.9894093,
+    "lng": 77.5926945,
+    "type": "highway",
+    "name": "Kalpana Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0259411,
+    "lng": 77.6369476,
+    "type": "highway",
+    "name": "Kalyananagara Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.9514136,
+    "lng": 77.5905143,
+    "type": "highway",
+    "name": "Kengal Hanumanthaiah Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9798874,
+    "lng": 77.5710872,
+    "type": "highway",
+    "name": "Khodays Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9142936,
+    "lng": 77.4814653,
+    "type": "highway",
+    "name": "Kommaghatta Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.961253,
+    "lng": 77.5749819,
+    "type": "market",
+    "name": "KR Market",
+    "name_en": null
+  },
+  {
+    "lat": 12.963972,
+    "lng": 77.5788818,
+    "type": "market",
+    "name": "KR Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.0084392,
+    "lng": 77.6952928,
+    "type": "market",
+    "name": "KR Pura Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.0126685,
+    "lng": 77.6967242,
+    "type": "market",
+    "name": "KR Puram Market road",
+    "name_en": null
+  },
+  {
+    "lat": 13.0171557,
+    "lng": 77.6961414,
+    "type": "market",
+    "name": "KR Puram Market road",
+    "name_en": null
+  },
+  {
+    "lat": 12.9639785,
+    "lng": 77.5766596,
+    "type": "market",
+    "name": "Krishnarajendra Market",
+    "name_en": null
+  },
+  {
+    "lat": 13.0446478,
+    "lng": 77.5624386,
+    "type": "highway",
+    "name": "Kuvempu Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.0436959,
+    "lng": 77.561171,
+    "type": "highway",
+    "name": "Kuvempu Underpass",
+    "name_en": null
+  },
+  {
+    "lat": 13.0447767,
+    "lng": 77.392639,
+    "type": "highway",
+    "name": "Lakkenahalli Junction Sondekoppa Road",
+    "name_en": null
+  },
+  {
+    "lat": 13.0921067,
+    "lng": 77.5339812,
+    "type": "highway",
+    "name": "Lakshmipura Cross",
+    "name_en": null
+  },
+  {
+    "lat": 12.9767664,
+    "lng": 77.5858556,
+    "type": "highway",
+    "name": "Maharani College, KR Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9969892,
+    "lng": 77.5715225,
+    "type": "highway",
+    "name": "Malleswaram Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.990554,
+    "lng": 77.5716647,
+    "type": "highway",
+    "name": "Mantri Square Metro Station",
+    "name_en": null
+  },
+  {
+    "lat": 13.0119288,
+    "lng": 77.5691035,
+    "type": "highway",
+    "name": "Maramma Circle",
+    "name_en": null
+  },
+  {
+    "lat": 13.2228954,
+    "lng": 77.5496423,
+    "type": "highway",
+    "name": "Marasandra Circle",
+    "name_en": null
+  },
+  {
+    "lat": 12.9629068,
+    "lng": 77.5758015,
+    "type": "attraction",
+    "name": "Bangalore Fort",
+    "name_en": null
+  },
+  {
+    "lat": 12.9688354,
+    "lng": 77.6115206,
+    "type": "attraction",
+    "name": "Karnataka State Football Association Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 13.0433486,
+    "lng": 77.6101459,
+    "type": "park",
+    "name": "Lumbini Gardens",
+    "name_en": null
+  },
+  {
+    "lat": 12.9740955,
+    "lng": 77.6107063,
+    "type": "attraction",
+    "name": "Mayo Hall",
+    "name_en": null
+  },
+  {
+    "lat": 12.9688267,
+    "lng": 77.5912714,
+    "type": "attraction",
+    "name": "Sree Kanteerava Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.9764987,
+    "lng": 77.5986014,
+    "type": "attraction",
+    "name": "Bangalore Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 12.9504783,
+    "lng": 77.5838794,
+    "type": "park",
+    "name": "Fossilized Tree",
+    "name_en": null
+  },
+  {
+    "lat": 12.9803462,
+    "lng": 77.5971833,
+    "type": "attraction",
+    "name": "Statue of Edward VII",
+    "name_en": null
+  },
+  {
+    "lat": 12.9424803,
+    "lng": 77.569411,
+    "type": "park",
+    "name": "Bugle Rock Park",
+    "name_en": null
+  },
+  {
+    "lat": 12.9745706,
+    "lng": 77.5924371,
+    "type": "park",
+    "name": "Cubbon Park",
+    "name_en": null
+  },
+  {
+    "lat": 12.9768621,
+    "lng": 77.598791,
+    "type": "attraction",
+    "name": "Queen Victoria",
+    "name_en": null
+  },
+  {
+    "lat": 12.9788223,
+    "lng": 77.5995927,
+    "type": "attraction",
+    "name": "M Chinnaswamy Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.959334,
+    "lng": 77.6051987,
+    "type": "attraction",
+    "name": "Sir Mirza Ismail Tomb",
+    "name_en": null
+  },
+  {
+    "lat": 13.0913077,
+    "lng": 77.6350072,
+    "type": "attraction",
+    "name": "Samprasiddhi Sports Estadio",
+    "name_en": null
+  },
+  {
+    "lat": 12.9374717,
+    "lng": 77.5595265,
+    "type": "attraction",
+    "name": "Donkana Field",
+    "name_en": null
+  },
+  {
+    "lat": 12.9750573,
+    "lng": 77.5967481,
+    "type": "attraction",
+    "name": "HAL Marut HF-24",
+    "name_en": null
+  },
+  {
+    "lat": 12.9752168,
+    "lng": 77.5945636,
+    "type": "attraction",
+    "name": "Karnataka State Lawn Tennis Association - KSLTA",
+    "name_en": null
+  },
+  {
+    "lat": 12.9434901,
+    "lng": 77.6227982,
+    "type": "attraction",
+    "name": "Koramangala Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 13.0060977,
+    "lng": 77.5747036,
+    "type": "attraction",
+    "name": "Malleshwaram Indoor Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 13.1012947,
+    "lng": 77.5803923,
+    "type": "attraction",
+    "name": "RWF Colony Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.9775956,
+    "lng": 77.6322341,
+    "type": "attraction",
+    "name": "FiveM aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 12.8060404,
+    "lng": 77.5383898,
+    "type": "attraction",
+    "name": "Thottikallu falls",
+    "name_en": null
+  },
+  {
+    "lat": 12.9275359,
+    "lng": 77.5552323,
+    "type": "attraction",
+    "name": "Basket ball, shuttle court",
+    "name_en": null
+  },
+  {
+    "lat": 12.9656369,
+    "lng": 77.506357,
+    "type": "attraction",
+    "name": "Dr. AIT College Ground",
+    "name_en": null
+  },
+  {
+    "lat": 12.961635,
+    "lng": 77.6006438,
+    "type": "attraction",
+    "name": "Hockey Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 13.0482186,
+    "lng": 77.5432137,
+    "type": "attraction",
+    "name": "M.K Mathulla Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.8963439,
+    "lng": 77.4969521,
+    "type": "attraction",
+    "name": "SJBIT Ground",
+    "name_en": null
+  },
+  {
+    "lat": 12.9520485,
+    "lng": 77.5774243,
+    "type": "attraction",
+    "name": "Kota Venkataramana Swamy Temple",
+    "name_en": null
+  },
+  {
+    "lat": 12.8638253,
+    "lng": 77.5533518,
+    "type": "attraction",
+    "name": "Aqua Lounge",
+    "name_en": null
+  },
+  {
+    "lat": 12.9773702,
+    "lng": 77.5696358,
+    "type": "attraction",
+    "name": "Aquatic Kingdom",
+    "name_en": null
+  },
+  {
+    "lat": 12.9770418,
+    "lng": 77.6328323,
+    "type": "attraction",
+    "name": "Aquaverse",
+    "name_en": null
+  },
+  {
+    "lat": 12.8941884,
+    "lng": 77.6042025,
+    "type": "attraction",
+    "name": "IIM-B Playground",
+    "name_en": null
+  },
+  {
+    "lat": 12.9433516,
+    "lng": 77.594709,
+    "type": "attraction",
+    "name": "Tropical Sea Angels",
+    "name_en": null
   }
 ]

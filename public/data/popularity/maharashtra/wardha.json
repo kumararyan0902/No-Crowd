@@ -166,5 +166,82 @@
     "lat": 20.7387365,
     "lng": 78.596775,
     "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 20.7444922,
+    "lng": 78.6093207,
+    "popularity": 3
+  },
+  {
+    "name": "Arvi Naka Chowk",
+    "type": "highway",
+    "lat": 20.7543352,
+    "lng": 78.6016181,
+    "popularity": 3
+  },
+  {
+    "name": "Bajaj Chowk",
+    "type": "highway",
+    "lat": 20.7356563,
+    "lng": 78.5985383,
+    "popularity": 2
+  },
+  {
+    "name": "Chhatrapati Chowk",
+    "type": "highway",
+    "lat": 20.7233656,
+    "lng": 78.579655,
+    "popularity": 2
+  },
+  {
+    "name": "Chudiwale Chowk",
+    "type": "highway",
+    "lat": 20.7382696,
+    "lng": 78.60105,
+    "popularity": 2
+  },
+  {
+    "name": "Netaji Chowk",
+    "type": "highway",
+    "lat": 20.7385625,
+    "lng": 78.6030377,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Chowk",
+    "type": "highway",
+    "lat": 20.7465194,
+    "lng": 78.6025222,
+    "popularity": 1
+  },
+  {
+    "name": "Dhuniwale math Chowk",
+    "type": "highway",
+    "lat": 20.7531009,
+    "lng": 78.6131756,
+    "popularity": 1
+  },
+  {
+    "name": "Garjana Chowk",
+    "type": "highway",
+    "lat": 20.742078,
+    "lng": 78.5933758,
+    "popularity": 1
+  },
+  {
+    "name": "Shastri Chowk",
+    "type": "highway",
+    "lat": 20.7344795,
+    "lng": 78.5938114,
+    "popularity": 1
+  },
+  {
+    "name": "Wanjari Chowk",
+    "type": "highway",
+    "lat": 20.741419,
+    "lng": 78.5965962,
+    "popularity": 1
   }
 ]

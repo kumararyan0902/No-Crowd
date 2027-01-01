@@ -222,5 +222,243 @@
     "lat": 26.3237644,
     "lng": 73.6714508,
     "popularity": 1
+  },
+  {
+    "name": "Gole Building Circle",
+    "type": "highway",
+    "lat": 26.2812156,
+    "lng": 73.0145495,
+    "popularity": 3
+  },
+  {
+    "name": "Mandore Road",
+    "type": "highway",
+    "lat": 26.3061664,
+    "lng": 73.0379607,
+    "popularity": 3
+  },
+  {
+    "name": "Mandore Road",
+    "type": "highway",
+    "lat": 26.3484215,
+    "lng": 73.0380783,
+    "popularity": 3
+  },
+  {
+    "name": "Paanchvi Road Circle",
+    "type": "highway",
+    "lat": 26.2806208,
+    "lng": 73.0052055,
+    "popularity": 2
+  },
+  {
+    "name": "Poata Chouraha",
+    "type": "highway",
+    "lat": 26.2939839,
+    "lng": 73.0387291,
+    "popularity": 2
+  },
+  {
+    "name": "Ratanada Circle",
+    "type": "highway",
+    "lat": 26.2714827,
+    "lng": 73.0370985,
+    "popularity": 2
+  },
+  {
+    "name": "Sumer Market",
+    "type": "market",
+    "lat": 26.2945885,
+    "lng": 73.0216826,
+    "popularity": 2
+  },
+  {
+    "name": "Bombay Motors Chohraha",
+    "type": "highway",
+    "lat": 26.2785787,
+    "lng": 72.998855,
+    "popularity": 2
+  },
+  {
+    "name": "Nagori Gate Chauraha",
+    "type": "highway",
+    "lat": 26.3031962,
+    "lng": 73.0330901,
+    "popularity": 2
+  },
+  {
+    "name": "Panch Bati Circle",
+    "type": "highway",
+    "lat": 26.2667098,
+    "lng": 73.0386581,
+    "popularity": 1
+  },
+  {
+    "name": "Residency Road",
+    "type": "highway",
+    "lat": 26.2657932,
+    "lng": 73.028374,
+    "popularity": 1
+  },
+  {
+    "name": "Jalori Gate Circle",
+    "type": "highway",
+    "lat": 26.2843089,
+    "lng": 73.0162238,
+    "popularity": 2
+  },
+  {
+    "name": "Kabutro Ka Chawk",
+    "type": "highway",
+    "lat": 26.2894429,
+    "lng": 73.0170091,
+    "popularity": 2
+  },
+  {
+    "name": "kurishi mandi road",
+    "type": "market",
+    "lat": 26.3203401,
+    "lng": 73.0457399,
+    "popularity": 2
+  },
+  {
+    "name": "Osian Market Road",
+    "type": "market",
+    "lat": 26.7291277,
+    "lng": 72.9046522,
+    "popularity": 1
+  },
+  {
+    "name": "R.T.O. Circle",
+    "type": "highway",
+    "lat": 26.3060558,
+    "lng": 73.0620834,
+    "popularity": 1
+  },
+  {
+    "name": "Tripolia Market",
+    "type": "market",
+    "lat": 26.2931725,
+    "lng": 73.0207795,
+    "popularity": 1
+  },
+  {
+    "name": "Dev Nagar Circle",
+    "type": "highway",
+    "lat": 26.2682874,
+    "lng": 72.9885567,
+    "popularity": 1
+  },
+  {
+    "name": "Mahavir Circle",
+    "type": "highway",
+    "lat": 26.2703619,
+    "lng": 73.0030717,
+    "popularity": 1
+  },
+  {
+    "name": "Shubash Chowk",
+    "type": "highway",
+    "lat": 26.2774573,
+    "lng": 73.0305195,
+    "popularity": 1
+  },
+  {
+    "name": "Stepwell Square",
+    "type": "highway",
+    "lat": 26.2971193,
+    "lng": 73.0230268,
+    "popularity": 1
+  },
+  {
+    "name": "Kamla Mehta Circle",
+    "type": "highway",
+    "lat": 26.2660178,
+    "lng": 73.0335338,
+    "popularity": 1
+  },
+  {
+    "name": "Amritsari Naan Junction",
+    "type": "highway",
+    "lat": 26.2622691,
+    "lng": 73.0037064,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagavan Parashuram Circle",
+    "type": "highway",
+    "lat": 26.266922,
+    "lng": 72.9815713,
+    "popularity": 1
+  },
+  {
+    "name": "Gundi Ka Mohalla",
+    "type": "highway",
+    "lat": 26.2965687,
+    "lng": 73.0146454,
+    "popularity": 1
+  },
+  {
+    "name": "Katla Bazar",
+    "type": "market",
+    "lat": 26.2920819,
+    "lng": 73.0135631,
+    "popularity": 1
+  },
+  {
+    "name": "Matki choraha",
+    "type": "highway",
+    "lat": 26.3044738,
+    "lng": 73.0521658,
+    "popularity": 1
+  },
+  {
+    "name": "Pyare Mohan Chauraha",
+    "type": "highway",
+    "lat": 26.2660222,
+    "lng": 72.9868067,
+    "popularity": 1
+  },
+  {
+    "name": "Sardar Dhaan Mandi",
+    "type": "market",
+    "lat": 26.2949253,
+    "lng": 73.0224419,
+    "popularity": 1
+  },
+  {
+    "name": "Shastri Circle",
+    "type": "highway",
+    "lat": 26.2621564,
+    "lng": 73.0047403,
+    "popularity": 1
+  },
+  {
+    "name": "Umaid Chowk",
+    "type": "highway",
+    "lat": 26.2984593,
+    "lng": 73.0240387,
+    "popularity": 1
+  },
+  {
+    "name": "way of mandi",
+    "type": "market",
+    "lat": 26.3213812,
+    "lng": 73.0474622,
+    "popularity": 1
+  },
+  {
+    "name": "Barkatullah\nKhan\nStadium",
+    "type": "attraction",
+    "lat": 26.2738771,
+    "lng": 73.0014679,
+    "popularity": 3
+  },
+  {
+    "name": "Purana Stadium",
+    "type": "attraction",
+    "lat": 26.2905267,
+    "lng": 73.0298829,
+    "popularity": 2
   }
 ]

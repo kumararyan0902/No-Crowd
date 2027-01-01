@@ -166,5 +166,250 @@
     "lat": 18.3484772,
     "lng": 76.8686563,
     "popularity": 1
+  },
+  {
+    "name": "Ambajogai-Latur Road",
+    "type": "highway",
+    "lat": 18.4176926,
+    "lng": 76.5704098,
+    "popularity": 3
+  },
+  {
+    "name": "Ganj Golai Market",
+    "type": "market",
+    "lat": 18.399488,
+    "lng": 76.5843513,
+    "popularity": 3
+  },
+  {
+    "name": "Mahatma Basweshwar Chowk",
+    "type": "highway",
+    "lat": 18.3862373,
+    "lng": 76.5809656,
+    "popularity": 3
+  },
+  {
+    "name": "Mahatma Gandhi Chowk",
+    "type": "highway",
+    "lat": 18.3992336,
+    "lng": 76.5776888,
+    "popularity": 3
+  },
+  {
+    "name": "parmarth varkari shikshan trust",
+    "type": "market",
+    "lat": 18.6089209,
+    "lng": 76.5200038,
+    "popularity": 2
+  },
+  {
+    "name": "MDR11",
+    "type": "highway",
+    "lat": 18.2005231,
+    "lng": 76.6418736,
+    "popularity": 1
+  },
+  {
+    "name": "Ambedkar Chowk",
+    "type": "highway",
+    "lat": 18.4004543,
+    "lng": 76.5906253,
+    "popularity": 2
+  },
+  {
+    "name": "Ausa Road",
+    "type": "highway",
+    "lat": 18.3825528,
+    "lng": 76.5594968,
+    "popularity": 2
+  },
+  {
+    "name": "Babhalgaon Naka",
+    "type": "highway",
+    "lat": 18.3987296,
+    "lng": 76.6017253,
+    "popularity": 2
+  },
+  {
+    "name": "Basveshwar Chowk",
+    "type": "highway",
+    "lat": 18.3862519,
+    "lng": 76.5809591,
+    "popularity": 2
+  },
+  {
+    "name": "Chattrapati Shivaji Maharaj Chowk Udgir",
+    "type": "highway",
+    "lat": 18.3873894,
+    "lng": 77.1186657,
+    "popularity": 2
+  },
+  {
+    "name": "Ekmat Chowk",
+    "type": "highway",
+    "lat": 18.4084142,
+    "lng": 76.540044,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Chowk Police station",
+    "type": "highway",
+    "lat": 18.3999246,
+    "lng": 76.5780864,
+    "popularity": 2
+  },
+  {
+    "name": "Garud Chowk",
+    "type": "highway",
+    "lat": 18.4091941,
+    "lng": 76.6037402,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Chowk",
+    "type": "highway",
+    "lat": 18.3997373,
+    "lng": 76.5813272,
+    "popularity": 2
+  },
+  {
+    "name": "Kanheri Chowk",
+    "type": "highway",
+    "lat": 18.3850922,
+    "lng": 76.5744279,
+    "popularity": 1
+  },
+  {
+    "name": "Market Yard Road",
+    "type": "market",
+    "lat": 18.3919711,
+    "lng": 76.5812613,
+    "popularity": 1
+  },
+  {
+    "name": "More Mangal Karyalaya Garden",
+    "type": "highway",
+    "lat": 18.3913882,
+    "lng": 76.6105084,
+    "popularity": 1
+  },
+  {
+    "name": "Naik Chowk",
+    "type": "highway",
+    "lat": 18.3836004,
+    "lng": 76.5648168,
+    "popularity": 1
+  },
+  {
+    "name": "Sai Naka",
+    "type": "highway",
+    "lat": 18.4177203,
+    "lng": 76.5704151,
+    "popularity": 1
+  },
+  {
+    "name": "Sanvidhan Chowk",
+    "type": "highway",
+    "lat": 18.4051169,
+    "lng": 76.5533009,
+    "popularity": 1
+  },
+  {
+    "name": "Shahu Chowk",
+    "type": "highway",
+    "lat": 18.399048,
+    "lng": 76.5885441,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Chowk",
+    "type": "highway",
+    "lat": 18.3989069,
+    "lng": 76.5635987,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Chowk Police station",
+    "type": "highway",
+    "lat": 18.3997343,
+    "lng": 76.5635933,
+    "popularity": 1
+  },
+  {
+    "name": "Usha Chowk Petrol Pump",
+    "type": "highway",
+    "lat": 18.3932447,
+    "lng": 77.1094738,
+    "popularity": 1
+  },
+  {
+    "name": "Vivekanand Chowk",
+    "type": "highway",
+    "lat": 18.4045612,
+    "lng": 76.5975218,
+    "popularity": 1
+  },
+  {
+    "name": "Vivekanand Chowk Police Station",
+    "type": "highway",
+    "lat": 18.4045404,
+    "lng": 76.5977869,
+    "popularity": 1
+  },
+  {
+    "name": "Chatrapati Shivaji Maharaj Chowk, Sugaon",
+    "type": "highway",
+    "lat": 18.3999453,
+    "lng": 76.732189,
+    "popularity": 1
+  },
+  {
+    "name": "Madhuban & More Supermarket",
+    "type": "highway",
+    "lat": 18.3884344,
+    "lng": 76.5606561,
+    "popularity": 1
+  },
+  {
+    "name": "Rajmata Jijau",
+    "type": "highway",
+    "lat": 18.200528,
+    "lng": 76.6418749,
+    "popularity": 1
+  },
+  {
+    "name": "Renapur Naka Police Chowki",
+    "type": "highway",
+    "lat": 18.4087763,
+    "lng": 76.5673559,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Chowk",
+    "type": "highway",
+    "lat": 18.1990253,
+    "lng": 76.6496859,
+    "popularity": 1
+  },
+  {
+    "name": "Yashoda E Square",
+    "type": "highway",
+    "lat": 18.4087971,
+    "lng": 76.5691057,
+    "popularity": 1
+  },
+  {
+    "name": "District Stadium",
+    "type": "attraction",
+    "lat": 18.394292,
+    "lng": 76.5648966,
+    "popularity": 1
+  },
+  {
+    "name": "District Ground Indoor Stedium",
+    "type": "attraction",
+    "lat": 18.3936776,
+    "lng": 76.5640327,
+    "popularity": 1
   }
 ]

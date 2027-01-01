@@ -75,5 +75,47 @@
     "lat": 24.5392128,
     "lng": 83.9984303,
     "popularity": 1
+  },
+  {
+    "name": "Redma Chowk",
+    "type": "highway",
+    "lat": 24.037585,
+    "lng": 84.0768117,
+    "popularity": 3
+  },
+  {
+    "name": "Shahapur Chowk",
+    "type": "highway",
+    "lat": 24.0273799,
+    "lng": 84.0522325,
+    "popularity": 2
+  },
+  {
+    "name": "Bariya Chowk",
+    "type": "highway",
+    "lat": 24.0572142,
+    "lng": 84.0769954,
+    "popularity": 2
+  },
+  {
+    "name": "Sadik Manzil chowk",
+    "type": "highway",
+    "lat": 24.035881,
+    "lng": 84.0658393,
+    "popularity": 1
+  },
+  {
+    "name": "Bishrampur More",
+    "type": "highway",
+    "lat": 24.2284046,
+    "lng": 83.8997633,
+    "popularity": 1
+  },
+  {
+    "name": "market road 2",
+    "type": "market",
+    "lat": 24.5322741,
+    "lng": 84.0012286,
+    "popularity": 1
   }
 ]

@@ -187,5 +187,19 @@
     "lat": 11.0954023,
     "lng": 79.6435018,
     "popularity": 2
+  },
+  {
+    "name": "Bus stand",
+    "type": "bus_station",
+    "lat": 11.1019284,
+    "lng": 79.6505101,
+    "popularity": 3
+  },
+  {
+    "name": "Market",
+    "type": "market",
+    "lat": 11.1347321,
+    "lng": 79.6434496,
+    "popularity": 1
   }
 ]

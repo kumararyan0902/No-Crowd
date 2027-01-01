@@ -124,5 +124,26 @@
     "lat": 30.1156399,
     "lng": 77.2564866,
     "popularity": 1
+  },
+  {
+    "name": "Jagadhari Chowk",
+    "type": "highway",
+    "lat": 30.1556055,
+    "lng": 77.3110077,
+    "popularity": 3
+  },
+  {
+    "name": "Viswakarma chowk",
+    "type": "highway",
+    "lat": 30.1189941,
+    "lng": 77.2664529,
+    "popularity": 1
+  },
+  {
+    "name": "Tejli Stadium",
+    "type": "attraction",
+    "lat": 30.1337402,
+    "lng": 77.3075989,
+    "popularity": 2
   }
 ]

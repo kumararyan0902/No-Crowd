@@ -166,5 +166,26 @@
     "type": "station",
     "name": "Baghi Ghauspur",
     "name_en": null
+  },
+  {
+    "lat": 24.8770063,
+    "lng": 85.5383902,
+    "type": "highway",
+    "name": "Sadbhavana Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 24.827502,
+    "lng": 85.4166206,
+    "type": "highway",
+    "name": "Mahadev Mod",
+    "name_en": null
+  },
+  {
+    "lat": 24.8744312,
+    "lng": 85.3486617,
+    "type": "highway",
+    "name": "Gopi Mod Hadsa",
+    "name_en": null
   }
 ]

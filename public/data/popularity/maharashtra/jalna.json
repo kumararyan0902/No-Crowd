@@ -103,5 +103,103 @@
     "lat": 19.5829759,
     "lng": 76.2235107,
     "popularity": 1
+  },
+  {
+    "name": "Khwaja Gharib Nawaz Chowk",
+    "type": "highway",
+    "lat": 19.8497485,
+    "lng": 75.8687503,
+    "popularity": 3
+  },
+  {
+    "name": "Mama Chowk",
+    "type": "highway",
+    "lat": 19.8479772,
+    "lng": 75.8980526,
+    "popularity": 3
+  },
+  {
+    "name": "Asai Phata",
+    "type": "highway",
+    "lat": 20.266264,
+    "lng": 75.8892512,
+    "popularity": 2
+  },
+  {
+    "name": "Ghansavangi Phata (Maharana Pratap chouk)",
+    "type": "highway",
+    "lat": 19.5959307,
+    "lng": 75.7920185,
+    "popularity": 2
+  },
+  {
+    "name": "Mahadev Mandir Chauk",
+    "type": "highway",
+    "lat": 19.5809961,
+    "lng": 76.2109185,
+    "popularity": 2
+  },
+  {
+    "name": "Mantha Chouphuli",
+    "type": "highway",
+    "lat": 19.8434767,
+    "lng": 75.9205991,
+    "popularity": 2
+  },
+  {
+    "name": "Railway Station Corner",
+    "type": "highway",
+    "lat": 19.576798,
+    "lng": 76.2135997,
+    "popularity": 1
+  },
+  {
+    "name": "Revgaon Chowk",
+    "type": "highway",
+    "lat": 19.8250433,
+    "lng": 75.8947069,
+    "popularity": 1
+  },
+  {
+    "name": "Sai Baba Mandir Corner",
+    "type": "highway",
+    "lat": 19.5826278,
+    "lng": 76.223899,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Chowk",
+    "type": "highway",
+    "lat": 19.8442908,
+    "lng": 75.905788,
+    "popularity": 1
+  },
+  {
+    "name": "Netaji Subhash Chowk",
+    "type": "highway",
+    "lat": 19.84523,
+    "lng": 75.8964279,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Nagar Corner",
+    "type": "highway",
+    "lat": 19.5846402,
+    "lng": 76.2121033,
+    "popularity": 1
+  },
+  {
+    "name": "Shivaji Nagar Corner",
+    "type": "highway",
+    "lat": 19.5837423,
+    "lng": 76.2171223,
+    "popularity": 1
+  },
+  {
+    "name": "Partur Stadium",
+    "type": "attraction",
+    "lat": 19.59378,
+    "lng": 76.2123397,
+    "popularity": 1
   }
 ]

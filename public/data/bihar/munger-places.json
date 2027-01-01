@@ -229,5 +229,26 @@
     "type": "place_of_worship",
     "name": "Kashtharini Ghat",
     "name_en": null
+  },
+  {
+    "lat": 25.3752905,
+    "lng": 86.4724784,
+    "type": "market",
+    "name": "Bari Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 25.3681688,
+    "lng": 86.4734408,
+    "type": "market",
+    "name": "Betwan Bazar Road",
+    "name_en": null
+  },
+  {
+    "lat": 25.3135076,
+    "lng": 86.5000719,
+    "type": "attraction",
+    "name": "JSA ground",
+    "name_en": null
   }
 ]

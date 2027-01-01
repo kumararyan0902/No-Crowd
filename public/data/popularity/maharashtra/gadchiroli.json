@@ -110,5 +110,26 @@
     "lat": 19.917162,
     "lng": 79.964104,
     "popularity": 2
+  },
+  {
+    "name": "Mutton Market",
+    "type": "market",
+    "lat": 19.940899,
+    "lng": 79.8988526,
+    "popularity": 1
+  },
+  {
+    "name": "District Indoor Stadium",
+    "type": "attraction",
+    "lat": 20.1827018,
+    "lng": 80.0136499,
+    "popularity": 3
+  },
+  {
+    "name": "District Stadium",
+    "type": "attraction",
+    "lat": 20.1819746,
+    "lng": 80.0169125,
+    "popularity": 2
   }
 ]

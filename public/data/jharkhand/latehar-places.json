@@ -152,5 +152,47 @@
     "type": "station",
     "name": "Mahuamilan",
     "name_en": null
+  },
+  {
+    "lat": 23.8950798,
+    "lng": 84.2292437,
+    "type": "attraction",
+    "name": "Naya Qila",
+    "name_en": null
+  },
+  {
+    "lat": 23.8955106,
+    "lng": 84.2306,
+    "type": "attraction",
+    "name": "Palamau",
+    "name_en": null
+  },
+  {
+    "lat": 23.8939301,
+    "lng": 84.2364234,
+    "type": "attraction",
+    "name": "Purana Qila",
+    "name_en": null
+  },
+  {
+    "lat": 23.5312745,
+    "lng": 84.2458999,
+    "type": "attraction",
+    "name": "Ghagri Falls",
+    "name_en": null
+  },
+  {
+    "lat": 23.6023717,
+    "lng": 84.8973451,
+    "type": "attraction",
+    "name": "JhunJhuniya Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 23.5742276,
+    "lng": 84.1002727,
+    "type": "attraction",
+    "name": "Sugabandh Falls",
+    "name_en": null
   }
 ]

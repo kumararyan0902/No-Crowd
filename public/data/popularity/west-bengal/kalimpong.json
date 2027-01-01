@@ -89,5 +89,19 @@
     "lat": 27.0723894,
     "lng": 88.4767465,
     "popularity": 1
+  },
+  {
+    "name": "Gariabas More",
+    "type": "highway",
+    "lat": 27.0271187,
+    "lng": 88.869414,
+    "popularity": 1
+  },
+  {
+    "name": "Mela Ground",
+    "type": "attraction",
+    "lat": 27.0678788,
+    "lng": 88.4712707,
+    "popularity": 3
   }
 ]

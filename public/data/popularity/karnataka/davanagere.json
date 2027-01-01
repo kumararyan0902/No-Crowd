@@ -159,5 +159,117 @@
     "lat": 14.5126005,
     "lng": 76.3353229,
     "popularity": 1
+  },
+  {
+    "name": "Janatha Bazaar",
+    "type": "market",
+    "lat": 14.4656262,
+    "lng": 75.9196023,
+    "popularity": 3
+  },
+  {
+    "name": "Reliance Super Market",
+    "type": "market",
+    "lat": 14.4644832,
+    "lng": 75.9270424,
+    "popularity": 2
+  },
+  {
+    "name": "Trishul Function Hall",
+    "type": "market",
+    "lat": 14.4607187,
+    "lng": 75.9276738,
+    "popularity": 2
+  },
+  {
+    "name": "Chamaraja Pete Circle",
+    "type": "highway",
+    "lat": 14.4698879,
+    "lng": 75.9234628,
+    "popularity": 2
+  },
+  {
+    "name": "Gandhi Circle",
+    "type": "highway",
+    "lat": 14.4660381,
+    "lng": 75.92398,
+    "popularity": 2
+  },
+  {
+    "name": "Gundi Mahadevappa Circle",
+    "type": "highway",
+    "lat": 14.4578782,
+    "lng": 75.9143071,
+    "popularity": 2
+  },
+  {
+    "name": "More - Aditya Birla Store",
+    "type": "highway",
+    "lat": 14.4435916,
+    "lng": 75.9218916,
+    "popularity": 1
+  },
+  {
+    "name": "Onion Market Road",
+    "type": "market",
+    "lat": 14.4643661,
+    "lng": 75.9290066,
+    "popularity": 1
+  },
+  {
+    "name": "Ram and Co. Circle",
+    "type": "highway",
+    "lat": 14.4625772,
+    "lng": 75.9166398,
+    "popularity": 1
+  },
+  {
+    "name": "Sangolli Rayanna Circle",
+    "type": "highway",
+    "lat": 14.4701832,
+    "lng": 75.9038403,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 14.4604326,
+    "lng": 75.9045106,
+    "popularity": 1
+  },
+  {
+    "name": "Bhagiratha Circle",
+    "type": "highway",
+    "lat": 14.4482312,
+    "lng": 75.9329332,
+    "popularity": 1
+  },
+  {
+    "name": "Hondada Circle",
+    "type": "highway",
+    "lat": 14.4727173,
+    "lng": 75.9158504,
+    "popularity": 1
+  },
+  {
+    "name": "K. R Market Road",
+    "type": "market",
+    "lat": 14.4712113,
+    "lng": 75.9234284,
+    "popularity": 1
+  },
+  {
+    "name": "Davanagere City Corporation Stadium",
+    "type": "attraction",
+    "lat": 14.4551886,
+    "lng": 75.9191008,
+    "popularity": 3
+  },
+  {
+    "name": "Nethaji Subash Chandra Bose Stadium",
+    "type": "attraction",
+    "lat": 14.4567326,
+    "lng": 75.8995682,
+    "popularity": 1
   }
 ]

@@ -152,5 +152,26 @@
     "type": "place_of_worship",
     "name": "Temple",
     "name_en": null
+  },
+  {
+    "lat": 23.4793565,
+    "lng": 77.7396032,
+    "type": "attraction",
+    "name": "Great Stupa",
+    "name_en": null
+  },
+  {
+    "lat": 23.4799475,
+    "lng": 77.7399546,
+    "type": "attraction",
+    "name": "Stupa 3",
+    "name_en": null
+  },
+  {
+    "lat": 23.4791025,
+    "lng": 77.7391819,
+    "type": "attraction",
+    "name": "Temple 7",
+    "name_en": null
   }
 ]

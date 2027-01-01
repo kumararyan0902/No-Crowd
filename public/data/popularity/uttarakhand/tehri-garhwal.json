@@ -89,5 +89,26 @@
     "lat": 30.5737199,
     "lng": 78.4400435,
     "popularity": 1
+  },
+  {
+    "name": "Kempty waterfall",
+    "type": "attraction",
+    "lat": 30.4876781,
+    "lng": 78.0367837,
+    "popularity": 3
+  },
+  {
+    "name": "Neer Gahr Waterfall",
+    "type": "attraction",
+    "lat": 30.1430763,
+    "lng": 78.3405769,
+    "popularity": 2
+  },
+  {
+    "name": "Secret Waterfall",
+    "type": "attraction",
+    "lat": 30.1494181,
+    "lng": 78.3156221,
+    "popularity": 1
   }
 ]

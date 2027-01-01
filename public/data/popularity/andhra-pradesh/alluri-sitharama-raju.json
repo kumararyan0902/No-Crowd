@@ -138,5 +138,166 @@
     "lat": 17.9814719,
     "lng": 82.1320731,
     "popularity": 1
+  },
+  {
+    "name": "Badimela Junction",
+    "type": "highway",
+    "lat": 18.06327,
+    "lng": 82.6512284,
+    "popularity": 3
+  },
+  {
+    "name": "Cherugampakalu Junction Roads",
+    "type": "highway",
+    "lat": 17.9420223,
+    "lng": 82.3843678,
+    "popularity": 2
+  },
+  {
+    "name": "Chitrakonda Junction",
+    "type": "highway",
+    "lat": 18.0407105,
+    "lng": 82.0662956,
+    "popularity": 2
+  },
+  {
+    "name": "Chitrakonda Junction Bus Stop",
+    "type": "highway",
+    "lat": 18.0406365,
+    "lng": 82.0661611,
+    "popularity": 2
+  },
+  {
+    "name": "Junction",
+    "type": "highway",
+    "lat": 18.1018363,
+    "lng": 82.6338163,
+    "popularity": 2
+  },
+  {
+    "name": "Kujabhangi Junction",
+    "type": "highway",
+    "lat": 18.2971296,
+    "lng": 82.546923,
+    "popularity": 2
+  },
+  {
+    "name": "Lambasinghi Junction Roads",
+    "type": "highway",
+    "lat": 17.8057882,
+    "lng": 82.4959525,
+    "popularity": 2
+  },
+  {
+    "name": "Lambasingi Junction",
+    "type": "highway",
+    "lat": 17.8066634,
+    "lng": 82.4962914,
+    "popularity": 2
+  },
+  {
+    "name": "Lothugedda Junction",
+    "type": "highway",
+    "lat": 17.8557875,
+    "lng": 82.435307,
+    "popularity": 1
+  },
+  {
+    "name": "Nadimpalem Junction",
+    "type": "highway",
+    "lat": 17.7433102,
+    "lng": 82.3689514,
+    "popularity": 1
+  },
+  {
+    "name": "Rangaseela Junction",
+    "type": "highway",
+    "lat": 18.2087016,
+    "lng": 82.7784138,
+    "popularity": 1
+  },
+  {
+    "name": "Rinthada Junction Roads",
+    "type": "highway",
+    "lat": 17.8615685,
+    "lng": 82.3079027,
+    "popularity": 1
+  },
+  {
+    "name": "Sileru Market Road",
+    "type": "market",
+    "lat": 18.0493945,
+    "lng": 82.0361132,
+    "popularity": 1
+  },
+  {
+    "name": "Labburu Junction",
+    "type": "highway",
+    "lat": 18.443431,
+    "lng": 82.5127853,
+    "popularity": 1
+  },
+  {
+    "name": "Junction",
+    "type": "highway",
+    "lat": 17.8102549,
+    "lng": 82.3120904,
+    "popularity": 1
+  },
+  {
+    "name": "Kommika X Road's",
+    "type": "highway",
+    "lat": 17.6037735,
+    "lng": 82.3391253,
+    "popularity": 1
+  },
+  {
+    "name": "Kothapalem Junction",
+    "type": "highway",
+    "lat": 17.9117145,
+    "lng": 82.3074009,
+    "popularity": 1
+  },
+  {
+    "name": "Mampa X Roads",
+    "type": "highway",
+    "lat": 17.6562832,
+    "lng": 82.1708753,
+    "popularity": 1
+  },
+  {
+    "name": "Musiri Junction Roads",
+    "type": "highway",
+    "lat": 18.2796593,
+    "lng": 82.7378341,
+    "popularity": 1
+  },
+  {
+    "name": "Pattam Junction Roads",
+    "type": "highway",
+    "lat": 18.1669982,
+    "lng": 82.8614732,
+    "popularity": 1
+  },
+  {
+    "name": "Rapa Junction",
+    "type": "highway",
+    "lat": 18.1446965,
+    "lng": 82.8124436,
+    "popularity": 1
+  },
+  {
+    "name": "Duduma waterfall",
+    "type": "attraction",
+    "lat": 18.5193835,
+    "lng": 82.4536425,
+    "popularity": 3
+  },
+  {
+    "name": "Chaparai water cascade",
+    "type": "attraction",
+    "lat": 18.2920898,
+    "lng": 82.7980651,
+    "popularity": 3
   }
 ]

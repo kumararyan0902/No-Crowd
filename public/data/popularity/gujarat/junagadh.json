@@ -180,5 +180,110 @@
     "lat": 21.5166634,
     "lng": 70.4651638,
     "popularity": 2
+  },
+  {
+    "name": "Sardar Patel Chowk",
+    "type": "highway",
+    "lat": 21.5118497,
+    "lng": 70.4639281,
+    "popularity": 2
+  },
+  {
+    "name": "Kalwa Chowk",
+    "type": "highway",
+    "lat": 21.5135714,
+    "lng": 70.46343,
+    "popularity": 1
+  },
+  {
+    "name": "Ambica Chowk",
+    "type": "highway",
+    "lat": 21.523267,
+    "lng": 70.4598636,
+    "popularity": 2
+  },
+  {
+    "name": "babla chowk",
+    "type": "highway",
+    "lat": 21.5116802,
+    "lng": 70.464435,
+    "popularity": 2
+  },
+  {
+    "name": "Chitta Khana Chowk",
+    "type": "highway",
+    "lat": 21.5224617,
+    "lng": 70.4602068,
+    "popularity": 1
+  },
+  {
+    "name": "Limda chock",
+    "type": "highway",
+    "lat": 21.1225338,
+    "lng": 70.1168114,
+    "popularity": 1
+  },
+  {
+    "name": "Agravat Chowk",
+    "type": "highway",
+    "lat": 21.5198368,
+    "lng": 70.4412577,
+    "popularity": 1
+  },
+  {
+    "name": "Girnar Gate",
+    "type": "highway",
+    "lat": 21.5209743,
+    "lng": 70.4740462,
+    "popularity": 1
+  },
+  {
+    "name": "Vadi Chowk",
+    "type": "highway",
+    "lat": 21.5184923,
+    "lng": 70.4590866,
+    "popularity": 1
+  },
+  {
+    "name": "Azad Chowk",
+    "type": "highway",
+    "lat": 21.5191889,
+    "lng": 70.4607748,
+    "popularity": 1
+  },
+  {
+    "name": "Circle Chowk",
+    "type": "highway",
+    "lat": 21.5213511,
+    "lng": 70.4641682,
+    "popularity": 1
+  },
+  {
+    "name": "Vanzari Chowk",
+    "type": "highway",
+    "lat": 21.5163032,
+    "lng": 70.4619849,
+    "popularity": 1
+  },
+  {
+    "name": "Buddhistic Caves",
+    "type": "attraction",
+    "lat": 21.525837,
+    "lng": 70.4695651,
+    "popularity": 3
+  },
+  {
+    "name": "Jumma Masjid",
+    "type": "attraction",
+    "lat": 21.5247773,
+    "lng": 70.4700461,
+    "popularity": 3
+  },
+  {
+    "name": "Uparkot Fort",
+    "type": "attraction",
+    "lat": 21.5242729,
+    "lng": 70.4705865,
+    "popularity": 2
   }
 ]

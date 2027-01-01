@@ -292,5 +292,33 @@
     "type": "place_of_worship",
     "name": "Yudhisthira temple",
     "name_en": null
+  },
+  {
+    "lat": 18.8870195,
+    "lng": 83.8853882,
+    "type": "highway",
+    "name": "Bupathi Laxmipur Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.8140041,
+    "lng": 83.9448317,
+    "type": "highway",
+    "name": "Hadobhangi Junction Roads",
+    "name_en": null
+  },
+  {
+    "lat": 18.7735806,
+    "lng": 84.0979027,
+    "type": "highway",
+    "name": "Hospital Junction",
+    "name_en": null
+  },
+  {
+    "lat": 18.7718599,
+    "lng": 84.1064651,
+    "type": "attraction",
+    "name": "PKD, STADIUM",
+    "name_en": null
   }
 ]

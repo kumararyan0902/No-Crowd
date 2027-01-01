@@ -103,5 +103,33 @@
     "lat": 27.0734612,
     "lng": 93.6332161,
     "popularity": 1
+  },
+  {
+    "name": "Lalmohan Chowk",
+    "type": "highway",
+    "lat": 27.1315649,
+    "lng": 93.7421572,
+    "popularity": 1
+  },
+  {
+    "name": "Shortcut Junction",
+    "type": "highway",
+    "lat": 27.33536,
+    "lng": 93.82187,
+    "popularity": 1
+  },
+  {
+    "name": "NERIST Gymkhana",
+    "type": "attraction",
+    "lat": 27.1315853,
+    "lng": 93.7447379,
+    "popularity": 3
+  },
+  {
+    "name": "Rajiv Gandhi Stadium",
+    "type": "attraction",
+    "lat": 27.105364,
+    "lng": 93.6925774,
+    "popularity": 2
   }
 ]

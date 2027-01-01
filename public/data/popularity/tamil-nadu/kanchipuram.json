@@ -145,5 +145,61 @@
     "lat": 12.8416242,
     "lng": 79.701668,
     "popularity": 2
+  },
+  {
+    "name": "Chengalpattu - Kancheepuram Highway",
+    "type": "highway",
+    "lat": 12.7915941,
+    "lng": 79.8171381,
+    "popularity": 3
+  },
+  {
+    "name": "DMart",
+    "type": "market",
+    "lat": 13.004112,
+    "lng": 80.1038612,
+    "popularity": 2
+  },
+  {
+    "name": "Hameedhya Super Market",
+    "type": "market",
+    "lat": 13.0053758,
+    "lng": 79.9867999,
+    "popularity": 2
+  },
+  {
+    "name": "Oragadam Junction",
+    "type": "highway",
+    "lat": 12.8515336,
+    "lng": 79.9427997,
+    "popularity": 1
+  },
+  {
+    "name": "Market Road",
+    "type": "market",
+    "lat": 12.8320567,
+    "lng": 79.6938258,
+    "popularity": 1
+  },
+  {
+    "name": "Navins Junction",
+    "type": "highway",
+    "lat": 12.9678352,
+    "lng": 80.1026115,
+    "popularity": 1
+  },
+  {
+    "name": "Parade ground",
+    "type": "attraction",
+    "lat": 12.82289,
+    "lng": 79.6979718,
+    "popularity": 2
+  },
+  {
+    "name": "chokhi Dhani",
+    "type": "attraction",
+    "lat": 13.011706,
+    "lng": 80.008949,
+    "popularity": 1
   }
 ]

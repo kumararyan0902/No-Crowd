@@ -838,5 +838,103 @@
     "type": "attraction",
     "name": "tample",
     "name_en": null
+  },
+  {
+    "lat": 16.0117866,
+    "lng": 73.6858869,
+    "type": "bus_station",
+    "name": "Kudal Bus stand",
+    "name_en": null
+  },
+  {
+    "lat": 16.0147478,
+    "lng": 73.6890483,
+    "type": "market",
+    "name": "Kudal Fish Market",
+    "name_en": null
+  },
+  {
+    "lat": 16.0871063,
+    "lng": 73.6032344,
+    "type": "highway",
+    "name": "Guramwad Naka",
+    "name_en": null
+  },
+  {
+    "lat": 15.93155,
+    "lng": 73.77457,
+    "type": "highway",
+    "name": "501.1 Akeri Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 16.0035345,
+    "lng": 73.6550045,
+    "type": "highway",
+    "name": "Jakat Naka",
+    "name_en": null
+  },
+  {
+    "lat": 16.5606963,
+    "lng": 73.3334887,
+    "type": "attraction",
+    "name": "Vijaydurg Fort",
+    "name_en": null
+  },
+  {
+    "lat": 15.9118932,
+    "lng": 73.8256197,
+    "type": "attraction",
+    "name": "Gymkhana Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 15.9399259,
+    "lng": 73.9946612,
+    "type": "attraction",
+    "name": "Amboli Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 15.9519748,
+    "lng": 73.9961971,
+    "type": "attraction",
+    "name": "Amboli waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 15.7799655,
+    "lng": 73.8966786,
+    "type": "attraction",
+    "name": "Dongarpal",
+    "name_en": null
+  },
+  {
+    "lat": 15.8613226,
+    "lng": 73.6492365,
+    "type": "attraction",
+    "name": "Sunil Gavaskar Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 15.8658389,
+    "lng": 74.0326443,
+    "type": "attraction",
+    "name": "Baba Waterfalls",
+    "name_en": null
+  },
+  {
+    "lat": 15.9178576,
+    "lng": 73.9205232,
+    "type": "attraction",
+    "name": "KSR Global Aquarium",
+    "name_en": null
+  },
+  {
+    "lat": 15.6581848,
+    "lng": 74.1072249,
+    "type": "attraction",
+    "name": "Vajra Sakkal Falls",
+    "name_en": null
   }
 ]

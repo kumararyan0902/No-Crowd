@@ -425,5 +425,26 @@
     "type": "attraction",
     "name": "Sungkotenem Park",
     "name_en": null
+  },
+  {
+    "lat": 26.6752355,
+    "lng": 94.6438939,
+    "type": "market",
+    "name": "PETROL PUMP",
+    "name_en": null
+  },
+  {
+    "lat": 26.3239215,
+    "lng": 94.521494,
+    "type": "highway",
+    "name": "Police Point (Town Square)",
+    "name_en": null
+  },
+  {
+    "lat": 26.3936748,
+    "lng": 94.6368469,
+    "type": "attraction",
+    "name": "Longkong waterfall",
+    "name_en": null
   }
 ]

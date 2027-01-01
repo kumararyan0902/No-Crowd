@@ -159,5 +159,26 @@
     "lat": 16.0199823,
     "lng": 75.8812201,
     "popularity": 2
+  },
+  {
+    "name": "Bus station",
+    "type": "bus_station",
+    "lat": 15.9095874,
+    "lng": 75.5019039,
+    "popularity": 3
+  },
+  {
+    "name": "Bazar Road",
+    "type": "market",
+    "lat": 15.872027,
+    "lng": 75.7196175,
+    "popularity": 1
+  },
+  {
+    "name": "Kappe Arabatta Shilashasana",
+    "type": "attraction",
+    "lat": 15.9221735,
+    "lng": 75.685841,
+    "popularity": 2
   }
 ]

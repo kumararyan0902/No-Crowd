@@ -75,5 +75,68 @@
     "lat": 26.8285894,
     "lng": 85.6889543,
     "popularity": 1
+  },
+  {
+    "name": "bazar samiti",
+    "type": "market",
+    "lat": 26.5941725,
+    "lng": 85.5035667,
+    "popularity": 2
+  },
+  {
+    "name": "Bhawdeopur Chowk",
+    "type": "highway",
+    "lat": 26.5998161,
+    "lng": 85.4957232,
+    "popularity": 2
+  },
+  {
+    "name": "Hanuman Mandir Chowk",
+    "type": "highway",
+    "lat": 26.6007069,
+    "lng": 85.4909113,
+    "popularity": 2
+  },
+  {
+    "name": "Kargil Chowk",
+    "type": "highway",
+    "lat": 26.5906288,
+    "lng": 85.497331,
+    "popularity": 1
+  },
+  {
+    "name": "Kiran Chowk",
+    "type": "highway",
+    "lat": 26.5944155,
+    "lng": 85.494764,
+    "popularity": 1
+  },
+  {
+    "name": "Mehsaul Chowk",
+    "type": "highway",
+    "lat": 26.5941486,
+    "lng": 85.5005494,
+    "popularity": 1
+  },
+  {
+    "name": "Panchmukhi Hanuman Chowk",
+    "type": "highway",
+    "lat": 26.6014007,
+    "lng": 85.4895665,
+    "popularity": 1
+  },
+  {
+    "name": "Shiv Mandir Chowk",
+    "type": "highway",
+    "lat": 26.599741,
+    "lng": 85.4953507,
+    "popularity": 1
+  },
+  {
+    "name": "Janki stadium",
+    "type": "attraction",
+    "lat": 26.5678416,
+    "lng": 85.5176888,
+    "popularity": 3
   }
 ]

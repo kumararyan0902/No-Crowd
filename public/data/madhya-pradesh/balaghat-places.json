@@ -327,5 +327,47 @@
     "type": "market",
     "name": "Ratan Kirana store",
     "name_en": null
+  },
+  {
+    "lat": 21.8122071,
+    "lng": 80.1947546,
+    "type": "highway",
+    "name": "Hanuman Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.8163723,
+    "lng": 80.1846583,
+    "type": "highway",
+    "name": "Kali Putli Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.104885,
+    "lng": 80.5487088,
+    "type": "highway",
+    "name": "Ambedkar chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.1027308,
+    "lng": 80.5492082,
+    "type": "highway",
+    "name": "Jay stambh chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.1037217,
+    "lng": 80.5489188,
+    "type": "highway",
+    "name": "Rani Durgavati Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 21.8132379,
+    "lng": 80.1817465,
+    "type": "attraction",
+    "name": "Mulna Stadium",
+    "name_en": null
   }
 ]

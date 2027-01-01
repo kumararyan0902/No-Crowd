@@ -670,5 +670,26 @@
     "type": "place_of_worship",
     "name": "temple",
     "name_en": null
+  },
+  {
+    "lat": 26.5395372,
+    "lng": 77.0813422,
+    "type": "highway",
+    "name": "KODAR MOD",
+    "name_en": null
+  },
+  {
+    "lat": 26.6111006,
+    "lng": 77.0652521,
+    "type": "highway",
+    "name": "Chungi Naka Kotra Dhahar, Hindaun city",
+    "name_en": null
+  },
+  {
+    "lat": 26.3106594,
+    "lng": 76.7457587,
+    "type": "attraction",
+    "name": "Patel Stadium Tursangpura",
+    "name_en": null
   }
 ]

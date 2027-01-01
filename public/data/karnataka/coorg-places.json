@@ -446,5 +446,89 @@
     "type": "attraction",
     "name": "Toy Train",
     "name_en": null
+  },
+  {
+    "lat": 12.5976377,
+    "lng": 75.8484349,
+    "type": "bus_station",
+    "name": "KSRTC Bus Stand",
+    "name_en": null
+  },
+  {
+    "lat": 12.3009491,
+    "lng": 75.6754292,
+    "type": "highway",
+    "name": "Baghamandala Road Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.4409907,
+    "lng": 75.8496235,
+    "type": "highway",
+    "name": "Kodagarahalli Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.1847069,
+    "lng": 75.9328338,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 12.4240753,
+    "lng": 75.735944,
+    "type": "highway",
+    "name": "More",
+    "name_en": null
+  },
+  {
+    "lat": 12.3177533,
+    "lng": 75.6986772,
+    "type": "highway",
+    "name": "Napoklu Junction",
+    "name_en": null
+  },
+  {
+    "lat": 12.4417044,
+    "lng": 75.9346493,
+    "type": "park",
+    "name": "Kaveri Nisargadhama",
+    "name_en": null
+  },
+  {
+    "lat": 12.4268307,
+    "lng": 75.7305944,
+    "type": "attraction",
+    "name": "Sports Authority of India Stadium",
+    "name_en": null
+  },
+  {
+    "lat": 12.2308911,
+    "lng": 75.6544927,
+    "type": "attraction",
+    "name": "Chingaara Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 12.5221756,
+    "lng": 75.7390927,
+    "type": "attraction",
+    "name": "Kote Abbe",
+    "name_en": null
+  },
+  {
+    "lat": 12.6812226,
+    "lng": 75.7236637,
+    "type": "attraction",
+    "name": "Mallalli Falls",
+    "name_en": null
+  },
+  {
+    "lat": 12.29715,
+    "lng": 75.610115,
+    "type": "attraction",
+    "name": "Nelji hills spring",
+    "name_en": null
   }
 ]

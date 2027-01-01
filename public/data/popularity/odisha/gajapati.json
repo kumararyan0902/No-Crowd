@@ -152,5 +152,33 @@
     "lat": 18.811505,
     "lng": 84.2450105,
     "popularity": 1
+  },
+  {
+    "name": "Bupathi Laxmipur Junction",
+    "type": "highway",
+    "lat": 18.8870195,
+    "lng": 83.8853882,
+    "popularity": 2
+  },
+  {
+    "name": "Hadobhangi Junction Roads",
+    "type": "highway",
+    "lat": 18.8140041,
+    "lng": 83.9448317,
+    "popularity": 1
+  },
+  {
+    "name": "Hospital Junction",
+    "type": "highway",
+    "lat": 18.7735806,
+    "lng": 84.0979027,
+    "popularity": 1
+  },
+  {
+    "name": "PKD, STADIUM",
+    "type": "attraction",
+    "lat": 18.7718599,
+    "lng": 84.1064651,
+    "popularity": 3
   }
 ]

@@ -194,5 +194,236 @@
     "lat": 16.932516,
     "lng": 81.9237709,
     "popularity": 1
+  },
+  {
+    "name": "AkSHAYA Super Market",
+    "type": "market",
+    "lat": 16.9350932,
+    "lng": 81.9311064,
+    "popularity": 3
+  },
+  {
+    "name": "MORE SUPER MARKET",
+    "type": "market",
+    "lat": 17.0208162,
+    "lng": 81.7828322,
+    "popularity": 3
+  },
+  {
+    "name": "NH16 and NH216A Diwancheruvu Interchange",
+    "type": "highway",
+    "lat": 17.0406044,
+    "lng": 81.8375824,
+    "popularity": 2
+  },
+  {
+    "name": "NH16 and NH365BG Inter Change | Devarapalli - Khammam - Suryapeta Gree Field Highway Interchange",
+    "type": "highway",
+    "lat": 17.0457124,
+    "lng": 81.5350367,
+    "popularity": 2
+  },
+  {
+    "name": "Prathipadu - Nidadavolu Road",
+    "type": "highway",
+    "lat": 16.9050385,
+    "lng": 81.6761734,
+    "popularity": 2
+  },
+  {
+    "name": "Rajahmundry - Lalacheruvu Road",
+    "type": "highway",
+    "lat": 17.0097256,
+    "lng": 81.7760453,
+    "popularity": 2
+  },
+  {
+    "name": "Vegetable Market",
+    "type": "market",
+    "lat": 16.9290357,
+    "lng": 81.9287027,
+    "popularity": 2
+  },
+  {
+    "name": "APSRTC Bus Stand Parking Area , Rajamahendravaram",
+    "type": "bus_station",
+    "lat": 17.0023386,
+    "lng": 81.7898521,
+    "popularity": 3
+  },
+  {
+    "name": "Angara Center",
+    "type": "highway",
+    "lat": 16.7737343,
+    "lng": 81.934056,
+    "popularity": 2
+  },
+  {
+    "name": "Azad chowk",
+    "type": "highway",
+    "lat": 17.0066734,
+    "lng": 81.7763646,
+    "popularity": 2
+  },
+  {
+    "name": "Bellam Market Road",
+    "type": "market",
+    "lat": 16.8548252,
+    "lng": 81.688586,
+    "popularity": 2
+  },
+  {
+    "name": "Chakali cheruvu",
+    "type": "highway",
+    "lat": 16.8682455,
+    "lng": 81.9268985,
+    "popularity": 2
+  },
+  {
+    "name": "City Traffic Police Station & Circle Office",
+    "type": "highway",
+    "lat": 17.0057103,
+    "lng": 81.7788238,
+    "popularity": 1
+  },
+  {
+    "name": "D. Muppavaram Junction Road",
+    "type": "highway",
+    "lat": 16.8938438,
+    "lng": 81.7057616,
+    "popularity": 1
+  },
+  {
+    "name": "Dwarapudi Junction",
+    "type": "highway",
+    "lat": 16.9269311,
+    "lng": 81.915296,
+    "popularity": 1
+  },
+  {
+    "name": "Fish Market Road",
+    "type": "market",
+    "lat": 16.927717,
+    "lng": 81.9292388,
+    "popularity": 1
+  },
+  {
+    "name": "Ganesh Chowk",
+    "type": "highway",
+    "lat": 16.9097652,
+    "lng": 81.6722364,
+    "popularity": 1
+  },
+  {
+    "name": "Hanuman Junction",
+    "type": "highway",
+    "lat": 16.9326568,
+    "lng": 81.9298874,
+    "popularity": 1
+  },
+  {
+    "name": "Merakaveedi Juntion",
+    "type": "highway",
+    "lat": 17.0224823,
+    "lng": 81.72829,
+    "popularity": 1
+  },
+  {
+    "name": "Nandam Ganiraju Junction Bus Stop",
+    "type": "highway",
+    "lat": 17.0095592,
+    "lng": 81.7797796,
+    "popularity": 1
+  },
+  {
+    "name": "Old Market Road",
+    "type": "market",
+    "lat": 16.9298332,
+    "lng": 81.9285337,
+    "popularity": 1
+  },
+  {
+    "name": "Pangidi",
+    "type": "highway",
+    "lat": 17.0187385,
+    "lng": 81.6516149,
+    "popularity": 1
+  },
+  {
+    "name": "Quary Market Junction Bus Stop",
+    "type": "market",
+    "lat": 17.0322228,
+    "lng": 81.7878959,
+    "popularity": 1
+  },
+  {
+    "name": "Ramannapalem  Junction Roads",
+    "type": "highway",
+    "lat": 17.2994137,
+    "lng": 81.8430178,
+    "popularity": 1
+  },
+  {
+    "name": "Ravurupadu Junction",
+    "type": "highway",
+    "lat": 17.0719235,
+    "lng": 81.6645279,
+    "popularity": 1
+  },
+  {
+    "name": "Rjaratna Center",
+    "type": "highway",
+    "lat": 16.8693044,
+    "lng": 81.9277957,
+    "popularity": 1
+  },
+  {
+    "name": "Swamy Vivekananda Junction",
+    "type": "highway",
+    "lat": 17.0027836,
+    "lng": 81.7419115,
+    "popularity": 1
+  },
+  {
+    "name": "Tadithota Junction Bus Stop",
+    "type": "highway",
+    "lat": 16.9993646,
+    "lng": 81.7848446,
+    "popularity": 1
+  },
+  {
+    "name": "Telikicherla Junction Roads",
+    "type": "highway",
+    "lat": 16.9343078,
+    "lng": 81.466515,
+    "popularity": 1
+  },
+  {
+    "name": "Y-junction Bus Stop",
+    "type": "highway",
+    "lat": 17.0119533,
+    "lng": 81.7819198,
+    "popularity": 1
+  },
+  {
+    "name": "market",
+    "type": "market",
+    "lat": 16.9317474,
+    "lng": 81.9234288,
+    "popularity": 1
+  },
+  {
+    "name": "Muncipal Stadium Grounds",
+    "type": "attraction",
+    "lat": 16.9981368,
+    "lng": 81.7780894,
+    "popularity": 3
+  },
+  {
+    "name": "Aqua Forms",
+    "type": "attraction",
+    "lat": 16.9500107,
+    "lng": 82.057511,
+    "popularity": 2
   }
 ]

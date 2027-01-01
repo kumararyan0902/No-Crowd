@@ -413,7 +413,8 @@ def deduplicate_and_rank_district(
     limit: int = MAX_NEW_PLACES_PER_DISTRICT,
 ) -> list[Candidate]:
     """Deduplicate candidates, collapse internal venue points, drop matches to existing places,
-    fill crowd hubs (group A) first, then sights (group B) by score up to limit.
+    fill crowd hubs (group A) first up to (limit - 150) when limit > 150, then sights (group B)
+    by score up to limit.
     """
     existing_norm: list[tuple[str, float, float]] = []
     for p in existing_places:
@@ -442,12 +443,17 @@ def deduplicate_and_rank_district(
         ),
     )
 
+    max_group_a = (limit - 150) if limit > 150 else limit
     kept: list[Candidate] = []
+    kept_group_a = 0
     kept_by_norm: dict[str, list[Candidate]] = {}
 
     for orig_idx, cand in ordered:
         if len(kept) >= limit:
             break
+
+        if cand.group == "A" and kept_group_a >= max_group_a:
+            continue
 
         # 1. Collapse internal points inside a venue polygon (do not collapse the venue itself)
         if not cand.is_venue or not cand.is_area:
@@ -476,6 +482,8 @@ def deduplicate_and_rank_district(
             continue
 
         kept.append(cand)
+        if cand.group == "A":
+            kept_group_a += 1
         kept_by_norm.setdefault(cand.norm_name, []).append(cand)
 
     return kept

@@ -152,5 +152,229 @@
     "lat": 14.594211,
     "lng": 78.760175,
     "popularity": 2
+  },
+  {
+    "name": "Kadapa Airport",
+    "type": "airport",
+    "lat": 14.5141107,
+    "lng": 78.7692302,
+    "popularity": 3
+  },
+  {
+    "name": "Jammalamadugu - Kadiri Road",
+    "type": "highway",
+    "lat": 14.4032534,
+    "lng": 78.2239739,
+    "popularity": 3
+  },
+  {
+    "name": "Jammalamadugu - Kadiri Road",
+    "type": "highway",
+    "lat": 14.4149985,
+    "lng": 78.2255397,
+    "popularity": 3
+  },
+  {
+    "name": "Jammalamadugu - Kadiri Road",
+    "type": "highway",
+    "lat": 14.4284864,
+    "lng": 78.2318699,
+    "popularity": 2
+  },
+  {
+    "name": "Jammalamadugu - Kadiri Road",
+    "type": "highway",
+    "lat": 14.4370593,
+    "lng": 78.2315124,
+    "popularity": 2
+  },
+  {
+    "name": "Kadapa - Pulivendula Road",
+    "type": "highway",
+    "lat": 14.4002112,
+    "lng": 78.2379474,
+    "popularity": 2
+  },
+  {
+    "name": "Royal Circle",
+    "type": "highway",
+    "lat": 14.7264665,
+    "lng": 78.7321567,
+    "popularity": 2
+  },
+  {
+    "name": "old bus stand rd",
+    "type": "highway",
+    "lat": 14.4768727,
+    "lng": 78.8235713,
+    "popularity": 1
+  },
+  {
+    "name": "old rims road",
+    "type": "highway",
+    "lat": 14.476494,
+    "lng": 78.8247685,
+    "popularity": 1
+  },
+  {
+    "name": "Atluru Junction Roads",
+    "type": "highway",
+    "lat": 14.5576121,
+    "lng": 79.0310103,
+    "popularity": 2
+  },
+  {
+    "name": "Built up Circle",
+    "type": "highway",
+    "lat": 14.4796894,
+    "lng": 78.8091945,
+    "popularity": 2
+  },
+  {
+    "name": "Kondugaripalli Junction Roads",
+    "type": "highway",
+    "lat": 14.9782668,
+    "lng": 79.0208452,
+    "popularity": 2
+  },
+  {
+    "name": "koti reddy circle",
+    "type": "highway",
+    "lat": 14.4672697,
+    "lng": 78.8242765,
+    "popularity": 2
+  },
+  {
+    "name": "kottireddy circle",
+    "type": "highway",
+    "lat": 14.4673746,
+    "lng": 78.8241234,
+    "popularity": 2
+  },
+  {
+    "name": "Kumarakalava Cross",
+    "type": "highway",
+    "lat": 14.3098371,
+    "lng": 78.4940041,
+    "popularity": 1
+  },
+  {
+    "name": "Markapuram Junction",
+    "type": "highway",
+    "lat": 15.034524,
+    "lng": 78.9907306,
+    "popularity": 1
+  },
+  {
+    "name": "Mekavaripalli X Roads",
+    "type": "highway",
+    "lat": 14.8390886,
+    "lng": 79.028927,
+    "popularity": 1
+  },
+  {
+    "name": "More",
+    "type": "highway",
+    "lat": 14.4144859,
+    "lng": 78.2258741,
+    "popularity": 1
+  },
+  {
+    "name": "Porumamilla Junction",
+    "type": "highway",
+    "lat": 14.9974396,
+    "lng": 78.9907751,
+    "popularity": 1
+  },
+  {
+    "name": "Rachakuntapalle Cross",
+    "type": "highway",
+    "lat": 14.3675341,
+    "lng": 78.2779569,
+    "popularity": 1
+  },
+  {
+    "name": "Ranibavi Junction",
+    "type": "highway",
+    "lat": 14.7150052,
+    "lng": 78.9271645,
+    "popularity": 1
+  },
+  {
+    "name": "super bazar road",
+    "type": "market",
+    "lat": 14.7543452,
+    "lng": 78.5456013,
+    "popularity": 1
+  },
+  {
+    "name": "Vinayak Circle",
+    "type": "highway",
+    "lat": 14.487495,
+    "lng": 78.8080206,
+    "popularity": 1
+  },
+  {
+    "name": "7 roads circle",
+    "type": "highway",
+    "lat": 14.4768861,
+    "lng": 78.8235617,
+    "popularity": 1
+  },
+  {
+    "name": "Chinna Chowk",
+    "type": "highway",
+    "lat": 14.4776348,
+    "lng": 78.8406128,
+    "popularity": 1
+  },
+  {
+    "name": "Junction X Roads",
+    "type": "highway",
+    "lat": 14.4052847,
+    "lng": 78.3128397,
+    "popularity": 1
+  },
+  {
+    "name": "koti reddy circle",
+    "type": "highway",
+    "lat": 14.4792474,
+    "lng": 78.8217253,
+    "popularity": 1
+  },
+  {
+    "name": "Kottapalle  Junction Roads",
+    "type": "highway",
+    "lat": 13.9377072,
+    "lng": 78.9364806,
+    "popularity": 1
+  },
+  {
+    "name": "Krishna Circle",
+    "type": "highway",
+    "lat": 14.4785504,
+    "lng": 78.8264585,
+    "popularity": 1
+  },
+  {
+    "name": "Nakkalapalle Cross",
+    "type": "highway",
+    "lat": 14.5117087,
+    "lng": 78.2064484,
+    "popularity": 1
+  },
+  {
+    "name": "second gandhi circle",
+    "type": "highway",
+    "lat": 14.4792364,
+    "lng": 78.8217096,
+    "popularity": 1
+  },
+  {
+    "name": "YS Raja Reddy Cricket Stadium",
+    "type": "attraction",
+    "lat": 14.4381956,
+    "lng": 78.8605146,
+    "popularity": 3
   }
 ]

@@ -145,5 +145,61 @@
     "lat": 28.9420456,
     "lng": 77.1034228,
     "popularity": 1
+  },
+  {
+    "name": "Ansal Highway Plaza",
+    "type": "market",
+    "lat": 28.9125404,
+    "lng": 77.1075042,
+    "popularity": 2
+  },
+  {
+    "name": "New Grain Market",
+    "type": "market",
+    "lat": 29.1469823,
+    "lng": 76.6847753,
+    "popularity": 2
+  },
+  {
+    "name": "Biswamil Chowk",
+    "type": "highway",
+    "lat": 28.924075,
+    "lng": 77.1028019,
+    "popularity": 2
+  },
+  {
+    "name": "Murthal Chowk Bus Stop",
+    "type": "highway",
+    "lat": 29.0265761,
+    "lng": 77.0736728,
+    "popularity": 1
+  },
+  {
+    "name": "Khwaja Khizr's Tomb",
+    "type": "attraction",
+    "lat": 29.0064694,
+    "lng": 77.0141671,
+    "popularity": 3
+  },
+  {
+    "name": "CHAUDHARY DEVI STADIUM",
+    "type": "attraction",
+    "lat": 29.1398314,
+    "lng": 76.700648,
+    "popularity": 1
+  },
+  {
+    "name": "RAJEEV GANDHI STADIUM",
+    "type": "attraction",
+    "lat": 29.1672903,
+    "lng": 76.700722,
+    "popularity": 1
+  },
+  {
+    "name": "stadium",
+    "type": "attraction",
+    "lat": 29.1416039,
+    "lng": 76.7030737,
+    "popularity": 1
   }
 ]

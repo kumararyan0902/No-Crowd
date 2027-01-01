@@ -873,5 +873,159 @@
     "type": "place_of_worship",
     "name": "temple",
     "name_en": null
+  },
+  {
+    "lat": 19.9102368,
+    "lng": 72.9400467,
+    "type": "highway",
+    "name": "Charoti Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.4022463,
+    "lng": 72.8342084,
+    "type": "highway",
+    "name": "Vasant Nagari Road",
+    "name_en": null
+  },
+  {
+    "lat": 20.2190289,
+    "lng": 72.8820004,
+    "type": "highway",
+    "name": "Achhad Fata",
+    "name_en": null
+  },
+  {
+    "lat": 19.4150408,
+    "lng": 72.824232,
+    "type": "highway",
+    "name": "Chandan Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.7059706,
+    "lng": 72.767472,
+    "type": "highway",
+    "name": "Chhatrapati Shivaji Maharaj chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.3828711,
+    "lng": 72.8969664,
+    "type": "highway",
+    "name": "Chinchoti Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.3530696,
+    "lng": 72.813377,
+    "type": "highway",
+    "name": "hutatma Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.7281153,
+    "lng": 72.9268595,
+    "type": "highway",
+    "name": "mastan naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.4403631,
+    "lng": 72.8783572,
+    "type": "highway",
+    "name": "Nalasopara Phata",
+    "name_en": null
+  },
+  {
+    "lat": 19.405879,
+    "lng": 72.8726704,
+    "type": "highway",
+    "name": "Sativali Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.430442,
+    "lng": 72.8724058,
+    "type": "highway",
+    "name": "Vasai Phata",
+    "name_en": null
+  },
+  {
+    "lat": 19.4678856,
+    "lng": 72.8880208,
+    "type": "highway",
+    "name": "Virar Phata",
+    "name_en": null
+  },
+  {
+    "lat": 19.4445163,
+    "lng": 72.7942676,
+    "type": "highway",
+    "name": "Bolinj naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.6966973,
+    "lng": 72.7698465,
+    "type": "highway",
+    "name": "Hutatma chowk",
+    "name_en": null
+  },
+  {
+    "lat": 19.3617372,
+    "lng": 72.7963978,
+    "type": "highway",
+    "name": "Vaslai Naka",
+    "name_en": null
+  },
+  {
+    "lat": 19.5639528,
+    "lng": 72.9436092,
+    "type": "attraction",
+    "name": "Takmak Fort",
+    "name_en": null
+  },
+  {
+    "lat": 19.6180587,
+    "lng": 72.8408177,
+    "type": "attraction",
+    "name": "Tandulwadi fort",
+    "name_en": null
+  },
+  {
+    "lat": 19.4609431,
+    "lng": 72.8247186,
+    "type": "attraction",
+    "name": "Virar East Cricket Ground",
+    "name_en": null
+  },
+  {
+    "lat": 19.4165306,
+    "lng": 72.9187654,
+    "type": "attraction",
+    "name": "Chinchoti Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 20.0037754,
+    "lng": 73.2072321,
+    "type": "attraction",
+    "name": "Dabhosa Waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 19.8690672,
+    "lng": 73.2539673,
+    "type": "attraction",
+    "name": "Kalmandevi waterfall",
+    "name_en": null
+  },
+  {
+    "lat": 19.4174181,
+    "lng": 72.9035269,
+    "type": "attraction",
+    "name": "Tungareshwar waterfall",
+    "name_en": null
   }
 ]

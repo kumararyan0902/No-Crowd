@@ -418,5 +418,54 @@
     "type": "place_of_worship",
     "name": "Ramapir Temple",
     "name_en": null
+  },
+  {
+    "lat": 22.9940958,
+    "lng": 71.4655738,
+    "type": "highway",
+    "name": "Green Chowk",
+    "name_en": null
+  },
+  {
+    "lat": 22.7190018,
+    "lng": 71.6554598,
+    "type": "highway",
+    "name": "Upasna Circle",
+    "name_en": null
+  },
+  {
+    "lat": 22.7233255,
+    "lng": 71.6570788,
+    "type": "highway",
+    "name": "Bhakti nandan circle",
+    "name_en": null
+  },
+  {
+    "lat": 22.7264718,
+    "lng": 71.6521886,
+    "type": "highway",
+    "name": "Sant Savaiyanath Circle",
+    "name_en": null
+  },
+  {
+    "lat": 23.0721383,
+    "lng": 71.3540944,
+    "type": "attraction",
+    "name": "Matri Vav",
+    "name_en": null
+  },
+  {
+    "lat": 22.9073419,
+    "lng": 71.5700029,
+    "type": "attraction",
+    "name": "Hampar Vav",
+    "name_en": null
+  },
+  {
+    "lat": 22.6896189,
+    "lng": 71.6006046,
+    "type": "attraction",
+    "name": "Rajbai Vav, Kherali",
+    "name_en": null
   }
 ]

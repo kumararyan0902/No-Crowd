@@ -82,5 +82,19 @@
     "lat": 21.8835632,
     "lng": 78.7321421,
     "popularity": 1
+  },
+  {
+    "name": "Bhagat Singh Chowk",
+    "type": "highway",
+    "lat": 22.20113,
+    "lng": 78.7586292,
+    "popularity": 1
+  },
+  {
+    "name": "Indira Gandhi Cricket Stadium Chhindwara",
+    "type": "attraction",
+    "lat": 22.0507302,
+    "lng": 78.9333686,
+    "popularity": 3
   }
 ]
