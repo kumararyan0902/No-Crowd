@@ -8,7 +8,7 @@ export const ABOUT_NO_CROWD_COPY = {
     'Crowd levels are estimates, not live counts. Check official advisories before travelling to large events.',
   yourDataHeading: 'Your data',
   yourDataBody:
-    'Detect sends your coordinates to Nominatim to find your district. Crowd reports send your coordinates to our submit-report function to check you are within 500 m; our server does not log or store those coordinates. Crowd reports use a random device ID kept in this browser and stored only as a salted hash on our server to limit repeat reports. Suggestions (no name or account) store the suggestion details and map point you submit for review; suggestions and live road traffic rate limits use a salted hash of your network address on our server, never the raw address. Recent searches and theme preference stay only in this browser with no cookies.',
+    'Detect sends your coordinates to Nominatim to find your district. Crowd reports send your coordinates to our submit-report function to check you are within 500 m; our server does not log or store those coordinates. Crowd reports stay anonymous and use a random device ID kept in this browser and stored only as a salted hash on our server to limit repeat reports. Posting a suggestion requires signing in with Google via Supabase Auth; your session stays in this browser to keep you signed in, and we do not store your name or email. Suggestions store only the details and map point you submit for review; suggestions and live road traffic rate limits use a salted hash of your network address on our server, never the raw address. Recent searches and theme preference stay only in this browser with no cookies.',
 };
 
 export default function MapCredit() {

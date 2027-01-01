@@ -8,6 +8,7 @@ import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import MapCredit from './components/MapCredit';
+import AuthControl from './components/AuthControl';
 import SuggestModal from './components/SuggestModal';
 import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
@@ -1371,6 +1372,11 @@ export default function App() {
 
       {/* Screen 1 Footer & Landing About Button */}
       <LandingFooter visible={viewMode === 'landing'} />
+      {viewMode === 'landing' && (
+        <div className="fixed top-3 left-3 z-30">
+          <AuthControl />
+        </div>
+      )}
       {viewMode === 'landing' && <MapCredit variant="about" />}
       {viewMode === 'landing' && <ThemeSlider placement="home" />}
 

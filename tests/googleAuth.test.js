@@ -1,0 +1,60 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+test('suggestion draft helpers save, restore, clear in sessionStorage and never auto-submit', () => {
+  const svcPath = path.resolve(process.cwd(), 'src', 'services', 'authService.js');
+  const src = fs.readFileSync(svcPath, 'utf8');
+  assert.match(src, /nocrowd:suggestion-draft:v1/);
+  assert.match(src, /autoSubmit:\s*false/);
+  assert.match(src, /export function saveSuggestionDraft/);
+  assert.match(src, /export function loadSuggestionDraft/);
+  assert.match(src, /export function clearSuggestionDraft/);
+  assert.match(src, /AUTH_REQUIRED_MESSAGE = 'Sign in with Google to post'/);
+  assert.match(src, /SUGGESTION_SAVED_MESSAGE = 'Thanks! Your suggestion has been received\.'/);
+});
+
+test('submit-suggestion edge function rejects missing/invalid Bearer token with 401 and stores no email/name', () => {
+  const fnPath = path.resolve(process.cwd(), 'supabase', 'functions', 'submit-suggestion', 'index.ts');
+  const src = fs.readFileSync(fnPath, 'utf8');
+  assert.match(src, /req\.headers\.get\('authorization'\)/);
+  assert.match(src, /admin\.auth\.getUser\(accessToken\)/);
+  assert.match(src, /'Sign in with Google to post'\s*\},\s*401/);
+  assert.doesNotMatch(src, /user\.email/);
+  assert.doesNotMatch(src, /user_metadata/);
+});
+
+test('suggestionService attaches Bearer token, handles 401/409/429, and uses confirmed save message', () => {
+  const svcPath = path.resolve(process.cwd(), 'src', 'services', 'suggestionService.js');
+  const src = fs.readFileSync(svcPath, 'utf8');
+  assert.match(src, /getAccessToken\(\)/);
+  assert.match(src, /Authorization:\s*`Bearer \$\{accessToken\}`/);
+  assert.match(src, /status === 401/);
+  assert.match(src, /status === 409/);
+  assert.match(src, /status === 429/);
+  assert.match(src, /SUGGESTION_SAVED_MESSAGE/);
+});
+
+test('AuthControl is rendered ONLY on the landing page in App.jsx', () => {
+  const appPath = path.resolve(process.cwd(), 'src', 'App.jsx');
+  const src = fs.readFileSync(appPath, 'utf8');
+  const matches = src.match(/<AuthControl\s*\/>/g) || [];
+  assert.equal(matches.length, 1);
+  assert.match(src, /viewMode === 'landing' && \(\s*<div className="fixed top-3 left-3 z-30">\s*<AuthControl \/>/);
+});
+
+test('supabaseClient configures persisted auto-refreshing sessions', () => {
+  const clientPath = path.resolve(process.cwd(), 'src', 'services', 'supabaseClient.js');
+  const src = fs.readFileSync(clientPath, 'utf8');
+  assert.match(src, /persistSession:\s*true/);
+  assert.match(src, /autoRefreshToken:\s*true/);
+  assert.match(src, /detectSessionInUrl:\s*true/);
+});
+
+test('MapCredit About text describes Google sign-in accurately', () => {
+  const mcPath = path.resolve(process.cwd(), 'src', 'components', 'MapCredit.jsx');
+  const src = fs.readFileSync(mcPath, 'utf8');
+  assert.match(src, /signing in with Google via Supabase Auth/);
+  assert.match(src, /do not store your name or email/);
+});

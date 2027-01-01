@@ -29,7 +29,7 @@ test('About box keeps description and privacy text accurately, with no data/lice
   assert.match(creditSrc, /random device ID kept in this browser and stored only as a salted hash/i);
   assert.match(
     creditSrc,
-    /Suggestions \(no name or account\) store the suggestion details and map point you submit for review; suggestions and live road traffic rate limits use a salted hash of your network address on our server, never the raw address/i
+    /Posting a suggestion requires signing in with Google via Supabase Auth; your session stays in this browser to keep you signed in, and we do not store your name or email/i
   );
   assert.match(creditSrc, /recent searches and theme preference stay only in this browser with no cookies/i);
   assert.doesNotMatch(creditSrc, /Nominatim (?:does not|never) store/i);

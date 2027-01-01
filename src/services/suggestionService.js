@@ -1,4 +1,5 @@
 import { supabase } from './supabaseClient.js';
+import { getAccessToken, AUTH_REQUIRED_MESSAGE, SUGGESTION_SAVED_MESSAGE } from './authService.js';
 import { resolveDistrictRecordCached } from './districtService.js';
 import { hasRealDistrictUuid, isValidUuid, SUGGESTION_MESSAGES } from '../utils/suggestionValidation.js';
 
@@ -53,15 +54,33 @@ export async function submitSuggestion(payload) {
     return { status: 'error', message: SUGGESTION_MESSAGES.error };
   }
 
+  const accessToken = await getAccessToken();
+  if (!accessToken) {
+    return { status: 'auth_required', message: AUTH_REQUIRED_MESSAGE };
+  }
+
   try {
     const { data, error } = await supabase.functions.invoke(SUBMIT_SUGGESTION_FUNCTION, {
       body: payload,
+      headers: { Authorization: `Bearer ${accessToken}` },
       timeout: SUBMIT_SUGGESTION_TIMEOUT_MS,
     });
 
     if (error) {
       const status = error?.context?.status ?? error?.status ?? null;
       const serverMsg = await readFunctionErrorBody(error);
+      if (status === 401) {
+        return {
+          status: 'auth_required',
+          message: AUTH_REQUIRED_MESSAGE,
+        };
+      }
+      if (status === 409) {
+        return {
+          status: 'duplicate',
+          message: serverMsg || 'A similar suggestion was already submitted recently.',
+        };
+      }
       if (status === 429) {
         return {
           status: 'rate_limited',
@@ -81,7 +100,7 @@ export async function submitSuggestion(payload) {
     }
 
     if (data && data.ok === true) {
-      return { status: 'saved', message: SUGGESTION_MESSAGES.saved };
+      return { status: 'saved', message: SUGGESTION_SAVED_MESSAGE };
     }
 
     return { status: 'error', message: SUGGESTION_MESSAGES.error };

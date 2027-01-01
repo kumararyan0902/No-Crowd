@@ -152,7 +152,25 @@ Deno.serve(async (req: Request): Promise<Response> => {
     return jsonResponse({ error: 'Origin not allowed' }, 403, corsHeaders);
   }
 
-  // 2. Strictly whitelist fields, trim, validate types/lengths and spam patterns
+  // 2. Require a valid Supabase Auth user access token (Google sign-in).
+  // Never trust a UI-only check; never store user email or name.
+  const authHeader = (req.headers.get('authorization') || '').trim();
+  const bearerMatch = /^Bearer\s+(.+)$/i.exec(authHeader);
+  const accessToken = bearerMatch?.[1]?.trim() || '';
+  if (!accessToken) {
+    return jsonResponse({ error: 'Sign in with Google to post' }, 401, corsHeaders);
+  }
+
+  const admin = createClient(supabaseUrl, secretKey, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+
+  const { data: userData, error: authErr } = await admin.auth.getUser(accessToken);
+  if (authErr || !userData?.user?.id) {
+    return jsonResponse({ error: 'Sign in with Google to post' }, 401, corsHeaders);
+  }
+
+  // 3. Strictly whitelist fields, trim, validate types/lengths and spam patterns
   const bodyResult = await readJsonObject(
     req,
     ALLOWED_SUGGESTION_FIELDS,
@@ -168,10 +186,7 @@ Deno.serve(async (req: Request): Promise<Response> => {
   }
   const payload = validation.value;
 
-  // 3. District exists & coordinates are inside its bounding box
-  const admin = createClient(supabaseUrl, secretKey, {
-    auth: { persistSession: false, autoRefreshToken: false },
-  });
+  // 4. District exists & coordinates are inside its bounding box
 
   const { data: district, error: districtErr } = await admin
     .from('districts')
