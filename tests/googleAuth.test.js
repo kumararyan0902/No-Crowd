@@ -65,7 +65,7 @@ test('SuggestModal actually imports and calls authService draft and Google sign-
   assert.match(src, /from '\.\.\/services\/authService'/);
   assert.match(src, /getAccessToken\(\)/);
   assert.match(src, /saveSuggestionDraft\(/);
-  assert.match(src, /loadSuggestionDraft\(/);
+  assert.doesNotMatch(src, /loadSuggestionDraft\(/);
   assert.match(src, /clearSuggestionDraft\(\)/);
   assert.match(src, /signInWithGoogle\(\)/);
   assert.match(src, /submitState\.status === 'auth_required'/);
@@ -73,15 +73,17 @@ test('SuggestModal actually imports and calls authService draft and Google sign-
   assert.match(src, /aria-live="polite"/);
 });
 
-test('App.jsx restores saved suggestion draft on fresh load (StrictMode-safe) and opens SuggestModal', () => {
+test('App.jsx restores saved suggestion draft on fresh load (StrictMode-safe) via restoreSavedSuggestion', () => {
   const appPath = path.resolve(process.cwd(), 'src', 'App.jsx');
   const src = fs.readFileSync(appPath, 'utf8');
   assert.match(src, /import\s*\{\s*clearSuggestionDraft,\s*loadSuggestionDraft\s*\}\s*from\s*'\.\/services\/authService'/);
+  assert.match(src, /import\s*\{\s*restoreSavedSuggestion\s*\}\s*from\s*'\.\/utils\/suggestionRestore'/);
   assert.match(src, /restoredDraftRef\s*=\s*useRef\(false\)/);
   assert.match(src, /loadSuggestionDraft\(\)/);
-  assert.match(src, /getStateDistrictKey\(sName,\s*dName\)/);
-  assert.match(src, /setSuggestionDraft\(restoredDraft\)/);
-  assert.match(src, /loadDistrictPipeline\(provisionalDistrict/);
+  assert.match(src, /restoreSavedSuggestion\(\{/);
+  assert.match(src, /getStateDistrictKey,/);
+  assert.match(src, /loadDistrictPipeline,/);
+  assert.match(src, /selectedDate,/);
   assert.match(src, /setSuggestOpen\(true\)/);
   assert.doesNotMatch(src, /autoSubmit:\s*true/);
 });

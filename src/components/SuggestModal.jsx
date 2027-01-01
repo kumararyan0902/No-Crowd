@@ -19,7 +19,6 @@ import {
   AUTH_REQUIRED_MESSAGE,
   clearSuggestionDraft,
   getAccessToken,
-  loadSuggestionDraft,
   saveSuggestionDraft,
   signInWithGoogle,
 } from '../services/authService';
@@ -321,12 +320,6 @@ export default function SuggestModal({
       setIsSending(false);
       setReportState({ status: 'idle', message: '' });
       setIsSubmittingReport(false);
-      return;
-    }
-    const saved = loadSuggestionDraft();
-    if (saved?.draft && typeof onDraftChange === 'function') {
-      onDraftChange(saved.draft);
-      clearSuggestionDraft();
     }
   }, [isOpen]);
 
