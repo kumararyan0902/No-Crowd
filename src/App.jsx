@@ -1411,7 +1411,12 @@ export default function App() {
       {/* Screen 2 District Overlays */}
       {viewMode === 'district' && (
         <>
-          <CategoryChips activeChip={activeChip} onSelectChip={handleSelectChip} />
+          <CategoryChips
+            activeChip={activeChip}
+            onSelectChip={handleSelectChip}
+            onOpenSuggest={handleOpenSuggest}
+            showSuggest={!isPickingSuggestionPoint}
+          />
 
           <SachetAlertBanner alerts={sachetAlerts} districtKey={activeDistrictLabel} />
 
@@ -1452,39 +1457,6 @@ export default function App() {
               setFocusedNeighbourKey((prev) => (prev === key ? null : prev))
             }
           />
-
-          {!isPickingSuggestionPoint && (
-            <button
-              type="button"
-              data-district-suggest-btn="true"
-              onClick={(e) => handleOpenSuggest(null, e.currentTarget)}
-              aria-label="Suggest a fix for the map"
-              className="hidden lg:inline-flex items-center justify-center fixed z-20 cursor-pointer pointer-events-auto min-h-[2.25rem] px-3 py-1.5 text-[0.75rem] font-semibold bottom-[var(--legend-bottom,1rem)] left-[calc(var(--legend-left,1rem)+var(--legend-w,15.5rem)+0.625rem)]"
-              style={
-                theme === 'minimal'
-                  ? {
-                      background: 'var(--min-control-bg)',
-                      border: '1px solid var(--min-control-border)',
-                      borderRadius: '9999px',
-                      color: 'var(--min-text)',
-                      fontFamily: 'var(--min-font-ui)',
-                      boxShadow: 'var(--min-control-shadow)',
-                    }
-                  : {
-                      background: 'var(--surface)',
-                      border: '0.125rem solid var(--cream)',
-                      borderRadius: 0,
-                      color: 'var(--cream)',
-                      fontFamily: 'var(--font-button)',
-                      textTransform: 'uppercase',
-                      letterSpacing: '0.06em',
-                      boxShadow: '0.1875rem 0.1875rem 0 0 var(--cream)',
-                    }
-              }
-            >
-              Suggest
-            </button>
-          )}
 
           {isPickingSuggestionPoint && (
             <div

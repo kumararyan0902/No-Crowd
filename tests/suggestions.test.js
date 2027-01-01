@@ -300,5 +300,6 @@ test('Phase 4 UI invariants: HotspotCard replaces inline question with Suggest; 
   assert.match(valSrc, /Thanks\. We will check this before it appears\./);
   assert.match(modalSrc, /resolveRealDistrictId/);
   assert.match(mapSrc, /if \(isPickingPointRef\.current\)/);
-  assert.match(appSrc, /data-district-suggest-btn="true"/);
+  const chipsSrc = fs.readFileSync(path.join(repoRoot, 'src/components/CategoryChips.jsx'), 'utf8');
+  assert.match(chipsSrc, /data-district-suggest-btn="true"/);
 });
