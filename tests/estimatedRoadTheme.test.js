@@ -78,8 +78,8 @@ test('CrowdMap applyMapTheme skips estimated and live traffic layer ids and enfo
     src.includes('applyEstimatedRoadTheme(map, theme'),
     'theme switch effect must call applyEstimatedRoadTheme(map, theme)'
   );
-  const estIdx = src.indexOf('...ESTIMATED_TRAFFIC_LAYER_IDS,\n      "district-border-line"');
-  const estIdxCrlf = src.indexOf('...ESTIMATED_TRAFFIC_LAYER_IDS,\r\n      "district-border-line"');
+  const estIdx = src.indexOf('...ESTIMATED_TRAFFIC_LAYER_IDS,\n      "district-mask-fill"');
+  const estIdxCrlf = src.indexOf('...ESTIMATED_TRAFFIC_LAYER_IDS,\r\n      "district-mask-fill"');
   const orderPos = Math.max(estIdx, estIdxCrlf);
   const dotsPos = src.indexOf('"status-dots"', orderPos);
   assert.ok(orderPos > -1 && dotsPos > orderPos, 'estimated layers must be ordered below status-dots');
