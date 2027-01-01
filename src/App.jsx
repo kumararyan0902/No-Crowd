@@ -10,6 +10,7 @@ import LandingFooter from './components/LandingFooter';
 import MapCredit from './components/MapCredit';
 import AuthControl from './components/AuthControl';
 import { clearSuggestionDraft, loadSuggestionDraft } from './services/authService';
+import { restoreSavedSuggestion } from './utils/suggestionRestore';
 import SuggestModal from './components/SuggestModal';
 import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
@@ -1228,53 +1229,27 @@ export default function App() {
   useEffect(() => {
     if (restoredDraftRef.current || !dataIndex?.districts) return;
     const saved = loadSuggestionDraft();
-    if (!saved) {
-      restoredDraftRef.current = true;
-      return;
-    }
-    const sName = saved.district?.state_name;
-    const dName = saved.district?.district_name;
-    if (!saved.draft || !sName || !dName) {
-      clearSuggestionDraft();
-      restoredDraftRef.current = true;
-      return;
-    }
-    const key = getStateDistrictKey(sName, dName);
-    const indexEntry = key ? dataIndex.districts[key] : null;
-    if (!indexEntry) {
-      clearSuggestionDraft();
-      restoredDraftRef.current = true;
-      return;
-    }
     restoredDraftRef.current = true;
-    const restoredDraft = {
-      ...saved.draft,
-      ...(saved.pickedPoint?.lat != null && saved.pickedPoint?.lng != null
-        ? { lat: saved.pickedPoint.lat, lng: saved.pickedPoint.lng }
-        : {}),
-    };
-    const provisionalDistrict = {
-      id: saved.district?.id || null,
-      state_name: indexEntry.state || sName,
-      district_name: indexEntry.district || dName,
-      center_lat: indexEntry.centroid?.[0] ?? null,
-      center_lng: indexEntry.centroid?.[1] ?? null,
-      bbox: indexEntry.bbox || null,
-      isProvisional: !saved.district?.id,
-    };
-    setSuggestionDraft(restoredDraft);
-    Promise.resolve()
-      .then(() => loadDistrictPipeline(provisionalDistrict, { isProvisional: !saved.district?.id }))
-      .then(() => {
+    if (!saved) return;
+
+    restoreSavedSuggestion({
+      saved,
+      dataIndex,
+      selectedDate,
+      getStateDistrictKey,
+      loadDistrictPipeline,
+      onRestoreDraft: (draft) => setSuggestionDraft(draft),
+      onOpenModal: () => {
         setSuggestOpen(true);
-      })
-      .catch(() => {
         clearSuggestionDraft();
-      });
-  }, [dataIndex, loadDistrictPipeline]);
+      },
+      onClearDraft: clearSuggestionDraft,
+    });
+  }, [dataIndex, selectedDate, loadDistrictPipeline]);
 
   const handleOpenSuggest = useCallback(
     (spot = null, triggerEl = null) => {
+      clearSuggestionDraft();
       suggestTriggerRef.current =
         triggerEl || (typeof document !== 'undefined' ? document.activeElement : null);
       const placeRef = spot ? getPlaceKey(spot) : '';
@@ -1297,6 +1272,7 @@ export default function App() {
   );
 
   const handleCloseSuggest = useCallback(() => {
+    clearSuggestionDraft();
     setSuggestOpen(false);
     setIsPickingSuggestionPoint(false);
     const trigger = suggestTriggerRef.current;
