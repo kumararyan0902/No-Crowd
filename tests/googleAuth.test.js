@@ -72,3 +72,16 @@ test('SuggestModal actually imports and calls authService draft and Google sign-
   assert.match(src, /role="status"/);
   assert.match(src, /aria-live="polite"/);
 });
+
+test('App.jsx restores saved suggestion draft on fresh load (StrictMode-safe) and opens SuggestModal', () => {
+  const appPath = path.resolve(process.cwd(), 'src', 'App.jsx');
+  const src = fs.readFileSync(appPath, 'utf8');
+  assert.match(src, /import\s*\{\s*clearSuggestionDraft,\s*loadSuggestionDraft\s*\}\s*from\s*'\.\/services\/authService'/);
+  assert.match(src, /restoredDraftRef\s*=\s*useRef\(false\)/);
+  assert.match(src, /loadSuggestionDraft\(\)/);
+  assert.match(src, /getStateDistrictKey\(sName,\s*dName\)/);
+  assert.match(src, /setSuggestionDraft\(restoredDraft\)/);
+  assert.match(src, /loadDistrictPipeline\(provisionalDistrict/);
+  assert.match(src, /setSuggestOpen\(true\)/);
+  assert.doesNotMatch(src, /autoSubmit:\s*true/);
+});

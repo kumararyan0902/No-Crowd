@@ -9,6 +9,7 @@ import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import MapCredit from './components/MapCredit';
 import AuthControl from './components/AuthControl';
+import { clearSuggestionDraft, loadSuggestionDraft } from './services/authService';
 import SuggestModal from './components/SuggestModal';
 import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
@@ -127,6 +128,7 @@ export default function App() {
   const [isPickingSuggestionPoint, setIsPickingSuggestionPoint] = useState(false);
   const [suggestionDraft, setSuggestionDraft] = useState(null);
   const suggestTriggerRef = useRef(null);
+  const restoredDraftRef = useRef(false);
 
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
@@ -1220,6 +1222,56 @@ export default function App() {
     },
     [district, currentIstHolidays]
   );
+
+  // Restore saved suggestion draft after OAuth redirect (success or cancelled).
+  // Runs once per page load (StrictMode-safe) after dataIndex is available; never auto-submits.
+  useEffect(() => {
+    if (restoredDraftRef.current || !dataIndex?.districts) return;
+    const saved = loadSuggestionDraft();
+    if (!saved) {
+      restoredDraftRef.current = true;
+      return;
+    }
+    const sName = saved.district?.state_name;
+    const dName = saved.district?.district_name;
+    if (!saved.draft || !sName || !dName) {
+      clearSuggestionDraft();
+      restoredDraftRef.current = true;
+      return;
+    }
+    const key = getStateDistrictKey(sName, dName);
+    const indexEntry = key ? dataIndex.districts[key] : null;
+    if (!indexEntry) {
+      clearSuggestionDraft();
+      restoredDraftRef.current = true;
+      return;
+    }
+    restoredDraftRef.current = true;
+    const restoredDraft = {
+      ...saved.draft,
+      ...(saved.pickedPoint?.lat != null && saved.pickedPoint?.lng != null
+        ? { lat: saved.pickedPoint.lat, lng: saved.pickedPoint.lng }
+        : {}),
+    };
+    const provisionalDistrict = {
+      id: saved.district?.id || null,
+      state_name: indexEntry.state || sName,
+      district_name: indexEntry.district || dName,
+      center_lat: indexEntry.centroid?.[0] ?? null,
+      center_lng: indexEntry.centroid?.[1] ?? null,
+      bbox: indexEntry.bbox || null,
+      isProvisional: !saved.district?.id,
+    };
+    setSuggestionDraft(restoredDraft);
+    Promise.resolve()
+      .then(() => loadDistrictPipeline(provisionalDistrict, { isProvisional: !saved.district?.id }))
+      .then(() => {
+        setSuggestOpen(true);
+      })
+      .catch(() => {
+        clearSuggestionDraft();
+      });
+  }, [dataIndex, loadDistrictPipeline]);
 
   const handleOpenSuggest = useCallback(
     (spot = null, triggerEl = null) => {
