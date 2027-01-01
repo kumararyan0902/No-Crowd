@@ -1,7 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { Check, ChevronDown, ChevronUp, MessageSquarePlus, X } from 'lucide-react';
 import { FILTER_GROUPS } from '../utils/timeProfiles';
-import { ROAD_LEVEL_OPTIONS } from '../utils/roadLevelFilter.js';
 import { useTheme } from '../theme/ThemeContext.jsx';
 
 let roadHintDismissedForSession = false;
@@ -9,9 +8,9 @@ let roadHintDismissedForSession = false;
 export default function CategoryChips({
   activeChip,
   onSelectChip,
-  roadLevel = 'off',
-  onSelectRoadLevel,
-  dotsLoaded = false,
+  roadsOn = false,
+  onToggleRoads,
+  roadsReady = false,
   onOpenSuggest,
   showSuggest = true,
 }) {
@@ -20,20 +19,14 @@ export default function CategoryChips({
 
   const containerRef = useRef(null);
   const triggerRef = useRef(null);
-  const roadTriggerRef = useRef(null);
   const menuId = useId();
-  const roadMenuId = useId();
 
   const [isDesktop, setIsDesktop] = useState(
     () => typeof window === 'undefined' || window.innerWidth >= 1024
   );
   const [isOpen, setIsOpen] = useState(false);
-  const [isRoadOpen, setIsRoadOpen] = useState(false);
   const [highlightedIdx, setHighlightedIdx] = useState(() =>
     Math.max(0, FILTER_GROUPS.indexOf(activeChip))
-  );
-  const [roadHighlightedIdx, setRoadHighlightedIdx] = useState(() =>
-    Math.max(0, ROAD_LEVEL_OPTIONS.findIndex((o) => o.value === roadLevel))
   );
   const [hintDismissed, setHintDismissed] = useState(roadHintDismissedForSession);
 
@@ -44,11 +37,11 @@ export default function CategoryChips({
   }, []);
 
   useEffect(() => {
-    if (roadLevel !== 'off' && !hintDismissed) {
+    if (roadsOn && !hintDismissed) {
       roadHintDismissedForSession = true;
       setHintDismissed(true);
     }
-  }, [roadLevel, hintDismissed]);
+  }, [roadsOn, hintDismissed]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -56,64 +49,30 @@ export default function CategoryChips({
   }, [isOpen, activeChip]);
 
   useEffect(() => {
-    if (!isRoadOpen) return;
-    setRoadHighlightedIdx(
-      Math.max(0, ROAD_LEVEL_OPTIONS.findIndex((o) => o.value === roadLevel))
-    );
-  }, [isRoadOpen, roadLevel]);
-
-  useEffect(() => {
-    if (!isOpen && !isRoadOpen) return;
+    if (!isOpen) return;
     const onPointerDown = (e) => {
       if (containerRef.current && !containerRef.current.contains(e.target)) {
         setIsOpen(false);
-        setIsRoadOpen(false);
       }
     };
     const onKeyDown = (e) => {
       if (e.key === 'Escape') {
         e.preventDefault();
-        if (isOpen) {
+        setIsOpen(false);
+        triggerRef.current?.focus();
+      } else if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        setHighlightedIdx((prev) => (prev + 1) % FILTER_GROUPS.length);
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        setHighlightedIdx((prev) => (prev - 1 + FILTER_GROUPS.length) % FILTER_GROUPS.length);
+      } else if (e.key === 'Enter') {
+        const chosen = FILTER_GROUPS[highlightedIdx];
+        if (chosen) {
+          e.preventDefault();
+          onSelectChip(chosen);
           setIsOpen(false);
           triggerRef.current?.focus();
-        }
-        if (isRoadOpen) {
-          setIsRoadOpen(false);
-          roadTriggerRef.current?.focus();
-        }
-      } else if (isOpen) {
-        if (e.key === 'ArrowDown') {
-          e.preventDefault();
-          setHighlightedIdx((prev) => (prev + 1) % FILTER_GROUPS.length);
-        } else if (e.key === 'ArrowUp') {
-          e.preventDefault();
-          setHighlightedIdx((prev) => (prev - 1 + FILTER_GROUPS.length) % FILTER_GROUPS.length);
-        } else if (e.key === 'Enter') {
-          const chosen = FILTER_GROUPS[highlightedIdx];
-          if (chosen) {
-            e.preventDefault();
-            onSelectChip(chosen);
-            setIsOpen(false);
-            triggerRef.current?.focus();
-          }
-        }
-      } else if (isRoadOpen) {
-        if (e.key === 'ArrowDown') {
-          e.preventDefault();
-          setRoadHighlightedIdx((prev) => (prev + 1) % ROAD_LEVEL_OPTIONS.length);
-        } else if (e.key === 'ArrowUp') {
-          e.preventDefault();
-          setRoadHighlightedIdx(
-            (prev) => (prev - 1 + ROAD_LEVEL_OPTIONS.length) % ROAD_LEVEL_OPTIONS.length
-          );
-        } else if (e.key === 'Enter') {
-          const chosen = ROAD_LEVEL_OPTIONS[roadHighlightedIdx];
-          if (chosen) {
-            e.preventDefault();
-            onSelectRoadLevel?.(chosen.value);
-            setIsRoadOpen(false);
-            roadTriggerRef.current?.focus();
-          }
         }
       }
     };
@@ -123,7 +82,7 @@ export default function CategoryChips({
       document.removeEventListener('pointerdown', onPointerDown);
       window.removeEventListener('keydown', onKeyDown);
     };
-  }, [isOpen, isRoadOpen, highlightedIdx, roadHighlightedIdx, onSelectChip, onSelectRoadLevel]);
+  }, [isOpen, highlightedIdx, onSelectChip]);
 
   useLayoutEffect(() => {
     if (!isDesktop || typeof document === 'undefined') {
@@ -149,9 +108,6 @@ export default function CategoryChips({
   }, [isDesktop]);
 
   if (!isDesktop) return null;
-
-  const activeRoadLabel =
-    ROAD_LEVEL_OPTIONS.find((o) => o.value === roadLevel)?.label || 'Off';
 
   const controlStyle = isMinimal
     ? {
@@ -193,7 +149,7 @@ export default function CategoryChips({
         boxShadow: '0.25rem 0.25rem 0 0 var(--cream)',
       };
 
-  const showHint = roadLevel === 'off' && dotsLoaded && !hintDismissed && !isRoadOpen;
+  const showHint = roadsReady && !roadsOn && !hintDismissed;
   const calmGreen = isMinimal ? '#34D399' : '#16A34A';
 
   return (
@@ -216,10 +172,7 @@ export default function CategoryChips({
           aria-haspopup="listbox"
           aria-expanded={isOpen}
           aria-controls={isOpen ? menuId : undefined}
-          onClick={() => {
-            setIsRoadOpen(false);
-            setIsOpen((prev) => !prev);
-          }}
+          onClick={() => setIsOpen((prev) => !prev)}
           className="inline-flex items-center justify-between gap-2 px-4 font-medium leading-none cursor-pointer transition-colors"
           style={controlStyle}
         >
@@ -273,71 +226,47 @@ export default function CategoryChips({
         )}
       </div>
 
-      {/* Roads dropdown */}
+      {/* Roads on/off toggle */}
       <div className="relative">
         <button
-          ref={roadTriggerRef}
           type="button"
           data-surface=""
-          data-roads-dropdown="true"
-          aria-haspopup="listbox"
-          aria-expanded={isRoadOpen}
-          aria-controls={isRoadOpen ? roadMenuId : undefined}
-          onClick={() => {
-            setIsOpen(false);
-            setIsRoadOpen((prev) => !prev);
-          }}
-          className="inline-flex items-center justify-between gap-2 px-4 font-medium leading-none cursor-pointer transition-colors"
+          data-roads-toggle="true"
+          aria-pressed={roadsOn}
+          onClick={() => onToggleRoads?.()}
+          className="inline-flex items-center gap-2.5 px-3.5 font-medium leading-none cursor-pointer transition-colors"
           style={controlStyle}
         >
-          <span>Roads: {activeRoadLabel}</span>
-          {isRoadOpen ? (
-            <ChevronUp size={16} strokeWidth={2} aria-hidden="true" />
-          ) : (
-            <ChevronDown size={16} strokeWidth={2} aria-hidden="true" />
-          )}
-        </button>
-
-        {isRoadOpen && (
-          <div
-            id={roadMenuId}
-            role="listbox"
-            aria-label="Road traffic levels"
-            className="absolute left-0 mt-2 min-w-[11rem] py-1 z-30"
-            style={menuStyle}
+          <span>Roads</span>
+          <span
+            aria-hidden="true"
+            className="relative inline-flex items-center shrink-0"
+            style={{
+              width: '2rem',
+              height: '1.125rem',
+              borderRadius: isMinimal ? '9999px' : 0,
+              background: roadsOn
+                ? calmGreen
+                : isMinimal
+                  ? 'rgba(255, 255, 255, 0.18)'
+                  : '#D1D5DB',
+              border: isMinimal ? 'none' : '1.5px solid #0A0A0A',
+              transition: 'background-color 180ms ease',
+            }}
           >
-            {ROAD_LEVEL_OPTIONS.map((opt, idx) => {
-              const isSelected = roadLevel === opt.value;
-              const isHighlighted = roadHighlightedIdx === idx;
-              return (
-                <button
-                  key={opt.value}
-                  type="button"
-                  role="option"
-                  aria-selected={isSelected}
-                  onMouseEnter={() => setRoadHighlightedIdx(idx)}
-                  onClick={() => {
-                    onSelectRoadLevel?.(opt.value);
-                    setIsRoadOpen(false);
-                    roadTriggerRef.current?.focus();
-                  }}
-                  className="w-full flex items-center justify-between gap-3 px-3.5 py-2 text-left text-[0.875rem] cursor-pointer bg-transparent border-none transition-colors"
-                  style={{
-                    color: 'inherit',
-                    background: isHighlighted
-                      ? isMinimal
-                        ? 'rgba(255, 255, 255, 0.08)'
-                        : 'rgba(10, 10, 10, 0.08)'
-                      : 'transparent',
-                  }}
-                >
-                  <span>{opt.label}</span>
-                  {isSelected && <Check size={15} strokeWidth={2.5} aria-hidden="true" />}
-                </button>
-              );
-            })}
-          </div>
-        )}
+            <span
+              style={{
+                width: '0.75rem',
+                height: '0.75rem',
+                borderRadius: isMinimal ? '9999px' : 0,
+                background: '#FFFFFF',
+                border: isMinimal ? 'none' : '1px solid #0A0A0A',
+                transform: roadsOn ? 'translateX(0.95rem)' : 'translateX(0.15rem)',
+                transition: 'transform 180ms ease',
+              }}
+            />
+          </span>
+        </button>
 
         {showHint && (
           <div
