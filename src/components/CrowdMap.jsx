@@ -58,7 +58,7 @@ import {
   TRAFFIC_SOURCE_LAYER,
 } from "../utils/trafficLayer.js";
 import { loadDistrictRoads } from "../services/districtRoadsLoader.js";
-import { buildRoadLevelFilter } from "../utils/roadLevelFilter.js";
+import { buildRoadFilter } from "../utils/roadLevelFilter.js";
 import {
   applyEstimatedRoadTheme,
   ESTIMATED_TRAFFIC_LAYER_IDS,
@@ -755,21 +755,17 @@ export default function CrowdMap({
     ];
 
     let hadExisting = false;
-    const roadLevelFilter = buildRoadLevelFilter(roadLevelRef.current);
-
     for (const band of bands) {
       const levelFilter =
         band.level === "Calm"
           ? ["any", ["==", ["get", "level"], "Calm"], ["!", ["has", "level"]]]
           : ["==", ["get", "level"], band.level];
-      const filterParts = [
+      const baseFilter = [
+        "all",
         levelFilter,
         [">=", ["zoom"], ["get", "minZoom"]],
       ];
-      if (roadLevelFilter) {
-        filterParts.push(roadLevelFilter);
-      }
-      const filter = ["all", ...filterParts];
+      const filter = buildRoadFilter(baseFilter, roadLevelRef.current);
       if (!map.getLayer(band.id)) {
         map.addLayer(
           {

@@ -46,6 +46,16 @@ export function buildRoadLevelFilter(roadLevel) {
   ];
 }
 
+/**
+ * Combines a layer's base filter with the active roadLevel filter using AND.
+ */
+export function buildRoadFilter(baseFilter, roadLevel) {
+  const levelFilter = buildRoadLevelFilter(roadLevel);
+  if (!levelFilter) return baseFilter;
+  if (!baseFilter) return levelFilter;
+  return ['all', baseFilter, levelFilter];
+}
+
 export function isRoadVisibleAtLevel(roadClassOrLevel, roadLevel) {
   const allowed = getAllowedRoadClasses(roadLevel);
   if (allowed === null) return true;

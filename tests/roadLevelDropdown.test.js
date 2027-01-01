@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {
+  buildRoadFilter,
   buildRoadLevelFilter,
   getAllowedRoadClasses,
   isRoadVisibleAtLevel,
@@ -43,5 +44,20 @@ test('CrowdMap decouples desktop roads from activeChip using roadLevel', () => {
   const map = fs.readFileSync('src/components/CrowdMap.jsx', 'utf8');
   assert.ok(map.includes('roadLevel = "off"'));
   assert.ok(map.includes('roadsChipOverride'));
-  assert.ok(map.includes('buildRoadLevelFilter(roadLevelRef.current)'));
+  assert.ok(map.includes('buildRoadFilter(baseFilter, roadLevelRef.current)'));
+});
+
+test('buildRoadFilter combines base filter and real Khordha road classes with AND', () => {
+  const base = ['all', ['==', ['get', 'level'], 'Calm'], ['>=', ['zoom'], ['get', 'minZoom']]];
+  assert.deepEqual(buildRoadFilter(base, 'all'), base);
+  const prim = buildRoadFilter(base, 'primary');
+  assert.equal(prim[0], 'all');
+  assert.deepEqual(prim[1], base);
+  assert.ok(isRoadVisibleAtLevel('trunk', 'primary'));
+  assert.ok(isRoadVisibleAtLevel('trunk_link', 'primary'));
+  assert.ok(isRoadVisibleAtLevel('primary_link', 'primary'));
+  assert.ok(!isRoadVisibleAtLevel('secondary_link', 'primary'));
+  assert.ok(isRoadVisibleAtLevel('secondary_link', 'secondary'));
+  assert.ok(!isRoadVisibleAtLevel('tertiary_link', 'secondary'));
+  assert.ok(isRoadVisibleAtLevel('tertiary_link', 'tertiary'));
 });
