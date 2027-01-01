@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { encodePolyline, decodePolyline } from '../src/utils/polyline.js';
 import { createDistrictRoadsLoader } from '../src/services/districtRoadsLoader.js';
 
@@ -99,4 +101,12 @@ test('districtRoadsLoader returns empty FeatureCollection on 404 without throwin
   const res = await loader.loadDistrictRoads('Odisha', 'MissingDist', { levels: ['major'] });
   assert.equal(res.stale, false);
   assert.deepEqual(res.geojson, { type: 'FeatureCollection', features: [] });
+});
+
+test('App.jsx imports and invokes loadDistrictRoads in the background on district load', () => {
+  const appPath = path.resolve(process.cwd(), 'src', 'App.jsx');
+  const src = fs.readFileSync(appPath, 'utf8');
+  assert.match(src, /import\s*\{\s*loadDistrictRoads\s*\}\s*from\s*'\.\/services\/districtRoadsLoader'/);
+  assert.match(src, /loadDistrictRoads\(locKey,\s*undefined,\s*\{\s*isBackground:\s*true\s*\}\)/);
+  assert.match(src, /loadTokenRef\.current\s*!==\s*loadToken/);
 });

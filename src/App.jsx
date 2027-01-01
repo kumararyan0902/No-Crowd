@@ -40,6 +40,7 @@ import {
   loadDistrictStaticData,
   scheduleNeighbourPreload,
 } from './services/districtDataLoader';
+import { loadDistrictRoads } from './services/districtRoadsLoader';
 import { searchNominatimOnce } from './services/nominatimSearch';
 import {
   OutsideIndiaError,
@@ -540,6 +541,16 @@ export default function App() {
       cancelPreloadRef.current = scheduleNeighbourPreload(locKey, dataIndex, {
         isCancelled: () => loadTokenRef.current !== loadToken,
       });
+    }
+
+    // Background road preload for the active district (cached, saveData-gated, non-blocking).
+    if (locKey) {
+      Promise.resolve()
+        .then(() => {
+          if (loadTokenRef.current !== loadToken) return null;
+          return loadDistrictRoads(locKey, undefined, { isBackground: true });
+        })
+        .catch(() => null);
     }
 
     // Skip Supabase hotspots + Overpass when bundled rich place data exists.
