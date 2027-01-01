@@ -15,6 +15,14 @@ import {
 import { evaluateOpeningHoursAtInstant } from '../utils/openingHours';
 import { requestUserLocation, submitCrowdReport } from '../services/crowdReportService';
 import { resolveRealDistrictId, submitSuggestion } from '../services/suggestionService';
+import {
+  AUTH_REQUIRED_MESSAGE,
+  clearSuggestionDraft,
+  getAccessToken,
+  loadSuggestionDraft,
+  saveSuggestionDraft,
+  signInWithGoogle,
+} from '../services/authService';
 import { supabase } from '../services/supabaseClient';
 import {
   EVENT_DURATIONS,
@@ -313,6 +321,12 @@ export default function SuggestModal({
       setIsSending(false);
       setReportState({ status: 'idle', message: '' });
       setIsSubmittingReport(false);
+      return;
+    }
+    const saved = loadSuggestionDraft();
+    if (saved?.draft && typeof onDraftChange === 'function') {
+      onDraftChange(saved.draft);
+      clearSuggestionDraft();
     }
   }, [isOpen]);
 
@@ -416,7 +430,41 @@ export default function SuggestModal({
         return;
       }
 
+      const accessToken = await getAccessToken();
+      if (!accessToken) {
+        saveSuggestionDraft({
+          draft,
+          district: district
+            ? {
+                state_name: district.state_name,
+                district_name: district.district_name,
+                id: district.id,
+              }
+            : null,
+          pickedPoint: pickedPoint || null,
+          view: 'district',
+        });
+        setSubmitState({ status: 'auth_required', message: AUTH_REQUIRED_MESSAGE });
+        return;
+      }
+
       const res = await submitSuggestion(finalValidation.payload);
+      if (res.status === 'auth_required') {
+        saveSuggestionDraft({
+          draft,
+          district: district
+            ? {
+                state_name: district.state_name,
+                district_name: district.district_name,
+                id: district.id,
+              }
+            : null,
+          pickedPoint: pickedPoint || null,
+          view: 'district',
+        });
+      } else if (res.status === 'saved') {
+        clearSuggestionDraft();
+      }
       setSubmitState(res);
     } finally {
       setIsSending(false);
@@ -975,6 +1023,36 @@ export default function SuggestModal({
                 }}
               >
                 {submitState.message}
+                {submitState.status === 'auth_required' && (
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      saveSuggestionDraft({
+                        draft,
+                        district: district
+                          ? {
+                              state_name: district.state_name,
+                              district_name: district.district_name,
+                              id: district.id,
+                            }
+                          : null,
+                        pickedPoint: pickedPoint || null,
+                        view: 'district',
+                      });
+                      const authRes = await signInWithGoogle();
+                      if (!authRes.ok) {
+                        setSubmitState({
+                          status: 'auth_required',
+                          message: authRes.error || AUTH_REQUIRED_MESSAGE,
+                        });
+                      }
+                    }}
+                    className="ml-2 underline bg-transparent border-none cursor-pointer font-semibold"
+                    style={{ color: 'inherit' }}
+                  >
+                    Sign in with Google
+                  </button>
+                )}
                 {submitState.status === 'district_failed' && (
                   <button
                     type="button"

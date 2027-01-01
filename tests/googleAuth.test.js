@@ -58,3 +58,17 @@ test('MapCredit About text describes Google sign-in accurately', () => {
   assert.match(src, /signing in with Google via Supabase Auth/);
   assert.match(src, /do not store your name or email/);
 });
+
+test('SuggestModal actually imports and calls authService draft and Google sign-in helpers', () => {
+  const modalPath = path.resolve(process.cwd(), 'src', 'components', 'SuggestModal.jsx');
+  const src = fs.readFileSync(modalPath, 'utf8');
+  assert.match(src, /from '\.\.\/services\/authService'/);
+  assert.match(src, /getAccessToken\(\)/);
+  assert.match(src, /saveSuggestionDraft\(/);
+  assert.match(src, /loadSuggestionDraft\(/);
+  assert.match(src, /clearSuggestionDraft\(\)/);
+  assert.match(src, /signInWithGoogle\(\)/);
+  assert.match(src, /submitState\.status === 'auth_required'/);
+  assert.match(src, /role="status"/);
+  assert.match(src, /aria-live="polite"/);
+});
