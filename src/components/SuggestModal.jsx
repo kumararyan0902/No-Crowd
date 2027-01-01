@@ -430,6 +430,11 @@ export default function SuggestModal({
         return;
       }
 
+      const savedPoint =
+        draft && Number.isFinite(Number(draft.lat)) && Number.isFinite(Number(draft.lng))
+          ? { lat: Number(draft.lat), lng: Number(draft.lng) }
+          : null;
+
       const accessToken = await getAccessToken();
       if (!accessToken) {
         saveSuggestionDraft({
@@ -441,7 +446,7 @@ export default function SuggestModal({
                 id: district.id,
               }
             : null,
-          pickedPoint: pickedPoint || null,
+          pickedPoint: savedPoint,
           view: 'district',
         });
         setSubmitState({ status: 'auth_required', message: AUTH_REQUIRED_MESSAGE });
@@ -459,13 +464,15 @@ export default function SuggestModal({
                 id: district.id,
               }
             : null,
-          pickedPoint: pickedPoint || null,
+          pickedPoint: savedPoint,
           view: 'district',
         });
       } else if (res.status === 'saved') {
         clearSuggestionDraft();
       }
       setSubmitState(res);
+    } catch {
+      setSubmitState({ status: 'error', message: SUGGESTION_MESSAGES.error });
     } finally {
       setIsSending(false);
     }
@@ -1027,6 +1034,10 @@ export default function SuggestModal({
                   <button
                     type="button"
                     onClick={async () => {
+                      const savedPoint =
+                        draft && Number.isFinite(Number(draft.lat)) && Number.isFinite(Number(draft.lng))
+                          ? { lat: Number(draft.lat), lng: Number(draft.lng) }
+                          : null;
                       saveSuggestionDraft({
                         draft,
                         district: district
@@ -1036,7 +1047,7 @@ export default function SuggestModal({
                               id: district.id,
                             }
                           : null,
-                        pickedPoint: pickedPoint || null,
+                        pickedPoint: savedPoint,
                         view: 'district',
                       });
                       const authRes = await signInWithGoogle();

@@ -85,3 +85,11 @@ test('App.jsx restores saved suggestion draft on fresh load (StrictMode-safe) an
   assert.match(src, /setSuggestOpen\(true\)/);
   assert.doesNotMatch(src, /autoSubmit:\s*true/);
 });
+
+test('SuggestModal never references undefined pickedPoint variable and catches submit errors', () => {
+  const modalPath = path.resolve(process.cwd(), 'src', 'components', 'SuggestModal.jsx');
+  const src = fs.readFileSync(modalPath, 'utf8');
+  assert.doesNotMatch(src, /pickedPoint\s*\|\|\s*null/);
+  assert.match(src, /pickedPoint:\s*savedPoint/);
+  assert.match(src, /catch\s*\{\s*setSubmitState\(\{\s*status:\s*'error'/);
+});
