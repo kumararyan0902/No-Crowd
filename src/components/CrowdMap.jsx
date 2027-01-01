@@ -61,6 +61,7 @@ import { loadDistrictRoads } from "../services/districtRoadsLoader.js";
 import {
   ESTIMATED_TRAFFIC_LAYER_IDS,
   ESTIMATED_TRAFFIC_SOURCE_ID,
+  joinEstimatedRoadSegments,
   precomputeRoadPieces,
   scoreRoadPieces,
   shouldShowEstimatedTrafficLayer,
@@ -705,6 +706,75 @@ export default function CrowdMap({
     });
   const estimatedRoadsPrecompRef = useRef({ key: null, data: null });
   const estimatedLoadTokenRef = useRef(0);
+  const estimatedRoadsDataRef = useRef(null);
+  const mapBackgroundColorRef = useRef(ms.mapBackgroundColor);
+  mapBackgroundColorRef.current = ms.mapBackgroundColor;
+
+  const ensureEstimatedRoads = (map) => {
+    if (!map) return;
+    const geojson = estimatedRoadsDataRef.current;
+    if (!geojson) return;
+
+    if (!map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID)) {
+      map.addSource(ESTIMATED_TRAFFIC_SOURCE_ID, {
+        type: "geojson",
+        data: geojson,
+      });
+    } else {
+      map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID).setData(geojson);
+    }
+
+    const paint = buildEstimatedTrafficPaintProps(
+      themeRef.current,
+      mapBackgroundColorRef.current,
+    );
+    const beforeId = map.getLayer("hotspot-glow-calm")
+      ? "hotspot-glow-calm"
+      : map.getLayer("hotspot-dots")
+        ? "hotspot-dots"
+        : undefined;
+
+    const bands = [
+      { id: ESTIMATED_TRAFFIC_LAYER_IDS[0], level: "Calm" },
+      { id: ESTIMATED_TRAFFIC_LAYER_IDS[1], level: "Moderate" },
+      { id: ESTIMATED_TRAFFIC_LAYER_IDS[2], level: "Busy" },
+      { id: ESTIMATED_TRAFFIC_LAYER_IDS[3], level: "Super Packed" },
+    ];
+
+    for (const band of bands) {
+      const filter = [
+        "all",
+        ["==", ["get", "level"], band.level],
+        [">=", ["zoom"], ["get", "minZoom"]],
+      ];
+      if (!map.getLayer(band.id)) {
+        map.addLayer(
+          {
+            id: band.id,
+            type: "line",
+            source: ESTIMATED_TRAFFIC_SOURCE_ID,
+            minzoom: TRAFFIC_MIN_ZOOM,
+            filter,
+            layout: {
+              "line-cap": "round",
+              "line-join": "round",
+            },
+            paint: {
+              "line-color": paint.bandColors[band.level],
+              "line-width": paint.lineWidth,
+              "line-opacity": paint.lineOpacity,
+            },
+          },
+          beforeId,
+        );
+      } else {
+        map.setFilter(band.id, filter);
+        map.setPaintProperty(band.id, "line-color", paint.bandColors[band.level]);
+        map.setPaintProperty(band.id, "line-opacity", paint.lineOpacity);
+        map.setPaintProperty(band.id, "line-width", paint.lineWidth);
+      }
+    }
+  };
 
   const callbacksRef = useRef({
     onSelectHotspot,
@@ -1190,6 +1260,12 @@ export default function CrowdMap({
       }
       callbacksRef.current.onScreenPointChange?.({ x: pt.x, y: pt.y });
     };
+
+    const handleEstimatedRoadsStyleLoad = () => {
+      if (!isMounted) return;
+      ensureEstimatedRoads(map);
+    };
+    map.on("style.load", handleEstimatedRoadsStyleLoad);
 
     map.on("style.load", () => {
       if (!isMounted) return;
@@ -2349,6 +2425,7 @@ export default function CrowdMap({
       window.removeEventListener("resize", updateCapabilities);
       window.removeEventListener("blur", handleWindowBlur);
       hoverMedia?.removeEventListener?.("change", updateCapabilities);
+      map.off("style.load", handleEstimatedRoadsStyleLoad);
       map.remove();
       mapRef.current = null;
     };
@@ -3438,6 +3515,7 @@ export default function CrowdMap({
     if (!map || !isStyleReady) return;
 
     const removeEstimated = () => {
+      estimatedRoadsDataRef.current = null;
       for (const layerId of ESTIMATED_TRAFFIC_LAYER_IDS) {
         if (map.getLayer(layerId)) {
           map.removeLayer(layerId);
@@ -3459,72 +3537,6 @@ export default function CrowdMap({
     const districtName = district?.district_name || "";
     const distKey = `${stateName}/${districtName}`;
 
-    const applyEstimatedGeoJson = (geojson) => {
-      if (estimatedLoadTokenRef.current !== token) return;
-      if (!map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID)) {
-        map.addSource(ESTIMATED_TRAFFIC_SOURCE_ID, {
-          type: "geojson",
-          data: geojson,
-        });
-      } else {
-        map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID).setData(geojson);
-      }
-
-      const paint = buildEstimatedTrafficPaintProps(
-        theme,
-        ms.mapBackgroundColor,
-      );
-      const beforeId = map.getLayer("hotspot-glow-calm")
-        ? "hotspot-glow-calm"
-        : map.getLayer("hotspot-dots")
-          ? "hotspot-dots"
-          : undefined;
-
-      const bands = [
-        { id: ESTIMATED_TRAFFIC_LAYER_IDS[0], level: "Calm" },
-        { id: ESTIMATED_TRAFFIC_LAYER_IDS[1], level: "Moderate" },
-        { id: ESTIMATED_TRAFFIC_LAYER_IDS[2], level: "Busy" },
-        { id: ESTIMATED_TRAFFIC_LAYER_IDS[3], level: "Super Packed" },
-      ];
-
-      for (const band of bands) {
-        const filter = [
-          "all",
-          ["==", ["get", "level"], band.level],
-          [">=", ["zoom"], ["get", "minZoom"]],
-        ];
-        if (!map.getLayer(band.id)) {
-          map.addLayer(
-            {
-              id: band.id,
-              type: "line",
-              source: ESTIMATED_TRAFFIC_SOURCE_ID,
-              minzoom: TRAFFIC_MIN_ZOOM,
-              maxzoom: TRAFFIC_MAX_ZOOM,
-              filter,
-              layout: {
-                "line-cap": "round",
-                "line-join": "round",
-              },
-              paint: {
-                "line-color": paint.bandColors[band.level],
-                "line-width": paint.lineWidth,
-                "line-opacity": paint.lineOpacity,
-                "line-dasharray": paint.lineDasharray,
-              },
-            },
-            beforeId,
-          );
-        } else {
-          map.setFilter(band.id, filter);
-          map.setPaintProperty(band.id, "line-color", paint.bandColors[band.level]);
-          map.setPaintProperty(band.id, "line-opacity", paint.lineOpacity);
-          map.setPaintProperty(band.id, "line-width", paint.lineWidth);
-          map.setPaintProperty(band.id, "line-dasharray", paint.lineDasharray);
-        }
-      }
-    };
-
     const runWithRoads = (roadsGeoJson) => {
       if (estimatedLoadTokenRef.current !== token) return;
       if (estimatedRoadsPrecompRef.current.key !== distKey) {
@@ -3538,7 +3550,8 @@ export default function CrowdMap({
         selectedTime,
         placeScoresIncludeBoosts: true,
       });
-      applyEstimatedGeoJson(scored);
+      estimatedRoadsDataRef.current = joinEstimatedRoadSegments(scored);
+      ensureEstimatedRoads(map);
     };
 
     loadDistrictRoads(stateName, districtName, { isBackground: false })

@@ -374,3 +374,130 @@ export function scoreRoadPieces(
 
   return { type: 'FeatureCollection', features };
 }
+
+function roundCoordKey(coord) {
+  return `${Number(coord[0]).toFixed(6)},${Number(coord[1]).toFixed(6)}`;
+}
+
+/**
+ * Pure function that joins touching estimated road LineString segments.
+ * - Groups by the same roadClass AND the same traffic level.
+ * - Joins only when endpoints match after rounding to 6 decimals.
+ * - Joins only when exactly 2 segment endpoints in that group meet at a vertex.
+ * - Reverses a segment if needed to keep coordinate order continuous.
+ * - Never invents points or bridges a distance gap.
+ * - Preserves all properties used by filters and styles.
+ */
+export function joinEstimatedRoadSegments(geojson) {
+  const features = Array.isArray(geojson?.features) ? geojson.features : [];
+  if (features.length === 0) {
+    return { type: 'FeatureCollection', features: [] };
+  }
+
+  const groups = new Map();
+  const passthrough = [];
+
+  for (const feat of features) {
+    if (
+      !feat ||
+      feat.geometry?.type !== 'LineString' ||
+      !Array.isArray(feat.geometry.coordinates) ||
+      feat.geometry.coordinates.length < 2
+    ) {
+      passthrough.push(feat);
+      continue;
+    }
+    const roadClass = feat.properties?.roadClass ?? '';
+    const level = feat.properties?.level ?? '';
+    const gKey = `${roadClass}\0${level}`;
+    let list = groups.get(gKey);
+    if (!list) {
+      list = [];
+      groups.set(gKey, list);
+    }
+    list.push(feat);
+  }
+
+  const result = [...passthrough];
+
+  for (const groupFeatures of groups.values()) {
+    // Map vertexKey -> array of { segIdx, isStart }
+    const adjacency = new Map();
+    const used = new Array(groupFeatures.length).fill(false);
+
+    for (let i = 0; i < groupFeatures.length; i++) {
+      const coords = groupFeatures[i].geometry.coordinates;
+      const startKey = roundCoordKey(coords[0]);
+      const endKey = roundCoordKey(coords[coords.length - 1]);
+
+      if (!adjacency.has(startKey)) adjacency.set(startKey, []);
+      adjacency.get(startKey).push({ segIdx: i, isStart: true });
+
+      if (endKey !== startKey) {
+        if (!adjacency.has(endKey)) adjacency.set(endKey, []);
+        adjacency.get(endKey).push({ segIdx: i, isStart: false });
+      }
+    }
+
+    const canJoinAt = (key) => {
+      const list = adjacency.get(key);
+      return list && list.length === 2;
+    };
+
+    const nextUnusedAt = (key, currentIdx) => {
+      const list = adjacency.get(key);
+      if (!list || list.length !== 2) return null;
+      const other = list[0].segIdx === currentIdx ? list[1] : list[0];
+      if (used[other.segIdx]) return null;
+      return other;
+    };
+
+    for (let i = 0; i < groupFeatures.length; i++) {
+      if (used[i]) continue;
+      used[i] = true;
+
+      const baseProps = { ...groupFeatures[i].properties };
+      let chain = groupFeatures[i].geometry.coordinates.slice();
+
+      // Extend forward from the end of chain
+      let tailIdx = i;
+      while (true) {
+        const endKey = roundCoordKey(chain[chain.length - 1]);
+        if (!canJoinAt(endKey)) break;
+        const next = nextUnusedAt(endKey, tailIdx);
+        if (!next) break;
+        used[next.segIdx] = true;
+        const nextCoords = groupFeatures[next.segIdx].geometry.coordinates;
+        const oriented = next.isStart ? nextCoords : nextCoords.slice().reverse();
+        chain.push(...oriented.slice(1));
+        tailIdx = next.segIdx;
+      }
+
+      // Extend backward from the start of chain
+      let headIdx = i;
+      while (true) {
+        const startKey = roundCoordKey(chain[0]);
+        if (!canJoinAt(startKey)) break;
+        const prev = nextUnusedAt(startKey, headIdx);
+        if (!prev) break;
+        used[prev.segIdx] = true;
+        const prevCoords = groupFeatures[prev.segIdx].geometry.coordinates;
+        // If prev meets chain's start at prev's end, keep order; otherwise reverse prev.
+        const oriented = prev.isStart ? prevCoords.slice().reverse() : prevCoords;
+        chain = [...oriented.slice(0, -1), ...chain];
+        headIdx = prev.segIdx;
+      }
+
+      result.push({
+        type: 'Feature',
+        properties: baseProps,
+        geometry: {
+          type: 'LineString',
+          coordinates: chain,
+        },
+      });
+    }
+  }
+
+  return { type: 'FeatureCollection', features: result };
+}

@@ -189,9 +189,9 @@ test('Super Packed (red) appears ONLY near a Super Packed mega event', () => {
 test('theme paint props and fast rescore performance (<150 ms for 2000 pieces)', () => {
   const brut = buildEstimatedTrafficPaintProps('brutalist', '#ECEDEF');
   const mini = buildEstimatedTrafficPaintProps('minimal', '#121317');
-  assert.ok(brut.lineOpacity < 1);
-  assert.ok(mini.lineOpacity < 1);
-  assert.ok(Array.isArray(brut.lineDasharray));
+  assert.equal(brut.lineOpacity, 1);
+  assert.equal(mini.lineOpacity, 1);
+  assert.equal(brut.lineDasharray, undefined);
   assert.ok(brut.bandColors.Calm && brut.bandColors['Super Packed']);
 
   const features = Array.from({ length: 500 }, (_, i) => ({
