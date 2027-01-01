@@ -59,6 +59,7 @@ import {
 } from "../utils/trafficLayer.js";
 import { loadDistrictRoads } from "../services/districtRoadsLoader.js";
 import {
+  applyEstimatedRoadTheme,
   ESTIMATED_TRAFFIC_LAYER_IDS,
   ESTIMATED_TRAFFIC_SOURCE_ID,
   joinEstimatedRoadSegments,
@@ -707,6 +708,8 @@ export default function CrowdMap({
   const estimatedRoadsPrecompRef = useRef({ key: null, data: null });
   const estimatedLoadTokenRef = useRef(0);
   const estimatedRoadsDataRef = useRef(null);
+  const shouldShowEstimatedTrafficRef = useRef(shouldShowEstimatedTraffic);
+  shouldShowEstimatedTrafficRef.current = shouldShowEstimatedTraffic;
   const mapBackgroundColorRef = useRef(ms.mapBackgroundColor);
   mapBackgroundColorRef.current = ms.mapBackgroundColor;
 
@@ -724,10 +727,9 @@ export default function CrowdMap({
       map.getSource(ESTIMATED_TRAFFIC_SOURCE_ID).setData(geojson);
     }
 
-    const paint = buildEstimatedTrafficPaintProps(
-      themeRef.current,
-      mapBackgroundColorRef.current,
-    );
+    const activeTheme = themeRef.current;
+    const activeBg = (MAP_STYLES[activeTheme] || MAP_STYLES.brutalist).mapBackgroundColor;
+    const paint = buildEstimatedTrafficPaintProps(activeTheme, activeBg);
     const beforeId = map.getLayer("hotspot-glow-calm")
       ? "hotspot-glow-calm"
       : map.getLayer("hotspot-dots")
@@ -741,6 +743,7 @@ export default function CrowdMap({
       { id: ESTIMATED_TRAFFIC_LAYER_IDS[3], level: "Super Packed" },
     ];
 
+    let hadExisting = false;
     for (const band of bands) {
       const filter = [
         "all",
@@ -768,11 +771,16 @@ export default function CrowdMap({
           beforeId,
         );
       } else {
+        hadExisting = true;
         map.setFilter(band.id, filter);
-        map.setPaintProperty(band.id, "line-color", paint.bandColors[band.level]);
-        map.setPaintProperty(band.id, "line-opacity", paint.lineOpacity);
-        map.setPaintProperty(band.id, "line-width", paint.lineWidth);
       }
+    }
+
+    if (hadExisting) {
+      applyEstimatedRoadTheme(map, activeTheme, {
+        mapBackgroundColor: activeBg,
+        visible: shouldShowEstimatedTrafficRef.current,
+      });
     }
   };
 
@@ -895,6 +903,7 @@ export default function CrowdMap({
       TRAFFIC_CASING_LAYER_ID,
       ...TRAFFIC_CONGESTION_LAYER_IDS,
       TRAFFIC_CLOSURE_LAYER_ID,
+      ...ESTIMATED_TRAFFIC_LAYER_IDS,
       "district-border-line",
       ...BRUTALIST_RING_LAYER_IDS,
       "status-dots",
@@ -974,7 +983,15 @@ export default function CrowdMap({
       }
     }
 
+    const skipTrafficIds = new Set([
+      ...ESTIMATED_TRAFFIC_LAYER_IDS,
+      TRAFFIC_CASING_LAYER_ID,
+      ...TRAFFIC_CONGESTION_LAYER_IDS,
+      TRAFFIC_CLOSURE_LAYER_ID,
+    ]);
+
     for (const id of roadMajorIds) {
+      if (skipTrafficIds.has(id)) continue;
       if (map.getLayer(id)) {
         map.setPaintProperty(id, "line-color", activeStyle.roadMajorColor);
         map.setPaintProperty(id, "line-opacity", activeStyle.roadMajorOpacity);
@@ -983,6 +1000,7 @@ export default function CrowdMap({
     }
 
     for (const id of roadMidIds) {
+      if (skipTrafficIds.has(id)) continue;
       if (map.getLayer(id)) {
         map.setPaintProperty(id, "line-color", activeStyle.roadMidColor);
         map.setPaintProperty(id, "line-opacity", activeStyle.roadMidOpacity);
@@ -991,6 +1009,7 @@ export default function CrowdMap({
     }
 
     for (const id of roadMinorIds) {
+      if (skipTrafficIds.has(id)) continue;
       if (map.getLayer(id)) {
         map.setPaintProperty(id, "line-color", activeStyle.roadMinorColor);
         map.setPaintProperty(id, "line-opacity", activeStyle.roadMinorOpacity);
@@ -2437,6 +2456,11 @@ export default function CrowdMap({
     if (!map || !styleLoadedRef.current) return;
 
     applyMapThemeRef.current?.(map, theme);
+    const activeBg = (MAP_STYLES[theme] || MAP_STYLES.brutalist).mapBackgroundColor;
+    applyEstimatedRoadTheme(map, theme, {
+      mapBackgroundColor: activeBg,
+      visible: shouldShowEstimatedTrafficRef.current,
+    });
   }, [theme]);
 
   // Update district inverted mask, border outline, and camera bounds

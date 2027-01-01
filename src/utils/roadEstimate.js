@@ -11,6 +11,8 @@
 
 import { haversineKm } from './geoHelpers.js';
 import {
+  buildEstimatedTrafficPaintProps,
+  DEFAULT_TRAFFIC_BACKGROUNDS,
   isTrafficEligibleCategory,
   isCurrentKolkataDateAndHour,
   parseSelectedHour24,
@@ -24,6 +26,42 @@ export const ESTIMATED_TRAFFIC_LAYER_IDS = [
   'estimated-traffic-busy',
   'estimated-traffic-super-packed',
 ];
+
+const ESTIMATED_BAND_LEVELS = [
+  { id: ESTIMATED_TRAFFIC_LAYER_IDS[0], level: 'Calm' },
+  { id: ESTIMATED_TRAFFIC_LAYER_IDS[1], level: 'Moderate' },
+  { id: ESTIMATED_TRAFFIC_LAYER_IDS[2], level: 'Busy' },
+  { id: ESTIMATED_TRAFFIC_LAYER_IDS[3], level: 'Super Packed' },
+];
+
+/**
+ * Applies theme paint properties and visibility to any existing estimated road layers.
+ * Reads background color from the given theme (not a ref).
+ */
+export function applyEstimatedRoadTheme(
+  map,
+  theme,
+  { mapBackgroundColor, visible = true } = {}
+) {
+  if (!map) return;
+  const bg =
+    mapBackgroundColor ||
+    (theme === 'minimal'
+      ? DEFAULT_TRAFFIC_BACKGROUNDS.minimal
+      : DEFAULT_TRAFFIC_BACKGROUNDS.brutalist);
+  const paint = buildEstimatedTrafficPaintProps(theme, bg);
+  const visibility = visible ? 'visible' : 'none';
+
+  for (const band of ESTIMATED_BAND_LEVELS) {
+    if (!map.getLayer(band.id)) continue;
+    map.setPaintProperty(band.id, 'line-color', paint.bandColors[band.level]);
+    map.setPaintProperty(band.id, 'line-opacity', paint.lineOpacity);
+    map.setPaintProperty(band.id, 'line-width', paint.lineWidth);
+    if (typeof map.setLayoutProperty === 'function') {
+      map.setLayoutProperty(band.id, 'visibility', visibility);
+    }
+  }
+}
 
 export const ESTIMATED_LEVEL_MIN_ZOOM = {
   major: TRAFFIC_MIN_ZOOM,

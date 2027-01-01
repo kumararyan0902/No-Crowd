@@ -225,10 +225,10 @@ test('CrowdMap shares one clipped traffic source, draws casing below lines, brid
     'utf8'
   );
 
-  // Order: bridges -> casing -> congestion bands -> closure -> district border -> Brutalist rings -> dots -> labels
+  // Order: bridges -> casing -> congestion bands -> closure -> (optional estimated traffic) -> district border -> Brutalist rings -> dots -> labels
   assert.match(
     crowdMapSrc,
-    /\.\.\.bridgeLineIds,\s*TRAFFIC_CASING_LAYER_ID,\s*\.\.\.TRAFFIC_CONGESTION_LAYER_IDS,\s*TRAFFIC_CLOSURE_LAYER_ID,\s*"district-border-line",\s*\.\.\.BRUTALIST_RING_LAYER_IDS,\s*"status-dots"/
+    /\.\.\.bridgeLineIds,\s*TRAFFIC_CASING_LAYER_ID,\s*\.\.\.TRAFFIC_CONGESTION_LAYER_IDS,\s*TRAFFIC_CLOSURE_LAYER_ID,\s*(?:\.\.\.ESTIMATED_TRAFFIC_LAYER_IDS,\s*)?"district-border-line",\s*\.\.\.BRUTALIST_RING_LAYER_IDS,\s*"status-dots"/
   );
   assert.match(crowdMapSrc, /buildTrafficPaintProps\(theme,\s*activeMapBg\)/);
   assert.match(crowdMapSrc, /bounds:\s*normalizedTrafficBoundary\.bbox/);
