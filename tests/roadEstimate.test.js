@@ -216,7 +216,8 @@ test('CrowdMap.jsx imports and invokes roadEstimate and mounts estimated-traffic
   const mapPath = path.resolve(process.cwd(), 'src', 'components', 'CrowdMap.jsx');
   const src = fs.readFileSync(mapPath, 'utf8');
   assert.match(src, /from\s+"\.\.\/utils\/roadEstimate\.js"/);
-  assert.match(src, /precomputeRoadPieces\(/);
+  assert.match(src, /precomputeRoadPieces\(roadsGeoJson,\s*scoredHotspots\)/);
+  assert.doesNotMatch(src, /precomputeRoadPieces\(roadsGeoJson,\s*hotspots\)/);
   assert.match(src, /scoreRoadPieces\(/);
   assert.match(src, /ESTIMATED_TRAFFIC_SOURCE_ID/);
   assert.match(src, /Estimated traffic/);

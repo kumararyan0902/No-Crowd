@@ -3530,7 +3530,7 @@ export default function CrowdMap({
       if (estimatedRoadsPrecompRef.current.key !== distKey) {
         estimatedRoadsPrecompRef.current = {
           key: distKey,
-          data: precomputeRoadPieces(roadsGeoJson, hotspots),
+          data: precomputeRoadPieces(roadsGeoJson, scoredHotspots),
         };
       }
       const scored = scoreRoadPieces(estimatedRoadsPrecompRef.current.data, {
@@ -3563,7 +3563,7 @@ export default function CrowdMap({
     districtTrafficKey,
     district?.state_name,
     district?.district_name,
-    hotspots,
+    scoredHotspots,
     selectedDate,
     selectedTime,
     theme,
