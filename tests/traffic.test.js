@@ -195,15 +195,15 @@ test('buildTrafficPaintProps returns Brutalist full-strength solid colours with 
   assert.equal(min.lineOpacity, 1);
   assert.deepEqual(brutal.lineWidth, ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4]);
   assert.deepEqual(brutal.casingWidth, ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 6]);
-  assert.equal(brutal.showCasing, true);
+  assert.equal(brutal.showCasing, false);
   assert.equal(brutal.casingColor, '#0A0A0A');
   assert.equal(min.showCasing, false);
   assert.deepEqual(brutal.closureDasharray, [2, 2]);
   assert.deepEqual(brutal.bandColors, {
-    calm: '#16A34A',
-    slow: '#D99A00',
-    heavy: '#9B4DFF',
-    jammed: '#EF3340',
+    calm: trafficLayer.blendHex('#16A34A', '#ECEDEF', 0.68),
+    slow: trafficLayer.blendHex('#D99A00', '#ECEDEF', 0.68),
+    heavy: trafficLayer.blendHex('#9B4DFF', '#ECEDEF', 0.68),
+    jammed: trafficLayer.blendHex('#EF3340', '#ECEDEF', 0.68),
   });
   assert.equal(brutal.closureColor, '#0A0A0A');
   assert.deepEqual(min.bandColors, {

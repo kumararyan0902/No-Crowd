@@ -745,9 +745,13 @@ export default function CrowdMap({
 
     let hadExisting = false;
     for (const band of bands) {
+      const levelFilter =
+        band.level === "Calm"
+          ? ["any", ["==", ["get", "level"], "Calm"], ["!", ["has", "level"]]]
+          : ["==", ["get", "level"], band.level];
       const filter = [
         "all",
-        ["==", ["get", "level"], band.level],
+        levelFilter,
         [">=", ["zoom"], ["get", "minZoom"]],
       ];
       if (!map.getLayer(band.id)) {

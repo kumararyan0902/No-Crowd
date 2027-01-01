@@ -150,30 +150,41 @@ export function blendHex(foregroundHex, backgroundHex, alpha = TRAFFIC_VISUAL_OP
   return `#${channels.join('')}`;
 }
 
-export function buildTrafficPaintProps(theme, mapBackgroundColor) {
-  const isMinimal = theme === 'minimal';
-  const lineWidth = ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4];
+const BRUTALIST_ESTIMATED_BLEND_OPACITY = 0.68;
 
-  if (!isMinimal) {
-    // Brutalist uses full-strength solid colours over a thin #0A0A0A casing drawn below all lines.
+/**
+ * Single shared traffic palette per theme, used by both live and estimated roads.
+ * - Minimal (dark): live is the reference (pre-blended with bg at TRAFFIC_VISUAL_OPACITY).
+ * - Brutalist (light): estimated is the reference (pre-blended with bg at 0.68, no casing).
+ */
+export function buildTrafficPalette(theme, mapBackgroundColor) {
+  const isMinimal = theme === 'minimal';
+  const bgHex =
+    mapBackgroundColor ||
+    (isMinimal ? DEFAULT_TRAFFIC_BACKGROUNDS.minimal : DEFAULT_TRAFFIC_BACKGROUNDS.brutalist);
+
+  if (isMinimal) {
     return {
-      lineWidth,
-      lineOpacity: 1,
-      showCasing: true,
-      casingColor: BRUTALIST_TRAFFIC_COLORS.casing,
-      casingWidth: ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 6],
-      bandColors: {
-        calm: BRUTALIST_TRAFFIC_COLORS.calm,
-        slow: BRUTALIST_TRAFFIC_COLORS.slow,
-        heavy: BRUTALIST_TRAFFIC_COLORS.heavy,
-        jammed: BRUTALIST_TRAFFIC_COLORS.jammed,
-      },
-      closureColor: BRUTALIST_TRAFFIC_COLORS.closure,
-      closureDasharray: [2, 2],
+      calm: blendHex(TRAFFIC_COLORS.calmMinimal, bgHex, TRAFFIC_VISUAL_OPACITY),
+      slow: blendHex(TRAFFIC_COLORS.minimalSlow, bgHex, TRAFFIC_VISUAL_OPACITY),
+      heavy: blendHex(TRAFFIC_COLORS.minimalHeavy, bgHex, TRAFFIC_VISUAL_OPACITY),
+      jammed: blendHex(TRAFFIC_COLORS.minimalJammed, bgHex, TRAFFIC_VISUAL_OPACITY),
+      closure: blendHex(TRAFFIC_COLORS.closureMinimal, bgHex, TRAFFIC_VISUAL_OPACITY),
     };
   }
 
-  const bgHex = mapBackgroundColor || DEFAULT_TRAFFIC_BACKGROUNDS.minimal;
+  return {
+    calm: blendHex(BRUTALIST_TRAFFIC_COLORS.calm, bgHex, BRUTALIST_ESTIMATED_BLEND_OPACITY),
+    slow: blendHex(BRUTALIST_TRAFFIC_COLORS.slow, bgHex, BRUTALIST_ESTIMATED_BLEND_OPACITY),
+    heavy: blendHex(BRUTALIST_TRAFFIC_COLORS.heavy, bgHex, BRUTALIST_ESTIMATED_BLEND_OPACITY),
+    jammed: blendHex(BRUTALIST_TRAFFIC_COLORS.jammed, bgHex, BRUTALIST_ESTIMATED_BLEND_OPACITY),
+    closure: BRUTALIST_TRAFFIC_COLORS.closure,
+  };
+}
+
+export function buildTrafficPaintProps(theme, mapBackgroundColor) {
+  const lineWidth = ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4];
+  const palette = buildTrafficPalette(theme, mapBackgroundColor);
 
   return {
     lineWidth,
@@ -183,36 +194,30 @@ export function buildTrafficPaintProps(theme, mapBackgroundColor) {
     casingColor: BRUTALIST_TRAFFIC_COLORS.casing,
     casingWidth: ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 6],
     bandColors: {
-      calm: blendHex(TRAFFIC_COLORS.calmMinimal, bgHex, TRAFFIC_VISUAL_OPACITY),
-      slow: blendHex(TRAFFIC_COLORS.minimalSlow, bgHex, TRAFFIC_VISUAL_OPACITY),
-      heavy: blendHex(TRAFFIC_COLORS.minimalHeavy, bgHex, TRAFFIC_VISUAL_OPACITY),
-      jammed: blendHex(TRAFFIC_COLORS.minimalJammed, bgHex, TRAFFIC_VISUAL_OPACITY),
+      calm: palette.calm,
+      slow: palette.slow,
+      heavy: palette.heavy,
+      jammed: palette.jammed,
     },
-    closureColor: blendHex(TRAFFIC_COLORS.closureMinimal, bgHex, TRAFFIC_VISUAL_OPACITY),
+    closureColor: palette.closure,
     closureDasharray: [2, 2],
   };
 }
 
 /**
  * Paint properties for past/future estimated road traffic lines.
- * Uses solid pre-blended colours at opacity 1 so lines look continuous
- * without alpha stacking or dashes.
+ * Shares the exact same palette and opacity (1) as live traffic for each theme.
  */
 export function buildEstimatedTrafficPaintProps(theme, mapBackgroundColor) {
-  const live = buildTrafficPaintProps(theme, mapBackgroundColor);
-  const isMinimal = theme === 'minimal';
-  const opacity = isMinimal ? 0.72 : 0.68;
-  const bgHex =
-    mapBackgroundColor ||
-    (isMinimal ? DEFAULT_TRAFFIC_BACKGROUNDS.minimal : DEFAULT_TRAFFIC_BACKGROUNDS.brutalist);
+  const palette = buildTrafficPalette(theme, mapBackgroundColor);
   return {
     lineWidth: ['interpolate', ['linear'], ['zoom'], 9, 1.75, 14, 3.5],
     lineOpacity: 1,
     bandColors: {
-      Calm: blendHex(live.bandColors.calm, bgHex, opacity),
-      Moderate: blendHex(live.bandColors.slow, bgHex, opacity),
-      Busy: blendHex(live.bandColors.heavy, bgHex, opacity),
-      'Super Packed': blendHex(live.bandColors.jammed, bgHex, opacity),
+      Calm: palette.calm,
+      Moderate: palette.slow,
+      Busy: palette.heavy,
+      'Super Packed': palette.jammed,
     },
   };
 }
