@@ -42,6 +42,7 @@ import {
   supabaseUrl,
 } from "../services/supabaseClient.js";
 import {
+  applyRoadsVisibility,
   buildEstimatedTrafficPaintProps,
   buildTrafficPaintProps,
   buildTrafficTileUrlTemplate,
@@ -715,6 +716,26 @@ export default function CrowdMap({
       now: new Date(),
     });
   const estimatedRoadsPrecompRef = useRef({ key: null, data: null });
+  const showTrafficRef = useRef(shouldShowTraffic);
+  showTrafficRef.current = shouldShowTraffic;
+  const showEstimatedTrafficRef = useRef(shouldShowEstimatedTraffic);
+  showEstimatedTrafficRef.current = shouldShowEstimatedTraffic;
+
+  const syncRoadsVisibility = (map) => {
+    if (!map) return;
+    const isOn = !isDesktopRoads || roadsOnRef.current;
+    applyRoadsVisibility(map, isOn, {
+      showLive: showTrafficRef.current,
+      showEstimated: showEstimatedTrafficRef.current,
+      estimatedLayerIds: ESTIMATED_TRAFFIC_LAYER_IDS,
+    });
+  };
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+    syncRoadsVisibility(map);
+  }, [isStyleReady, roadsOn, shouldShowTraffic, shouldShowEstimatedTraffic, theme, districtTrafficKey]);
   const estimatedLoadTokenRef = useRef(0);
   const estimatedRoadsDataRef = useRef(null);
   const shouldShowEstimatedTrafficRef = useRef(shouldShowEstimatedTraffic);
@@ -796,13 +817,8 @@ export default function CrowdMap({
         mapBackgroundColor: activeBg,
         visible: showEstimatedVisible,
       });
-    } else if (!showEstimatedVisible) {
-      for (const band of bands) {
-        if (map.getLayer(band.id) && typeof map.setLayoutProperty === "function") {
-          map.setLayoutProperty(band.id, "visibility", "none");
-        }
-      }
     }
+    syncRoadsVisibility(map);
   };
 
   const callbacksRef = useRef({
@@ -1896,6 +1912,7 @@ export default function CrowdMap({
       });
 
       enforceLayerOrderRef.current?.(map);
+    syncRoadsVisibility(map);
       applyMapThemeRef.current?.(map, themeRef.current);
 
       styleLoadedRef.current = true;
@@ -2480,8 +2497,9 @@ export default function CrowdMap({
     const activeBg = (MAP_STYLES[theme] || MAP_STYLES.brutalist).mapBackgroundColor;
     applyEstimatedRoadTheme(map, theme, {
       mapBackgroundColor: activeBg,
-      visible: shouldShowEstimatedTrafficRef.current,
+      visible: !isDesktopRoads || roadsOnRef.current,
     });
+    syncRoadsVisibility(map);
   }, [theme]);
 
   // Update district inverted mask, border outline, and camera bounds
@@ -2610,6 +2628,7 @@ export default function CrowdMap({
       }
     }
     enforceLayerOrderRef.current?.(map);
+    syncRoadsVisibility(map);
   }, [
     isStyleReady,
     viewMode,
@@ -3231,6 +3250,7 @@ export default function CrowdMap({
     }
 
     enforceLayerOrderRef.current?.(map);
+    syncRoadsVisibility(map);
 
     const refreshTimer = setInterval(() => {
       if (document.visibilityState !== "visible") return;

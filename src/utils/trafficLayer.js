@@ -221,3 +221,34 @@ export function buildEstimatedTrafficPaintProps(theme, mapBackgroundColor) {
     },
   };
 }
+
+/**
+ * Single source of truth for road traffic layer visibility.
+ * - "Now" (showLive=true): shows only live layers when roadsOn=true.
+ * - Other times (showEstimated=true): shows only estimated layers when roadsOn=true.
+ * - roadsOn=false: hides both live and estimated layers.
+ */
+export function applyRoadsVisibility(
+  map,
+  roadsOn,
+  {
+    showLive = false,
+    showEstimated = false,
+    estimatedLayerIds = [],
+  } = {}
+) {
+  if (!map || typeof map.setLayoutProperty !== 'function') return;
+  const liveVis = roadsOn && showLive ? 'visible' : 'none';
+  const estVis = roadsOn && showEstimated ? 'visible' : 'none';
+
+  for (const id of TRAFFIC_LAYER_IDS) {
+    if (map.getLayer(id)) {
+      map.setLayoutProperty(id, 'visibility', liveVis);
+    }
+  }
+  for (const id of estimatedLayerIds) {
+    if (map.getLayer(id)) {
+      map.setLayoutProperty(id, 'visibility', estVis);
+    }
+  }
+}
