@@ -413,16 +413,13 @@ export default function PlacesPanel({
   const mobileHeaderText = sheetPref === 'expanded' ? 'Popular places' : collapsedSummaryText;
   const rowTabIndex = !isMobileSheet || sheetState === 'expanded' ? 0 : -1;
 
+  if (sections.mode === 'no_popularity') {
+    return null;
+  }
+
   const panelBody = (
     <>
-      {sections.mode === 'no_popularity' ? (
-        <p
-          className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.mutedDesktopSizeClass}`}
-          style={s.mutedStyle}
-        >
-          Popularity data not added yet
-        </p>
-      ) : sections.mode === 'empty_group' ? (
+      {sections.mode === 'empty_group' ? (
         <p
           className={`${s.mutedBaseClass} ${isMobileSheet ? s.mutedMobileSizeClass : s.mutedDesktopSizeClass}`}
           style={s.mutedStyle}
