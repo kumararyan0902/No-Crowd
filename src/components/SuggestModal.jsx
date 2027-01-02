@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { MapPin, X } from 'lucide-react';
+import { Check, MapPin, MapPinPlus, TriangleAlert, Users, X, Zap } from 'lucide-react';
 import { useTheme } from '../theme/ThemeContext.jsx';
 import { getStatusChipStyle, STATUS_COLORS } from '../utils/statusColors';
 import {
@@ -32,11 +32,14 @@ import {
 } from '../utils/suggestionValidation';
 
 const CHOICES = [
-  { id: 'crowd_report', label: 'How busy is it now?' },
-  { id: 'missing_place', label: 'Missing place' },
-  { id: 'wrong_info', label: 'Wrong or missing information' },
-  { id: 'sudden_event', label: 'Sudden event' },
+  { id: 'crowd_report', label: 'How busy is it now?', hint: 'How busy is it?', Icon: Users },
+  { id: 'missing_place', label: 'Missing place', hint: 'We skipped a spot', Icon: MapPinPlus },
+  { id: 'wrong_info', label: 'Wrong or missing information', hint: "Something's off", Icon: TriangleAlert },
+  { id: 'sudden_event', label: 'Sudden event', hint: 'Something just happened', Icon: Zap },
 ];
+
+const SIGNED_OUT_COPY =
+  'Almost there! Sign in so we can post your suggestion. Your words will wait right here.';
 
 const STYLES = {
   minimal: {
@@ -60,15 +63,16 @@ const STYLES = {
     choiceIdleStyle: {
       background: 'rgba(255, 255, 255, 0.03)',
       border: '1px solid var(--min-border)',
-      borderRadius: '0.5rem',
+      borderRadius: '0.75rem',
       color: 'var(--min-text)',
     },
     choiceActiveStyle: {
-      background: 'rgba(255, 255, 255, 0.14)',
-      border: '1px solid rgba(255, 255, 255, 0.45)',
-      borderRadius: '0.5rem',
+      background: 'rgba(94, 221, 168, 0.12)',
+      border: '2px solid #5EDDA8',
+      borderRadius: '0.75rem',
       color: 'var(--min-text)',
     },
+    choiceTickColor: '#5EDDA8',
     inputStyle: {
       background: 'rgba(255, 255, 255, 0.04)',
       border: '1px solid var(--min-border)',
@@ -150,16 +154,19 @@ const STYLES = {
     mutedStyle: { color: 'var(--muted)', fontSize: '0.75rem' },
     choiceIdleStyle: {
       background: 'var(--surface)',
-      border: '0.125rem solid var(--line)',
+      border: '0.125rem solid var(--cream)',
       borderRadius: 0,
+      boxShadow: '0.1875rem 0.1875rem 0 0 var(--cream)',
       color: 'var(--cream)',
     },
     choiceActiveStyle: {
-      background: 'var(--cream)',
-      border: '0.125rem solid var(--cream)',
+      background: 'rgba(22, 163, 74, 0.14)',
+      border: '0.1875rem solid #16A34A',
       borderRadius: 0,
-      color: 'var(--dark-text)',
+      boxShadow: '0.1875rem 0.1875rem 0 0 #16A34A',
+      color: 'var(--cream)',
     },
+    choiceTickColor: '#16A34A',
     inputStyle: {
       background: 'var(--surface)',
       border: '0.125rem solid var(--cream)',
@@ -271,8 +278,60 @@ export default function SuggestModal({
   const [isSending, setIsSending] = useState(false);
   const [reportState, setReportState] = useState({ status: 'idle', message: '' });
   const [isSubmittingReport, setIsSubmittingReport] = useState(false);
+  const [isSignedOut, setIsSignedOut] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
+  const [animState, setAnimState] = useState('closed');
 
   const isVisible = isOpen && !isPickingPoint;
+
+  // Check sign-in state whenever dialog opens (only show signed-out prompt when signed out)
+  useEffect(() => {
+    if (!isVisible) return undefined;
+    let active = true;
+    getAccessToken().then((token) => {
+      if (active) setIsSignedOut(!token);
+    });
+    return () => {
+      active = false;
+    };
+  }, [isVisible]);
+
+  // Open/close animation lifecycle (transform & opacity only, respects prefers-reduced-motion)
+  useEffect(() => {
+    const reduced =
+      typeof window !== 'undefined' &&
+      Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
+
+    if (isVisible) {
+      setIsMounted(true);
+      if (reduced) {
+        setAnimState('open');
+        return undefined;
+      }
+      let raf2 = 0;
+      const raf1 = requestAnimationFrame(() => {
+        raf2 = requestAnimationFrame(() => setAnimState('open'));
+      });
+      return () => {
+        cancelAnimationFrame(raf1);
+        cancelAnimationFrame(raf2);
+      };
+    }
+
+    if (!isMounted) return undefined;
+    if (reduced) {
+      setAnimState('closed');
+      setIsMounted(false);
+      return undefined;
+    }
+    setAnimState('closing');
+    const exitMs = typeof window !== 'undefined' && window.innerWidth >= 1024 ? 180 : 200;
+    const timer = setTimeout(() => {
+      setAnimState('closed');
+      setIsMounted(false);
+    }, exitMs);
+    return () => clearTimeout(timer);
+  }, [isVisible, isMounted]);
 
   // Focus management, Tab trap, and Escape dismissal
   useEffect(() => {
@@ -338,7 +397,7 @@ export default function SuggestModal({
     return timeScoredHotspots.find((p) => getPlaceKey(p) === draft.placeRef) || null;
   }, [draft?.spot, draft?.placeRef, timeScoredHotspots]);
 
-  if (!isVisible || !draft) return null;
+  if ((!isMounted && !isVisible) || !draft) return null;
 
   const activeChoice = draft.type || 'missing_place';
 
@@ -620,9 +679,36 @@ export default function SuggestModal({
     Number.isFinite(Number(draft.lat)) &&
     Number.isFinite(Number(draft.lng));
 
+  const handleContinueWithGoogle = async () => {
+    const savedPoint =
+      draft && Number.isFinite(Number(draft.lat)) && Number.isFinite(Number(draft.lng))
+        ? { lat: Number(draft.lat), lng: Number(draft.lng) }
+        : null;
+    saveSuggestionDraft({
+      draft,
+      district: district
+        ? {
+            state_name: district.state_name,
+            district_name: district.district_name,
+            id: district.id,
+          }
+        : null,
+      pickedPoint: savedPoint,
+      view: 'district',
+    });
+    const authRes = await signInWithGoogle();
+    if (!authRes.ok) {
+      setSubmitState({
+        status: 'auth_required',
+        message: authRes.error || SIGNED_OUT_COPY,
+      });
+    }
+  };
+
   return (
     <div
-      className={`fixed inset-0 z-[80] flex items-end lg:items-center justify-center p-0 lg:p-4 ${s.backdrop}`}
+      className={`suggest-backdrop fixed inset-0 z-[80] flex items-end lg:items-center justify-center p-0 lg:p-4 ${s.backdrop}`}
+      data-state={animState}
       onClick={onClose}
       data-suggest-backdrop="true"
     >
@@ -632,8 +718,9 @@ export default function SuggestModal({
         aria-modal="true"
         aria-labelledby="suggest-dialog-title"
         data-suggest-dialog="true"
+        data-state={animState}
         onClick={(e) => e.stopPropagation()}
-        className={`w-full lg:max-w-[28rem] max-h-[85dvh] overflow-y-auto overscroll-contain p-4 ${s.panelClass}`}
+        className={`suggest-panel w-full lg:max-w-[28rem] max-h-[85dvh] overflow-y-auto overscroll-contain p-4 ${s.panelClass}`}
         style={s.panelStyle}
       >
         <div className="flex items-start justify-between gap-2 mb-3">
@@ -660,25 +747,39 @@ export default function SuggestModal({
           </button>
         </div>
 
-        {/* Four choices */}
+        {/* Four choices (2 x 2 grid) */}
         <div
           role="radiogroup"
           aria-label="What would you like to report?"
-          className="grid grid-cols-1 gap-1.5 mb-3"
+          data-suggest-type-grid="true"
+          className="grid grid-cols-2 gap-2 mb-3"
         >
-          {CHOICES.map((ch) => {
-            const selected = activeChoice === ch.id;
+          {CHOICES.map(({ id, label, hint, Icon }) => {
+            const selected = activeChoice === id;
             return (
               <button
-                key={ch.id}
+                key={id}
                 type="button"
                 role="radio"
                 aria-checked={selected}
-                onClick={() => handleSelectChoice(ch.id)}
-                className="w-full min-h-[2.75rem] px-3 py-2 text-left text-[0.84375rem] font-medium cursor-pointer"
+                data-suggest-choice={id}
+                onClick={() => handleSelectChoice(id)}
+                className="suggest-type-card relative w-full min-h-[4.75rem] p-3 flex flex-col items-start justify-between gap-1 text-left cursor-pointer"
                 style={selected ? s.choiceActiveStyle : s.choiceIdleStyle}
               >
-                {ch.label}
+                <div className="w-full flex items-center justify-between gap-1">
+                  <Icon size={18} strokeWidth={2} aria-hidden="true" />
+                  {selected && (
+                    <Check
+                      size={16}
+                      strokeWidth={2.5}
+                      aria-hidden="true"
+                      style={{ color: s.choiceTickColor }}
+                    />
+                  )}
+                </div>
+                <span className="text-[0.8125rem] font-semibold leading-tight">{label}</span>
+                <span className="text-[0.71875rem] leading-tight opacity-75">{hint}</span>
               </button>
             );
           })}
@@ -1007,7 +1108,28 @@ export default function SuggestModal({
               </>
             )}
 
-            {submitState.message && (
+            {(isSignedOut || submitState.status === 'auth_required') && (
+              <div
+                role="status"
+                aria-live="polite"
+                data-suggest-signed-out="true"
+                className="flex flex-col gap-2 p-3 text-[0.8125rem]"
+                style={s.listBoxStyle}
+              >
+                <p className="m-0 leading-snug">{SIGNED_OUT_COPY}</p>
+                <button
+                  type="button"
+                  data-continue-google-btn="true"
+                  onClick={handleContinueWithGoogle}
+                  className="w-full min-h-[2.75rem] px-4 text-[0.84375rem] cursor-pointer"
+                  style={s.primaryBtnStyle}
+                >
+                  Continue with Google
+                </button>
+              </div>
+            )}
+
+            {submitState.message && submitState.status !== 'auth_required' && (
               <div
                 role="status"
                 aria-live="polite"
@@ -1023,40 +1145,6 @@ export default function SuggestModal({
                 }}
               >
                 {submitState.message}
-                {submitState.status === 'auth_required' && (
-                  <button
-                    type="button"
-                    onClick={async () => {
-                      const savedPoint =
-                        draft && Number.isFinite(Number(draft.lat)) && Number.isFinite(Number(draft.lng))
-                          ? { lat: Number(draft.lat), lng: Number(draft.lng) }
-                          : null;
-                      saveSuggestionDraft({
-                        draft,
-                        district: district
-                          ? {
-                              state_name: district.state_name,
-                              district_name: district.district_name,
-                              id: district.id,
-                            }
-                          : null,
-                        pickedPoint: savedPoint,
-                        view: 'district',
-                      });
-                      const authRes = await signInWithGoogle();
-                      if (!authRes.ok) {
-                        setSubmitState({
-                          status: 'auth_required',
-                          message: authRes.error || AUTH_REQUIRED_MESSAGE,
-                        });
-                      }
-                    }}
-                    className="ml-2 underline bg-transparent border-none cursor-pointer font-semibold"
-                    style={{ color: 'inherit' }}
-                  >
-                    Sign in with Google
-                  </button>
-                )}
                 {submitState.status === 'district_failed' && (
                   <button
                     type="button"

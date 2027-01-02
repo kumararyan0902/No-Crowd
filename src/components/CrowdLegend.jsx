@@ -68,14 +68,14 @@ export default function CrowdLegend() {
         className={s.containerClass}
         style={{
           ...s.containerStyle,
-          gap: isMobile ? '0.4375rem' : '0.5rem',
+          gap: isMobile ? '12px' : '0.5rem',
           ...(isMobile
             ? {
-                width: '100%',
+                width: 'fit-content',
                 maxWidth: '100%',
                 height: '2.75rem',
                 minHeight: '2.75rem',
-                padding: isBrutalist ? '0 0.625rem' : '0 0.75rem',
+                padding: '0 12px',
                 fontSize: '0.6875rem',
                 borderRadius: isBrutalist ? 0 : '0.5rem',
               }
@@ -87,17 +87,14 @@ export default function CrowdLegend() {
           aria-hidden="true"
           style={{
             display: 'inline-block',
-            width: isMobile ? 'auto' : isBrutalist ? '3.5rem' : '3.25rem',
-            flex: isMobile ? '1 1 2rem' : '0 0 auto',
-            minWidth: isMobile ? '1.75rem' : undefined,
-            maxWidth: isMobile ? '4.5rem' : undefined,
+            width: isBrutalist ? '3.5rem' : '3.25rem',
             height: isBrutalist ? '0.625rem' : '0.5rem',
             borderRadius: isBrutalist ? 0 : '0.25rem',
             background: buildStatusLegendGradient(theme),
-            flexShrink: isMobile ? 1 : 0,
+            flexShrink: 0,
           }}
         />
-        <span className="whitespace-nowrap shrink-0">Super Packed</span>
+        <span className="whitespace-nowrap shrink-0">Packed</span>
       </div>
     </div>
   );
