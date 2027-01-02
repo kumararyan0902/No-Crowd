@@ -1,11 +1,16 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
-import { Check, ChevronDown, ChevronUp, MessageSquarePlus } from 'lucide-react';
+import { Check, ChevronDown, ChevronUp, MessageSquarePlus, X } from 'lucide-react';
 import { FILTER_GROUPS } from '../utils/timeProfiles';
 import { useTheme } from '../theme/ThemeContext.jsx';
+
+let roadHintDismissedForSession = false;
 
 export default function CategoryChips({
   activeChip,
   onSelectChip,
+  roadsOn = false,
+  onToggleRoads,
+  roadsReady = false,
   onOpenSuggest,
   showSuggest = true,
 }) {
@@ -14,7 +19,6 @@ export default function CategoryChips({
 
   const containerRef = useRef(null);
   const triggerRef = useRef(null);
-  const optionRefs = useRef([]);
   const menuId = useId();
 
   const [isDesktop, setIsDesktop] = useState(
@@ -24,14 +28,20 @@ export default function CategoryChips({
   const [highlightedIdx, setHighlightedIdx] = useState(() =>
     Math.max(0, FILTER_GROUPS.indexOf(activeChip))
   );
+  const [hintDismissed, setHintDismissed] = useState(roadHintDismissedForSession);
 
   useEffect(() => {
-    const onResize = () => {
-      setIsDesktop(window.innerWidth >= 1024);
-    };
+    const onResize = () => setIsDesktop(window.innerWidth >= 1024);
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
   }, []);
+
+  useEffect(() => {
+    if (roadsOn && !hintDismissed) {
+      roadHintDismissedForSession = true;
+      setHintDismissed(true);
+    }
+  }, [roadsOn, hintDismissed]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -139,6 +149,9 @@ export default function CategoryChips({
         boxShadow: '0.25rem 0.25rem 0 0 var(--cream)',
       };
 
+  const showHint = roadsReady && !roadsOn && !hintDismissed;
+  const calmGreen = isMinimal ? '#34D399' : '#16A34A';
+
   return (
     <div
       ref={containerRef}
@@ -149,6 +162,7 @@ export default function CategoryChips({
         gap: '0.5rem',
       }}
     >
+      {/* Showing dropdown */}
       <div className="relative">
         <button
           ref={triggerRef}
@@ -184,9 +198,6 @@ export default function CategoryChips({
               return (
                 <button
                   key={group}
-                  ref={(el) => {
-                    optionRefs.current[idx] = el;
-                  }}
                   type="button"
                   role="option"
                   aria-selected={isSelected}
@@ -215,6 +226,79 @@ export default function CategoryChips({
         )}
       </div>
 
+      {/* Roads on/off toggle */}
+      <div className="relative">
+        <button
+          type="button"
+          data-surface=""
+          data-roads-toggle="true"
+          aria-pressed={roadsOn}
+          onClick={() => onToggleRoads?.()}
+          className="inline-flex items-center gap-2.5 px-3.5 font-medium leading-none cursor-pointer transition-colors"
+          style={controlStyle}
+        >
+          <span>Roads</span>
+          <span
+            aria-hidden="true"
+            className="relative inline-flex items-center shrink-0"
+            style={{
+              width: '2rem',
+              height: '1.125rem',
+              borderRadius: isMinimal ? '9999px' : 0,
+              background: roadsOn
+                ? calmGreen
+                : isMinimal
+                  ? 'rgba(255, 255, 255, 0.18)'
+                  : '#D1D5DB',
+              border: isMinimal ? 'none' : '1.5px solid #0A0A0A',
+              transition: 'background-color 180ms ease',
+            }}
+          >
+            <span
+              style={{
+                width: '0.75rem',
+                height: '0.75rem',
+                borderRadius: isMinimal ? '9999px' : 0,
+                background: '#FFFFFF',
+                border: isMinimal ? 'none' : '1px solid #0A0A0A',
+                transform: roadsOn ? 'translateX(0.95rem)' : 'translateX(0.15rem)',
+                transition: 'transform 180ms ease',
+              }}
+            />
+          </span>
+        </button>
+
+        {showHint && (
+          <div
+            role="status"
+            data-roads-hint="true"
+            className="absolute left-0 mt-2 flex items-center gap-2 px-3 py-1.5 text-[0.75rem] font-medium whitespace-nowrap z-25"
+            style={{
+              background: isMinimal ? 'rgba(18, 19, 23, 0.94)' : '#FFFFFF',
+              border: `1.5px solid ${calmGreen}`,
+              borderRadius: isMinimal ? '0.5rem' : 0,
+              color: calmGreen,
+              boxShadow: isMinimal ? '0 8px 20px rgba(0,0,0,0.4)' : `2px 2px 0 0 ${calmGreen}`,
+            }}
+          >
+            <span>Turn on roads to see traffic</span>
+            <button
+              type="button"
+              aria-label="Dismiss roads hint"
+              onClick={() => {
+                roadHintDismissedForSession = true;
+                setHintDismissed(true);
+              }}
+              className="inline-flex items-center justify-center bg-transparent border-none cursor-pointer p-0"
+              style={{ color: calmGreen }}
+            >
+              <X size={13} strokeWidth={2.5} aria-hidden="true" />
+            </button>
+          </div>
+        )}
+      </div>
+
+      {/* Suggest icon button */}
       {showSuggest && onOpenSuggest && (
         <button
           type="button"
