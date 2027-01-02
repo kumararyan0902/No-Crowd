@@ -1,6 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import { LiveRoadsBadge } from "./CrowdLegend.jsx";
+import {
+  prefersReducedMotion,
+  triggerDotsAnimation as runDotsAnimation,
+} from "../utils/motion.js";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
@@ -1328,6 +1332,15 @@ export default function CrowdMap({
     };
     map.on("style.load", handleEstimatedRoadsStyleLoad);
 
+    const handleStyleImageMissing = (e) => {
+      const id = e?.id;
+      if (!id || map.hasImage?.(id)) return;
+      if (id === "circle-11") {
+        map.addImage(id, { width: 1, height: 1, data: new Uint8Array(4) });
+      }
+    };
+    map.on("styleimagemissing", handleStyleImageMissing);
+
     map.on("style.load", () => {
       if (!isMounted) return;
 
@@ -2488,6 +2501,7 @@ export default function CrowdMap({
       window.removeEventListener("blur", handleWindowBlur);
       hoverMedia?.removeEventListener?.("change", updateCapabilities);
       map.off("style.load", handleEstimatedRoadsStyleLoad);
+      map.off("styleimagemissing", handleStyleImageMissing);
       map.remove();
       mapRef.current = null;
     };
@@ -2507,83 +2521,15 @@ export default function CrowdMap({
     syncRoadsVisibility(map);
   }, [theme]);
 
-  const scaleCircleRadiusExpr = (expr, factor) => {
-    if (typeof expr === "number") return expr * factor;
-    if (Array.isArray(expr) && expr[0] === "interpolate") {
-      // Scale output stops in ["interpolate", ["linear"], ["zoom"], z1, r1, z2, r2, ...]
-      return expr.map((item, idx) =>
-        idx >= 3 && idx % 2 === 0 && typeof item === "number" ? item * factor : item,
-      );
-    }
-    return expr;
-  };
-
   const triggerDotsAnimation = (map, mode = "load") => {
-    if (!map) return;
-    const reduced = prefersReducedMotion();
     const activeTheme = themeRef.current;
     const activeStyle = MAP_STYLES[activeTheme] || MAP_STYLES.brutalist;
-    const isMinimal = activeTheme === "minimal";
-    const dotLayers = [
-      { id: "status-dots", radius: activeStyle.statusDotRadius, opacity: activeStyle.dotOpacity },
-      { id: "glow-dots", radius: activeStyle.glowDotRadius, opacity: activeStyle.largeDotOpacity },
-    ];
-
-    if (reduced) {
-      for (const layer of dotLayers) {
-        if (!map.getLayer(layer.id)) continue;
-        map.setPaintProperty(layer.id, "circle-opacity-transition", { duration: 0, delay: 0 });
-        map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 0, delay: 0 });
-        map.setPaintProperty(layer.id, "circle-opacity", layer.opacity);
-        map.setPaintProperty(layer.id, "circle-radius", layer.radius);
-      }
-      return;
-    }
-
-    if (mode === "filter") {
-      for (const layer of dotLayers) {
-        if (!map.getLayer(layer.id)) continue;
-        map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 0, delay: 0 });
-        map.setPaintProperty(layer.id, "circle-radius", scaleCircleRadiusExpr(layer.radius, 0.7));
-      }
-      requestAnimationFrame(() => {
-        for (const layer of dotLayers) {
-          if (!map.getLayer(layer.id)) continue;
-          map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 300, delay: 0 });
-          map.setPaintProperty(layer.id, "circle-radius", layer.radius);
-        }
-      });
-      return;
-    }
-
-    // Load animation: Minimal fades in with glow (600ms); Brutalist grows from 30% to 100% (500ms)
-    if (isMinimal) {
-      for (const layer of dotLayers) {
-        if (!map.getLayer(layer.id)) continue;
-        map.setPaintProperty(layer.id, "circle-opacity-transition", { duration: 0, delay: 0 });
-        map.setPaintProperty(layer.id, "circle-opacity", 0);
-      }
-      requestAnimationFrame(() => {
-        for (const layer of dotLayers) {
-          if (!map.getLayer(layer.id)) continue;
-          map.setPaintProperty(layer.id, "circle-opacity-transition", { duration: 600, delay: 0 });
-          map.setPaintProperty(layer.id, "circle-opacity", layer.opacity);
-        }
-      });
-    } else {
-      for (const layer of dotLayers) {
-        if (!map.getLayer(layer.id)) continue;
-        map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 0, delay: 0 });
-        map.setPaintProperty(layer.id, "circle-radius", scaleCircleRadiusExpr(layer.radius, 0.3));
-      }
-      requestAnimationFrame(() => {
-        for (const layer of dotLayers) {
-          if (!map.getLayer(layer.id)) continue;
-          map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 500, delay: 0 });
-          map.setPaintProperty(layer.id, "circle-radius", layer.radius);
-        }
-      });
-    }
+    runDotsAnimation(map, {
+      mode,
+      activeTheme,
+      activeStyle,
+      reduced: prefersReducedMotion(),
+    });
   };
 
   // Trigger a short 300ms grow on date, time, or category change

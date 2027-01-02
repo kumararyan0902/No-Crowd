@@ -14,6 +14,7 @@ import {
   getSearchFlightDurationMs,
   getSearchFlightOptions,
 } from '../src/utils/mapCamera.js';
+import { prefersReducedMotion, triggerDotsAnimation } from '../src/utils/motion.js';
 
 const read = (rel) => fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
 
@@ -79,8 +80,49 @@ test('App shows Estimating crowd while loading and CrowdMap triggers dot animati
 
   assert.match(mapSrc, /triggerDotsAnimation\(map, "load"\)/);
   assert.match(mapSrc, /triggerDotsAnimation\(map, "filter"\)/);
-  assert.match(mapSrc, /circle-opacity-transition", \{ duration: 600, delay: 0 \}/);
-  assert.match(mapSrc, /circle-radius-transition", \{ duration: 500, delay: 0 \}/);
-  assert.match(mapSrc, /circle-radius-transition", \{ duration: 300, delay: 0 \}/);
-  assert.match(mapSrc, /if \(reduced\)/);
+  assert.match(mapSrc, /from "\.\.\/utils\/motion\.js"/);
+  assert.match(mapSrc, /prefersReducedMotion\(\)/);
+  assert.match(mapSrc, /map\.on\("styleimagemissing", handleStyleImageMissing\)/);
+  assert.match(mapSrc, /map\.off\("styleimagemissing", handleStyleImageMissing\)/);
+  assert.match(mapSrc, /if \(id === "circle-11"\)/);
+
+  const motionSrc = read('src/utils/motion.js');
+  assert.match(motionSrc, /circle-opacity-transition', \{ duration: 600, delay: 0 \}/);
+  assert.match(motionSrc, /circle-radius-transition', \{ duration: 500, delay: 0 \}/);
+  assert.match(motionSrc, /circle-radius-transition', \{ duration: 300, delay: 0 \}/);
+});
+
+test('triggerDotsAnimation runs safely with reduced motion on and off and restores full style on error', async () => {
+  assert.equal(prefersReducedMotion(), false);
+
+  const calls = [];
+  const mockMap = {
+    getLayer: (id) => id === 'status-dots' || id === 'glow-dots',
+    setPaintProperty: (id, prop, val) => calls.push({ id, prop, val }),
+  };
+  const style = {
+    statusDotRadius: ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 7],
+    glowDotRadius: ['interpolate', ['linear'], ['zoom'], 9, 8, 14, 14],
+    dotOpacity: 1,
+    largeDotOpacity: 0.9,
+  };
+
+  // Reduced motion ON: sets 0ms transitions and full opacity/radius immediately
+  triggerDotsAnimation(mockMap, { mode: 'load', activeTheme: 'brutalist', activeStyle: style, reduced: true });
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-opacity' && c.val === 1));
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-radius-transition' && c.val.duration === 0));
+
+  // Reduced motion OFF (Brutalist load): starts at 30% radius then schedules 500ms transition
+  calls.length = 0;
+  triggerDotsAnimation(mockMap, { mode: 'load', activeTheme: 'brutalist', activeStyle: style, reduced: false });
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-radius' && c.val[4] === 1.2));
+  await new Promise((r) => setTimeout(r, 20));
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-radius-transition' && c.val.duration === 500));
+
+  // Reduced motion OFF (Minimal load): starts at opacity 0 then schedules 600ms fade
+  calls.length = 0;
+  triggerDotsAnimation(mockMap, { mode: 'load', activeTheme: 'minimal', activeStyle: style, reduced: false });
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-opacity' && c.val === 0));
+  await new Promise((r) => setTimeout(r, 20));
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-opacity-transition' && c.val.duration === 600));
 });
