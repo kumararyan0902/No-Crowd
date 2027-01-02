@@ -1578,7 +1578,14 @@ export default function CommandPill({
                 data-topbar-back="true"
                 data-clickable="true"
                 data-surface=""
-                style={{ '--i': 0, minWidth: '44px', minHeight: '44px' }}
+                style={{
+                  '--i': 0,
+                  boxSizing: 'border-box',
+                  width: '2.75rem',
+                  height: '2.75rem',
+                  minWidth: '2.75rem',
+                  minHeight: '2.75rem',
+                }}
                 type="button"
                 onClick={onResetToLanding}
                 title="Back to landing view"
@@ -1608,6 +1615,9 @@ export default function CommandPill({
                       data-surface=""
                       style={{
                         ...s.topbarLocationStyle,
+                        boxSizing: 'border-box',
+                        height: '2.75rem',
+                        minHeight: '2.75rem',
                         padding: '0 0.5625rem',
                         letterSpacing: '0.02em',
                         '--i': 0,
@@ -1620,7 +1630,14 @@ export default function CommandPill({
                     aria-label="Close search"
                     onClick={() => closePortraitSearchEdit({ restoreFocus: true })}
                     className="nc-lift flex items-center justify-center shrink-0 cursor-pointer p-0 text-[var(--cream)]"
-                    style={{ '--i': 0, width: '44px', height: 'var(--row-h)', minWidth: '44px', minHeight: '44px' }}
+                    style={{
+                      '--i': 0,
+                      boxSizing: 'border-box',
+                      width: '2.75rem',
+                      height: '2.75rem',
+                      minWidth: '2.75rem',
+                      minHeight: '2.75rem',
+                    }}
                   >
                     <X size={17} strokeWidth={2} aria-hidden="true" />
                   </button>
@@ -1638,9 +1655,10 @@ export default function CommandPill({
                   className="nc-lift flex-1 min-w-0 flex items-center text-left cursor-pointer disabled:opacity-50"
                   style={{
                     '--i': 0,
-                    minHeight: '44px',
-                    height: 'auto',
-                    padding: '0.375rem 0.5rem',
+                    boxSizing: 'border-box',
+                    minHeight: '2.75rem',
+                    height: isLongDistrictName ? 'auto' : '2.75rem',
+                    padding: isLongDistrictName ? '0.375rem 0.5rem' : '0 0.5rem',
                     fontFamily: 'var(--font-button)',
                     fontSize: isLongDistrictName ? '0.8125rem' : '0.875rem',
                     fontWeight: 500,
@@ -1671,8 +1689,10 @@ export default function CommandPill({
                   className="nc-lift cmd-dt-trigger shrink-0 inline-flex items-center"
                   style={{
                     ...s.mobileDtBtnStyle,
+                    boxSizing: 'border-box',
                     flex: '0 0 auto',
-                    minHeight: '44px',
+                    height: '2.75rem',
+                    minHeight: '2.75rem',
                     padding: '0 0.5rem',
                     gap: '0.25rem',
                     '--i': 0,
@@ -1725,7 +1745,14 @@ export default function CommandPill({
                 disabled={isLoading}
                 data-clickable="true"
                 data-surface=""
-                style={{ '--i': 0, minWidth: '44px', minHeight: '44px' }}
+                style={{
+                  '--i': 0,
+                  boxSizing: 'border-box',
+                  width: '2.75rem',
+                  height: '2.75rem',
+                  minWidth: '2.75rem',
+                  minHeight: '2.75rem',
+                }}
                 title="Detect my current district via GPS"
                 aria-label="Detect my current district via GPS"
                 className={s.mobileGpsBtnClass}

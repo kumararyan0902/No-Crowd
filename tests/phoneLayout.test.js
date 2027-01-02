@@ -40,20 +40,90 @@ test('phone second row reuses CategoryChips with dropdown, roads toggle, suggest
   assert.match(src, /const controlHeight = isDesktop \? 'var\(--chip-h\)' : '44px';/);
 });
 
-test('phone bottom uses discrete colour blocks in CrowdLegend and bounds PlacesPanel below second row', () => {
+test('phone bottom uses joined colour-block legend aligned with PlacesPanel button and bounded below second row', () => {
   const legendSrc = read('src/components/CrowdLegend.jsx');
   const placesSrc = read('src/components/PlacesPanel.jsx');
+  const layoutCss = read('src/styles/layout.css');
+  const indexCss = read('src/index.css');
 
-  // No gradient in CrowdLegend
-  assert.doesNotMatch(legendSrc, /buildStatusLegendGradient/);
-  assert.match(legendSrc, /data-legend-blocks="true"/);
-  assert.match(legendSrc, /STATUS_COLORS\[theme\]/);
+  // Uses shared joined colour-block bar (Calm ... bar ... Super Packed), no Calm/Mod/Busy/Packed dot list
+  assert.match(legendSrc, /buildStatusLegendGradient\(theme\)/);
+  assert.match(legendSrc, /data-legend-bar="true"/);
+  assert.match(legendSrc, />Calm</);
+  assert.match(legendSrc, />Super Packed</);
+  assert.doesNotMatch(legendSrc, /label:\s*'Mod'/);
+  assert.doesNotMatch(legendSrc, /label:\s*'Packed'/);
   // ThemeSlider removed from CrowdLegend (now in second row)
   assert.doesNotMatch(legendSrc, /<ThemeSlider/);
+
+  // Same 2.75rem (44px) height and same bottom safe-area position as PlacesPanel toggle button
+  assert.match(legendSrc, /height:\s*'2\.75rem'/);
+  assert.match(legendSrc, /bottom:\s*'max\(var\(--edge\), env\(safe-area-inset-bottom, 0px\)\)'/);
+  assert.match(placesSrc, /height:\s*'2\.75rem'/);
+  assert.match(placesSrc, /bottom:\s*'max\(var\(--edge\), env\(safe-area-inset-bottom, 0px\)\)'/);
+  // No !important or extra padding-bottom overriding phone legend bottom position
+  assert.doesNotMatch(layoutCss, /\.mobile-bottom-controls\s*\{[^}]*!important/);
+  assert.doesNotMatch(indexCss, /\.mobile-bottom-controls\s*\{[^}]*padding-bottom:/);
 
   // PlacesPanel list stays below --chips-bottom and above bottom safe area
   assert.match(placesSrc, /var\(--chips-bottom, 8\.5rem\)/);
   assert.match(placesSrc, /env\(safe-area-inset-bottom, 0px\)/);
+});
+
+test('roads toggle off stays off on both themes and phone width after switching theme', () => {
+  const mapSrc = read('src/components/CrowdMap.jsx');
+
+  // Phone width must respect roadsOn toggle (no !isDesktopRoads bypass forcing roads on)
+  assert.doesNotMatch(mapSrc, /!isDesktopRoads \|\| roadsOnRef\.current/);
+  assert.doesNotMatch(mapSrc, /!isDesktopRoads \|\| roadsOn\b/);
+
+  // applyMapTheme ends with syncRoadsVisibility(map)
+  assert.match(mapSrc, /syncRoadsVisibility\(map\);\s*\n\s*\};\s*\n\s*\n\s*const enforceLayerOrderRef/);
+
+  // Theme switch effect calls applyEstimatedRoadTheme with Boolean(roadsOnRef.current) then syncRoadsVisibility(map)
+  assert.match(
+    mapSrc,
+    /applyEstimatedRoadTheme\(map, theme, \{\s*\n\s*mapBackgroundColor: activeBg,\s*\n\s*visible: Boolean\(roadsOnRef\.current\),\s*\n\s*\}\);\s*\n\s*syncRoadsVisibility\(map\);/
+  );
+});
+
+test('roads toggle off hides all live and estimated layers even when switching theme', async () => {
+  const { applyRoadsVisibility, TRAFFIC_LAYER_IDS } = await import('../src/utils/trafficLayer.js');
+  const { ESTIMATED_TRAFFIC_LAYER_IDS, applyEstimatedRoadTheme } = await import('../src/utils/roadEstimate.js');
+
+  const visibility = new Map();
+  const layers = new Set([...TRAFFIC_LAYER_IDS, ...ESTIMATED_TRAFFIC_LAYER_IDS]);
+  const mockMap = {
+    getLayer: (id) => layers.has(id),
+    setLayoutProperty: (id, prop, val) => {
+      if (prop === 'visibility') visibility.set(id, val);
+    },
+    setPaintProperty: () => {},
+  };
+
+  // Simulate switching theme to brutalist while toggle is off, then syncing visibility last
+  applyEstimatedRoadTheme(mockMap, 'brutalist', { visible: false });
+  applyRoadsVisibility(mockMap, false, {
+    showLive: true,
+    showEstimated: true,
+    estimatedLayerIds: ESTIMATED_TRAFFIC_LAYER_IDS,
+  });
+
+  for (const id of [...TRAFFIC_LAYER_IDS, ...ESTIMATED_TRAFFIC_LAYER_IDS]) {
+    assert.equal(visibility.get(id), 'none', `Layer ${id} must remain hidden when roads toggle is off`);
+  }
+
+  // Even if something tried to set estimated visible during theme switch, applyRoadsVisibility enforces off
+  applyEstimatedRoadTheme(mockMap, 'minimal', { visible: true });
+  applyRoadsVisibility(mockMap, false, {
+    showLive: true,
+    showEstimated: true,
+    estimatedLayerIds: ESTIMATED_TRAFFIC_LAYER_IDS,
+  });
+
+  for (const id of [...TRAFFIC_LAYER_IDS, ...ESTIMATED_TRAFFIC_LAYER_IDS]) {
+    assert.equal(visibility.get(id), 'none', `Layer ${id} must stay hidden after minimal theme switch`);
+  }
 });
 
 test('PlaceSearch remains desktop-only so no separate search bar renders on phone', () => {

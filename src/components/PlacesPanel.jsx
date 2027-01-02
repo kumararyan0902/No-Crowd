@@ -217,8 +217,11 @@ export default function PlacesPanel({
         className="fixed z-25 pointer-events-auto flex items-center justify-center cursor-pointer"
         style={{
           ...buttonStyle,
+          boxSizing: 'border-box',
           width: '2.75rem',
           height: '2.75rem',
+          minWidth: '2.75rem',
+          minHeight: '2.75rem',
           padding: 0,
           ...(isMobileSheet
             ? {

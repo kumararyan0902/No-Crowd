@@ -52,7 +52,6 @@
   }
 
   .mobile-bottom-controls {
-    padding-bottom: env(safe-area-inset-bottom, 0px);
     gap: 0.75rem;
   }
 

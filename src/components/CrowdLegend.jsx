@@ -1,22 +1,15 @@
 import { useEffect, useState } from 'react';
 import { useTheme } from '../theme/ThemeContext.jsx';
-import { STATUS_COLORS } from '../utils/statusColors.js';
-
-const LEGEND_LEVELS = [
-  { key: 'Calm', label: 'Calm' },
-  { key: 'Moderate', label: 'Mod' },
-  { key: 'Busy', label: 'Busy' },
-  { key: 'Super Packed', label: 'Packed' },
-];
+import { buildStatusLegendGradient } from '../utils/statusColors.js';
 
 const STYLES = {
   minimal: {
     containerClass:
-      'nc-layout-legend mobile-legend-pill min-crowd-legend pointer-events-none select-none inline-flex items-center',
+      'nc-layout-legend mobile-legend-pill min-crowd-legend pointer-events-none select-none inline-flex items-center justify-between',
     containerStyle: {
       '--i': 3,
       borderRadius: '0.75rem',
-      padding: '0 0.625rem',
+      padding: '0 16px',
       fontFamily: 'var(--min-font-ui)',
       fontWeight: 500,
       color: 'var(--min-text-2)',
@@ -24,14 +17,15 @@ const STYLES = {
   },
   brutalist: {
     containerClass:
-      'nc-layout-legend mobile-legend-pill nc-lift pointer-events-none select-none inline-flex items-center',
+      'nc-layout-legend mobile-legend-pill nc-lift pointer-events-none select-none inline-flex items-center justify-between',
     containerStyle: {
       '--i': 3,
-      padding: '0 0.625rem',
+      padding: '0 0.75rem',
+      gap: '0.5rem',
       fontFamily: 'var(--font-mono)',
       fontWeight: 500,
       textTransform: 'uppercase',
-      letterSpacing: '0.04rem',
+      letterSpacing: '0.0625rem',
       color: 'var(--cream)',
     },
   },
@@ -59,8 +53,9 @@ export default function CrowdLegend() {
         isMobile
           ? {
               left: 'max(var(--edge), env(safe-area-inset-left, 0px))',
-              right: 'calc(max(var(--edge), env(safe-area-inset-right, 0px)) + 3.25rem)',
+              right: 'calc(max(var(--edge), env(safe-area-inset-right, 0px)) + 2.75rem + 0.5rem)',
               bottom: 'max(var(--edge), env(safe-area-inset-bottom, 0px))',
+              paddingBottom: 0,
             }
           : undefined
       }
@@ -69,40 +64,40 @@ export default function CrowdLegend() {
         aria-label="Crowd level legend: Calm, Moderate, Busy, Super Packed"
         title="Calm · Moderate · Busy · Super Packed"
         data-surface=""
-        data-legend-blocks="true"
+        data-legend-bar="true"
         className={s.containerClass}
         style={{
           ...s.containerStyle,
-          gap: isMobile ? '0.4375rem' : '0.625rem',
-          minHeight: isMobile ? '44px' : undefined,
-          fontSize: isMobile ? '0.6875rem' : undefined,
-          maxWidth: isMobile ? '100%' : undefined,
+          gap: isMobile ? '0.4375rem' : '0.5rem',
+          ...(isMobile
+            ? {
+                width: '100%',
+                maxWidth: '100%',
+                height: '2.75rem',
+                minHeight: '2.75rem',
+                padding: isBrutalist ? '0 0.625rem' : '0 0.75rem',
+                fontSize: '0.6875rem',
+                borderRadius: isBrutalist ? 0 : '0.5rem',
+              }
+            : {}),
         }}
       >
-        {LEGEND_LEVELS.map(({ key, label }) => {
-          const swatchColor = STATUS_COLORS[theme]?.[key]?.hex || STATUS_COLORS.minimal[key].hex;
-          return (
-            <span
-              key={key}
-              className="inline-flex items-center whitespace-nowrap shrink-0"
-              style={{ gap: isMobile ? '0.25rem' : '0.3125rem' }}
-            >
-              <span
-                aria-hidden="true"
-                style={{
-                  display: 'inline-block',
-                  width: isMobile ? '0.5rem' : '0.625rem',
-                  height: isMobile ? '0.5rem' : '0.625rem',
-                  borderRadius: isBrutalist ? 0 : '0.125rem',
-                  background: swatchColor,
-                  border: isBrutalist ? '1px solid #0A0A0A' : 'none',
-                  flexShrink: 0,
-                }}
-              />
-              <span>{isMobile ? label : key}</span>
-            </span>
-          );
-        })}
+        <span className="whitespace-nowrap shrink-0">Calm</span>
+        <span
+          aria-hidden="true"
+          style={{
+            display: 'inline-block',
+            width: isMobile ? 'auto' : isBrutalist ? '3.5rem' : '3.25rem',
+            flex: isMobile ? '1 1 2rem' : '0 0 auto',
+            minWidth: isMobile ? '1.75rem' : undefined,
+            maxWidth: isMobile ? '4.5rem' : undefined,
+            height: isBrutalist ? '0.625rem' : '0.5rem',
+            borderRadius: isBrutalist ? 0 : '0.25rem',
+            background: buildStatusLegendGradient(theme),
+            flexShrink: isMobile ? 1 : 0,
+          }}
+        />
+        <span className="whitespace-nowrap shrink-0">Super Packed</span>
       </div>
     </div>
   );
