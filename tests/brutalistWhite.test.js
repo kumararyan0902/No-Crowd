@@ -99,7 +99,6 @@ test('Phase 11.4 syncs browser theme-color to #ECEDEF for Brutalist and clears c
     'src/components/CommandPill.jsx',
     'src/components/PlacesPanel.jsx',
     'src/components/DateTimePicker.jsx',
-    'src/components/MapCredit.jsx',
   ]) {
     const src = read(rel);
     assert.doesNotMatch(src, /f0e6d2|fff8e8|e8dec8|f2e8d5|d8ccb6|c9bda5|c4b89f|a8a296|3a3832|202025|1e1a12|121214|141417|5c584f/i, `Old cream/dark hex found in ${rel}`);

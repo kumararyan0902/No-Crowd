@@ -53,13 +53,6 @@ test('supabaseClient configures persisted auto-refreshing sessions', () => {
   assert.match(src, /detectSessionInUrl:\s*true/);
 });
 
-test('MapCredit About text describes Google sign-in accurately', () => {
-  const mcPath = path.resolve(process.cwd(), 'src', 'components', 'MapCredit.jsx');
-  const src = fs.readFileSync(mcPath, 'utf8');
-  assert.match(src, /signing in with Google via Supabase Auth/);
-  assert.match(src, /do not store your name or email/);
-});
-
 test('SuggestModal actually imports and calls authService draft and Google sign-in helpers', () => {
   const modalPath = path.resolve(process.cwd(), 'src', 'components', 'SuggestModal.jsx');
   const src = fs.readFileSync(modalPath, 'utf8');

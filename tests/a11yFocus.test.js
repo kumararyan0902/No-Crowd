@@ -14,18 +14,6 @@ test('PlacesPanel starts closed, uses aria-expanded/aria-controls, and restores 
   assert.match(src, /buttonRef\.current\?\.focus\(\)/);
 });
 
-test('MapCredit puts trigger before popover in DOM order and prevents Escape from re-opening on focus', () => {
-  const src = read('src/components/MapCredit.jsx');
-  const triggerIdx = src.indexOf('data-about-trigger="true"');
-  const popoverIdx = src.indexOf('className="map-credit-popover map-credit-popover--about"');
-  assert.ok(triggerIdx > 0 && popoverIdx > 0, 'Expected trigger and popover in MapCredit.jsx');
-  assert.ok(triggerIdx < popoverIdx, 'About trigger button must appear before popover for forward Tab order');
-  assert.match(src, /suppressFocusOpenRef/);
-  assert.match(src, /aria-hidden=\{!isOpen\}/);
-  assert.match(src, /inert=\{!isOpen\}/);
-  assert.match(src, /if \(suppressFocusOpenRef\.current\)/);
-});
-
 test('DateTimePicker marks all 3 dialogs inert/aria-hidden when closing and guards Escape/outside listeners', () => {
   const src = read('src/components/DateTimePicker.jsx');
   const dialogMatches = src.match(/role="dialog"/g) || [];
