@@ -46,11 +46,14 @@ test('phone bottom uses joined colour-block legend aligned with PlacesPanel butt
   const layoutCss = read('src/styles/layout.css');
   const indexCss = read('src/index.css');
 
-  // Uses shared joined colour-block bar (Calm ... bar ... Super Packed), no Calm/Mod/Busy/Packed dot list
+  // Uses shared joined colour-block bar (Calm ... bar ... Packed), compact fit-content on phone
   assert.match(legendSrc, /buildStatusLegendGradient\(theme\)/);
   assert.match(legendSrc, /data-legend-bar="true"/);
   assert.match(legendSrc, />Calm</);
-  assert.match(legendSrc, />Super Packed</);
+  assert.match(legendSrc, />Packed</);
+  assert.match(legendSrc, /width:\s*'fit-content'/);
+  assert.match(legendSrc, /padding:\s*'0 12px'/);
+  assert.match(legendSrc, /gap:\s*isMobile \? '12px'/);
   assert.doesNotMatch(legendSrc, /label:\s*'Mod'/);
   assert.doesNotMatch(legendSrc, /label:\s*'Packed'/);
   // ThemeSlider removed from CrowdLegend (now in second row)
