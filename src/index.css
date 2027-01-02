@@ -1426,3 +1426,29 @@ html[data-theme="brutalist"],
     animation: none !important;
   }
 }
+
+/* PlacesPanel desktop right-to-left slide (transform & opacity only, 250ms) */
+.places-panel-desktop {
+  transform: translateX(1rem);
+  opacity: 0;
+  transition: transform 250ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 250ms ease;
+  will-change: transform, opacity;
+}
+
+.places-panel-desktop[data-state="open"] {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.places-panel-desktop[data-state="closing"] {
+  transform: translateX(1rem);
+  opacity: 0;
+  transition: transform 250ms cubic-bezier(0.4, 0, 1, 1), opacity 250ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .places-panel-desktop {
+    transition: none !important;
+    transform: none !important;
+  }
+}

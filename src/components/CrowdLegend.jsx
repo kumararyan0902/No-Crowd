@@ -31,7 +31,14 @@ const STYLES = {
   },
 };
 
-export function LiveRoadsBadge({ isLive = false, theme = 'minimal', isPhone = false, className = '', style }) {
+export function LiveRoadsBadge({
+  isLive = false,
+  onReturnToNow,
+  theme = 'minimal',
+  isPhone = false,
+  className = '',
+  style,
+}) {
   const isBrutalist = theme === 'brutalist';
   const dotColor = isLive
     ? isBrutalist
@@ -73,14 +80,18 @@ export function LiveRoadsBadge({ isLive = false, theme = 'minimal', isPhone = fa
       };
 
   return (
-    <div
-      role="status"
-      aria-live="polite"
+    <button
+      type="button"
       data-roads-badge={isLive ? 'live' : 'live-estimated'}
       data-dot-state={isLive ? 'green-glow' : 'grey'}
-      title={isLive ? undefined : 'Showing estimated traffic'}
+      title="Back to now"
+      aria-label={isLive ? 'Live traffic now' : 'Back to now'}
       data-surface={isBrutalist ? '' : undefined}
-      className={`pointer-events-none select-none inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 box-border ${
+      onClick={() => {
+        if (isLive) return;
+        onReturnToNow?.();
+      }}
+      className={`pointer-events-auto select-none inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 box-border cursor-pointer ${
         isBrutalist ? 'nc-lift' : ''
       } ${className}`.trim()}
       style={{
@@ -103,11 +114,11 @@ export function LiveRoadsBadge({ isLive = false, theme = 'minimal', isPhone = fa
         }}
       />
       <span>Live</span>
-    </div>
+    </button>
   );
 }
 
-export default function CrowdLegend({ roadsOn = false, isLiveTime = false }) {
+export default function CrowdLegend({ roadsOn = false, isLiveTime = false, onReturnToNow }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
   const isBrutalist = theme === 'brutalist';
@@ -177,7 +188,7 @@ export default function CrowdLegend({ roadsOn = false, isLiveTime = false }) {
       </div>
 
       {!isMobile && roadsOn && (
-        <LiveRoadsBadge isLive={isLiveTime} theme={theme} />
+        <LiveRoadsBadge isLive={isLiveTime} onReturnToNow={onReturnToNow} theme={theme} />
       )}
     </div>
   );

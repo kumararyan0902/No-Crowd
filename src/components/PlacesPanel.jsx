@@ -1,8 +1,15 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { ChevronUp, ChevronDown } from 'lucide-react';
-import { buildPlacesList } from '../utils/placesList.js';
+import { ChevronUp, ChevronDown, ChevronLeft, ChevronRight, Search, X } from 'lucide-react';
+import {
+  buildPlacesList,
+  countPlacesByTab,
+  normalizePlaceQuery,
+} from '../utils/placesList.js';
+import { CHIP_GROUPS } from '../utils/timeProfiles.js';
 import { getStatusChipStyle } from '../utils/statusColors';
 import { useTheme } from '../theme/ThemeContext.jsx';
+
+const PANEL_TABS = CHIP_GROUPS; // ['Sights', 'Markets', 'Travel']
 
 const STYLES = {
   minimal: {
@@ -98,6 +105,10 @@ function PanelRow({ spot, isMobileSheet, onSelectPlace }) {
   );
 }
 
+function getInitialTab(activeChip) {
+  return activeChip === 'Markets' || activeChip === 'Travel' ? activeChip : 'Sights';
+}
+
 export default function PlacesPanel({
   districtKey = '',
   timeScoredHotspots,
@@ -109,6 +120,10 @@ export default function PlacesPanel({
   const s = STYLES[theme];
 
   const [isOpen, setIsOpen] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
+  const [animState, setAnimState] = useState('closed');
+  const [selectedTab, setSelectedTab] = useState(() => getInitialTab(activeChip));
+  const [searchQuery, setSearchQuery] = useState('');
   const [isMobileSheet, setIsMobileSheet] = useState(
     () => typeof window !== 'undefined' && window.innerWidth < 1024
   );
@@ -125,10 +140,56 @@ export default function PlacesPanel({
     };
   }, []);
 
-  // Closed by default and closed again whenever the district changes
+  // Closed by default and closed again whenever the district changes; clears search
   useEffect(() => {
     setIsOpen(false);
+    setSearchQuery('');
   }, [districtKey]);
+
+  // Reset search when closed; choose initial tab when opening
+  useEffect(() => {
+    if (isOpen) {
+      setSelectedTab(getInitialTab(activeChip));
+    } else {
+      setSearchQuery('');
+    }
+  }, [isOpen, activeChip]);
+
+  // Desktop slide animation lifecycle (transform & opacity only, 250ms)
+  useEffect(() => {
+    const reduced =
+      typeof window !== 'undefined' &&
+      Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
+
+    if (isOpen) {
+      setIsMounted(true);
+      if (reduced || isMobileSheet) {
+        setAnimState('open');
+        return undefined;
+      }
+      let raf2 = 0;
+      const raf1 = requestAnimationFrame(() => {
+        raf2 = requestAnimationFrame(() => setAnimState('open'));
+      });
+      return () => {
+        cancelAnimationFrame(raf1);
+        cancelAnimationFrame(raf2);
+      };
+    }
+
+    if (!isMounted) return undefined;
+    if (reduced || isMobileSheet) {
+      setAnimState('closed');
+      setIsMounted(false);
+      return undefined;
+    }
+    setAnimState('closing');
+    const timer = setTimeout(() => {
+      setAnimState('closed');
+      setIsMounted(false);
+    }, 250);
+    return () => clearTimeout(timer);
+  }, [isOpen, isMounted, isMobileSheet]);
 
   useEffect(() => {
     const onCloseMenus = (e) => {
@@ -159,9 +220,14 @@ export default function PlacesPanel({
     }
   }, [isMobileSheet, isOpen, isSheetHidden]);
 
+  const hasSearch = Boolean(normalizePlaceQuery(searchQuery));
+  const tabCounts = useMemo(
+    () => countPlacesByTab(timeScoredHotspots, PANEL_TABS, searchQuery),
+    [timeScoredHotspots, searchQuery]
+  );
   const places = useMemo(
-    () => buildPlacesList(timeScoredHotspots, activeChip),
-    [timeScoredHotspots, activeChip]
+    () => buildPlacesList(timeScoredHotspots, selectedTab, searchQuery),
+    [timeScoredHotspots, selectedTab, searchQuery]
   );
 
   const isBrutalist = theme === 'brutalist';
@@ -198,6 +264,54 @@ export default function PlacesPanel({
         boxShadow: '0 12px 32px rgba(0,0,0,0.45)',
       };
 
+  const searchBoxStyle = isBrutalist
+    ? {
+        background: 'var(--surface)',
+        border: '0.125rem solid var(--cream)',
+        borderRadius: 0,
+        color: 'var(--cream)',
+        fontFamily: 'var(--font-body)',
+      }
+    : {
+        background: 'rgba(255, 255, 255, 0.05)',
+        border: '1px solid var(--min-control-border, rgba(255,255,255,0.14))',
+        borderRadius: '0.5rem',
+        color: 'var(--min-text, #F4F4F5)',
+        fontFamily: 'var(--min-font-ui)',
+      };
+
+  const tabIdleStyle = isBrutalist
+    ? {
+        background: 'var(--surface)',
+        border: '0.125rem solid var(--line)',
+        borderRadius: 0,
+        color: 'var(--cream)',
+        fontFamily: 'var(--font-button)',
+      }
+    : {
+        background: 'rgba(255, 255, 255, 0.04)',
+        border: '1px solid var(--min-border, rgba(255,255,255,0.1))',
+        borderRadius: '0.5rem',
+        color: 'var(--min-text-2)',
+        fontFamily: 'var(--min-font-ui)',
+      };
+
+  const tabActiveStyle = isBrutalist
+    ? {
+        background: 'var(--cream)',
+        border: '0.125rem solid var(--cream)',
+        borderRadius: 0,
+        color: 'var(--dark-text)',
+        fontFamily: 'var(--font-button)',
+      }
+    : {
+        background: '#F4F4F5',
+        border: '1px solid #F4F4F5',
+        borderRadius: '0.5rem',
+        color: '#0B0C0F',
+        fontFamily: 'var(--min-font-ui)',
+      };
+
   const handleRowSelect = (spot) => {
     onSelectPlace?.(spot);
     if (isMobileSheet) {
@@ -209,9 +323,24 @@ export default function PlacesPanel({
     return null;
   }
 
-  // Desktop: chevron down when closed / up when open; list opens below
-  // Phone: chevron up when closed / down when open; list opens above
-  const showChevronUp = isMobileSheet ? !isOpen : isOpen;
+  const renderToggleIcon = () => {
+    if (isMobileSheet) {
+      return !isOpen ? (
+        <ChevronUp size={20} strokeWidth={2} aria-hidden="true" />
+      ) : (
+        <ChevronDown size={20} strokeWidth={2} aria-hidden="true" />
+      );
+    }
+    // Desktop: closed points left, open points right
+    return isOpen ? (
+      <ChevronRight size={20} strokeWidth={2} aria-hidden="true" />
+    ) : (
+      <ChevronLeft size={20} strokeWidth={2} aria-hidden="true" />
+    );
+  };
+
+  const desktopArrowTop =
+    'calc(var(--edge) + (var(--row-h) - var(--toggle-h)) / 2 + var(--toggle-h) + 0.5rem)';
 
   return (
     <>
@@ -250,31 +379,30 @@ export default function PlacesPanel({
               }
             : {
                 right: 'var(--edge)',
-                top: 'calc(var(--edge) + var(--row-h) + 0.5rem)',
+                top: desktopArrowTop,
               }),
         }}
       >
-        {showChevronUp ? (
-          <ChevronUp size={20} strokeWidth={2} aria-hidden="true" />
-        ) : (
-          <ChevronDown size={20} strokeWidth={2} aria-hidden="true" />
-        )}
+        {renderToggleIcon()}
       </button>
 
-      {isOpen && (
+      {isMounted && (
         <div
           id={listId}
           role="region"
           aria-label="Places list"
           data-surface="side-card"
-          className="pointer-events-auto flex flex-col overflow-hidden"
+          data-state={animState}
+          className={`pointer-events-auto flex flex-col overflow-hidden ${
+            isMobileSheet ? '' : 'places-panel-desktop'
+          }`.trim()}
           style={{
             ...panelStyle,
             position: 'fixed',
             zIndex: 25,
             maxHeight: isMobileSheet
               ? 'min(60vh, calc(100dvh - var(--chips-bottom, 8.5rem) - max(var(--edge), env(safe-area-inset-bottom, 0px)) - 4.5rem))'
-              : '60vh',
+              : 'min(60vh, calc(100dvh - var(--edge) - (var(--row-h) - var(--toggle-h)) / 2 - var(--toggle-h) - var(--legend-bottom) - 4rem))',
             ...(isMobileSheet
               ? {
                   right: 'max(var(--edge), env(safe-area-inset-right, 0px))',
@@ -282,14 +410,81 @@ export default function PlacesPanel({
                   width: 'min(20rem, calc(100vw - 2 * var(--edge)))',
                 }
               : {
-                  right: 'var(--edge)',
-                  top: 'calc(var(--edge) + var(--row-h) + 3.5rem)',
+                  right: 'calc(var(--edge) + 2.75rem + 0.5rem)',
+                  top: desktopArrowTop,
                   width: '18.5rem',
                 }),
           }}
         >
+          {/* Top search input (never auto-focused on phone) */}
+          <div className="px-[0.875rem] pt-[0.75rem] flex flex-col gap-2 shrink-0">
+            <div
+              className="flex items-center gap-2 px-2.5 h-[2.5rem]"
+              style={searchBoxStyle}
+            >
+              <Search size={15} strokeWidth={2} className="shrink-0 opacity-65" aria-hidden="true" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search places"
+                aria-label="Search places"
+                autoComplete="off"
+                data-places-search="true"
+                className="flex-1 min-w-0 bg-transparent border-none outline-none text-[0.8125rem]"
+                style={{ color: 'inherit' }}
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  aria-label="Clear search"
+                  data-places-search-clear="true"
+                  onClick={() => setSearchQuery('')}
+                  className="inline-flex items-center justify-center p-1 bg-transparent border-none cursor-pointer opacity-75 hover:opacity-100"
+                  style={{ color: 'inherit' }}
+                >
+                  <X size={14} strokeWidth={2.5} aria-hidden="true" />
+                </button>
+              )}
+            </div>
+
+            {/* Three equal category buttons (local state only — does not change map dots) */}
+            <div
+              role="tablist"
+              aria-label="Places list category"
+              className="grid grid-cols-3 gap-1.5"
+            >
+              {PANEL_TABS.map((tab) => {
+                const isSelected = selectedTab === tab;
+                const count = tabCounts[tab] ?? 0;
+                return (
+                  <button
+                    key={tab}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    data-places-tab={tab}
+                    onClick={() => setSelectedTab(tab)}
+                    className="min-h-[2.25rem] px-1.5 text-[0.75rem] font-semibold cursor-pointer inline-flex items-center justify-center gap-1 whitespace-nowrap"
+                    style={isSelected ? tabActiveStyle : tabIdleStyle}
+                  >
+                    <span>{tab}</span>
+                    {hasSearch && (
+                      <span
+                        data-places-tab-count={tab}
+                        className="text-[0.6875rem] opacity-75 tabular-nums"
+                      >
+                        ({count})
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
           <div
-            className="overflow-y-auto px-[0.875rem] py-[0.75rem] flex flex-col"
+            className="overflow-y-auto px-[0.875rem] py-[0.75rem] flex flex-col flex-1 min-h-0"
             style={{
               overscrollBehavior: 'contain',
               gap: isMobileSheet ? 0 : 'var(--card-row-gap)',
@@ -297,7 +492,7 @@ export default function PlacesPanel({
           >
             {places.length === 0 ? (
               <p className={s.mutedBaseClass} style={s.mutedStyle}>
-                No places here yet
+                {hasSearch ? 'No places found' : 'No places here yet'}
               </p>
             ) : (
               places.map((spot, idx) => (
