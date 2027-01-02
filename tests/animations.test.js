@@ -14,7 +14,12 @@ import {
   getSearchFlightDurationMs,
   getSearchFlightOptions,
 } from '../src/utils/mapCamera.js';
-import { prefersReducedMotion, triggerDotsAnimation } from '../src/utils/motion.js';
+import {
+  createDotRevealController,
+  growDotsForFilter,
+  prefersReducedMotion,
+  triggerDotsAnimation,
+} from '../src/utils/motion.js';
 
 const read = (rel) => fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
 
@@ -78,8 +83,10 @@ test('App shows Estimating crowd while loading and CrowdMap triggers dot animati
   assert.match(appSrc, /data-estimating-crowd="true"/);
   assert.match(appSrc, /Estimating crowd/);
 
-  assert.match(mapSrc, /triggerDotsAnimation\(map, "load"\)/);
-  assert.match(mapSrc, /triggerDotsAnimation\(map, "filter"\)/);
+  assert.match(mapSrc, /createDotRevealController\(\{ failsafeMs: 6000 \}\)/);
+  assert.match(mapSrc, /markDataReady\(activeDotLoadIdRef\.current, handleRevealDots\)/);
+  assert.match(mapSrc, /markFlightDone\(activeDotLoadIdRef\.current, handleRevealDots\)/);
+  assert.match(mapSrc, /growDotsForFilter\(map/);
   assert.match(mapSrc, /from "\.\.\/utils\/motion\.js"/);
   assert.match(mapSrc, /prefersReducedMotion\(\)/);
   assert.match(mapSrc, /map\.on\("styleimagemissing", handleStyleImageMissing\)/);
@@ -87,17 +94,44 @@ test('App shows Estimating crowd while loading and CrowdMap triggers dot animati
   assert.match(mapSrc, /if \(id === "circle-11"\)/);
 
   const motionSrc = read('src/utils/motion.js');
-  assert.match(motionSrc, /circle-opacity-transition', \{ duration: 600, delay: 0 \}/);
-  assert.match(motionSrc, /circle-radius-transition', \{ duration: 500, delay: 0 \}/);
+  assert.match(motionSrc, /const duration = isMinimal \? 700 : 500;/);
   assert.match(motionSrc, /circle-radius-transition', \{ duration: 300, delay: 0 \}/);
 });
 
-test('triggerDotsAnimation runs safely with reduced motion on and off and restores full style on error', async () => {
+test('createDotRevealController reveals once per load, ignores late old loads, and triggers fail-safe', async () => {
+  const events = [];
+  const ctrl = createDotRevealController({ failsafeMs: 40 });
+
+  // Load 1 starts
+  const id1 = ctrl.beginLoad(() => events.push('hide-1'));
+  assert.equal(ctrl.markDataReady(id1, (e) => events.push(`reveal-${e.loadId}`)), false);
+  // Load 2 starts before load 1 flight finishes
+  const id2 = ctrl.beginLoad(() => events.push('hide-2'));
+  // Late load 1 events MUST be ignored
+  assert.equal(ctrl.markFlightDone(id1, (e) => events.push(`reveal-late-${e.loadId}`)), false);
+  assert.equal(ctrl.markDataReady(id1, (e) => events.push(`reveal-late-${e.loadId}`)), false);
+  // Load 2 data + flight done reveals ONCE
+  assert.equal(ctrl.markDataReady(id2, (e) => events.push(`reveal-${e.loadId}`)), false);
+  assert.equal(ctrl.markFlightDone(id2, (e) => events.push(`reveal-${e.loadId}`)), true);
+  // Repeated flight done ignored
+  assert.equal(ctrl.markFlightDone(id2, (e) => events.push(`reveal-dup-${e.loadId}`)), false);
+  assert.deepEqual(events, ['hide-1', 'hide-2', 'reveal-2']);
+
+  // Fail-safe reveals if flight never completes after data is ready
+  const events2 = [];
+  const id3 = ctrl.beginLoad(() => events2.push('hide-3'));
+  ctrl.markDataReady(id3, (e) => events2.push(`failsafe-${e.loadId}-${e.instant}`));
+  await new Promise((r) => setTimeout(r, 70));
+  assert.deepEqual(events2, ['hide-3', 'failsafe-3-true']);
+  ctrl.dispose();
+});
+
+test('triggerDotsAnimation and growDotsForFilter run safely with reduced motion on/off and never hide on filter', async () => {
   assert.equal(prefersReducedMotion(), false);
 
   const calls = [];
   const mockMap = {
-    getLayer: (id) => id === 'status-dots' || id === 'glow-dots',
+    getLayer: (id) => id === 'status-dots' || id === 'glow-dots' || id === 'brutalist-ring-calm',
     setPaintProperty: (id, prop, val) => calls.push({ id, prop, val }),
   };
   const style = {
@@ -119,10 +153,17 @@ test('triggerDotsAnimation runs safely with reduced motion on and off and restor
   await new Promise((r) => setTimeout(r, 20));
   assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-radius-transition' && c.val.duration === 500));
 
-  // Reduced motion OFF (Minimal load): starts at opacity 0 then schedules 600ms fade
+  // Reduced motion OFF (Minimal load): starts at opacity 0 then schedules 700ms fade
   calls.length = 0;
   triggerDotsAnimation(mockMap, { mode: 'load', activeTheme: 'minimal', activeStyle: style, reduced: false });
   assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-opacity' && c.val === 0));
   await new Promise((r) => setTimeout(r, 20));
-  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-opacity-transition' && c.val.duration === 600));
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-opacity-transition' && c.val.duration === 700));
+
+  // Filter grow NEVER sets circle-opacity to 0
+  calls.length = 0;
+  growDotsForFilter(mockMap, { activeStyle: style, reduced: false });
+  await new Promise((r) => setTimeout(r, 20));
+  assert.ok(!calls.some((c) => c.prop === 'circle-opacity' && c.val === 0));
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-radius-transition' && c.val.duration === 300));
 });

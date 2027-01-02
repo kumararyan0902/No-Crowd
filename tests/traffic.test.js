@@ -245,11 +245,14 @@ test('CrowdMap shares one clipped traffic source, draws casing below lines, brid
     crowdMapSrc,
     /TRAFFIC_CLOSURE_LAYER_ID[\s\S]*?"line-cap":\s*"butt"[\s\S]*?"line-dasharray":\s*paint\.closureDasharray/
   );
-  // Stronger Brutalist rings monotonic from Calm to Super Packed
-  assert.match(crowdMapSrc, /"brutalist-ring-calm"[\s\S]*?"circle-opacity":\s*0\.14[\s\S]*?"circle-stroke-width":\s*1\.5[\s\S]*?"circle-stroke-opacity":\s*0\.62/);
-  assert.match(crowdMapSrc, /"brutalist-ring-moderate"[\s\S]*?"circle-opacity":\s*0\.18[\s\S]*?"circle-stroke-width":\s*2\.0[\s\S]*?"circle-stroke-opacity":\s*0\.9/);
-  assert.match(crowdMapSrc, /"brutalist-ring-busy"[\s\S]*?"circle-opacity":\s*0\.22[\s\S]*?"circle-stroke-width":\s*2\.5[\s\S]*?"circle-stroke-opacity":\s*0\.95/);
-  assert.match(crowdMapSrc, /"brutalist-ring-super-packed"[\s\S]*?"circle-opacity":\s*0\.28[\s\S]*?"circle-stroke-width":\s*3\.25[\s\S]*?"circle-stroke-opacity":\s*1\.0/);
+  // Stronger Brutalist rings monotonic from Calm to Super Packed (target opacities live in motion.js; created at 0 in CrowdMap.jsx)
+  const motionSrc = fs.readFileSync(path.join(rootDir, 'src/utils/motion.js'), 'utf8');
+  assert.match(motionSrc, /'brutalist-ring-calm'[\s\S]*?opacity:\s*0\.14[\s\S]*?strokeOpacity:\s*0\.62/);
+  assert.match(motionSrc, /'brutalist-ring-moderate'[\s\S]*?opacity:\s*0\.18[\s\S]*?strokeOpacity:\s*0\.9/);
+  assert.match(motionSrc, /'brutalist-ring-busy'[\s\S]*?opacity:\s*0\.22[\s\S]*?strokeOpacity:\s*0\.95/);
+  assert.match(motionSrc, /'brutalist-ring-super-packed'[\s\S]*?opacity:\s*0\.28[\s\S]*?strokeOpacity:\s*1\.0/);
+  assert.match(crowdMapSrc, /"brutalist-ring-calm"[\s\S]*?"circle-opacity":\s*0[\s\S]*?"circle-stroke-width":\s*1\.5[\s\S]*?"circle-stroke-opacity":\s*0/);
+  assert.match(crowdMapSrc, /"brutalist-ring-super-packed"[\s\S]*?"circle-opacity":\s*0[\s\S]*?"circle-stroke-width":\s*3\.25[\s\S]*?"circle-stroke-opacity":\s*0/);
   assert.doesNotMatch(trafficLayerSrc, /©|TomTom|OpenStreetMap|OpenFreeMap/i);
   assert.doesNotMatch(crowdMapSrc, /©\s*TomTom|Live road traffic\s*©|©\s*OpenStreetMap/i);
 });

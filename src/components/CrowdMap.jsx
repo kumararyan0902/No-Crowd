@@ -2,8 +2,11 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import { LiveRoadsBadge } from "./CrowdLegend.jsx";
 import {
+  createDotRevealController,
+  growDotsForFilter,
+  hideDotLayers,
   prefersReducedMotion,
-  triggerDotsAnimation as runDotsAnimation,
+  revealDotLayers,
 } from "../utils/motion.js";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -698,6 +701,12 @@ export default function CrowdMap({
   roadsOnRef.current = roadsOn;
   const onRoadsReadyChangeRef = useRef(onRoadsReadyChange);
   onRoadsReadyChangeRef.current = onRoadsReadyChange;
+  const dotRevealRef = useRef(null);
+  if (!dotRevealRef.current) {
+    dotRevealRef.current = createDotRevealController({ failsafeMs: 6000 });
+  }
+  const activeDotLoadIdRef = useRef(0);
+  const activeDistrictRevealKeyRef = useRef("");
   const isDesktopRoads =
     typeof window !== "undefined" ? window.innerWidth >= 1024 : true;
   const roadsChipOverride = isDesktopRoads ? "All" : activeChip;
@@ -1223,15 +1232,21 @@ export default function CrowdMap({
     const strokeColorExpr = activeStyle.dotStrokeColorOverride || ["get", "statusEdge"];
     if (map.getLayer("status-dots")) {
       map.setPaintProperty("status-dots", "circle-radius", activeStyle.statusDotRadius);
-      map.setPaintProperty("status-dots", "circle-opacity", activeStyle.dotOpacity);
       map.setPaintProperty("status-dots", "circle-stroke-width", activeStyle.smallDotStrokeWidth);
       map.setPaintProperty("status-dots", "circle-stroke-color", strokeColorExpr);
+      if (dotRevealRef.current.isRevealed()) {
+        map.setPaintProperty("status-dots", "circle-opacity", activeStyle.dotOpacity);
+        map.setPaintProperty("status-dots", "circle-stroke-opacity", 1);
+      }
     }
     if (map.getLayer("glow-dots")) {
       map.setPaintProperty("glow-dots", "circle-radius", activeStyle.glowDotRadius);
-      map.setPaintProperty("glow-dots", "circle-opacity", activeStyle.largeDotOpacity);
       map.setPaintProperty("glow-dots", "circle-stroke-width", activeStyle.largeDotStrokeWidth);
       map.setPaintProperty("glow-dots", "circle-stroke-color", strokeColorExpr);
+      if (dotRevealRef.current.isRevealed()) {
+        map.setPaintProperty("glow-dots", "circle-opacity", activeStyle.largeDotOpacity);
+        map.setPaintProperty("glow-dots", "circle-stroke-opacity", 1);
+      }
     }
     if (map.getLayer("hotspots-selection-ring")) {
       map.setPaintProperty(
@@ -1731,10 +1746,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 9, 13, 15, 15, 20],
           "circle-color": STATUS_COLORS.brutalist.Calm.mapFill,
-          "circle-opacity": 0.14,
+          "circle-opacity": 0,
           "circle-stroke-color": STATUS_COLORS.brutalist.Calm.mapFill,
           "circle-stroke-width": 1.5,
-          "circle-stroke-opacity": 0.62,
+          "circle-stroke-opacity": 0,
         },
       });
       map.addLayer({
@@ -1746,10 +1761,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 11, 13, 18, 15, 24],
           "circle-color": STATUS_COLORS.brutalist.Moderate.fill,
-          "circle-opacity": 0.18,
+          "circle-opacity": 0,
           "circle-stroke-color": STATUS_COLORS.brutalist.Moderate.fill,
           "circle-stroke-width": 2.0,
-          "circle-stroke-opacity": 0.9,
+          "circle-stroke-opacity": 0,
         },
       });
       map.addLayer({
@@ -1761,10 +1776,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 13, 13, 22, 15, 28],
           "circle-color": STATUS_COLORS.brutalist.Busy.fill,
-          "circle-opacity": 0.22,
+          "circle-opacity": 0,
           "circle-stroke-color": STATUS_COLORS.brutalist.Busy.fill,
           "circle-stroke-width": 2.5,
-          "circle-stroke-opacity": 0.95,
+          "circle-stroke-opacity": 0,
         },
       });
       map.addLayer({
@@ -1776,10 +1791,10 @@ export default function CrowdMap({
         paint: {
           "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 16, 13, 26, 15, 34],
           "circle-color": STATUS_COLORS.brutalist["Super Packed"].fill,
-          "circle-opacity": 0.28,
+          "circle-opacity": 0,
           "circle-stroke-color": STATUS_COLORS.brutalist["Super Packed"].fill,
           "circle-stroke-width": 3.25,
-          "circle-stroke-opacity": 1.0,
+          "circle-stroke-opacity": 0,
         },
       });
 
@@ -1800,7 +1815,8 @@ export default function CrowdMap({
         paint: {
           "circle-radius": activeStyle.statusDotRadius,
           "circle-color": ["get", "statusColor"],
-          "circle-opacity": activeStyle.dotOpacity,
+          "circle-opacity": 0,
+          "circle-stroke-opacity": 0,
           "circle-stroke-width": activeStyle.smallDotStrokeWidth,
           "circle-stroke-color": activeStyle.dotStrokeColorOverride || ["get", "statusEdge"],
         },
@@ -1817,7 +1833,8 @@ export default function CrowdMap({
         paint: {
           "circle-radius": activeStyle.glowDotRadius,
           "circle-color": ["get", "statusColor"],
-          "circle-opacity": activeStyle.largeDotOpacity,
+          "circle-opacity": 0,
+          "circle-stroke-opacity": 0,
           "circle-stroke-width": activeStyle.largeDotStrokeWidth,
           "circle-stroke-color": activeStyle.dotStrokeColorOverride || ["get", "statusEdge"],
         },
@@ -2521,18 +2538,20 @@ export default function CrowdMap({
     syncRoadsVisibility(map);
   }, [theme]);
 
-  const triggerDotsAnimation = (map, mode = "load") => {
+  const handleRevealDots = ({ instant = false } = {}) => {
+    const map = mapRef.current;
+    if (!map) return;
     const activeTheme = themeRef.current;
     const activeStyle = MAP_STYLES[activeTheme] || MAP_STYLES.brutalist;
-    runDotsAnimation(map, {
-      mode,
+    revealDotLayers(map, {
       activeTheme,
       activeStyle,
+      instant,
       reduced: prefersReducedMotion(),
     });
   };
 
-  // Trigger a short 300ms grow on date, time, or category change
+  // Trigger a short 300ms grow on date, time, or category change (never hides dots)
   const filterAnimInitRef = useRef(false);
   useEffect(() => {
     const map = mapRef.current;
@@ -2541,8 +2560,46 @@ export default function CrowdMap({
       filterAnimInitRef.current = true;
       return;
     }
-    triggerDotsAnimation(map, "filter");
+    if (!dotRevealRef.current.isRevealed()) return;
+    const activeTheme = themeRef.current;
+    const activeStyle = MAP_STYLES[activeTheme] || MAP_STYLES.brutalist;
+    growDotsForFilter(map, { activeStyle, reduced: prefersReducedMotion() });
   }, [isStyleReady, selectedDate, selectedTime, activeChip]);
+
+  // Dispose dot reveal fail-safe timer on unmount
+  useEffect(() => {
+    return () => {
+      dotRevealRef.current?.dispose();
+    };
+  }, []);
+
+  // Immediately clear old dots and hide dot/glow/ring layers whenever district changes
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady || viewMode !== "district" || !district) return;
+    const distKey = `${district.state_name || ""}/${district.district_name || ""}`;
+    if (activeDistrictRevealKeyRef.current === distKey) return;
+    activeDistrictRevealKeyRef.current = distKey;
+    const activeStyle = MAP_STYLES[themeRef.current] || MAP_STYLES.brutalist;
+    const nextLoadId = dotRevealRef.current.beginLoad(() => {
+      map.getSource("hotspots-source")?.setData(EMPTY_FEATURE_COLLECTION);
+      map.getSource("place-glow-source")?.setData(EMPTY_FEATURE_COLLECTION);
+      hideDotLayers(map, activeStyle);
+    });
+    activeDotLoadIdRef.current = nextLoadId;
+    // If there is no pending custom flight, mark flight done right away
+    const flyReq = flyToTargetRef.current;
+    const hasPendingFlight = Boolean(
+      isCameraTransitionRef.current ||
+        (flyReq &&
+          (flyReq.mode === "district-fit" ||
+            flyReq.mode === "search-fly" ||
+            flyReq.mode === "ease")),
+    );
+    if (!hasPendingFlight) {
+      dotRevealRef.current.markFlightDone(nextLoadId, handleRevealDots);
+    }
+  }, [isStyleReady, viewMode, district?.state_name, district?.district_name]);
 
   // Update district inverted mask, border outline, and camera bounds
   useEffect(() => {
@@ -2787,6 +2844,9 @@ export default function CrowdMap({
       type: "FeatureCollection",
       features,
     });
+    if (features.length > 0 && activeDotLoadIdRef.current > 0) {
+      dotRevealRef.current.markDataReady(activeDotLoadIdRef.current, handleRevealDots);
+    }
     projectedDirtyRef.current = true;
     if (hoverTimerRef.current) {
       clearTimeout(hoverTimerRef.current);
@@ -3033,44 +3093,7 @@ export default function CrowdMap({
     }
   }, [isStyleReady, viewMode, focusedNeighbourKey]);
 
-  // Cross-fade dots (250 ms; instant when prefers-reduced-motion) on district switch
-  useEffect(() => {
-    const map = mapRef.current;
-    if (!map || !isStyleReady || viewMode !== "district" || !district) return;
-    const distKey = `${district.state_name || ""}/${district.district_name || ""}`;
-    const prevKey = prevDistrictKeyForFadeRef.current;
-    prevDistrictKeyForFadeRef.current = distKey;
-    if (!prevKey || prevKey === distKey) return;
-
-    const reduced = Boolean(
-      typeof window !== "undefined" &&
-      window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches,
-    );
-    if (reduced || !map.getLayer("status-dots")) return;
-
-    if (crossFadeFrameRef.current !== null) {
-      cancelAnimationFrame(crossFadeFrameRef.current);
-      crossFadeFrameRef.current = null;
-    }
-
-    const start = performance.now();
-    const duration = 250;
-    const step = (now) => {
-      const t = Math.max(0, Math.min(1, (now - start) / duration));
-      if (map.getLayer("status-dots")) {
-        map.setPaintProperty("status-dots", "circle-opacity", 0.2 + 0.8 * t);
-      }
-      if (map.getLayer("glow-dots")) {
-        map.setPaintProperty("glow-dots", "circle-opacity", 0.2 + 0.8 * t);
-      }
-      if (t < 1) {
-        crossFadeFrameRef.current = requestAnimationFrame(step);
-      } else {
-        crossFadeFrameRef.current = null;
-      }
-    };
-    crossFadeFrameRef.current = requestAnimationFrame(step);
-  }, [isStyleReady, viewMode, district?.state_name, district?.district_name, scoredHotspots]);
+  // Old 250ms cross-fade removed: dot reveal is handled once per load by createDotRevealController.
 
   // Re-evaluate current IST hour once a minute while on district view
   useEffect(() => {
@@ -3469,6 +3492,7 @@ export default function CrowdMap({
         if (finished) return;
         finished = true;
         lockBoundsAfterMove(targetBounds);
+        dotRevealRef.current.markFlightDone(activeDotLoadIdRef.current, handleRevealDots);
       };
       map.once("moveend", onEaseEnd);
       map.easeTo({
@@ -3516,7 +3540,7 @@ export default function CrowdMap({
         if (finished) return;
         finished = true;
         lockBoundsAfterMove(targetBounds);
-        triggerDotsAnimation(map, "load");
+        dotRevealRef.current.markFlightDone(activeDotLoadIdRef.current, handleRevealDots);
       };
       map.once("moveend", onFitEnd);
       map.flyTo({
@@ -3604,7 +3628,7 @@ export default function CrowdMap({
       finished = true;
       if (isSearchFly) {
         lockBoundsAfterMove(bboxArrayToBounds(flyToTarget.bbox));
-        triggerDotsAnimation(map, "load");
+        dotRevealRef.current.markFlightDone(activeDotLoadIdRef.current, handleRevealDots);
       } else {
         recordZoom();
       }
