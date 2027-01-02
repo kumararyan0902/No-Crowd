@@ -307,9 +307,9 @@
   }
 
   .mobile-bottom-controls {
-    left: max(var(--legend-left), env(safe-area-inset-left, 0px)) !important;
-    right: max(var(--legend-left), env(safe-area-inset-right, 0px)) !important;
-    bottom: var(--mobile-dock-clearance, calc(var(--legend-bottom) + env(safe-area-inset-bottom, 0px))) !important;
+    left: max(var(--edge), env(safe-area-inset-left, 0px));
+    right: calc(max(var(--edge), env(safe-area-inset-right, 0px)) + 2.75rem + 0.5rem);
+    bottom: max(var(--edge), env(safe-area-inset-bottom, 0px));
     transition: bottom 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 

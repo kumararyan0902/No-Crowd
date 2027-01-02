@@ -723,7 +723,7 @@ export default function CrowdMap({
 
   const syncRoadsVisibility = (map) => {
     if (!map) return;
-    const isOn = !isDesktopRoads || roadsOnRef.current;
+    const isOn = Boolean(roadsOnRef.current);
     applyRoadsVisibility(map, isOn, {
       showLive: showTrafficRef.current,
       showEstimated: showEstimatedTrafficRef.current,
@@ -810,7 +810,7 @@ export default function CrowdMap({
       }
     }
 
-    const showEstimatedVisible = !isDesktopRoads || roadsOnRef.current;
+    const showEstimatedVisible = Boolean(roadsOnRef.current);
 
     if (hadExisting) {
       applyEstimatedRoadTheme(map, activeTheme, {
@@ -1250,6 +1250,8 @@ export default function CrowdMap({
         activeStyle.labelTextHaloColor,
       );
     }
+
+    syncRoadsVisibility(map);
   };
 
   const enforceLayerOrderRef = useRef(enforceLayerOrder);
@@ -2497,7 +2499,7 @@ export default function CrowdMap({
     const activeBg = (MAP_STYLES[theme] || MAP_STYLES.brutalist).mapBackgroundColor;
     applyEstimatedRoadTheme(map, theme, {
       mapBackgroundColor: activeBg,
-      visible: !isDesktopRoads || roadsOnRef.current,
+      visible: Boolean(roadsOnRef.current),
     });
     syncRoadsVisibility(map);
   }, [theme]);
@@ -3687,7 +3689,7 @@ export default function CrowdMap({
       style={{ backgroundColor: ms.mapBackgroundColor }}
       className="crowd-map-container fixed inset-0 w-screen h-screen z-0"
     >
-      {shouldShowEstimatedTraffic && (!isDesktopRoads || roadsOn) && (
+      {shouldShowEstimatedTraffic && roadsOn && (
         <div
           role="status"
           aria-live="polite"

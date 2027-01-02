@@ -217,8 +217,11 @@ export default function PlacesPanel({
         className="fixed z-25 pointer-events-auto flex items-center justify-center cursor-pointer"
         style={{
           ...buttonStyle,
+          boxSizing: 'border-box',
           width: '2.75rem',
           height: '2.75rem',
+          minWidth: '2.75rem',
+          minHeight: '2.75rem',
           padding: 0,
           ...(isMobileSheet
             ? {
@@ -249,7 +252,9 @@ export default function PlacesPanel({
             ...panelStyle,
             position: 'fixed',
             zIndex: 25,
-            maxHeight: '60vh',
+            maxHeight: isMobileSheet
+              ? 'min(60vh, calc(100dvh - var(--chips-bottom, 8.5rem) - max(var(--edge), env(safe-area-inset-bottom, 0px)) - 4.5rem))'
+              : '60vh',
             ...(isMobileSheet
               ? {
                   right: 'max(var(--edge), env(safe-area-inset-right, 0px))',
