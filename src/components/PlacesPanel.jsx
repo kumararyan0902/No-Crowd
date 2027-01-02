@@ -130,6 +130,16 @@ export default function PlacesPanel({
     setIsOpen(false);
   }, [districtKey]);
 
+  useEffect(() => {
+    const onCloseMenus = (e) => {
+      if (e?.detail?.source !== 'places-panel') {
+        setIsOpen(false);
+      }
+    };
+    window.addEventListener('nocrowd:close-menus', onCloseMenus);
+    return () => window.removeEventListener('nocrowd:close-menus', onCloseMenus);
+  }, []);
+
   // Escape closes the list
   useEffect(() => {
     if (!isOpen) return;
@@ -213,7 +223,17 @@ export default function PlacesPanel({
         aria-label="Show places"
         aria-expanded={isOpen}
         aria-controls={isOpen ? listId : undefined}
-        onClick={() => setIsOpen((prev) => !prev)}
+        onClick={() => {
+          setIsOpen((prev) => {
+            const next = !prev;
+            if (next && typeof window !== 'undefined') {
+              window.dispatchEvent(
+                new CustomEvent('nocrowd:close-menus', { detail: { source: 'places-panel' } })
+              );
+            }
+            return next;
+          });
+        }}
         className="fixed z-25 pointer-events-auto flex items-center justify-center cursor-pointer"
         style={{
           ...buttonStyle,

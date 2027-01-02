@@ -15,6 +15,7 @@ import SuggestModal from './components/SuggestModal';
 import NeighbourNavList from './components/NeighbourNavList';
 import HotspotCard from './components/HotspotCard';
 import ThemeSlider from './components/ThemeSlider';
+import AccountButton from './components/AccountButton';
 import { useTheme } from './theme/ThemeContext.jsx';
 import { getTodayDateString, scoreHotspots } from './utils/crowdScoring';
 import { getCurrentKolkataDateTime, getPlaceKey } from './utils/crowdReport';
@@ -1455,6 +1456,8 @@ export default function App() {
           />
 
           <ThemeSlider placement="district" />
+
+          <AccountButton placement="district" />
 
           <NeighbourNavList
             neighbours={neighboursData}

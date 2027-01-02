@@ -45,6 +45,16 @@ export default function CategoryChips({
   }, [roadsOn, hintDismissed]);
 
   useEffect(() => {
+    const onCloseMenus = (e) => {
+      if (e?.detail?.source !== 'category-dropdown') {
+        setIsOpen(false);
+      }
+    };
+    window.addEventListener('nocrowd:close-menus', onCloseMenus);
+    return () => window.removeEventListener('nocrowd:close-menus', onCloseMenus);
+  }, []);
+
+  useEffect(() => {
     if (!isOpen) return;
     setHighlightedIdx(Math.max(0, FILTER_GROUPS.indexOf(activeChip)));
   }, [isOpen, activeChip]);
@@ -198,7 +208,17 @@ export default function CategoryChips({
             aria-haspopup="listbox"
             aria-expanded={isOpen}
             aria-controls={isOpen ? menuId : undefined}
-            onClick={() => setIsOpen((prev) => !prev)}
+            onClick={() => {
+              setIsOpen((prev) => {
+                const next = !prev;
+                if (next && typeof window !== 'undefined') {
+                  window.dispatchEvent(
+                    new CustomEvent('nocrowd:close-menus', { detail: { source: 'category-dropdown' } })
+                  );
+                }
+                return next;
+              });
+            }}
             className={
               isDesktop
                 ? 'inline-flex items-center justify-between gap-2 px-4 font-medium leading-none cursor-pointer transition-colors'

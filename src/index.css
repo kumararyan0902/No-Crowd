@@ -1382,3 +1382,52 @@ html[data-theme="brutalist"],
     transform: none !important;
   }
 }
+
+/* AccountButton placement & 150ms menu fade */
+.account-btn {
+  position: fixed;
+  z-index: 46;
+}
+
+.account-btn--desktop-district,
+.account-btn--desktop-home {
+  right: var(--edge);
+  top: calc(var(--edge) + (var(--row-h) - var(--toggle-h)) / 2);
+}
+
+.account-btn--phone-district {
+  right: max(var(--edge), env(safe-area-inset-right, 0px));
+  top: calc(var(--chips-bottom, 8.5rem) + 0.5rem);
+}
+
+.account-btn--phone-home {
+  right: max(var(--home-edge), env(safe-area-inset-right, 0px));
+  top: calc(var(--home-edge) + env(safe-area-inset-top, 0px) + var(--toggle-h, 2.5rem) + 0.5rem);
+}
+
+@media (min-width: 1024px) {
+  .theme-slider--district-top {
+    right: calc(var(--edge) + 5.75rem + 12px);
+  }
+}
+
+@keyframes accountMenuFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.account-menu-fade {
+  animation: accountMenuFadeIn 150ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .account-menu-fade {
+    animation: none !important;
+  }
+}
