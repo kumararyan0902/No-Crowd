@@ -94,14 +94,14 @@ test('roads toggle off hides all live and estimated layers even when switching t
   const { applyRoadsVisibility, TRAFFIC_LAYER_IDS } = await import('../src/utils/trafficLayer.js');
   const { ESTIMATED_TRAFFIC_LAYER_IDS, applyEstimatedRoadTheme } = await import('../src/utils/roadEstimate.js');
 
-  const visibility = new Map();
+  const opacity = new Map();
   const layers = new Set([...TRAFFIC_LAYER_IDS, ...ESTIMATED_TRAFFIC_LAYER_IDS]);
   const mockMap = {
     getLayer: (id) => layers.has(id),
-    setLayoutProperty: (id, prop, val) => {
-      if (prop === 'visibility') visibility.set(id, val);
+    setLayoutProperty: () => {},
+    setPaintProperty: (id, prop, val) => {
+      if (prop === 'line-opacity') opacity.set(id, val);
     },
-    setPaintProperty: () => {},
   };
 
   // Simulate switching theme to brutalist while toggle is off, then syncing visibility last
@@ -113,10 +113,10 @@ test('roads toggle off hides all live and estimated layers even when switching t
   });
 
   for (const id of [...TRAFFIC_LAYER_IDS, ...ESTIMATED_TRAFFIC_LAYER_IDS]) {
-    assert.equal(visibility.get(id), 'none', `Layer ${id} must remain hidden when roads toggle is off`);
+    assert.equal(opacity.get(id), 0, `Layer ${id} must remain opacity 0 when roads toggle is off`);
   }
 
-  // Even if something tried to set estimated visible during theme switch, applyRoadsVisibility enforces off
+  // Even if something tried to set estimated visible during theme switch, applyRoadsVisibility enforces opacity 0
   applyEstimatedRoadTheme(mockMap, 'minimal', { visible: true });
   applyRoadsVisibility(mockMap, false, {
     showLive: true,
@@ -125,7 +125,7 @@ test('roads toggle off hides all live and estimated layers even when switching t
   });
 
   for (const id of [...TRAFFIC_LAYER_IDS, ...ESTIMATED_TRAFFIC_LAYER_IDS]) {
-    assert.equal(visibility.get(id), 'none', `Layer ${id} must stay hidden after minimal theme switch`);
+    assert.equal(opacity.get(id), 0, `Layer ${id} must stay opacity 0 after minimal theme switch`);
   }
 });
 

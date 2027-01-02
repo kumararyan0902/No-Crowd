@@ -223,10 +223,11 @@ export function buildEstimatedTrafficPaintProps(theme, mapBackgroundColor) {
 }
 
 /**
- * Single source of truth for road traffic layer visibility.
- * - "Now" (showLive=true): shows only live layers when roadsOn=true.
- * - Other times (showEstimated=true): shows only estimated layers when roadsOn=true.
- * - roadsOn=false: hides both live and estimated layers.
+ * Single source of truth for road traffic layer visibility & opacity fade.
+ * - Keeps active source layers visible with line-opacity 0 when roadsOn=false
+ *   so MapLibre preloads tiles immediately and toggles fade smoothly without extra requests.
+ * - "Now" (showLive=true): shows live layers at opacity 1 when roadsOn=true, 0 when off.
+ * - Other times (showEstimated=true): shows estimated layers at opacity 1 when roadsOn=true, 0 when off.
  */
 export function applyRoadsVisibility(
   map,
@@ -235,20 +236,35 @@ export function applyRoadsVisibility(
     showLive = false,
     showEstimated = false,
     estimatedLayerIds = [],
+    transitionMs = 500,
+    targetOpacity = 1,
   } = {}
 ) {
   if (!map || typeof map.setLayoutProperty !== 'function') return;
-  const liveVis = roadsOn && showLive ? 'visible' : 'none';
-  const estVis = roadsOn && showEstimated ? 'visible' : 'none';
+  const reduced =
+    typeof window !== 'undefined' &&
+    Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
+  const duration = reduced ? 0 : Math.max(0, Number(transitionMs) || 0);
+
+  const liveVis = showLive ? 'visible' : 'none';
+  const estVis = showEstimated ? 'visible' : 'none';
+  const liveOpacity = roadsOn && showLive ? targetOpacity : 0;
+  const estOpacity = roadsOn && showEstimated ? targetOpacity : 0;
 
   for (const id of TRAFFIC_LAYER_IDS) {
-    if (map.getLayer(id)) {
-      map.setLayoutProperty(id, 'visibility', liveVis);
+    if (!map.getLayer(id)) continue;
+    map.setLayoutProperty(id, 'visibility', liveVis);
+    if (typeof map.setPaintProperty === 'function') {
+      map.setPaintProperty(id, 'line-opacity-transition', { duration, delay: 0 });
+      map.setPaintProperty(id, 'line-opacity', liveOpacity);
     }
   }
   for (const id of estimatedLayerIds) {
-    if (map.getLayer(id)) {
-      map.setLayoutProperty(id, 'visibility', estVis);
+    if (!map.getLayer(id)) continue;
+    map.setLayoutProperty(id, 'visibility', estVis);
+    if (typeof map.setPaintProperty === 'function') {
+      map.setPaintProperty(id, 'line-opacity-transition', { duration, delay: 0 });
+      map.setPaintProperty(id, 'line-opacity', estOpacity);
     }
   }
 }

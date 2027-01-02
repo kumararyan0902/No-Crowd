@@ -124,6 +124,7 @@ export default function AccountButton({ placement = 'district' }) {
   const positionClass = 'account-btn account-btn--home';
 
   const sizeStyle = {
+    width: isPhone ? '5.5rem' : undefined,
     height: isPhone ? '44px' : 'var(--toggle-h, 2.5rem)',
     minHeight: isPhone ? '44px' : 'var(--toggle-h, 2.5rem)',
   };
@@ -137,7 +138,7 @@ export default function AccountButton({ placement = 'district' }) {
         aria-hidden="true"
         style={{
           ...sizeStyle,
-          width: '5.25rem',
+          width: isPhone ? '5.5rem' : '5.25rem',
         }}
       />
     );
