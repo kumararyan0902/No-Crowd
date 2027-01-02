@@ -6,6 +6,7 @@ import PlacesPanel from './components/PlacesPanel';
 import PlaceSearch from './components/PlaceSearch';
 import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
+import { isCurrentKolkataDateAndHour } from './utils/trafficLayer';
 import LandingFooter from './components/LandingFooter';
 import MapCredit from './components/MapCredit';
 import { clearSuggestionDraft, loadSuggestionDraft } from './services/authService';
@@ -1439,7 +1440,10 @@ export default function App() {
             }
           />
 
-          <CrowdLegend />
+          <CrowdLegend
+            roadsOn={roadsOn}
+            isLiveTime={isCurrentKolkataDateAndHour(selectedDate, selectedTime)}
+          />
 
           <PlaceSearch
             onSelectResult={handleSelectSearchResult}

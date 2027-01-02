@@ -55,24 +55,47 @@ test('applyRoadsVisibility keeps active live layers visible at opacity 0 when of
   }
 });
 
-test('CrowdMap renders Live badge with dot only when live & roadsOn, and Estimated badge only when estimated & roadsOn', () => {
-  const src = read('src/components/CrowdMap.jsx');
-  assert.match(src, /\{shouldShowTraffic && roadsOn && \(/);
-  assert.match(src, /data-roads-badge="live"/);
-  assert.match(src, /<span>Live<\/span>/);
-  assert.match(src, /\{shouldShowEstimatedTraffic && roadsOn && \(/);
-  assert.match(src, /data-roads-badge="estimated"/);
-  assert.match(src, /Estimated traffic/);
-  assert.match(src, /map\.on\("sourcedata", handleTrafficSourceData\)/);
-  assert.match(src, /map\.off\("sourcedata", handleTrafficSourceData\)/);
+test('Live badge replaces Estimated traffic label everywhere, glows only at now, and hides when roads are off', () => {
+  const mapSrc = read('src/components/CrowdMap.jsx');
+  const legendSrc = read('src/components/CrowdLegend.jsx');
+  const appSrc = read('src/App.jsx');
+
+  // No "Estimated traffic" label text in CrowdMap or CrowdLegend
+  assert.doesNotMatch(mapSrc, />[\s\n]*Estimated traffic[\s\n]*</);
+  assert.doesNotMatch(legendSrc, />[\s\n]*Estimated traffic[\s\n]*</);
+  assert.doesNotMatch(mapSrc, /data-roads-badge="estimated"/);
+
+  // Only shown when roadsOn is true
+  assert.match(mapSrc, /\{roadsOn && \(shouldShowTraffic \|\| shouldShowEstimatedTraffic\) && \(/);
+  assert.match(legendSrc, /\{!isMobile && roadsOn && \(/);
+  assert.match(appSrc, /<CrowdLegend\s*\n\s*roadsOn=\{roadsOn\}\s*\n\s*isLiveTime=\{isCurrentKolkataDateAndHour\(selectedDate, selectedTime\)\}/);
+
+  // Green glowing dot only when isLive, grey non-glowing dot with title otherwise
+  assert.match(legendSrc, /title=\{isLive \? undefined : 'Showing estimated traffic'\}/);
+  assert.match(legendSrc, /data-dot-state=\{isLive \? 'green-glow' : 'grey'\}/);
+  assert.match(legendSrc, /const dotGlow = isLive[\s\S]*?: 'none';/);
+  assert.match(legendSrc, /borderRadius:\s*isBrutalist \? 0 : '9999px'/);
+  assert.match(legendSrc, /isBrutalist \? 'nc-lift' : ''/);
+  assert.match(legendSrc, /<span>Live<\/span>/);
+
+  // Desktop bottom row places badge 12px after legend, vertically centered
+  assert.match(legendSrc, /gap:\s*'12px'/);
+  assert.match(legendSrc, /minHeight:\s*'2\.5rem'/);
+
+  // Phone badge keeps bottom-16 right-3 position and stays hidden on desktop
+  assert.match(mapSrc, /fixed bottom-16 right-3 z-20 lg:hidden/);
+
+  // Live source readiness listener still wired
+  assert.match(mapSrc, /map\.on\("sourcedata", handleTrafficSourceData\)/);
+  assert.match(mapSrc, /map\.off\("sourcedata", handleTrafficSourceData\)/);
 });
 
-test('phone landing page stacks AccountButton above ThemeSlider with 8px gap and equal 5.5rem x 44px size', () => {
+test('phone landing page keeps stacked position with 8px gap without forcing equal button/toggle widths', () => {
   const css = read('src/index.css');
   const accountSrc = read('src/components/AccountButton.jsx');
 
   assert.match(css, /\.theme-slider--home\s*\{[\s\S]*?top:\s*calc\(max\(16px, env\(safe-area-inset-top, 0px\)\) \+ 44px \+ 8px\);/);
-  assert.match(css, /width:\s*5\.5rem;\s*\n\s*height:\s*44px;/);
-  assert.match(accountSrc, /width:\s*isPhone \? '5\.5rem' : undefined/);
-  assert.match(accountSrc, /height:\s*isPhone \? '44px'/);
+  assert.match(css, /\.theme-slider--home\s*\{[\s\S]*?right:\s*max\(16px, env\(safe-area-inset-right, 0px\)\);/);
+  assert.doesNotMatch(css, /width:\s*5\.5rem;/);
+  assert.doesNotMatch(accountSrc, /width:\s*isPhone \? '5\.5rem'/);
 });

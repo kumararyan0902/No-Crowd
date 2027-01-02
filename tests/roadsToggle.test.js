@@ -19,7 +19,7 @@ test('CrowdMap loads roads while off, ignores stale district results, and hides 
   assert.ok(map.includes('onRoadsReadyChangeRef.current?.(false);'), 'must reset roadsReady before load');
   assert.ok(map.includes('onRoadsReadyChangeRef.current?.(true);'), 'must set roadsReady true after ensureEstimatedRoads');
   assert.ok(map.includes('if (estimatedLoadTokenRef.current !== token || res?.stale) return;'), 'must ignore stale district results');
-  assert.ok(map.includes('{shouldShowEstimatedTraffic && roadsOn && ('), 'must hide Estimated traffic badge when roads are off');
+  assert.ok(map.includes('{roadsOn && (shouldShowTraffic || shouldShowEstimatedTraffic) && ('), 'must hide Live badge when roads are off');
 });
 
 test('roadLevelFilter.js is deleted', () => {

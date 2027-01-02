@@ -1403,11 +1403,6 @@ html[data-theme="brutalist"],
   .theme-slider--home {
     top: calc(max(16px, env(safe-area-inset-top, 0px)) + 44px + 8px);
     right: max(16px, env(safe-area-inset-right, 0px));
-    width: 5.5rem;
-    height: 44px;
-    min-width: 5.5rem;
-    min-height: 44px;
-    box-sizing: border-box;
   }
 }
 
