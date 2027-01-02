@@ -32,8 +32,13 @@ test('applyRoadsVisibility keeps active live layers visible at opacity 0 when of
   });
 
   for (const id of TRAFFIC_LAYER_IDS) {
-    assert.equal(layout.get(id), 'visible', `${id} must stay visible for tile preloading`);
-    assert.equal(opacity.get(id), 0, `${id} must be opacity 0 when off`);
+    if (id === 'traffic-flow-casing') {
+      assert.equal(layout.get(id), 'none', 'casing border layer must stay hidden');
+      assert.equal(opacity.get(id), 0, 'casing border layer must stay opacity 0');
+    } else {
+      assert.equal(layout.get(id), 'visible', `${id} must stay visible for tile preloading`);
+      assert.equal(opacity.get(id), 0, `${id} must be opacity 0 when off`);
+    }
     assert.deepEqual(transition.get(id), { duration: 500, delay: 0 });
   }
   for (const id of ESTIMATED_TRAFFIC_LAYER_IDS) {
@@ -49,8 +54,13 @@ test('applyRoadsVisibility keeps active live layers visible at opacity 0 when of
   });
 
   for (const id of TRAFFIC_LAYER_IDS) {
-    assert.equal(layout.get(id), 'visible');
-    assert.equal(opacity.get(id), 1, `${id} must fade to opacity 1 when on`);
+    if (id === 'traffic-flow-casing') {
+      assert.equal(layout.get(id), 'none');
+      assert.equal(opacity.get(id), 0);
+    } else {
+      assert.equal(layout.get(id), 'visible');
+      assert.equal(opacity.get(id), 1, `${id} must fade to opacity 1 when on`);
+    }
     assert.deepEqual(transition.get(id), { duration: 500, delay: 0 });
   }
 });

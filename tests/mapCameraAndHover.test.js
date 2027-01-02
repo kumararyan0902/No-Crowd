@@ -21,20 +21,21 @@ const repoRoot = path.resolve(__dirname, '..');
 
 test('Rule C: search flight durations follow straight-line distance and reduced motion', () => {
   assert.equal(getSearchFlightDurationMs(0), 1200);
-  assert.equal(getSearchFlightDurationMs(149.9), 1200);
-  assert.equal(getSearchFlightDurationMs(150), 2200);
-  assert.equal(getSearchFlightDurationMs(800), 2200);
-  assert.equal(getSearchFlightDurationMs(800.1), 3000);
+  assert.equal(getSearchFlightDurationMs(50), 1200);
+  assert.equal(getSearchFlightDurationMs(100), 2500);
+  assert.equal(getSearchFlightDurationMs(300), 2900);
+  assert.equal(getSearchFlightDurationMs(800), 4400);
+  assert.equal(getSearchFlightDurationMs(1000), 4500);
   assert.equal(getSearchFlightDurationMs(2000, true), 0);
   assert.equal(getSearchFlightDurationMs(10, true), 0);
 
-  // Paschim Bardhaman -> Kolhapur is > 800 km -> 3000 ms
+  // Paschim Bardhaman -> Kolhapur is > 800 km -> clamped to 4500 ms
   const index = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public/data/index.json'), 'utf8'));
   const pb = index.districts['west-bengal/paschim-bardhaman'].centroid;
   const kp = index.districts['maharashtra/kolhapur'].centroid;
   const distKm = haversineKm(pb[0], pb[1], kp[0], kp[1]);
   assert.ok(distKm > 800, `expected > 800 km, got ${distKm}`);
-  assert.equal(getSearchFlightDurationMs(distKm), 3000);
+  assert.equal(getSearchFlightDurationMs(distKm), 4500);
 
   assert.equal(getNeighbourSlideDurationMs(false), 800);
   assert.equal(getNeighbourSlideDurationMs(true), 0);

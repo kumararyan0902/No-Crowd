@@ -39,17 +39,26 @@ export function getBoundsMidpoint(bboxBounds) {
 }
 
 /**
- * Straight-line distance flight duration for search navigation (C):
- * - under 150 km: 1200 ms
- * - 150 to 800 km: 2200 ms
- * - over 800 km: 3000 ms
+ * Straight-line distance flight duration for search navigation:
  * - reduced motion: 0 ms (instant)
+ * - 50 km or less: unchanged (1200 ms)
+ * - farther than 50 km: clamp(2000 + km * 3, 2500, 4500) ms
  */
 export function getSearchFlightDurationMs(distanceKm, reducedMotion = false) {
   if (reducedMotion) return 0;
-  if (!Number.isFinite(distanceKm) || distanceKm < 150) return 1200;
-  if (distanceKm <= 800) return 2200;
-  return 3000;
+  if (!Number.isFinite(distanceKm) || distanceKm <= 50) return 1200;
+  return Math.min(4500, Math.max(2500, Math.round(2000 + distanceKm * 3)));
+}
+
+/**
+ * Flight options for search navigation (> 50 km uses curve 1.42 and essential: false).
+ */
+export function getSearchFlightOptions(distanceKm, reducedMotion = false) {
+  const duration = getSearchFlightDurationMs(distanceKm, reducedMotion);
+  if (reducedMotion || !Number.isFinite(distanceKm) || distanceKm <= 50) {
+    return { duration, essential: true };
+  }
+  return { duration, curve: 1.42, essential: false };
 }
 
 export function getNeighbourSlideDurationMs(reducedMotion = false) {

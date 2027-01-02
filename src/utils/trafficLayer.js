@@ -183,7 +183,10 @@ export function buildTrafficPalette(theme, mapBackgroundColor) {
 }
 
 export function buildTrafficPaintProps(theme, mapBackgroundColor) {
-  const lineWidth = ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4];
+  const isBrutalist = theme === 'brutalist';
+  const lineWidth = isBrutalist
+    ? ['interpolate', ['linear'], ['zoom'], 9, 1.75, 14, 3.5]
+    : ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4];
   const palette = buildTrafficPalette(theme, mapBackgroundColor);
 
   return {
@@ -253,6 +256,15 @@ export function applyRoadsVisibility(
 
   for (const id of TRAFFIC_LAYER_IDS) {
     if (!map.getLayer(id)) continue;
+    // Never show the black casing border layer when showCasing is false (keeps Brutalist live matching estimated).
+    if (id === TRAFFIC_CASING_LAYER_ID) {
+      map.setLayoutProperty(id, 'visibility', 'none');
+      if (typeof map.setPaintProperty === 'function') {
+        map.setPaintProperty(id, 'line-opacity-transition', { duration, delay: 0 });
+        map.setPaintProperty(id, 'line-opacity', 0);
+      }
+      continue;
+    }
     map.setLayoutProperty(id, 'visibility', liveVis);
     if (typeof map.setPaintProperty === 'function') {
       map.setPaintProperty(id, 'line-opacity-transition', { duration, delay: 0 });
