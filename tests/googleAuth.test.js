@@ -36,12 +36,13 @@ test('suggestionService attaches Bearer token, handles 401/409/429, and uses con
   assert.match(src, /SUGGESTION_SAVED_MESSAGE/);
 });
 
-test('AuthControl is rendered ONLY on the landing page in App.jsx', () => {
+test('AccountButton is rendered ONLY on the landing page in App.jsx', () => {
   const appPath = path.resolve(process.cwd(), 'src', 'App.jsx');
   const src = fs.readFileSync(appPath, 'utf8');
-  const matches = src.match(/<AuthControl\s*\/>/g) || [];
+  const matches = src.match(/<AccountButton\s+placement="home"\s*\/>/g) || [];
   assert.equal(matches.length, 1);
-  assert.match(src, /viewMode === 'landing' && \(\s*<div className="fixed top-3 left-3 z-30">\s*<AuthControl \/>/);
+  assert.match(src, /viewMode === 'landing' && <AccountButton placement="home" \/>/);
+  assert.doesNotMatch(src, /AuthControl/);
 });
 
 test('supabaseClient configures persisted auto-refreshing sessions', () => {
