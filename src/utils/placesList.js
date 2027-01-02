@@ -1,9 +1,21 @@
+import { getChipGroup } from './timeProfiles.js';
+
 const LEVEL_RANK = {
   'Super Packed': 3,
   Busy: 2,
   Moderate: 1,
   Calm: 0,
 };
+
+/**
+ * Resolves a place's tab/filter group using the exact same mapping as map dots (`getChipGroup`).
+ */
+export function resolvePlaceGroup(spot) {
+  if (!spot) return null;
+  if (spot.chipGroup) return spot.chipGroup;
+  if (spot.group) return spot.group;
+  return getChipGroup(spot.category || spot.type) || null;
+}
 
 export function normalizePlaceQuery(value) {
   return String(value || '')
@@ -32,7 +44,7 @@ export function buildPlacesList(timeScoredHotspots = [], activeChip = 'All', que
   const byCategory =
     !activeChip || activeChip === 'All'
       ? list
-      : list.filter((p) => p?.category === activeChip || p?.group === activeChip);
+      : list.filter((p) => resolvePlaceGroup(p) === activeChip || p?.category === activeChip);
   const filtered = normalizePlaceQuery(query)
     ? byCategory.filter((p) => matchesPlaceQuery(p, query))
     : byCategory;

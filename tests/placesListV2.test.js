@@ -81,3 +81,31 @@ test('Live badge is a button returning to now with title "Back to now" and no-op
   assert.match(appSrc, /if \(isCurrentKolkataDateAndHour\(selectedDate, selectedTime\)\) return;/);
   assert.match(appSrc, /onReturnToNow=\{handleReturnToNow\}/);
 });
+
+test('real Khordha place data maps every place to exactly one tab and totals match', () => {
+  const khordha = JSON.parse(read('public/data/odisha/khordha-places.json'));
+  const counts = countPlacesByTab(khordha, ['Sights', 'Markets', 'Travel']);
+
+  assert.ok(counts.Sights > 0, 'Sights must have places');
+  assert.ok(counts.Markets > 0, 'Markets must have places');
+  assert.ok(counts.Travel > 0, 'Travel must have places');
+  assert.equal(counts.Sights + counts.Markets + counts.Travel, khordha.length);
+  assert.equal(counts.Sights, 246);
+  assert.equal(counts.Markets, 38);
+  assert.equal(counts.Travel, 109);
+});
+
+test('Brutalist tab buttons and Minimal footer note match required typography and colors', () => {
+  const src = read('src/components/PlacesPanel.jsx');
+
+  // Minimal footer note uses same italic serif font and size as Brutalist
+  const serifMatches = src.match(/fontFamily:\s*'var\(--font-serif\)',\s*\n\s*fontStyle:\s*'italic',\s*\n\s*fontSize:\s*'var\(--card-footnote\)'/g) || [];
+  assert.equal(serifMatches.length, 2, 'Both minimal and brutalist footer notes must use italic serif font');
+
+  // Brutalist tab buttons: dark text unselected, white text selected, weight 600, normal spacing, no text shadow
+  assert.match(src, /color:\s*'#0A0A0A'/);
+  assert.match(src, /color:\s*'#FFFFFF'/);
+  assert.match(src, /fontWeight:\s*600/);
+  assert.match(src, /letterSpacing:\s*'normal'/);
+  assert.match(src, /textShadow:\s*'none'/);
+});

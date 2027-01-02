@@ -38,7 +38,11 @@ const STYLES = {
     mutedBaseClass: 'text-[var(--min-text-2)] m-0 leading-snug',
     mutedStyle: { fontSize: 'var(--card-muted)' },
     footnoteBaseClass: 'mb-0 text-[var(--min-text-3)] leading-snug',
-    footnoteStyle: { fontSize: 'var(--card-footnote)' },
+    footnoteStyle: {
+      fontFamily: 'var(--font-serif)',
+      fontStyle: 'italic',
+      fontSize: 'var(--card-footnote)',
+    },
     mobileRowDividerColor: 'transparent',
   },
   brutalist: {
@@ -283,10 +287,14 @@ export default function PlacesPanel({
   const tabIdleStyle = isBrutalist
     ? {
         background: 'var(--surface)',
-        border: '0.125rem solid var(--line)',
+        border: '0.125rem solid var(--cream)',
         borderRadius: 0,
-        color: 'var(--cream)',
+        color: '#0A0A0A',
         fontFamily: 'var(--font-button)',
+        fontWeight: 600,
+        letterSpacing: 'normal',
+        textShadow: 'none',
+        WebkitTextStroke: '0',
       }
     : {
         background: 'rgba(255, 255, 255, 0.04)',
@@ -301,8 +309,12 @@ export default function PlacesPanel({
         background: 'var(--cream)',
         border: '0.125rem solid var(--cream)',
         borderRadius: 0,
-        color: 'var(--dark-text)',
+        color: '#FFFFFF',
         fontFamily: 'var(--font-button)',
+        fontWeight: 600,
+        letterSpacing: 'normal',
+        textShadow: 'none',
+        WebkitTextStroke: '0',
       }
     : {
         background: '#F4F4F5',
