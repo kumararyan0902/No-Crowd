@@ -70,8 +70,8 @@ test('Live badge replaces Estimated traffic label everywhere, glows only at now,
   assert.match(legendSrc, /\{!isMobile && roadsOn && \(/);
   assert.match(appSrc, /<CrowdLegend\s*\n\s*roadsOn=\{roadsOn\}\s*\n\s*isLiveTime=\{isCurrentKolkataDateAndHour\(selectedDate, selectedTime\)\}/);
 
-  // Green glowing dot only when isLive, grey non-glowing dot with title otherwise
-  assert.match(legendSrc, /title=\{isLive \? undefined : 'Showing estimated traffic'\}/);
+  // Green glowing dot only when isLive, grey non-glowing dot otherwise; clickable Back to now
+  assert.match(legendSrc, /title="Back to now"/);
   assert.match(legendSrc, /data-dot-state=\{isLive \? 'green-glow' : 'grey'\}/);
   assert.match(legendSrc, /const dotGlow = isLive[\s\S]*?: 'none';/);
   assert.match(legendSrc, /borderRadius:\s*isBrutalist \? 0 : '9999px'/);

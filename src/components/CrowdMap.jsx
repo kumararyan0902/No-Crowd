@@ -639,6 +639,7 @@ export default function CrowdMap({
   activeChip = "All",
   roadsOn = false,
   onRoadsReadyChange,
+  onReturnToNow,
   selectedDate = "",
   selectedTime = "",
   onTrafficVisibilityChange,
@@ -3700,7 +3701,7 @@ export default function CrowdMap({
     >
       {roadsOn && (shouldShowTraffic || shouldShowEstimatedTraffic) && (
         <div className="pointer-events-none fixed bottom-16 right-3 z-20 lg:hidden">
-          <LiveRoadsBadge isLive={shouldShowTraffic} theme={theme} isPhone />
+          <LiveRoadsBadge isLive={shouldShowTraffic} onReturnToNow={onReturnToNow} theme={theme} isPhone />
         </div>
       )}
     </div>

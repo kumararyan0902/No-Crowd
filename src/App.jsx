@@ -1080,6 +1080,13 @@ export default function App() {
     }
   };
 
+  const handleReturnToNow = () => {
+    if (isCurrentKolkataDateAndHour(selectedDate, selectedTime)) return;
+    const ist = getCurrentKolkataDateTime(new Date());
+    const nextTime = `${String(ist.hour24).padStart(2, '0')}:00`;
+    handleDateTimeApply(ist.dateStr, nextTime);
+  };
+
   const handleResetToLanding = () => {
     loadTokenRef.current += 1;
     holidayYearTokenRef.current += 1;
@@ -1337,6 +1344,7 @@ export default function App() {
         <CrowdMap
           roadsOn={roadsOn}
           onRoadsReadyChange={setRoadsReady}
+          onReturnToNow={handleReturnToNow}
           viewMode={viewMode}
           district={district}
           scoredHotspots={scoredHotspots}
@@ -1443,6 +1451,7 @@ export default function App() {
           <CrowdLegend
             roadsOn={roadsOn}
             isLiveTime={isCurrentKolkataDateAndHour(selectedDate, selectedTime)}
+            onReturnToNow={handleReturnToNow}
           />
 
           <PlaceSearch
