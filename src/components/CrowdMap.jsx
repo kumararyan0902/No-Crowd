@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
+import { LiveRoadsBadge } from "./CrowdLegend.jsx";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
@@ -3254,6 +3255,13 @@ export default function CrowdMap({
     enforceLayerOrderRef.current?.(map);
     syncRoadsVisibility(map);
 
+    const handleTrafficSourceData = (e) => {
+      if (e?.sourceId === TRAFFIC_SOURCE_ID && e?.isSourceLoaded) {
+        onRoadsReadyChangeRef.current?.(true);
+      }
+    };
+    map.on("sourcedata", handleTrafficSourceData);
+
     const refreshTimer = setInterval(() => {
       if (document.visibilityState !== "visible") return;
       const src = map.getSource(TRAFFIC_SOURCE_ID);
@@ -3278,6 +3286,7 @@ export default function CrowdMap({
 
     return () => {
       clearInterval(refreshTimer);
+      map.off("sourcedata", handleTrafficSourceData);
     };
   }, [
     isStyleReady,
@@ -3689,17 +3698,9 @@ export default function CrowdMap({
       style={{ backgroundColor: ms.mapBackgroundColor }}
       className="crowd-map-container fixed inset-0 w-screen h-screen z-0"
     >
-      {shouldShowEstimatedTraffic && roadsOn && (
-        <div
-          role="status"
-          aria-live="polite"
-          className={`pointer-events-none fixed bottom-16 right-3 z-20 rounded-md border px-2 py-0.5 text-[11px] font-medium tracking-wide ${
-            theme === "minimal"
-              ? "border-white/15 bg-[#121317]/85 text-white/80"
-              : "border-black/80 bg-white/95 text-[#0A0A0A]"
-          }`}
-        >
-          Estimated traffic
+      {roadsOn && (shouldShowTraffic || shouldShowEstimatedTraffic) && (
+        <div className="pointer-events-none fixed bottom-16 right-3 z-20 lg:hidden">
+          <LiveRoadsBadge isLive={shouldShowTraffic} theme={theme} isPhone />
         </div>
       )}
     </div>

@@ -220,6 +220,6 @@ test('CrowdMap.jsx imports and invokes roadEstimate and mounts estimated-traffic
   assert.doesNotMatch(src, /precomputeRoadPieces\(roadsGeoJson,\s*hotspots\)/);
   assert.match(src, /scoreRoadPieces\(/);
   assert.match(src, /ESTIMATED_TRAFFIC_SOURCE_ID/);
-  assert.match(src, /Estimated traffic/);
+  assert.match(src, /LiveRoadsBadge/);
   assert.equal(ESTIMATED_TRAFFIC_SOURCE_ID, 'estimated-traffic-source');
 });

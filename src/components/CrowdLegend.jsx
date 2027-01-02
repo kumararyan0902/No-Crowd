@@ -31,7 +31,83 @@ const STYLES = {
   },
 };
 
-export default function CrowdLegend() {
+export function LiveRoadsBadge({ isLive = false, theme = 'minimal', isPhone = false, className = '', style }) {
+  const isBrutalist = theme === 'brutalist';
+  const dotColor = isLive
+    ? isBrutalist
+      ? '#16A34A'
+      : '#34D399'
+    : isBrutalist
+      ? '#7A7F87'
+      : '#9CA3AF';
+  const dotGlow = isLive
+    ? isBrutalist
+      ? '0 0 6px rgba(22, 163, 74, 0.7)'
+      : '0 0 6px #34D399'
+    : 'none';
+
+  const badgeStyle = isBrutalist
+    ? {
+        fontFamily: 'var(--font-mono)',
+        fontWeight: 500,
+        textTransform: 'uppercase',
+        letterSpacing: '0.0625rem',
+        fontSize: isPhone ? '0.6875rem' : 'var(--legend-text)',
+        lineHeight: 1.2,
+        color: 'var(--cream)',
+        borderRadius: 0,
+        padding: '0 0.625rem',
+        height: isPhone ? '1.5rem' : 'var(--legend-h)',
+      }
+    : {
+        background: 'rgba(18, 19, 23, 0.85)',
+        border: '1px solid rgba(255, 255, 255, 0.15)',
+        borderRadius: '0.375rem',
+        color: 'rgba(255, 255, 255, 0.80)',
+        fontSize: '0.6875rem',
+        fontWeight: 500,
+        letterSpacing: '0.025em',
+        lineHeight: 1.2,
+        padding: '0 0.5rem',
+        height: isPhone ? '1.375rem' : 'var(--legend-h)',
+      };
+
+  return (
+    <div
+      role="status"
+      aria-live="polite"
+      data-roads-badge={isLive ? 'live' : 'live-estimated'}
+      data-dot-state={isLive ? 'green-glow' : 'grey'}
+      title={isLive ? undefined : 'Showing estimated traffic'}
+      data-surface={isBrutalist ? '' : undefined}
+      className={`pointer-events-none select-none inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 box-border ${
+        isBrutalist ? 'nc-lift' : ''
+      } ${className}`.trim()}
+      style={{
+        '--i': 3,
+        ...badgeStyle,
+        ...style,
+      }}
+    >
+      <span
+        aria-hidden="true"
+        data-live-dot="true"
+        style={{
+          display: 'inline-block',
+          width: '0.375rem',
+          height: '0.375rem',
+          borderRadius: isBrutalist ? 0 : '9999px',
+          backgroundColor: dotColor,
+          boxShadow: dotGlow,
+          flexShrink: 0,
+        }}
+      />
+      <span>Live</span>
+    </div>
+  );
+}
+
+export default function CrowdLegend({ roadsOn = false, isLiveTime = false }) {
   const { theme } = useTheme();
   const s = STYLES[theme];
   const isBrutalist = theme === 'brutalist';
@@ -48,7 +124,7 @@ export default function CrowdLegend() {
 
   return (
     <div
-      className="mobile-bottom-controls fixed z-20 flex flex-col items-start gap-1.5 pointer-events-none"
+      className="mobile-bottom-controls fixed z-20 flex flex-row items-center pointer-events-none"
       style={
         isMobile
           ? {
@@ -57,7 +133,10 @@ export default function CrowdLegend() {
               bottom: 'max(var(--edge), env(safe-area-inset-bottom, 0px))',
               paddingBottom: 0,
             }
-          : undefined
+          : {
+              gap: '12px',
+              minHeight: '2.5rem',
+            }
       }
     >
       <div
@@ -96,6 +175,10 @@ export default function CrowdLegend() {
         />
         <span className="whitespace-nowrap shrink-0">Packed</span>
       </div>
+
+      {!isMobile && roadsOn && (
+        <LiveRoadsBadge isLive={isLiveTime} theme={theme} />
+      )}
     </div>
   );
 }
