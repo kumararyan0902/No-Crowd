@@ -1548,6 +1548,40 @@ export default function App() {
             timeScoredHotspots={timeScoredHotspots}
           />
 
+          {isLoading && (
+            <div
+              role="status"
+              aria-live="polite"
+              data-estimating-crowd="true"
+              className="fixed left-1/2 -translate-x-1/2 z-30 pointer-events-none px-3 py-1 text-[0.75rem] font-medium"
+              style={
+                theme === 'minimal'
+                  ? {
+                      top: 'calc(var(--chips-bottom, 8.5rem) + 0.5rem)',
+                      background: 'var(--min-surface)',
+                      border: '1px solid var(--min-border)',
+                      borderRadius: '9999px',
+                      color: 'var(--min-text-2)',
+                      fontFamily: 'var(--min-font-ui)',
+                      boxShadow: 'var(--min-shadow-soft)',
+                    }
+                  : {
+                      top: 'calc(var(--chips-bottom, 8.5rem) + 0.5rem)',
+                      background: 'var(--surface)',
+                      border: '0.125rem solid var(--cream)',
+                      borderRadius: 0,
+                      color: 'var(--cream)',
+                      fontFamily: 'var(--font-mono)',
+                      textTransform: 'uppercase',
+                      letterSpacing: '0.04em',
+                      boxShadow: '0.1875rem 0.1875rem 0 0 var(--cream)',
+                    }
+              }
+            >
+              Estimating crowd
+            </div>
+          )}
+
           {showSlowLoading && (
             <div className="fixed inset-0 z-30 flex items-center justify-center pointer-events-none">
               <div className={s.loadingPillClass} style={s.loadingPillStyle}>

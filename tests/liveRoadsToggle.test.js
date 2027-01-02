@@ -36,8 +36,13 @@ test('applyRoadsVisibility controls live, estimated, off, late layers, and time 
     estimatedLayerIds: ESTIMATED_TRAFFIC_LAYER_IDS,
   });
   for (const id of TRAFFIC_LAYER_IDS) {
-    assert.equal(map.getVis(id), 'visible');
-    assert.equal(map.getOpacity(id), 0);
+    if (id === 'traffic-flow-casing') {
+      assert.equal(map.getVis(id), 'none');
+      assert.equal(map.getOpacity(id), 0);
+    } else {
+      assert.equal(map.getVis(id), 'visible');
+      assert.equal(map.getOpacity(id), 0);
+    }
   }
   for (const id of ESTIMATED_TRAFFIC_LAYER_IDS) {
     assert.equal(map.getVis(id), 'none');
@@ -51,8 +56,13 @@ test('applyRoadsVisibility controls live, estimated, off, late layers, and time 
     estimatedLayerIds: ESTIMATED_TRAFFIC_LAYER_IDS,
   });
   for (const id of TRAFFIC_LAYER_IDS) {
-    assert.equal(map.getVis(id), 'visible');
-    assert.equal(map.getOpacity(id), 1);
+    if (id === 'traffic-flow-casing') {
+      assert.equal(map.getVis(id), 'none');
+      assert.equal(map.getOpacity(id), 0);
+    } else {
+      assert.equal(map.getVis(id), 'visible');
+      assert.equal(map.getOpacity(id), 1);
+    }
   }
   for (const id of ESTIMATED_TRAFFIC_LAYER_IDS) {
     assert.equal(map.getVis(id), 'none');

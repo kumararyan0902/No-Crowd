@@ -193,7 +193,7 @@ test('buildTrafficPaintProps returns Brutalist full-strength solid colours with 
 
   assert.equal(brutal.lineOpacity, 1);
   assert.equal(min.lineOpacity, 1);
-  assert.deepEqual(brutal.lineWidth, ['interpolate', ['linear'], ['zoom'], 9, 2, 14, 4]);
+  assert.deepEqual(brutal.lineWidth, ['interpolate', ['linear'], ['zoom'], 9, 1.75, 14, 3.5]);
   assert.deepEqual(brutal.casingWidth, ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 6]);
   assert.equal(brutal.showCasing, false);
   assert.equal(brutal.casingColor, '#0A0A0A');

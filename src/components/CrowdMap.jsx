@@ -20,6 +20,7 @@ import {
   getFitPadding,
   getNeighbourSlideDurationMs,
   getSearchFlightDurationMs,
+  getSearchFlightOptions,
   getVisibleCenterOffset,
   setNeighbourHoverState,
 } from "../utils/mapCamera";
@@ -2506,6 +2507,97 @@ export default function CrowdMap({
     syncRoadsVisibility(map);
   }, [theme]);
 
+  const scaleCircleRadiusExpr = (expr, factor) => {
+    if (typeof expr === "number") return expr * factor;
+    if (Array.isArray(expr) && expr[0] === "interpolate") {
+      // Scale output stops in ["interpolate", ["linear"], ["zoom"], z1, r1, z2, r2, ...]
+      return expr.map((item, idx) =>
+        idx >= 3 && idx % 2 === 0 && typeof item === "number" ? item * factor : item,
+      );
+    }
+    return expr;
+  };
+
+  const triggerDotsAnimation = (map, mode = "load") => {
+    if (!map) return;
+    const reduced = prefersReducedMotion();
+    const activeTheme = themeRef.current;
+    const activeStyle = MAP_STYLES[activeTheme] || MAP_STYLES.brutalist;
+    const isMinimal = activeTheme === "minimal";
+    const dotLayers = [
+      { id: "status-dots", radius: activeStyle.statusDotRadius, opacity: activeStyle.dotOpacity },
+      { id: "glow-dots", radius: activeStyle.glowDotRadius, opacity: activeStyle.largeDotOpacity },
+    ];
+
+    if (reduced) {
+      for (const layer of dotLayers) {
+        if (!map.getLayer(layer.id)) continue;
+        map.setPaintProperty(layer.id, "circle-opacity-transition", { duration: 0, delay: 0 });
+        map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 0, delay: 0 });
+        map.setPaintProperty(layer.id, "circle-opacity", layer.opacity);
+        map.setPaintProperty(layer.id, "circle-radius", layer.radius);
+      }
+      return;
+    }
+
+    if (mode === "filter") {
+      for (const layer of dotLayers) {
+        if (!map.getLayer(layer.id)) continue;
+        map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 0, delay: 0 });
+        map.setPaintProperty(layer.id, "circle-radius", scaleCircleRadiusExpr(layer.radius, 0.7));
+      }
+      requestAnimationFrame(() => {
+        for (const layer of dotLayers) {
+          if (!map.getLayer(layer.id)) continue;
+          map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 300, delay: 0 });
+          map.setPaintProperty(layer.id, "circle-radius", layer.radius);
+        }
+      });
+      return;
+    }
+
+    // Load animation: Minimal fades in with glow (600ms); Brutalist grows from 30% to 100% (500ms)
+    if (isMinimal) {
+      for (const layer of dotLayers) {
+        if (!map.getLayer(layer.id)) continue;
+        map.setPaintProperty(layer.id, "circle-opacity-transition", { duration: 0, delay: 0 });
+        map.setPaintProperty(layer.id, "circle-opacity", 0);
+      }
+      requestAnimationFrame(() => {
+        for (const layer of dotLayers) {
+          if (!map.getLayer(layer.id)) continue;
+          map.setPaintProperty(layer.id, "circle-opacity-transition", { duration: 600, delay: 0 });
+          map.setPaintProperty(layer.id, "circle-opacity", layer.opacity);
+        }
+      });
+    } else {
+      for (const layer of dotLayers) {
+        if (!map.getLayer(layer.id)) continue;
+        map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 0, delay: 0 });
+        map.setPaintProperty(layer.id, "circle-radius", scaleCircleRadiusExpr(layer.radius, 0.3));
+      }
+      requestAnimationFrame(() => {
+        for (const layer of dotLayers) {
+          if (!map.getLayer(layer.id)) continue;
+          map.setPaintProperty(layer.id, "circle-radius-transition", { duration: 500, delay: 0 });
+          map.setPaintProperty(layer.id, "circle-radius", layer.radius);
+        }
+      });
+    }
+  };
+
+  // Trigger a short 300ms grow on date, time, or category change
+  const filterAnimInitRef = useRef(false);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !isStyleReady) return;
+    if (!filterAnimInitRef.current) {
+      filterAnimInitRef.current = true;
+      return;
+    }
+    triggerDotsAnimation(map, "filter");
+  }, [isStyleReady, selectedDate, selectedTime, activeChip]);
+
   // Update district inverted mask, border outline, and camera bounds
   useEffect(() => {
     const map = mapRef.current;
@@ -3179,7 +3271,7 @@ export default function CrowdMap({
         "line-width",
         paint.casingWidth,
       );
-      map.setPaintProperty(TRAFFIC_CASING_LAYER_ID, "line-opacity", 1);
+      map.setPaintProperty(TRAFFIC_CASING_LAYER_ID, "line-opacity", paint.showCasing ? 1 : 0);
     }
 
     // Separate filtered layers share one source (zero extra TomTom requests)
@@ -3470,7 +3562,7 @@ export default function CrowdMap({
         targetCenter[1],
         targetCenter[0],
       );
-      const duration = getSearchFlightDurationMs(distKm, reduced);
+      const flightOpts = getSearchFlightOptions(distKm, reduced);
 
       isCameraTransitionRef.current = true;
       let finished = false;
@@ -3478,15 +3570,15 @@ export default function CrowdMap({
         if (finished) return;
         finished = true;
         lockBoundsAfterMove(targetBounds);
+        triggerDotsAnimation(map, "load");
       };
       map.once("moveend", onFitEnd);
       map.flyTo({
         center: targetCenter,
         zoom: targetZoom,
-        duration,
-        essential: true,
+        ...flightOpts,
       });
-      if (duration === 0 && !map.isMoving() && !finished) {
+      if (flightOpts.duration === 0 && !map.isMoving() && !finished) {
         onFitEnd();
       }
       return () => {
@@ -3550,12 +3642,10 @@ export default function CrowdMap({
       targetLng,
     );
     const isSearchFly = flyToTarget.mode === "search-fly";
-    const duration =
+    const flightOpts =
       isSearchFly && !flyToTarget.fromLanding
-        ? getSearchFlightDurationMs(distKm, reduced)
-        : reduced
-        ? 0
-        : 900;
+        ? getSearchFlightOptions(distKm, reduced)
+        : { duration: reduced ? 0 : 900, essential: true };
 
     if (isSearchFly) {
       map.setMaxBounds(null);
@@ -3568,6 +3658,7 @@ export default function CrowdMap({
       finished = true;
       if (isSearchFly) {
         lockBoundsAfterMove(bboxArrayToBounds(flyToTarget.bbox));
+        triggerDotsAnimation(map, "load");
       } else {
         recordZoom();
       }
@@ -3577,10 +3668,9 @@ export default function CrowdMap({
       center: [targetLng, targetLat],
       zoom: targetZoom,
       ...(flyToTarget.centerOffset ? { offset: visibleOffset } : {}),
-      duration,
-      essential: true,
+      ...flightOpts,
     });
-    if (duration === 0 && !map.isMoving() && !finished) {
+    if (flightOpts.duration === 0 && !map.isMoving() && !finished) {
       onFlyEnd();
     }
     return () => {
