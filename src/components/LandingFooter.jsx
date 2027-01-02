@@ -5,7 +5,7 @@ const STYLES = {
     footerClass: 'z-10 pointer-events-none',
     footerStyle: {
       position: 'fixed',
-      bottom: '3.5rem',
+      bottom: '2.5rem',
       left: '50%',
       transform: 'translateX(-50%)',
       textAlign: 'center',
@@ -13,13 +13,12 @@ const STYLES = {
     headingStyle: {
       fontFamily: 'var(--min-font-wordmark)',
       fontWeight: 700,
-      fontSize: 'clamp(1.75rem, 2.4vw, 2.25rem)',
-      textTransform: 'uppercase',
-      letterSpacing: '0.3em',
-      paddingLeft: '0.3em',
+      fontSize: '1.375rem',
+      letterSpacing: '-0.02em',
       color: 'var(--min-text)',
       lineHeight: 1,
     },
+    label: 'No Crowd',
     navClass:
       'mt-[0.75rem] flex items-center justify-center gap-[0.625rem] text-[0.78125rem] font-normal text-[#6E6E77] whitespace-nowrap',
     portfolioLinkClass: 'text-[#6E6E77] hover:text-[#D4D4D8]',
@@ -47,6 +46,7 @@ const STYLES = {
       color: 'var(--cream)',
       lineHeight: 1,
     },
+    label: 'NO CROWD.',
     navClass: '',
     portfolioLinkClass: '',
     separatorClass: '',
@@ -65,7 +65,7 @@ export default function LandingFooter({ visible }) {
   return (
     <footer style={s.footerStyle} className={s.footerClass}>
       <h1 style={s.headingStyle} className="whitespace-nowrap m-0">
-        NO CROWD.
+        {s.label}
       </h1>
     </footer>
   );

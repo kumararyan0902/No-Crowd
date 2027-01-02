@@ -60,18 +60,38 @@ function getDotLayerSpecs(activeStyle) {
   ];
 }
 
+function getHeatmapLayerSpecs(activeStyle) {
+  return [
+    { id: 'heatmap-calm', opacity: activeStyle.calmGlowOpacity },
+    { id: 'heatmap-moderate', opacity: activeStyle.moderateGlowOpacity },
+    { id: 'heatmap-busy', opacity: activeStyle.busyGlowOpacity },
+    { id: 'heatmap-super-packed', opacity: activeStyle.superPackedGlowOpacity },
+  ];
+}
+
 export function hideDotLayers(map, activeStyle) {
   if (!map) return;
-  const ids = activeStyle
+  const circleIds = activeStyle
     ? getDotLayerSpecs(activeStyle).map((l) => l.id)
     : ['status-dots', 'glow-dots', ...RING_LAYER_SPECS.map((r) => r.id)];
+  const heatmapIds = [
+    'heatmap-calm',
+    'heatmap-moderate',
+    'heatmap-busy',
+    'heatmap-super-packed',
+  ];
 
-  for (const id of ids) {
+  for (const id of circleIds) {
     if (!map.getLayer?.(id)) continue;
     map.setPaintProperty(id, 'circle-opacity-transition', { duration: 0, delay: 0 });
     map.setPaintProperty(id, 'circle-stroke-opacity-transition', { duration: 0, delay: 0 });
     map.setPaintProperty(id, 'circle-opacity', 0);
     map.setPaintProperty(id, 'circle-stroke-opacity', 0);
+  }
+  for (const id of heatmapIds) {
+    if (!map.getLayer?.(id)) continue;
+    map.setPaintProperty(id, 'heatmap-opacity-transition', { duration: 0, delay: 0 });
+    map.setPaintProperty(id, 'heatmap-opacity', 0);
   }
 }
 
@@ -86,13 +106,19 @@ function restoreFullDotLayers(map, activeStyle) {
     map.setPaintProperty(layer.id, 'circle-stroke-opacity', layer.strokeOpacity);
     map.setPaintProperty(layer.id, 'circle-radius', layer.radius);
   }
+  for (const hm of getHeatmapLayerSpecs(activeStyle)) {
+    if (!map.getLayer?.(hm.id)) continue;
+    map.setPaintProperty(hm.id, 'heatmap-opacity-transition', { duration: 0, delay: 0 });
+    map.setPaintProperty(hm.id, 'heatmap-opacity', hm.opacity);
+  }
 }
 
 /**
  * Single reveal function called once per district load.
+ * - Dots start first (delay 0), glow & rings start 150ms later over the same duration.
  * - Minimal: fades opacity & stroke opacity 0 -> normal over 700ms.
  * - Brutalist: fades opacity & stroke opacity 0 -> normal AND grows radius 30% -> 100% over 500ms.
- * - instant/reduced: shows full opacity & radius immediately.
+ * - instant/reduced: shows full opacity & radius immediately together.
  */
 export function revealDotLayers(
   map,
@@ -105,6 +131,7 @@ export function revealDotLayers(
 ) {
   if (!map || !activeStyle) return;
   const specs = getDotLayerSpecs(activeStyle);
+  const heatmaps = getHeatmapLayerSpecs(activeStyle);
   const isMinimal = activeTheme === 'minimal';
 
   try {
@@ -133,20 +160,33 @@ export function revealDotLayers(
         map.setPaintProperty(layer.id, 'circle-radius', layer.radius);
       }
     }
+    for (const hm of heatmaps) {
+      if (!map.getLayer?.(hm.id)) continue;
+      map.setPaintProperty(hm.id, 'heatmap-opacity-transition', { duration: 0, delay: 0 });
+      map.setPaintProperty(hm.id, 'heatmap-opacity', 0);
+    }
 
     const duration = isMinimal ? 700 : 500;
+    const glowDelay = 150;
     schedule(() => {
       try {
         for (const layer of specs) {
           if (!map.getLayer?.(layer.id)) continue;
-          map.setPaintProperty(layer.id, 'circle-opacity-transition', { duration, delay: 0 });
-          map.setPaintProperty(layer.id, 'circle-stroke-opacity-transition', { duration, delay: 0 });
+          const isRing = layer.id.startsWith('brutalist-ring-');
+          const delay = isRing ? glowDelay : 0;
+          map.setPaintProperty(layer.id, 'circle-opacity-transition', { duration, delay });
+          map.setPaintProperty(layer.id, 'circle-stroke-opacity-transition', { duration, delay });
           map.setPaintProperty(layer.id, 'circle-opacity', layer.opacity);
           map.setPaintProperty(layer.id, 'circle-stroke-opacity', layer.strokeOpacity);
           if (!isMinimal) {
-            map.setPaintProperty(layer.id, 'circle-radius-transition', { duration, delay: 0 });
+            map.setPaintProperty(layer.id, 'circle-radius-transition', { duration, delay });
             map.setPaintProperty(layer.id, 'circle-radius', layer.radius);
           }
+        }
+        for (const hm of heatmaps) {
+          if (!map.getLayer?.(hm.id)) continue;
+          map.setPaintProperty(hm.id, 'heatmap-opacity-transition', { duration, delay: glowDelay });
+          map.setPaintProperty(hm.id, 'heatmap-opacity', hm.opacity);
         }
       } catch (err) {
         console.error('Dot reveal animation failed:', err);

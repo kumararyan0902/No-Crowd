@@ -167,3 +167,57 @@ test('triggerDotsAnimation and growDotsForFilter run safely with reduced motion 
   assert.ok(!calls.some((c) => c.prop === 'circle-opacity' && c.val === 0));
   assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-radius-transition' && c.val.duration === 300));
 });
+
+test('glow layers stay hidden before reveal, animate 150ms after dots, and show together on reduced motion', async () => {
+  const calls = [];
+  const layers = new Set([
+    'status-dots',
+    'glow-dots',
+    'brutalist-ring-calm',
+    'heatmap-calm',
+    'heatmap-moderate',
+    'heatmap-busy',
+    'heatmap-super-packed',
+  ]);
+  const mockMap = {
+    getLayer: (id) => layers.has(id),
+    setPaintProperty: (id, prop, val) => calls.push({ id, prop, val }),
+  };
+  const style = {
+    statusDotRadius: ['interpolate', ['linear'], ['zoom'], 9, 4, 14, 7],
+    glowDotRadius: ['interpolate', ['linear'], ['zoom'], 9, 8, 14, 14],
+    dotOpacity: 1,
+    largeDotOpacity: 0.9,
+    calmGlowOpacity: 0.5,
+    moderateGlowOpacity: 0.6,
+    busyGlowOpacity: 0.7,
+    superPackedGlowOpacity: 0.8,
+  };
+
+  // Normal Minimal reveal: glow starts 150ms after dots, both over 700ms
+  triggerDotsAnimation(mockMap, { mode: 'load', activeTheme: 'minimal', activeStyle: style, reduced: false });
+  assert.ok(calls.some((c) => c.id === 'heatmap-calm' && c.prop === 'heatmap-opacity' && c.val === 0));
+  await new Promise((r) => setTimeout(r, 20));
+  assert.ok(calls.some((c) => c.id === 'status-dots' && c.prop === 'circle-opacity-transition' && c.val.delay === 0 && c.val.duration === 700));
+  assert.ok(calls.some((c) => c.id === 'heatmap-calm' && c.prop === 'heatmap-opacity-transition' && c.val.delay === 150 && c.val.duration === 700));
+  assert.ok(calls.some((c) => c.id === 'heatmap-calm' && c.prop === 'heatmap-opacity' && c.val === 0.5));
+
+  // Reduced motion shows dots and glow together immediately
+  calls.length = 0;
+  triggerDotsAnimation(mockMap, { mode: 'load', activeTheme: 'minimal', activeStyle: style, reduced: true });
+  assert.ok(calls.some((c) => c.id === 'heatmap-calm' && c.prop === 'heatmap-opacity-transition' && c.val.duration === 0 && c.val.delay === 0));
+  assert.ok(calls.some((c) => c.id === 'heatmap-calm' && c.prop === 'heatmap-opacity' && c.val === 0.5));
+});
+
+test('title is exactly No Crowd and Minimal landing logo matches Brutalist size without uppercase', () => {
+  const html = read('index.html');
+  const footer = read('src/components/LandingFooter.jsx');
+
+  assert.match(html, /<title>No Crowd<\/title>/);
+  assert.doesNotMatch(html, /District Crowd Radar/);
+  assert.match(footer, /label:\s*'No Crowd'/);
+  assert.match(footer, /label:\s*'NO CROWD\.'/);
+  assert.match(footer, /letterSpacing:\s*'-0\.02em'/);
+  assert.match(footer, /fontWeight:\s*700/);
+  assert.doesNotMatch(footer, /textTransform:\s*'uppercase'/);
+});

@@ -1158,11 +1158,13 @@ export default function CrowdMap({
     }
 
     if (map.getLayer("heatmap-calm")) {
-      map.setPaintProperty(
-        "heatmap-calm",
-        "heatmap-opacity",
-        activeStyle.calmGlowOpacity,
-      );
+      if (dotRevealRef.current.isRevealed()) {
+        map.setPaintProperty(
+          "heatmap-calm",
+          "heatmap-opacity",
+          activeStyle.calmGlowOpacity,
+        );
+      }
       map.setPaintProperty(
         "heatmap-calm",
         "heatmap-color",
@@ -1171,11 +1173,13 @@ export default function CrowdMap({
     }
 
     if (map.getLayer("heatmap-moderate")) {
-      map.setPaintProperty(
-        "heatmap-moderate",
-        "heatmap-opacity",
-        activeStyle.moderateGlowOpacity,
-      );
+      if (dotRevealRef.current.isRevealed()) {
+        map.setPaintProperty(
+          "heatmap-moderate",
+          "heatmap-opacity",
+          activeStyle.moderateGlowOpacity,
+        );
+      }
       map.setPaintProperty(
         "heatmap-moderate",
         "heatmap-color",
@@ -1184,11 +1188,13 @@ export default function CrowdMap({
     }
 
     if (map.getLayer("heatmap-busy")) {
-      map.setPaintProperty(
-        "heatmap-busy",
-        "heatmap-opacity",
-        activeStyle.busyGlowOpacity,
-      );
+      if (dotRevealRef.current.isRevealed()) {
+        map.setPaintProperty(
+          "heatmap-busy",
+          "heatmap-opacity",
+          activeStyle.busyGlowOpacity,
+        );
+      }
       map.setPaintProperty(
         "heatmap-busy",
         "heatmap-color",
@@ -1197,11 +1203,13 @@ export default function CrowdMap({
     }
 
     if (map.getLayer("heatmap-super-packed")) {
-      map.setPaintProperty(
-        "heatmap-super-packed",
-        "heatmap-opacity",
-        activeStyle.superPackedGlowOpacity,
-      );
+      if (dotRevealRef.current.isRevealed()) {
+        map.setPaintProperty(
+          "heatmap-super-packed",
+          "heatmap-opacity",
+          activeStyle.superPackedGlowOpacity,
+        );
+      }
       map.setPaintProperty(
         "heatmap-super-packed",
         "heatmap-color",
@@ -1650,7 +1658,7 @@ export default function CrowdMap({
         },
         paint: {
           "heatmap-weight": 1,
-          "heatmap-opacity": activeStyle.calmGlowOpacity,
+          "heatmap-opacity": 0,
           "heatmap-radius": GLOW_RADIUS,
           "heatmap-intensity": [
             "interpolate",
@@ -1674,7 +1682,7 @@ export default function CrowdMap({
         },
         paint: {
           "heatmap-weight": 1,
-          "heatmap-opacity": activeStyle.moderateGlowOpacity,
+          "heatmap-opacity": 0,
           "heatmap-radius": GLOW_RADIUS,
           "heatmap-intensity": [
             "interpolate",
@@ -1698,7 +1706,7 @@ export default function CrowdMap({
         },
         paint: {
           "heatmap-weight": 1,
-          "heatmap-opacity": activeStyle.busyGlowOpacity,
+          "heatmap-opacity": 0,
           "heatmap-radius": GLOW_RADIUS,
           "heatmap-intensity": [
             "interpolate",
@@ -1722,7 +1730,7 @@ export default function CrowdMap({
         },
         paint: {
           "heatmap-weight": 1,
-          "heatmap-opacity": activeStyle.superPackedGlowOpacity,
+          "heatmap-opacity": 0,
           "heatmap-radius": GLOW_RADIUS,
           "heatmap-intensity": [
             "interpolate",
