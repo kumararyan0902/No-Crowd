@@ -249,7 +249,9 @@ export default function PlacesPanel({
             ...panelStyle,
             position: 'fixed',
             zIndex: 25,
-            maxHeight: '60vh',
+            maxHeight: isMobileSheet
+              ? 'min(60vh, calc(100dvh - var(--chips-bottom, 8.5rem) - max(var(--edge), env(safe-area-inset-bottom, 0px)) - 4.5rem))'
+              : '60vh',
             ...(isMobileSheet
               ? {
                   right: 'max(var(--edge), env(safe-area-inset-right, 0px))',

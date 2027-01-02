@@ -2,9 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
-test('CategoryChips renders desktop dropdown with Showing label, tick, Escape/Arrow/Enter, and Suggest icon', () => {
+test('CategoryChips renders dropdown with Showing label on desktop, tick, Escape/Arrow/Enter, and Suggest icon', () => {
   const src = fs.readFileSync('src/components/CategoryChips.jsx', 'utf8');
-  assert.ok(src.includes('Showing: {activeChip}'), 'dropdown label must show active category');
+  assert.ok(src.includes('Showing: ${activeChip}'), 'dropdown label must show active category on desktop');
   assert.ok(src.includes('aria-expanded={isOpen}'), 'trigger must set aria-expanded');
   assert.ok(src.includes('role="listbox"'), 'menu must have role=listbox');
   assert.ok(src.includes('role="option"'), 'items must have role=option');
@@ -17,7 +17,6 @@ test('CategoryChips renders desktop dropdown with Showing label, tick, Escape/Ar
   assert.ok(src.includes('aria-label="Suggest"'), 'Suggest button must have aria-label="Suggest"');
   assert.ok(src.includes('title="Suggest"'), 'Suggest button must have title="Suggest"');
   assert.ok(src.includes('onOpenSuggest(null, e.currentTarget)'), 'Suggest click must call onOpenSuggest');
-  assert.ok(src.includes('if (!isDesktop) return null;'), 'must stay desktop-only');
 });
 
 test('App passes onOpenSuggest to CategoryChips and removes Suggest button beside legend', () => {

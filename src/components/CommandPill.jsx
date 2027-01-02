@@ -1106,7 +1106,11 @@ export default function CommandPill({
   }
 
   if (isMobileBar) {
-    const displayedDistrictName = activeDistrictLabel || query || 'District';
+    const displayedDistrictName =
+      districtName ||
+      (activeDistrictLabel ? activeDistrictLabel.split(',')[0].trim() : '') ||
+      query ||
+      'District';
     const isLongDistrictName = displayedDistrictName.length > 18;
     const isBrutalist = theme === 'brutalist';
 
@@ -1564,14 +1568,17 @@ export default function CommandPill({
             style={s.mobileBarStyle}
             className={s.mobileBarClass}
           >
-            {/* Row 1: Back | Full wrapping district name (tap to search) | Detect */}
-            <div ref={districtContainerRef} className="relative flex items-center gap-[0.5rem] w-full">
+            {/* One-line top bar: Back | District name (tap to search) | Date & Time | Detect */}
+            <div
+              ref={districtContainerRef}
+              className="relative flex flex-wrap items-center gap-[0.375rem] w-full"
+            >
               <button
                 ref={backBtnRef}
                 data-topbar-back="true"
                 data-clickable="true"
                 data-surface=""
-                style={{ '--i': 0 }}
+                style={{ '--i': 0, minWidth: '44px', minHeight: '44px' }}
                 type="button"
                 onClick={onResetToLanding}
                 title="Back to landing view"
@@ -1582,7 +1589,7 @@ export default function CommandPill({
               </button>
 
               {isDistrictSearchEditing ? (
-                <div className="flex-1 min-w-0 flex items-center gap-[0.375rem]">
+                <div className="flex-1 min-w-[8rem] flex items-center gap-[0.375rem]">
                   <form onSubmit={handleFormSubmit} className="flex-1 min-w-0">
                     <input
                       ref={locationInputRef}
@@ -1631,14 +1638,14 @@ export default function CommandPill({
                   className="nc-lift flex-1 min-w-0 flex items-center text-left cursor-pointer disabled:opacity-50"
                   style={{
                     '--i': 0,
-                    minHeight: 'var(--row-h)',
+                    minHeight: '44px',
                     height: 'auto',
-                    padding: '0.4375rem 0.625rem',
+                    padding: '0.375rem 0.5rem',
                     fontFamily: 'var(--font-button)',
-                    fontSize: isLongDistrictName ? '0.8125rem' : '0.9375rem',
+                    fontSize: isLongDistrictName ? '0.8125rem' : '0.875rem',
                     fontWeight: 500,
                     textTransform: 'uppercase',
-                    letterSpacing: isLongDistrictName ? '0.03em' : '0.06em',
+                    letterSpacing: isLongDistrictName ? '0.02em' : '0.04em',
                     lineHeight: 1.2,
                     color: 'var(--cream)',
                     whiteSpace: 'normal',
@@ -1647,6 +1654,64 @@ export default function CommandPill({
                   }}
                 >
                   {displayedDistrictName}
+                </button>
+              )}
+
+              {!isDistrictSearchEditing && (
+                <button
+                  ref={dateTimeTriggerRef}
+                  type="button"
+                  data-clickable="true"
+                  data-surface=""
+                  data-open={isPickerOpen ? 'true' : 'false'}
+                  aria-expanded={isPickerOpen}
+                  aria-haspopup="dialog"
+                  aria-label="Select prediction date and time"
+                  onClick={() => togglePicker(dateTimeTriggerRef)}
+                  className="nc-lift cmd-dt-trigger shrink-0 inline-flex items-center"
+                  style={{
+                    ...s.mobileDtBtnStyle,
+                    flex: '0 0 auto',
+                    minHeight: '44px',
+                    padding: '0 0.5rem',
+                    gap: '0.25rem',
+                    '--i': 0,
+                  }}
+                >
+                  <span
+                    className="inline-flex items-center tabular-nums"
+                    style={{ gap: '0.1875rem', whiteSpace: 'nowrap' }}
+                  >
+                    <span style={{ ...s.mobileDatetimeTextStyle, fontSize: '0.8125rem' }}>
+                      {formatTopBarDateShort(selectedDate)}
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        ...s.mobileDatetimeTextStyle,
+                        fontSize: '0.8125rem',
+                        color: 'var(--muted)',
+                      }}
+                    >
+                      ·
+                    </span>
+                    <span style={{ ...s.mobileDatetimeTextStyle, fontSize: '0.8125rem' }}>
+                      {formatTopBarTime(selectedTime)}
+                    </span>
+                  </span>
+                  <ChevronDown
+                    size={13}
+                    strokeWidth={2}
+                    color="var(--cream)"
+                    className="shrink-0"
+                    aria-hidden="true"
+                    style={{
+                      width: '0.8125rem',
+                      height: '0.8125rem',
+                      transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                      transition: 'transform 150ms ease',
+                    }}
+                  />
                 </button>
               )}
 
@@ -1660,7 +1725,7 @@ export default function CommandPill({
                 disabled={isLoading}
                 data-clickable="true"
                 data-surface=""
-                style={{ '--i': 0 }}
+                style={{ '--i': 0, minWidth: '44px', minHeight: '44px' }}
                 title="Detect my current district via GPS"
                 aria-label="Detect my current district via GPS"
                 className={s.mobileGpsBtnClass}
@@ -1679,7 +1744,7 @@ export default function CommandPill({
                 className="absolute left-0 right-0 z-[60]"
                 style={{
                   top: 'calc(100% + 0.375rem)',
-                  maxHeight: 'min(24rem, calc(100dvh - var(--topbar-bottom, 7.5rem) - 1rem))',
+                  maxHeight: 'min(24rem, calc(100dvh - var(--topbar-bottom, 4.5rem) - 1rem))',
                 }}
               />
 
@@ -1692,205 +1757,10 @@ export default function CommandPill({
                   className="absolute left-0 right-0 z-[60]"
                   style={{
                     top: 'calc(100% + 0.375rem)',
-                    maxHeight: 'min(20rem, calc(100dvh - var(--topbar-bottom, 7.5rem) - 1rem))',
+                    maxHeight: 'min(20rem, calc(100dvh - var(--topbar-bottom, 4.5rem) - 1rem))',
                   }}
                 />
               )}
-            </div>
-
-            {/* Row 2: Larger Date & Time | Category | Suggest Icon */}
-            <div className="relative flex items-center gap-[0.5rem] w-full">
-              <button
-                ref={dateTimeTriggerRef}
-                type="button"
-                data-clickable="true"
-                data-surface=""
-                data-open={isPickerOpen ? 'true' : 'false'}
-                aria-expanded={isPickerOpen}
-                aria-haspopup="dialog"
-                aria-label="Select prediction date and time"
-                onClick={() => togglePicker(dateTimeTriggerRef)}
-                className={s.mobileDtBtnClass}
-                style={{ ...s.mobileDtBtnStyle, padding: '0 0.5rem', gap: '0.25rem', '--i': 0 }}
-              >
-                <Calendar
-                  size={15}
-                  strokeWidth={1.75}
-                  color="var(--cream)"
-                  style={{ width: '0.9375rem', height: '0.9375rem' }}
-                  className="shrink-0"
-                  aria-hidden="true"
-                />
-                <span
-                  className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
-                  style={{ gap: '0.2rem', whiteSpace: 'nowrap' }}
-                >
-                  <span style={s.mobileDatetimeTextStyle}>
-                    {formatTopBarDateShort(selectedDate)}
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      ...s.mobileDatetimeTextStyle,
-                      color: 'var(--muted)',
-                    }}
-                  >
-                    ·
-                  </span>
-                  <span style={s.mobileDatetimeTextStyle}>
-                    {formatTopBarTime(selectedTime)}
-                  </span>
-                </span>
-                <ChevronDown
-                  size={14}
-                  strokeWidth={2}
-                  color="var(--cream)"
-                  className="shrink-0"
-                  aria-hidden="true"
-                  style={{
-                    width: '0.875rem',
-                    height: '0.875rem',
-                    marginLeft: 'auto',
-                    transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                    transition: 'transform 150ms ease',
-                  }}
-                />
-              </button>
-
-              <div className="relative shrink-0">
-                <button
-                  ref={categoryTriggerRef}
-                  type="button"
-                  data-clickable="true"
-                  data-surface=""
-                  data-open={isCategoryOpen ? 'true' : 'false'}
-                  aria-haspopup="listbox"
-                  aria-expanded={isCategoryOpen}
-                  aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
-                  aria-label={`Category: ${activeChip}`}
-                  onClick={() => {
-                    closeDistrictMenu();
-                    setIsPickerOpen(false);
-                    setIsCategoryOpen((prev) => !prev);
-                  }}
-                  className="nc-lift shrink-0"
-                  style={{
-                    '--i': 0,
-                    position: 'relative',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    gap: '0.25rem',
-                    width: '5.875rem',
-                    height: 'var(--row-h)',
-                    padding: '0 0.5rem',
-                    cursor: 'pointer',
-                    color: 'var(--cream)',
-                    ...s.mobileCategoryTextStyle,
-                    fontSize: '0.75rem',
-                    letterSpacing: '0.05em',
-                  }}
-                >
-                  <span className="truncate">{activeChip}</span>
-                  <ChevronDown
-                    size={13}
-                    strokeWidth={2}
-                    color="var(--cream)"
-                    className="shrink-0"
-                    aria-hidden="true"
-                    style={{
-                      width: '0.8125rem',
-                      height: '0.8125rem',
-                      transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                      transition: 'transform 150ms ease',
-                    }}
-                  />
-                </button>
-
-                {isCategoryMounted && (
-                  <div
-                    ref={categoryMenuRef}
-                    id="mobile-category-listbox"
-                    role="listbox"
-                    aria-label="Place categories"
-                    aria-hidden={!isCategoryOpen}
-                    inert={!isCategoryOpen}
-                    className="nc-lift nc-cat-menu"
-                    style={{
-                      position: 'absolute',
-                      top: '100%',
-                      right: 0,
-                      width: '9.25rem',
-                      zIndex: 50,
-                      '--lift-shadow': '0.25rem',
-                      pointerEvents: isCategoryOpen ? 'auto' : 'none',
-                      clipPath: isCategoryRevealed
-                        ? 'inset(0 -0.5rem -0.5rem 0)'
-                        : 'inset(0 0 100% 0)',
-                      transition: prefersReducedMotion()
-                        ? 'none'
-                        : 'clip-path 160ms ease-out',
-                    }}
-                  >
-                    {FILTER_GROUPS.map((group, idx) => {
-                      const isSelected = activeChip === group;
-                      return (
-                        <button
-                          key={group}
-                          type="button"
-                          role="option"
-                          aria-selected={isSelected}
-                          onClick={() => {
-                            onSelectChip?.(group);
-                            categoryTriggerRef.current?.focus();
-                            setIsCategoryOpen(false);
-                          }}
-                          className="nc-cat-menu-item w-full cursor-pointer"
-                          style={{
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'flex-start',
-                            height: '2.75rem',
-                            padding: '0 0.75rem',
-                            border: 'none',
-                            borderTop: idx > 0 ? '1px solid var(--line)' : 'none',
-                            borderRadius: 0,
-                            textAlign: 'left',
-                            ...s.mobileCategoryTextStyle,
-                          }}
-                        >
-                          {group}
-                        </button>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
-
-              <button
-                type="button"
-                data-clickable="true"
-                data-surface=""
-                data-district-suggest-btn="true"
-                aria-label="Suggest"
-                title="Suggest"
-                onClick={(e) => {
-                  closeDistrictMenu();
-                  setIsPickerOpen(false);
-                  setIsCategoryOpen(false);
-                  onOpenSuggest?.(null, e.currentTarget);
-                }}
-                className="nc-lift flex items-center justify-center shrink-0 cursor-pointer p-0 text-[var(--cream)]"
-                style={{
-                  '--i': 0,
-                  width: 'var(--row-h)',
-                  height: 'var(--row-h)',
-                  minWidth: '44px',
-                  minHeight: '44px',
-                }}
-              >
-                <MessageSquarePlus size={18} strokeWidth={2} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
-              </button>
             </div>
           </div>
 
@@ -1917,16 +1787,19 @@ export default function CommandPill({
           data-mobile-top-bar="true"
           data-district-top-bar="true"
           data-surface=""
-          style={s.mobileBarStyle}
+          style={{
+            ...s.mobileBarStyle,
+            minHeight: 'var(--row-h)',
+          }}
           className={s.mobileBarClass}
         >
-          {/* Row 1: Back | Full wrapping district name (tap to search) | Detect */}
+          {/* One-line top bar: Back | District name (tap to search) | Date & Time | Detect */}
           <div ref={districtContainerRef} className="relative">
             <div
-              className="flex items-center"
+              className="flex flex-wrap items-center"
               style={{
                 minHeight: 'var(--row-h)',
-                margin: '-1px -1px 0 -1px',
+                margin: '-1px',
                 width: 'calc(100% + 2px)',
                 gap: '0.125rem',
               }}
@@ -1945,7 +1818,7 @@ export default function CommandPill({
               </button>
 
               {isDistrictSearchEditing ? (
-                <div className="flex-1 min-w-0 flex items-center">
+                <div className="flex-1 min-w-[8rem] flex items-center">
                   <form onSubmit={handleFormSubmit} className="flex-1 min-w-0 flex items-center">
                     <input
                       ref={locationInputRef}
@@ -1985,20 +1858,76 @@ export default function CommandPill({
                   className="flex-1 min-w-0 bg-transparent border-none cursor-pointer text-left disabled:opacity-50"
                   style={{
                     fontFamily: 'var(--min-font-ui)',
-                    fontSize: isLongDistrictName ? '0.875rem' : '0.96875rem',
+                    fontSize: isLongDistrictName ? '0.84375rem' : '0.9375rem',
                     fontWeight: 500,
                     lineHeight: 1.2,
                     letterSpacing: '-0.01em',
                     color: 'var(--min-text)',
-                    minHeight: 'var(--row-h)',
+                    minHeight: '44px',
                     height: 'auto',
-                    padding: '0.4375rem 0.375rem',
+                    padding: '0.375rem 0.25rem',
                     whiteSpace: 'normal',
                     overflowWrap: 'break-word',
                     wordBreak: 'break-word',
                   }}
                 >
                   {displayedDistrictName}
+                </button>
+              )}
+
+              {!isDistrictSearchEditing && (
+                <button
+                  ref={dateTimeTriggerRef}
+                  type="button"
+                  data-surface=""
+                  data-open={isPickerOpen ? 'true' : 'false'}
+                  aria-expanded={isPickerOpen}
+                  aria-haspopup="dialog"
+                  aria-label="Select prediction date and time"
+                  onClick={() => togglePicker(dateTimeTriggerRef)}
+                  className="cmd-dt-trigger shrink-0 inline-flex items-center"
+                  style={{
+                    ...s.mobileDtBtnStyle,
+                    flex: '0 0 auto',
+                    minHeight: '44px',
+                    padding: '0 0.375rem',
+                    gap: '0.25rem',
+                  }}
+                >
+                  <span
+                    className="inline-flex items-center tabular-nums"
+                    style={{ gap: '0.1875rem', whiteSpace: 'nowrap' }}
+                  >
+                    <span style={{ ...s.mobileDatetimeTextStyle, fontSize: '0.84375rem' }}>
+                      {formatTopBarDateShort(selectedDate)}
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        ...s.mobileDatetimeTextStyle,
+                        fontSize: '0.84375rem',
+                        color: 'var(--min-text-2)',
+                      }}
+                    >
+                      ·
+                    </span>
+                    <span style={{ ...s.mobileDatetimeTextStyle, fontSize: '0.84375rem' }}>
+                      {formatTopBarTime(selectedTime)}
+                    </span>
+                  </span>
+                  <ChevronDown
+                    size={13}
+                    strokeWidth={2}
+                    color="#A3A7B0"
+                    className="shrink-0"
+                    aria-hidden="true"
+                    style={{
+                      width: '0.8125rem',
+                      height: '0.8125rem',
+                      transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                      transition: 'transform 150ms ease',
+                    }}
+                  />
                 </button>
               )}
 
@@ -2030,7 +1959,7 @@ export default function CommandPill({
               className="absolute left-0 right-0 z-[60]"
               style={{
                 top: 'calc(100% + 0.375rem)',
-                maxHeight: 'min(20rem, calc(100dvh - var(--topbar-bottom, 7.5rem) - 1rem))',
+                maxHeight: 'min(20rem, calc(100dvh - var(--topbar-bottom, 4.5rem) - 1rem))',
               }}
             />
 
@@ -2043,257 +1972,10 @@ export default function CommandPill({
                 className="absolute left-0 right-0 z-[60]"
                 style={{
                   top: 'calc(100% + 0.375rem)',
-                  maxHeight: 'min(18rem, calc(100dvh - var(--topbar-bottom, 7.5rem) - 1rem))',
+                  maxHeight: 'min(18rem, calc(100dvh - var(--topbar-bottom, 4.5rem) - 1rem))',
                 }}
               />
             )}
-          </div>
-
-          <div
-            aria-hidden="true"
-            style={{
-              height: '1px',
-              width: '100%',
-              backgroundColor: 'rgba(255, 255, 255, 0.10)',
-              pointerEvents: 'none',
-            }}
-          />
-
-          {/* Row 2: Larger Date & Time | Category | Suggest Icon */}
-          <div
-            className="relative flex items-center"
-            style={{
-              height: 'var(--row-h)',
-              margin: '0 -1px -1px -1px',
-              width: 'calc(100% + 2px)',
-            }}
-          >
-            <button
-              ref={dateTimeTriggerRef}
-              type="button"
-              data-surface=""
-              data-open={isPickerOpen ? 'true' : 'false'}
-              aria-expanded={isPickerOpen}
-              aria-haspopup="dialog"
-              aria-label="Select prediction date and time"
-              onClick={() => togglePicker(dateTimeTriggerRef)}
-              className={s.mobileDtBtnClass}
-              style={{ ...s.mobileDtBtnStyle, padding: '0 0.5rem', gap: '0.3rem' }}
-            >
-              <Calendar
-                size={15}
-                strokeWidth={1.75}
-                style={{ width: '0.9375rem', height: '0.9375rem' }}
-                color={isPickerOpen ? '#FFFFFF' : '#A3A7B0'}
-                className="shrink-0"
-                aria-hidden="true"
-              />
-              <span
-                className="inline-flex items-center min-w-0 overflow-hidden tabular-nums"
-                style={{ gap: '0.25rem', whiteSpace: 'nowrap' }}
-              >
-                <span style={s.mobileDatetimeTextStyle}>
-                  {formatTopBarDateShort(selectedDate)}
-                </span>
-                <span
-                  aria-hidden="true"
-                  style={{
-                    ...s.mobileDatetimeTextStyle,
-                    color: 'var(--min-text-2)',
-                  }}
-                >
-                  ·
-                </span>
-                <span style={s.mobileDatetimeTextStyle}>
-                  {formatTopBarTime(selectedTime)}
-                </span>
-              </span>
-              <ChevronDown
-                size={14}
-                strokeWidth={2}
-                color="#A3A7B0"
-                className="shrink-0"
-                aria-hidden="true"
-                style={{
-                  width: '0.875rem',
-                  height: '0.875rem',
-                  marginLeft: 'auto',
-                  transform: isPickerOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                  transition: 'transform 150ms ease',
-                }}
-              />
-            </button>
-
-            <div
-              style={{
-                width: '1px',
-                height: '1.25rem',
-                backgroundColor: 'var(--min-border)',
-                flexShrink: 0,
-              }}
-              aria-hidden="true"
-            />
-
-            <div className="relative shrink-0" style={{ width: '5.5rem' }}>
-              <button
-                ref={categoryTriggerRef}
-                type="button"
-                data-surface=""
-                data-open={isCategoryOpen ? 'true' : 'false'}
-                aria-haspopup="listbox"
-                aria-expanded={isCategoryOpen}
-                aria-controls={isCategoryMounted ? 'mobile-category-listbox' : undefined}
-                aria-label={`Category: ${activeChip}`}
-                onClick={() => {
-                  closeDistrictMenu();
-                  setIsPickerOpen(false);
-                  setIsCategoryOpen((prev) => !prev);
-                }}
-                className="w-full shrink-0"
-                style={{
-                  '--i': 1,
-                  position: 'relative',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  gap: '0.1875rem',
-                  width: '100%',
-                  height: 'var(--row-h)',
-                  padding: '0 0.5rem',
-                  background: 'transparent',
-                  border: 'none',
-                  boxShadow: 'var(--min-shadow-none)',
-                  cursor: 'pointer',
-                  ...s.mobileCategoryTextStyle,
-                  fontSize: '0.8125rem',
-                }}
-              >
-                <span className="truncate">{activeChip}</span>
-                <ChevronDown
-                  size={13}
-                  strokeWidth={2}
-                  color="#A3A7B0"
-                  className="shrink-0"
-                  aria-hidden="true"
-                  style={{
-                    width: '0.8125rem',
-                    height: '0.8125rem',
-                    transform: isCategoryOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                    transition: 'transform 150ms ease',
-                  }}
-                />
-              </button>
-
-              {isCategoryMounted && (
-                <div
-                  ref={categoryMenuRef}
-                  id="mobile-category-listbox"
-                  role="listbox"
-                  aria-label="Place categories"
-                  aria-hidden={!isCategoryOpen}
-                  inert={!isCategoryOpen}
-                  style={{
-                    position: 'absolute',
-                    top: 'calc(100% + 0.375rem)',
-                    right: 0,
-                    minWidth: '10rem',
-                    width: '100%',
-                    zIndex: 50,
-                    padding: '0.25rem',
-                    borderRadius: '0.75rem',
-                    background: '#121317',
-                    border: '1px solid rgba(255, 255, 255, 0.09)',
-                    boxShadow: '0 1rem 2.5rem rgba(0, 0, 0, 0.5)',
-                    pointerEvents: isCategoryOpen ? 'auto' : 'none',
-                    clipPath: isCategoryRevealed
-                      ? 'inset(0 -2.5rem -2.5rem -2.5rem round 0.75rem)'
-                      : 'inset(0 0 100% 0 round 0.75rem)',
-                    transition: prefersReducedMotion()
-                      ? 'none'
-                      : 'clip-path 160ms ease-out',
-                  }}
-                >
-                  {FILTER_GROUPS.map((group) => {
-                    const isSelected = activeChip === group;
-                    return (
-                      <button
-                        key={group}
-                        type="button"
-                        role="option"
-                        aria-selected={isSelected}
-                        onClick={() => {
-                          onSelectChip?.(group);
-                          categoryTriggerRef.current?.focus();
-                          setIsCategoryOpen(false);
-                        }}
-                        className="w-full cursor-pointer"
-                        style={{
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'space-between',
-                          height: '2.75rem',
-                          padding: '0 0.75rem',
-                          border: 'none',
-                          borderRadius: '0.5rem',
-                          background: isSelected
-                            ? 'rgba(255, 255, 255, 0.06)'
-                            : 'transparent',
-                          color: '#E8E9EC',
-                          fontFamily: 'var(--min-font-ui)',
-                          fontSize: '0.9375rem',
-                          fontWeight: 500,
-                          lineHeight: 1,
-                          textAlign: 'left',
-                        }}
-                      >
-                        <span>{group}</span>
-                        {isSelected && (
-                          <Check
-                            size={16}
-                            strokeWidth={2}
-                            color="#E8E9EC"
-                            style={{ width: '1rem', height: '1rem', flexShrink: 0 }}
-                            aria-hidden="true"
-                          />
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
-
-            <div
-              style={{
-                width: '1px',
-                height: '1.25rem',
-                backgroundColor: 'var(--min-border)',
-                flexShrink: 0,
-              }}
-              aria-hidden="true"
-            />
-
-            <button
-              type="button"
-              data-district-suggest-btn="true"
-              aria-label="Suggest"
-              title="Suggest"
-              onClick={(e) => {
-                closeDistrictMenu();
-                setIsPickerOpen(false);
-                setIsCategoryOpen(false);
-                onOpenSuggest?.(null, e.currentTarget);
-              }}
-              className="flex items-center justify-center shrink-0 bg-transparent border-none cursor-pointer p-0 text-[var(--min-text-2)] active:text-[var(--min-text)]"
-              style={{
-                width: 'var(--row-h)',
-                height: 'var(--row-h)',
-                minWidth: '44px',
-                minHeight: '44px',
-              }}
-            >
-              <MessageSquarePlus size={18} strokeWidth={1.85} style={{ width: '1.125rem', height: '1.125rem' }} aria-hidden="true" />
-            </button>
           </div>
         </div>
 

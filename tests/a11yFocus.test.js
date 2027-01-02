@@ -41,18 +41,12 @@ test('DateTimePicker marks all 3 dialogs inert/aria-hidden when closing and guar
   assert.doesNotMatch(src, /onClose\(\)/, 'All DateTimePicker onClose calls should specify restoreFocus explicitly');
 });
 
-test('CommandPill restores picker focus to the opening trigger and sets aria-hidden + inert on category menus', () => {
+test('CommandPill restores picker focus to the opening trigger', () => {
   const src = read('src/components/CommandPill.jsx');
   const closePickerMatches = src.match(/onClose=\{closePicker\}/g) || [];
   assert.equal(closePickerMatches.length, 3, 'All DateTimePicker mounts (shared mobile + 2 desktop) must use closePicker');
   assert.match(src, /lastPickerTriggerRef/);
   assert.match(src, /const togglePicker = \(triggerRef\)/);
-  const catMenuHidden = src.match(/aria-label="Place categories"[\s\S]*?aria-hidden=\{!isCategoryOpen\}[\s\S]*?inert=\{!isCategoryOpen\}/g) || [];
-  assert.equal(catMenuHidden.length, 2, 'Both mobile category menus must set aria-hidden and inert');
-  // Focus returns before hiding on Escape inside category menu
-  const escIdx = src.indexOf('categoryTriggerRef.current?.focus();\n      setIsCategoryOpen(false);');
-  const escIdxCrlf = src.indexOf('categoryTriggerRef.current?.focus();\r\n      setIsCategoryOpen(false);');
-  assert.ok(escIdx !== -1 || escIdxCrlf !== -1, 'Category Escape must return focus before closing');
   // District recent Escape keeps focus on combobox input via state
   assert.match(src, /isDistrictRecentDismissed/);
   const districtEscMatch = src.match(/if \(showDistrictRecent\) \{[\s\S]*?setIsDistrictRecentDismissed\(true\);/);
