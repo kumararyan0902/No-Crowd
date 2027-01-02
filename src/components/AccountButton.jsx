@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react';
-import { LogOut, UserRound } from 'lucide-react';
+import { LogOut } from 'lucide-react';
 import { useTheme } from '../theme/ThemeContext.jsx';
 import { supabase } from '../services/supabaseClient.js';
 import { signInWithGoogle, signOutUser } from '../services/authService.js';
@@ -100,14 +100,14 @@ export default function AccountButton({ placement = 'district' }) {
   }, [isMenuOpen]);
 
   const user = authState.user;
+  const hasRealUser = Boolean(user && (user.id || user.email));
   const isPhone = !isDesktop;
-  const isHome = placement === 'home';
 
   const baseBoxStyle = isMinimal
     ? {
         background: 'var(--min-control-bg)',
         border: '1px solid var(--min-control-border)',
-        borderRadius: isPhone ? '0.625rem' : 'calc(var(--toggle-h, 2.5rem) / 2)',
+        borderRadius: 'calc(var(--toggle-h, 2.5rem) / 2)',
         color: 'var(--min-text)',
         fontFamily: 'var(--min-font-ui)',
         boxShadow: 'var(--min-control-shadow)',
@@ -121,25 +121,12 @@ export default function AccountButton({ placement = 'district' }) {
         boxShadow: '0.1875rem 0.1875rem 0 0 var(--cream)',
       };
 
-  const positionClass = isPhone
-    ? isHome
-      ? 'account-btn account-btn--phone-home'
-      : 'account-btn account-btn--phone-district'
-    : isHome
-      ? 'account-btn account-btn--desktop-home'
-      : 'account-btn account-btn--desktop-district';
+  const positionClass = 'account-btn account-btn--home';
 
-  const sizeStyle = isPhone
-    ? {
-        width: '44px',
-        height: '44px',
-        minWidth: '44px',
-        minHeight: '44px',
-      }
-    : {
-        height: 'var(--toggle-h, 2.5rem)',
-        minHeight: 'var(--toggle-h, 2.5rem)',
-      };
+  const sizeStyle = {
+    height: isPhone ? '44px' : 'var(--toggle-h, 2.5rem)',
+    minHeight: isPhone ? '44px' : 'var(--toggle-h, 2.5rem)',
+  };
 
   // State 1: Loading placeholder (same size, no flicker)
   if (authState.status === 'loading') {
@@ -150,14 +137,14 @@ export default function AccountButton({ placement = 'district' }) {
         aria-hidden="true"
         style={{
           ...sizeStyle,
-          width: isPhone ? '44px' : '5.25rem',
+          width: '5.25rem',
         }}
       />
     );
   }
 
-  // State 2: Signed out
-  if (!user) {
+  // State 2: Signed out (text "Sign in" on BOTH desktop and phone, no icon or avatar)
+  if (!hasRealUser) {
     return (
       <div ref={containerRef} className={positionClass} data-account-state="signed-out">
         <button
@@ -172,20 +159,14 @@ export default function AccountButton({ placement = 'district' }) {
             const res = await signInWithGoogle();
             if (!res.ok) setBusy(false);
           }}
-          className={`inline-flex items-center justify-center cursor-pointer disabled:opacity-50 ${
-            isPhone ? 'p-0' : 'px-3.5 text-[0.8125rem] font-medium whitespace-nowrap'
-          }`}
+          className="inline-flex items-center justify-center px-3.5 text-[0.8125rem] font-medium whitespace-nowrap cursor-pointer disabled:opacity-50"
           style={{
             ...baseBoxStyle,
             ...sizeStyle,
             boxSizing: 'border-box',
           }}
         >
-          {isPhone ? (
-            <UserRound size={18} strokeWidth={2} aria-hidden="true" />
-          ) : (
-            <span>Sign in</span>
-          )}
+          <span>Sign in</span>
         </button>
       </div>
     );

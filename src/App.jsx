@@ -8,7 +8,6 @@ import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import LandingFooter from './components/LandingFooter';
 import MapCredit from './components/MapCredit';
-import AuthControl from './components/AuthControl';
 import { clearSuggestionDraft, loadSuggestionDraft } from './services/authService';
 import { restoreSavedSuggestion } from './utils/suggestionRestore';
 import SuggestModal from './components/SuggestModal';
@@ -1405,13 +1404,9 @@ export default function App() {
 
       {/* Screen 1 Footer & Landing About Button */}
       <LandingFooter visible={viewMode === 'landing'} />
-      {viewMode === 'landing' && (
-        <div className="fixed top-3 left-3 z-30">
-          <AuthControl />
-        </div>
-      )}
       {viewMode === 'landing' && <MapCredit variant="about" />}
       {viewMode === 'landing' && <ThemeSlider placement="home" />}
+      {viewMode === 'landing' && <AccountButton placement="home" />}
 
       {/* Screen 2 District Overlays */}
       {viewMode === 'district' && (
@@ -1456,8 +1451,6 @@ export default function App() {
           />
 
           <ThemeSlider placement="district" />
-
-          <AccountButton placement="district" />
 
           <NeighbourNavList
             neighbours={neighboursData}

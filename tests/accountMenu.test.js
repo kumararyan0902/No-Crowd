@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const read = (rel) => fs.readFileSync(path.join(process.cwd(), rel), 'utf8');
 
-test('AccountButton renders loading placeholder, signed-out button, and signed-in avatar menu', () => {
+test('AccountButton shows Sign in text on both desktop and phone when signed out, and avatar only for a real user', () => {
   const src = read('src/components/AccountButton.jsx');
 
   // Three states
@@ -13,10 +13,12 @@ test('AccountButton renders loading placeholder, signed-out button, and signed-i
   assert.match(src, /data-account-state="signed-out"/);
   assert.match(src, /data-account-state="signed-in"/);
 
-  // Signed out: Sign in label on desktop, UserRound icon + aria-label on phone
+  // Signed out: "Sign in" text, no UserRound icon, no avatar
   assert.match(src, /aria-label="Sign in"/);
-  assert.match(src, /<UserRound/);
   assert.match(src, /<span>Sign in<\/span>/);
+  assert.doesNotMatch(src, /UserRound/);
+  assert.match(src, /const hasRealUser = Boolean\(user && \(user\.id \|\| user\.email\)\);/);
+  assert.match(src, /if \(!hasRealUser\)/);
   assert.match(src, /signInWithGoogle\(\)/);
 
   // Avatar with referrerPolicy and fallback initial on missing/error photo
@@ -42,19 +44,20 @@ test('AccountButton renders loading placeholder, signed-out button, and signed-i
   assert.match(src, /borderRadius:\s*isMinimal \? '9999px' : 0/);
 });
 
-test('AccountButton is mounted in district view and positioned cleanly without overlapping theme toggle', () => {
+test('AccountButton is mounted ONLY on the landing page top right, never on the district screen', () => {
   const appSrc = read('src/App.jsx');
   const css = read('src/index.css');
-  const chipsSrc = read('src/components/CategoryChips.jsx');
-  const placesSrc = read('src/components/PlacesPanel.jsx');
 
-  assert.match(appSrc, /<AccountButton placement="district" \/>/);
-  assert.match(css, /\.theme-slider--district-top\s*\{\s*right:\s*calc\(var\(--edge\) \+ 5\.75rem \+ 12px\);/);
-  assert.match(css, /\.account-btn--phone-district/);
+  // Landing only, old AuthControl removed
+  assert.match(appSrc, /viewMode === 'landing' && <AccountButton placement="home" \/>/);
+  assert.doesNotMatch(appSrc, /<AccountButton placement="district"/);
+  assert.doesNotMatch(appSrc, /AuthControl/);
+
+  // District theme toggle restored (no district offset override)
+  assert.doesNotMatch(css, /\.theme-slider--district-top\s*\{\s*right:/);
+  // Landing top-right 16px inside safe area, theme toggle left of it with 12px gap
+  assert.match(css, /\.account-btn--home\s*\{[\s\S]*?top:\s*max\(16px, env\(safe-area-inset-top, 0px\)\);[\s\S]*?right:\s*max\(16px, env\(safe-area-inset-right, 0px\)\);/);
+  assert.match(css, /\.theme-slider--home\s*\{[\s\S]*?\+ 5\.25rem \+ 12px\)/);
   assert.match(css, /accountMenuFadeIn 150ms ease/);
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*?\.account-menu-fade/);
-
-  // Mutual exclusion wired across CategoryChips and PlacesPanel
-  assert.match(chipsSrc, /nocrowd:close-menus/);
-  assert.match(placesSrc, /nocrowd:close-menus/);
 });

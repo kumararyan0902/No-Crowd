@@ -1383,31 +1383,26 @@ html[data-theme="brutalist"],
   }
 }
 
-/* AccountButton placement & 150ms menu fade */
+/* AccountButton placement on landing page top-right & 150ms menu fade */
 .account-btn {
   position: fixed;
   z-index: 46;
 }
 
-.account-btn--desktop-district,
-.account-btn--desktop-home {
-  right: var(--edge);
-  top: calc(var(--edge) + (var(--row-h) - var(--toggle-h)) / 2);
+.account-btn--home {
+  top: max(16px, env(safe-area-inset-top, 0px));
+  right: max(16px, env(safe-area-inset-right, 0px));
 }
 
-.account-btn--phone-district {
-  right: max(var(--edge), env(safe-area-inset-right, 0px));
-  top: calc(var(--chips-bottom, 8.5rem) + 0.5rem);
+.theme-slider--home {
+  top: max(16px, env(safe-area-inset-top, 0px));
+  right: calc(max(16px, env(safe-area-inset-right, 0px)) + 5.25rem + 12px);
 }
 
-.account-btn--phone-home {
-  right: max(var(--home-edge), env(safe-area-inset-right, 0px));
-  top: calc(var(--home-edge) + env(safe-area-inset-top, 0px) + var(--toggle-h, 2.5rem) + 0.5rem);
-}
-
-@media (min-width: 1024px) {
-  .theme-slider--district-top {
-    right: calc(var(--edge) + 5.75rem + 12px);
+@media (max-width: 767px) {
+  .theme-slider--home {
+    top: max(16px, env(safe-area-inset-top, 0px));
+    right: calc(max(16px, env(safe-area-inset-right, 0px)) + 5.25rem + 12px);
   }
 }
 
