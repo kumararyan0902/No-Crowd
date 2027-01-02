@@ -7,43 +7,30 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 
-test('About placeholder modal is removed and landing uses MapCredit about button', () => {
+test('About placeholder modal and landing info button are removed', () => {
   assert.equal(fs.existsSync(path.join(rootDir, 'src/components/AboutModal.jsx')), false);
+  assert.equal(fs.existsSync(path.join(rootDir, 'src/components/MapCredit.jsx')), false);
   const appSrc = fs.readFileSync(path.join(rootDir, 'src/App.jsx'), 'utf8');
   const footerSrc = fs.readFileSync(path.join(rootDir, 'src/components/LandingFooter.jsx'), 'utf8');
   assert.doesNotMatch(appSrc, /AboutModal/);
   assert.doesNotMatch(appSrc, /blahhh/i);
   assert.doesNotMatch(footerSrc, /About|preventNav/);
-  assert.match(appSrc, /viewMode === 'landing' && <MapCredit variant="about" \/>/);
+  assert.doesNotMatch(appSrc, /MapCredit/);
+  assert.doesNotMatch(appSrc, /data-about-trigger|data-about-control|aria-label="About No Crowd"/);
 });
 
-test('About box keeps description and privacy text accurately, with no data/licence credits section', () => {
-  const creditSrc = fs.readFileSync(path.join(rootDir, 'src/components/MapCredit.jsx'), 'utf8');
-  assert.match(creditSrc, /aria-label="About No Crowd"/);
-  assert.doesNotMatch(creditSrc, /Device location is used only in this browser/i);
-  assert.match(creditSrc, /Detect sends your coordinates to Nominatim to find your district/i);
-  assert.match(
-    creditSrc,
-    /Crowd reports send your coordinates to our submit-report function to check you are within 500 m; our server does not log or store those coordinates/i
-  );
-  assert.match(creditSrc, /random device ID kept in this browser and stored only as a salted hash/i);
-  assert.match(
-    creditSrc,
-    /Posting a suggestion requires signing in with Google via Supabase Auth; your session stays in this browser to keep you signed in, and we do not store your name or email/i
-  );
-  assert.match(creditSrc, /recent searches and theme preference stay only in this browser with no cookies/i);
-  assert.doesNotMatch(creditSrc, /Nominatim (?:does not|never) store/i);
+test('Landing page has no info button or popup', () => {
+  const appSrc = fs.readFileSync(path.join(rootDir, 'src/App.jsx'), 'utf8');
+  const landingStart = appSrc.indexOf('{/* Screen 1 Footer */}');
+  const districtStart = appSrc.indexOf('{/* Screen 2 District Overlays */}');
+  assert.ok(landingStart > 0 && districtStart > landingStart);
+  const landingBlock = appSrc.slice(landingStart, districtStart);
+  assert.doesNotMatch(landingBlock, /MapCredit|About|info/i);
+});
 
-  // Confirm submit-report SQL really has no user coordinate columns
+test('submit-report SQL keeps no user coordinate columns', () => {
   const reportSql = fs.readFileSync(path.join(rootDir, 'supabase/sql/004_crowd_reports.sql'), 'utf8');
   assert.doesNotMatch(reportSql, /\b(?:user_lat|user_lng|lat|lng)\b/i);
-
-  // Item F: no data/licence credits, links, or transient credit line anywhere in MapCredit
-  assert.doesNotMatch(creditSrc, /Data and maps/i);
-  assert.doesNotMatch(creditSrc, /OpenStreetMap|OpenMapTiles|OpenFreeMap|ODbL|Overpass|Wikidata|Open-Meteo|Calendarific|Gemini|NewsData|SACHET|TomTom|OSRM/i);
-  assert.doesNotMatch(creditSrc, /TransientMapCredit|TRANSIENT_MAP_CREDIT_TEXT/);
-  assert.doesNotMatch(creditSrc, /href=/);
-  assert.doesNotMatch(creditSrc, /blahhh/i);
 });
 
 test('Landing and district screens contain no visible map or traffic attribution', () => {
@@ -59,10 +46,8 @@ test('Landing and district screens contain no visible map or traffic attribution
   assert.doesNotMatch(trafficSrc, /TRAFFIC_ATTRIBUTION_TEXT|© TomTom/);
 });
 
-test('CSS bounds About popover width <= 360px (viewport - 32px) and scrollable <= 70dvh with no transient credit styles', () => {
+test('CSS removes unused map-credit and transient credit styles', () => {
   const css = fs.readFileSync(path.join(rootDir, 'src/index.css'), 'utf8');
-  assert.match(css, /min\(360px,\s*calc\(100vw - 32px\)\)/);
-  assert.match(css, /max-height:\s*70dvh;/);
-  assert.match(css, /overflow-y:\s*auto;/);
+  assert.doesNotMatch(css, /\.map-credit/);
   assert.doesNotMatch(css, /\.map-credit-transient/);
 });

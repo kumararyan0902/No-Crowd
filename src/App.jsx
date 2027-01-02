@@ -8,7 +8,6 @@ import SachetAlertBanner from './components/SachetAlertBanner';
 import CrowdLegend from './components/CrowdLegend';
 import { isCurrentKolkataDateAndHour } from './utils/trafficLayer';
 import LandingFooter from './components/LandingFooter';
-import MapCredit from './components/MapCredit';
 import { clearSuggestionDraft, loadSuggestionDraft } from './services/authService';
 import { restoreSavedSuggestion } from './utils/suggestionRestore';
 import SuggestModal from './components/SuggestModal';
@@ -1411,9 +1410,8 @@ export default function App() {
         onRemoveRecent={handleRemoveRecentSearch}
       />
 
-      {/* Screen 1 Footer & Landing About Button */}
+      {/* Screen 1 Footer */}
       <LandingFooter visible={viewMode === 'landing'} />
-      {viewMode === 'landing' && <MapCredit variant="about" />}
       {viewMode === 'landing' && <ThemeSlider placement="home" />}
       {viewMode === 'landing' && <AccountButton placement="home" />}
 
